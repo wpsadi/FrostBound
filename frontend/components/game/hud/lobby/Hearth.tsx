@@ -1,4 +1,5 @@
 'use client'
+import { openInviteEmail } from '../../invite/store'
 import { RoomCall } from '../../voice/RoomCall'
 import { memo, useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react'
 import { useGame, type ChatMsg } from '@/lib/store'
@@ -151,6 +152,7 @@ export function Hearth({ members, ready, me, mood, errorSeq }: {
     const ok = await copyText(`${location.origin}/room/${useGame.getState().room?.code ?? ''}`)
     sfx.play(ok ? 'coin' : 'fail')
     if (ok) useGame.getState().toast(t('room.inviteToast'), 'good')
+    openInviteEmail(useGame.getState().room?.code, ok)
   }
 
   return (

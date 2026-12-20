@@ -8,9 +8,7 @@ const CHAT_PRUNE_EVERY = 50
 const REPLAY = 40
 
 export type ChatLine = { id: number; username: string; text: string; at: number }
-/** newest REPLAY lines per room (what a reconnecting socket is sent) */
-const recent = new Map<string, ChatLine[]>()
-const inserts = new Map<string, number>()
+const inserts = new Map<string, number>() // prune pacing only (no data)
 
 // Chat ids come from the Postgres identity sequence in prefetched blocks, so insertChatLine can stay synchronous
 // (the id is the stable chat line id clients merge `chat:tr` translations into) and two server processes never collide.
@@ -35,25 +33,19 @@ function nextId(): number {
 }
 
 export const ChatRepo = {
-  async load() {
-    recent.clear(); ids = []
-    const rows = await db.execute(sql`select id, room_code, username, text, at from (
-      select *, row_number() over (partition by room_code order by id desc) rn from chat) t where rn <= ${REPLAY} order by id`)
-    for (const r of rows) {
-      let l = recent.get(r.room_code as string); if (!l) recent.set(r.room_code as string, (l = []))
-      l.push({ id: Number(r.id), username: r.username as string, text: r.text as string, at: Number(r.at) })
-    }
-    await refill()
+  /** warm the id block (no chat data is held in memory) */
+  async load() { ids = []; await refill() },
+  /** the newest 40 lines of a room, oldest first (what a reconnecting socket is sent) */
+  async recent(code: string): Promise<ChatLine[]> {
+    const rows = await db.execute(sql`select id, username, text, at from (select * from chat where room_code = ${code} order by id desc limit ${REPLAY}) t order by id`)
+    return rows.map((r) => ({ id: Number(r.id), username: r.username as string, text: r.text as string, at: Number(r.at) }))
   },
-  recent: (code: string): ChatLine[] => recent.get(code) ?? [],
-  /** Insert one chat line (write-behind). Every CHAT_PRUNE_EVERY-th insert per room trims that room to its newest CHAT_KEEP lines. Returns the line id as a string. */
+  /** Insert one chat line. The id comes from the identity sequence in prefetched blocks so callers get it synchronously;
+   *  the row is written at once on the serialized queue. Every CHAT_PRUNE_EVERY-th insert per room trims it to the newest CHAT_KEEP. */
   insert(room: string, username: string, text: string, at: number): string {
     const id = nextId()
-    let l = recent.get(room); if (!l) recent.set(room, (l = []))
-    l.push({ id, username, text, at }); if (l.length > REPLAY) l.splice(0, l.length - REPLAY)
     WQ.fire('chat.insert', (d) => d.insert(chat).values({ id, room_code: room, username, text, at }).onConflictDoNothing())
     const n = (inserts.get(room) ?? 0) + 1
-    // the first insert after a restart also prunes, so rooms that grew before this existed get trimmed once
     if (n === 1 || n >= CHAT_PRUNE_EVERY) {
       WQ.fire('chat.prune', (d) => d.execute(sql`delete from chat where room_code = ${room} and id <= (select id from chat where room_code = ${room} order by id desc limit 1 offset ${CHAT_KEEP})`))
       inserts.set(room, n === 1 ? 2 : 1)
@@ -63,7 +55,7 @@ export const ChatRepo = {
   async countDb() { return Number((await db.execute(sql`select count(*) as n from chat`))[0]!.n) },
 }
 
-// ---------- translation caches (chat_tr: per chat line text hash; tr_cache: tale strings) ----------
+// ---------- translation memo tables (derived data, not game state: chat_tr = per chat line text hash; tr_cache = tale strings) ----------
 const chatTrMem = new Map<string, string>()
 const trMem = new Map<string, string>()
 const KEEP_MS = 30 * 86_400_000

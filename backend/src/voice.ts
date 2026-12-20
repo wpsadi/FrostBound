@@ -3,6 +3,7 @@
 // Voice sockets share Bun's single websocket handler with /ws: ws.ts sends anything with data.voice here.
 import type { ServerWebSocket } from 'bun'
 import { UsersRepo } from './repo'
+import type { CompanionStored } from './game/companionView'
 import * as R from './game/rooms'
 import { VOICE_PET_SLOT_BASE, type VoiceRosterPet, type VoiceRosterSlot } from './game/protocol'
 import type { WsData } from './ws'
@@ -20,7 +21,8 @@ export type VoiceData = {
   dead?: boolean
 }
 
-type VRoom = { code: string; socks: Map<string, WS>; hostMuted: Set<string>; host: string | null; petSig: string }
+/** `host` / `comps` are relay metadata re-read from the database on open + every sweep (never authoritative game state). */
+type VRoom = { code: string; socks: Map<string, WS>; hostMuted: Set<string>; host: string | null; petSig: string; comps?: Record<string, CompanionStored> }
 
 const MAX_SLOTS = 6
 const MAX_FRAME = 1200
@@ -45,9 +47,10 @@ function bucket(v: VoiceData, key: string, perSec: number, burst: number, now: n
 
 const canTalk = (vr: VRoom, username: string, v: VoiceData) => v.inCall && v.mic && !v.muted && !vr.hostMuted.has(username)
 
-function hostName(code: string): string | null {
-  const room = R.loadRoom(code)
-  return room ? UsersRepo.byId(room.hostId)?.username ?? null : null
+/** the room's host name + pets, read fresh from the database (null = no such room) */
+async function roomMeta(code: string): Promise<{ host: string | null; comps?: Record<string, CompanionStored> } | null> {
+  const room = await R.readRoom(code)
+  return room ? { host: room.users.get(room.hostId)?.username ?? null, comps: room.state.companions } : null
 }
 
 /**
@@ -55,7 +58,7 @@ function hostName(code: string): string | null {
  * joins and leaves the roster together with its owner. Pets carry no audio; they take slots VOICE_PET_SLOT_BASE + n.
  */
 function petSlots(vr: VRoom): VoiceRosterPet[] {
-  const comps = R.loadRoom(vr.code)?.state.companions
+  const comps = vr.comps
   if (!comps) return []
   const t = Date.now()
   const out: VoiceRosterPet[] = []
@@ -97,13 +100,15 @@ export function voiceUpgradeData(user: { id: number; username: string }, code: s
   }
 }
 
-export function voiceOpen(ws: WS) {
+export async function voiceOpen(ws: WS) {
   const { userId, username, code } = ws.data
   const v = ws.data.voice!
-  const user = UsersRepo.byId(userId)
-  if (!user || user.room_code !== code || !R.loadRoom(code)) { v.dead = true; sendJson(ws, { t: 'error', message: 'Join the room first' }); ws.close(4003, 'not a member'); return }
+  const [user, meta] = await Promise.all([UsersRepo.byId(userId), roomMeta(code)])
+  if (v.dead) return // closed while the database was being read
+  if (!user || user.room_code !== code || !meta) { v.dead = true; sendJson(ws, { t: 'error', message: 'Join the room first' }); ws.close(4003, 'not a member'); return }
   let vr = rooms.get(code)
-  if (!vr) rooms.set(code, (vr = { code, socks: new Map(), hostMuted: new Set(), host: hostName(code), petSig: '' }))
+  if (!vr) rooms.set(code, (vr = { code, socks: new Map(), hostMuted: new Set(), host: meta.host, petSig: '', comps: meta.comps }))
+  else { vr.host = meta.host; vr.comps = meta.comps }
   // one voice socket per user: the newcomer takes over the old socket's slot
   const prev = byUser.get(userId)
   if (prev && prev !== ws) {
@@ -160,9 +165,14 @@ export function voiceClose(ws: WS) {
 }
 
 /** A companion was paired, replaced, renamed or unpaired / expired in `code`: refresh the roster only if the pets in the call changed. */
-export function voicePetsChanged(code: string) {
+export async function voicePetsChanged(code: string) {
   const vr = rooms.get(code)
-  if (vr && petSig(petSlots(vr)) !== vr.petSig) pushRoster(vr)
+  if (!vr) return
+  const meta = await roomMeta(code).catch(() => null)
+  if (!meta || !rooms.has(code)) return
+  vr.comps = meta.comps
+  if (meta.host !== vr.host) { vr.host = meta.host; pushRoster(vr); return }
+  if (petSig(petSlots(vr)) !== vr.petSig) pushRoster(vr)
 }
 
 /** A member stopped belonging to `code` (left, moved to another room, kicked): cut their voice at once. */
@@ -248,17 +258,18 @@ function onText(ws: WS, raw: string) {
     }
     case 'hostmute': {
       if (typeof m.user !== 'string' || m.user.length > 40 || !bool(m.value)) return
-      const room = R.loadRoom(code)
-      const me = UsersRepo.byId(userId)
-      if (!room || !me || room.hostId !== userId || me.room_code !== code) { fail(ws, 'Only the host can mute friends'); return }
-      const target = UsersRepo.byName(m.user)
-      if (!target || target.room_code !== code) { fail(ws, 'No such friend in this room'); return }
-      vr.host = me.username
-      if (vr.hostMuted.has(m.user) === m.value) return
-      if (m.value) vr.hostMuted.add(m.user); else vr.hostMuted.delete(m.user)
-      const tws = vr.socks.get(m.user)
-      if (tws && m.value) setSpeaking(vr, m.user, tws.data.voice!, false)
-      pushRoster(vr)
+      const targetName = m.user, muteOn = m.value
+      void (async () => {
+        const [room, me, target] = await Promise.all([R.readRoom(code), UsersRepo.byId(userId), UsersRepo.byName(targetName)])
+        if (!room || !me || room.hostId !== userId || me.room_code !== code) { fail(ws, 'Only the host can mute friends'); return }
+        if (!target || target.room_code !== code) { fail(ws, 'No such friend in this room'); return }
+        vr.host = me.username
+        if (vr.hostMuted.has(targetName) === muteOn) return
+        if (muteOn) vr.hostMuted.add(targetName); else vr.hostMuted.delete(targetName)
+        const tws = vr.socks.get(targetName)
+        if (tws && muteOn) setSpeaking(vr, targetName, tws.data.voice!, false)
+        pushRoster(vr)
+      })().catch(() => {})
       break
     }
   }
@@ -274,18 +285,20 @@ export function voiceMessage(ws: WS, raw: string | Buffer) {
 let sweepTimer: ReturnType<typeof setInterval> | null = null
 function ensureSweep() {
   if (sweepTimer) return
+  let busy = false
   sweepTimer = setInterval(() => {
     if (!rooms.size) { clearInterval(sweepTimer!); sweepTimer = null; return }
-    for (const vr of [...rooms.values()]) {
-      for (const [name, ws] of [...vr.socks]) {
-        const u = UsersRepo.byId(ws.data.userId)
-        if (!u || u.room_code !== vr.code) voiceRevoke(vr.code, name)
+    if (busy) return
+    busy = true
+    void (async () => {
+      for (const vr of [...rooms.values()]) {
+        for (const [name, ws] of [...vr.socks]) {
+          const u = await UsersRepo.byId(ws.data.userId)
+          if (!u || u.room_code !== vr.code) voiceRevoke(vr.code, name)
+        }
+        if (rooms.has(vr.code)) await voicePetsChanged(vr.code)
       }
-      if (!rooms.has(vr.code)) continue
-      const host = hostName(vr.code)
-      if (host !== vr.host) { vr.host = host; pushRoster(vr) }
-      else voicePetsChanged(vr.code)
-    }
+    })().catch(() => {}).finally(() => { busy = false })
   }, SWEEP_MS)
 }
 

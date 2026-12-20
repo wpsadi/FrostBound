@@ -66,9 +66,9 @@ const pending = new Map<string, Promise<string | null>>() // `${h}|${lang}` → 
 export const stats = { calls: 0, cacheHits: 0, skipped: 0, failed: 0 }
 
 // ---------------- language of players ----------------
-function roomLangs(code: string): Map<string, Lang> {
+async function roomLangs(code: string): Promise<Map<string, Lang>> {
   const m = new Map<string, Lang>()
-  try { for (const r of UsersRepo.inRoom(code)) m.set(r.username, isLang(r.lang) ? r.lang : DEFAULT_LANG) } catch { /* ignore */ }
+  try { for (const r of await UsersRepo.inRoom(code)) m.set(r.username, isLang(r.lang) ? r.lang : DEFAULT_LANG) } catch { /* ignore */ }
   return m
 }
 
@@ -103,7 +103,7 @@ async function run(code: string, line: { id: string; u: string; text: string }, 
   if (!aiEnabled() || !sink) return
   const text = line.text.trim()
   if (!text || text.length > MAX_LEN) return
-  const langs = roomLangs(code)
+  const langs = await roomLangs(code)
   const online = sink.online(code)
   const names = [...langs.keys(), line.u]
   if (untranslatable(text, names)) return

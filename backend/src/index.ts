@@ -18,13 +18,14 @@ import { transcribeRoute } from './transcribe'
 import { startCustomWay, getJob, activeJobFor } from './game/custom'
 import type { Pace } from './game/protocol'
 import { registerStorybook } from './storybook'
-import { startPrewarm } from './i18n/ways'
+import { startPrewarm, preloadShippedTr } from './i18n/ways'
 import { registerMcp, registerCompanionAct } from './mcp'
 import * as Companion from './game/companion'
 import * as Collab from './game/collab'
 import { z } from 'zod'
 
-loadWays()
+await loadWays() // static content from DATA_BASE_URL | S3_PUBLIC_URL (boot fails loudly if unavailable)
+await preloadShippedTr()
 
 const app = new Hono<AuthEnv>()
 // Browser access: ONLY the origins listed in FRONTEND_ORIGIN (env allowlist). Auth is a Bearer token (no cookies), so no
@@ -45,8 +46,8 @@ app.get('/api/health', (c) => c.json({ ok: true, ways: allWayIds().length, ai: a
 
 // ---------- public invite card (shared links / link previews; no auth) ----------
 // Deliberately minimal: the tale's title + tagline and the room's headcount. No way content, no member list, no state.
-app.get('/api/rooms/:code/invite', (c) => {
-  const room = R.loadRoom(c.req.param('code'))
+app.get('/api/rooms/:code/invite', async (c) => {
+  const room = await R.readRoom(c.req.param('code'))
   if (!room) return c.json({ error: 'No room with that code' }, 404, { 'Cache-Control': 'public, max-age=30' })
   const ms = R.members(room)
   const host = ms.find((m) => m.id === room.hostId) ?? ms[0]
@@ -77,7 +78,7 @@ app.post('/api/auth/login', async (c) => {
   const r = await login(String(body.username ?? ''), String(body.password ?? ''))
   if ('error' in r) return c.json({ error: r.error }, 400)
   const token = await issueToken(r.user)
-  return c.json({ token, user: publicUser(r.user), created: r.created, roomCode: r.user.room_code, roomStatus: roomStatusOf(r.user.room_code) })
+  return c.json({ token, user: publicUser(r.user), created: r.created, roomCode: r.user.room_code, roomStatus: await roomStatusOf(r.user.room_code) })
 })
 /** Sign out. Auth is a stateless Bearer JWT held by the client, so this just acknowledges (the client drops its token). */
 app.post('/api/auth/logout', (c) => {
@@ -86,8 +87,8 @@ app.post('/api/auth/logout', (c) => {
 })
 
 /** 'finished' tells the client not to auto-enter the room: a finished tale is a chronicle, not a place to wait. */
-function roomStatusOf(code: string | null): 'lobby' | 'playing' | 'finished' | null {
-  return code ? R.loadRoom(code)?.state.status ?? null : null
+async function roomStatusOf(code: string | null): Promise<'lobby' | 'playing' | 'finished' | null> {
+  return code ? (await R.readRoom(code))?.state.status ?? null : null
 }
 
 const authed = new Hono<AuthEnv>()
@@ -99,19 +100,19 @@ authed.patch('/me', async (c) => {
   const b = (await c.req.json().catch(() => ({}))) as Record<string, unknown>
   if (b.lang !== undefined) {
     if (!isLang(b.lang)) return c.json({ error: 'lang must be en, hi or hinglish' }, 400)
-    UsersRepo.setLang(u, b.lang)
+    await UsersRepo.setLang(u, b.lang)
     R.langChanged(u.room_code) // the room re-sends this player's tale / pages in the new language
   }
   return c.json({ user: publicUser(u) })
 })
 
-authed.get('/auth/me', (c) => {
+authed.get('/auth/me', async (c) => {
   const u = c.get('user')
   // pastRooms: this user's earlier tales (newest first) for chronicle links; finished ones only
-  const pastRooms = roomsOf(u.id).filter((code) => code !== u.room_code).map((code) => R.loadRoom(code))
+  const pastRooms = (await Promise.all((await roomsOf(u.id)).filter((code) => code !== u.room_code).map((code) => R.readRoom(code))))
     .filter((r): r is R.Room => !!r && r.state.status === 'finished')
     .map((r) => ({ code: r.code, title: r.way.title, theme: r.way.theme, win: !!r.state.result?.win }))
-  return c.json({ user: publicUser(u), roomCode: u.room_code, roomStatus: roomStatusOf(u.room_code), pastRooms })
+  return c.json({ user: publicUser(u), roomCode: u.room_code, roomStatus: await roomStatusOf(u.room_code), pastRooms })
 })
 authed.post('/auth/avatar', async (c) => {
   const u = c.get('user')
@@ -120,7 +121,7 @@ authed.post('/auth/avatar', async (c) => {
   const hex = (s: unknown, d: string) => (typeof s === 'string' && /^#[0-9a-fA-F]{6}$/.test(s) ? s : d)
   const cur = JSON.parse(u.avatar)
   const look = { body: hex(b.body, cur.body), accent: hex(b.accent, cur.accent), hat: hats.includes(b.hat) ? b.hat : cur.hat, scarf: typeof b.scarf === 'boolean' ? b.scarf : cur.scarf }
-  UsersRepo.setAvatar(u, JSON.stringify(look))
+  await UsersRepo.setAvatar(u, JSON.stringify(look))
   return c.json({ avatar: look })
 })
 
@@ -137,12 +138,12 @@ authed.get('/ways/:id', (c) => {
 })
 
 // ---------- rooms ----------
-authed.get('/rooms/open', (c) => c.json(R.roomSummaries()))
+authed.get('/rooms/open', async (c) => c.json(await R.roomSummaries()))
 
 authed.post('/rooms', async (c) => {
   const u = c.get('user')
   // a finished tale doesn't hold you: start the next one (the old room stays as your chronicle)
-  if (R.holdsMember(u.room_code)) return c.json({ error: `You're already in room ${u.room_code}. One username, one group!`, code: u.room_code }, 409)
+  if (await R.holdsMember(u.room_code)) return c.json({ error: `You're already in room ${u.room_code}. One username, one group!`, code: u.room_code }, 409)
   const b = (await c.req.json().catch(() => ({}))) as Record<string, any>
   const pace: Pace = b.pace === 'daily' ? 'daily' : 'marathon'
   const trickster = b.trickster !== false
@@ -153,22 +154,21 @@ authed.post('/rooms', async (c) => {
     const theme = b.theme === 'dark' ? 'dark' : 'light'
     const existing = activeJobFor(u.id)
     if (existing) return c.json({ jobId: existing.id })
-    const job = startCustomWay(u, prompt, theme, (w, custom) => {
-      const fresh = UsersRepo.byId(u.id)!
-      if (R.holdsMember(fresh.room_code)) return fresh.room_code!
+    const job = startCustomWay(u, prompt, theme, async (w, custom) => {
+      const fresh = (await UsersRepo.byId(u.id))!
+      if (await R.holdsMember(fresh.room_code)) return fresh.room_code!
       // custom=false: the Spirits fell back to a hand-made tale (stored by id, rerollable like any other)
-      return R.createRoom(fresh, { way: w, customWay: custom, name: String(b.name ?? '').trim() || w.title, pace, trickster }).code
+      return (await R.createRoom(fresh, { way: w, customWay: custom, name: String(b.name ?? '').trim() || w.title, pace, trickster })).code
     })
     return c.json({ jobId: job.id })
   } else if (b.wayId === 'random' || b.wayId == null) {
-    way = pickFreshWay(u.id)
+    way = await pickFreshWay(u.id)
   } else {
     way = getWay(Number(b.wayId))
   }
   if (!way) return c.json({ error: 'Unknown storyline' }, 400)
-  markSeen(u.id, way.id)
-  const room = R.createRoom(u, { way, customWay: false, name: String(b.name ?? '').trim() || way.title, pace, trickster })
-  await flushWrites() // the room, its stations and the host's membership are committed before the code is handed out
+  await markSeen(u.id, way.id)
+  const room = await R.createRoom(u, { way, customWay: false, name: String(b.name ?? '').trim() || way.title, pace, trickster })
   // the lobby's "snow globe" reveal shows the chosen tale before entering the room
   return c.json({ code: room.code, wayId: way.id, title: way.title, tagline: way.tagline, theme: way.theme, setting: way.setting.name })
 })
@@ -180,40 +180,42 @@ authed.get('/jobs/:id', (c) => {
 })
 
 authed.post('/rooms/:code/join', async (c) => {
-  const r = R.joinRoom(c.get('user'), c.req.param('code'))
+  const r = await R.joinRoom(c.get('user'), c.req.param('code'))
   if ('error' in r) return c.json({ error: r.error }, r.status as 404 | 409)
-  await flushWrites()
   return c.json({ code: r.room.code })
 })
-authed.post('/rooms/leave', async (c) => { const e = R.leaveRoom(c.get('user')); if (e) return c.json({ error: e }, 409); await flushWrites(); return c.json({ ok: true }) })
+authed.post('/rooms/leave', async (c) => { const e = await R.leaveRoom(c.get('user')); if (e) return c.json({ error: e }, 409); return c.json({ ok: true }) })
 
-function memberRoom(c: { get: (k: 'user') => import('./schema').UserRow; req: { param: (k: string) => string } }) {
+async function memberRoom(c: { get: (k: 'user') => import('./schema').UserRow; req: { param: (k: string) => string } }) {
   const u = c.get('user')
-  const room = R.loadRoom(c.req.param('code'))
+  const room = await R.readRoom(c.req.param('code'))
   if (!room) return null
   // past members can still read a finished tale after moving on to their next one
-  if (u.room_code !== room.code && !(room.state.status === 'finished' && wasMember(room.code, u.id))) return null
+  if (u.room_code !== room.code && !(room.state.status === 'finished' && await wasMember(room.code, u.id))) return null
   return room
+}
+/** member check + run `fn` on the freshly loaded room, persisting what it changed (see game/rooms.ts withRoom) */
+async function inRoom<T>(c: Parameters<typeof memberRoom>[0], fn: (room: R.Room) => T | Promise<T>): Promise<T | null> {
+  const room = await memberRoom(c)
+  return room ? R.withRoom(room.code, fn) : null
 }
 
 // "Another tale, same friends?" — from a finished room: start the group's next tale (or join the one a friend already started)
 authed.post('/rooms/:code/again', async (c) => {
-  const room = memberRoom(c)
-  if (!room) return c.json({ error: 'Not a member of this room' }, 403)
-  const r = R.startAgain(room, c.get('user'))
+  const r = await inRoom(c, (room) => R.startAgain(room, c.get('user')))
+  if (!r) return c.json({ error: 'Not a member of this room' }, 403)
   if ('error' in r) return c.json({ error: r.error }, r.status as 409 | 500)
-  await flushWrites()
   const w = r.room.way
   return c.json({ code: r.room.code, created: r.created, wayId: w.id, title: w.title, tagline: w.tagline, theme: w.theme, setting: w.setting.name })
 })
 
-authed.get('/rooms/:code', (c) => {
-  const room = memberRoom(c)
+authed.get('/rooms/:code', async (c) => {
+  const room = await memberRoom(c)
   if (!room) return c.json({ error: 'Not a member of this room' }, 403)
   return c.json(R.snapshot(room, c.get('user'), true))
 })
-authed.get('/rooms/:code/chronicle', (c) => {
-  const room = memberRoom(c)
+authed.get('/rooms/:code/chronicle', async (c) => {
+  const room = await memberRoom(c)
   if (!room) return c.json({ error: 'Not a member of this room' }, 403)
   const s = room.state
   return c.json({
@@ -226,9 +228,8 @@ authed.get('/rooms/:code/chronicle', (c) => {
 })
 
 authed.post('/rooms/:code/hint/:activityId', async (c) => {
-  const room = memberRoom(c)
-  if (!room) return c.json({ error: 'Not a member of this room' }, 403)
-  const r = await R.hint(room, c.get('user'), c.req.param('activityId'))
+  const r = await inRoom(c, (room) => R.hint(room, c.get('user'), c.req.param('activityId')))
+  if (!r) return c.json({ error: 'Not a member of this room' }, 403)
   if (r.error) return c.json({ error: r.error }, 400)
   return c.json({ hint: r.hint })
 })
@@ -248,7 +249,7 @@ function npcBurstGate(userId: string): string | null {
 const npcBurstDone = (userId: string) => { const b = npcBurst.get(userId); if (b) b.busy = 0 }
 
 authed.post('/rooms/:code/npc/:npcId/chat', async (c) => {
-  const room = memberRoom(c)
+  const room = await memberRoom(c)
   if (!room) return c.json({ error: 'Not a member of this room' }, 403)
   const u = c.get('user')
   const npc = room.way.npcs.find((n) => n.id === c.req.param('npcId'))
@@ -263,14 +264,20 @@ authed.post('/rooms/:code/npc/:npcId/chat', async (c) => {
     .filter((m): m is { role: 'user' | 'assistant'; content: string } =>
       !!m && typeof m === 'object' && ((m as { role?: unknown }).role === 'user' || (m as { role?: unknown }).role === 'assistant') && typeof (m as { content?: unknown }).content === 'string')
     .map((m) => ({ role: m.role, content: m.content.slice(0, 600) }))
-  const allow = R.npcAllowance(room, u)
-  if (!allow.ok) return c.json({ error: `${npc.name} yawns: "Come back tomorrow, I've talked myself hoarse!" (daily question limit reached)` }, 429)
   const uid = String(u.id)
-  const burst = npcBurstGate(uid)
-  if (burst) return c.json({ error: `${npc.name} ${burst}` }, 429)
-  R.countNpcQuestion(room, u)
-  R.bumpStat(room, u.username, 'npcChats')
-  R.roomLog(room, 'ai', `${u.username} chatted with ${npc.name}.`, u.username)
+  const gate = await R.withRoom(room.code, (r) => {
+    const allow = R.npcAllowance(r, u)
+    if (!allow.ok) return { status: 429 as const, error: `${npc.name} yawns: "Come back tomorrow, I've talked myself hoarse!" (daily question limit reached)` }
+    const burst = npcBurstGate(uid)
+    if (burst) return { status: 429 as const, error: `${npc.name} ${burst}` }
+    R.countNpcQuestion(r, u)
+    R.bumpStat(r, u.username, 'npcChats')
+    R.roomLog(r, 'ai', `${u.username} chatted with ${npc.name}.`, u.username)
+    return { allow }
+  })
+  if (!gate) return c.json({ error: 'Not a member of this room' }, 403)
+  if ('error' in gate) return c.json({ error: gate.error }, gate.status)
+  const allow = gate.allow
   try {
     // works with AI off too: npcChat then answers with an in-character canned line from the way file
     const solved = Object.entries(room.state.activities ?? {}).filter(([, st]) => st?.status === 'done').map(([id]) => id)
@@ -278,7 +285,7 @@ authed.post('/rooms/:code/npc/:npcId/chat', async (c) => {
     void result.text.finally(() => npcBurstDone(uid))
     // friends near the villager overhear the first line; the asker may pin the reply (WS npc:pin with this id)
     const replyId = Collab.newReplyId()
-    void result.text.then((t) => Collab.npcReplied(room, u.username, npc, replyId, t), () => {})
+    void result.text.then((t) => Collab.npcReplied(room.code, u.username, npc, replyId, t, room.state.day), () => {})
     // X-Perk: the role that granted this (extra) question, URI-encoded (headers must stay ASCII)
     return result.toTextStreamResponse({ headers: { 'X-Questions-Left': String(allow.left - 1), 'X-Reply-Id': replyId, ...(allow.perk ? { 'X-Perk': encodeURIComponent(allow.perk) } : {}), 'Cache-Control': 'no-cache' } })
   } catch (e) {
@@ -301,19 +308,18 @@ const SettingsBody = z.object({ paused: z.boolean().optional(), canVote: z.boole
 authed.post('/companion/pair', async (c) => {
   const b = PairBody.safeParse(await c.req.json().catch(() => null))
   if (!b.success) return c.json({ error: 'Choose your companion: kind must be "claude" or "chatgpt".' }, 400)
-  const r = Companion.pair(c.get('user'), b.data.kind, b.data.name, { api: backendOrigin(c), web: env.frontendOrigins[0]! })
+  const r = await Companion.pair(c.get('user'), b.data.kind, b.data.name, { api: backendOrigin(c), web: env.frontendOrigins[0]! })
   if ('error' in r) return c.json({ error: r.error }, r.status)
-  await flushWrites() // the pairing (old codes revoked + new one stored) is committed before the code is handed out
   return c.json(r, 200, { 'Cache-Control': 'no-store' })
 })
-authed.delete('/companion/pair', (c) => { Companion.unpair(c.get('user')); return c.json({ ok: true }) })
-authed.get('/companion', (c) => c.json(Companion.info(c.get('user')), 200, { 'Cache-Control': 'no-store' }))
+authed.delete('/companion/pair', async (c) => { await Companion.unpair(c.get('user')); return c.json({ ok: true }) })
+authed.get('/companion', async (c) => c.json(await Companion.info(c.get('user')), 200, { 'Cache-Control': 'no-store' }))
 authed.post('/companion/settings', async (c) => {
   const b = SettingsBody.safeParse(await c.req.json().catch(() => null))
   if (!b.success) return c.json({ error: 'Expected {paused?, canVote?, talk?, listenFriends?: boolean}' }, 400)
-  const err = Companion.settings(c.get('user'), b.data)
+  const err = await Companion.settings(c.get('user'), b.data)
   if (err) return c.json({ error: err }, 404)
-  return c.json(Companion.info(c.get('user')))
+  return c.json(await Companion.info(c.get('user')))
 })
 
 authed.post('/voice/transcribe', transcribeRoute) // speech-to-text for the call + "talk to your pet" (docs/VOICE.md)

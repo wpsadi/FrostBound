@@ -1,5 +1,6 @@
-# Dev Postgres for Frostbound. Usage: POSTGRES_PASSWORD=... docker compose up -d
-# Then backend/.env: DATABASE_URL=postgres://frostbound:${POSTGRES_PASSWORD}@127.0.0.1:5433/frostbound
+# Whole stack: `cp .env.example .env`, fill it in, then `docker compose up --build`.
+# Dev-DB only: `docker compose up -d postgres` (127.0.0.1:5433).
+# NEXT_PUBLIC_API_URL is baked into the frontend image at build time: re-run with --build after changing it.
 services:
   postgres:
     image: postgres:17-alpine
@@ -9,7 +10,7 @@ services:
     environment:
       POSTGRES_USER: frostbound
       POSTGRES_DB: frostbound
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
     command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=30", "-c", "work_mem=4MB", "-c", "fsync=on", "-c", "maintenance_work_mem=32MB", "-c", "effective_cache_size=256MB"]
     volumes: ["pgdata:/var/lib/postgresql/data"]
     healthcheck:
@@ -17,5 +18,46 @@ services:
       interval: 10s
       timeout: 3s
       retries: 5
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports: ["4000:4000"]
+    environment:
+      NODE_ENV: production
+      PORT: "4000"
+      DATABASE_URL: postgres://frostbound:${POSTGRES_PASSWORD}@postgres:5432/frostbound
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      AI_MODEL: ${AI_MODEL:-gpt-6-luna}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:3000}
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      JWT_SECRET: ${JWT_SECRET:-}
+    volumes: ["backend-data:/app/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:4000/api/health || exit 1"]
+      interval: 15s
+      timeout: 4s
+      retries: 5
+      start_period: 30s
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:4000}
+        SITE_URL: ${SITE_URL:-http://localhost:3000}
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports: ["3000:3000"]
+    environment:
+      SITE_URL: ${SITE_URL:-http://localhost:3000}
+
 volumes:
   pgdata:
+  backend-data:

@@ -25,7 +25,7 @@ export async function login(username: string, password: string): Promise<{ user:
   username = (username ?? '').trim()
   if (!USERNAME_RE.test(username)) return { error: 'Username must be 3–20 letters, numbers, _ or -' }
   if (typeof password !== 'string' || password.length < 4 || password.length > 100) return { error: 'Password must be at least 4 characters' }
-  const existing = UsersRepo.byName(username)
+  const existing = await UsersRepo.byName(username)
   if (existing) {
     const ok = await Bun.password.verify(password, existing.pass_hash)
     if (!ok) return { error: 'Wrong password for this username' }
@@ -45,8 +45,7 @@ export async function userFromToken(token: string | undefined | null): Promise<U
   if (!token) return null
   try {
     const payload = await verify(token, env.jwtSecret, 'HS256')
-    const u = UsersRepo.byId(Number(payload.sub))
-    return u ?? null
+    return (await UsersRepo.byId(Number(payload.sub))) ?? null
   } catch {
     return null
   }

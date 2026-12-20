@@ -15,7 +15,7 @@ The frontend finds the backend through **one** variable, `NEXT_PUBLIC_API_URL` (
 
 ### 1. Database
 ```bash
-docker compose up -d          # PostgreSQL 17 on 127.0.0.1:5433 (set POSTGRES_PASSWORD first), or use any Postgres 15+
+docker compose up -d postgres  # PostgreSQL 17 on 127.0.0.1:5433 (set POSTGRES_PASSWORD first), or use any Postgres 15+
 cd backend && bun install
 bun run db:migrate            # applies drizzle/ migrations (also run automatically at backend start)
 # optional: bun scripts/import-sqlite.ts  — one-off, idempotent import of an old backend/data/frostbound.sqlite
@@ -51,6 +51,15 @@ bun run dev                   # or: bun run build && bun run start
 Open http://localhost:3000, then type any username and password. Unknown usernames are registered on the spot (simple username/password matching with a JWT session, and no other account management).
 
 Example production layout: frontend `https://play.example.com` → `FRONTEND_ORIGIN=https://play.example.com`, backend `https://api.example.com` → `NEXT_PUBLIC_API_URL=https://api.example.com`, `PUBLIC_URL=https://api.example.com`. Your reverse proxy must pass WebSocket upgrades and not buffer `text/event-stream` on the backend host.
+
+## Docker
+
+```bash
+cp .env.example .env          # set POSTGRES_PASSWORD (+ OPENAI_API_KEY, public URLs)
+docker compose up --build     # postgres + backend (:4000) + frontend (:3000)
+```
+
+The backend migrates the database itself at boot. `NEXT_PUBLIC_API_URL` is inlined into the client bundle at build time, so re-run `docker compose up --build` (or `build frontend`) whenever it changes; `FRONTEND_ORIGIN` must list the site's public origin. Story caches and the generated JWT secret live in the `backend-data` volume.
 
 ## What's inside
 

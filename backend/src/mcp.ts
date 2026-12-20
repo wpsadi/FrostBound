@@ -139,7 +139,7 @@ function buildServer(auth: C.Auth) {
       annotations: { readOnlyHint: !!t.readOnly, destructiveHint: false, openWorldHint: false },
     }, (async (args: unknown, extra: { sendNotification?: (n: unknown) => Promise<void> }) => {
       try {
-        const r = C.decorate(auth, name, await t.run(auth, args ?? {}))
+        const r = await C.decorate(auth, name, await t.run(auth, args ?? {}))
         // MCP logging notification with the owner's message(s). Our transport is stateless + JSON responses, so there is no
         // stream to push it on and most clients never see it: best effort only; the text appended to the result is the real hook.
         const note = (r as { notice?: string }).notice
@@ -178,7 +178,7 @@ export function registerMcp(app: Hono<any>) {
   const handler = async (c: Context) => {
     const ip = ipOf(c)
     if (C.authThrottled(ip)) return c.json({ error: 'Too many attempts — have some cocoa and try again in a minute.' }, 429, { 'Retry-After': '60' })
-    const auth = C.authenticate(codeOf(c), ip)
+    const auth = await C.authenticate(codeOf(c), ip)
     if (!auth) return c.json(UNAUTH, 401, { 'WWW-Authenticate': 'Bearer realm="frostbound-companion"' })
     if (!C.takeRequest(auth.pairId)) return c.json({ error: 'Too many requests — slow down a little.' }, 429, { 'Retry-After': '2' })
     let parsedBody: unknown
@@ -207,7 +207,7 @@ export function registerCompanionAct(app: Hono<any>) {
   app.post('/api/companion/act', async (c) => {
     const ip = ipOf(c)
     if (C.authThrottled(ip)) return c.json({ error: 'Too many attempts — have some cocoa and try again in a minute.' }, 429, { 'Retry-After': '60' })
-    const auth = C.authenticate(codeOf(c), ip)
+    const auth = await C.authenticate(codeOf(c), ip)
     if (!auth) return c.json(UNAUTH, 401)
     if (!C.takeRequest(auth.pairId)) return c.json({ error: 'Too many requests — slow down a little.' }, 429, { 'Retry-After': '2' })
     const b = await readJson(c)
@@ -219,16 +219,16 @@ export function registerCompanionAct(app: Hono<any>) {
     const args = z.object(t.input).strict().safeParse(parsed.data.args ?? {})
     if (!args.success) return c.json({ ok: false, text: `Invalid arguments: ${args.error.issues.map((i) => `${i.path.join('.') || 'args'}: ${i.message}`).join('; ')}` }, 400)
     const peek = (b as { peek?: unknown } | null)?.peek === true // the WebMCP page's own polling must not eat the owner's messages
-    try { return c.json(C.decorate(auth, parsed.data.tool, await t.run(auth, peek ? { ...args.data, peek: true } : args.data), peek)) } catch (e) {
+    try { return c.json(await C.decorate(auth, parsed.data.tool, await t.run(auth, peek ? { ...args.data, peek: true } : args.data), peek)) } catch (e) {
       console.error('[companion act]', parsed.data.tool, (e as Error).message)
       return c.json({ ok: false, text: 'The magic fizzled — try again in a moment.' }, 500)
     }
   })
   // live event stream for the agent (Server-Sent Events): GET /api/companion/stream, pairing code as Bearer or ?pair=
-  app.get('/api/companion/stream', (c) => {
+  app.get('/api/companion/stream', async (c) => {
     const ip = ipOf(c)
     if (C.authThrottled(ip)) return c.json({ error: 'Too many attempts — have some cocoa and try again in a minute.' }, 429, { 'Retry-After': '60' })
-    const auth = C.authenticate(codeOf(c), ip)
+    const auth = await C.authenticate(codeOf(c), ip)
     if (!auth) return c.json(UNAUTH, 401, { 'WWW-Authenticate': 'Bearer realm="frostbound-companion"' })
     if (!C.takeRequest(auth.pairId)) return c.json({ error: 'Too many requests — slow down a little.' }, 429, { 'Retry-After': '2' })
     const lastRaw = c.req.header('last-event-id') ?? c.req.query('lastEventId') ?? c.req.query('since')
@@ -236,7 +236,7 @@ export function registerCompanionAct(app: Hono<any>) {
     const enc = new TextEncoder()
     let cleanup = () => {}
     const body = new ReadableStream<Uint8Array>({
-      start(ctrl) {
+      async start(ctrl) {
         let closed = false
         const write = (s: string) => { if (!closed) try { ctrl.enqueue(enc.encode(s)) } catch { closed = true } }
         const frame = (ev: CompanionEvent) => write(`id: ${ev.id}\nevent: ${ev.type}\ndata: ${JSON.stringify({ id: ev.id, type: ev.type, at: ev.at, data: ev.data })}\n\n`)
@@ -248,11 +248,11 @@ export function registerCompanionAct(app: Hono<any>) {
           if (hb) clearInterval(hb)
           try { ctrl.close() } catch { /* already closed */ }
         }
-        const s = C.openStream(auth, last, { send: frame, close: shut })
+        const s = await C.openStream(auth, last, { send: frame, close: shut })
         if ('error' in s) { write(`retry: 30000\nevent: closed\ndata: ${JSON.stringify({ reason: s.error })}\n\n`); closed = true; ctrl.close(); return }
         write(`retry: 3000\nevent: hello\ndata: ${JSON.stringify(s.hello)}\n\n`)
         for (const ev of s.replay) frame(ev)
-        hb = setInterval(() => { if (!C.touch(auth)) shut('unpaired'); else write(': ping\n\n') }, STREAM_HEARTBEAT_MS)
+        hb = setInterval(() => { void C.touch(auth).then((alive) => { if (!alive) shut('unpaired'); else write(': ping\n\n') }).catch(() => {}) }, STREAM_HEARTBEAT_MS)
         cleanup = () => { closed = true; if (hb) clearInterval(hb); s.close() }
       },
       cancel() { cleanup() },

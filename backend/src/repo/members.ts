@@ -1,53 +1,37 @@
-import { and, eq, sql } from 'drizzle-orm'
+import { and, eq, sql, desc, or } from 'drizzle-orm'
 import { db } from '../db'
 import { roomMembers, users } from '../schema'
 import type { UserRow } from '../schema'
-import * as WQ from './queue'
-import { UsersRepo } from './users'
 
 /**
  * Who has ever belonged to which room. `users.room_code` is the *current* group; this remembers past groups too,
- * so a finished tale keeps its cast. Rows are never deleted for finished rooms. In-memory index, written through.
+ * so a finished tale keeps its cast. Rows are never deleted for finished rooms. No cache.
  */
-const byRoom = new Map<string, Map<number, number>>() // code -> userId -> joinedAt
-
 export const RoomMembersRepo = {
-  async load() {
-    byRoom.clear()
-    for (const r of await db.select().from(roomMembers)) { let m = byRoom.get(r.room_code); if (!m) byRoom.set(r.room_code, (m = new Map())); m.set(r.user_id, r.joined_at) }
+  async was(code: string, userId: number): Promise<boolean> {
+    return (await db.select({ n: sql`1` }).from(roomMembers).where(and(eq(roomMembers.room_code, code), eq(roomMembers.user_id, userId))).limit(1)).length > 0
   },
-  was: (code: string, userId: number) => !!byRoom.get(code)?.has(userId),
-  cast(code: string): UserRow[] {
-    const ids = new Set(byRoom.get(code)?.keys() ?? [])
-    for (const u of UsersRepo.inRoom(code)) ids.add(u.id)
-    return UsersRepo.byIds(ids)
+  /** current members plus everyone who ever belonged, ordered by id */
+  async cast(code: string): Promise<UserRow[]> {
+    return db.select().from(users).where(or(eq(users.room_code, code), sql`${users.id} in (select user_id from room_members where room_code = ${code})`)).orderBy(users.id)
   },
   /** this user's rooms, newest first (max 12) */
-  roomsOf(userId: number): string[] {
-    const out: { code: string; at: number }[] = []
-    for (const [code, m] of byRoom) { const at = m.get(userId); if (at !== undefined) out.push({ code, at }) }
-    return out.sort((a, b) => b.at - a.at).slice(0, 12).map((x) => x.code)
+  async roomsOf(userId: number): Promise<string[]> {
+    return (await db.select({ c: roomMembers.room_code }).from(roomMembers).where(eq(roomMembers.user_id, userId)).orderBy(desc(roomMembers.joined_at)).limit(12)).map((r) => r.c)
+  },
+  async add(code: string, userId: number): Promise<void> {
+    await db.insert(roomMembers).values({ room_code: code, user_id: userId, joined_at: Date.now() }).onConflictDoNothing()
+  },
+  async remove(code: string, userId: number): Promise<void> {
+    await db.delete(roomMembers).where(and(eq(roomMembers.room_code, code), eq(roomMembers.user_id, userId)))
   },
   /** Join: user's current room + membership history in ONE transaction. */
-  join(user: UserRow, code: string): void {
-    UsersRepo.setRoom(user, code, false)
-    const had = byRoom.get(code)?.has(user.id)
-    let m = byRoom.get(code); if (!m) byRoom.set(code, (m = new Map()))
-    const at = Date.now(); if (!had) m.set(user.id, at)
-    WQ.fire('members.join', (d) => d.transaction(async (tx) => {
+  async join(user: UserRow, code: string): Promise<void> {
+    user.room_code = code
+    await db.transaction(async (tx) => {
       await tx.update(users).set({ room_code: code }).where(eq(users.id, user.id))
-      await tx.insert(roomMembers).values({ room_code: code, user_id: user.id, joined_at: at }).onConflictDoNothing()
-    }))
-  },
-  add(code: string, userId: number, write = true): void {
-    let m = byRoom.get(code); if (!m) byRoom.set(code, (m = new Map()))
-    if (m.has(userId)) return
-    const at = Date.now(); m.set(userId, at)
-    if (write) WQ.fire('members.add', (d) => d.insert(roomMembers).values({ room_code: code, user_id: userId, joined_at: at }).onConflictDoNothing())
-  },
-  remove(code: string, userId: number): void {
-    byRoom.get(code)?.delete(userId)
-    WQ.fire('members.remove', (d) => d.delete(roomMembers).where(and(eq(roomMembers.room_code, code), eq(roomMembers.user_id, userId))))
+      await tx.insert(roomMembers).values({ room_code: code, user_id: user.id, joined_at: Date.now() }).onConflictDoNothing()
+    })
   },
   async countDb() { return Number((await db.execute(sql`select count(*) as n from room_members`))[0]!.n) },
 }

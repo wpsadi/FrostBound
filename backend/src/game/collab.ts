@@ -47,14 +47,14 @@ export function firstLine(text: string, max = OVERHEAR_MAX): string {
 }
 
 /** A villager finished answering `username`: remember it (for pinning) and let nearby friends overhear. */
-export function npcReplied(room: R.Room, username: string, npc: { id: string; name: string }, replyId: string, text: string) {
+export function npcReplied(code: string, username: string, npc: { id: string; name: string }, replyId: string, text: string, day: number) {
   const line = firstLine(text)
   if (!line) return
-  let m = replies.get(room.code)
-  if (!m) replies.set(room.code, (m = new Map()))
-  m.set(replyId, { u: username, npcId: npc.id, npcName: npc.name, text: spoken(text), day: room.state.day, at: Date.now(), pinned: false })
+  let m = replies.get(code)
+  if (!m) replies.set(code, (m = new Map()))
+  m.set(replyId, { u: username, npcId: npc.id, npcName: npc.name, text: spoken(text), day, at: Date.now(), pinned: false })
   while (m.size > REPLIES_PER_ROOM) m.delete(m.keys().next().value!)
-  bus.broadcast(room.code, { t: 'npc:say', npcId: npc.id, u: username, text: line })
+  bus.broadcast(code, { t: 'npc:say', npcId: npc.id, u: username, text: line })
 }
 
 /** Pin a villager's reply (one the player received themselves) to the group's clue board. */

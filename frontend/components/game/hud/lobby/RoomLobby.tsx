@@ -1,4 +1,5 @@
 'use client'
+import { openInviteEmail } from '../../invite/store'
 import { useRouter } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import { useGame } from '@/lib/store'
@@ -152,6 +153,7 @@ function InviteTag({ code, count }: { code: string; count: number }) {
     const ok = await copyText(title ? t('room.inviteCopyWithTitle', { title, link: link() }) : t('room.inviteCopy', { link: link() }))
     setCopied(ok ? 'ok' : 'fail')
     sfx.play(ok ? 'coin' : 'fail')
+    openInviteEmail(code, ok)
     if (!ok) return
     // a robin takes the invite and flies it off to your friends
     if (!prefersReducedMotion()) setRobin(Date.now())
@@ -162,7 +164,9 @@ function InviteTag({ code, count }: { code: string; count: number }) {
   const share = async () => {
     sfx.play('click')
     if (!prefersReducedMotion()) setRobin(Date.now())
-    try { await navigator.share({ title: t('room.shareTitle'), text: t('room.shareText', { code }), url: link() }) } catch { /* dismissed */ }
+    let shared = false
+    try { await navigator.share({ title: t('room.shareTitle'), text: t('room.shareText', { code }), url: link() }); shared = true } catch { /* dismissed */ }
+    if (shared) openInviteEmail(code, false)
   }
 
   return (

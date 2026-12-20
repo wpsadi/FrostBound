@@ -111,12 +111,13 @@ export function finish(code: string) {
   result.line = lineFor(result)
   bus.broadcast(code, { t: 'frolic:state', f: null })
   bus.broadcast(code, { t: 'frolic:end', result })
-  const room = R.loadRoom(code)
-  if (room && total > 0) {
-    room.state.chronicle.push({ day: room.state.day, text: result.line })
-    if (room.state.chronicle.length > 200) room.state.chronicle.splice(0, room.state.chronicle.length - 200)
-    R.log(room, 'system', `❄️ ${result.line}`)
-    R.save(room, true); bus.refresh(code)
+  if (total > 0) {
+    void R.withRoom(code, (room) => {
+      room.state.chronicle.push({ day: room.state.day, text: result.line })
+      if (room.state.chronicle.length > 200) room.state.chronicle.splice(0, room.state.chronicle.length - 200)
+      R.log(room, 'system', `❄️ ${result.line}`)
+      bus.refresh(code)
+    }).catch((e) => console.error('[frolic]', e))
   }
 }
 

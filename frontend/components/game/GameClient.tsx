@@ -19,6 +19,7 @@ import { RoomLobby } from './hud/lobby/RoomLobby'
 import { usePhonePortrait } from './mobile/media'
 import { writeSave, dayIntroSeen } from './guide/steps'
 import { CompanionLayer, CompanionNudge } from './companion'
+import { InviteEmailLayer } from './invite/InviteEmailDialog'
 import { useLandscapeMode } from './mobile/fullscreen'
 import { joinProblem, JoinProblemCard, type JoinProblem } from '@/components/app/InviteBanner'
 import { FullscreenLoader, Loader, useDelayedFlag } from '@/components/ui/Loader'
@@ -154,6 +155,7 @@ export function GameClient({ code }: { code: string }) {
       <Toasts />
       <Panels />
       <CompanionLayer />
+      <InviteEmailLayer />
       <Cutscene />
       <EveningCeremony />
       <DailyLayer />

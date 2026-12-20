@@ -43,3 +43,11 @@ input.json
 
 # local helper scripts (not part of the repo)
 tools/
+
+# editor swap/backup files (can contain copies of .env)
+*.swp
+*.swo
+.*.swp
+*~
+*.bak
+.env.bak*

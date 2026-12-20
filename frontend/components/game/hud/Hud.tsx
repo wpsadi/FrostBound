@@ -1,4 +1,5 @@
 'use client'
+import { openInviteEmail } from '../invite/store'
 import { RoomCall } from '@/components/game/voice'
 import { PetStatusDock } from '../companion'
 import { useEffect, useRef, useState } from 'react'
@@ -50,6 +51,7 @@ function LobbyTopBar() {
             aria-label={t('hud.top.roomCodeAria', { code: room.code })}
             onClick={(e) => {
               navigator.clipboard?.writeText(`${location.origin}/room/${room.code}`)
+              openInviteEmail(room.code)
               setCopied(true); sfx.play('coin')
               burst(e.currentTarget, { glyphs: ['✉', '✦', '❄'], count: 7, spread: 34 })
               setTimeout(() => setCopied(false), 1500)
@@ -331,6 +333,7 @@ function Party() {
   const openRoles = () => { sfx.play('open'); useGame.getState().setPanel({ kind: 'roles' }) }
   const invite = (el: HTMLElement) => {
     navigator.clipboard?.writeText(`${location.origin}/room/${room.code}`)
+    openInviteEmail(room.code)
     setCopied(true); sfx.play('coin')
     burst(el, { glyphs: ['✉', '✦', '❄'], count: 7, spread: 34 })
     setTimeout(() => setCopied(false), 1500)

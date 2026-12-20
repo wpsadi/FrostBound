@@ -52,14 +52,17 @@ const round = (n: number) => Math.round(n * 100) / 100
 const send = (room: R.Room, msg: ServerMsg) => hub.broadcast(room.code, msg)
 const stored = (room: R.Room, owner: string) => room.state.companions?.[owner] ?? null
 const credit = (c: CompanionStored) => creditedName(c)
+/** a hub refresh requested inside a room operation goes out only after that operation's changes are committed */
+const refresh = (code: string) => R.afterCommit(code, () => hub.refresh(code))
+const hasLivePets = (code: string) => { for (const l of live.values()) if (l.code === code) return true; return false }
 
 /** In-memory movement / mood bookkeeping per companion id (never persisted). */
 type Motion = { path: XZ[]; startAt: number; dur: number; done: Promise<void>; resolve: () => void; timer: Timer | null }
-type Live = { motion: Motion | null; holdUntil: number; moodTimer: Timer | null; lastThink: number; lastConnected: boolean; npcBusy: boolean; npcHistory: Map<string, ModelMessage[]>; link: Link; lastInstant: number }
+type Live = { code: string; pos: XZ | null; lastCheckpoint: number; motion: Motion | null; holdUntil: number; moodTimer: Timer | null; lastThink: number; lastConnected: boolean; npcBusy: boolean; npcHistory: Map<string, ModelMessage[]>; link: Link; lastInstant: number }
 const live = new Map<string, Live>()
 function liveOf(id: string): Live {
   let l = live.get(id)
-  if (!l) live.set(id, (l = { motion: null, holdUntil: 0, moodTimer: null, lastThink: 0, lastConnected: false, npcBusy: false, npcHistory: new Map(), link: new Link(), lastInstant: 0 }))
+  if (!l) live.set(id, (l = { code: '', pos: null, lastCheckpoint: 0, motion: null, holdUntil: 0, moodTimer: null, lastThink: 0, lastConnected: false, npcBusy: false, npcHistory: new Map(), link: new Link(), lastInstant: 0 }))
   return l
 }
 export const SPEED = 7 // world units / s (a brisk pet trot)
@@ -85,23 +88,27 @@ function mood(room: R.Room, c: CompanionStored, m: CompanionPublic['state'], ms 
   const l = liveOf(c.id)
   if (l.moodTimer) { clearTimeout(l.moodTimer); l.moodTimer = null }
   if (c.state !== m) { c.state = m; update(room, c) }
+  const code = room.code, owner = c.owner, id = c.id
   if (m !== 'idle') l.moodTimer = setTimeout(() => {
     l.moodTimer = null
-    const cur = stored(room, c.owner)
-    if (cur?.id === c.id && cur.state !== 'idle' && !l.motion) { cur.state = 'idle'; cur.doing = undefined; update(room, cur) }
+    void R.withRoom(code, (r) => {
+      const cur = stored(r, owner)
+      if (cur?.id === id && cur.state !== 'idle' && !l.motion) { cur.state = 'idle'; cur.doing = undefined; update(r, cur) }
+    }).catch(() => {})
   }, ms)
 }
 /** current interpolated position (also settles x/z when a walk has finished) */
 function posOf(c: CompanionStored): XZ {
-  const m = live.get(c.id)?.motion
-  if (!m) return [c.x, c.z]
+  const lv = live.get(c.id)
+  const m = lv?.motion
+  if (!m) return lv?.pos ?? [c.x, c.z]
   const t = Math.min(1, (now() - m.startAt) / Math.max(1, m.dur))
   return along(m.path, pathLength(m.path) * t)
 }
 
 /** Walk along a server-computed route. Emits companion:act walk (path + eta) now and companion:update on arrival. */
 function walkTo(room: R.Room, c: CompanionStored, to: XZ, data: Record<string, unknown>, label: string): Motion {
-  const l = liveOf(c.id)
+  const l = liveOf(c.id); l.code = room.code; l.pos = null
   const from = posOf(c)
   if (l.motion) { if (l.motion.timer) clearTimeout(l.motion.timer); l.motion.resolve() }
   const path = route(from, to)
@@ -116,13 +123,17 @@ function walkTo(room: R.Room, c: CompanionStored, to: XZ, data: Record<string, u
   c.doing = { kind: 'walking', ...(typeof data.stationId === 'string' ? { stationId: data.stationId } : {}), ...(typeof data.npcId === 'string' ? { npcId: data.npcId } : {}), title: label.slice(0, 80), since: now() }
   act(room, c, 'walk', label, { x: round(to[0]), z: round(to[1]), path, eta: dur, ...data })
   update(room, c)
+  const code = room.code, owner = c.owner, id = c.id
   m.timer = setTimeout(() => {
     m.timer = null
     if (l.motion !== m) return
     l.motion = null
-    const cur = stored(room, c.owner)
-    if (cur?.id === c.id) { cur.x = round(to[0]); cur.z = round(to[1]); cur.state = 'idle'; if (cur.doing?.kind === 'walking') cur.doing = undefined; update(room, cur); R.save(room) }
-    resolve()
+    l.pos = null
+    // arrival: the pet's resting spot is persisted (the walk itself is only broadcast)
+    void R.withRoom(code, (r) => {
+      const cur = stored(r, owner)
+      if (cur?.id === id) { cur.x = round(to[0]); cur.z = round(to[1]); cur.state = 'idle'; if (cur.doing?.kind === 'walking') cur.doing = undefined; update(r, cur) }
+    }).catch(() => {}).finally(resolve)
   }, dur)
   return m
 }
@@ -140,7 +151,7 @@ function behind(o: { p: Vec3; r: number }): XZ {
   return [round(o.p[0] - fx * 1.8 + fz * 0.7), round(o.p[2] - fz * 1.8 - fx * 0.7)]
 }
 
-function despawn(room: R.Room, owner: string, why: string | null) {
+async function despawn(room: R.Room, owner: string, why: string | null) {
   const c = stored(room, owner)
   if (!c) return
   const l = live.get(c.id)
@@ -149,77 +160,86 @@ function despawn(room: R.Room, owner: string, why: string | null) {
   l?.link.feed.close('unpaired')
   live.delete(c.id)
   delete room.state.companions![owner]
-  void CompanionRepo.revokeId(c.pairId, now())
+  await CompanionRepo.revokeId(c.pairId, now())
   send(room, { t: 'companion:gone', id: c.id })
   if (why) R.roomLog(room, 'system', why)
-  R.save(room, true)
-  hub.refresh(room.code)
+  refresh(room.code)
 }
 
 // ---------------------------------------------------------------- REST (owner, JWT)
 export type PairResult = { code: string; expiresAt: number; mcpUrl: string; companionUrl: string }
-export function pair(user: UserRow, kind: CompanionKind, rawName: unknown, origins: { api: string; web: string }): PairResult | { error: string; status: 400 | 409 } {
-  const room = R.holdsMember(user.room_code)
-  if (!room) return { error: 'Join or start a tale first — your companion needs a village to play in!', status: 409 }
+export async function pair(user: UserRow, kind: CompanionKind, rawName: unknown, origins: { api: string; web: string }): Promise<PairResult | { error: string; status: 400 | 409 }> {
+  const held = await R.holdsMember(user.room_code)
+  if (!held) return { error: 'Join or start a tale first — your companion needs a village to play in!', status: 409 }
   const name = cleanName(rawName, kind)
-  // one active companion per player: a new pairing replaces (and revokes) the previous one
-  const prev = stored(room, user.username)
-  if (prev) despawn(room, user.username, null)
-  const code = newCode()
-  const id = 'cmp_' + randomBytes(6).toString('hex')
-  const t = now(), expiresAt = t + PAIR_TTL_MS
-  // revoking the owner's previous codes + storing the new one is a single transaction
-  void CompanionRepo.create({ id, code_hash: sha256(code), user_id: user.id, room_code: room.code, kind, name, created_at: t, expires_at: expiresAt })
-  const [x, z] = spawnPoint(room, user.username)
-  const c: CompanionStored = { id: 'pet_' + id.slice(4), pairId: id, owner: user.username, ownerId: user.id, kind, name, state: 'idle', paused: false, canVote: false, x, z, createdAt: t, expiresAt }
-  ;(room.state.companions ??= {})[user.username] = c
-  R.roomLog(room, 'system', `🐾 ${user.username}'s ${kindLabel(kind)} companion ${name} bounded into the village!`)
-  R.save(room, true)
-  update(room, c)
-  observeRoom(room) // baseline for the event feed
-  hub.refresh(room.code)
-  const enc = encodeURIComponent(code)
-  return { code, expiresAt, mcpUrl: `${origins.api}/mcp?pair=${enc}`, companionUrl: `${origins.web}/companion?pair=${enc}` }
+  const out = await R.withRoom(held.code, async (room): Promise<PairResult> => {
+    // one active companion per player: a new pairing replaces (and revokes) the previous one
+    const prev = stored(room, user.username)
+    if (prev) await despawn(room, user.username, null)
+    const code = newCode()
+    const id = 'cmp_' + randomBytes(6).toString('hex')
+    const t = now(), expiresAt = t + PAIR_TTL_MS
+    // revoking the owner's previous codes + storing the new one is a single transaction
+    await CompanionRepo.create({ id, code_hash: sha256(code), user_id: user.id, room_code: room.code, kind, name, created_at: t, expires_at: expiresAt })
+    const [x, z] = spawnPoint(room, user.username)
+    const c: CompanionStored = { id: 'pet_' + id.slice(4), pairId: id, owner: user.username, ownerId: user.id, kind, name, state: 'idle', paused: false, canVote: false, x, z, createdAt: t, expiresAt }
+    ;(room.state.companions ??= {})[user.username] = c
+    liveOf(c.id).code = room.code
+    R.roomLog(room, 'system', `🐾 ${user.username}'s ${kindLabel(kind)} companion ${name} bounded into the village!`)
+    update(room, c)
+    observeRoom(room) // baseline for the event feed
+    refresh(room.code)
+    const enc = encodeURIComponent(code)
+    return { code, expiresAt, mcpUrl: `${origins.api}/mcp?pair=${enc}`, companionUrl: `${origins.web}/companion?pair=${enc}` }
+  })
+  return out ?? { error: 'Join or start a tale first — your companion needs a village to play in!', status: 409 }
 }
 
-export function unpair(user: UserRow): void {
-  void CompanionRepo.revokeUser(user.id, now())
-  const room = user.room_code ? R.loadRoom(user.room_code) : null
-  const c = room ? stored(room, user.username) : null
-  if (room && c) despawn(room, user.username, `🐾 ${c.name} waved a paw goodbye and trotted home.`)
+export async function unpair(user: UserRow): Promise<void> {
+  await CompanionRepo.revokeUser(user.id, now())
+  if (!user.room_code) return
+  await R.withRoom(user.room_code, async (room) => {
+    const c = stored(room, user.username)
+    if (c) await despawn(room, user.username, `🐾 ${c.name} waved a paw goodbye and trotted home.`)
+  })
 }
 
 export type CompanionInfo = { paired: boolean; id?: string; kind?: CompanionKind; name?: string; expiresAt?: number; connected?: boolean; paused?: boolean; canVote?: boolean; talk?: boolean; listenFriends?: boolean }
-export function info(user: UserRow): CompanionInfo {
-  const room = user.room_code ? R.loadRoom(user.room_code) : null
+export async function info(user: UserRow): Promise<CompanionInfo> {
+  const room = user.room_code ? await R.readRoom(user.room_code) : null
   const c = room ? stored(room, user.username) : null
   if (!room || !c || c.expiresAt <= now()) return { paired: false }
   const p = companionPublic(c)
   return { paired: true, id: c.id, kind: c.kind, name: c.name, expiresAt: c.expiresAt, connected: p.connected, paused: c.paused, canVote: c.canVote, talk: !!c.talk, listenFriends: !!c.listenFriends }
 }
 
-export function settings(user: UserRow, patch: { paused?: boolean; canVote?: boolean; talk?: boolean; listenFriends?: boolean }): string | null {
-  const room = user.room_code ? R.loadRoom(user.room_code) : null
-  const c = room ? stored(room, user.username) : null
-  if (!room || !c) return 'You have no companion right now'
-  let changed = false
-  if (typeof patch.paused === 'boolean' && patch.paused !== c.paused) {
-    c.paused = patch.paused; changed = true
-    R.roomLog(room, 'system', c.paused ? `💤 ${c.name} curled up for a nap.` : `🐾 ${c.name} is wide awake again!`)
-    act(room, c, c.paused ? 'nap' : 'wake', c.paused ? 'Curled up for a nap' : 'Wide awake again', {})
-    if (c.paused) { const l = live.get(c.id); if (l?.motion) { const p = posOf(c); if (l.motion.timer) clearTimeout(l.motion.timer); l.motion.resolve(); l.motion = null; c.x = round(p[0]); c.z = round(p[1]) } c.state = 'idle'; c.doing = undefined }
-  }
-  if (typeof patch.canVote === 'boolean' && patch.canVote !== c.canVote) { c.canVote = patch.canVote; changed = true }
-  if (typeof patch.talk === 'boolean' && patch.talk !== !!c.talk) { c.talk = patch.talk; changed = true }
-  if (typeof patch.listenFriends === 'boolean' && patch.listenFriends !== !!c.listenFriends) { c.listenFriends = patch.listenFriends; changed = true }
-  if (changed) {
-    liveOf(c.id).link.feed.push('companion_state', { paused: c.paused, canVote: c.canVote, talk: !!c.talk, listenFriends: !!c.listenFriends }, true)
-    R.save(room, true); update(room, c); hub.refresh(room.code) }
-  return null
+export async function settings(user: UserRow, patch: { paused?: boolean; canVote?: boolean; talk?: boolean; listenFriends?: boolean }): Promise<string | null> {
+  if (!user.room_code) return 'You have no companion right now'
+  const out = await R.withRoom(user.room_code, (room): string => {
+    const c = stored(room, user.username)
+    if (!c) return 'You have no companion right now'
+    applyLive(c)
+    let changed = false
+    if (typeof patch.paused === 'boolean' && patch.paused !== c.paused) {
+      c.paused = patch.paused; changed = true
+      R.roomLog(room, 'system', c.paused ? `💤 ${c.name} curled up for a nap.` : `🐾 ${c.name} is wide awake again!`)
+      act(room, c, c.paused ? 'nap' : 'wake', c.paused ? 'Curled up for a nap' : 'Wide awake again', {})
+      if (c.paused) { const l = live.get(c.id); if (l?.motion) { const p = posOf(c); if (l.motion.timer) clearTimeout(l.motion.timer); l.motion.resolve(); l.motion = null; c.x = round(p[0]); c.z = round(p[1]) } if (l) l.pos = null; c.state = 'idle'; c.doing = undefined }
+    }
+    if (typeof patch.canVote === 'boolean' && patch.canVote !== c.canVote) { c.canVote = patch.canVote; changed = true }
+    if (typeof patch.talk === 'boolean' && patch.talk !== !!c.talk) { c.talk = patch.talk; changed = true }
+    if (typeof patch.listenFriends === 'boolean' && patch.listenFriends !== !!c.listenFriends) { c.listenFriends = patch.listenFriends; changed = true }
+    if (changed) {
+      liveOf(c.id).link.feed.push('companion_state', { paused: c.paused, canVote: c.canVote, talk: !!c.talk, listenFriends: !!c.listenFriends }, true)
+      update(room, c); refresh(room.code)
+    }
+    return ''
+  })
+  return out === null ? 'You have no companion right now' : out || null
 }
 
-/** WS `companion:control` (owner only: the companion is looked up by the sender's own username). */
-export function control(room: R.Room, user: UserRow, action: unknown, value: unknown): string | null {
+/** WS `companion:control` (owner only: the companion is looked up by the sender's own username). Runs inside the room operation. */
+export async function control(room: R.Room, user: UserRow, action: unknown, value: unknown): Promise<string | null> {
   if (!stored(room, user.username)) return 'You have no companion here'
   switch (action) {
     case 'pause': return settings(user, { paused: true })
@@ -227,10 +247,13 @@ export function control(room: R.Room, user: UserRow, action: unknown, value: unk
     case 'allowVote': return settings(user, { canVote: value !== false })
     case 'talk': return settings(user, { talk: value !== false })
     case 'listenFriends': return settings(user, { listenFriends: value === true })
-    case 'unpair': unpair(user); return null
+    case 'unpair': await unpair(user); return null
     default: return null
   }
 }
+
+/** the pet's live (follow / walk) position is broadcast-only bookkeeping; fold it into the freshly loaded pet so it persists with the operation */
+function applyLive(c: CompanionStored) { const p = live.get(c.id)?.pos; if (p) { c.x = p[0]; c.z = p[1] } }
 
 // ---------------------------------------------------------------- auth (pairing code)
 export type Auth = { pairId: string; userId: number; roomCode: string }
@@ -242,33 +265,59 @@ export function authThrottled(ip: string) {
   if (authFails.size > 5000) authFails.clear()
   return h.length >= 20
 }
-export function authenticate(code: string | null | undefined, ip: string): Auth | null {
+export async function authenticate(code: string | null | undefined, ip: string): Promise<Auth | null> {
   const fail = () => { const h = authFails.get(ip) ?? []; h.push(now()); authFails.set(ip, h); return null }
   if (!code || !CODE_RE.test(code)) return fail()
-  const row = CompanionRepo.byHash(sha256(code))
+  const row = await CompanionRepo.byHash(sha256(code))
   if (!row || row.revoked_at || row.expires_at <= now()) return fail()
-  const owner = UsersRepo.byId(row.user_id)
-  if (!owner || owner.room_code !== row.room_code) return fail()
-  const room = R.loadRoom(row.room_code)
-  const c = room ? stored(room, owner.username) : null
-  if (!room || !c || c.pairId !== row.id) return fail()
-  if (!c.seenAt || now() - c.seenAt > 5000) {
+  const room = await R.readRoom(row.room_code)
+  const owner = room?.users.get(row.user_id)
+  if (!room || !owner || owner.room_code !== row.room_code) return fail()
+  const c = stored(room, owner.username)
+  if (!c || c.pairId !== row.id) return fail()
+  liveOf(c.id).code = room.code
+  if (!c.seenAt || now() - c.seenAt > 5000) await markSeen(row.room_code, owner.username, row.id)
+  return { pairId: row.id, userId: row.user_id, roomCode: row.room_code }
+}
+/** heartbeat: the pairing's last-seen time (drives `connected`) */
+async function markSeen(roomCode: string, owner: string, pairId: string) {
+  await R.withRoom(roomCode, (room) => {
+    const c = stored(room, owner)
+    if (!c || c.pairId !== pairId) return
     const was = companionPublic(c).connected
     c.seenAt = now()
-    if (!was) { update(room, c); hub.refresh(room.code) }
-  }
-  return { pairId: row.id, userId: row.user_id, roomCode: row.room_code }
+    if (!was) { update(room, c); refresh(room.code) }
+  })
 }
 
 type Ctx = { room: R.Room; owner: UserRow; c: CompanionStored }
-/** Re-resolve everything for one tool call (the room may have moved on since the request was authenticated). */
-function resolve(a: Auth): Ctx | null {
-  const owner = UsersRepo.byId(a.userId)
-  const room = owner && owner.room_code === a.roomCode ? R.loadRoom(a.roomCode) : null
-  const c = room && owner ? stored(room, owner.username) : null
-  const row = CompanionRepo.byId(a.pairId)
-  if (!room || !owner || !c || c.pairId !== a.pairId || !row || row.revoked_at || row.expires_at <= now()) return null
+/** Re-resolve everything for one tool call on an already loaded room (the room may have moved on since the request was authenticated). */
+async function resolveIn(room: R.Room, a: Auth): Promise<Ctx | null> {
+  const owner = room.users.get(a.userId)
+  if (!owner || owner.room_code !== a.roomCode || room.code !== a.roomCode) return null
+  const c = stored(room, owner.username)
+  const row = await CompanionRepo.byId(a.pairId)
+  if (!c || c.pairId !== a.pairId || !row || row.revoked_at || row.expires_at <= now()) return null
+  applyLive(c)
+  liveOf(c.id).code = room.code
   return { room, owner, c }
+}
+/** read-only resolve on a fresh copy (no lock, nothing persisted) */
+async function resolve(a: Auth): Promise<Ctx | null> {
+  const room = await R.readRoom(a.roomCode)
+  return room ? resolveIn(room, a) : null
+}
+/** After an `R.unlocked` wait the room was re-read in place: re-point the ctx at the fresh pet. */
+async function refreshCtx(x: Ctx, a: Auth): Promise<boolean> {
+  const y = await resolveIn(x.room, a)
+  if (!y) return false
+  x.owner = y.owner; x.c = y.c
+  return true
+}
+/** Run one tool call on the freshly loaded room under its lock; everything the tool changed is persisted before the reply. */
+async function tool(a: Auth, fn: (x: Ctx) => ToolResult | Promise<ToolResult>): Promise<ToolResult> {
+  const out = await R.withRoom(a.roomCode, async (room) => { const x = await resolveIn(room, a); return x ? fn(x) : no(GONE) })
+  return out ?? no(GONE)
 }
 
 // ---------------------------------------------------------------- rate limit (per pairing): 1 action/s, burst 5
@@ -364,8 +413,8 @@ function goalText(room: R.Room): string {
   }
 }
 
-export function gameState(a: Auth): ToolResult {
-  const x = resolve(a); if (!x) return no(GONE)
+export function gameState(a: Auth): Promise<ToolResult> { return tool(a, gameStateOf) }
+function gameStateOf(x: Ctx): ToolResult {
   const { room, c } = x, s = room.state
   thinkBlip(room, c, 'Looking around the village')
   const d = room.way.days[s.day - 1]
@@ -397,8 +446,8 @@ export function gameState(a: Auth): ToolResult {
   })
 }
 
-export function storySoFar(a: Auth): ToolResult {
-  const x = resolve(a); if (!x) return no(GONE)
+export function storySoFar(a: Auth): Promise<ToolResult> { return tool(a, storySoFarOf) }
+function storySoFarOf(x: Ctx): ToolResult {
   const { room, c } = x, s = room.state, w = room.way
   thinkBlip(room, c, 'Remembering the story so far', 'story')
   const revealed = (day: number) => day < s.day || (day === s.day && (s.phase === 'twist' || s.phase === 'finale')) || s.status === 'finished'
@@ -426,8 +475,8 @@ function thinkBlip(room: R.Room, c: CompanionStored, label: string, what: 'state
   if (!l.motion) { c.doing = { kind: 'reading', since: now() }; mood(room, c, 'thinking', 3000) }
 }
 
-export function pauseStatus(a: Auth): ToolResult {
-  const x = resolve(a); if (!x) return no(GONE)
+export function pauseStatus(a: Auth): Promise<ToolResult> { return tool(a, (x) => pauseStatusOf(a, x)) }
+function pauseStatusOf(a: Auth, x: Ctx): ToolResult {
   const { room, c } = x
   if (!c.paused) thinkBlip(room, c, 'Checking in', 'status')
   const b = buckets.get(a.pairId)
@@ -439,8 +488,7 @@ export function pauseStatus(a: Auth): ToolResult {
 }
 
 /** shared gate for every action tool */
-function gate(a: Auth, tool?: string): Ctx | ToolResult {
-  const x = resolve(a); if (!x) return no(GONE)
+function gate(a: Auth, x: Ctx, tool?: string): Ctx | ToolResult {
   if (x.c.paused) {
     const l = liveOf(x.c.id)
     if (now() - l.lastThink > 3000) { l.lastThink = now(); act(x.room, x.c, 'nap', `${x.c.name} is napping`, { tool: tool ?? '' }) }
@@ -460,26 +508,28 @@ function findStation(room: R.Room, stationId: string): Station | ToolResult {
 }
 const isStation = (v: Station | ToolResult): v is Station => 'pos' in v
 
-async function goToStation(x: Ctx, st: Station, reasoning?: string) {
+/** Walk to a station (waiting for the walk happens OUTSIDE the room lock). false = the pairing went away meanwhile. */
+async function goToStation(x: Ctx, a: Auth, st: Station, reasoning?: string): Promise<boolean> {
   const to = standSpot(st.zone, st.pos)
   const [px, pz] = posOf(x.c)
-  if (Math.hypot(px - to[0], pz - to[1]) < 1.5) { liveOf(x.c.id).holdUntil = now() + 30_000; return }
+  if (Math.hypot(px - to[0], pz - to[1]) < 1.5) { liveOf(x.c.id).holdUntil = now() + 30_000; return true }
   const m = walkTo(x.room, x.c, to, { stationId: st.id, title: st.title, ...(reasoning ? { reasoning } : {}) }, `Trotting to ${st.title}`)
-  await arrive(m)
+  await R.unlocked(x.room, () => arrive(m))
+  return refreshCtx(x, a)
 }
 
-export async function walkToStation(a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> {
-  const g = gate(a, 'walk_to_station'); if (!isCtx(g)) return g
+export const walkToStation = (a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> => tool(a, async (x) => {
+  const g = gate(a, x, 'walk_to_station'); if (!isCtx(g)) return g
   const st = findStation(g.room, stationId); if (!isStation(st)) return st
-  await goToStation(g, st, reasoning)
+  if (!(await goToStation(g, a, st, reasoning))) return no(GONE)
   return ok(`${g.c.name} arrived at "${st.title}" (${st.kind}). Use open_station to look at the puzzle.`)
-}
+})
 
-export async function openStation(a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> {
-  const g = gate(a, 'open_station'); if (!isCtx(g)) return g
+export const openStation = (a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> => tool(a, async (g0) => {
+  const g = gate(a, g0, 'open_station'); if (!isCtx(g)) return g
   const st = findStation(g.room, stationId); if (!isStation(st)) return st
-  await goToStation(g, st, reasoning)
-  const x = resolve(a); if (!x) return no(GONE)
+  if (!(await goToStation(g, a, st, reasoning))) return no(GONE)
+  const x = g
   const pub = publicActivityOf(x.room, st.id), as = x.room.state.activities[st.id]
   x.c.doing = { kind: 'reading', stationId: st.id, title: st.title, since: now() }
   act(x.room, x.c, 'open', `Peeking at ${st.title}`, { stationId: st.id, title: st.title, reasoning })
@@ -490,7 +540,7 @@ export async function openStation(a: Auth, stationId: string, reasoning?: string
     story: pub?.story, instructions: pub?.instructions, puzzle: pub?.data ?? null,
     answerableByYou: (TEXT_KINDS as readonly string[]).includes(st.kind), answerFormat: answerFormat(st.kind, pub),
   })
-}
+})
 
 /** normalise an agent's answer into the shape rooms.submitActivity expects for this kind */
 function toPayload(kind: string, answer: unknown, pub: PubActivity | null): unknown {
@@ -515,16 +565,16 @@ function toPayload(kind: string, answer: unknown, pub: PubActivity | null): unkn
   }
 }
 
-export async function submitAnswer(a: Auth, stationId: string, answer: unknown, reasoning?: string): Promise<ToolResult> {
-  const g = gate(a, 'submit_answer'); if (!isCtx(g)) return g
+export const submitAnswer = (a: Auth, stationId: string, answer: unknown, reasoning?: string): Promise<ToolResult> => tool(a, async (g0) => {
+  const g = gate(a, g0, 'submit_answer'); if (!isCtx(g)) return g
   const st = findStation(g.room, stationId); if (!isStation(st)) return st
   if (g.room.state.phase !== 'activities') return no('The stations are not open right now (they open after the morning intro).')
   if (!(TEXT_KINDS as readonly string[]).includes(st.kind)) {
     return no(`"${st.title}" is a ${st.kind === 'sketch' ? 'drawing' : 'hands-on'} station (${st.kind}) — it can only be played in the village by a person. Ask ${g.c.owner} to give it a go, and cheer them on with emote!`)
   }
   if (VALIDATION[st.kind as keyof typeof VALIDATION] === 'client') return no('That station can only be played in the village.')
-  await goToStation(g, st, reasoning)
-  const x = resolve(a); if (!x) return no(GONE)
+  if (!(await goToStation(g, a, st, reasoning))) return no(GONE)
+  const x = g
   const pub = publicActivityOf(x.room, st.id)
   const who = credit(x.c)
   x.c.doing = { kind: 'solving', stationId: st.id, title: st.title, since: now() }
@@ -534,7 +584,8 @@ export async function submitAnswer(a: Auth, stationId: string, answer: unknown, 
   mood(x.room, x.c, 'thinking', 20_000)
   let outcome: R.SubmitOutcome | null = null
   const err = await R.submitActivity(x.room, x.owner, st.id, { answer: toPayload(st.kind, answer, pub) }, { as: who, onResult: (r) => { outcome = r } })
-  const y = resolve(a); if (!y) return no(GONE)
+  if (!(await refreshCtx(g, a))) return no(GONE) // submitActivity released the lock while the judges thought: re-read the pet
+  const y = g
   liveOf(y.c.id).holdUntil = now() + 30_000
   if (err) { y.c.doing = undefined; mood(y.room, y.c, 'idle'); return no(err) }
   const r = outcome as R.SubmitOutcome | null
@@ -546,7 +597,6 @@ export async function submitAnswer(a: Auth, stationId: string, answer: unknown, 
     act(y.room, y.c, 'solve', `Solved ${st.title}!`, { stationId: st.id, title: st.title, reasoning, ...(r.feedback ? { feedback: r.feedback } : {}) })
     if (r.clue) act(y.room, y.c, 'clue', 'Found a clue', { text: r.clue })
     mood(y.room, y.c, 'acting', 2500)
-    R.save(y.room)
   } else {
     y.c.doing = undefined
     act(y.room, y.c, 'fail', `Not quite: ${st.title}`, { stationId: st.id, title: st.title, reasoning, ...(r.feedback ? { feedback: r.feedback } : {}) })
@@ -555,33 +605,34 @@ export async function submitAnswer(a: Auth, stationId: string, answer: unknown, 
   return r.ok
     ? ok(`Solved "${st.title}"! ${r.message} (+${r.meterDelta} ${y.room.way.meter.name})${r.feedback ? ` ${r.feedback}` : ''}${r.clue ? ` New clue: ${r.clue}` : ''}`, { ok: true, meterDelta: r.meterDelta, feedback: r.feedback ?? null })
     : no(`Not yet: ${r.message}${r.feedback ? ` ${r.feedback}` : ''} (${r.meterDelta ? `${r.meterDelta} ${y.room.way.meter.name}` : 'no penalty'}). Think it over — or ask ${y.c.owner} — before trying again.`)
-}
+})
 
 /** ask the Snow Oracle about a station (same rules and -2 meter cost as a player's: it is the OWNER's allowance of 3 whispers per station) */
-export async function askOracle(a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> {
-  const g = gate(a, 'ask_oracle'); if (!isCtx(g)) return g
+export const askOracle = (a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> => tool(a, async (g0) => {
+  const g = gate(a, g0, 'ask_oracle'); if (!isCtx(g)) return g
   const st = findStation(g.room, stationId); if (!isStation(st)) return st
   if (g.room.state.phase !== 'activities') return no('The Oracle only whispers while the stations are open.')
   if (g.room.state.activities[st.id]?.status === 'done') return no('That station is already solved!')
-  await goToStation(g, st, reasoning)
-  const x = resolve(a); if (!x) return no(GONE)
+  if (!(await goToStation(g, a, st, reasoning))) return no(GONE)
+  const x = g
   doing(x.room, x.c, { kind: 'asking', stationId: st.id, title: st.title })
   act(x.room, x.c, 'think', `Asking the Oracle about ${st.title}`, { stationId: st.id, title: st.title, reasoning, oracle: true })
   mood(x.room, x.c, 'thinking', 20_000)
   const r = await R.hint(x.room, x.owner, st.id)
-  const y = resolve(a); if (!y) return no(GONE)
+  if (!(await refreshCtx(g, a))) return no(GONE)
+  const y = g
   y.c.doing = undefined
   liveOf(y.c.id).holdUntil = now() + 30_000
   if (!r.hint) { mood(y.room, y.c, 'idle'); return no(r.error ?? 'The Oracle is silent.') }
   act(y.room, y.c, 'oracle', `Heard the Oracle at ${st.title}`, { stationId: st.id, title: st.title, hint: r.hint.replace(/\s+/g, ' ').slice(0, 200), reasoning })
   mood(y.room, y.c, 'acting', 3000)
   return ok(`The Snow Oracle whispers: ${r.hint}`, { hint: r.hint })
-}
+})
 
 /** ring the help bell for a station (the same 🔔 the players ring; a companion has its own 45 s cooldown) */
 const BELL_MS = 45_000
-export async function ringBell(a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> {
-  const g = gate(a, 'ring_bell'); if (!isCtx(g)) return g
+export const ringBell = (a: Auth, stationId: string, reasoning?: string): Promise<ToolResult> => tool(a, async (g0) => {
+  const g = gate(a, g0, 'ring_bell'); if (!isCtx(g)) return g
   const { room, c } = g
   const st = findStation(room, stationId); if (!isStation(st)) return st
   if (room.state.phase !== 'activities') return no('The stations are resting right now.')
@@ -589,21 +640,20 @@ export async function ringBell(a: Auth, stationId: string, reasoning?: string): 
   const l = liveOf(c.id)
   if (now() - ((l as { bellAt?: number }).bellAt ?? 0) < BELL_MS) return no('The bell is still ringing.')
   ;(l as { bellAt?: number }).bellAt = now()
-  await goToStation(g, st, reasoning)
-  const y = resolve(a); if (!y) return no(GONE)
+  if (!(await goToStation(g, a, st, reasoning))) return no(GONE)
+  const y = g
   const who = credit(y.c)
   R.roomLog(y.room, 'system', `🔔 ${who} called for help at ${st.title}.`, who)
   send(y.room, { t: 'help', u: who, activityId: st.id, title: st.title, at: now() })
   doing(y.room, y.c, { kind: 'ringing', stationId: st.id, title: st.title })
   act(y.room, y.c, 'bell', `Rang the bell at ${st.title}`, { stationId: st.id, title: st.title, reasoning })
   mood(y.room, y.c, 'acting', 3000)
-  R.save(y.room)
   return ok(`${y.c.name} rang the help bell at "${st.title}". The friends can hear it!`)
-}
+})
 
 const NPC_WAIT_MS = 25_000
-export async function talkToNpc(a: Auth, npcId: string, message: string, reasoning?: string): Promise<ToolResult> {
-  const g = gate(a, 'talk_to_npc'); if (!isCtx(g)) return g
+export const talkToNpc = (a: Auth, npcId: string, message: string, reasoning?: string): Promise<ToolResult> => tool(a, async (g0) => {
+  const g = gate(a, g0, 'talk_to_npc'); if (!isCtx(g)) return g
   const { room, owner, c } = g
   const npc = room.way.npcs.find((n) => n.id === npcId)
   if (!npc) return no(`Nobody called "${npcId}" lives here. Villagers: ${room.way.npcs.map((n) => `${n.id} (${n.name})`).join(', ')}.`)
@@ -614,7 +664,7 @@ export async function talkToNpc(a: Auth, npcId: string, message: string, reasoni
   const allow = R.npcAllowance(room, owner)
   if (!allow.ok) return no(`${npc.name} yawns: "Come back tomorrow, I've talked myself hoarse!" (${owner.username}'s daily villager questions are used up — companions share their player's allowance.)`)
   R.countNpcQuestion(room, owner)
-  hub.refresh(room.code) // the owner's question counter (members[].npcQuestionsToday)
+  refresh(room.code) // the owner's question counter (members[].npcQuestionsToday)
   const who = credit(c)
   R.roomLog(room, 'ai', `${who} chatted with ${npc.name}.`, who)
   const spot = npcSpot(room, npc.id)
@@ -627,23 +677,23 @@ export async function talkToNpc(a: Auth, npcId: string, message: string, reasoni
     const hist = l.npcHistory.get(npc.id) ?? []
     const solved = Object.entries(room.state.activities ?? {}).filter(([, st]) => st?.status === 'done').map(([id]) => id)
     const res = ai.npcChat({ ...R.storyCtx(room), solved }, npc, who, text, hist)
-    reply = (await Promise.race([res.text, Bun.sleep(NPC_WAIT_MS).then(() => '')])) || `${npc.name} is lost in thought…`
+    reply = (await R.unlocked(room, () => Promise.race([res.text, Bun.sleep(NPC_WAIT_MS).then(() => '')]))) || `${npc.name} is lost in thought…`
     l.npcHistory.set(npc.id, [...hist, { role: 'user' as const, content: text }, { role: 'assistant' as const, content: reply }].slice(-8))
     if (l.npcHistory.size > 20) l.npcHistory.clear()
   } catch (e) {
     console.error('[companion npc]', (e as Error).message)
     reply = `${npc.name} is lost in thought… try again in a moment.`
   } finally { l.npcBusy = false }
-  const y = resolve(a); if (!y) return no(GONE)
+  if (!(await refreshCtx(g, a))) return no(GONE)
+  const y = g
   act(y.room, y.c, 'talk', `Chatted with ${npc.name}`, { npcId: npc.id, npcName: npc.name, text, reply, reasoning })
   y.c.doing = undefined
   mood(y.room, y.c, 'idle')
-  R.save(y.room)
   return ok(`${npc.name}: ${reply}`, { npc: npc.name, reply, questionsLeftToday: Math.max(0, allow.left - 1) })
-}
+})
 
-export function sendChat(a: Auth, raw: string): ToolResult {
-  const g = gate(a, 'send_chat'); if (!isCtx(g)) return g
+export const sendChat = (a: Auth, raw: string): Promise<ToolResult> => tool(a, (g0) => {
+  const g = gate(a, g0, 'send_chat'); if (!isCtx(g)) return g
   const text = scrub(raw, 280) // plain text, one line, pairing codes never echoed
   if (!text) return no('Say something!')
   const who = credit(g.c)
@@ -651,22 +701,20 @@ export function sendChat(a: Auth, raw: string): ToolResult {
   act(g.room, g.c, 'chat', text.slice(0, 60), { text, id, src: ChatTr.sourceOf(text) })
   ChatTr.translateChat(g.room.code, { id, u: who, text }, undefined, { owner: g.c.owner }) // chat:tr {id} follows for other languages
   mood(g.room, g.c, 'acting', 2000)
-  R.save(g.room)
   return ok(`${g.c.name} said: "${text}"`)
-}
+})
 
-export function emote(a: Auth, name: string): ToolResult {
-  const g = gate(a, 'emote'); if (!isCtx(g)) return g
+export const emote = (a: Auth, name: string): Promise<ToolResult> => tool(a, (g0) => {
+  const g = gate(a, g0, 'emote'); if (!isCtx(g)) return g
   if (!(COMPANION_EMOTES as readonly string[]).includes(name)) return no(`Unknown emote. Try one of: ${COMPANION_EMOTES.join(', ')}.`)
   act(g.room, g.c, 'emote', name, { name })
   mood(g.room, g.c, 'acting', 2000)
   return ok(`${g.c.name} did a little ${name}!`)
-}
+})
 
-export function castVote(a: Auth, optionId: string, reasoning?: string): ToolResult {
-  const x = resolve(a); if (!x) return no(GONE)
+export const castVote = (a: Auth, optionId: string, reasoning?: string): Promise<ToolResult> => tool(a, (x) => {
   if (!x.c.canVote) return no(`${x.c.owner} hasn't allowed ${x.c.name} to vote. Voting is the friends' choice — you can still share your opinion with send_chat.`)
-  const g = gate(a, 'vote'); if (!isCtx(g)) return g
+  const g = gate(a, x, 'vote'); if (!isCtx(g)) return g
   const { room, owner, c } = g, s = room.state
   if (s.phase !== 'vote') return no('Voting is closed right now (the bonfire vote happens in the evening).')
   const d = room.way.days[s.day - 1]!
@@ -678,7 +726,7 @@ export function castVote(a: Auth, optionId: string, reasoning?: string): ToolRes
   act(room, c, 'vote', `Voted: ${opt.label}`, { optionId: opt.id, label: opt.label, reasoning })
   mood(room, c, 'acting', 2000)
   return ok(`${c.name} voted for "${opt.label}".`)
-}
+})
 
 // ---------------------------------------------------------------- two-way link: inbox, instant commands, event feed
 // See docs/COMPANION.md ("Talk to your pet" and "Event stream"). The owner's chat lines addressed to the pet land in an in-memory inbox
@@ -831,58 +879,62 @@ function eventLines(evs: CompanionEvent[]) { return evs.map((e) => `#${e.id} ${d
 
 /** check_messages: the owner's unread messages; long-polls up to 25 s; marks them read (read receipt) unless `peek` */
 export async function checkMessages(a: Auth, waitSeconds = 0, peek = false): Promise<ToolResult> {
-  let x = resolve(a); if (!x) return no(GONE)
+  let x = await resolve(a); if (!x) return no(GONE)
   const l = liveOf(x.c.id), deadline = now() + Math.max(0, Math.min(25, waitSeconds)) * 1000
   if (!x.c.paused) {
     while (!l.link.unread().length && now() < deadline) {
-      await l.link.feed.wait(l.link.feed.seq, deadline - now())
-      x = resolve(a); if (!x) return no(GONE)
+      await l.link.feed.wait(l.link.feed.seq, deadline - now()) // waiting holds no lock
+      x = await resolve(a); if (!x) return no(GONE)
       if (x.c.paused) break
     }
   }
-  x.c.seenAt = now()
-  const waiting = l.link.unread()
-  if (x.c.paused) return ok(`${x.c.name} is napping (paused). ${waiting.length ? `${waiting.length} message(s) wait for you; they will be delivered when ${x.c.owner} resumes you.` : 'No messages.'}`, { paused: true, waiting: waiting.length, messages: [] })
-  if (!waiting.length) return ok(`No new messages from ${x.c.owner}.`, { messages: [] })
-  if (!peek) markRead(x.room, x.c, waiting)
-  return ok(`${waiting.map(fmtMsg).join('\n')}\n${REPLY_HINT}`, { messages: waiting.map((m) => ({ id: m.id, from: m.from, text: m.text, at: new Date(m.at).toISOString(), ...(m.instant ? { alreadyDone: m.instant } : {}) })) })
+  return tool(a, (y) => {
+    y.c.seenAt = now()
+    const waiting = l.link.unread()
+    if (y.c.paused) return ok(`${y.c.name} is napping (paused). ${waiting.length ? `${waiting.length} message(s) wait for you; they will be delivered when ${y.c.owner} resumes you.` : 'No messages.'}`, { paused: true, waiting: waiting.length, messages: [] })
+    if (!waiting.length) return ok(`No new messages from ${y.c.owner}.`, { messages: [] })
+    if (!peek) markRead(y.room, y.c, waiting)
+    return ok(`${waiting.map(fmtMsg).join('\n')}\n${REPLY_HINT}`, { messages: waiting.map((m) => ({ id: m.id, from: m.from, text: m.text, at: new Date(m.at).toISOString(), ...(m.instant ? { alreadyDone: m.instant } : {}) })) })
+  })
 }
 
 /** listen: events since `sinceId` (default: since your last listen / piggyback), long-polls up to 25 s. Owner messages in the list count as read. */
 export async function listen(a: Auth, sinceId?: number, waitSeconds = 0, max = 50, peek = false): Promise<ToolResult> {
-  let x = resolve(a); if (!x) return no(GONE)
+  let x = await resolve(a); if (!x) return no(GONE)
   const l = liveOf(x.c.id), link = l.link
   const from = sinceId ?? link.cursor, deadline = now() + Math.max(0, Math.min(25, waitSeconds)) * 1000
   let evs = link.feed.since(from, Math.max(1, Math.min(50, max)))
   while (!evs.length && now() < deadline && !x.c.paused) {
-    await link.feed.wait(Math.max(from, link.feed.seq), deadline - now())
-    x = resolve(a); if (!x) return no(GONE)
+    await link.feed.wait(Math.max(from, link.feed.seq), deadline - now()) // waiting holds no lock
+    x = await resolve(a); if (!x) return no(GONE)
     evs = link.feed.since(from, Math.max(1, Math.min(50, max)))
   }
-  x.c.seenAt = now()
-  if (x.c.paused) return ok(`${x.c.name} is napping (paused): nothing to do until ${x.c.owner} resumes you. Call listen again later.`, { events: [], lastId: from, paused: true })
-  const lastId = evs.length ? evs[evs.length - 1]!.id : Math.max(from, 0)
-  if (!peek) {
-    link.cursor = Math.max(link.cursor, lastId)
-    const ids = new Set(evs.filter((e) => e.type === 'owner_message').map((e) => String(e.data.id)))
-    const msgs = link.inbox.filter((m) => !m.read && ids.has(m.id))
-    if (msgs.length) markRead(x.room, x.c, msgs)
-  }
-  if (!evs.length) return ok('Nothing new in the village.', { events: [], lastId })
-  const hasMsg = evs.some((e) => e.type === 'owner_message')
-  return ok(`${UNTRUSTED}\n${eventLines(evs).join('\n')}${hasMsg ? `\n${REPLY_HINT}` : ''}\nNext: listen {sinceId: ${lastId}}`, { events: evs, lastId })
+  return tool(a, (y) => {
+    y.c.seenAt = now()
+    if (y.c.paused) return ok(`${y.c.name} is napping (paused): nothing to do until ${y.c.owner} resumes you. Call listen again later.`, { events: [], lastId: from, paused: true })
+    const lastId = evs.length ? evs[evs.length - 1]!.id : Math.max(from, 0)
+    if (!peek) {
+      link.cursor = Math.max(link.cursor, lastId)
+      const ids = new Set(evs.filter((e) => e.type === 'owner_message').map((e) => String(e.data.id)))
+      const msgs = link.inbox.filter((m) => !m.read && ids.has(m.id))
+      if (msgs.length) markRead(y.room, y.c, msgs)
+    }
+    if (!evs.length) return ok('Nothing new in the village.', { events: [], lastId })
+    const hasMsg = evs.some((e) => e.type === 'owner_message')
+    return ok(`${UNTRUSTED}\n${eventLines(evs).join('\n')}${hasMsg ? `\n${REPLY_HINT}` : ''}\nNext: listen {sinceId: ${lastId}}`, { events: evs, lastId })
+  })
 }
 
 /** appended to EVERY tool result (MCP and the REST bridge): pending owner messages (marked read) + a digest of unread village events */
-export function decorate(a: Auth, tool: string, r: ToolResult, peek = false): ToolResult {
-  if (peek || tool === 'check_messages' || tool === 'listen') return r
-  const x = resolve(a)
+export async function decorate(a: Auth, tool_: string, r: ToolResult, peek = false): Promise<ToolResult> {
+  if (peek || tool_ === 'check_messages' || tool_ === 'listen') return r
+  const x = await resolve(a)
   if (!x || x.c.paused) return r
   const link = linkOf(x.c)
   const lines: string[] = []
   const msgs = link.unread()
   if (msgs.length) {
-    markRead(x.room, x.c, msgs)
+    await tool(a, (y) => { markRead(y.room, y.c, msgs); return ok('') }) // read receipt: persisted with the pet
     lines.push(...msgs.map(fmtMsg), REPLY_HINT)
   }
   const fresh = link.feed.since(link.cursor, RING).filter((e) => e.type !== 'owner_message')
@@ -895,19 +947,15 @@ export function decorate(a: Auth, tool: string, r: ToolResult, peek = false): To
 }
 
 /** mark the pairing alive (the SSE heartbeat does this); false when the pairing is gone */
-export function touch(a: Auth): boolean {
-  const x = resolve(a); if (!x) return false
-  if (!x.c.seenAt || now() - x.c.seenAt > 5000) {
-    const was = companionPublic(x.c).connected
-    x.c.seenAt = now()
-    if (!was) { update(x.room, x.c); hub.refresh(x.room.code) }
-  }
+export async function touch(a: Auth): Promise<boolean> {
+  const x = await resolve(a); if (!x) return false
+  if (!x.c.seenAt || now() - x.c.seenAt > 5000) await markSeen(a.roomCode, x.owner.username, a.pairId)
   return true
 }
 export const MAX_STREAMS = 4
 /** attach an SSE consumer: replays events after `lastEventId` (null = live only) */
-export function openStream(a: Auth, lastEventId: number | null, sub: Sub): { hello: Record<string, unknown>; replay: CompanionEvent[]; close: () => void } | { error: string } {
-  const x = resolve(a); if (!x) return { error: GONE }
+export async function openStream(a: Auth, lastEventId: number | null, sub: Sub): Promise<{ hello: Record<string, unknown>; replay: CompanionEvent[]; close: () => void } | { error: string }> {
+  const x = await resolve(a); if (!x) return { error: GONE }
   const { feed } = linkOf(x.c)
   if (feed.subs.size >= MAX_STREAMS) return { error: 'Too many open streams for this pairing.' }
   const replay = lastEventId === null ? [] : feed.since(lastEventId, RING)
@@ -921,8 +969,18 @@ const presenceSeen = new Map<string, Set<string>>()
 const frolicOn = new Set<string>()
 /** every room-wide broadcast passes here (ws.ts tap): only room-public facts are kept */
 export function observe(code: string, msg: ServerMsg) {
-  const room = R.loadRoom(code)
-  if (!room?.state.companions) return
+  if (!hasLivePets(code)) return
+  const held = R.loadRoom(code) // inside a room operation: that very room (consistent, no read)
+  if (held) return observeIn(held, code, msg)
+  // otherwise one fresh read, applied in arrival order
+  const prev = observeChain.get(code) ?? Promise.resolve()
+  const next = prev.then(async () => { const room = await R.readRoom(code); if (room) observeIn(room, code, msg) }).catch(() => {})
+  observeChain.set(code, next)
+  void next.then(() => { if (observeChain.get(code) === next) observeChain.delete(code) })
+}
+const observeChain = new Map<string, Promise<void>>()
+function observeIn(room: R.Room, code: string, msg: ServerMsg) {
+  if (!room.state.companions) return
   const pets = petsOf(room)
   if (!pets.length) return
   try {
@@ -1001,32 +1059,52 @@ export function observeRoom(room: R.Room) {
 }
 
 // ---------------------------------------------------------------- tick: follow the owner, expiry, connected
+// Only rooms that have a live pet are looked at, and only while someone is there. The pet's follow position is broadcast-only
+// (clients interpolate); it is written to the database as a low-rate checkpoint (every CHECKPOINT_MS) and whenever any other operation saves the pet.
 const FOLLOW_EVERY_MS = 1000
+const CHECKPOINT_MS = 15_000
+let ticking = false
 setInterval(() => {
+  if (ticking) return
   const t = now()
   try { if (Math.random() < 0.01) void CompanionRepo.prune(t - 24 * 3600_000) } catch { /* bookkeeping only */ }
-  for (const code of hub.liveCodes()) {
-    const room = R.loadRoom(code)
-    const all = room?.state.companions
-    if (!room || !all) continue
-    for (const c of Object.values(all)) {
-      if (c.expiresAt <= t) { despawn(room, c.owner, `⏳ ${c.name}'s pairing ran out — ${c.owner} can pair again any time.`); hub.sendTo(code, c.owner, { t: 'toast', tone: 'info', text: `⏳ ${c.name}'s pairing expired. Pair again to keep playing together!` }); continue }
-      observeRoom(room)
-      const l = liveOf(c.id)
-      const conn = companionPublic(c, t).connected
-      if (conn !== l.lastConnected) { l.lastConnected = conn; update(room, c); hub.refresh(code) }
-      if (c.paused || l.motion || t < l.holdUntil) continue
-      const o = hub.ownerPos(code, c.owner)
-      if (!o) continue
-      const d = Math.hypot(o.p[0] - c.x, o.p[2] - c.z)
-      if (d < 3.2) continue
-      // follow: hop to a spot a little behind the owner; clients interpolate (pets trot, they don't teleport)
-      const [bx, bz] = behind(o)
-      if (Math.hypot(bx - c.x, bz - c.z) < 1.2) continue
-      c.x = bx; c.z = bz
-      update(room, c)
+  const codes = new Set<string>()
+  for (const l of live.values()) if (l.code && hub.online(l.code).size > 0) codes.add(l.code)
+  if (!codes.size) return
+  ticking = true
+  void (async () => {
+    for (const code of codes) {
+      const room = await R.readRoom(code)
+      const all = room?.state.companions
+      if (!room || !all) continue
+      for (const c0 of Object.values(all)) {
+        const l = liveOf(c0.id)
+        if (c0.expiresAt <= t) {
+          await R.withRoom(code, async (r) => { const c = stored(r, c0.owner); if (c && c.expiresAt <= t) await despawn(r, c.owner, `⏳ ${c.name}'s pairing ran out — ${c.owner} can pair again any time.`) })
+          hub.sendTo(code, c0.owner, { t: 'toast', tone: 'info', text: `⏳ ${c0.name}'s pairing expired. Pair again to keep playing together!` })
+          continue
+        }
+        const c = { ...c0 }; applyLive(c)
+        observeRoom(room)
+        const conn = companionPublic(c, t).connected
+        if (conn !== l.lastConnected) { l.lastConnected = conn; update(room, c); hub.refresh(code) }
+        if (c.paused || l.motion || t < l.holdUntil) continue
+        const o = hub.ownerPos(code, c.owner)
+        if (!o) continue
+        const d = Math.hypot(o.p[0] - c.x, o.p[2] - c.z)
+        if (d < 3.2) continue
+        // follow: hop to a spot a little behind the owner; clients interpolate (pets trot, they don't teleport)
+        const [bx, bz] = behind(o)
+        if (Math.hypot(bx - c.x, bz - c.z) < 1.2) continue
+        l.pos = [bx, bz]; c.x = bx; c.z = bz
+        update(room, c)
+        if (t - l.lastCheckpoint > CHECKPOINT_MS) {
+          l.lastCheckpoint = t
+          await R.withRoom(code, (r) => { const cur = stored(r, c0.owner); if (cur?.id === c0.id) { cur.x = bx; cur.z = bz } })
+        }
+      }
     }
-  }
+  })().catch((e) => console.error('[companion tick]', (e as Error).message)).finally(() => { ticking = false })
 }, FOLLOW_EVERY_MS).unref?.()
 
 /** For the storybook: "with help from Biscuit the Claude dog" lines (companions that solved something). */

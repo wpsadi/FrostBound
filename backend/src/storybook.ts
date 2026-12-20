@@ -99,11 +99,11 @@ function limited(ip: string): boolean {
 }
 
 export function registerStorybook(app: Hono<any>) {
-  app.get('/api/rooms/:code/storybook', (c) => {
+  app.get('/api/rooms/:code/storybook', async (c) => {
     const ip = c.req.header('x-forwarded-for')?.split(',')[0]?.trim() || c.req.header('x-real-ip') || 'local'
     if (limited(ip)) return c.json({ error: 'Too many pages turned at once — try again in a minute.' }, 429, { 'Retry-After': '60' })
     const code = c.req.param('code').toUpperCase()
-    const room = /^[A-Z0-9]{5}$/.test(code) ? R.loadRoom(code) : null
+    const room = /^[A-Z0-9]{5}$/.test(code) ? await R.readRoom(code) : null
     const book = room ? buildStorybook(room) : null
     if (!book) return c.json({ error: 'No finished storybook with that code' }, 404, { 'Cache-Control': 'public, max-age=60' })
     return c.json(book, 200, { 'Cache-Control': 'public, max-age=60' })

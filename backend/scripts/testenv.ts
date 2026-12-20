@@ -6,6 +6,9 @@ import { mkdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { createTestDb } from './lib/testdb'
 
+// Static game data (ways/tr/voices) is read from the local files, not the CDN: offline and fast. Override with DATA_BASE_URL.
+process.env.DATA_BASE_URL ||= join(import.meta.dir, '..')
+
 export const TMP = process.env.E2E_DIR ?? '/tmp/frostbound-qa'
 mkdirSync(TMP, { recursive: true })
 

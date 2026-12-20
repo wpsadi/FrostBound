@@ -45,18 +45,19 @@ A room's state is persisted in structured form, not as one opaque blob:
 `repo/roomCodec.ts` splits a `RoomState` into these parts and joins it back, so a restart restores every room exactly
 (phase, day, solved / open stations, pets, ...).
 
-### Caching and writes
+### No caching: the database is the source of truth
 
-Reads on hot paths stay synchronous: users, rooms, recent chat, tale_seen, room_members, pairing codes and the
-translation caches are loaded into memory at startup (`initRepos()`) and are write-through. All writes go through one
-serialized queue (`repo/queue.ts`):
+There is no in-memory copy of users, rooms, pairings or chat. Every state-changing operation is
+`withRoom(code, fn)` (`game/rooms.ts`): take that room's async mutex (ordering only), LOAD the room fresh from Postgres,
+run the game rules on it, then persist the diff in ONE transaction (rooms row + changed station rows + pets) before
+anything is acknowledged or refreshed. Slow work (AI judge, NPC replies, pet walks) runs via `unlocked()`, which commits,
+releases the lock and reloads afterwards. Timers re-load the room by code when they fire; they hold no room state.
 
-- room saves are debounced (400 ms), coalesced per room and written as ONE transaction (rooms row + changed station rows + pets);
-- a solve (`rooms.submitActivity`) awaits its own transaction before the result is broadcast;
-- creating a room (room + stations + host membership + `users.room_code`) and joining are single transactions; creating a
-  companion pairing (revoke the owner's old codes + insert the new one) is a single transaction; HTTP routes await
-  `flushWrites()` before replying to create / join / leave / pair;
-- failed room writes are retried every 5 s; SIGTERM / SIGINT persist every dirty room, drain the queue and close the pool.
+- a solve (`submitActivity`) is committed before `act:result` is broadcast; socket refreshes run after commit from a fresh read;
+- creating a room, joining and creating a companion pairing are single transactions;
+- only socket-level state stays in memory: open sockets, avatar x/z broadcast (pets checkpoint to the DB every ~15 s),
+  voice relay buffers, timer handles, rate limiters, and the translation memo tables `chat_tr` / `tr_cache` (derived data);
+- SIGTERM / SIGINT drain pending writes and close the pool.
 
 ## Scripts
 
@@ -82,5 +83,5 @@ avatar / password hash.
 ## Tests
 
 Every `scripts/*-e2e.ts` (and `e2e.ts`, `stress.ts`, `voice-test.ts`, ...) boots its own backend on a free port against a
-throwaway database created by `scripts/lib/testdb.ts` (`fb_test_*` on the server from `DATABASE_URL`) and drops it on exit.
+throwaway database created by `scripts/lib/testdb.ts` (`fb_test_*` on the server from `TEST_DATABASE_URL`, a local Postgres, never the app database) and drops it on exit.
 `bash scripts/test-all.sh` runs the suite sequentially.

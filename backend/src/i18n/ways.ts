@@ -22,7 +22,8 @@ import { join } from 'node:path'
 import { TrCacheRepo } from '../repo/chat'
 import { RoomsRepo } from '../repo/rooms'
 import { DATA_DIR } from '../env'
-import { getWay } from '../ways'
+import { getWay, allWayIds } from '../ways'
+import { fetchData, pool as runPool } from '../dataSource'
 import type { Way, Activity } from '../game/schema'
 import { stripWay } from '../game/strip'
 import { model, aiEnabled, deadline, withTimeout } from '../ai/core'
@@ -138,8 +139,24 @@ export function onWayReady(f: ReadyListener) { listeners.push(f) }
 
 function diskFile(dir: string, id: number) { return join(TR_DIR, dir, `way-${String(id).padStart(3, '0')}.json`) }
 type DiskFile = { id: number; lang: string; at: number; fields: Record<string, { h: string; t: string }> }
+/** Shipped translations / answer alternates (data/tr/<dir>/way-XXX.json on S3 or DATA_BASE_URL), loaded once at boot by preloadShippedTr(). */
+const shipped = new Map<string, DiskFile>()
+/** Read-through: the locally generated file (TR_DIR, written by this process) first, else the shipped copy. */
 function readDisk(dir: string, id: number): DiskFile | null {
-  try { const f = diskFile(dir, id); return existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')) as DiskFile) : null } catch { return null }
+  try { const f = diskFile(dir, id); if (existsSync(f)) return JSON.parse(readFileSync(f, 'utf8')) as DiskFile } catch { /* fall through */ }
+  return shipped.get(`${dir}/${id}`) ?? null
+}
+/** Boot: fetch the shipped tr files that exist (missing = never generated, fine). A hard failure only warns: translations regenerate on demand. */
+export async function preloadShippedTr() {
+  const jobs = ['hi', 'hinglish', 'answers'].flatMap((dir) => allWayIds().map((id) => ({ dir, id })))
+  let fails = 0
+  await runPool(jobs, 8, async ({ dir, id }) => {
+    try {
+      const d = await fetchData(`data/tr/${dir}/way-${String(id).padStart(3, '0')}.json`, { optional: true })
+      if (d && typeof d === 'object' && (d as DiskFile).fields) shipped.set(`${dir}/${id}`, d as DiskFile)
+    } catch (e) { if (!fails++) console.warn('[tr] shipped translations unavailable:', (e as Error).message) }
+  })
+  console.log(`[tr] ${shipped.size} shipped translation files loaded${fails ? ` (${fails} failed, will regenerate)` : ''}`)
 }
 function writeDisk(dir: string, id: number, data: DiskFile) {
   try {
@@ -466,7 +483,7 @@ export function startPrewarm(opts: { firstDelayMs?: number; everyMs?: number } =
   const tick = async () => {
     try {
       if (!aiEnabled()) return
-      const ids = RoomsRepo.recentStockWayIds(10)
+      const ids = await RoomsRepo.recentStockWayIds(10)
       for (const id of [...new Set(ids)]) {
         const way = getWay(id)
         if (!way || !wayPending(way, 'hinglish')) continue

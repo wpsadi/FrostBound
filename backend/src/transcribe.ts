@@ -109,7 +109,7 @@ async function upstream(bytes: Uint8Array, mime: Mime, lang: string | null): Pro
 export async function transcribeRoute(c: Context<AuthEnv>) {
   const user = c.get('user')
   c.header('Cache-Control', 'no-store')
-  if (!user.room_code || !R.holdsMember(user.room_code)) return err(c, 403, 'not_member', 'Join a room first')
+  if (!user.room_code || !(await R.holdsMember(user.room_code))) return err(c, 403, 'not_member', 'Join a room first')
   if (!aiEnabled()) return err(c, 503, 'ai_off', 'Speech recognition is not available right now', 30)
   const now = Date.now()
   const h = hits.get(user.id) ?? { last: 0, recent: [] }
@@ -144,7 +144,7 @@ export async function transcribeRoute(c: Context<AuthEnv>) {
     const text = clean(r.text)
     if (!text || emptyish(text)) return c.json({ ok: true, text: '', empty: true })
     if (c.req.query('for') === 'pet') {
-      const d = deliverOwnerMessageToPet(user.username, text, 'voice')
+      const d = await deliverOwnerMessageToPet(user.username, text, 'voice')
       return c.json({ ok: true, text, pet: d.ok ? { id: d.pet.id, name: d.pet.name, heard: true } : null, ...(d.ok ? {} : { petError: d.reason }) })
     }
     return c.json({ ok: true, text })

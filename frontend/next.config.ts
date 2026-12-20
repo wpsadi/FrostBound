@@ -8,6 +8,7 @@ if (process.argv.includes("build") && !process.env.NEXT_PUBLIC_API_URL) {
 
 const nextConfig: NextConfig = {
   reactStrictMode: false, // avoid double-mounting WebGL canvases & sockets in dev
+  output: "standalone", // minimal self-contained server for the Docker image (.next/standalone/server.js)
   poweredByHeader: false,
   compress: true,
   // Static media in /public: long-lived cache (filenames are not hashed, so 7d + stale-while-revalidate instead of immutable).

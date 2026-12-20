@@ -43,17 +43,17 @@ function friendly(m: string): string | null {
   return null
 }
 
-function fallbackWay(userId: number, theme: 'light' | 'dark'): Way | null {
+async function fallbackWay(userId: number, theme: 'light' | 'dark'): Promise<Way | null> {
   const ids = allWayIds()
   const otherTheme = ids.filter((id) => getWay(id)?.theme !== theme)
-  const fresh = pickFreshWay(userId, otherTheme)
+  const fresh = await pickFreshWay(userId, otherTheme)
   if (fresh && fresh.theme === theme) return fresh
   const pool = ids.map((id) => getWay(id)).filter((w): w is Way => Boolean(w && w.theme === theme))
   return pool.length ? pool[Math.floor(Math.random() * pool.length)]! : fresh
 }
 
 /** Kick off generation of a brand-new storyline from a player's prompt. Resolves the room creation via onWay. */
-export function startCustomWay(user: UserRow, prompt: string, theme: 'light' | 'dark', onWay: (way: Way, custom: boolean) => string): Job {
+export function startCustomWay(user: UserRow, prompt: string, theme: 'light' | 'dark', onWay: (way: Way, custom: boolean) => Promise<string>): Job {
   const id = crypto.randomUUID()
   const job: Job = { id, userId: user.id, status: 'running', progress: ['The Story Spirits gather around the fire…'], startedAt: Date.now() }
   jobs.set(id, job)
@@ -98,20 +98,20 @@ Build a complete original 5-day plan honouring the premise: Day 1 inciting incid
     }
 
     if (way) {
-      job.code = onWay(way, true)
+      job.code = await onWay(way, true)
       job.custom = true
       job.status = 'done'
       say('The tale is written! ✨')
       return
     }
 
-    const fb = fallbackWay(user.id, theme)
+    const fb = await fallbackWay(user.id, theme)
     if (!fb) throw new Error('no hand-made tale available')
-    markSeen(user.id, fb.id)
+    await markSeen(user.id, fb.id)
     job.notice = `The Story Spirits got their quills tangled in the tinsel and couldn't finish your tale this time — so they've pulled a favourite from the shelf instead: “${fb.title}”. Your idea is safe with them; ask again any time!`
     say(job.notice)
     await new Promise((r) => setTimeout(r, NOTICE_LINGER_MS))
-    job.code = onWay(fb, false)
+    job.code = await onWay(fb, false)
     job.custom = false
     job.status = 'done'
   }

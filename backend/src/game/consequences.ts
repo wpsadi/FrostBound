@@ -16,6 +16,7 @@ import { join } from 'node:path'
 import type { Way } from './schema'
 import type { ConsequenceKind, VoteConsequence, VoteVoice } from './protocol'
 import { DATA_DIR } from '../env'
+import { fetchData } from '../dataSource'
 import { hashStr } from './rng'
 import { stripStage } from '../ai/stage'
 import { villagerVoices, type AiVoiceDay } from '../ai/voices'
@@ -182,6 +183,24 @@ export function ensureTaleVoices(way: Way): Promise<TaleVoices | null> {
   const key = taleKey(way)
   const running = inflight.get(key)
   if (running) return running
+  const p = shippedVoices(key).then((v) => v ?? generateVoices(way, key)).finally(() => inflight.delete(key))
+  inflight.set(key, p)
+  return p
+}
+
+/** Read-through: voices shipped with the static data (data/voices/<key>.json on S3 / DATA_BASE_URL); null when absent or unreachable. */
+const noShipped = new Set<string>()
+async function shippedVoices(key: string): Promise<TaleVoices | null> {
+  if (noShipped.has(key)) return null
+  try {
+    const v = await fetchData(`data/voices/${key.replace(/[^a-z0-9-]/gi, '')}.json`, { optional: true }) as TaleVoices | null
+    if (v?.key !== key || !v.days) { noShipped.add(key); return null }
+    mem.set(key, v)
+    return v
+  } catch (e) { console.warn('[voices] shipped copy unavailable:', (e as Error).message); return null }
+}
+
+function generateVoices(way: Way, key: string): Promise<TaleVoices | null> {
   const now = Date.now()
   calls = calls.filter((t) => now - t < 3_600_000)
   if (calls.length >= MAX_CALLS_PER_HOUR) return Promise.resolve(null)
@@ -193,8 +212,7 @@ export function ensureTaleVoices(way: Way): Promise<TaleVoices | null> {
     mem.set(key, v)
     try { mkdirSync(CACHE_DIR, { recursive: true }); writeFileSync(cacheFile(key), JSON.stringify(v)) } catch { /* memory cache still holds */ }
     return v
-  }).catch(() => null).finally(() => inflight.delete(key))
-  inflight.set(key, p)
+  }).catch(() => null)
   return p
 }
 

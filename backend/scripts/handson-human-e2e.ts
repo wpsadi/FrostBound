@@ -67,7 +67,7 @@ async function connect(name: string, token: string, code: string, keep?: Player)
       else if (m.t === 'act:result') p.results.push(m)
       else if (m.t === 'act:shared') p.shared[m.activityId] = m.state
     }
-    s.onopen = () => res(s); s.onerror = () => rej(new Error('ws error'))
+    s.onopen = () => { const t0 = Date.now(); const iv = setInterval(() => { if (p.state || Date.now() - t0 > 15000) { clearInterval(iv); res(s) } }, 25) }; s.onerror = () => rej(new Error('ws error'))
   })
   return p
 }

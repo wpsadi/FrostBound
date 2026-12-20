@@ -1,8 +1,9 @@
+import { AsyncLocalStorage } from 'node:async_hooks'
 import type { UserRow } from '../schema'
-import { UsersRepo, RoomsRepo, ChatRepo, onShutdown } from '../repo'
+import { UsersRepo, RoomsRepo, RoomMembersRepo, ChatRepo, snapshotOf, type StoredRoom, type Snapshot } from '../repo'
 import { getWay, allWayIds } from '../ways'
 import { pickFreshWay, markSeen, seenWays } from './talePicker'
-import { rememberMember, forgetMember, castOf, joinMember } from './history'
+
 import type { Way, Activity } from './schema'
 import { VALIDATION, DECOR_BY_DAY, DECOR_KINDS, DECOR_MAX_PLACED, DECOR_MAX_R, DECOR_MIN_R, DECOR_SPOT, DECOR_SPOT_RE, type DecorKind } from './schema'
 import type { ActivityState, LogEntry, Pace, Phase, RoomSnapshot, ServerMsg, RoomSummary, MemberState, PlayerStats, StatKey, PlacedDecor, DecorState, Vec3, RoomNote, NextRoom, Keepsake, KeepsakeOrnament, SceneEntry, SceneKind, BellState } from './protocol'
@@ -85,7 +86,11 @@ export type RoomState = {
   buddy?: BuddyStored
 }
 
-export type Room = { code: string; name: string; wayId: number; way: Way; customWay: boolean; hostId: number; createdAt: number; state: RoomState; publicWay: unknown }
+/**
+ * A room as loaded for ONE operation (withRoom / readRoom): fresh from Postgres, discarded afterwards — never a cache.
+ * `cast` = the members (a finished room: everyone who ever belonged), `users` = those plus the host, loaded with the room.
+ */
+export type Room = { code: string; name: string; wayId: number; way: Way; customWay: boolean; hostId: number; createdAt: number; state: RoomState; publicWay: unknown; cast: UserRow[]; users: Map<number, UserRow> }
 
 // ---------------- bus (set by ws hub) ----------------
 type Bus = {
@@ -94,65 +99,140 @@ type Bus = {
   refresh(code: string, withWay?: boolean): void // send fresh per-user state (patch, or full snapshot incl. way) to everyone
   online(code: string): Set<string>
 }
-let bus: Bus = { broadcast() {}, sendTo() {}, refresh() {}, online: () => new Set() }
-export const setBus = (b: Bus) => { bus = b }
+let rawBus: Bus = { broadcast() {}, sendTo() {}, refresh() {}, online: () => new Set() }
+export const setBus = (b: Bus) => { rawBus = b }
+/** refresh() inside a withRoom() operation is deferred until the room's changes are committed, so sockets are never sent pre-commit state */
+const bus: Bus = {
+  broadcast: (c, m) => rawBus.broadcast(c, m),
+  sendTo: (c, u, m) => rawBus.sendTo(c, u, m),
+  online: (c) => rawBus.online(c),
+  refresh(code, withWay) { const h = heldOf(code); if (h) h.after.push(() => rawBus.refresh(code, withWay)); else rawBus.refresh(code, withWay) },
+}
 /** Someone stopped belonging to a room (left / moved to another room / kicked). The voice relay listens to cut them off at once. */
 const goneHooks: ((code: string, username: string) => void)[] = []
 export const onMemberGone = (f: (code: string, username: string) => void) => { goneHooks.push(f) }
 function memberGone(code: string | null | undefined, username: string) { if (code) for (const f of goneHooks) { try { f(code, username) } catch { /* never block room flow */ } } }
 
-// ---------------- cache / persistence ----------------
-const rooms = new Map<string, Room>()
+// ---------------- persistence: the database is the single source of truth ----------------
+// Every state-changing operation is `withRoom(code, fn)`: take the room's async mutex, LOAD the room fresh from Postgres,
+// run fn (the game's synchronous mutators), PERSIST the changes in one transaction, release. Nothing stays in memory
+// between operations (only open sockets, timer handles and other per-connection bookkeeping live outside the database).
 /** Tunables (env overrides exist for tests: scripts/stress.ts shortens the graces). */
 const HOST_GRACE_MS = Number(process.env.HOST_GRACE_MS) || 60_000 // host offline this long → crown passes to someone online
 const VOTE_GRACE_MS = Number(process.env.VOTE_GRACE_MS) || 15_000 // everyone online voted, someone offline hasn't → close after this
-const ROOM_EVICT_MS = 20 * 60_000 // drop idle rooms from the in-memory cache (state lives in Postgres, see repo/rooms.ts)
+const ROOM_EVICT_MS = 20 * 60_000 // idle rooms release their per-room side tables (timers, presence)
 
-export function loadRoom(code: string): Room | null {
-  code = String(code ?? '').toUpperCase()
-  if (!/^[A-Z0-9]{5}$/.test(code)) return null
-  const cached = rooms.get(code)
-  if (cached) return cached
-  // every room is read from Postgres at boot (RoomsRepo.load); the Room wrapper is built on first use
-  const row = RoomsRepo.get(code)
-  if (!row) return null
+type Held = { room: Room; before: Snapshot; after: (() => void)[]; chain: Promise<void>; release: () => void }
+type Frame = { active: boolean; held: Map<string, Held> }
+const als = new AsyncLocalStorage<Frame>()
+const mutex = new Map<string, Promise<void>>() // coordination only: the tail of each room's lock queue
+
+async function lockRoom(code: string): Promise<() => void> {
+  const prev = mutex.get(code) ?? Promise.resolve()
+  let done!: () => void
+  const mine = new Promise<void>((r) => { done = r })
+  const tail = prev.then(() => mine)
+  mutex.set(code, tail)
+  await prev
+  let released = false
+  return () => { if (released) return; released = true; done(); if (mutex.get(code) === tail) mutex.delete(code) }
+}
+function heldOf(code: string): Held | undefined { const fr = als.getStore(); return fr?.active ? fr.held.get(code) : undefined }
+
+const normCode = (code: unknown) => { const c = String(code ?? '').toUpperCase(); return /^[A-Z0-9]{5}$/.test(c) ? c : null }
+const toStored = (r: Room): StoredRoom => ({ code: r.code, name: r.name, wayId: r.wayId, customWay: r.customWay ? r.way : null, hostId: r.hostId, createdAt: r.createdAt, updatedAt: Date.now(), state: r.state })
+
+async function buildRoom(row: StoredRoom): Promise<Room | null> {
   const way = row.customWay ?? getWay(row.wayId)
   if (!way) return null
-  const room: Room = {
-    code: row.code, name: row.name, wayId: row.wayId, way, customWay: Boolean(row.customWay), hostId: row.hostId,
-    createdAt: row.createdAt, state: row.state, publicWay: stripWay(way),
-  }
-  rooms.set(code, room)
-  return room
+  const cast = row.state.status === 'finished' ? await RoomMembersRepo.cast(row.code) : await UsersRepo.inRoom(row.code)
+  const users = new Map(cast.map((u) => [u.id, u]))
+  if (!users.has(row.hostId)) { const h = await UsersRepo.byId(row.hostId); if (h) users.set(h.id, h) }
+  return { code: row.code, name: row.name, wayId: row.wayId, way, customWay: Boolean(row.customWay), hostId: row.hostId, createdAt: row.createdAt, state: row.state, publicWay: stripWay(way), cast, users }
 }
 
-const saveTimers = new Map<string, Timer>()
+/** A fresh, read-only look at a room (no lock, nothing persisted). null = no such room. */
+export async function readRoom(code: string | null | undefined): Promise<Room | null> {
+  const c = normCode(code); if (!c) return null
+  const stored = await RoomsRepo.load(c)
+  return stored ? buildRoom(stored) : null
+}
+/** The room currently held by this very operation (sync reads inside a withRoom callback), else null. Never a cache. */
+export function loadRoom(code: string): Room | null { const c = normCode(code); return c ? heldOf(c)?.room ?? null : null }
+
+function flushHeld(h: Held): Promise<void> {
+  h.chain = h.chain.then(async () => { h.before = await RoomsRepo.persist(toStored(h.room), h.before) })
+  h.chain.catch(() => {}) // surfaced when the operation commits
+  return h.chain
+}
+async function commit(h: Held) {
+  await flushHeld(h)
+  const hooks = h.after.splice(0)
+  for (const f of hooks) { try { f() } catch (e) { console.error('[room] after-commit hook', (e as Error).message) } }
+}
+
 /**
- * Persist a room. Debounced 400 ms (mutations come in bursts) unless `immediate`; the write itself is coalesced and
- * serialized on the repo's write queue. Returns a promise that resolves once the data is committed (never rejects).
+ * Run `fn` on a freshly loaded room under the room's mutex and persist what it changed before returning (so callers only
+ * ack after the data is durable). Re-entrant within one operation. Returns null when the room does not exist.
+ * If fn throws, nothing is written.
  */
+export async function withRoom<T>(code: string | null | undefined, fn: (room: Room) => T | Promise<T>): Promise<T | null> {
+  const c = normCode(code); if (!c) return null
+  const outer = als.getStore()
+  const mine = outer?.active ? outer.held.get(c) : undefined
+  if (mine) return fn(mine.room)
+  const release = await lockRoom(c)
+  const frame: Frame = outer?.active ? outer : { active: true, held: new Map() }
+  let h: Held | undefined
+  try {
+    const stored = await RoomsRepo.load(c)
+    const room = stored ? await buildRoom(stored) : null
+    if (!stored || !room) return null
+    h = { room, before: snapshotOf(stored), after: [], chain: Promise.resolve(), release }
+    frame.held.set(c, h)
+    const held = h
+    const out = await als.run(frame, async () => fn(room))
+    await commit(held)
+    return out
+  } finally {
+    frame.held.delete(c)
+    if (frame !== outer) frame.active = false
+    ;(h?.release ?? release)()
+  }
+}
+
+/**
+ * Await slow work (an AI call) WITHOUT holding the room: pending changes are written, the lock is released, and when the
+ * work is done the room is re-acquired and re-loaded in place (so callers must re-read `room.state` afterwards).
+ */
+export async function unlocked<T>(room: Room, work: () => Promise<T>): Promise<T> {
+  const h = heldOf(room.code)
+  if (!h || h.room !== room) return work()
+  await commit(h)
+  h.release()
+  try { return await work() } finally {
+    h.release = await lockRoom(room.code)
+    const stored = await RoomsRepo.load(room.code)
+    const fresh = stored ? await buildRoom(stored) : null
+    if (stored && fresh) { Object.assign(room, fresh); h.before = snapshotOf(stored) }
+  }
+}
+
+/** Run `f` once the current room operation (if any) has committed its changes, else at once. */
+export function afterCommit(code: string, f: () => void) { const h = heldOf(code); if (h) h.after.push(f); else f() }
+
+/** Persist now, mid-operation (submitActivity makes a solve durable before telling anyone). Plain save() is a no-op: withRoom commits at the end. */
 export function save(room: Room, immediate = false): Promise<void> {
-  const write = () => { saveTimers.delete(room.code); return RoomsRepo.persist(room) }
-  if (immediate) { clearTimeout(saveTimers.get(room.code)); return write() }
-  if (!saveTimers.has(room.code)) saveTimers.set(room.code, setTimeout(write, 400))
-  return Promise.resolve()
+  const h = heldOf(room.code)
+  return immediate && h && h.room === room ? flushHeld(h) : Promise.resolve()
 }
-/** Write every room with a pending debounced save (SIGTERM). */
-export async function flushAll() {
-  const ps: Promise<void>[] = []
-  for (const [code, t] of [...saveTimers]) { clearTimeout(t); saveTimers.delete(code); const r = rooms.get(code); if (r) ps.push(RoomsRepo.persist(r)) }
-  await Promise.all(ps)
-}
-onShutdown(flushAll)
-// a write that failed (database blip) is retried every few seconds until it lands
-setInterval(() => RoomsRepo.retryFailed((c) => rooms.get(c)), 5_000).unref?.()
 
 const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
-function newCode() {
+async function newCode() {
   for (;;) {
     let c = ''
     for (let i = 0; i < 5; i++) c += CODE_CHARS[Math.floor(Math.random() * CODE_CHARS.length)]
-    if (!RoomsRepo.has(c) && !rooms.has(c)) return c
+    if (!(await RoomsRepo.exists(c))) return c
   }
 }
 
@@ -179,15 +259,15 @@ export function setReady(room: Room, user: UserRow, ready: boolean): string | nu
 }
 
 /** Host, lobby only: swap the room's tale for a different random one (the "shake the snow globe" reroll). */
-export function rerollWay(room: Room, user: UserRow): string | null {
+export async function rerollWay(room: Room, user: UserRow): Promise<string | null> {
   if (room.state.status !== 'lobby') return 'The adventure has already begun'
   if (user.id !== room.hostId) return 'Only the host can shake the snow globe'
   if (room.customWay) return 'This tale was written just for you — it cannot be rerolled'
-  markSeen(user.id, room.wayId)
-  const next = pickFreshWay(user.id, [room.wayId])
+  await markSeen(user.id, room.wayId)
+  const next = await pickFreshWay(user.id, [room.wayId])
   if (!next) return 'No other tales on the shelf'
   const renamed = room.name === room.way.title
-  markSeen(user.id, next.id)
+  await markSeen(user.id, next.id)
   room.way = next; room.wayId = next.id; room.publicWay = stripWay(next)
   if (renamed) room.name = next.title
   const keptLog = room.state.log
@@ -199,81 +279,84 @@ export function rerollWay(room: Room, user: UserRow): string | null {
   return null
 }
 
-export function createRoom(user: UserRow, opts: { way: Way; customWay: boolean; name: string; pace: Pace; trickster: boolean }) {
-  const code = newCode()
+export async function createRoom(user: UserRow, opts: { way: Way; customWay: boolean; name: string; pace: Pace; trickster: boolean }): Promise<Room> {
+  const code = await newCode()
   const state = freshState(opts.way, opts.pace, opts.trickster)
   const now = Date.now()
   if (user.room_code !== code) memberGone(user.room_code, user.username)
-  UsersRepo.setRoom(user, code, false)
-  // room + stations + host's membership + users.room_code: one transaction (callers `await flushWrites()` before replying)
-  void RoomsRepo.create({ code, name: opts.name.slice(0, 40) || opts.way.title, wayId: opts.way.id, customWay: opts.customWay ? opts.way : null, hostId: user.id, createdAt: now, updatedAt: now, state }, user).catch(() => {})
-  rememberMember(code, user.id, false)
-  const room = loadRoom(code)!
-  log(room, 'system', `${user.username} lit the lanterns and opened the room.`)
-  void save(room, true)
-  return room
+  // room + stations + host's membership + users.room_code: ONE transaction
+  await RoomsRepo.create({ code, name: opts.name.slice(0, 40) || opts.way.title, wayId: opts.way.id, customWay: opts.customWay ? opts.way : null, hostId: user.id, createdAt: now, updatedAt: now, state }, user)
+  user.room_code = code
+  await withRoom(code, (room) => { log(room, 'system', `${user.username} lit the lanterns and opened the room.`) })
+  return (await readRoom(code))!
 }
 
-/** Current members; a finished room keeps its whole cast, even friends who have since moved on to a new tale. */
-export function members(room: Room): UserRow[] { return room.state.status === 'finished' ? castOf(room.code) : UsersRepo.inRoom(room.code) }
+/** Current members; a finished room keeps its whole cast, even friends who have since moved on to a new tale. (Loaded with the room.) */
+export function members(room: Room): UserRow[] { return room.cast }
+/** A user known to this room's operation (a member, or the host). */
+export const userOf = (room: Room, id: number): UserRow | undefined => room.users.get(id)
 
 /** A finished tale no longer holds its members: they may start or join a new one (the old room stays as their chronicle). */
-export function holdsMember(code: string | null | undefined): Room | null {
+export async function holdsMember(code: string | null | undefined): Promise<Room | null> {
   if (!code) return null
-  const room = loadRoom(code)
+  const room = await readRoom(code)
   return room && room.state.status !== 'finished' ? room : null
 }
 
-export function joinRoom(user: UserRow, code: string): { room: Room } | { error: string; status: number } {
-  const room = loadRoom(code)
-  if (!room) return { error: 'No room with that code', status: 404 }
-  if (user.room_code && user.room_code !== room.code) {
-    const other = holdsMember(user.room_code)
+export async function joinRoom(user: UserRow, code: string): Promise<{ room: Room } | { error: string; status: number }> {
+  if (user.room_code && user.room_code !== String(code).toUpperCase()) {
+    const other = await holdsMember(user.room_code)
     if (other) return { error: `You're already part of room ${user.room_code}. One username can join only one group — leave it first.`, status: 409 }
   }
-  if (user.room_code === room.code) return { room }
-  const ms = members(room)
-  if (ms.length >= MAX_MEMBERS) return { error: 'This room is full (6 friends max)', status: 409 }
-  if (room.state.status === 'finished') return { error: 'This adventure has already finished', status: 409 }
-  memberGone(user.room_code, user.username)
-  joinMember(user, room.code) // users.room_code + room_members in one transaction
-  if (!ms.some((m) => m.id === room.hostId)) room.hostId = user.id
-  if (room.state.status === 'playing') {
-    assignLateRole(room, user.username)
-    // greeted by the whole village the first time their socket opens (see arrive())
-    ;(room.state.arrivals ??= {})[user.username] = { day: room.state.day, at: Date.now(), greeted: false }
-  }
-  log(room, 'system', `${user.username} stomped the snow off their boots and joined!`)
-  save(room)
-  bus.refresh(room.code)
-  return { room }
+  const out = await withRoom(code, async (room): Promise<{ room: Room } | { error: string; status: number }> => {
+    if (user.room_code === room.code) return { room }
+    const ms = members(room)
+    if (ms.length >= MAX_MEMBERS) return { error: 'This room is full (6 friends max)', status: 409 }
+    if (room.state.status === 'finished') return { error: 'This adventure has already finished', status: 409 }
+    memberGone(user.room_code, user.username)
+    await RoomMembersRepo.join(user, room.code) // users.room_code + room_members in one transaction
+    room.cast = [...ms, user].sort((a, b) => a.id - b.id); room.users.set(user.id, user)
+    if (!ms.some((m) => m.id === room.hostId)) room.hostId = user.id
+    if (room.state.status === 'playing') {
+      assignLateRole(room, user.username)
+      // greeted by the whole village the first time their socket opens (see arrive())
+      ;(room.state.arrivals ??= {})[user.username] = { day: room.state.day, at: Date.now(), greeted: false }
+    }
+    log(room, 'system', `${user.username} stomped the snow off their boots and joined!`)
+    bus.refresh(room.code)
+    return { room }
+  })
+  return out ?? { error: 'No room with that code', status: 404 }
 }
 
-export function leaveRoom(user: UserRow): string | null {
+export async function leaveRoom(user: UserRow): Promise<string | null> {
   if (!user.room_code) return null
-  const room = loadRoom(user.room_code)
-  if (room && room.state.status === 'playing') return 'Your group is mid-adventure! One username stays with one group for the whole five-day event.'
-  UsersRepo.setRoom(user, null)
-  memberGone(user.room_code, user.username)
-  if (!room) return null
-  // a finished tale keeps its cast, roles and chronicle untouched: leaving just frees the player
-  if (room.state.status === 'finished') return null
-  forgetMember(room.code, user.id)
-  log(room, 'system', `${user.username} waved goodbye and left the group.`)
-  const rest = members(room)
-  if (room.hostId === user.id && rest.length) {
-    const online = bus.online(room.code)
-    const next = rest.find((m) => online.has(m.username)) ?? rest[0]!
-    room.hostId = next.id
-    hostOfflineSince.delete(room.code)
-    log(room, 'system', `👑 ${next.username} is now the host.`)
-  }
-  if (room.state.trickster === user.username) room.state.trickster = null
-  delete room.state.roles[user.username]
-  if (room.state.ready) delete room.state.ready[user.username]
-  save(room, true)
-  bus.refresh(room.code)
-  return null
+  const code = user.room_code
+  const out = await withRoom(code, async (room): Promise<string | null> => {
+    if (room.state.status === 'playing') return 'Your group is mid-adventure! One username stays with one group for the whole five-day event.'
+    await UsersRepo.setRoom(user, null)
+    memberGone(code, user.username)
+    // a finished tale keeps its cast, roles and chronicle untouched: leaving just frees the player
+    if (room.state.status === 'finished') return null
+    await RoomMembersRepo.remove(room.code, user.id)
+    log(room, 'system', `${user.username} waved goodbye and left the group.`)
+    room.cast = room.cast.filter((m) => m.id !== user.id)
+    const rest = members(room)
+    if (room.hostId === user.id && rest.length) {
+      const online = bus.online(room.code)
+      const next = rest.find((m) => online.has(m.username)) ?? rest[0]!
+      room.hostId = next.id
+      hostOfflineSince.delete(room.code)
+      log(room, 'system', `👑 ${next.username} is now the host.`)
+    }
+    if (room.state.trickster === user.username) room.state.trickster = null
+    delete room.state.roles[user.username]
+    if (room.state.ready) delete room.state.ready[user.username]
+    bus.refresh(room.code)
+    return null
+  })
+  if (out === null && user.room_code === code && !(await RoomsRepo.exists(code))) { await UsersRepo.setRoom(user, null); memberGone(code, user.username) } // the room is gone: free the player
+  return out
 }
 
 /** The previous tale's tree ornaments (one per solved station, in the solver's colours), oldest first. */
@@ -297,35 +380,35 @@ function keepsakeOf(room: Room): Keepsake {
  * carrying the old tree's ornaments; everyone still in the old room sees `nextRoom` and joins with one tap.
  * Pressing it again (or a second friend pressing it) joins that same room instead of making another.
  */
-export function startAgain(room: Room, user: UserRow): { room: Room; created: boolean } | { error: string; status: number } {
+export async function startAgain(room: Room, user: UserRow): Promise<{ room: Room; created: boolean } | { error: string; status: number }> {
   const s = room.state
   if (s.status !== 'finished') return { error: 'This tale is still being told — finish it first!', status: 409 }
-  const next = s.nextRoom ? loadRoom(s.nextRoom.code) : null
+  const next = s.nextRoom ? await readRoom(s.nextRoom.code) : null
   if (next && user.room_code === next.code) return { room: next, created: false }
-  const held = holdsMember(user.room_code)
+  const held = await holdsMember(user.room_code)
   if (held) return { error: `You're already part of room ${held.code}. One username can join only one group.`, status: 409 }
   if (next && next.state.status === 'lobby' && members(next).length < MAX_MEMBERS) {
-    const r = joinRoom(user, next.code)
+    const r = await joinRoom(user, next.code)
     return 'error' in r ? r : { room: r.room, created: false }
   }
   // a tale none of them has met yet (the old one included)
   const cast = members(room)
   const exclude = new Set<number>([room.wayId])
-  for (const m of cast) for (const id of seenWays(m.id)) exclude.add(id)
-  const way = pickFreshWay(user.id, [...exclude])
+  for (const m of cast) for (const id of await seenWays(m.id)) exclude.add(id)
+  const way = await pickFreshWay(user.id, [...exclude])
   if (!way) return { error: 'No tales left on the shelf', status: 500 }
-  markSeen(user.id, way.id)
+  await markSeen(user.id, way.id)
   const name = room.name === room.way.title ? way.title : room.name
-  const fresh = createRoom(user, { way, customWay: false, name, pace: s.pace, trickster: s.tricksterEnabled })
+  const fresh = await createRoom(user, { way, customWay: false, name, pace: s.pace, trickster: s.tricksterEnabled })
   const keep = keepsakeOf(room)
   if (keep.ornaments.length) {
-    fresh.state.keepsake = keep
-    log(fresh, 'system', `🎁 ${user.username} brought ${keep.ornaments.length} of last year's baubles from “${room.way.title}” for the tree.`)
+    await withRoom(fresh.code, (fr) => {
+      fr.state.keepsake = keep
+      log(fr, 'system', `🎁 ${user.username} brought ${keep.ornaments.length} of last year's baubles from “${room.way.title}” for the tree.`)
+    })
   }
-  save(fresh, true)
   s.nextRoom = { code: fresh.code, by: user.username, title: way.title, at: Date.now() }
   log(room, 'system', `🎄 ${user.username} shook the snow globe again — a new tale, “${way.title}”, is gathering in room ${fresh.code}.`)
-  save(room, true)
   toast(room, `🎄 ${user.username} started a new tale — join them!`, 'magic')
   bus.refresh(room.code)
   return { room: fresh, created: true }
@@ -337,17 +420,17 @@ const LOBBY_IDLE_MS = 10 * 60_000
 const lastOnline = new Map<string, number>()
 export function touchOnline(code: string) { lastOnline.set(code, Date.now()) }
 
-export function roomSummaries(): RoomSummary[] {
+export async function roomSummaries(): Promise<RoomSummary[]> {
   const now = Date.now()
-  return RoomsRepo.recent(60).map((r): RoomSummary | null => {
+  const rows = await RoomsRepo.openRooms(60)
+  return rows.map((r): RoomSummary | null => {
     const live = bus.online(r.code).size > 0
     if (!live && now - Math.max(lastOnline.get(r.code) ?? 0, r.updatedAt) > LOBBY_IDLE_MS) return null
-    const room = loadRoom(r.code)
-    if (!room) return null
-    const ms = members(room)
-    if (!ms.length || room.state.status === 'finished' || ms.length >= MAX_MEMBERS) return null
-    const host = UsersRepo.byId(room.hostId)
-    return { code: room.code, name: room.name, wayId: room.wayId, wayTitle: room.way.title, theme: room.way.theme, members: ms.length, status: room.state.status, host: host?.username ?? '?' }
+    const stock = r.wayTitle ? null : getWay(r.wayId)
+    const title = r.wayTitle ?? stock?.title, theme = (r.theme ?? stock?.theme) as 'light' | 'dark' | undefined
+    if (!title || !theme) return null
+    if (!r.members || r.status === 'finished' || r.members >= MAX_MEMBERS) return null
+    return { code: r.code, name: r.name, wayId: r.wayId, wayTitle: title, theme, members: r.members, status: r.status as RoomSummary['status'], host: r.hostName ?? '?' }
   }).filter((x): x is RoomSummary => x !== null).slice(0, 30)
 }
 
@@ -397,7 +480,7 @@ export function storyCtxFor(room: Room, lang: Lang): ai.StoryContext {
   return { ...ctx, lang, ...(v ? { way: v.way } : {}) }
 }
 /** A member switched language (PATCH /api/me): their socket gets a fresh snapshot with the tale in that language. */
-export function langChanged(code: string | null | undefined) { if (code && rooms.has(code)) bus.refresh(code) }
+export function langChanged(code: string | null | undefined) { if (code) bus.refresh(code) }
 /** English tale string -> its translation (clues, vote outcomes…), or the string itself. */
 const trStr = (v: WayView | null, text: string) => (v?.fwd.get(text) ?? text)
 /** Languages of the room's members (incl. offline ones, so kept pages get every translation). */
@@ -434,12 +517,13 @@ function allowLangJudge(userId: number): boolean {
 function translateChapter(room: Room, day: number, text: string) {
   for (const lang of roomLangs(room)) {
     if (lang === 'en') continue
-    void translateText(text, lang, { way: room.way, kind: 'a storybook chapter of the tale (keep the warm, witty novel voice)' }).then((t) => {
-      const c = room.state.chronicle.find((x) => x.day === day && x.text === text)
+    const code = room.code
+    void translateText(text, lang, { way: room.way, kind: 'a storybook chapter of the tale (keep the warm, witty novel voice)' }).then((t) => withRoom(code, (r) => {
+      const c = r.state.chronicle.find((x) => x.day === day && x.text === text)
       if (!t || !c) return
       ;(c.tr ??= {})[lang] = t
-      save(room); bus.refresh(room.code)
-    })
+      bus.refresh(code)
+    })).catch(() => {})
   }
 }
 /** Builds a scene in another language from the translated tale (null = keep English). */
@@ -490,23 +574,26 @@ function storyCutscene(room: Room, msg: { title: string; text: string; ambience?
     if (vr.lang === 'en' && locals.size && !langs.has('en')) continue // nobody reads the English page live; the kept page keeps the authored text
     let ctx: ai.StoryContext
     try { ctx = storyCtxFor(room, vr.lang) } catch { continue }
+    const code = room.code
     ai.narrateCutscene(ctx, kind, vr.base, 7_000).then((out) => {
       const personal = String(out ?? '').trim()
       if (!personal || personal === vr.base.trim()) return
       const text = vr.wrap(personal)
       if (text === vr.authored) return
-      // the kept page always gets the personal version (friends who were away read that one)…
-      const kept = room.state.scenes?.find((x) => x.id === id)
-      if (kept) {
-        if (vr.lang === 'en') kept.text = text.slice(0, SCENE_MAX_CHARS)
-        else { const tr = kept.tr?.[vr.lang]; if (tr) tr.text = text.slice(0, SCENE_MAX_CHARS) }
-        save(room); bus.refresh(room.code)
-      }
-      // …live pages only while they can still be swapped in (each language gets its own rewrite)
-      if (Date.now() - t0 <= 8_500) {
-        if (locals.size) sendLang(room, vr.lang, { t: 'cutscene:update', id, text })
-        else bus.broadcast(room.code, { t: 'cutscene:update', id, text })
-      }
+      return withRoom(code, (r) => {
+        // the kept page always gets the personal version (friends who were away read that one)…
+        const kept = r.state.scenes?.find((x) => x.id === id)
+        if (kept) {
+          if (vr.lang === 'en') kept.text = text.slice(0, SCENE_MAX_CHARS)
+          else { const tr = kept.tr?.[vr.lang]; if (tr) tr.text = text.slice(0, SCENE_MAX_CHARS) }
+          bus.refresh(code)
+        }
+        // …live pages only while they can still be swapped in (each language gets its own rewrite)
+        if (Date.now() - t0 <= 8_500) {
+          if (locals.size) sendLang(r, vr.lang, { t: 'cutscene:update', id, text })
+          else bus.broadcast(code, { t: 'cutscene:update', id, text })
+        }
+      })
     }).catch(() => { /* authored text stays */ })
   }
 }
@@ -563,7 +650,7 @@ const hostOfflineSince = new Map<string, number>()
 const hostTimers = new Map<string, Timer>()
 export function ensureHost(room: Room): boolean {
   const online = bus.online(room.code)
-  const host = UsersRepo.byId(room.hostId)
+  const host = userOf(room, room.hostId)
   const ms = members(room)
   if (host && host.room_code === room.code && online.has(host.username)) { hostOfflineSince.delete(room.code); return false }
   if (!host || host.room_code !== room.code) {
@@ -583,8 +670,7 @@ function scheduleHostCheck(code: string, inMs: number) {
   if (hostTimers.has(code)) return
   hostTimers.set(code, setTimeout(() => {
     hostTimers.delete(code)
-    const room = loadRoom(code)
-    if (room && room.state.status !== 'finished' && ensureHost(room)) bus.refresh(code)
+    void withRoom(code, (room) => { if (room.state.status !== 'finished' && ensureHost(room)) bus.refresh(code) }).catch((e) => console.error('[host]', e))
   }, Math.max(50, inMs + 20)))
 }
 
@@ -592,13 +678,14 @@ function scheduleHostCheck(code: string, inMs: number) {
  * Hub → game: someone's socket opened or closed. Starts the host-grace clock when the host is away and
  * lets an open vote close if everyone still here has voted.
  */
-export function onlineChanged(code: string) {
-  const room = rooms.get(code)
-  if (!room || room.state.status === 'finished') return
-  if (ensureHost(room)) bus.refresh(code)
-  maybeCloseVote(room)
-  // someone left: a smaller majority may already have rung the bonfire bell
-  if (room.state.bell) void maybeBellAdvance(room)
+export async function onlineChanged(code: string): Promise<void> {
+  await withRoom(code, async (room) => {
+    if (room.state.status === 'finished') return
+    if (ensureHost(room)) bus.refresh(code)
+    maybeCloseVote(room)
+    // someone left: a smaller majority may already have rung the bonfire bell
+    if (room.state.bell) await maybeBellAdvance(room)
+  })
 }
 
 // ---------------- snapshot ----------------
@@ -611,7 +698,7 @@ function readyOf(s: RoomState, ms: MemberState[]) {
 export function snapshot(room: Room, user: UserRow, includeWay = true, rows?: UserRow[], online?: Set<string>): RoomSnapshot {
   const s = room.state
   online ??= bus.online(room.code)
-  if (s.status === 'playing') buddySync(room, rows)
+  if (s.status === 'playing' && heldOf(room.code)?.room === room) buddySync(room, rows) // only inside an operation (reads never write); refreshes persist via buddyDirty()
   const ms: MemberState[] = (rows ?? members(room)).map((m) => ({
     userId: m.id, username: m.username, avatar: JSON.parse(m.avatar), roleId: s.roles[m.username] ?? null,
     online: online.has(m.username), isHost: m.id === room.hostId,
@@ -669,12 +756,13 @@ function openVoices(room: Room) {
   const v = voicesNow(room.way, day)
   ;(s.voices ??= {})[String(day)] = v.voices
   if (v.ai) return
-  ensureTaleVoices(room.way).then((tv) => {
+  const code = room.code
+  ensureTaleVoices(room.way).then((tv) => withRoom(code, (r) => {
     const got = tv?.days[String(day)]?.voices
-    if (!got?.length || room.state !== s || s.day !== day || s.phase !== 'vote') return
-    ;(s.voices ??= {})[String(day)] = got
-    save(room); bus.refresh(room.code)
-  }).catch(() => {})
+    if (!got?.length || r.state.day !== day || r.state.phase !== 'vote') return
+    ;(r.state.voices ??= {})[String(day)] = got
+    bus.refresh(code)
+  })).catch(() => {})
 }
 
 /** A one-line reason on my lantern (vote phase only; empty clears it). */
@@ -868,9 +956,10 @@ function scheduleDawn(room: Room) {
   const code = room.code, day = room.state.day
   dawnTimers.set(code, setTimeout(() => {
     dawnTimers.delete(code)
-    const r = loadRoom(code)
-    if (!r || r.state.day !== day) return
-    if (!maybeAutoDawn(r)) scheduleDawn(r) // long waits are chunked (setTimeout caps at ~24.8 days)
+    void withRoom(code, (r) => {
+      if (r.state.day !== day) return
+      if (!maybeAutoDawn(r)) scheduleDawn(r) // long waits are chunked (setTimeout caps at ~24.8 days)
+    }).catch((e) => console.error('[dawn]', e))
   }, Math.min(Math.max(50, at - Date.now() + 50), 2 ** 31 - 1)))
 }
 /** Opens the next day if the daily unlock has passed and nobody did. Returns true if it did. */
@@ -958,9 +1047,10 @@ function scheduleBell(room: Room) {
   const code = room.code, key = `${s.day}:${s.phase}`
   bellTimers.set(code, setTimeout(() => {
     bellTimers.delete(code)
-    const r = loadRoom(code)
-    if (!r?.state.bell || `${r.state.day}:${r.state.phase}` !== key) return
-    void maybeBellAdvance(r).then((moved) => { if (!moved) { bus.refresh(code); scheduleBell(r) } })
+    void withRoom(code, async (r) => {
+      if (!r.state.bell || `${r.state.day}:${r.state.phase}` !== key) return
+      if (!(await maybeBellAdvance(r))) { bus.refresh(code); scheduleBell(r) }
+    }).catch((e) => console.error('[bell]', e))
   }, Math.max(50, at - Date.now() + 50)))
 }
 
@@ -979,7 +1069,7 @@ export async function ringBell(room: Room, user: UserRow): Promise<string | null
   const t = bellTally(room)
   if (!again) {
     bus.broadcast(room.code, { t: 'bell', u: user.username, n: t.by.length, need: t.need })
-    const host = UsersRepo.byId(room.hostId)
+    const host = userOf(room, room.hostId)
     if (host && host.username !== user.username) {
       const what = s.phase === 'activities' ? 'gather for the vote' : s.phase === 'vote' ? 'close the vote' : s.phase === 'twist' ? (s.day >= 5 ? 'go to the finale' : 'turn the page') : 'reveal the ending'
       bus.sendTo(room.code, host.username, { t: 'toast', tone: 'magic', text: `🔔 ${user.username} rang the bonfire bell (${t.by.length}/${t.need}) — ready to ${what}?` })
@@ -1015,7 +1105,7 @@ function closeVote(room: Room) {
   const votes = s.votes[String(s.day)] ?? {}
   const tally = new Map<string, number>()
   for (const [u, o] of Object.entries(votes)) tally.set(o, (tally.get(o) ?? 0) + (isBuddyKey(u) ? BUDDY_VOTE_WEIGHT : 1))
-  const hostName = UsersRepo.byId(room.hostId)?.username
+  const hostName = userOf(room, room.hostId)?.username
   let best = d.vote.options[0]!
   let bestN = -1
   for (const o of d.vote.options) {
@@ -1044,13 +1134,14 @@ function closeVote(room: Room) {
   // AI chronicle in the background
   const day = s.day
   const ctx = storyCtx(room)
-  ai.chronicle(ctx, { clue: d.clue, twist: d.twist, voteOutcome: `${best.label}: ${best.outcome}${cq ? ` (It changes tomorrow: ${cq.line})` : ''}` }).then((chapter) => {
-    const text = buddyCredit(room, day, chapter)
-    s.chronicle = s.chronicle.filter((c) => c.day !== day).concat({ day, text }).sort((a, b) => a.day - b.day)
-    save(room); bus.refresh(room.code)
-    bus.broadcast(room.code, { t: 'toast', tone: 'magic', text: `📖 A new chapter was written in the storybook (Day ${day}).` })
-    translateChapter(room, day, text)
-  })
+  const code = room.code
+  ai.chronicle(ctx, { clue: d.clue, twist: d.twist, voteOutcome: `${best.label}: ${best.outcome}${cq ? ` (It changes tomorrow: ${cq.line})` : ''}` }).then((chapter) => withRoom(code, (r) => {
+    const text = buddyCredit(r, day, chapter)
+    r.state.chronicle = r.state.chronicle.filter((c) => c.day !== day).concat({ day, text }).sort((a, b) => a.day - b.day)
+    bus.refresh(code)
+    bus.broadcast(code, { t: 'toast', tone: 'magic', text: `📖 A new chapter was written in the storybook (Day ${day}).` })
+    translateChapter(r, day, text)
+  })).catch((e) => console.error('[chronicle]', e))
 }
 
 function finish(room: Room) {
@@ -1084,12 +1175,13 @@ function finish(room: Room) {
   const ctx = storyCtx(room)
   const d = today(room)
   buddyFinale(room, win)
-  ai.chronicle(ctx, { clue: d.clue, twist: '', voteOutcome: '', final: text }).then((chapter) => {
-    const t = buddyCredit(room, 6, chapter, true)
-    s.chronicle = s.chronicle.filter((c) => c.day !== 6).concat({ day: 6, text: t })
-    save(room); bus.refresh(room.code)
-    translateChapter(room, 6, t)
-  })
+  const code = room.code
+  ai.chronicle(ctx, { clue: d.clue, twist: '', voteOutcome: '', final: text }).then((chapter) => withRoom(code, (r) => {
+    const t = buddyCredit(r, 6, chapter, true)
+    r.state.chronicle = r.state.chronicle.filter((c) => c.day !== 6).concat({ day: 6, text: t })
+    bus.refresh(code)
+    translateChapter(r, 6, t)
+  })).catch((e) => console.error('[chronicle]', e))
 }
 
 export function vote(room: Room, user: UserRow, optionId: string): string | null {
@@ -1119,16 +1211,20 @@ function maybeCloseVote(room: Room): boolean {
   const here = ms.filter((m) => online.has(m.username))
   if (!here.length || !here.every((m) => votes[m.username]) || voteTimers.has(room.code)) return false
   const day = s.day
-  voteTimers.set(room.code, setTimeout(() => {
-    voteTimers.delete(room.code)
-    if (s !== room.state || s.phase !== 'vote' || s.day !== day) return
-    const on = bus.online(room.code)
-    const present = members(room).filter((m) => on.has(m.username))
-    const v = s.votes[String(day)] ?? {}
-    if (present.length && present.every((m) => v[m.username])) {
-      log(room, 'system', 'Everyone at the bonfire has voted — the embers decide.')
-      closeVote(room); save(room, true); bus.refresh(room.code)
-    }
+  const code = room.code
+  voteTimers.set(code, setTimeout(() => {
+    voteTimers.delete(code)
+    void withRoom(code, (r) => {
+      const st = r.state
+      if (st.phase !== 'vote' || st.day !== day) return
+      const on = bus.online(code)
+      const present = members(r).filter((m) => on.has(m.username))
+      const v = st.votes[String(day)] ?? {}
+      if (present.length && present.every((m) => v[m.username])) {
+        log(r, 'system', 'Everyone at the bonfire has voted — the embers decide.')
+        closeVote(r); bus.refresh(code)
+      }
+    }).catch((e) => console.error('[vote]', e))
   }, VOTE_GRACE_MS))
   return false
 }
@@ -1178,13 +1274,13 @@ export function payloadProblem(a: Activity, p: { answer?: unknown; success?: unk
 }
 
 export async function submitActivity(room: Room, user: UserRow, activityId: string, payload: { answer?: unknown; success?: unknown; score?: unknown }, opts?: { as?: string; onResult?: (r: SubmitOutcome) => void }): Promise<string | null> {
-  const s = room.state
+  let s = room.state
   const who = opts?.as ?? user.username
   const found = findActivity(room, activityId)
   if (!found) return 'Unknown activity'
   const { a, day } = found
   if (s.status !== 'playing' || s.phase !== 'activities' || day !== s.day) return 'This station is not open right now'
-  const st = s.activities[a.id]!
+  let st = s.activities[a.id]!
   if (st.status === 'done') return 'Already solved by your group!'
   if (st.status !== 'open') return 'This station has closed for the day'
   if (!members(room).some((m) => m.id === user.id)) return 'You are not part of this adventure'
@@ -1192,6 +1288,8 @@ export async function submitActivity(room: Room, user: UserRow, activityId: stri
   // A pet / companion never plays the hands-on stations, and nothing but a verified win may ever complete them.
   if (opts?.as && v === 'client') return 'That station can only be played in the village.'
 
+  // slow AI judging happens OUTSIDE the room lock (R.unlocked): afterwards the room is re-read, so re-point at its fresh state
+  const rebind = () => { s = room.state; st = s.activities[a.id]! }
   const reject = (message: string) => {
     bus.sendTo(room.code, user.username, { t: 'act:result', activityId: a.id, ok: false, by: who, message, meterDelta: 0 })
     opts?.onResult?.({ ok: false, message, meterDelta: 0 })
@@ -1238,7 +1336,7 @@ export async function submitActivity(room: Room, user: UserRow, activityId: stri
           if (!ok) ok = altMatch(answerAlts(room.way, a.id), String(ans ?? ''))
           if (!ok && langOf(user) !== 'en' && normAny(String(ans ?? '')).length > 1 && (s.hints['judge:' + a.id] ?? 0) < 8 && allowLangJudge(user.id)) {
             s.hints['judge:' + a.id] = (s.hints['judge:' + a.id] ?? 0) + 1
-            ok = await ai.judgeTranslatedAnswer(a.data.plaintext, String(ans), langOf(user))
+            ok = await unlocked(room, () => ai.judgeTranslatedAnswer(a.data.plaintext, String(ans), langOf(user))); rebind()
           }
           if (!ok) feedback = `The ice runes stay dark. (${encipher(a).wordLengths.join('-')} letters)`
           break
@@ -1256,7 +1354,7 @@ export async function submitActivity(room: Room, user: UserRow, activityId: stri
           const judgeable = lang === 'en' ? g.length > 1 && g.length < 80 : ga.length > 1 && ga.length < 80 && allowLangJudge(user.id)
           if (!ok && judgeable && aiCount < 8) {
             s.hints['judge:' + a.id] = aiCount + 1
-            ok = await ai.judgeRiddle(a.data.riddle, a.data.answer, a.data.accept, String(ans), lang)
+            ok = await unlocked(room, () => ai.judgeRiddle(a.data.riddle, a.data.answer, a.data.accept, String(ans), lang)); rebind()
           }
           break
         }
@@ -1301,7 +1399,7 @@ export async function submitActivity(room: Room, user: UserRow, activityId: stri
           const n = s.hints['judge:' + a.id] ?? 0
           if (n >= 24) { st.attempts -= 1; return reject('The art judges have gone for cocoa — try again in a little while.') }
           s.hints['judge:' + a.id] = n + 1
-          const verdict = await ai.judgeSketch(a.data.subject, a.data.features, img, langOf(user))
+          const verdict = await unlocked(room, () => ai.judgeSketch(a.data.subject, a.data.features, img, langOf(user))); rebind()
           if (verdict.unavailable) { st.attempts -= 1; s.hints['judge:' + a.id] = n; return reject('The art judges are away from their table right now — try again in a moment!') }
           ok = verdict.pass; feedback = verdict.feedback; score = verdict.score
           break
@@ -1316,7 +1414,7 @@ export async function submitActivity(room: Room, user: UserRow, activityId: stri
           const n = s.hints['judge:' + a.id] ?? 0
           if (n >= 24) { st.attempts -= 1; return reject('The crowd has gone hoarse — try again in a little while.') }
           s.hints['judge:' + a.id] = n + 1
-          const verdict = await ai.judgePitch(a.data.prompt, a.data.criteria, text, storyCtxFor(room, langOf(user)))
+          const verdict = await unlocked(room, () => ai.judgePitch(a.data.prompt, a.data.criteria, text, storyCtxFor(room, langOf(user)))); rebind()
           if (verdict.unavailable) { st.attempts -= 1; s.hints['judge:' + a.id] = n; return reject('The crowd is out getting cocoa right now — try your pitch again in a moment!') }
           ok = verdict.pass; feedback = verdict.feedback; score = verdict.score
           break
@@ -1349,9 +1447,10 @@ export async function submitActivity(room: Room, user: UserRow, activityId: stri
     log(room, 'success', `${st.by.join(' & ')} solved "${a.title}"${doubled ? ` with ${user.username}'s ${role!.name} knack (×2)` : ''}! +${delta} ${room.way.meter.name}`, who)
     // passive perks fire silently otherwise: credit the friend whose role helped
     if (doubled) toast(room, `${role!.emoji || '🔔'} ${user.username}'s ${role!.name} perk: ×2 — +${delta} ${room.way.meter.name}!`, 'good')
+    const qcode = room.code
     ai.narratorQuip(storyCtx(room), `${st.by.join(' and ')} just completed "${a.title}" (${a.story})`).then((line) => {
-      if (line) { log(room, 'ai', line); save(room); bus.refresh(room.code) }
-    })
+      if (line) return withRoom(qcode, (r) => { log(r, 'ai', line); bus.refresh(qcode) })
+    }).catch(() => {})
   } else {
     delta = -4
     s.meter = clamp(s.meter + delta)
@@ -1465,15 +1564,16 @@ export function patchShared(room: Room, user: UserRow, activityId: string, patch
  * coalesced: the first patch goes out at once, the rest within SHARED_EVERY_MS carry the latest state.
  */
 const SHARED_EVERY_MS = 60
-const sharedThrottle = new Map<string, { last: number; timer: Timer | null; by: string }>()
+const sharedThrottle = new Map<string, { last: number; timer: Timer | null; by: string; state: Record<string, unknown> }>()
 function broadcastShared(room: Room, activityId: string, by: string) {
   const key = `${room.code}:${activityId}`
+  const code = room.code
   let t = sharedThrottle.get(key)
-  if (!t) sharedThrottle.set(key, (t = { last: 0, timer: null, by }))
-  t.by = by
+  if (!t) sharedThrottle.set(key, (t = { last: 0, timer: null, by, state: {} }))
+  t.by = by; t.state = room.state.shared[activityId] ?? {} // the latest state just committed to the room (a relay buffer, not a source of truth)
   const flush = () => {
     t!.timer = null; t!.last = Date.now()
-    bus.broadcast(room.code, { t: 'act:shared', activityId, state: room.state.shared[activityId] ?? {}, by: t!.by })
+    bus.broadcast(code, { t: 'act:shared', activityId, state: t!.state, by: t!.by })
   }
   const wait = t.last + SHARED_EVERY_MS - Date.now()
   if (wait <= 0 && !t.timer) flush()
@@ -1579,7 +1679,8 @@ export async function hint(room: Room, user: UserRow, activityId: string): Promi
   log(room, 'ai', `${user.username} consulted the Snow Oracle about "${f.a.title}" (${free ? 'free, thanks to yesterday\'s choice' : '-2'})`, user.username)
   save(room); bus.refresh(room.code)
   if (reveal) return { hint: reveal }
-  return { hint: scrubHint(f.a, await ai.activityHint(storyCtxFor(room, langOf(user)), trActivity(room, langOf(user), f.a), n)) }
+  const ctxH = storyCtxFor(room, langOf(user)), actH = trActivity(room, langOf(user), f.a)
+  return { hint: scrubHint(f.a, await unlocked(room, () => ai.activityHint(ctxH, actH, n))) }
 }
 
 /** Levels 1-3 are nudges: if the model blurted the answer anyway, swap in the tale's own written hint. */
@@ -1667,6 +1768,17 @@ function buddyHello(room: Room, rows: UserRow[]) {
   log(room, 'system', `🤝 ${buddyWho(b)} fell into step beside ${u}.`)
 }
 
+/** True when buddySync(room) would change anything (so the caller persists it via withRoom instead of mutating a read-only copy). */
+export function buddyDirty(room: Room): boolean {
+  const s = room.state
+  if (s.status !== 'playing') return false
+  const ms = members(room)
+  const want = wantBuddy(ms.length, Object.values(s.companions ?? {}).length)
+  const b = s.buddy
+  if (!b) return ms.length === 1 && !!pickBuddy(room.way)
+  return b.on !== want.on
+}
+
 /** Create / dismiss / recall the buddy for who is here right now. Idempotent and cheap (snapshots call it). */
 export function buddySync(room: Room, rows?: UserRow[]) {
   const s = room.state
@@ -1716,8 +1828,10 @@ function buddyMorning(room: Room) {
 
 /** The player stepped into a station: one short aside (canned; now and then the villager's own AI voice). */
 function buddyStation(code: string, activityId: string, username: string) {
-  const room = rooms.get(code)
-  if (!room) return
+  void withRoom(code, (room) => buddyStationIn(room, activityId, username)).catch((e) => console.error('[buddy]', e))
+}
+function buddyStationIn(room: Room, activityId: string, username: string) {
+  const code = room.code
   const b = buddyOn(room)
   const s = room.state
   if (!b || s.phase !== 'activities' || !isTodayActivity(room, activityId) || s.activities[activityId]?.status === 'done') return
@@ -1739,11 +1853,12 @@ function buddyStation(code: string, activityId: string, username: string) {
   const ask = `(An aside, not a question: you are walking with ${username} and you have both just reached the station "${a.title}", a ${a.kind} puzzle. Say ONE short, warm, in-character line to ${username}, at most 14 words. No hints, no answers.)`
   let reply: Promise<string>
   try { reply = ai.npcChat(storyCtx(room), npc, username, ask, []).text } catch { reply = Promise.resolve('') }
-  Promise.race([reply, new Promise<string>((r) => setTimeout(() => r(''), 7_000))]).then((t) => {
-    if (room.state.buddy !== b || !b.on || room.state.day !== day || room.state.phase !== 'activities') return
-    buddySay(room, oneLine(t) ?? canned, 'station')
-  }, () => buddySay(room, canned, 'station'))
-  save(room)
+  const bName = b.name
+  Promise.race([reply, new Promise<string>((r) => setTimeout(() => r(''), 7_000))]).then((t) => withRoom(code, (r) => {
+    const cur = r.state.buddy
+    if (!cur || cur.name !== bName || !cur.on || r.state.day !== day || r.state.phase !== 'activities') return
+    buddySay(r, oneLine(t) ?? canned, 'station')
+  }), () => withRoom(code, (r) => { if (r.state.buddy?.on) buddySay(r, canned, 'station') })).catch(() => {})
 }
 
 /** A solve gets a cheer; a miss now and then gets a chin-up. */
@@ -1800,18 +1915,17 @@ function buddyCredit(room: Room, day: number, text: string, final = false): stri
 }
 
 // ---------------- idle cache eviction ----------------
-// Rooms nobody has had open for ROOM_EVICT_MS release every per-room side table (the room itself stays: repo/rooms.ts holds all of them)
+// Rooms nobody has had open for ROOM_EVICT_MS release every per-room side table (the rooms themselves live only in Postgres)
 // so a long-running server doesn't grow without bound.
 setInterval(() => {
   const now = Date.now()
-  for (const [code, room] of rooms) {
-    if (bus.online(code).size > 0 || saveTimers.has(code)) continue
-    const idle = now - (lastOnline.get(code) ?? room.createdAt)
-    if (idle < ROOM_EVICT_MS) continue
+  for (const [code, seen] of lastOnline) {
+    if (bus.online(code).size > 0) continue
+    if (now - seen < ROOM_EVICT_MS) continue
     hostOfflineSince.delete(code); clearTimeout(hostTimers.get(code)); hostTimers.delete(code)
     clearTimeout(voteTimers.get(code)); voteTimers.delete(code)
     actPresence.delete(code)
-    if (idle > LOBBY_IDLE_MS) lastOnline.delete(code)
+    lastOnline.delete(code)
   }
 }, 5 * 60_000).unref?.()
 

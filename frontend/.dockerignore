@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+*.log
+.git
+Dockerfile
+.dockerignore
+coverage

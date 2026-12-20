@@ -1,6 +1,6 @@
 /**
  * Repositories: ALL SQL lives here. Game / ws / mcp / routes code only calls these typed functions and never sees
- * the database handle. `initRepos()` migrates the schema and warms the in-memory caches the synchronous hot paths read.
+ * the database handle. `initRepos()` migrates the schema and warms the chat-id block and the translation memo tables. The database is the single source of truth (no state caches).
  */
 import { runMigrations, closeDb } from '../db'
 import * as WQ from './queue'
@@ -13,6 +13,7 @@ import { RoomsRepo } from './rooms'
 
 export { UsersRepo, RoomMembersRepo, TaleSeenRepo, ChatRepo, ChatTrRepo, TrCacheRepo, CompanionRepo, RoomsRepo }
 export { CHAT_KEEP } from './chat'
+export { snapshotOf, type StoredRoom, type Snapshot, type OpenRoomRow } from './rooms'
 export { flush as flushWrites } from './queue'
 
 const shutdownHooks: (() => void | Promise<void>)[] = []
@@ -23,7 +24,8 @@ let ready: Promise<void> | null = null
 export function initRepos(): Promise<void> {
   return (ready ??= (async () => {
     await runMigrations()
-    await Promise.all([UsersRepo.load(), RoomsRepo.load(), RoomMembersRepo.load(), TaleSeenRepo.load(), ChatRepo.load(), ChatTrRepo.load(), TrCacheRepo.load(), CompanionRepo.load()])
+    // no game / account state is cached: only the chat-id block and the two translation memo tables are warmed
+    await Promise.all([ChatRepo.load(), ChatTrRepo.load(), TrCacheRepo.load()])
   })())
 }
 
