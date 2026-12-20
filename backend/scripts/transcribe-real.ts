@@ -15,7 +15,7 @@ if (!up.OPENAI_API_KEY) { console.error('no OPENAI_API_KEY in backend/.env'); pr
 const port = pickPort(), db = await testDb('trreal'), B = `http://127.0.0.1:${port}`
 const env: Record<string, string> = {}
 for (const [k, v] of Object.entries(process.env)) if (v !== undefined && !/^OPENAI_/.test(k)) env[k] = v
-Object.assign(env, up, { PORT: String(port), DATABASE_URL: db, JWT_SECRET: randomBytes(24).toString('hex'), TRANSCRIBE_GAP_MS: '0', TRANSCRIBE_PER_MIN: '100' })
+Object.assign(env, up, { PORT: String(port), DATABASE_URL: db, BETTER_AUTH_SECRET: randomBytes(24).toString("hex"), TRANSCRIBE_GAP_MS: '0', TRANSCRIBE_PER_MIN: '100' })
 const p = Bun.spawn(['bun', '--no-env-file', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env, stdout: 'ignore', stderr: 'ignore' })
 const bye = () => { p.kill();}
 process.on('exit', bye)

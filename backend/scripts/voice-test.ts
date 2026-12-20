@@ -21,7 +21,7 @@ const baseEnv: Record<string, string> = {}
 for (const [k, v] of Object.entries(process.env)) if (v !== undefined && !/^OPENAI_/.test(k)) baseEnv[k] = v
 if (await fetch(B + '/api/health').then(() => true, () => false)) { console.error(`${B} is busy — set VOICE_PORT`); process.exit(2) }
 const backend = Bun.spawn(['bun', '--no-env-file', 'src/index.ts'], {
-  cwd: join(import.meta.dir, '..'), env: { ...baseEnv, PORT: String(PORT), DATABASE_URL: dbFile, JWT_SECRET: randomBytes(24).toString('hex') }, stdout: 'pipe', stderr: 'pipe',
+  cwd: join(import.meta.dir, '..'), env: { ...baseEnv, PORT: String(PORT), DATABASE_URL: dbFile, BETTER_AUTH_SECRET: randomBytes(24).toString("hex") }, stdout: 'pipe', stderr: 'pipe',
 })
 function cleanup() {
   backend.kill()

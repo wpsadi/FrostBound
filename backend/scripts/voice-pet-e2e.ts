@@ -16,7 +16,7 @@ const B = `http://127.0.0.1:${PORT}`
 const dbFile = await testDb('voicepet')
 const env: Record<string, string> = {}
 for (const [k, v] of Object.entries(process.env)) if (v !== undefined && !/^OPENAI_/.test(k)) env[k] = v
-Object.assign(env, { FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02', PORT: String(PORT), DATABASE_URL: dbFile, JWT_SECRET: randomBytes(24).toString('hex') })
+Object.assign(env, { FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02', PORT: String(PORT), DATABASE_URL: dbFile, BETTER_AUTH_SECRET: randomBytes(24).toString("hex") })
 if (await fetch(`${B}/api/health`).then(() => true, () => false)) { console.error(`port ${PORT} is busy — set VOICE_PORT`); process.exit(2) }
 const server = Bun.spawn(['bun', '--no-env-file', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env, stdout: 'pipe', stderr: 'pipe' })
 const serverLines: string[] = []

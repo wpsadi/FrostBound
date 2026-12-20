@@ -6,7 +6,7 @@ import { logger } from 'hono/logger'
 import type { ModelMessage } from 'ai'
 import { env } from './env'
 import { UsersRepo, initRepos, hookShutdownSignals, flushWrites } from './repo'
-import { login, issueToken, publicUser, requireAuth, userFromToken, type AuthEnv } from './auth'
+import { login, logout, auth, bearerOf, publicUser, requireAuth, userFromToken, type AuthEnv } from './auth'
 import { getWay, allWayIds, loadWays } from './ways'
 import { pickFreshWay, markSeen } from './game/talePicker'
 import * as R from './game/rooms'
@@ -65,23 +65,24 @@ registerStorybook(app)
 registerMcp(app)
 registerCompanionAct(app)
 
-// ---------- auth ----------
-const loginHits = new Map<string, number[]>()
+// ---------- auth (better-auth; see auth.ts) ----------
+// The public contract the frontend uses (/login auto-registers) are thin routes over better-auth's server API,
+// registered BEFORE better-auth's own handler so they win. `token` = the better-auth session token (Bearer).
 app.post('/api/auth/login', async (c) => {
-  const ip = c.req.header('x-forwarded-for')?.split(',')[0]?.trim() || 'local'
-  const now = Date.now()
-  const hits = (loginHits.get(ip) ?? []).filter((t) => now - t < 60_000)
-  if (hits.length >= 15) return c.json({ error: 'Too many attempts — have some cocoa and try again in a minute.' }, 429)
-  hits.push(now); loginHits.set(ip, hits)
-  if (loginHits.size > 5000) loginHits.clear()
+  const srv = c.env as { requestIP?: (r: Request) => { address: string } | null } | undefined
+  const ip = c.req.header('x-forwarded-for')?.split(',')[0]?.trim() || srv?.requestIP?.(c.req.raw)?.address || '127.0.0.1'
+  // abuse limit: better-auth's database-backed rateLimit (table rate_limit), keyed by IP + path
+  const limited = await auth.handler(new Request(new URL('/api/auth/rl/login', auth.options.baseURL).toString(), { method: 'POST', headers: { 'x-forwarded-for': ip } }))
+  if (limited.status === 429) return c.json({ error: 'Too many attempts — have some cocoa and try again in a minute.' }, 429)
   const body = (await c.req.json().catch(() => ({}))) as Record<string, any>
-  const r = await login(String(body.username ?? ''), String(body.password ?? ''))
+  const r = await login(String(body.username ?? ''), String(body.password ?? ''), ip)
   if ('error' in r) return c.json({ error: r.error }, 400)
-  const token = await issueToken(r.user)
-  return c.json({ token, user: publicUser(r.user), created: r.created, roomCode: r.user.room_code, roomStatus: await roomStatusOf(r.user.room_code) })
+  c.header('cache-control', 'no-store')
+  return c.json({ token: r.token, user: publicUser(r.user), created: r.created, roomCode: r.user.room_code, roomStatus: await roomStatusOf(r.user.room_code) })
 })
-/** Sign out. Auth is a stateless Bearer JWT held by the client, so this just acknowledges (the client drops its token). */
-app.post('/api/auth/logout', (c) => {
+/** Sign out: revokes the session row in Postgres (the token is dead for REST, WS and voice afterwards). */
+app.post('/api/auth/logout', async (c) => {
+  await logout(bearerOf(c))
   c.header('cache-control', 'no-store')
   return c.json({ ok: true })
 })
@@ -90,6 +91,34 @@ app.post('/api/auth/logout', (c) => {
 async function roomStatusOf(code: string | null): Promise<'lobby' | 'playing' | 'finished' | null> {
   return code ? (await R.readRoom(code))?.state.status ?? null : null
 }
+
+app.get('/api/auth/me', requireAuth, async (c) => {
+  const u = c.get('user')
+  // pastRooms: this user's earlier tales (newest first) for chronicle links; finished ones only
+  const pastRooms = (await Promise.all((await roomsOf(u.id)).filter((code) => code !== u.room_code).map((code) => R.readRoom(code))))
+    .filter((r): r is R.Room => !!r && r.state.status === 'finished')
+    .map((r) => ({ code: r.code, title: r.way.title, theme: r.way.theme, win: !!r.state.result?.win }))
+  return c.json({ user: publicUser(u), roomCode: u.room_code, roomStatus: await roomStatusOf(u.room_code), pastRooms })
+})
+app.post('/api/auth/avatar', requireAuth, async (c) => {
+  const u = c.get('user')
+  const b = (await c.req.json().catch(() => ({}))) as Record<string, any>
+  const hats = ['beanie', 'santa', 'antlers', 'top-hat', 'earmuffs', 'crown', 'none']
+  const hex = (s: unknown, d: string) => (typeof s === 'string' && /^#[0-9a-fA-F]{6}$/.test(s) ? s : d)
+  const cur = JSON.parse(u.avatar)
+  const look = { body: hex(b.body, cur.body), accent: hex(b.accent, cur.accent), hat: hats.includes(b.hat) ? b.hat : cur.hat, scarf: typeof b.scarf === 'boolean' ? b.scarf : cur.scarf }
+  await UsersRepo.setAvatar(u, JSON.stringify(look))
+  return c.json({ avatar: look })
+})
+
+// better-auth's own endpoints, allow-listed: sign-up / sign-in are ONLY via /login (username rules + game row), and
+// profile mutation (update-user, change-email, delete-user) is not exposed.
+const AUTH_ALLOW = new Set(['GET /ok', 'GET /get-session', 'POST /sign-out', 'POST /change-password', 'GET /list-sessions', 'POST /revoke-session', 'POST /revoke-sessions', 'POST /revoke-other-sessions'])
+app.on(['GET', 'POST'], '/api/auth/*', (c) => {
+  const p = new URL(c.req.url).pathname.slice('/api/auth'.length)
+  if (!AUTH_ALLOW.has(`${c.req.method} ${p}`)) return c.json({ error: 'Not found' }, 404)
+  return auth.handler(c.req.raw)
+})
 
 const authed = new Hono<AuthEnv>()
 authed.use('*', requireAuth)
@@ -104,25 +133,6 @@ authed.patch('/me', async (c) => {
     R.langChanged(u.room_code) // the room re-sends this player's tale / pages in the new language
   }
   return c.json({ user: publicUser(u) })
-})
-
-authed.get('/auth/me', async (c) => {
-  const u = c.get('user')
-  // pastRooms: this user's earlier tales (newest first) for chronicle links; finished ones only
-  const pastRooms = (await Promise.all((await roomsOf(u.id)).filter((code) => code !== u.room_code).map((code) => R.readRoom(code))))
-    .filter((r): r is R.Room => !!r && r.state.status === 'finished')
-    .map((r) => ({ code: r.code, title: r.way.title, theme: r.way.theme, win: !!r.state.result?.win }))
-  return c.json({ user: publicUser(u), roomCode: u.room_code, roomStatus: await roomStatusOf(u.room_code), pastRooms })
-})
-authed.post('/auth/avatar', async (c) => {
-  const u = c.get('user')
-  const b = (await c.req.json().catch(() => ({}))) as Record<string, any>
-  const hats = ['beanie', 'santa', 'antlers', 'top-hat', 'earmuffs', 'crown', 'none']
-  const hex = (s: unknown, d: string) => (typeof s === 'string' && /^#[0-9a-fA-F]{6}$/.test(s) ? s : d)
-  const cur = JSON.parse(u.avatar)
-  const look = { body: hex(b.body, cur.body), accent: hex(b.accent, cur.accent), hat: hats.includes(b.hat) ? b.hat : cur.hat, scarf: typeof b.scarf === 'boolean' ? b.scarf : cur.scarf }
-  await UsersRepo.setAvatar(u, JSON.stringify(look))
-  return c.json({ avatar: look })
 })
 
 // ---------- ways (compat: the storyline list for the lobby; random tales are the default now) ----------

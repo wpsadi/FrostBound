@@ -47,7 +47,7 @@ async function boot(tag: string, extra: Record<string, string>, withKey = true):
   const db = await testDb(tag)
   const env: Record<string, string> = {}
   for (const [k, v] of Object.entries(process.env)) if (v !== undefined && !/^OPENAI_/.test(k)) env[k] = v
-  Object.assign(env, { PORT: String(port), DATABASE_URL: db, JWT_SECRET: randomBytes(24).toString('hex') }, withKey ? { OPENAI_API_KEY: KEY, OPENAI_BASE_URL: `http://127.0.0.1:${MOCK}` } : {}, extra)
+  Object.assign(env, { PORT: String(port), DATABASE_URL: db, BETTER_AUTH_SECRET: randomBytes(24).toString("hex") }, withKey ? { OPENAI_API_KEY: KEY, OPENAI_BASE_URL: `http://127.0.0.1:${MOCK}` } : {}, extra)
   const p = Bun.spawn(['bun', '--no-env-file', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env, stdout: 'pipe', stderr: 'pipe' })
   const log: string[] = []
   for (const stream of [p.stdout, p.stderr]) (async () => { const dec = new TextDecoder(); let buf = ''; for await (const ch of stream as ReadableStream<Uint8Array>) { buf += dec.decode(ch); const ls = buf.split('\n'); buf = ls.pop()!; for (const l of ls) if (l.trim()) log.push(l) } })()

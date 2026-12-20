@@ -34,7 +34,7 @@ bun run dev                   # or: bun run start
 | `PORT` | listen port (default 4000) |
 | `FRONTEND_ORIGIN` | comma-separated allowed browser origins (CORS + WebSocket origin check); the first is the canonical frontend. Required in production |
 | `PUBLIC_URL` | the backend's own public URL (shown to AI companions as the MCP URL) |
-| `JWT_SECRET` | optional; otherwise generated into `backend/data/.jwt-secret` |
+| `BETTER_AUTH_SECRET` | required, >= 32 chars (better-auth signing secret) |
 
 ### 3. Frontend
 ```bash
@@ -48,7 +48,7 @@ bun run dev                   # or: bun run build && bun run start
 | `NEXT_PUBLIC_API_URL` | the backend's public URL, **build time**, required |
 | `SITE_URL` | public frontend origin for sitemap / canonical / share images (default `http://localhost:3000`) |
 
-Open http://localhost:3000, then type any username and password. Unknown usernames are registered on the spot (simple username/password matching with a JWT session, and no other account management).
+Open http://localhost:3000, then type any username and password. Unknown usernames are registered on the spot (simple username/password matching with a better-auth session (Bearer token), and no other account management).
 
 Example production layout: frontend `https://play.example.com` → `FRONTEND_ORIGIN=https://play.example.com`, backend `https://api.example.com` → `NEXT_PUBLIC_API_URL=https://api.example.com`, `PUBLIC_URL=https://api.example.com`. Your reverse proxy must pass WebSocket upgrades and not buffer `text/event-stream` on the backend host.
 
@@ -59,14 +59,14 @@ cp .env.example .env          # set POSTGRES_PASSWORD (+ OPENAI_API_KEY, public 
 docker compose up --build     # postgres + backend (:4000) + frontend (:3000)
 ```
 
-The backend migrates the database itself at boot. `NEXT_PUBLIC_API_URL` is inlined into the client bundle at build time, so re-run `docker compose up --build` (or `build frontend`) whenever it changes; `FRONTEND_ORIGIN` must list the site's public origin. Story caches and the generated JWT secret live in the `backend-data` volume.
+The backend migrates the database itself at boot. `NEXT_PUBLIC_API_URL` is inlined into the client bundle at build time, so re-run `docker compose up --build` (or `build frontend`) whenever it changes; `FRONTEND_ORIGIN` must list the site's public origin. Story caches and the generated data live in the `backend-data` volume.
 
 ## What's inside
 
 | Layer | Tech |
 |---|---|
 | Front-end | Next.js 16 App Router (route groups, layouts, loading/error boundaries, async params, `proxy.ts` route gate), React 19, three.js via @react-three/fiber + drei + postprocessing, Tailwind v4, zustand |
-| Back-end | Bun + Hono, PostgreSQL via Drizzle ORM (`backend/src/schema`, `backend/src/repo`), JWT (hono/jwt), Bun native WebSockets (pub/sub per room) |
+| Back-end | Bun + Hono, PostgreSQL via Drizzle ORM (`backend/src/schema`, `backend/src/repo`), better-auth, Bun native WebSockets (pub/sub per room) |
 | AI | Vercel AI SDK (`ai` + `@ai-sdk/openai`), model `gpt-6-luna` via the Responses API |
 | Audio | Pixabay-licensed music loops and procedural WebAudio SFX, with a procedural carol music-box fallback |
 

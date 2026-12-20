@@ -1,16 +1,12 @@
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { mkdirSync } from 'node:fs'
 import { join } from 'node:path'
-import { randomBytes } from 'node:crypto'
 
 export const DATA_DIR = join(import.meta.dir, '..', 'data')
 mkdirSync(DATA_DIR, { recursive: true })
 
-function jwtSecret(): string {
-  if (process.env.JWT_SECRET) return process.env.JWT_SECRET
-  const f = join(DATA_DIR, '.jwt-secret')
-  if (existsSync(f)) return readFileSync(f, 'utf8').trim()
-  const s = randomBytes(48).toString('hex')
-  writeFileSync(f, s, { mode: 0o600 })
+function authSecret(): string {
+  const s = (process.env.BETTER_AUTH_SECRET ?? '').trim()
+  if (s.length < 32) throw new Error('BETTER_AUTH_SECRET is required (>= 32 chars, e.g. `openssl rand -base64 48`) — set it in backend/.env')
   return s
 }
 
@@ -23,7 +19,7 @@ function requireDatabaseUrl(): string {
 export const env = {
   databaseUrl: requireDatabaseUrl(),
   port: Number(process.env.PORT ?? 4000),
-  jwtSecret: jwtSecret(),
+  authSecret: authSecret(),
   openaiKey: process.env.OPENAI_API_KEY ?? '',
   openaiBase: process.env.OPENAI_BASE_URL ?? 'https://api.openai.com/v1',
   model: process.env.AI_MODEL ?? 'gpt-6-luna',

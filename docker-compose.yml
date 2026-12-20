@@ -35,7 +35,7 @@ services:
       AI_MODEL: ${AI_MODEL:-gpt-6-luna}
       FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:3000}
       PUBLIC_URL: ${PUBLIC_URL:-}
-      JWT_SECRET: ${JWT_SECRET:-}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?set BETTER_AUTH_SECRET (>=32 chars)}
     volumes: ["backend-data:/app/data"]
     healthcheck:
       test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:4000/api/health || exit 1"]

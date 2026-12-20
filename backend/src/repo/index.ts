@@ -24,6 +24,7 @@ let ready: Promise<void> | null = null
 export function initRepos(): Promise<void> {
   return (ready ??= (async () => {
     await runMigrations()
+    await UsersRepo.importLegacy() // idempotent: pre-better-auth accounts -> better-auth user/account rows
     // no game / account state is cached: only the chat-id block and the two translation memo tables are warmed
     await Promise.all([ChatRepo.load(), ChatTrRepo.load(), TrCacheRepo.load()])
   })())

@@ -22,7 +22,7 @@ const sfx = Math.random().toString(36).slice(2, 5)
 type Srv = { B: string; stop(): void; logs: string[]; pid: number }
 async function boot(tag: string, env: Record<string, string>, envFile: boolean): Promise<Srv> {
   const port = pickPort(), db = await testDb(tag)
-  const p = Bun.spawn(['bun', ...(envFile ? [] : ['--no-env-file']), 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env: { ...env, PORT: String(port), DATABASE_URL: db, JWT_SECRET: randomBytes(24).toString('hex') }, stdout: 'pipe', stderr: 'pipe' })
+  const p = Bun.spawn(['bun', ...(envFile ? [] : ['--no-env-file']), 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env: { ...env, PORT: String(port), DATABASE_URL: db, BETTER_AUTH_SECRET: randomBytes(24).toString("hex") }, stdout: 'pipe', stderr: 'pipe' })
   const logs: string[] = []
   for (const s of [p.stdout, p.stderr]) (async () => { for await (const c of s as ReadableStream<Uint8Array>) logs.push(new TextDecoder().decode(c)) })()
   const B = `http://127.0.0.1:${port}`

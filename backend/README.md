@@ -13,6 +13,15 @@ bun run dev              # or: bun run start
 `DATABASE_URL` is **required** (the process refuses to start without it), e.g. `postgres://user:pass@127.0.0.1:5433/frostbound`.
 Migrations are applied automatically at startup (drizzle migrator, idempotent, guarded by an advisory lock).
 
+## Auth (better-auth)
+
+Sessions, accounts and rate limits are better-auth rows in Postgres (`src/schema/auth.ts`: `user`, `session`, `account`, `verification`, `rate_limit`), read on **every** request: no cookieCache, no secondaryStorage, no in-memory session maps.
+- `src/auth.ts` is the single seam: `userFromToken(token)` (REST `Authorization: Bearer`, `?token=` on `/ws` and `/voice`) -> `auth.api.getSession` -> game `users` row via `users.auth_user_id` (unique link; integer game ids unchanged).
+- Config: `username` + `bearer` plugins, placeholder emails `<username>@users.frostbound.invalid` (never mailed, verification off), bcrypt (`Bun.password`, cost 8) as the password algorithm so legacy hashes verify unchanged, 14-day sessions, rate limit storage `database`, `trustedOrigins` = `FRONTEND_ORIGIN`, `baseURL` = `PUBLIC_URL` (else `http://localhost:PORT`).
+- Public contract (unchanged): `POST /api/auth/login {username,password}` (auto-registers unknown names; returns `{token,user,created,roomCode,roomStatus}`; `token` is the better-auth session token), `POST /api/auth/logout` (deletes the session row), `GET /api/auth/me`, `PATCH /api/me`, `POST /api/auth/avatar`. Abuse limit: 15 logins/min/IP in better-auth's DB-backed limiter (429). better-auth's own handler is mounted at `/api/auth/*` with an allow-list (`ok`, `get-session`, `sign-out`, `change-password`, `list-sessions`, `revoke-*`); its public sign-up/sign-in are closed.
+- Legacy accounts: `UsersRepo.importLegacy()` (idempotent, runs at boot after migrations, and lazily at a user's first login) creates the better-auth `user` + credential `account` (copying the old `users.pass_hash` bcrypt hash) and links `auth_user_id`. `users.pass_hash` is now only that legacy source (new sign-ups store `''`). Manual run: `bun scripts/auth-import.ts`.
+- `BETTER_AUTH_SECRET` (>= 32 chars) is required. Test: `bun scripts/auth-e2e.ts`.
+
 ## Database layout
 
 ```

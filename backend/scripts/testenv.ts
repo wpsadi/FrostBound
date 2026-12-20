@@ -4,6 +4,7 @@
 // or with each other, and never spend tokens.
 import { mkdirSync } from 'node:fs'
 import { join } from 'node:path'
+import { randomBytes } from 'node:crypto'
 import { createTestDb } from './lib/testdb'
 
 // Static game data (ways/tr/voices) is read from the local files, not the CDN: offline and fast. Override with DATA_BASE_URL.
@@ -43,5 +44,5 @@ export async function testDb(_tag = ''): Promise<string> {
 export function aiOffEnv(extra: Record<string, string> = {}): Record<string, string> {
   const env: Record<string, string> = {}
   for (const [k, v] of Object.entries(process.env)) if (v !== undefined && !/^OPENAI_/.test(k)) env[k] = v
-  return Object.assign(env, { FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02' }, extra)
+  return Object.assign(env, { FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02', AUTH_LOGIN_RATE_MAX: '100000', BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET || randomBytes(24).toString('hex') }, extra)
 }
