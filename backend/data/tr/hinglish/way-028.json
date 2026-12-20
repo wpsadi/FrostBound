@@ -1,0 +1,1199 @@
+{
+ "id": 28,
+ "lang": "hinglish",
+ "at": 1797764245037,
+ "fields": {
+  "title": {
+   "h": "49a3496be369",
+   "t": "The Missing Sleigh Runner"
+  },
+  "tagline": {
+   "h": "d2369e6ec5be",
+   "t": "Barf mein ek kharonch, blueprint mein ek curve, aur Christmas ki ek bahut hi dagmagati test ride."
+  },
+  "setting.description": {
+   "h": "27ca69e4092b",
+   "t": "Barf se dhaka pahadi gaon, jahan chhe purane dost har Christmas par feast share karne, haath se bane gifts exchange karne, aur lantern ki roshni mein sleigh ride lene milte hain. Unki sleigh, Juniper, dost group ki hai; uske chamakte runners saalon se unhe gaon ke raaston par le jaate aaye hain."
+  },
+  "hook": {
+   "h": "26dfc689430d",
+   "t": "Dost apni Christmas Eve ride ke liye Juniper ko polish kar rahe hote hain, tab unhe pata chalta hai ki uska ek iron runner gayab hai—aur sleigh ab nashe mein dagmagati batakh ki tarah ek taraf jhuki hui hai. Ajeeb kharonchon ki lakeer gaon ke blacksmith ki taraf jaati hai, lekin har kisi ka alag theory hai ki bhaari piece kisne aur kyun hataya. Dost ek bhoola hua blueprint dhoondte hain, sahi samaan jama karte hain, aur party se pehle replacement bana lete hain. Aakhri test ride tak sach kisi jurm se kam, aur ek bahut hi inconvenient neki zyada lagta hai."
+  },
+  "premise.who": {
+   "h": "8df2b589e12b",
+   "t": "Tum aur tumhare dost chhe purane yaar ho, jo barf se dhake Pineglass Village mein Christmas feast share karne, haath se bane gifts exchange karne, aur apni pyari Juniper sleigh ko lantern ki roshni mein ride par le jaane ke liye phir se mile ho."
+  },
+  "premise.stakes": {
+   "h": "43e79884b6b9",
+   "t": "Ek runner gayab hai, Juniper nashe mein dagmagati batakh ki tarah ek taraf jhuki hai, aur Christmas Eve ride ka hona mushkil lag raha hai. Agar tum ise safe nahi bana paaye, toh doston ki yeh tradition rukni padegi."
+  },
+  "premise.goal": {
+   "h": "4d5a784996c6",
+   "t": "Paanch dinon mein trail follow karo, purane repair plan ko samjho, aur Christmas ke liye Juniper ko ready karne ka saara samaan jama karo. Ironwork hoga, teamwork hoga, aur umeed hai cocoa apne mug mein hi rahega."
+  },
+  "meter.name": {
+   "h": "e9a6fc7066c3",
+   "t": "Chulhe ki roshni"
+  },
+  "tokenName": {
+   "h": "190119557df1",
+   "t": "Runner ke clues"
+  },
+  "roles.0.name": {
+   "h": "c7e4ca2c3e16",
+   "t": "Tez nazar wala scout"
+  },
+  "roles.0.ability": {
+   "h": "e4dcd41910f9",
+   "t": "Har din ek baar, kisi bhi puzzle ke liye free hint maango; tum woh chhota sa nishaan dekh lete ho jiske paas se baaki sab guzar gaye."
+  },
+  "roles.0.bestFor": {
+   "h": "09fade6cdb3a",
+   "t": "Aise players jinhe chhoti details dhoondhna aur puzzles mein group ki madad karna pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "ae30fe2c7290",
+   "t": "Tum group ke detail-spotter ho, woh jo lanterns ko dekhte rehne ke bajaye ek chhota sa nishaan pakad leta hai. Jab trail ko dhyaan se padhna ho, tab yeh skill kaam aati hai."
+  },
+  "roles.1.name": {
+   "h": "c58221fb9218",
+   "t": "Gaon ka milansaar dost"
+  },
+  "roles.1.ability": {
+   "h": "8037742e79f7",
+   "t": "Har din NPCs se teen extra sawaal poochho; na jaane kaise har baat-cheet ke aakhir mein ek kaam ka kissa mil jaata hai."
+  },
+  "roles.1.bestFor": {
+   "h": "d5f1975b52e1",
+   "t": "Aise players jinhe cast se chat karna aur har kisi ki apni baat sunna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "de5eb309c805",
+   "t": "Tum milansaar baatein karne wale dost ho, jo ek chhoti si hello ko stall ke paas ek kahaani mein badal sakte ho. Raay se bhare gaon mein, tumhari aasan chat doston ko har kisi ki baat sunne mein madad karti hai."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa sambhaalne wala"
+  },
+  "roles.2.ability": {
+   "h": "d02692fd9054",
+   "t": "Roz ek baar, cozy cocoa break lekar 10 Chulhe ki roshni restore karo."
+  },
+  "roles.2.bestFor": {
+   "h": "068218e49264",
+   "t": "Aise players jo shared group meter ke liye ek halka sa safety net chahte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "f9e1c35e7ed2",
+   "t": "Tum group ke garam mugs aur samajhdari se liye gaye breaks ke champion ho, workshop thandi hone par bhi sabka hausla banaye rakhte ho. Cocoa break, teamwork ka chhupa hua kamaal ho sakta hai."
+  },
+  "roles.3.name": {
+   "h": "6b23dcd8a20e",
+   "t": "Yaadein sambhaalne wala"
+  },
+  "roles.3.ability": {
+   "h": "c3d086e3345d",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo; tumhari pocket notebook par kabhi cocoa nahi girta. Shayad."
+  },
+  "roles.3.bestFor": {
+   "h": "880a2014cba8",
+   "t": "Aise players jinhe saboot jama karna aur group ki khojon ko saamne rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "db710e7993a7",
+   "t": "Tum woh dost ho jo notes, sketches aur khojon ko sahi tarah se sambhaal kar rakhta hai, chahe baaki group festive samaan dekhkar bhatak jaaye. Tumhara saaf-suthra record sabko apni khoj milane mein madad karta hai."
+  },
+  "roles.4.name": {
+   "h": "e69b8a39cec3",
+   "t": "Taal ka sardar"
+  },
+  "roles.4.ability": {
+   "h": "79ee0e2faaee",
+   "t": "Roz ek baar, sequence ya rhythm puzzle se milne wala Chulhe ki roshni ka reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "7adf29e97b1b",
+   "t": "Aise players jinhe timing, musical patterns aur group ki ekdum sahi taal pasand hai."
+  },
+  "roles.4.storyRole": {
+   "h": "fc77f373b03a",
+   "t": "Tum woh ho jo doston ko ek hi beat par tap, sun aur kaam karwa sakte ho. Tumhari is skill se repair mein thoda music aur zaroori coordination aa jaata hai."
+  },
+  "roles.5.name": {
+   "h": "6ea1166d4f7f",
+   "t": "Raah dhoondhne wala"
+  },
+  "roles.5.ability": {
+   "h": "a4ed4a1cc151",
+   "t": "Timed puzzles mein 20% zyada time aur roz ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "304ec3daca32",
+   "t": "Aise players jinhe bheed-bhaad waale scenes explore karna aur timed challenges mein lead lena pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "972687fff650",
+   "t": "Tum woh dost ho jise busy scene explore karna aur usmein saaf raasta chunna sabse zyada pasand hai. Raaston par tumhari nazar group ko workshop ke bikhre samaan mein dhoondhne aur sleigh ki test preparations mein raasta nikaalne mein madad karti hai."
+  },
+  "npcs.0.title": {
+   "h": "b68e72940d8e",
+   "t": "Gaon ki lohaar"
+  },
+  "npcs.0.personality": {
+   "h": "8e071f390235",
+   "t": "Seedhi baat karne wali, apne hunar par naaz, aur tedhe hinge se turant dhyaan bhatak jaata hai."
+  },
+  "npcs.0.speechStyle": {
+   "h": "fb1df0fd138c",
+   "t": "Chhote jumle, phir khushi se: “Ab yeh hui na sahi curve!”"
+  },
+  "npcs.0.bio": {
+   "h": "7a011a686a18",
+   "t": "Garv se bhari Village Blacksmith Brinna Forgebell tedhe hinges par nazar rakhti hai aur achhe kaam par khushi se kehti hai, “Ab yeh hui na sahi curve!”; tum Juniper ki repairs ke zariye use jaante ho."
+  },
+  "npcs.0.wants": {
+   "h": "1a6438c2fb0f",
+   "t": "Woh chahti hai ki doston ki Christmas sleigh ride safe ho aur forge ka kaam ekdum sahi tareeke se ho."
+  },
+  "npcs.1.title": {
+   "h": "05e2539ce3cf",
+   "t": "Lantern theek karne wali"
+  },
+  "npcs.1.personality": {
+   "h": "dc1647c3554f",
+   "t": "Har kaam bareeki se karne wali, pyaar se pesh aane wali, aur dheela dhaaga dekhe bina use theek kiye aage nahi badh sakti."
+  },
+  "npcs.1.speechStyle": {
+   "h": "c85f8b26c233",
+   "t": "Naram, precise observations; aakhir mein kehti hai, “Lo. Ab toh pehle se hi behtar.”"
+  },
+  "npcs.1.bio": {
+   "h": "14e63ef4964e",
+   "t": "Lantern-Mender Tavi Threadneedle bahut bareeki se kaam karti hai aur dil ki warm hai, loose thread ko theek karne ke liye hamesha ready—bas ek pyaara sa “Lo. Ab toh pehle se hi behtar.” Gaon mein shayad hi koi lantern ho jo uski dekhbhaal se bach paaya ho."
+  },
+  "npcs.1.wants": {
+   "h": "5eef1b1c7ea4",
+   "t": "Woh chahti hai ki Christmas ki gathering ke liye gaon ke lanterns saaf-suthre tareeke se chamkein."
+  },
+  "npcs.2.title": {
+   "h": "3e63f5def430",
+   "t": "Market Runner aur Errand-Keeper"
+  },
+  "npcs.2.personality": {
+   "h": "c21c4462ff43",
+   "t": "Jhatpat, curious, aur hamesha kuch na kuch galat pocket mein rakhe hue."
+  },
+  "npcs.2.speechStyle": {
+   "h": "7bb80b509821",
+   "t": "Tez, cheerful baatein aur snacks ka lagataar hisaab."
+  },
+  "npcs.2.bio": {
+   "h": "49d6dce22602",
+   "t": "Market Runner aur Errand-Keeper Pip Alder stalls ke beech uchhalta-koodta rehta hai, snacks ka cheerful hisaab rakhta hai aur kuch na kuch hamesha galat pocket mein hota hai; gaon ke busy Christmas market se woh tumhe jaanta hai."
+  },
+  "npcs.2.wants": {
+   "h": "37c61c8b7513",
+   "t": "Woh apne Christmas ke saare kaam snacks miss kiye bina—ya madad karne ka mauka chhode bina—poore karna chahta hai."
+  },
+  "npcs.3.title": {
+   "h": "c3fc09a7b862",
+   "t": "Forge ki Billi"
+  },
+  "npcs.3.personality": {
+   "h": "ef4c9af1048a",
+   "t": "Shaant, naram panjon wali, aur pakka yakeen ki har garam jagah uske liye reserved hai."
+  },
+  "npcs.3.speechStyle": {
+   "h": "fc1712ba61ff",
+   "t": "Aahista palkein jhapkana, ek zor ki meow, aur kabhi-kabhi zaroori clue par panja rakh dena."
+  },
+  "npcs.3.bio": {
+   "h": "5760276ef81c",
+   "t": "Moss, Forge ki Billi, ke panje naram hain, palkein aahista jhapakti hain, aur use poora yakeen hai ki har garam jagah uske liye reserved hai; tumhe yeh billi Brinna ki forge ke paas milegi."
+  },
+  "npcs.3.wants": {
+   "h": "780d1ee2eeb4",
+   "t": "Moss ko sone ke liye ek garam jagah chahiye, behtar ho agar wahan kisi ka coat pehle se rakha ho."
+  },
+  "npcs.4.title": {
+   "h": "8f775e4fb7ed",
+   "t": "Clocktower ka Rakhwaala"
+  },
+  "npcs.4.personality": {
+   "h": "8ad4e27d836d",
+   "t": "Dramatic, surili, aur pakka yakeen ki har problem cue milte hi behtar ho jaati hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "c3ea96003ae2",
+   "t": "Bina koshish ke tukbandi kar leti hai aur aam khabron ka bhi grand andaaz mein introduction deti hai."
+  },
+  "npcs.4.bio": {
+   "h": "e31415c919ad",
+   "t": "Clocktower ki Rakhwaali Edda Bellweather aam khabron ka bhi grand, surila introduction deti hai aur kabhi-kabhi bina matlab ke tukbandi kar baithti hai; gaon ke upar tower ki ghantiyon ka khayal rakhna usi ka kaam hai."
+  },
+  "npcs.4.wants": {
+   "h": "138b3c39c415",
+   "t": "Woh chahti hai ki Christmas supper mein bilkul sahi festive flourish ho."
+  },
+  "npcs.5.title": {
+   "h": "7db8b9d0d452",
+   "t": "Sleigh-ride Guide"
+  },
+  "npcs.5.personality": {
+   "h": "39253e34c023",
+   "t": "Sabr se kaam lene wala, practical, aur jaanwaron se judi bekaar comparisons ka shaukeen."
+  },
+  "npcs.5.speechStyle": {
+   "h": "9cee08e4888d",
+   "t": "Shaant instructions ke baad aisa pun ki bas groan nikal jaaye."
+  },
+  "npcs.5.bio": {
+   "h": "8b224bd8d5c5",
+   "t": "Sleigh-ride Guide Oren Vale sabr se instructions deta hai, phir jaanwaron se judi aisi comparisons karta hai ki groan nikal jaaye; gaon ki har sleigh ride mein lagta hai woh zaroor hota hai."
+  },
+  "npcs.5.wants": {
+   "h": "085be3cdb9e7",
+   "t": "Woh chahta hai ki sab log safe, smooth ride ka maza lein aur cocoa haath mein liye hi pahunch jaayein."
+  },
+  "trickster.name": {
+   "h": "69d0e2a2c52f",
+   "t": "Pocket ki Jingle"
+  },
+  "trickster.pranks.0": {
+   "h": "2b11612e6a1d",
+   "t": "Ek player ka mitten uthakar doosre mitten ke hook par rakho, saath mein ek chhota sa note: “Dono ek doosre ko miss kar rahe the.”"
+  },
+  "trickster.pranks.1": {
+   "h": "24da2d877610",
+   "t": "Jab bhi koi “runner” kahe, ek lantern ko hilao, jaise woh haan mein sar hila raha ho."
+  },
+  "trickster.pranks.2": {
+   "h": "aa0b44149244",
+   "t": "Pinecones ka ek bilkul harmless raasta chhod do, jo cocoa ki ketli ke paas jaakar khatam ho."
+  },
+  "trickster.pranks.3": {
+   "h": "1bc2c32a15ce",
+   "t": "Workshop ke khaali tool drawers par lage do labels aapas mein badal do; dono tools bench par safely hi rahenge."
+  },
+  "days.0.title": {
+   "h": "00bffaf33290",
+   "t": "Ek Taang Par Sleigh"
+  },
+  "days.0.locationName": {
+   "h": "e83f1532b502",
+   "t": "Juniper Sleigh Workshop"
+  },
+  "days.0.event": {
+   "h": "2e0e00c6a7d9",
+   "t": "Pala workshop ki khidkiyon par pankh jaisi parat bana deta hai, aur cocoa ki bhaap Juniper ki peetal ki ghantiyon ke ird-gird ghoomti hai. Ek runner gayab hai; sleigh tedhe angle par khadi hai, aur ek akela screw uske neeche dheere-dheere gol-gol ghoom raha hai. Baahar, barf par ghisne ke taaze nishaan hain—phir woh ek shak ki had tak saaf-suthre pinecone ke neeche ruk jaate hain."
+  },
+  "days.0.goal": {
+   "h": "fa5d463f42cf",
+   "t": "Juniper workshop ko chhaano, pata lagao kya gayab hai, aur ghisne ke nishaan follow karne ke liye taiyaar ho jao."
+  },
+  "days.0.clue": {
+   "h": "83a0b13ecef2",
+   "t": "Ek runner sach mein gayab hai. Uska hardware safai se nikaala gaya tha, aur canvas ki ek patti par lohe ki taazi dhool chipki hai; baahar ghisne ke nishaan itne sankre hain ki market ki haath-gaadi se nahi ban sakte."
+  },
+  "days.0.twist": {
+   "h": "550385969dc4",
+   "t": "Thandi hawa ka jhonka shutters ko khadkhadata hai. Workshop ke darwaaze ke neeche se ghisne ke nishaan square ki taraf jaari hain, jahan barf ko ek seedhi, sochi-samjhi lakeer mein hataaya gaya hai."
+  },
+  "days.0.vote.question": {
+   "h": "d4cd5fe014bc",
+   "t": "Dost trail ko kaise follow karein?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "0f1b8f89f710",
+   "t": "Ghisne ke nishaan saath milkar follow karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "c05e97511738",
+   "t": "Group square ke paar sabse saaf lakeer ko follow karta hai aur sabke footprints ko aapas mein compare karna aasaan rakhta hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "49190c46d655",
+   "t": "Pehle market ke stalls se poochho"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "b359063c4166",
+   "t": "Pip square ka gingerbread map nikaalta hai; scale ke hisaab se nahi hai, par khaane mein delicious hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "b467959d8d68",
+   "t": "Saare snowbanks ek saath chhaano"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "f0667709bdd1",
+   "t": "Dost teen pinecones aur ek mitten dhoondh lete hain, par thodi der ke liye ek doosre se bichhad jaate hain."
+  },
+  "days.0.activities.0.title": {
+   "h": "4ac8b0eeb9ff",
+   "t": "Workshop ki Bikhri Cheezon ki Talaash"
+  },
+  "days.0.activities.0.story": {
+   "h": "34b7eec32c2d",
+   "t": "Bench mittens, extra bells, chamakte ornaments aur itni ribbon ke neeche daba hai ki ek cottage lapet do. Cocoa thanda hone se pehle kaam ki cheezein dhoondho."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "fad93e167f06",
+   "t": "Room mein diye gaye objects dhoondho. Jeetne ke liye listed chhe items mein se kam se kam paanch collect karo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "02469f591a44",
+   "t": "Dost runner ke dheele hardware ko ikattha karte hain aur canvas ki ek patti dhoondhte hain, jis par taaza iron dust laga hai."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "471bcb8908dd",
+   "t": "Sirf paanch objects chahiye, aur hidden items ke highlights zyada aasaani se dikhte hain."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "d47bb5ab089a",
+   "t": "Do search teams mein bant jao; room mein extra bikhri cheezein hain aur timer chhota hai."
+  },
+  "days.0.activities.0.why": {
+   "h": "db318373d349",
+   "t": "Bikhri hui workbench par kaam ka hardware aur dost ke aane se pehle kya hua, uske chhote-chhote nishaan mil sakte hain."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "9a2cfb842d67",
+   "t": "Juniper ki bikhri hui workshop, jismein paalon se dhaki khidkiyan, dhuaan chhodta stove aur upar jhoolte lanterns hain."
+  },
+  "days.0.activities.1.title": {
+   "h": "b2f4d734833d",
+   "t": "Kya Gayab Ho Gaya?"
+  },
+  "days.0.activities.1.story": {
+   "h": "c96d4198ef01",
+   "t": "Sleigh ke tool tin mein chhupa ek note paheli ki tarah likha hai, shayad kisi aise insaan ne jo maanta hai ki har repair mein thoda style zaroori hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "12eaebf78b69",
+   "t": "Paheli mein bataye gaye object ka naam type karo. Koi bhi accepted answer chalega."
+  },
+  "days.0.activities.1.winText": {
+   "h": "70c8bf5b429f",
+   "t": "Dost missing part ka naam bata dete hain—bell, brake ya ajeeb shape wala serving spoon nahi."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "8680b1dd73f2",
+   "t": "Group ko zyada aasaan hint aur answer type karne ke liye extra time milta hai."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "273c257d721d",
+   "t": "Paheli wahi rehti hai; submit karne se pehle players milkar answers soch sakte hain."
+  },
+  "days.0.activities.1.why": {
+   "h": "ee650076bb37",
+   "t": "Note ki paheli dost ko missing part ka naam batane mein madad karti hai, usse pehle ki woh decide karein ki kaise dhoondhna hai."
+  },
+  "days.0.activities.1.data.riddle": {
+   "h": "b925d978e551",
+   "t": "Main sleigh ka lamba, chamakta shoe hoon; barf ko chhoota aur raasta dikhata hoon. Mere jode mein se ek nazron se ojhal hai— aaj raat kaunsa part missing hai?"
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "afe4b258b508",
+   "t": "Us metal part ke baare mein socho jo barf par phisal kar chalta hai."
+  },
+  "days.0.activities.2.title": {
+   "h": "2db16ec033c4",
+   "t": "Sleigh ke Pair Gino"
+  },
+  "days.0.activities.2.story": {
+   "h": "bfab4f9d6c82",
+   "t": "Dost runner ke dheele fittings ko jhoolte lantern ke neeche phaila dete hain, cushion-maker ke extra buttons ke dher ke beech. Dhyaan se ginne par pata chalega ki runner ke saath har gear-shape fitting theek se nikali gayi thi ya nahi."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "ebbbe1d995d2",
+   "t": "Bikhre parts mein gear-shape runner fittings gino, extra buttons ko chhodkar. Gears ki ginti daalo."
+  },
+  "days.0.activities.2.winText": {
+   "h": "1f293e460d16",
+   "t": "Har gear-shape fitting ka hisaab mil gaya: runner le jaane wale ne use bina ek bhi piece khoye, saaf-suthre tareeke se unbolt kiya."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "2dff55de590a",
+   "t": "Scene mein dhyaan bhatkane wale buttons kam hain aur ginti ek baar aur check kar sakte ho."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "b6271d5dbeea",
+   "t": "Scene mein aur extra buttons hain, toh ginti ko do teams mein baanto aur totals compare karo."
+  },
+  "days.0.activities.2.why": {
+   "h": "dbd20645da53",
+   "t": "Gear-shape fittings ginne se pata chalta hai ki runner ka hardware dhyaan se, ek-ek piece karke nikala gaya tha ya nahi."
+  },
+  "days.0.activities.2.data.question": {
+   "h": "1feb86dec2a7",
+   "t": "Gear-shape runner fittings kitni hain?"
+  },
+  "days.1.title": {
+   "h": "6165b9e4e331",
+   "t": "Forge tak ke Khurach ke Nishaan"
+  },
+  "days.1.locationName": {
+   "h": "49f06f83acd9",
+   "t": "Bellowside Square"
+  },
+  "days.1.event": {
+   "h": "4f7e44a5a968",
+   "t": "Square mein cinnamon buns aur garam iron ki khushboo hai, aur lanterns ki ladiyan barf se dhake stalls ke upar jhool rahi hain. Khurach ke nishaan gingerbread cart ke chakkar kaat-te hain, blacksmith ke sign ke paas se guzarte hain aur Brinna Forgebell ki workshop ke darwaaze par khatam hote hain. Brinna aah bharte hue darwaaza kholti hai: “Agar tum runner ke baare mein aaye ho, toh pehle mujhe chai khatam karne do.”"
+  },
+  "days.1.recap": {
+   "h": "f36e55d723aa",
+   "t": "Juniper ka ek runner missing hai, aur workshop mein iron dust lagi canvas ki ek patti milti hai. Taaza khurach ke nishaan darwaaze se Bellowside Square ki taraf jaate hain."
+  },
+  "days.1.goal": {
+   "h": "e82a1fe42da8",
+   "t": "Square mein khurach ke nishaan follow karo aur jo mile uska gaon waalon ki baaton se muqabla karo."
+  },
+  "days.1.clue": {
+   "h": "96e2afb13668",
+   "t": "Brinna kehti hai ki usne runner ko apni padded cart par le jaaya tha. Woh chori nahi hua tha: hairline crack dekhkar usne use nikaal diya, phir purana blueprint sambhaal kar rakha taaki woh dost ko sahi repair dikha sake."
+  },
+  "days.1.twist": {
+   "h": "7a4298b6bb80",
+   "t": "Ek shutter khulkar zor se bajta hai, aur forge mein blueprint cabinet dikh jaata hai. Brinna maanti hai ki us par bell-lock hai: “Maine yeh saalon pehle set kiya tha. Dhun bhool gayi thi—par itna yaad hai ki billi ko isse chidh machti thi.”"
+  },
+  "days.1.vote.question": {
+   "h": "51e699dca0ad",
+   "t": "Brinna ki baat par dost ko kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "c86271eef081",
+   "t": "Us par bharosa karke blueprint cabinet dekho"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "12adcaed8a01",
+   "t": "Brinna sahi repair plan banane ke liye forge khol deti hai aur sawaalon ke jawaab dene ko raazi ho jaati hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "60c2468db346",
+   "t": "Pip se kaho ki woh trail dobara follow kare"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "8cd6c0a7b53d",
+   "t": "Pip trail dobara follow karta hai aur raaste mein dekhe har pastry ke baare mein bolta jaata hai; team ko dobara dhyaan se dekhne ka faayda hota hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "fb7d58a3e55a",
+   "t": "Brinna par runner ko hamesha ke liye chhupane ka ilzaam lagao"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "fb53001f8934",
+   "t": "Brinna itni shaant nazar se dekhti hai ki bellows ko bhi sharm aa jaati hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "3a1907fc9fe3",
+   "t": "Square se guzarta raasta"
+  },
+  "days.1.activities.0.story": {
+   "h": "c00432c484fd",
+   "t": "Market ki barfili zameen par khurach ke nishaan bane hain, jo stalls aur thode naraaz snowman ke beech se ghoomte hue jaate hain. Raasta follow karke Brinna ke forge tak pahuncho, bina bhatke."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "5b3a93619bff",
+   "t": "Tiles ko ghumao ya slide karo, taaki workshop ke entrance ko Brinna ke forge se jod sako."
+  },
+  "days.1.activities.0.winText": {
+   "h": "bdd68272ccee",
+   "t": "Raasta seedha forge tak jaata hai, jahaan khurach ke nishaan padded cart par ghaseete gaye runner se match karte hain."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "269870902d77",
+   "t": "Chhota aur kam uljha hua raasta layout use karo, aur zyada moves allow karo."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "f412438ed0c2",
+   "t": "Players ek saath raaste ke do sections par kaam kar sakte hain; layout mein extra turns hain aur spare moves kam hain."
+  },
+  "days.1.activities.0.why": {
+   "h": "b3b57641f11b",
+   "t": "Busy square mein nishaan follow karne se doston ko wahan tak ka saaf raasta milta hai jahaan trail khatam hota hai."
+  },
+  "days.1.activities.0.data.from": {
+   "h": "f42ffce104bd",
+   "t": "Workshop ka archway"
+  },
+  "days.1.activities.0.data.to": {
+   "h": "998428adfc8f",
+   "t": "Brinna ka forge"
+  },
+  "days.1.activities.1.title": {
+   "h": "0636270f3380",
+   "t": "Blacksmith ka bayaan"
+  },
+  "days.1.activities.1.story": {
+   "h": "727075db4653",
+   "t": "Brinna mug ke ird-gird haath sekte hue nishaanon ke baare mein batati hai. Pip har jawaab mein snack se judi koi baat jodne ki koshish karta rehta hai."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "ecf6de1c0920",
+   "t": "Trail aur characters ke bayaan ka use karke chaar sawaalon ke jawaab do. Har sawaal ke liye sabse sahi jawaab chuno."
+  },
+  "days.1.activities.1.winText": {
+   "h": "51df0e1d238a",
+   "t": "Jawaabon se pata chalta hai ki runner ko ek tang padded cart par sambhaal kar le jaya gaya tha, kisi guzarti wagon ne chori nahi kiya."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "62cd41764278",
+   "t": "Group ko extra time aur har sawaal ke liye ek optional, halka sa hint milta hai."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "31879d78f101",
+   "t": "Sawaalon ko do teams mein baanto, phir submit karne se pehle jawaab compare karo."
+  },
+  "days.1.activities.1.why": {
+   "h": "898f71a7328b",
+   "t": "Brinna ka bayaan aur trail ki details runner ke raaste ko square ke baaki traffic se alag pehchanne mein madad karte hain."
+  },
+  "days.1.activities.1.data.questions.0.q": {
+   "h": "9f4c1180347d",
+   "t": "Khurach ka trail kahaan khatam hua?"
+  },
+  "days.1.activities.1.data.questions.0.options.0": {
+   "h": "1b37d36013d3",
+   "t": "Brinna ke forge par"
+  },
+  "days.1.activities.1.data.questions.0.options.1": {
+   "h": "17154ad0bea6",
+   "t": "Jami hui jheel par"
+  },
+  "days.1.activities.1.data.questions.0.options.2": {
+   "h": "17cf09f30638",
+   "t": "Clocktower par"
+  },
+  "days.1.activities.1.data.questions.0.options.3": {
+   "h": "199ad168a1e1",
+   "t": "Bakery ke oven par"
+  },
+  "days.1.activities.1.data.questions.0.explain": {
+   "h": "ef90719fc0d1",
+   "t": "Nishaan blacksmith ki workshop ke darwaaze par khatam hote hain."
+  },
+  "days.1.activities.1.data.questions.1.q": {
+   "h": "6bf2fba44afe",
+   "t": "Runner ke ird-gird kya lapeta gaya tha?"
+  },
+  "days.1.activities.1.data.questions.1.options.0": {
+   "h": "3c71590531a0",
+   "t": "Wool ka muffler"
+  },
+  "days.1.activities.1.data.questions.1.options.1": {
+   "h": "ac17c63c2c9c",
+   "t": "Canvas ki ek patti"
+  },
+  "days.1.activities.1.data.questions.1.options.2": {
+   "h": "32f045c65f1a",
+   "t": "Paper ka map"
+  },
+  "days.1.activities.1.data.questions.1.options.3": {
+   "h": "03c39463d5f4",
+   "t": "Ghantiyon ki ek ladi"
+  },
+  "days.1.activities.1.data.questions.1.explain": {
+   "h": "2cc4f3614edd",
+   "t": "Tavi ne lambi cheez ke ird-gird canvas dekha tha, aur group ko iron dust laga canvas mila."
+  },
+  "days.1.activities.1.data.questions.2.q": {
+   "h": "60b434cbcbe1",
+   "t": "Market ke paas trail kis wajah se gumraah kar raha tha?"
+  },
+  "days.1.activities.1.data.questions.2.options.0": {
+   "h": "45f4bdc4fa00",
+   "t": "Pip ki gingerbread cart"
+  },
+  "days.1.activities.1.data.questions.2.options.1": {
+   "h": "7c07f555b2dc",
+   "t": "Hiranon ka jhund"
+  },
+  "days.1.activities.1.data.questions.2.options.2": {
+   "h": "b17b87e26180",
+   "t": "Giri hui ghadi"
+  },
+  "days.1.activities.1.data.questions.2.options.3": {
+   "h": "5825ee342cd6",
+   "t": "Candles ki ek line"
+  },
+  "days.1.activities.1.data.questions.2.explain": {
+   "h": "92934e77696f",
+   "t": "Pip gingerbread deliver karne ke liye handcart use karta tha, lekin uske nishaan runner trail se zyada chaude hain."
+  },
+  "days.1.activities.1.data.questions.3.q": {
+   "h": "9d51248ec6c4",
+   "t": "Brinna ne runner ke baare mein kya kaha?"
+  },
+  "days.1.activities.1.data.questions.3.options.0": {
+   "h": "7010f531798c",
+   "t": "Use sambhaal kar le jaya gaya tha"
+  },
+  "days.1.activities.1.data.questions.3.options.1": {
+   "h": "7ec69d0fad86",
+   "t": "Woh forge mein pighal gaya"
+  },
+  "days.1.activities.1.data.questions.3.options.2": {
+   "h": "bbc47b682a33",
+   "t": "Use chai ke badle de diya gaya"
+  },
+  "days.1.activities.1.data.questions.3.options.3": {
+   "h": "07f78d33e750",
+   "t": "Woh kabhi Juniper ka tha hi nahi"
+  },
+  "days.1.activities.1.data.questions.3.explain": {
+   "h": "27a27b744286",
+   "t": "Tang padded-cart ke nishaan aur Brinna ka bayaan, dono sambhaal kar le jaane ki taraf ishara karte hain."
+  },
+  "days.1.activities.2.title": {
+   "h": "7a73aba4d027",
+   "t": "Nishaan, Tools aur Materials"
+  },
+  "days.1.activities.2.story": {
+   "h": "1f626a779538",
+   "t": "Brinna scrape marks ke chaar rubbings, mumkin tools aur materials ke saath rakhti hai. Dost ko har nishaan us ek cheez se match karna hai jisne woh banaya ho sakta hai."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "be12dba6f7b6",
+   "t": "Investigation ke clues use karke har scrape pattern ko uske ekdum sahi tool ya material par drag karo. Chaaro pairs banao."
+  },
+  "days.1.activities.2.winText": {
+   "h": "21c158e7d53f",
+   "t": "Har scrape pattern apne maker se match ho jaata hai, aur trail ki kahaani samajh aane lagti hai."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "20605bb62a75",
+   "t": "Sirf teen pairs use hote hain aur descriptions mein pehchaan ke liye extra detail hai."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "3f0926b05be8",
+   "t": "Do teams alag-alag pairs solve karti hain, phir chaaro matches check karne ke liye milti hain."
+  },
+  "days.1.activities.2.why": {
+   "h": "7e64a233520d",
+   "t": "Nishaan ko tools aur materials se match karne par dost alag-alag tracks ko samajh paate hain."
+  },
+  "days.1.activities.2.data.theme": {
+   "h": "11e1656c2e51",
+   "t": "Market trail se mila saboot"
+  },
+  "days.1.activities.2.data.pairs.0.a": {
+   "h": "154cc7296612",
+   "t": "Do patli parallel lakeerein"
+  },
+  "days.1.activities.2.data.pairs.0.b": {
+   "h": "98b9ffd37a61",
+   "t": "Padding wali runner cart"
+  },
+  "days.1.activities.2.data.pairs.1.a": {
+   "h": "8f40a2c8672b",
+   "t": "Bareek chaandi jaisi dhool"
+  },
+  "days.1.activities.2.data.pairs.1.b": {
+   "h": "e14489dc6fde",
+   "t": "Lohe ki filings wala brush"
+  },
+  "days.1.activities.2.data.pairs.2.a": {
+   "h": "02aecdcf0334",
+   "t": "Naram bune hue reshe"
+  },
+  "days.1.activities.2.data.pairs.2.b": {
+   "h": "efe35dff6e25",
+   "t": "Canvas ka cover"
+  },
+  "days.1.activities.2.data.pairs.3.a": {
+   "h": "740cd329bffa",
+   "t": "Chaudhe, bhurbhure tracks"
+  },
+  "days.1.activities.2.data.pairs.3.b": {
+   "h": "ebbd81b54812",
+   "t": "Pip ki gingerbread handcart"
+  },
+  "days.2.title": {
+   "h": "2b14cabc1fc0",
+   "t": "Blueprint ka Bell-Lock"
+  },
+  "days.2.locationName": {
+   "h": "82586f54e2e0",
+   "t": "Bellweather Clocktower Workshop"
+  },
+  "days.2.event": {
+   "h": "cc240acb02b6",
+   "t": "Edda doston ko clocktower ki seedhiyon se upar le jaati hai, jahaan ghantiyan chhat ki lakdiyon mein dheere se gunjti hain aur oonchi khidkiyon par barf ke halke phool jamte hain. Purana repair blueprint yahaan rakha hai kyunki tower andar se sookha rehta hai; uski cabinet sirf Brinna ke pehchaane hue forging pattern se khulti hai. Ek muda hua kona ek uthle, baahar ki taraf mude runner ka sketch dikhata hai—saath hi Brinna ki likhaawat mein ek note: “Pip ko ise menu ki tarah use mat karne dena.”"
+  },
+  "days.2.recap": {
+   "h": "41a44003a09c",
+   "t": "Bellowside Square par scrape trail Brinna ki forge tak jaakar khatam hota hai, aur woh confirm karti hai ki runner ko dhyaan se hataya gaya tha. Woh yeh bhi batati hai ki purani blueprint cabinet par bell-lock laga hai."
+  },
+  "days.2.goal": {
+   "h": "3732c6b1d334",
+   "t": "Blueprint cabinet kholo aur repair ke woh instructions samjho jinki doston ko zaroorat hogi."
+  },
+  "days.2.clue": {
+   "h": "def47c5179dd",
+   "t": "Blueprint mein uthla, baahar ki taraf muda curve chahiye. Brinna ke purane notes mein mazboot iron core, dhyaan se thanda karna, fit ko snug rakhna, aur aakhir mein polish karna likha hai; yeh repair Juniper ko pehle se zyada safe banane ke liye hai."
+  },
+  "days.2.twist": {
+   "h": "bd76a6d7f589",
+   "t": "Moss blueprint par chadhkar materials list par theek se baith jaata hai aur purr karta hai. Billi ke neeche ek note hai: “Do ingots, beeswax polish, aur ek chutki saaf raakh—coal ki grit kabhi nahi.”"
+  },
+  "days.2.vote.question": {
+   "h": "919c2a7fb53f",
+   "t": "Doston ko repair ke liye kaise taiyaari karni chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "8cf0aa478527",
+   "t": "Blueprint ke bilkul sahi materials use karo"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "f5e0b8b7c840",
+   "t": "Brinna mazboot iron alag rakhkar polish ke ingredients ko saaf aur alag rakhti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "97f34f03a80f",
+   "t": "Pip ko materials list apne hisaab se banane do"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "c8a9c2f3bda7",
+   "t": "Pip “structure wala snack” kehkar gingerbread suggest karta hai; dost pyaar se us idea ko mana kar dete hain."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "40fb33529126",
+   "t": "Pehle polish karo, sawaal baad mein poochho"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "1ad9def18d09",
+   "t": "Kapda taiyaar hai, lekin Brinna sabko yaad dilati hai ki kacche iron ko waqt se pehle buff karne se woh behtar nahi hota."
+  },
+  "days.2.activities.0.title": {
+   "h": "672a8a5484d8",
+   "t": "Brinna ka Bell Pattern"
+  },
+  "days.2.activities.0.story": {
+   "h": "4230a7ae8d3f",
+   "t": "Cabinet forge ke purane bell-lock ka jawaab badhti hui notes ki sequence se deti hai. Edda kasam khaati hai ki use yaad hai, phir maanti hai ki shayad woh biscuit ki recipe gunguna rahi thi."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "378e55860d02",
+   "t": "Bell pattern suno aur badhte jaane par use dohrao. Do notes ke pattern se shuru karke teen rounds poore karo."
+  },
+  "days.2.activities.0.winText": {
+   "h": "3f8303c0e29f",
+   "t": "Cabinet click karke khul jaati hai, aur dost runner blueprint nikaal lete hain."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "5b1ca1fc0fce",
+   "t": "Pattern chhota shuru hota hai aur group ko ek extra replay milta hai."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "cdf049f624cf",
+   "t": "Group ko sunne aur dohraane wali teams mein baanto; sabko shaamil rakhne ke liye pattern jaldi badhta hai."
+  },
+  "days.2.activities.0.why": {
+   "h": "26eeb48292b2",
+   "t": "Cabinet ka bell-lock ek pehchaane hue pattern se khulta hai, aur andar ka blueprint repair mein madad kar sakta hai."
+  },
+  "days.2.activities.1.title": {
+   "h": "967c7c6e13ab",
+   "t": "Sahi Order Mein Forge Karo"
+  },
+  "days.2.activities.1.story": {
+   "h": "de41cca92a33",
+   "t": "Blueprint mein repair ke steps ek uljhe hue column mein likhe hain, jabki Brinna sequence aise samjhati hai jaise kisi bahut sabr wale kettle ko sikha rahi ho. Kacche metal ko polish karne se pehle process ko sahi order mein lagao."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "a56e36138189",
+   "t": "Steps ko Brinna ke bataye order mein lagao: heat, curve, cool, fit, phir polish."
+  },
+  "days.2.activities.1.winText": {
+   "h": "9620feccad1a",
+   "t": "Team safe forging sequence dobara banati hai, aur polishing sabse aakhir ke liye rakhti hai."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "b80ba37fbcaf",
+   "t": "Paanch ke bajaye chaar steps hain, aur group ko unhe rearrange karne ke liye zyada time milta hai."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "fb2b52011289",
+   "t": "Steps teams ke beech baant do, phir milkar ek final order banao."
+  },
+  "days.2.activities.1.why": {
+   "h": "0aff925b3a5e",
+   "t": "Forging steps ko sahi order mein rakhne se dost safe aur dhyaan se replacement banane ka plan kar paate hain."
+  },
+  "days.2.activities.1.data.prompt": {
+   "h": "dc8a85655cbe",
+   "t": "In steps ko bilkul waise order karo jaise Brinna repair samjhati hai: iron garam karo, purane runner se match karne ke liye use curve karo, thanda karo, sleigh mein fit karo, phir polish karo."
+  },
+  "days.2.activities.2.title": {
+   "h": "50f707da779b",
+   "t": "Blueprint ka Secret Instruction"
+  },
+  "days.2.activities.2.story": {
+   "h": "a67a0f7a44ff",
+   "t": "Blueprint ke curve diagram ke neeche pencil se likha ek message chhupa hai. Letters ko aage shift kiya gaya hai, waise hi jaise Brinna code istemaal karti thi jab apprentices uske notes udhaar lete rehte the."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "e64e34d3167d",
+   "t": "Hint ka use karke chhota instruction decode karo. Server diye gaye plaintext par cipher lagata hai; recovered message enter karo."
+  },
+  "days.2.activities.2.winText": {
+   "h": "1bb8eb460004",
+   "t": "Decoded instruction doston ko batata hai ki naye runner ko kis shape mein banana hai."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "f7d39a895c9b",
+   "t": "Cipher hint mein ek worked example aur decoding ke liye extra time hai."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "23491027c617",
+   "t": "Alag-alag words par pairs mein kaam karo, phir decoded instruction ko jod do."
+  },
+  "days.2.activities.2.why": {
+   "h": "2a4e7347919b",
+   "t": "Blueprint ke andar chhupa pencil wala instruction repair plan mein ek important detail jodta hai."
+  },
+  "days.2.activities.2.data.hint": {
+   "h": "67d42cf38442",
+   "t": "Coded version mein har letter ko teen jagah aage shift kiya gaya tha (A ki jagah D aaya); har coded letter ko teen jagah peeche le jao."
+  },
+  "days.3.title": {
+   "h": "cabca41aaa8f",
+   "t": "Merry Repair ke liye Materials"
+  },
+  "days.3.locationName": {
+   "h": "974c1905dd4e",
+   "t": "Pineglass Forgewood Yard"
+  },
+  "days.3.event": {
+   "h": "0a36768427de",
+   "t": "Forgewood yard par frost chamak raha hai, aur khuli chute iron ke bins ke upar khadkada rahi hai, jabki coal ke tukde zor-daar dhamaakon ke saath neeche gir rahe hain. Brinna ko do saaf ingots, beeswax aur chhani hui raakh chahiye; Pip samaan pakadne ke liye volunteer karta hai, phir poochta hai ki snacks pakadna bhi count hota hai kya. Yard ke kinaare lanterns jhool rahe hain, tabhi Oren Juniper ke purane fitting bolts lekar pahunchta hai."
+  },
+  "days.3.recap": {
+   "h": "2af79d0bbd4c",
+   "t": "Dost blueprint cabinet kholte hain aur jaan lete hain ki runner ko halka sa baahar ki taraf curve chahiye. Ab unke paas repair plan aur taiyaar karne ke materials ki list hai."
+  },
+  "days.3.goal": {
+   "h": "8cb9f013215d",
+   "t": "Saaf iron aur sahi polishing supplies jama karo, phir forge crew ko repair shuru karne ke liye cheer karo."
+  },
+  "days.3.clue": {
+   "h": "45048aeb09cb",
+   "t": "Sahi materials taiyaar hain: do saaf iron ingots, halka sa baahar ki taraf curve, beeswax, saaf chhani hui raakh aur ek mulayam kapda. Replacement Juniper ke original bolts mein fit hoga."
+  },
+  "days.3.twist": {
+   "h": "34d84a44c891",
+   "t": "Jab naya runner thanda ho raha hota hai, Oren workshop ke obstacle maze se guzarti ek test lane dekhta hai. “Dhyaan se chalne wali sleigh door tak jaati hai,” woh kehta hai. “Dhyaan se chalne wali sleigh cocoa table se bhi bachti hai.”"
+  },
+  "days.3.vote.question": {
+   "h": "6002dd8a80ce",
+   "t": "Fitting ke liye doston ko kya taiyaari karni chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "1b562111c420",
+   "t": "Test lane saaf karo aur bolts check karo"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "db5af01b23fe",
+   "t": "Fitting bay ko safe bana diya gaya hai, aur Oren ek chaudi, aaraam se chalne wali test route mark karta hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "005e6643dc71",
+   "t": "Runner fit karne se pehle use decor karo"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "75f1e3a8e9da",
+   "t": "Honsla badhane ke liye paas mein ek ribbon baandha jaata hai, phir samajhdari se asli metalwork se hata diya jaata hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "9d641ee52b4a",
+   "t": "Adhoori sleigh ko maze mein daudaao"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "92cd9b101200",
+   "t": "Sleigh ke zara se be-aitbaar ladkhadane par dost yeh idea chhod dete hain."
+  },
+  "days.3.activities.0.title": {
+   "h": "abf6f7e4b8c1",
+   "t": "Achha Iron Pakdo"
+  },
+  "days.3.activities.0.story": {
+   "h": "57a3c966c13e",
+   "t": "Kaam ke iron ingots forge chute se neeche fisalte hain, coal ke tukdon ke saath mile hue, jo saaf metal ko kharab kar denge. Girte hue samaan par nazar rakho aur coal ko haath mat lagao."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "8e4e1101e620",
+   "t": "Iron ingots pakdo aur coal ke tukdon se bacho. 60-second timer khatam hone se pehle kam se kam 12 ingots jama karo."
+  },
+  "days.3.activities.0.winText": {
+   "h": "02198d8dea76",
+   "t": "Dost replacement runner ke liye kaafi saaf iron pakad lete hain."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "5a3a739abc89",
+   "t": "Target 8 ingots ho jaata hai, aur round 75 seconds tak chalta hai."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "5dd23a312ad6",
+   "t": "Target badhkar 18 ingots ho jaata hai, lekin players catcher teams mein bant sakte hain; round 45 seconds tak chalta hai."
+  },
+  "days.3.activities.0.why": {
+   "h": "f023413f773c",
+   "t": "Replacement runner ke liye forge ko achha iron chahiye, isliye doston ko kaam ke metal ko coal se alag karna hoga."
+  },
+  "days.3.activities.1.title": {
+   "h": "2701ee54aeb7",
+   "t": "Saaf Polish Mix"
+  },
+  "days.3.activities.1.story": {
+   "h": "03c0a9ad3d86",
+   "t": "Blueprint ka note abhi bhi pencil se dhundhla hai, lekin Brinna use zor se padhkar sunati hai: sahi polish ke liye teen dhyaan se chune ingredients chahiye—ek chamak ke liye, ek bareek buff ke liye jo forge ki dhool ko metal par kharoch daalne se rokta hai, aur ek use phailane ke liye."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "b0416b482b1f",
+   "t": "Clue mein bataye gaye ingredients chuno. Lalach dene wale decoys mein se teen sahi choices hain."
+  },
+  "days.3.activities.1.winText": {
+   "h": "82ab965e94a9",
+   "t": "Beeswax, saaf raakh aur ek mulayam kapda milkar ek chikni, bina nishaan wali polish banate hain."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "6f0f3efcb52f",
+   "t": "Decoy list chhoti hai aur clue ek baar phir dohraya jaata hai."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "2cf86c2f5c95",
+   "t": "Ingredients ko do trays mein baanto, phir milkar teen sahi choices par agree karo."
+  },
+  "days.3.activities.1.why": {
+   "h": "16fc600a39fa",
+   "t": "Ek saaf polish mix runner ko achhe se chamkane mein madad karega, bina uski surface par kuch khurdura chhode."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "d1fd431c81e4",
+   "t": "Runner ka polish taiyaar karo: Brinna chamak ke liye beeswax, bareek buffing ke liye saaf chhani hui raakh, aur use lagane ke liye ek naram kapda batati hai. Khurduri ya cheeni wali cheez se bacho."
+  },
+  "days.3.activities.1.data.clue": {
+   "h": "5390753dfec6",
+   "t": "Woh teen cheezein chuno jinke naam diye gaye hain: beeswax, saaf chhani hui raakh, aur ek naram kapda. Koyle ki grit se kharoch aati hai; cheeni Pip ke liye hai."
+  },
+  "days.3.activities.2.title": {
+   "h": "38c186e446c8",
+   "t": "Forge Crew ke Liye Ek Josh Bhari Baat"
+  },
+  "days.3.activities.2.story": {
+   "h": "fd51845e9d91",
+   "t": "Loha taiyaar hai, polish mix ho chuka hai, aur workshop crew ekdum chup ho gaya hai—waise hi jaise log tab hote hain jab woh kuch giraane se bachne ki koshish kar rahe hon. Shaping shuru hone se pehle unhe ek chhoti, khushmizaaj pep talk do."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "88acd8d3208f",
+   "t": "12 ya usse zyada shabdon mein saaf lohe, baahar ki taraf mudte curve aur doston ke teamwork ka zikr karo. Baat pyaar bhari rakho."
+  },
+  "days.3.activities.2.winText": {
+   "h": "a19b41db1dbe",
+   "t": "Crew forge se muskuraata hua nikalta hai, Juniper ke laayak runner shape karne ke liye taiyaar."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "6d7e8a024ac6",
+   "t": "Ab kam se kam 8 shabd kaafi hain, aur players ko saath milkar likhne ke liye zyada waqt milta hai."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "f7a3d8afb128",
+   "t": "Group ke dono aadhe apni-apni ek line likhte hain, phir team unhe mila kar ek speech banati hai."
+  },
+  "days.3.activities.2.why": {
+   "h": "6e6948d572b3",
+   "t": "Doston ke kuch khushmizaaj shabd forge crew ko dhyaan se shaping karne ke kaam mein bharose ke saath aage badhne mein madad kar sakte hain."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "8de18e5f2436",
+   "t": "Runner shape hone se pehle forge crew ka hausla badhao."
+  },
+  "days.3.activities.2.data.criteria": {
+   "h": "155a9fa114f6",
+   "t": "Ek pyaar bhari, hausla badhaane wali pep talk, jismein saaf lohe, runner ke halkese baahar ki taraf mudte curve, aur doston ke teamwork ka zikr ho; Christmas cheer ya koi mazedaar joke extra points dilata hai."
+  },
+  "days.4.title": {
+   "h": "60d43857676d",
+   "t": "Juniper Bilkul Seedhi Chalti Hai"
+  },
+  "days.4.locationName": {
+   "h": "71b11ed5d299",
+   "t": "Lanternwake Test Loop"
+  },
+  "days.4.event": {
+   "h": "8bc76ea11175",
+   "t": "Jami hui jheel ke upar hari aurora lehraati hai, aur saaf kiye gaye test loop ke kinaare lanterns jhoolte hain, jisse barf ke kinaare sunahre ho jaate hain. Brinna purane bolts se naya runner fit karti hai, aur Juniper khushi se halki si charmarahat ke saath seedhi tik jaati hai. Dost sambhal kar test ride karte hain, gulabi gaalon aur bina giraaye cocoa ke saath lautte hain, aur pata chalta hai ki Brinna ne runner ki marammat isliye ki thi taaki unki pyaari sleigh aur kai Christmas tak safe rahe."
+  },
+  "days.4.recap": {
+   "h": "e93f4c67708c",
+   "t": "Doston ne saaf loha aur polishing ka samaan taiyaar kiya, aur shape hone ke baad replacement runner thanda hua. Oren ne test lane dikhayi aur sabko yaad dilaya ki route safe rakhna hai."
+  },
+  "days.4.goal": {
+   "h": "3a1028376a46",
+   "t": "Juniper ko fitting bay tak le jao, test ride ko steady rakho, aur ride reports ka muqabla apni jaankaari se karo."
+  },
+  "days.4.clue": {
+   "h": "8da009e40e4d",
+   "t": "Runner fit ho gaya hai, test ride smooth hai, aur clues se sach saaf ho jaata hai: Brinna ne doston ki sleigh ko bachane ke liye daraar wala original runner kuch waqt ke liye nikaala tha, phir unki madad se ek zyada safe replacement forge kiya."
+  },
+  "days.4.twist": {
+   "h": "0dadce516664",
+   "t": "Cottage lautkar dost cocoa, garam buns aur lantern ki roshni mein gift swap ke saath jashn manaate hain. Brinna naya runner ke paas yaadgaar ke taur par marammat kiya hua aur chamkaaya hua original runner dikhati hai; Moss khaali ribbon basket ko apna takht bana leta hai."
+  },
+  "days.4.vote.question": {
+   "h": "e0cff54c7aca",
+   "t": "Juniper ke naye runner ka jashn dost kaise manaayein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "8ae8549124d0",
+   "t": "Aurora ke neeche ek aur aaraam se chakkar lagao"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "1ac55475314b",
+   "t": "Juniper gaon ki khidkiyon ke paas se guzarti hai, aur har darwaaze se dost haath hilaate hain."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "0c6ef80cc3c9",
+   "t": "Runner ki yaadgaar supper table par le aao"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "36cbe48b41f9",
+   "t": "Brinna repair ki kahaani sunaati hai, aur sab sambhal kar kaam karne wale doston ke naam mug uthaate hain."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "8fb0b6b50bf9",
+   "t": "Pip ko handcart par victory parade ki aguwaai karne do"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "fadfe6ac01f5",
+   "t": "Pip chhe feet tak pahunchta hai, phir gingerbread ka pahiya khaane ruk jaata hai; parade paidal jaari rehti hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "070abf2470a3",
+   "t": "Juniper ko Fitting Bay tak le jao"
+  },
+  "days.4.activities.0.story": {
+   "h": "d95f3bf3fd42",
+   "t": "Sleigh taiyaar hai, lekin workshop ke crates fitting bay tak jaane wala tedha-medha raasta bana rahe hain. Juniper ko rukawaton ke aas-paas le jao aur naya runner safely uski jagah tak pahunchao."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "ee4dfd36d383",
+   "t": "Fitting bay aur uske runner jaise marker tak pahunchne ke liye maze se guzro. Dead ends se bacho aur sleigh ko goal tak le jao."
+  },
+  "days.4.activities.0.winText": {
+   "h": "8b248f3609a7",
+   "t": "Juniper ek bhi crate se takraaye bina bay tak pahunchti hai, aur Brinna naya runner mazbooti se fit karti hai."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "ae9d460fa503",
+   "t": "Goal tak pahunchne ke liye chhota maze rakho aur zyada waqt do."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "dffa16ef84ce",
+   "t": "Route chunne se pehle players jodiyon mein maze ka raasta dekh sakte hain; bada layout rakho aur timer thoda tight rakho."
+  },
+  "days.4.activities.0.why": {
+   "h": "12f5f5130f1a",
+   "t": "Brinna ke Juniper par mazbooti se fit karne se pehle naye runner ko safely fitting bay tak pahunchna hoga."
+  },
+  "days.4.activities.0.data.goalName": {
+   "h": "1dc7f399ecba",
+   "t": "Fitting bay"
+  },
+  "days.4.activities.1.title": {
+   "h": "15f79a2c2688",
+   "t": "Steady Test-Ride Chant"
+  },
+  "days.4.activities.1.story": {
+   "h": "52ea7ebc1735",
+   "t": "Oren test ride ko steady rakhne ke liye ek aasaan chant bolta hai, aur dost taal par thapki dete hain. Juniper ka runner aasaani se phisalta hai; sleigh ki ghantiyan jawaab deti hain; ek boond bhi nahi girti."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "0ce6829a217f",
+   "t": "Diye gaye chant ki beat par thapki do, aur uski 12 beats mein se kam se kam 10 tak taal banaaye rakho. Tempo steady aur moderate hai."
+  },
+  "days.4.activities.1.winText": {
+   "h": "64cc244c5306",
+   "t": "Dost ek smooth rhythm banaaye rakhte hain, aur naya runner poore loop ke dauraan seedha rehta hai."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "e0dc04917a8d",
+   "t": "Group ko sirf 8 sahi beats chahiye, aur tempo dheema hota hai."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "c2328a4bf4bb",
+   "t": "Players beats ko partners mein baant lete hain; poore group ko alert rakhne ke liye chant thoda tez ho jaata hai."
+  },
+  "days.4.activities.1.why": {
+   "h": "b02cdb270eb3",
+   "t": "Ek steady chant dost ko apni test ride smooth aur coordinated rakhne mein help karta hai."
+  },
+  "days.4.activities.1.data.song": {
+   "h": "531499b44566",
+   "t": "Juniper, glide karke ghar chalo"
+  },
+  "days.4.activities.2.title": {
+   "h": "689bfc532550",
+   "t": "Ek Wobbly Test-Ride Report"
+  },
+  "days.4.activities.2.story": {
+   "h": "6a0b9f6f1f27",
+   "t": "Ride ke baad, Brinna, Oren, aur Pip sab apni-apni report dete hain. Trail, blueprint, aur sleigh ke neeche doston ne jo abhi mehsoos kiya, usse compare karne par ek detail saaf jhoothi lagti hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "7d465ea469ac",
+   "t": "Teeno reports padho aur ek jhooth pehchaano. Sirf ek statement galat hai; use pakadne ke liye pehle wale clues dekho."
+  },
+  "days.4.activities.2.winText": {
+   "h": "b8da888ecd2f",
+   "t": "Blueprint aur decoded instruction se compare karke pata chalta hai ki kaunsi report jhoothi hai."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "29fa83a8a897",
+   "t": "Group ko ek extra hint milta hai jo blueprint ko ride ke smooth turn se jodta hai."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "d0491e42a6b0",
+   "t": "Teeno statements ko players ke beech baanto, phir jhooth chunne se pehle saboot compare karo."
+  },
+  "days.4.activities.2.why": {
+   "h": "2ae012db6460",
+   "t": "Ride reports ko blueprint aur doston ke apne experience se compare karne par unhe pata lagane mein help milti hai ki kya hua tha."
+  },
+  "days.4.activities.2.data.suspects.0.statement": {
+   "h": "213938870079",
+   "t": "Naye runner ko blueprint ke shallow outward curve ke hisaab se shape diya gaya aur Juniper ke purane bolts se fit kiya gaya."
+  },
+  "days.4.activities.2.data.suspects.1.statement": {
+   "h": "6d41f8d24505",
+   "t": "Test loop par Juniper seedha aur level raha, aur uska cocoa bina gire wapas aaya."
+  },
+  "days.4.activities.2.data.suspects.2.statement": {
+   "h": "caaf19a8dfae",
+   "t": "Brinna ne replacement runner seedha banaya, kyunki blueprint mein use curve na karne ko kaha gaya tha."
+  },
+  "days.4.activities.2.data.reveal": {
+   "h": "1919472cccac",
+   "t": "Pip ki report jhooth hai: Din 3 ka cipher decode hokar “CURVE OUTWARD GENTLY” bana, aur Brinna ke blueprint mein shallow outward curve zaroori tha. Un instructions ke mutaabik runner fit hone ke baad Juniper ne apni level test ride pass kar li."
+  },
+  "finale.winText": {
+   "h": "752715489fca",
+   "t": "Dost naya runner fit karte hain aur Juniper apni smooth, level test ride pass karta hai. Hearthlight 70 ya usse zyada hone par, gaon lantern ki roshni mein Christmas supper, ek warm gift swap, aur aurora ke neeche victory lap ke liye ikattha hota hai."
+  },
+  "finale.softLoseText": {
+   "h": "e11c0796473c",
+   "t": "Runner fit ho jaata hai aur Christmas gathering bhi hoti hai, lekin Brinna ke har bolt ko dobara check karne tak Juniper ki test ride subah ke liye postpone ho jaati hai. Dost cocoa share karte hain, Pip ki gingerbread cart par haste hain, aur sabke saath pehli ride karne ka vaada karte hain."
+  },
+  "rewards.0": {
+   "h": "1c028d329469",
+   "t": "Juniper Runner Keepsake: sleigh runner ke shape ka ek polished iron ornament."
+  },
+  "rewards.1": {
+   "h": "98e16a9b9662",
+   "t": "Forgebell Lantern: ek warm amber lantern, jismein chhoti si jhoolti bell charm hai."
+  },
+  "rewards.2": {
+   "h": "14040665453f",
+   "t": "Moss’s Workshop Ribbon: pine-green muffler pattern, jismein forge cat ke pawprints bane hain."
+  }
+ }
+}

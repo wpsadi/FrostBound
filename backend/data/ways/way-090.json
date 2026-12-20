@@ -1,0 +1,835 @@
+{
+  "id": 90,
+  "title": "The Wax Museum Christmas",
+  "theme": "dark",
+  "tagline": "Five nights, five waxen visitors—and one very real Christmas gathering to save.",
+  "setting": {
+    "name": "The Gloamglass Museum",
+    "description": "A seaside town’s old lantern museum has been dressed for Christmas by its friends: paper stars hang between brass clocks, evergreen ropes curl around display cases, and frost feathers the tall windows. Beneath the grand hall’s tree, candlelight makes every wax smile look almost alive. Behind the museum, the curator’s workshop smells of beeswax, orange peel, and singed cinnamon."
+  },
+  "hook": "On the first night of the museum’s Christmas exhibit, a new wax figure appears beneath the tree: a perfect likeness of Tilda, one of your friends, down to the crooked scarf pin she lost that morning. Tilda is nowhere to be found, but a warm mug and an open door suggest she hasn’t gone far—or gone for good. Each night, another visitor vanishes and a fresh figure joins the exhibit, while the curator insists the wax has always been there. You and your friends have five days to uncover the spell, free everyone safely, and turn the museum’s eerie Christmas display into a party no one will forget.",
+  "premise": {
+    "who": "You and your friends have dressed the Gloamglass Museum for Christmas, stringing paper stars between brass clocks and evergreen ropes around its cases. On the exhibit’s first night, a wax figure of your friend Tilda appears beneath the tree—and Tilda is nowhere to be found.",
+    "stakes": "If the enchantment goes unchecked, more visitors may vanish into the museum’s display, and your Christmas gathering could be left with empty chairs and an unsettling number of wax smiles. Everyone must be brought back safely.",
+    "goal": "Over five days, follow the museum’s clues, learn how to undo the enchantment, and welcome your missing friends home. Then turn the candlelit display into the warm, welcoming Christmas gathering you meant to have."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#151A3B",
+    "accent": "#42C7B7",
+    "glow": "#B6F5E8"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-lantern-reader",
+      "name": "The Lantern Reader",
+      "ability": "Once per day, ask for a free hint on any activity; a little ghostlight writes the nudge in the frost.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a gentle nudge when a puzzle gets misty.",
+      "storyRole": "You’re the friend who notices when a dim corner seems to be trying to tell the group something. Your fondness for gentle nudges matters in a museum where clues can hide in the candlelight."
+    },
+    {
+      "id": "the-parlor-sleuth",
+      "name": "The Parlour Sleuth",
+      "ability": "Ask three extra NPC questions per day; even a tight-lipped curator may let one detail slip.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Groups who want to interview everyone and compare stories.",
+      "storyRole": "You’re the friend who can keep a conversation going until even the most formal answer loosens its collar. Your curiosity helps the group compare what everyone has seen and heard."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who keep the group’s spirits warm.",
+      "storyRole": "You’re the friend who remembers that bravery goes better with something warm in hand. When the fog and whispers grow daunting, your cosy pauses help keep spirits up."
+    },
+    {
+      "id": "the-case-archivist",
+      "name": "The Case Archivist",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Groups that like collecting evidence and spotting patterns.",
+      "storyRole": "You’re the friend who saves the detail everyone else might forget: a sketch, a note, or a small observation. Your tidy record helps the group make sense of the museum’s scattered clues."
+    },
+    {
+      "id": "the-beat-blessed-caroler",
+      "name": "The Beat-Blessed Caroler",
+      "ability": "Double the Hearthglow reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🎵",
+      "bestFor": "Friends with a good ear and a steady tapping finger.",
+      "storyRole": "You’re the friend with a steady tapping finger and an ear for a tune. That knack matters when the museum’s chimes and Christmas songs become part of the day’s puzzles."
+    },
+    {
+      "id": "the-velvet-rope-scout",
+      "name": "The Velvet-Rope Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Sharp-eyed explorers who never miss a detail in a cluttered room.",
+      "storyRole": "You’re the friend who spots what has slipped behind the velvet rope or into a cluttered corner. Your sharp eye is especially useful among the museum’s props, cases, and frosted glass."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "Curator of the Gloamglass Museum",
+      "personality": "Exacting, proud of the collection, and secretly fond of terrible puns.",
+      "speechStyle": "Formal sentences that end in a dry little joke: “A most curious case. Quite literally.”",
+      "knowledge": "She knows the exhibit’s nightly schedule and the workshop’s old warming apparatus. From Day 3 she admits the new figures are carried downstairs after the final clock chime.",
+      "secret": "She has been trying to protect the museum’s founding wax tableau from a spell she accidentally awakened by polishing its antique mirror. She did not mean to trap anyone.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "At the Gloamglass Museum, Curator Mara Vell tends the collection with formal care and the occasional dry pun. You and your friends can find her among the displays, where she keeps a close eye on the Christmas exhibit.",
+      "wants": "She wants the exhibit to reflect well on the museum and worries that the Christmas crowds may get too close to its treasures.",
+      "look": {
+        "kind": "human",
+        "primary": "#333456",
+        "secondary": "#B78A4D",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tilda-quince",
+      "name": "Tilda Quince",
+      "title": "Missing visitor and scarf-knitter",
+      "personality": "Cheerful, practical, and famous for mending everyone’s mittens without asking.",
+      "speechStyle": "Bright little observations and a running tally: “That’s one mystery, two crumbs, and a suspicious amount of glitter.”",
+      "knowledge": "Before disappearing, she noticed the wax figure’s scarf was warm and smelled faintly of orange peel. From Day 2, her notes reveal she last went to the portrait gallery to fetch a dropped button.",
+      "secret": "She knitted a tiny scarf for the museum’s wooden snowman and hid it behind a portrait so the display would look less stern.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Your friend Tilda Quince is a cheerful visitor who knits scarves and mends mittens as if chilly hands were a personal challenge. Her bright little observations often come with a running tally—and, this Christmas, she is missing.",
+      "wants": "She wants everyone to stay warm and enjoy the museum’s Christmas display, and worries when friends are left out in the cold.",
+      "look": {
+        "kind": "human",
+        "primary": "#C35A67",
+        "secondary": "#E7D7B9",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pipwick",
+      "name": "Pipwick",
+      "title": "Clock-tower keeper",
+      "personality": "Nervous, kind, and unable to resist winding clocks that are already wound.",
+      "speechStyle": "Quick, breathless asides: “Tick—sorry, that’s me, not the clock.”",
+      "knowledge": "He hears the tower’s chimes and knows the curator takes a figure downstairs only after the third slow chime. From Day 1 he can confirm no figures enter the hall during daytime.",
+      "secret": "He borrowed a brass gear from the exhibit clock to fix a music box, then put it back upside down. It is an innocent reason the clock sometimes skips a beat.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Pipwick keeps the clock tower and has a kind, nervous habit of winding clocks that are already wound. You and your friends can catch his quick asides among the tower’s brass gears and bells.",
+      "wants": "He wants the tower’s clocks to keep good time and worries that one of their chimes might cause a fuss.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#688E9B",
+        "secondary": "#C9A967",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nessa-brine",
+      "name": "Nessa Brine",
+      "title": "Market cocoa seller",
+      "personality": "Warm, observant, and mildly competitive about cinnamon.",
+      "speechStyle": "Every thought becomes a recipe: “A pinch of patience, two spoons of proof.”",
+      "knowledge": "She served the missing visitors before they went to the museum. From Day 2, she remembers a faint orange-peel smell on Mara’s gloves, but also on Tilda’s scarf—both were near the display’s scented candles.",
+      "secret": "She has been secretly adding a pinch of sea salt to the museum’s cocoa tin. She thinks it improves the flavour; everyone else politely says it is “interesting.”",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, Nessa Brine sells cocoa to you and your friends, treating every thought like a recipe and cinnamon like a friendly competition. Her stall is a cosy stop among the snowy awnings.",
+      "wants": "She wants her Christmas cocoa to be the market’s favourite and worries that a cold evening—or a distracted customer—will spoil the cheer.",
+      "look": {
+        "kind": "human",
+        "primary": "#547B66",
+        "secondary": "#F2C98C",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "moth",
+      "name": "Moth",
+      "title": "The museum’s velvet-eared cat",
+      "personality": "Sleepy, majestic, and convinced every empty chair is a throne.",
+      "speechStyle": "A short meow, a long stare, then an extremely pointed paw gesture.",
+      "knowledge": "Moth followed the curator’s lantern from the gallery to the workshop and back. From Day 4, pawprints in dust show the workshop’s safe warming basin is behind the curtain, not under the stove.",
+      "secret": "Moth has been napping in the empty display case and leaving paw-shaped dents in the velvet. No one has the heart to evict the cat.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Moth, the museum’s velvet-eared cat, watches you and your friends from the displays with sleepy majesty. The cat regards every empty chair as a throne and communicates important opinions with one pointed paw.",
+      "wants": "Moth wants a quiet Christmas, a comfortable perch, and no interruptions to nap time.",
+      "look": {
+        "kind": "animal",
+        "primary": "#697080",
+        "secondary": "#E8D7BE",
+        "accessory": "none",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "oren-bellweather",
+      "name": "Oren Bellweather",
+      "title": "Volunteer display carpenter",
+      "personality": "Inventive, generous, and prone to building a contraption before checking whether one is needed.",
+      "speechStyle": "Excited, with tiny sound effects: “Click, whirr, and—oh. That’s not meant to smoke.”",
+      "knowledge": "He repaired the display plinth and knows its hidden latch opens only from the back. From Day 3, he recalls the antique mirror’s inscription: “Warmth shared freely loosens what fear binds.”",
+      "secret": "He built a spring-loaded snowflake dispenser that keeps firing whenever someone opens the hall door. He is trying to make it stop before the party.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Volunteer carpenter Oren Bellweather helps you and your friends with the museum displays, usually by building something before checking whether it is needed. His excited little sound effects are hard to miss around the hall.",
+      "wants": "He wants the Christmas displays to delight visitors and worries that a contraption of his might not behave as planned.",
+      "look": {
+        "kind": "human",
+        "primary": "#5C506F",
+        "secondary": "#D5B1A2",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Velvet Ghost",
+    "pranks": [
+      "Swap two friends’ cocoa mugs for matching empty mugs, then reveal a tiny paper crown in each.",
+      "Leave a trail of paper snowflakes that ends at the trickster’s own boots.",
+      "Make the museum’s wooden nutcracker wear a miniature scarf and claim it has been promoted to head of security."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Figure Beneath the Tree",
+      "zone": "hall",
+      "locationName": "The Hall of Almost-Alive Carols",
+      "ambience": "fog",
+      "event": "Fog curls beneath the museum doors as you arrive, bringing the smell of wet pine and warm wax. Under the Christmas tree stands a fresh figure of Tilda, her familiar scarf pinned crookedly; a mug beside the plinth still sends up a wisp of steam. Somewhere upstairs, a clock gives one slow, lonely chime.",
+      "goal": "Search the Christmas exhibit, learn what belongs to the new figure, and find a way to read the note beneath its plinth.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The New Figure’s Lost Things",
+          "kind": "hidden",
+          "story": "The grand exhibit is a clutter of wax carolers, painted wooden decoys, tinsel, and half-frosted glass cases. Find the belongings that could only belong to the figure beneath the tree.",
+          "instructions": "Search the exhibit for the listed objects. Some are tucked behind display props.",
+          "winText": "Find all six listed objects in the hall.",
+          "scale2": "For 2 players, highlight one object at a time and allow extra search time.",
+          "scale6": "For 6 players, split into pairs across the hall; add two harmless clutter objects and shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "Finding the figure’s belongings may tell you more about Tilda and why this display feels so startlingly personal.",
+          "data": {
+            "room": "The Hall of Almost-Alive Carols: wax singers, painted toy carolers, velvet ropes, a crooked tree, and fogged display glass.",
+            "items": [
+              {
+                "name": "Tilda’s rose-red scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "A brass coat button",
+                "asset": "button"
+              },
+              {
+                "name": "Her museum ticket",
+                "asset": "tag"
+              },
+              {
+                "name": "A half-finished cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "A sprig of pine tucked in a case",
+                "asset": "pinecone"
+              },
+              {
+                "name": "A tiny paper star from her pocket",
+                "asset": "star"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "How Many Carolers?",
+          "kind": "count",
+          "story": "The curator says the hall’s carolers are “precisely as numerous as yesterday,” which is not an answer anyone trusts. Every wax caroler has been moulded as a nutcracker; count them among the painted wooden toy-soldier decoys.",
+          "instructions": "Count only the wax nutcracker carolers, not the painted wooden toy-soldiers. Enter the number you see in the display.",
+          "winText": "Enter the exact number of wax nutcracker carolers.",
+          "scale2": "For 2 players, reduce the number of decoys and give the count a longer viewing window.",
+          "scale6": "For 6 players, divide the display into sections; add extra decoys and reduce the timer.",
+          "meterReward": 8,
+          "why": "The carolers and their wooden decoys make the curator’s claim worth checking with your own eyes.",
+          "data": {
+            "asset": "nutcracker",
+            "decoy": "toy-soldier",
+            "question": "How many wax nutcracker carolers are in the display?",
+            "answer": 9
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Words Beneath the Plinth",
+          "kind": "cipher",
+          "story": "A folded note is wedged under Tilda’s plinth, its ink shimmering in the candlelight. The message is scrambled, but the letters have not been damaged.",
+          "instructions": "Decode the short message using the clue. Enter the plaintext in uppercase letters with spaces.",
+          "winText": "Decode the five-word message hidden beneath the plinth.",
+          "scale2": "For 2 players, provide the first decoded letter as a nudge and allow more time.",
+          "scale6": "For 6 players, split into small decoding teams; shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The folded note beneath the plinth may reveal what is changing in the hall after dark.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE GALLERY GROWS AT NIGHT",
+            "hint": "Read each word from its last letter to its first."
+          }
+        }
+      ],
+      "clue": "Glimmer Clue 1: The new figure’s scarf is warm, and the note says the gallery grows at night. Tilda’s ticket is dated today; the figure was not part of yesterday’s exhibit.",
+      "twist": "At midnight, a bell rings though nobody touches it. In the morning, a second wax figure stands by the tree, wearing a familiar market-stall apron. Nessa’s cocoa kettle is still bubbling, but Nessa is nowhere in the square.",
+      "vote": {
+        "question": "How should the friends spend the evening before another visitor goes missing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep a gentle watch in pairs",
+            "outcome": "Friends take turns by the hall and market doors; the steady watch makes everyone feel less alone.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to lock every display case",
+            "outcome": "Mara locks the cases, then discovers the new figure is outside them. The group appreciates the effort anyway.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Leave a cocoa mug as bait",
+            "outcome": "A suspiciously tiny pawprint appears beside the mug. The plan is not informative, but the cocoa is excellent.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Square of Empty Mittens",
+      "zone": "market",
+      "locationName": "The Snowbound Clock-Market Square",
+      "ambience": "blizzard",
+      "event": "Snow drums on the market awnings while friends and neighbours search the square for Nessa and Tilda. A row of warm, untouched cocoa mugs steams beneath a sign that reads “NO MYSTERIES BEFORE BREAKFAST,” now crossed out in hurried pencil. Through the museum glass, a new wax figure has appeared beside the first.",
+      "recap": "The note beneath Tilda’s plinth said the gallery grows at night, and her ticket was dated today. By morning, a second wax figure had appeared, dressed in a familiar market-stall apron.",
+      "goal": "Compare the visitors’ belongings and market accounts, then find the room connected to Tilda’s last errand.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Whose Belonging, Whose Figure?",
+          "kind": "match",
+          "story": "Friends have brought personal belongings from the missing visitors, while the museum’s new figures wear familiar details. Match each belonging to the figure it identifies.",
+          "instructions": "Drag each belonging to the uniquely matching visitor figure. Use the names and details supplied on each item and figure.",
+          "winText": "Match all five belongings to the people they identify.",
+          "scale2": "For 2 players, show two pairs at a time and allow more time to compare details.",
+          "scale6": "For 6 players, divide into three pairs of investigators; add two extra decoy objects and shorten the timer.",
+          "meterReward": 12,
+          "why": "Matching belongings to the figures helps you keep track of the visitors caught up in the museum’s strange changes.",
+          "data": {
+            "theme": "Missing visitors and their recognizable belongings",
+            "pairs": [
+              {
+                "a": "Rose-red scarf with a crooked brass pin",
+                "b": "Tilda Quince"
+              },
+              {
+                "a": "Cocoa tin labelled EXTRA CINNAMON",
+                "b": "Nessa Brine"
+              },
+              {
+                "a": "Small brass clock gear",
+                "b": "Pipwick, clock-tower keeper"
+              },
+              {
+                "a": "Carpenter’s pencil behind one ear",
+                "b": "Oren Bellweather, display carpenter"
+              },
+              {
+                "a": "Velvet glove with a pawprint",
+                "b": "Moth, the museum’s cat"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Last Seen, Last Sipped",
+          "kind": "quiz",
+          "story": "The market friends remember who visited which stall and what they carried. Tilda’s notebook, found by the cocoa stall, ends: “Off to the portrait gallery for my dropped button.” Nessa’s stall neighbour adds that yesterday Nessa mentioned a faint orange-peel smell on gloves near the exhibit. Put those accounts together to pin down how the disappearances fit the museum’s nighttime pattern.",
+          "instructions": "Answer each question using the friends’ accounts and the clues already found. Choose one of four options for each question.",
+          "winText": "Answer at least four of the five questions correctly.",
+          "scale2": "For 2 players, show one question at a time and allow discussion time before locking an answer.",
+          "scale6": "For 6 players, split into two teams and compare answers; use a shorter answer timer.",
+          "meterReward": 10,
+          "why": "The market friends’ recollections can help place the disappearances in the museum’s nighttime routine.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did Tilda last say she was going?",
+                "options": [
+                  "The portrait gallery",
+                  "The frozen lake",
+                  "The clock-market bakery",
+                  "The forest trail"
+                ],
+                "answer": 0,
+                "explain": "Her note says she went to the portrait gallery to retrieve a dropped button."
+              },
+              {
+                "q": "What did Nessa serve before she vanished?",
+                "options": [
+                  "Hot cocoa",
+                  "Gingerbread soup",
+                  "Mint tea",
+                  "Apple cider"
+                ],
+                "answer": 0,
+                "explain": "Her cocoa mugs were left steaming at the market stall."
+              },
+              {
+                "q": "When do the new figures appear?",
+                "options": [
+                  "At noon",
+                  "After the museum closes, at night",
+                  "Only during a blizzard",
+                  "At the Christmas party"
+                ],
+                "answer": 1,
+                "explain": "The Day 1 note says the gallery grows at night, and the figures appear by morning."
+              },
+              {
+                "q": "What did Tilda’s wax figure have that felt warm?",
+                "options": [
+                  "Its scarf",
+                  "Its wooden shoes",
+                  "Its glass eyes",
+                  "Its paper crown"
+                ],
+                "answer": 0,
+                "explain": "The scarf on the new figure was warm to the touch."
+              },
+              {
+                "q": "What scent did Nessa notice on gloves near the exhibit?",
+                "options": [
+                  "Orange peel",
+                  "Pine tar",
+                  "Peppermint soap",
+                  "Smoked cheese"
+                ],
+                "answer": 0,
+                "explain": "Nessa remembers a faint orange-peel smell, also present on Tilda’s scarf."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Guard’s Riddle",
+          "kind": "riddle",
+          "story": "The museum guard refuses to hand over a key until you solve a riddle. He taps the locked doors with his lantern and whispers, “The answer is a room, not a person.”",
+          "instructions": "Read the riddle and type the answer. The guard accepts common versions of the correct answer.",
+          "winText": "Name the locked room the guard’s riddle describes.",
+          "scale2": "For 2 players, offer a gentle hint after one wrong try and allow extra time.",
+          "scale6": "For 6 players, let each pair suggest one answer before the group chooses.",
+          "meterReward": 10,
+          "why": "Solving the guard’s riddle is the way to learn which locked room Tilda was trying to reach.",
+          "data": {
+            "riddle": "I hold still faces that never grow old,\nIn gilded rows and frames of gold.\nNo tune is sung, no song is heard;\nWhich locked room keeps each silent word?",
+            "answer": "portrait gallery",
+            "accept": [
+              "portrait gallery",
+              "the portrait gallery",
+              "portrait room",
+              "gallery of portraits",
+              "gallery",
+              "the gallery",
+              "picture gallery",
+              "portrait hall"
+            ],
+            "hint": "Look for the room named in Tilda’s last-known errand."
+          }
+        }
+      ],
+      "clue": "Glimmer Clue 2: Tilda went to the portrait gallery for a button. The figures appear after closing; the scarf’s orange-peel scent is shared by the museum’s scented candles, so scent alone cannot identify the culprit.",
+      "twist": "A long shadow slides across the museum’s frosted windows, carrying a lantern down the stairs. By dawn, Pipwick’s wax likeness has joined the exhibit, still holding a tiny gear. The clock tower chimes three times, then falls quiet.",
+      "vote": {
+        "question": "What should the group do with the portrait-gallery key?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it and inspect the gallery together",
+            "outcome": "The friends compare the locked-room route and make a careful plan for the night watch.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Return it to the guard for safekeeping",
+            "outcome": "The guard labels it “IMPORTANT KEY,” then immediately misplaces the label. The key itself stays safe.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Try every door in the square",
+            "outcome": "Several shops open, one bakery offers free crumbs, and the mystery remains stubbornly indoors.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Third Chime",
+      "zone": "tower",
+      "locationName": "The Museum’s Crooked Clock Tower",
+      "ambience": "night",
+      "event": "From the clock tower, the friends watch fog pool in the gallery like spilled milk. At the third slow chime, Mara’s lantern appears below, followed by a tall shape hidden beneath a velvet cloth. The group holds its breath; Moth sneezes loudly into the silence.",
+      "recap": "At the market, you learned Tilda had gone to the portrait gallery and that the figures appeared after closing; scent alone could not settle your suspicions. By dawn, Pipwick’s wax likeness had joined the display, and the clock tower had chimed three times.",
+      "goal": "Follow the tower’s chimes and find a quiet route that helps the group understand how figures move through the museum.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Curator’s Chime Pattern",
+          "kind": "sequence",
+          "story": "Each time Mara carries a covered figure downstairs, the tower’s chimes play a pattern. Repeat the growing sequence to keep the hidden friends’ timing straight.",
+          "instructions": "Listen to the chimes, then repeat their pattern in the same order. Each round adds a chime; complete all five rounds.",
+          "winText": "Repeat all five growing patterns correctly.",
+          "scale2": "For 2 players, start with a shorter pattern and allow one replay per round.",
+          "scale6": "For 6 players, let a different pair repeat each round; shorten the pause between rounds.",
+          "meterReward": 14,
+          "why": "The chime pattern may help the group keep the timing of the covered figures’ journeys straight.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "One Story Doesn’t Ring True",
+          "kind": "fib",
+          "story": "The friends compare accounts from the museum’s visitor log, written by people who had access after closing—some before their authors vanished. One person’s claim conflicts with the evidence that figures appear only at night.",
+          "instructions": "Read all four statements and identify the single lie. Use the earlier note and witness accounts, not guesswork.",
+          "winText": "Choose the one statement that the night-time evidence proves false.",
+          "scale2": "For 2 players, reveal the relevant earlier clue again before the vote.",
+          "scale6": "For 6 players, split into two teams; each team must cite the contradiction before choosing.",
+          "meterReward": 12,
+          "why": "Comparing each account with the clues already found can separate a mistaken story from a reliable one.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Vell",
+                "statement": "I carried a lantern down after the third chime, but I did not enter the hall before closing.",
+                "isLie": false
+              },
+              {
+                "name": "Pipwick",
+                "statement": "I saw Tilda’s wax figure appear in the hall at lunchtime, before the museum closed.",
+                "isLie": true
+              },
+              {
+                "name": "Oren Bellweather",
+                "statement": "I repaired the plinth’s rear latch earlier in the week; it opens from behind.",
+                "isLie": false
+              },
+              {
+                "name": "Nessa Brine",
+                "statement": "I left my cocoa stall after closing and never entered the museum that night.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pipwick is lying: the Day 1 observation and note establish that the gallery grows at night, and the new figures appear after closing. His claim of a lunchtime appearance contradicts both. His innocent secret is that he borrowed a gear and worries it made him look suspicious."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "A Quiet Way Down",
+          "kind": "route",
+          "story": "The tower’s old floor plan has become a puzzle of sliding passage tiles. Find a silent route from the friends’ hiding place to the gallery entrance without passing the creaky stair.",
+          "instructions": "Rotate or slide the tiles to link the start to the destination. Avoid the noisy stair tile.",
+          "winText": "Connect the tower landing to the gallery entrance.",
+          "scale2": "For 2 players, remove one dead-end tile and allow extra moves.",
+          "scale6": "For 6 players, divide the board into sections to plan; use a slightly tighter move limit.",
+          "meterReward": 10,
+          "why": "A quiet route from the tower to the gallery lets you investigate without announcing your arrival on the creaky stair.",
+          "data": {
+            "gridSize": 5,
+            "from": "tower landing",
+            "to": "gallery entrance"
+          }
+        }
+      ],
+      "clue": "Glimmer Clue 3: The third chime marks the curator carrying a new figure downstairs. The figure-making is tied to the museum’s closing hours, and Oren knows the plinth latch opens from the back. The antique mirror bears the inscription: “Warmth shared freely loosens what fear binds.”",
+      "twist": "The friends see Mara uncover the cloth: inside is a wax likeness of Oren, who is missing. Mara touches the mirror and whispers, “I was only trying to save the old tableau.” Then she hurries towards a door behind the Christmas wreath.",
+      "vote": {
+        "question": "After seeing Mara carry the covered figure, how should the friends approach her?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow quietly and ask for the truth",
+            "outcome": "The friends keep out of sight and hear Mara mention a workshop basin and a mirror spell.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Call out together from the tower",
+            "outcome": "Mara jumps, drops her lantern, and apologises to the lantern. Everyone stays safe, but the clue is brief.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Set off the snowflake dispenser as a distraction",
+            "outcome": "Paper snowflakes erupt in a blizzard indoors. Oren’s missing pencil lands on someone’s head.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Workshop of Gentle Heat",
+      "zone": "cottage",
+      "locationName": "Mara’s Candlelit Back Workshop",
+      "ambience": "dusk",
+      "event": "Behind the museum, Mara’s workshop glows with low candlelight; copper pots shine, and orange peel curls beside a row of labelled jars. Wax figures stand safely beneath wool blankets, their faces peaceful and still. Mara admits the antique mirror’s spell took the visitors, and begs you to help undo it before the final Christmas gathering.",
+      "recap": "The third slow chime marked Mara carrying a covered figure downstairs, and Oren’s repaired plinth latch opens from the back. Then the friends saw Mara uncover Oren’s wax likeness and hurry towards a door behind the Christmas wreath.",
+      "goal": "Find the safe-warming instructions and prepare the workshop steps so the figures can be helped gently.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Find the Safe-Warming Notes",
+          "kind": "dig",
+          "story": "A snow-packed crate hides Mara’s old instructions for safely softening enchanted wax. The page must be found before anyone touches the workshop’s heat.",
+          "instructions": "Tap tiles in the crate grid to uncover the hidden instruction page; avoid the marked hot-ash hazards. Find the treasure to win.",
+          "winText": "Uncover the heat-safe wax-melting instructions.",
+          "scale2": "For 2 players, reduce the number of hazards and highlight one safe tile after several misses.",
+          "scale6": "For 6 players, split the grid into three search zones; add hazards and shorten the search timer.",
+          "meterReward": 14,
+          "why": "The workshop’s old notes can show how to handle the enchanted wax without harming the figures.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "scroll",
+            "treasureName": "Heat-safe wax instructions",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Gentle-Warming Mixture",
+          "kind": "mix",
+          "story": "The instructions name two safe ingredients, while the other jars are tempting but dangerous to the delicate wax. Choose only what the note specifies.",
+          "instructions": "Select the ingredients named in the clue and leave the decoys untouched. The right mixture softens the enchanted wax without scorching it.",
+          "winText": "Choose warm water and beeswax balm.",
+          "scale2": "For 2 players, show the clue again beside the ingredient tray and allow more time.",
+          "scale6": "For 6 players, assign pairs to debate each jar; add one extra tempting decoy and use a shorter timer.",
+          "meterReward": 12,
+          "why": "Choosing the ingredients specified in the instructions is essential for warming the figures gently and safely.",
+          "data": {
+            "prompt": "Select the two ingredients named in the safe-warming note.",
+            "clue": "“Use warm water in the copper basin, then a spoon of beeswax balm. Never add open flame, salt, or peppermint oil.”",
+            "ingredients": [
+              {
+                "name": "Warm water",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Beeswax balm",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Open flame",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "Sea salt",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Peppermint oil",
+                "asset": "potion",
+                "correct": false
+              },
+              {
+                "name": "Orange peel",
+                "asset": "berry",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Workshop Steps",
+          "kind": "sort",
+          "story": "The safe-warming note has become a list of steps scattered across the bench. Put them in the exact order printed in Mara’s instructions.",
+          "instructions": "Order the steps by the note: prepare the basin, warm the water gently, stir in the beeswax balm, free the wax figures last.",
+          "winText": "Put all four workshop steps in the order the note gives.",
+          "scale2": "For 2 players, show the four steps’ first words and allow unlimited rearranging.",
+          "scale6": "For 6 players, ask each pair to place one step; use a modest timer to encourage discussion.",
+          "meterReward": 10,
+          "why": "Putting the workshop directions in order helps everyone prepare carefully before touching the enchanted wax.",
+          "data": {
+            "prompt": "Arrange the steps in the order stated in the note: prepare the basin, warm the water gently, stir in the beeswax balm, then free the wax figures.",
+            "items": [
+              "Prepare the copper basin",
+              "Warm the water gently",
+              "Stir in the beeswax balm",
+              "Free the wax figures"
+            ]
+          }
+        }
+      ],
+      "clue": "Glimmer Clue 4: Mara’s instructions call for a copper basin, warm water, and beeswax balm—never an open flame. Shared warmth and speaking each visitor’s name break the mirror’s hold; Mara says she mistook the spell for a way to preserve the museum’s founding tableau.",
+      "twist": "As the basin warms, every wax figure’s fingers twitch. From inside the covered mirror comes a soft chorus of familiar voices singing the market’s Christmas chant, one beat behind the room.",
+      "vote": {
+        "question": "How should the group prepare for the final spell-breaking?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring everyone’s belongings and sing together",
+            "outcome": "The friends gather scarves, buttons, and familiar voices so each visitor can be welcomed back by name.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to lead the ritual alone",
+            "outcome": "Mara starts, forgets a line, and admits she is frightened. The group steps in beside her.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let Moth inspect the mirror first",
+            "outcome": "Moth sits on the cloth with great authority, then falls asleep. The group agrees this is a promising sign.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Lantern on the Ice",
+      "zone": "lake",
+      "locationName": "The Moonlit Rink Beside Gloamglass",
+      "ambience": "aurora",
+      "event": "Aurora ripples above the frozen rink, turning every snowflake green and violet as the friends carry the warm basin to the museum’s doors. The visitors’ voices rise from the covered mirror, joining the market chant; Mara lays down her lantern and asks to help make things right. The spell loosens, and the wax figures begin to soften—not melt away, but open like coats being shrugged off—as the missing friends step free, blinking and laughing.",
+      "recap": "In Mara’s workshop, she admitted that the antique mirror’s spell had taken the visitors and asked for help. The friends found safe-warming instructions, and a soft chorus began singing from inside the covered mirror.",
+      "goal": "Keep the Christmas chant, guide your friends through the fog, and welcome the visitors home with a promise of safety.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Visitors’ Christmas Chant",
+          "kind": "rhythm",
+          "story": "The rescued visitors remember a steady chant they sang together in the square. Keep the beat so their voices can carry through the last of the mirror’s enchantment.",
+          "instructions": "Tap along with the named chant, matching the steady beat. Hit at least 10 of the 12 beats to weaken the spell.",
+          "winText": "Tap correctly on at least 10 beats.",
+          "scale2": "For 2 players, slow the beat slightly and allow two practice beats.",
+          "scale6": "For 6 players, split the chant into two groups of beats; shorten the count-in.",
+          "meterReward": 16,
+          "why": "The visitors’ familiar chant can carry through the last of the mirror’s enchantment.",
+          "data": {
+            "song": "The Lanterns Stay Together",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Lantern Path",
+          "kind": "maze",
+          "story": "A final fog-bank has folded the rink into a maze of branching ice lanes. Guide the friends through it to the lantern that signals the visitors’ safe return to the museum doors.",
+          "instructions": "Walk the maze from the starting point to the lantern at the goal. Follow the open lanes and avoid dead ends; reach the named goal to win.",
+          "winText": "Reach the Safe-Return Lantern.",
+          "scale2": "For 2 players, open one extra passage and allow more time to navigate.",
+          "scale6": "For 6 players, split into route-planning teams; add a few branches and shorten the timer slightly.",
+          "meterReward": 14,
+          "why": "The lantern marks a safe way across the fog-bound rink and back towards the museum doors.",
+          "data": {
+            "size": 9,
+            "goalName": "Safe-Return Lantern",
+            "goalAsset": "lantern"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Friends Who Came Home",
+          "kind": "pitch",
+          "story": "The visitors are free, the mirror is covered, and the museum doors stand open to a table of cocoa and gingerbread. Write a short welcome toast that promises the museum will never imprison anyone again.",
+          "instructions": "Write a toast welcoming the visitors home and promising the museum will never imprison anyone again.",
+          "winText": "Write a warm toast of 12 or more words that welcomes everyone home and promises the museum will never imprison anyone again.",
+          "scale2": "For 2 players, each friend may contribute one sentence and the game combines them.",
+          "scale6": "For 6 players, invite each friend to add a short phrase; use a shorter writing timer.",
+          "meterReward": 16,
+          "why": "A warm toast gives the returning visitors the welcome they deserve and sets a hopeful tone for the museum’s Christmas gathering.",
+          "data": {
+            "prompt": "Write a festive welcome toast to the rescued visitors.",
+            "criteria": "Must welcome the visitors home, promise the museum will never imprison anyone again, and feel warm, friendly, and celebratory. Mentioning cocoa, lanterns, or friends is a festive bonus.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Glimmer Clue 5: The visitors are restored, and the mirror’s enchantment is broken. The full truth is clear: Mara accidentally awakened an old preservation spell while polishing the mirror, then hid the consequences out of fear. Shared warmth, familiar belongings, and speaking each friend’s name brought everyone back safely.",
+      "twist": "The last wax shell softens into a harmless ribbon of beeswax, and the mirror reflects only the friends gathered around it. Mara apologises; Tilda promptly asks whether the apology includes cocoa. The group laughs, opens the museum for a Christmas gathering, and appoints Moth honorary keeper of the velvet ropes—an appointment Moth accepts by sitting on them.",
+      "vote": {
+        "question": "What should become the museum’s new Christmas tradition?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A welcoming open-house party for friends and neighbours",
+            "outcome": "The doors stay open, the cocoa stays warm, and every visitor gets a seat at the table.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "A friendly midnight lantern walk",
+            "outcome": "Everyone walks the market square together, carrying lanterns and telling the mystery as a funny story.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "A quiet toast to the museum’s new safety rules",
+            "outcome": "Mara posts the rules beside the mirror; Oren adds a small drawing of Moth wearing a crown.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthglow and at least 9 Glimmer Clues, the friends solve the mystery, restore every missing visitor, and celebrate Christmas together in the open museum hall. The covered mirror is safely retired, and the Gloamglass becomes a welcoming place for stories, cocoa, and harmlessly dramatic shadows.",
+    "softLoseText": "Even if Hearthglow runs low, the friends still find everyone safe on Day 5. The celebration is smaller and a little late; the cocoa is lukewarm, the paper stars are crooked, and Moth has claimed the best chair. Mara makes amends, the mirror is covered, and the friends promise to finish decorating together tomorrow."
+  },
+  "rewards": [
+    "Cosmetic: Lanternlight Scarf, with a soft teal glow at the tassels.",
+    "Cosmetic: Gloamglass Gallery Frame, a frosted portrait border with tiny paper stars.",
+    "Cosmetic: Moth’s Velvet-Rope Crown, a small gold crown accessory with a pawprint charm.",
+    "Shared keepsake: The Friends’ Christmas Toast, displayed on the museum’s welcome board."
+  ]
+}

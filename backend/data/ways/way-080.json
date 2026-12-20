@@ -1,0 +1,842 @@
+{
+  "id": 80,
+  "title": "The Phantom Carolers",
+  "theme": "dark",
+  "tagline": "A song at the door, a hush in the snow—and one missing verse between your friends and Christmas morning.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug mountain village where Christmas is a shared feast, gift swap, and all-night singalong. Its steep roofs wear thick snow caps, its windows glow amber against blue dusk, and old songs are treated with the same care as family recipes. Tonight, silver fog slips between the houses, and a carol nobody remembers has begun calling people towards the doors."
+  },
+  "hook": "At the first note, the listeners rise from their cocoa and drift towards the cottage door with dreamy smiles, as if the song has remembered them. Outside, hooded carolers stand in the snow, their faces hidden by pale scarves and their breath shining like candle smoke. By dawn, five villagers will be missing from their beds—not harmed, but sleeping somewhere behind the fog, while their empty chairs wait beside the Christmas supper. The song is unfinished; to bring everyone home, your friends must discover who began it, recover its lost verse, and sing the ending together.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Gloamwick, a snug mountain village where the feast, gift swap, and all-night singalong are shared by everyone. When a half-remembered carol calls listeners towards the snow, you gather at Mara’s Blue-Window Cottage to find out why.",
+    "stakes": "Five villagers are missing from their beds, asleep somewhere behind the fog, while their chairs wait beside the Christmas supper. If the unfinished song keeps calling, the village’s warm gathering may have to wait.",
+    "goal": "Across five days, follow the song’s trail, gather what it needs, and bring the missing listeners home. The aim is a Christmas chorus that gives everyone a place in it."
+  },
+  "cast": [
+    {
+      "name": "Edda Frostwell",
+      "who": "Edda Frostwell is a former village singer whose name appears in the old hall’s record, linking her to Gloamwick’s winter songs."
+    }
+  ],
+  "palette": {
+    "sky": "#10172E",
+    "accent": "#755C9B",
+    "glow": "#8AF2D2"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Verse Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-keeper",
+      "name": "Lantern Keeper",
+      "ability": "Once per day, your lantern can reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who enjoy uncovering details and nudging the group past a puzzling moment.",
+      "storyRole": "You’re the friend who lifts a lantern when the fog makes every path look like a question. Your knack for spotting details helps the group keep its bearings in Gloamwick’s dim winter light."
+    },
+    {
+      "id": "parlour-listener",
+      "name": "Parlour Listener",
+      "ability": "Once per day, draw three extra questions from the village’s talkative residents.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Players who love chatting with characters and collecting different perspectives.",
+      "storyRole": "You’re the friend who remembers that a good question can loosen a whole story. Around Gloamwick’s talkative residents, your attentive ear helps the group hear more than the carol’s tune."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break together to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that a warm pause and a shared mug can help everyone.",
+      "storyRole": "You’re the friend who knows a shared mug can make a chilly room feel like home. When the mystery grows eerie, your cosy pauses help everyone gather courage for the next step."
+    },
+    {
+      "id": "archive-friend",
+      "name": "Archive Friend",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📜",
+      "bestFor": "Players who like keeping evidence tidy and making connections over several days.",
+      "storyRole": "You’re the friend who keeps scraps, notes, and small discoveries from wandering off into separate pockets. As the song’s trail stretches across the village, your tidy record helps the group connect what it has found."
+    },
+    {
+      "id": "beat-keeper",
+      "name": "Beat Keeper",
+      "ability": "Double your meter reward on sequence and rhythm activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Friends with a good sense of rhythm—or a delightfully confident one.",
+      "storyRole": "You’re the friend who can find a rhythm in chimes, tapping fingers, or a slightly lopsided mug. That sense of timing matters when Gloamwick’s unfinished carol asks the group to listen closely and sing together."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who love exploring, spotting details, and taking the lead through a maze of clues.",
+      "storyRole": "You’re the friend happiest to take the lead where the path disappears into silver mist. Your sharp eye and steady exploring help the group search the village’s clutter and keep moving through the fog."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Cottage host and village baker",
+      "personality": "Practical, generous, and mildly alarmed by anyone who leaves a spoon in the jam.",
+      "speechStyle": "Warmly brisk; calls everyone 'dear heart' and gives instructions as if they were recipes.",
+      "knowledge": "She heard the carol at her cottage door and remembers its opening notes. She knows that listeners moved towards the sound, not away from it.",
+      "secret": "She secretly practises the village's old carols on a cracked handbell, but is embarrassed by her terrible high notes.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At her Blue-Window Cottage, Mara Bellweather welcomes you with brisk instructions and a “dear heart”; she is the village baker and your host for the Christmas gathering.",
+      "wants": "She wants everyone fed, cosy, and ready to enjoy the village’s shared feast and singalong.",
+      "look": {
+        "kind": "human",
+        "primary": "#6B3850",
+        "secondary": "#E7B88A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tovin-reed",
+      "name": "Tovin Reed",
+      "title": "Market stall keeper and lyric collector",
+      "personality": "Nervy, clever, and unable to resist sorting things into piles.",
+      "speechStyle": "Quick little observations; often says, 'That goes in the other pile.'",
+      "knowledge": "He found lyric scraps in the shuttered market. A stall clue says the revelation ink needs three things: candle soot, a berry, and a pinch of salt.",
+      "secret": "He has been writing a very earnest carol about turnips and fears the scraps will be mistaken for it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Among the shuttered market stalls, lyric collector Tovin Reed sorts things into piles and is quick to remark, “That goes in the other pile.” You meet him as you follow the carol’s trail.",
+      "wants": "He hopes the market’s scraps and songs can be kept in good order this Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#416B73",
+        "secondary": "#C88B55",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "sister-elowen-vale",
+      "name": "Sister Elowen Vale",
+      "title": "Keeper of the old stone hall",
+      "personality": "Gentle, observant, and more amused than she lets on.",
+      "speechStyle": "Soft, precise sentences; pauses before a quiet, devastatingly funny remark.",
+      "knowledge": "The hall’s records mention a carol written for a group of friends. Its final verse was removed from the music book during a flood of melted snow years ago.",
+      "secret": "She uses the church bell rope to dry her wool socks when the hall is empty.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Sister Elowen Vale keeps the old stone hall, where she speaks softly and pauses for a dry little joke; you come to her as the song’s trail reaches its records.",
+      "wants": "She wants the old hall and its traditions to remain a welcoming part of the village’s Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#353D6B",
+        "secondary": "#D7D7EE",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "A magpie with an unearned air of authority",
+      "personality": "Nosy, theatrical, and extremely fond of shiny objects.",
+      "speechStyle": "Repeats the last word of a sentence, then adds, 'Mine? Merely borrowed!'",
+      "knowledge": "Pip saw a hooded figure carrying a lantern and a small music box along the forest trail. The figure's coat had a torn hem.",
+      "secret": "Pip has been borrowing buttons from coats to decorate a nest under the market eaves.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip, a magpie with a grand air of authority, is fond of shiny things and repeats the last word before declaring, “Mine? Merely borrowed!” You cross paths in the forest.",
+      "wants": "Pip wants the forest to appreciate his excellent taste in glittering objects.",
+      "look": {
+        "kind": "animal",
+        "primary": "#282A35",
+        "secondary": "#AEB9CC",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "ivo-fen",
+      "name": "Ivo Fen",
+      "title": "Village clock and music-box mender",
+      "personality": "Patient, absent-minded, and secretly delighted by melodrama.",
+      "speechStyle": "Measured, with a little 'tick-tick' when thinking.",
+      "knowledge": "The carol's silver chimes make a recognisable three-note phrase. He can repair the music box, but it needs the missing verse before it will play the complete song.",
+      "secret": "He once wound a music box backward for an entire afternoon and claimed it was 'experimental.'",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Ivo Fen mends the village’s clocks and music boxes, thinking things through with a measured little “tick-tick.” He is never far from Gloamwick’s old tunes and mechanisms.",
+      "wants": "He wants the village’s clocks and music boxes to keep time through the Christmas festivities.",
+      "look": {
+        "kind": "human",
+        "primary": "#576B91",
+        "secondary": "#D4C7A1",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nessa-pike",
+      "name": "Nessa Pike",
+      "title": "The village's oldest carol singer",
+      "personality": "Frank, affectionate, and impossible to hurry.",
+      "speechStyle": "Plainspoken with a fond, rolling laugh; calls a good idea 'a proper little spark.'",
+      "knowledge": "The old song was made to welcome absent friends home. Its missing verse must be sung by people together; no solo voice can complete the enchantment.",
+      "secret": "She once pretended to be a snowman to avoid washing the festival dishes. The disguise was excellent; the carrot nose was not.",
+      "knowsFromDay": 5,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Nessa Pike is the village’s oldest carol singer; her fond, rolling laugh carries across Lanternwake Lake whenever the village gathers to sing.",
+      "wants": "She wants the village to sing together and make room at Christmas for friends returning to the circle.",
+      "look": {
+        "kind": "human",
+        "primary": "#8A4B3C",
+        "secondary": "#E4D5B6",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Jester",
+    "pranks": [
+      "Swap one player's hat for a tiny knitted hat on a snowman, then leave a note saying, 'Temporary hat deputisation.'",
+      "Add one harmless, extra 'mysterious' bootprint beside the real trail and confess before it derails the investigation.",
+      "Make a cocoa mug quietly sing one off-key note when lifted, then bow as if the mug has performed.",
+      "Place a ribbon around a clue and label it 'Extremely Important, Probably' without changing the clue itself."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Song at the Door",
+      "zone": "cottage",
+      "locationName": "Mara’s Blue-Window Cottage",
+      "ambience": "night",
+      "event": "Frost feathers the cottage windows, and the kettle sends a cinnamon-scented ribbon of steam into the rafters. A carol drifts up the path—three silver notes, then a hush—and Mara’s guests set down their cocoa and walk towards the door with soft, smiling eyes. When the friends call them back, the listeners pause as if waking from a pleasant dream; outside, pale figures sway beneath the lanterns.",
+      "goal": "Gather at Mara’s Blue-Window Cottage and learn what the strange carol is doing to its listeners.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Entryway Scatter",
+          "kind": "hidden",
+          "story": "The listeners left mittens, music, and half-finished snacks in their slow drift towards the porch. Search the entryway clutter before the fog curls in under the door.",
+          "instructions": "Find the named objects hidden around the room. Each object is visible in the 3D scene; work together to locate them all.",
+          "winText": "Win by finding at least 6 of the 8 listed objects.",
+          "scale2": "For 2 players, the search highlights one object at a time and gives extra time.",
+          "scale6": "For 6 players, split into pairs to search separate corners; add extra clutter and shorten the timer.",
+          "meterReward": 10,
+          "why": "The listeners drifted to the porch, leaving mittens, music and snacks scattered across the entryway.",
+          "data": {
+            "room": "Mara's frost-rimmed cottage entryway, crowded with boots, scarves, parcels, and a perpetually tilting umbrella stand.",
+            "items": [
+              {
+                "name": "Mara's dropped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "silver bell",
+                "asset": "bell"
+              },
+              {
+                "name": "blue ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "candle stub",
+                "asset": "candle"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "tiny music box",
+                "asset": "train"
+              },
+              {
+                "name": "red scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "forgotten mug",
+                "asset": "mug"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Earful Riddle",
+          "kind": "riddle",
+          "story": "Mara remembers a rhyme from her grandmother, though she insists it is not a recipe. It describes the strange thing that enters through the ears and sends a listener walking in a dream.",
+          "instructions": "Read the riddle and type the answer. Close phrasings are accepted.",
+          "winText": "Win by naming what carries the enchantment.",
+          "scale2": "For 2 players, reveal the hint after one unsuccessful try and allow another guess.",
+          "scale6": "For 6 players, let each player offer one quick guess, then agree on a final answer.",
+          "meterReward": 8,
+          "why": "Mara’s remembered rhyme may help the group put a name to the sound that has drawn her guests towards the door.",
+          "data": {
+            "riddle": "I slip through ears on a winter night; I make slow feet forget the light. I have no hands, yet lead the way—what am I that makes friends stray?",
+            "answer": "song",
+            "accept": [
+              "song",
+              "a song",
+              "carol",
+              "a carol",
+              "songs",
+              "the song",
+              "singing",
+              "tune",
+              "a tune",
+              "melody",
+              "lullaby"
+            ],
+            "hint": "It is something you can hum, and these particular singers are using it."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Three Notes, Then Hush",
+          "kind": "sequence",
+          "story": "The hooded singers answer the cottage bell with a pattern that sounds almost friendly—if friendliness had learned to whisper. Mara taps the rhythm on a mug, carefully avoiding the chipped handle.",
+          "instructions": "Listen to the growing chime pattern and repeat it in the same order. The pattern grows for 4 rounds, beginning with 2 notes.",
+          "winText": "Win by repeating the sequence correctly through all 4 rounds.",
+          "scale2": "For 2 players, start with a shorter display and give an extra replay of each pattern.",
+          "scale6": "For 6 players, let players call out alternating notes as a team and shorten the response timer.",
+          "meterReward": 10,
+          "why": "The hooded singers answer the cottage bell in a pattern, and the group needs to listen carefully to catch its shape.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "Clue Token 1/9 — The singers’ repeated phrase is three bright notes followed by a pause. Clue Token 2/9 — The listeners follow the sound as though they expect to be welcomed, not threatened.",
+      "twist": "At midnight, five listeners vanish from their rooms—not hurt, but gone, leaving pillows neatly indented and a faint frost outline shaped like a treble clef on each windowsill.",
+      "vote": {
+        "question": "How should the friends keep watch tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take turns guarding the cottage door and windows.",
+            "outcome": "The watch rota steadies the group; every watcher gets a warm mug and a clear view of the snow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the singers right now.",
+            "outcome": "The friends hurry outside, but the melody makes them drowsy; they return to the porch with frost on their sleeves and no new clues.",
+            "meterDelta": -4
+          },
+          {
+            "id": "c",
+            "label": "Try a loud, cheerful counter-carol together.",
+            "outcome": "Their enthusiastic singing is magnificently out of tune, but the listeners' windows glow briefly with familiar warmth.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Quiet Trail",
+      "zone": "forest",
+      "locationName": "Whisperpine Lantern Track",
+      "ambience": "fog",
+      "event": "Morning arrives as a dim pearl behind the pines, and frost has stitched tiny white hems onto every branch. The missing listeners are nowhere in the village, but a line of silver bells leads into the woods; the friends wrap scarves over their ears and follow the singers’ faint lantern glow. Every so often, the carol floats through the trees, and the fog answers with a whisper that sounds suspiciously like someone saying, 'Lovely acoustics.'",
+      "recap": "At Mara’s cottage, the group heard three bright notes and saw listeners drawn towards the porch as if following a welcome. By midnight, five villagers were missing from their rooms, leaving the friends to keep watch and seek a way to follow the song safely.",
+      "goal": "Follow the silver-bell trail through Whisperpine Lantern Track without losing your way in the fog.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Markers in the Mist",
+          "kind": "route",
+          "story": "The carolers have left trail markers that can be turned to point towards a safe route. Keep a respectful distance from the song and guide the party through the pines.",
+          "instructions": "Rotate or slide the snowy tiles to link the cottage-side trail entrance to the lantern clearing.",
+          "winText": "Win by creating one continuous safe path from the trail entrance to the lantern clearing.",
+          "scale2": "For 2 players, use a smaller 4-by-4 board and allow extra moves.",
+          "scale6": "For 6 players, use a 5-by-5 board and have teams solve separate sections before joining them.",
+          "meterReward": 12,
+          "why": "The snowy markers offer a safer way through the pines while the carol’s distant notes tempt listeners onward.",
+          "data": {
+            "gridSize": 5,
+            "from": "Whisperpine trail entrance",
+            "to": "the lantern clearing"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "A Figure Between Trees",
+          "kind": "sketch",
+          "story": "A hooded shape passes behind the pines, lantern swinging, coat hem fluttering in the wind. The friends catch only a few details before it slips into the fog.",
+          "instructions": "Draw the figure as you remember it. The judge looks for a hood, a lantern, a torn coat hem, and at least one visible silver bell.",
+          "winText": "Win by drawing at least 3 of the 4 remembered features.",
+          "scale2": "For 2 players, show the encounter again at a slower pace and accept 2 of 4 features.",
+          "scale6": "For 6 players, make one group drawing by taking turns adding a feature; the timer is shorter.",
+          "meterReward": 10,
+          "why": "A fleeting view between the trees may help the group remember the figure moving along the trail.",
+          "data": {
+            "subject": "A hooded figure glimpsed in the foggy forest",
+            "features": [
+              "hood",
+              "lantern",
+              "torn coat hem",
+              "silver bell"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Bells Through the Fog",
+          "kind": "catch",
+          "story": "Silver bells tumble from the carolers’ trail, catching glimmers of moonlight as they fall. Black feathers drift between them and stick to scarves with the confidence of unwanted bookmarks.",
+          "instructions": "Catch the falling silver bells and avoid the black feathers. Collect 10 bells within 45 seconds.",
+          "winText": "Win by catching 10 silver bells before time runs out.",
+          "scale2": "For 2 players, reduce the target to 8 and add 15 seconds.",
+          "scale6": "For 6 players, split into two catching teams, raise the target to 16, and shorten the timer to 35 seconds.",
+          "meterReward": 12,
+          "why": "The bells falling through the fog are part of the trail the group is following into the woods.",
+          "data": {
+            "catchItem": "bell",
+            "avoidItem": "feather",
+            "target": 10,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "Clue Token 3/9 — The figure carried a lantern and a music box, and its coat hem was torn. Clue Token 4/9 — The trail of silver bells leads towards the old market, while the carol’s words remain incomplete.",
+      "twist": "At dusk, the fog gathers into five harmless, human-shaped silhouettes around the clearing. Their outlines glow like frosted glass, then each turns towards the village and fades—leaving one scrap of music paper caught on a pinecone.",
+      "vote": {
+        "question": "Where should the friends search next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Inspect the shuttered market stalls for lyric scraps.",
+            "outcome": "The group follows the bell trail to the market before the next fog bank rolls in.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question every forest creature about the feathers.",
+            "outcome": "Pip enjoys the attention and denies everything with great dignity; the detour is funny but unhelpful.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Camp in the clearing and listen all night.",
+            "outcome": "The friends share blankets and hear useful echoes, but a few lose sleep to the wind’s eerie whistling.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Unfinished Lyric",
+      "zone": "market",
+      "locationName": "The Shuttered Market of Gloamwick",
+      "ambience": "afternoon",
+      "event": "The market shutters clack in a lazy breeze, and every stall smells faintly of pine, old apples, and last week’s cinnamon buns. Beneath a toppled ribbon stand, the friends find lyric scraps tucked into a tin of buttons; several lines are smudged, as though someone tried to write in the dark. Tovin swears the handwriting is not his, then quietly moves his turnip-carol draft out of sight.",
+      "recap": "In the misty forest, the group followed a line of silver bells and glimpsed a hooded figure; one scrap of music paper pointed back towards Gloamwick. At dusk, five harmless silhouettes appeared in the clearing and faded, leaving the friends with a reason to search the old market.",
+      "goal": "Search the shuttered market for the song’s scattered words and make them legible.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Scraps Beneath the Shutters",
+          "kind": "cipher",
+          "story": "The scraps have been stitched together into a short message, but the words are scrambled by an old letter trick. Decode it to learn what the singers want.",
+          "instructions": "Decode the message using the indicated cipher. The plaintext is a short instruction connected to the song.",
+          "winText": "Win by entering the full decoded message.",
+          "scale2": "For 2 players, provide an extra hint after the first attempt.",
+          "scale6": "For 6 players, divide the alphabet into sections and compare possible letters as a team.",
+          "meterReward": 12,
+          "why": "The scraps beneath the shutters carry a message, but an old letter trick has left its words scrambled.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "SING US HOME",
+            "hint": "Each encrypted letter has been shifted three places forward in the alphabet; shift it back to read the message."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Put the Lyric in Its Footprints",
+          "kind": "sort",
+          "story": "The paper scraps are marked with little symbols: a lantern, a bell, a pinecone, and a frost star. Tovin explains that they match the order of the clues found so far, not the order in which the scraps were discovered.",
+          "instructions": "Sort the fragments in the order shown by the trail clues: check the little symbol on each scrap and follow the sequence Tovin gives.",
+          "winText": "Win by placing the four fragments in the stated clue order to reveal the unfinished verse.",
+          "scale2": "For 2 players, show the four symbols beside the slots and allow unlimited rearranging.",
+          "scale6": "For 6 players, split into two teams to sort separate pairs, then compare; use a shorter final timer.",
+          "meterReward": 10,
+          "why": "The fragments’ symbols and the trail clues can help the group arrange the lyric into a clearer order.",
+          "data": {
+            "prompt": "Arrange the fragments by the marked clue sequence: lantern, bell, pinecone, then frost star.",
+            "items": [
+              "Lantern scrap: I KEEP A LIGHT FOR",
+              "Bell scrap: THE FRIEND WHO LOSES",
+              "Pinecone scrap: THE WAY THROUGH SNOW",
+              "Frost-star scrap: AND SING THEM HOME"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Ink from the Winter Stall",
+          "kind": "mix",
+          "story": "A note from a vanished stallkeeper says a special ink will reveal the hidden words on the lyric scraps. Tovin produces a jar and looks offended when the friends ask whether turnip juice is involved.",
+          "instructions": "Choose exactly the three ingredients the stallkeeper’s note describes; everything else on the stall is a decoy.",
+          "winText": "Win by mixing the stallkeeper’s ink with no decoys—no turnip juice required.",
+          "scale2": "For 2 players, remove one tempting decoy and repeat the clue aloud.",
+          "scale6": "For 6 players, each player may nominate one ingredient, then the group must agree on exactly three.",
+          "meterReward": 10,
+          "why": "The hidden words on the scraps need the winter stall’s special ink before the group can read them.",
+          "data": {
+            "prompt": "The stallkeeper’s note reads: 'Gather the black dust of a candle, one little fruit from the hedge, and the white grain that seasons soup.'",
+            "clue": "One ingredient comes from a candle, one from a hedge, and one from the soup pot.",
+            "ingredients": [
+              {
+                "name": "Candle soot",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Red berry",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Salt",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Cocoa powder",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Blue ribbon",
+                "asset": "ribbon",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Clue Token 5/9 — The message says, 'SING US HOME.' Clue Token 6/9 — The revealed verse begins, 'I keep a light for the friend who loses the way through snow, and sing them home.' It is a welcome, not a command.",
+      "twist": "The ink dries into tiny glowing stars. One by one they float towards the old stone hall, where a bell rings once though nobody has touched the rope.",
+      "vote": {
+        "question": "How should the group approach the old hall?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the lyric scraps and ask the hall keeper for its records.",
+            "outcome": "Sister Elowen agrees to open the archive in the morning and warms the group with spiced tea.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Sneak in through a side window.",
+            "outcome": "The window sticks, the friends get a faceful of snow, and Elowen opens the door from inside with a raised eyebrow.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Hold a little market singalong to calm the village.",
+            "outcome": "The friends’ chorus is imperfect but comforting; a few shuttered windows glow in reply.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Missing Verse",
+      "zone": "hall",
+      "locationName": "The Old Stone Hall",
+      "ambience": "dusk",
+      "event": "The hall’s stone walls hold the cold like a thoughtful secret, while candles make the stained glass glow in soft jewel colours. Sister Elowen leads the friends past benches dusted with snow that blew in through a cracked rose window, to an archive whose lock is shaped like a little bell. In the far corner, a music box gives a single note and stops, as though waiting for someone to finish its sentence.",
+      "recap": "At the shuttered market, the group decoded “SING US HOME” and revealed a welcome in the unfinished lyric. Glowing ink stars led towards the old stone hall, where a bell rang once on its own and Sister Elowen agreed to open the archive.",
+      "goal": "Use the hall’s records and the song’s images to recover the missing verse.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Archive of the Quiet Carol",
+          "kind": "quiz",
+          "story": "The archive inscription and the clues gathered from Mara, Pip, and the market identify where the missing verse was kept. Answer what the friends have already learned to find the right shelf.",
+          "instructions": "Choose one answer for each question. The questions draw on the first three days and on visible details in the hall.",
+          "winText": "Win by answering at least 3 of the 4 questions correctly to locate the archive shelf.",
+          "scale2": "For 2 players, show one gentle hint per question and lower the pass mark to 2 of 4.",
+          "scale6": "For 6 players, assign one question to each pair and keep the pass mark at 3 of 4.",
+          "meterReward": 12,
+          "why": "The hall’s archive can help the group place what it has learned and find the right shelf for the old song.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the hooded figure carry along the forest trail?",
+                "options": [
+                  "A lantern and a music box",
+                  "A crown and a drum",
+                  "A basket and a clock",
+                  "A mirror and a key"
+                ],
+                "answer": 0,
+                "explain": "Pip saw a lantern and a small music box."
+              },
+              {
+                "q": "What did the message from the lyric scraps say?",
+                "options": [
+                  "HIDE THE BELLS",
+                  "SING US HOME",
+                  "FOLLOW THE CROW",
+                  "OPEN THE GATE"
+                ],
+                "answer": 1,
+                "explain": "The Caesar cipher decoded to 'SING US HOME.'"
+              },
+              {
+                "q": "What pattern did the singers repeat at the cottage?",
+                "options": [
+                  "Two knocks, then a laugh",
+                  "Three bright notes, then a pause",
+                  "A long bell, then two short bells",
+                  "Four claps, then silence"
+                ],
+                "answer": 1,
+                "explain": "The recurring phrase was three bright notes followed by a pause."
+              },
+              {
+                "q": "What does the old song ask listeners to do?",
+                "options": [
+                  "Leave the village",
+                  "Keep silent forever",
+                  "Welcome a friend home",
+                  "Lock every door"
+                ],
+                "answer": 2,
+                "explain": "The recovered line speaks of keeping a light for a friend and singing them home."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Buried Music Box",
+          "kind": "dig",
+          "story": "A snowdrift has curled against the old hall’s outer wall, hiding a trail of small glints. Elowen suspects the missing verse was stored in a music box and buried there to keep it dry.",
+          "instructions": "Tap the snow tiles on a 6-by-6 grid to find the music box. Avoid the cold pockets marked by pale blue frost crystals.",
+          "winText": "Win by finding the music box hidden under the snow.",
+          "scale2": "For 2 players, reduce the board to 5 by 5 and reveal the warmest nearby tile after two misses.",
+          "scale6": "For 6 players, use a 6-by-6 board with extra hazards and divide the search into zones.",
+          "meterReward": 12,
+          "why": "A snowdrift by the hall may be hiding the music box that holds the verse the group is seeking.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "train",
+            "treasureName": "the old music box",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Glass Lines, Living Words",
+          "kind": "match",
+          "story": "The recovered music box projects coloured light through the hall’s stained glass. Each image casts a different line of the verse across the flagstones.",
+          "instructions": "Match each stained-glass image to the line it represents. Every pair is uniquely connected by the image’s meaning.",
+          "winText": "Win by correctly matching all 4 images to their lyric lines.",
+          "scale2": "For 2 players, reveal a gentle image hint after one mismatch.",
+          "scale6": "For 6 players, split into pairs, then have the group agree on the final matches.",
+          "meterReward": 14,
+          "why": "The stained glass turns the song’s images into lines, giving the group a way to piece together its welcome.",
+          "data": {
+            "theme": "Stained-glass images and the lines of the lost welcome verse",
+            "pairs": [
+              {
+                "a": "Lantern in a cottage window",
+                "b": "I keep a light for the friend who loses the way through snow"
+              },
+              {
+                "a": "Three friends sharing one scarf",
+                "b": "No road is cold when friends walk side by side"
+              },
+              {
+                "a": "Open doorway with a wreath",
+                "b": "The open door is yours; the hearth has room"
+              },
+              {
+                "a": "Five stars above a village",
+                "b": "We sing you home, and make the dark a little kind"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Clue Token 7/9 — The lost verse is a welcome sung by friends together. Clue Token 8/9 — The hall’s old record names the composer as Edda Frostwell, a former village singer whose winter song was never meant to enchant anyone; the music box was miswound during repairs.",
+      "twist": "The music box finally turns on its own. Its tiny dancers—five carved friends in wool hats—stop just before the final step, and a voice from the fog murmurs, 'We nearly remembered.'",
+      "vote": {
+        "question": "How will the friends prepare to sing the lost verse?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Rehearse together and make room for the listeners in the chorus.",
+            "outcome": "The group shares the notes, warms the music box, and agrees that every voice—steady or wobbly—belongs.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask one perfect singer to perform it alone.",
+            "outcome": "The soloist sings beautifully, but the music box stays silent; even the best voice cannot complete a song about togetherness alone.",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Invite the whole village to bring their favourite mugs and hum along.",
+            "outcome": "The hall fills with reassuring clinks and soft humming, though the rehearsal gets interrupted by a dramatic kettle whistle.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Sing You Home",
+      "zone": "lake",
+      "locationName": "Lanternwake Lake",
+      "ambience": "aurora",
+      "event": "Aurora ribbons ripple above the frozen lake, green and violet light shining through the ice like a second sky. The five missing listeners appear at the far shore, safe and asleep inside clear, bell-shaped shells of frost; the hooded carolers gather around them, no longer frightening, just terribly out of practice. Ivo admits that the music box was wound backward during a repair, and its unfinished enchantment caught the listeners in a gentle dream until the song could be completed.",
+      "recap": "In the old stone hall, the group found a welcome verse made for friends to sing together, and the music box stirred but stopped before its final step. Now the fog’s murmur—‘We nearly remembered’—drifts towards Lanternwake Lake.",
+      "goal": "Bring the listeners gently back into the Christmas gathering with a chorus everyone can join.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Keep the Carol’s Beat",
+          "kind": "rhythm",
+          "story": "Nessa sets the music box on a mitten-lined crate and starts the recovered carol. The friends tap along, steady as warm hearts in a winter room.",
+          "instructions": "Tap with the beat of the named song. Match at least 12 of 16 beats to help the singers keep the verse together.",
+          "winText": "Win by landing accurate taps on 12 or more beats.",
+          "scale2": "For 2 players, lower the target to 10 accurate taps and slow the tempo.",
+          "scale6": "For 6 players, form a tapping circle, raise the required taps to 14, and shorten the response window.",
+          "meterReward": 16,
+          "why": "Nessa starts the recovered carol beside the lake, where a steady shared beat can hold the singers together.",
+          "data": {
+            "song": "The Lantern-and-Home Carol",
+            "beats": 16,
+            "required": 12,
+            "bpm": 92
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One Story Does Not Fit",
+          "kind": "fib",
+          "story": "As the frost shells begin to soften, the friends compare what they know about the enchantment. One speaker gets a detail wrong, and the clues make the mistake easy to spot.",
+          "instructions": "Read each suspect’s statement and identify the single lie using the clues from earlier days. Exactly one statement is false.",
+          "winText": "Win by identifying the one statement the earlier clues disprove.",
+          "scale2": "For 2 players, reveal the three most relevant clues beside the statements.",
+          "scale6": "For 6 players, let each pair test one statement against the evidence before a group vote.",
+          "meterReward": 12,
+          "why": "As the frost shells begin to soften, the group can compare each account with what the earlier days revealed.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "The listeners followed the sound towards the cottage door; they did not flee from it.",
+                "isLie": false
+              },
+              {
+                "name": "Tovin Reed",
+                "statement": "The decoded message asked the singers to be welcomed home.",
+                "isLie": false
+              },
+              {
+                "name": "Sister Elowen Vale",
+                "statement": "The old record names Edda Frostwell as the song’s composer.",
+                "isLie": false
+              },
+              {
+                "name": "Ivo Fen",
+                "statement": "The village record says the carolers deliberately enchanted the listeners as a prank.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The cipher said 'SING US HOME,' the lost verse welcomes a friend, and the hall record names Edda Frostwell as the composer. Ivo’s claim of a deliberate prank contradicts those clues; he miswound the music box during repairs, accidentally looping the unfinished enchantment."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Welcome for the Waking",
+          "kind": "pitch",
+          "story": "The frost shells are warm enough to glow, but the listeners need a friendly chorus to wake into. Offer them a short verse that sounds like a place at the table, not a command to hurry.",
+          "instructions": "Write a welcoming verse of 8+ words: a friendly invitation, a Christmas gathering detail, and home or togetherness.",
+          "winText": "Win with a short, kind verse that welcomes the listeners to the shared celebration.",
+          "scale2": "For 2 players, write the verse together and accept one clear welcome detail.",
+          "scale6": "For 6 players, each player contributes a word or line, then the group performs the finished verse.",
+          "meterReward": 14,
+          "why": "The sleeping listeners need a kind invitation into the friends’ Christmas circle, not a command to hurry.",
+          "data": {
+            "prompt": "Write a few words to welcome the sleeping listeners back into the circle.",
+            "criteria": "The verse should warmly invite friends to join the Christmas gathering, mention a cosy shared detail such as a hearth, lantern, cocoa, or table, and suggest that they are home together.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "Clue Token 9/9 — The mystery is solved: Ivo’s backward-wound repair made the music box loop the unfinished enchantment. Edda’s carol only needed its welcoming verse sung together to release everyone.",
+      "twist": "The listeners wake with snowflakes in their hair and no memory of anything worse than a very long dream. Ivo apologises; Mara hands him a mug labelled 'WIND CLOCKWISE,' and the newly freed carolers join the friends in a chorus so warm that the lake’s frost sparkles like a roomful of tiny windows.",
+      "vote": {
+        "question": "How should the village celebrate the listeners’ return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold a lakeside supper and sing the finished carol together.",
+            "outcome": "Everyone gathers around steaming cocoa, shared food, and a bright lantern circle; the reunited friends sing the complete verse.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Give the carolers the first turn at the gift swap, then invite everyone to dance.",
+            "outcome": "The carolers choose the warmest mittens, the listeners laugh, and the dance includes one spectacularly unplanned spin.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Let Ivo demonstrate the music box repair immediately.",
+            "outcome": "Ivo gives a careful demonstration, but Mara quietly puts the 'WIND CLOCKWISE' mug beside him before anyone reaches for the crank.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight, the friends sing the missing verse as one welcoming chorus. The frost shells melt into harmless glitter, the listeners wake safe and smiling, and the Phantom Carolers reveal themselves as the old village singing circle caught in the music box’s unfinished enchantment. Gloamwick celebrates Christmas with a lakeside supper, a friendly gift swap, and a new tradition: every carol ends with room for one more voice.",
+    "softLoseText": "If Hearthlight is below 70, the verse still works, but the friends need a gentler, slower chorus and a few extra warming cups of cocoa before the shells open. Everyone is restored on Day 5, safe and sleepy; the celebration begins late, and the village adds a new rule to its songbook: never wind a music box while wearing mittens."
+  },
+  "rewards": [
+    "Lanternwake Aurora Cape cosmetic",
+    "Three-Notes-Then-Hush bell trail effect",
+    "Gloamwick Frostglass friend portrait frame",
+    "Pocket Jester's Tiny Hat emote",
+    "The Lantern-and-Home Carol music-box room decoration"
+  ]
+}

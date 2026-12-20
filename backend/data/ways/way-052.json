@@ -1,0 +1,778 @@
+{
+  "id": 52,
+  "title": "The Hollow Nutcracker",
+  "theme": "dark",
+  "tagline": "Five candlelit nights, one hollow heart, and a party that refuses to wait.",
+  "setting": {
+    "name": "Gloamwick Manor",
+    "description": "A snowbound manor above a little market town, where frosted windows blur the lantern-lit streets and old toys are displayed as if they might be listening. Each Christmas, a close circle of friends gathers here for a lively supper, a gift swap, and a midnight dance."
+  },
+  "hook": "At the first gathering, a strange antique nutcracker appears on the drawing-room mantel, though none of the friends brought it. Its painted eyes seem to follow whoever crosses the room, and when the clock strikes twelve, every toy in the manor gives one tiny wooden click. By morning, the nutcracker’s glass eyes are glowing—and the beloved old toymaker Eamon Vale, whose workshop once filled the valley with music, has vanished into its hollow chest. Find the spirit-key hidden in his clues before Christmas Eve, and the toys can dance at the party without keeping their maker prisoner.",
+  "premise": {
+    "who": "You and your friends gather at snowbound Gloamwick Manor for your Christmas supper, gift swap, and midnight dance—a tradition of warm mugs, old toys, and one very unexpected antique on the mantel.",
+    "stakes": "If you can’t set things right, the toys may stay caught in their eerie nighttime march, and the Christmas party will be a much quieter affair. Eamon Vale is still missing, but this is a tale where nobody is beyond a way home.",
+    "goal": "Over five days, follow the trail from the candlelit drawing room to the old workshop and help the friends bring Eamon back. Gather the clues, steady everyone’s spirits, and make room for a proper Christmas dance."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#101A35",
+    "accent": "#655184",
+    "glow": "#83F2D0"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-lamplighter",
+      "name": "The Lamplighter",
+      "ability": "Once each day, coax a free hint from any activity: your lantern reveals the detail everyone else overlooked.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy solving riddles and spotting hidden patterns.",
+      "storyRole": "You’re the friend who notices what candlelight almost hides: a shifted shadow, a detail in a carving, a pattern nobody thought to check. In a manor full of watching toys, that careful eye matters."
+    },
+    {
+      "id": "the-parlour-sleuth",
+      "name": "The Parlour Sleuth",
+      "ability": "Ask three extra questions of NPCs each day; even the most polite suspect eventually says something useful.",
+      "abilityKind": "chatter",
+      "emoji": "🕵️",
+      "bestFor": "Players who like talking to characters and comparing stories.",
+      "storyRole": "You’re the group’s good-humoured questioner, happy to keep a conversation going until the useful detail appears. With several people around the manor and market to talk to, your curiosity helps connect the friends’ accounts."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once each day, take a cosy, brave break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to steady the group's spirits when the manor feels eerie.",
+      "storyRole": "You’re the friend who knows when the group needs a warm pause, a steady voice, and another mug of cocoa. That bit of comfort helps everyone keep their nerve when the manor gets whispery."
+    },
+    {
+      "id": "the-keepsake-maker",
+      "name": "The Keepsake Maker",
+      "ability": "Pin a private note or photo of any clue to the shared board, so the group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting evidence and keeping the group organised.",
+      "storyRole": "You’re the group’s collector of little things: a note, a picture, a detail worth pinning where everyone can find it again. Your tidy trail helps the friends compare what they’ve noticed."
+    },
+    {
+      "id": "the-toy-conductor",
+      "name": "The Toy Conductor",
+      "ability": "Double your Hearthglow reward on sequence, rhythm, and catch activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy music, timing, and memory games.",
+      "storyRole": "You’re the friend who taps along on the table before anyone else realises there’s a tune. When the toys have a rhythm of their own, your musical memory can help the group find its footing."
+    },
+    {
+      "id": "the-snowshoe-scout",
+      "name": "The Snowshoe Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🥾",
+      "bestFor": "Players who like searching quickly and exploring every corner.",
+      "storyRole": "You’re the quick-eyed explorer who checks the corners, follows the odd track, and keeps moving when the snow gets deep. Around a manor and workshop full of tucked-away details, that restless curiosity is useful."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Manor host and keeper of the guest book",
+      "personality": "Warm, brisk, and determined to keep the Christmas gathering cheerful. She fusses over everyone’s scarves and pretends not to be unsettled.",
+      "speechStyle": "Says “Well, then!” before every plan and narrates the state of the cocoa.",
+      "knowledge": "She invited the friends and knows the nutcracker was not part of the manor inventory. Eamon’s old workshop was built beyond the north forest trail.",
+      "secret": "She once hid a broken toy from Eamon because she thought he would be cross; he quietly repaired it and left her a tiny wooden bell as thanks.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Bellweather keeps Gloamwick Manor’s guest book and fusses over scarves with brisk, affectionate care. She invited you and your friends for the Christmas gathering, and every plan begins with her cheerful “Well, then!”",
+      "wants": "She wants the friends’ Christmas gathering to stay cheerful, with everyone warm, well-fed, and ready for the dance.",
+      "look": {
+        "kind": "human",
+        "primary": "#6B304C",
+        "secondary": "#E7C99A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-thimble",
+      "name": "Pip Thimble",
+      "title": "Market stallholder and amateur toy repairer",
+      "personality": "Energetic, curious, and incapable of whispering at a reasonable volume.",
+      "speechStyle": "Begins sentences with “Tiny theory!” and makes a small drumroll on nearby surfaces.",
+      "knowledge": "He heard a toy drummer chime a short pattern outside the market just after midnight. He has recorded the times of several strange toy sightings.",
+      "secret": "He borrowed a wind-up mouse from the manor and forgot to return it; it was the harmless scurrying noise that started the first rumour.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the Christmas market, Pip Thimble runs a stall and repairs toys with more enthusiasm than indoor-voice control. He knows you and your friends through the market, where his sentences often start with “Tiny theory!”",
+      "wants": "He wants the market’s toys to be in good working order and the Christmas bustle to give everyone something to smile about.",
+      "look": {
+        "kind": "human",
+        "primary": "#367C78",
+        "secondary": "#D9B66F",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "A clever pine marten who lives near the attic eaves",
+      "personality": "Nosy, nimble, and very pleased with the idea that humans have pockets.",
+      "speechStyle": "Speaks in quick chirps and repeats the last important word twice.",
+      "knowledge": "Nim saw a wooden figure vanish beneath the attic floorboards and later noticed a loose panel near the old bell rope.",
+      "secret": "Nim has been stashing shiny buttons in a cracked teacup. None of them belong to the nutcracker.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Nim is a clever pine marten who lives near the manor’s attic eaves and is especially interested in human pockets. Quick chirps and a habit of repeating the important word make Nim hard to miss once you and your friends are upstairs.",
+      "wants": "Nim hopes for an interesting Christmas and perhaps a few more pockets to investigate.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9B6546",
+        "secondary": "#F1D7A4",
+        "accessory": "scarf",
+        "species": "marten"
+      }
+    },
+    {
+      "id": "orla-quill",
+      "name": "Orla Quill",
+      "title": "The manor archivist",
+      "personality": "Exacting but kind; she is happiest when a label is legible and a mystery is properly indexed.",
+      "speechStyle": "Uses “For the record,” and gives every object an unofficial catalogue number.",
+      "knowledge": "She found Eamon’s diary in the attic compartment. It says he was trapped while trying to bind a restless toy chorus safely inside the nutcracker.",
+      "secret": "She once catalogued a toy frog as a “small green chair” and has been hoping nobody notices.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orla Quill is the manor archivist, kind enough to help and exact enough to catalogue a teacup’s position. You and your friends can find her among the records, where she likes to begin with “For the record,”",
+      "wants": "She wants the manor’s records to stay legible, well-sorted, and useful through the busy Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#4B527C",
+        "secondary": "#B8C7D8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "eamon-vale",
+      "name": "Eamon Vale",
+      "title": "Old toymaker, presently hidden inside the hollow nutcracker",
+      "personality": "Patient, inventive, and deeply fond of toys that have a little wobble in their walk.",
+      "speechStyle": "His diary is full of gentle asides, practical instructions, and the phrase “A good toy knows when to stop.”",
+      "knowledge": "His diary explains the binding and gives the route to the spirit-key. He can only be freed when the toys are calmed and the key is turned with the friends’ consent.",
+      "secret": "He bound himself by accident while trying to protect the friends from a toy chorus that had begun echoing every sound in the manor.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Eamon Vale is the old toymaker whose work once filled the valley with music; now he is hidden inside the hollow nutcracker at Gloamwick Manor. You and your friends come to know him through the gentle, practical voice that reaches out from within.",
+      "wants": "He wants the toys he made to be safe and the friends to have a chance to celebrate Christmas together.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#A9D7D3",
+        "secondary": "#52677F",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Velvet Mitt",
+    "pranks": [
+      "Secretly swap two friends’ mittens, then leave a note reading: “Your hands have made new friends.”",
+      "Place a tiny paper crown on the least suspicious toy and insist it has been promoted to Assistant Host.",
+      "Turn every spoon in the cocoa tray backward and leave a solemn sign: “The spoons face the moon tonight.”",
+      "Add a harmless squeak to a chair, then blame the chair’s “very small opinion.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Eyes on the Mantel",
+      "zone": "cottage",
+      "locationName": "The Candlelit Drawing Room",
+      "ambience": "night",
+      "event": "Snow feathers against the tall windows, and candle flames lean towards the mantel as if listening. The antique nutcracker stands between a bowl of sugared walnuts and Mara’s slightly oversteeped cocoa; its glass eyes seem to follow each friend in turn. At midnight, the toy soldiers on the shelf click their heels once, in perfect unison.",
+      "goal": "Inspect the drawing room and learn what the strange nutcracker is showing you.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Room’s Uninvited Guests",
+          "kind": "hidden",
+          "story": "The drawing room is crowded with gift-wrap, music boxes, old portraits, and the odd objects that appeared around the nutcracker. A cracked bell near the hearth gives a cold little shiver whenever anyone gets close.",
+          "instructions": "Search the clutter for the listed items, including the cracked bell, toy soldier, note and key. Find 6 of 8.",
+          "winText": "Find six or more objects connected to the nutcracker’s sudden arrival.",
+          "scale2": "For 2 players, highlight one object at the start and allow extra search time.",
+          "scale6": "For 6 players, split into two search teams and add two extra decoy objects to the room.",
+          "meterReward": 10,
+          "why": "Odd objects round the nutcracker could be the first clues.",
+          "data": {
+            "room": "Candlelit Drawing Room",
+            "items": [
+              {
+                "name": "Cracked bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Toy soldier",
+                "asset": "toy-soldier"
+              },
+              {
+                "name": "Folded note",
+                "asset": "note"
+              },
+              {
+                "name": "Old key",
+                "asset": "key"
+              },
+              {
+                "name": "Glass ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "Wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Pocket watch",
+                "asset": "clock"
+              },
+              {
+                "name": "Tiny lantern",
+                "asset": "lantern"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Gallery Full of Eyes",
+          "kind": "count",
+          "story": "The portrait gallery contains several paintings of the same nutcracker, each set among carved wooden soldiers. The soldiers are all nose-first; only the nutcrackers have glass eyes.",
+          "instructions": "Count the nutcrackers in the gallery scene, ignoring wooden soldiers. Enter the total number of nutcrackers.",
+          "winText": "Count every nutcracker and none of the carved soldiers.",
+          "scale2": "For 2 players, show fewer portraits and give more time to count.",
+          "scale6": "For 6 players, add extra portraits and split the gallery into sections to count.",
+          "meterReward": 8,
+          "why": "The portrait gallery’s many wooden faces invite a closer look at what distinguishes the nutcrackers from their carved companions.",
+          "data": {
+            "asset": "nutcracker",
+            "decoy": "toy-soldier",
+            "question": "How many nutcrackers are in the gallery?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Watcher’s Rhyme",
+          "kind": "riddle",
+          "story": "A voice creaks from the nutcracker’s wooden jaw, sounding like a cupboard trying to sing. It offers a riddle in return for one more clue.",
+          "instructions": "Type the answer to the riddle. The answer is something the nutcracker has, not something it does.",
+          "winText": "Name what the nutcracker’s rhyme describes.",
+          "scale2": "For 2 players, reveal the first line again and allow a second attempt.",
+          "scale6": "For 6 players, let each friend suggest one answer before the group submits.",
+          "meterReward": 8,
+          "why": "The nutcracker’s creaking rhyme offers the friends a chance to listen closely and earn another clue.",
+          "data": {
+            "riddle": "I watch the room though I never blink; / I catch the candle, but never drink. / Set in a face that cannot cry— / what am I, beneath the sky?",
+            "answer": "glass eye",
+            "accept": [
+              "glass eye",
+              "eye",
+              "the glass eye",
+              "eyes",
+              "glass eyes"
+            ],
+            "hint": "It is part of the nutcracker’s face, and it reflects the candlelight."
+          }
+        }
+      ],
+      "clue": "A Memory Shard shows a cracked bell, a toy soldier, and the words “THE EYES ARE WINDOWS.” The nutcracker’s glass eyes are not merely decorative: a tiny warm flicker moves behind them.",
+      "twist": "That night, a toy drummer marches across the manor landing and vanishes at the top of the stairs. Three notes ring from its drum, though nobody touched it.",
+      "vote": {
+        "question": "How should the friends prepare for another night of moving toys?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set up a quiet watch with cocoa and a notebook.",
+            "outcome": "The friends take turns keeping watch, and Pip agrees to compare notes in the morning.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Put every toy in a blanket fort.",
+            "outcome": "The toys are tucked in with great care; one blanket fort appears to have a very dignified moustache.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Challenge the nutcracker to a staring contest.",
+            "outcome": "Nobody blinks for nearly a minute. The nutcracker wins by being made of wood.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Market After Midnight",
+      "zone": "market",
+      "locationName": "The Shuttered Christmas Market",
+      "ambience": "fog",
+      "event": "The market stalls are closed beneath a soft lid of fog; their lanterns sway, making the painted signs seem to nod. Pip spreads his night notes on a flour-dusted counter while the friends warm their fingers around mugs of cinnamon cocoa. Each recorded toy sighting has a time, a footprint, and one suspiciously neat little jingle.",
+      "recap": "In the drawing room, you and your friends searched among the objects around the antique nutcracker and studied its portraits and riddle. A Memory Shard offered a first strange message; later, a toy drummer crossed the landing and vanished upstairs.",
+      "goal": "Compare the market’s sounds, tracks, and timed sightings to work out where the toys have been going.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Drummer’s Pattern",
+          "kind": "sequence",
+          "story": "Pip heard the toy drummer march past the shuttered stalls, playing the same opening notes every time it turned a corner. The bell chimes seem to remember the pattern better than he does.",
+          "instructions": "Listen to the bell-chime pattern as it grows, then repeat it in order. Complete 4 rounds, starting with 3 chimes.",
+          "winText": "Repeat the growing four-round pattern correctly.",
+          "scale2": "For 2 players, start with 2 chimes and allow one replay per round.",
+          "scale6": "For 6 players, split into two teams; each team repeats alternating rounds, with a shorter response timer.",
+          "meterReward": 12,
+          "why": "Pip’s account of the drummer gives the friends a pattern to listen for among the market’s softly chiming bells.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Whose Footprint?",
+          "kind": "match",
+          "story": "The friends compare the odd prints in the frost with the toys caught on their recordings. A toy leaves a distinct track: a drum’s round feet, a soldier’s square heels, a train’s paired wheels, or a teddy’s soft paw marks.",
+          "instructions": "Match each footprint description to its uniquely matching toy. Match all 4 pairs to win.",
+          "winText": "Connect each track to the toy that could have made it.",
+          "scale2": "For 2 players, begin with one pair already matched and allow extra time.",
+          "scale6": "For 6 players, divide the pairs between three duos and use a shorter timer.",
+          "meterReward": 10,
+          "why": "Matching each frosty track to a toy helps the friends make sense of the market’s nighttime visitors.",
+          "data": {
+            "theme": "Night tracks and the toys seen moving",
+            "pairs": [
+              {
+                "a": "Four round marks in a marching line",
+                "b": "Toy drummer"
+              },
+              {
+                "a": "Two square heel prints, side by side",
+                "b": "Wooden soldier"
+              },
+              {
+                "a": "Two parallel wheel grooves",
+                "b": "Wind-up train"
+              },
+              {
+                "a": "Soft paw-shaped impressions",
+                "b": "Stuffed teddy"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Notes from the Night Watch",
+          "kind": "sort",
+          "story": "Pip’s notes have been scattered by a gust from the alley. Each note includes a clock time, and the sightings must be put in order to see the route the toys took.",
+          "instructions": "Arrange the notes from earliest to latest using the time printed on each one.",
+          "winText": "Put all sightings in time order, from earliest to latest.",
+          "scale2": "For 2 players, show only four notes and give extra time.",
+          "scale6": "For 6 players, split into pairs to order separate halves, then combine them under a shorter timer.",
+          "meterReward": 8,
+          "why": "Putting Pip’s scattered notes in time order lets the friends see the sightings as one unfolding route.",
+          "data": {
+            "prompt": "Place the sightings in order from earliest to latest using the clock times.",
+            "items": [
+              "11:40 — the wind-up train crosses the fountain",
+              "11:52 — the teddy appears beside the ribbon stall",
+              "12:05 — the toy drummer marches towards the manor",
+              "12:17 — the wooden soldier reaches the forest lane"
+            ]
+          }
+        }
+      ],
+      "clue": "The times trace a route from market to manor, then towards the forest. The drummer’s three-note opening pattern matches the tiny marks on the nutcracker’s base; a second Memory Shard reads, “HE MAKES THEM MARCH, BUT DOES NOT COMMAND THEM.”",
+      "twist": "A train rolls out from beneath a market stall, carrying a folded scrap of diary paper. It stops at the manor’s attic stair and gives one tiny whistle, as if politely asking to be followed.",
+      "vote": {
+        "question": "What should the friends do with the train’s message?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow its route together and keep recording every sighting.",
+            "outcome": "The group agrees to check the attic in daylight, bringing notebooks and a spare lantern.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Offer the train a snack as a thank-you.",
+            "outcome": "A ginger biscuit is placed in the caboose. The train does not eat it, but seems pleased.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Race the train back to the manor.",
+            "outcome": "The friends lose to a wind-up toy by a comfortable margin and arrive laughing.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Attic Under the Eaves",
+      "zone": "tower",
+      "locationName": "The Dust-Breath Attic",
+      "ambience": "afternoon",
+      "event": "Under the manor’s steep roof, the attic smells of cedar, cold dust, and the orange peels Mara hides in coat pockets. Nim leads the friends to a patch of floorboards where the snow tracked in from the eaves has settled in a perfect rectangle. Under it lies a compartment, and inside: a diary bound in faded green cloth.",
+      "recap": "At the shuttered market, you and your friends repeated a bell pattern, compared toy tracks, and ordered Pip’s time-stamped sightings. The route led back towards the manor, and a little train arrived at the attic stair with a scrap of diary paper.",
+      "goal": "Search the attic, compare the toys’ accounts with the notes, and learn what Eamon recorded.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Floorboard Compartment",
+          "kind": "dig",
+          "story": "A dusting of snow has sifted through a roof seam and settled over the attic boards. Nim taps a small grid of boards, insisting the hollow sound is “right there, right there.”",
+          "instructions": "Tap tiles on the 6-by-6 floorboards to find the diary. Avoid the fragile hazard boards.",
+          "winText": "Find the diary hidden beneath the attic floorboards.",
+          "scale2": "For 2 players, reduce the grid to 5-by-5 and remove two hazards.",
+          "scale6": "For 6 players, expand the grid to 7-by-7 and let two search teams take turns.",
+          "meterReward": 12,
+          "why": "Nim’s sharp ear and the snow-dusted boards make the attic floor the place to investigate for the missing diary.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "book",
+            "treasureName": "Eamon’s green diary",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "One Toy’s Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "The diary mentions that the wind-up train crossed the market fountain at 11:40, and the friends’ notes confirm it. Three toys make claims about that night; one claim contradicts the recorded route.",
+          "instructions": "Read the three toy statements and identify the one lie. Exactly one statement is false.",
+          "winText": "Choose the toy whose statement conflicts with the friends’ time-stamped notes.",
+          "scale2": "For 2 players, highlight the relevant time-stamped note and allow a second try.",
+          "scale6": "For 6 players, divide into three pairs; each pair checks one statement against the recordings.",
+          "meterReward": 10,
+          "why": "Checking each toy’s account against the friends’ market notes helps separate a mismatched story from a sound one.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Wind-up Train",
+                "statement": "I crossed the market fountain at 11:40, before I reached the manor lane.",
+                "isLie": false
+              },
+              {
+                "name": "Toy Drummer",
+                "statement": "I marched towards the manor at 12:05, after the teddy appeared by the ribbon stall.",
+                "isLie": false
+              },
+              {
+                "name": "Wooden Soldier",
+                "statement": "I reached the forest lane at 11:40, before the train crossed the fountain.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The soldier is lying: the notes place the train at the fountain at 11:40, the teddy at 11:52, the drummer at 12:05, and the soldier at the forest lane only at 12:17. The toys’ movements were a sequence, not a chase."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "What Eamon Left Behind",
+          "kind": "quiz",
+          "story": "Orla reads the diary aloud while the attic rafters tick in the cold. Eamon writes that the toys were echoing one another, and that he hid his most precious tool “where roots drink moonlight.”",
+          "instructions": "Answer the multiple-choice questions using the diary and clues found so far. Get at least 3 of 4 correct to win.",
+          "winText": "Answer at least three questions correctly and learn where Eamon hid his tool.",
+          "scale2": "For 2 players, allow the diary passage to stay visible and reduce the pass requirement to 2 of 4.",
+          "scale6": "For 6 players, answer in two teams with a shorter discussion timer.",
+          "meterReward": 10,
+          "why": "Orla’s reading of Eamon’s diary gives the friends a clearer picture of the toys’ strange behaviour and his workshop.",
+          "data": {
+            "questions": [
+              {
+                "q": "What was hidden in the attic compartment?",
+                "options": [
+                  "A bell",
+                  "Eamon’s diary",
+                  "A toy train",
+                  "A glass eye"
+                ],
+                "answer": 1,
+                "explain": "The compartment held the green-bound diary."
+              },
+              {
+                "q": "Which toy crossed the market fountain at 11:40?",
+                "options": [
+                  "The wind-up train",
+                  "The teddy",
+                  "The drummer",
+                  "The wooden soldier"
+                ],
+                "answer": 0,
+                "explain": "Pip’s time-stamped note places the train there at 11:40."
+              },
+              {
+                "q": "What does the diary say the toys were doing?",
+                "options": [
+                  "Learning a dance",
+                  "Echoing one another",
+                  "Searching for cocoa",
+                  "Building a snow fort"
+                ],
+                "answer": 1,
+                "explain": "Eamon describes a toy chorus that echoed every sound."
+              },
+              {
+                "q": "Where does Eamon say he hid his most precious tool?",
+                "options": [
+                  "Beneath the roots",
+                  "Inside the clock",
+                  "Behind the market sign",
+                  "Under the cocoa tray"
+                ],
+                "answer": 0,
+                "explain": "The diary says, “where roots drink moonlight.”"
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The diary reveals that Eamon was trapped in the nutcracker while binding the restless toy chorus. He hid the spirit-key beneath the roots of a hollow tree in the old forest clearing; the key can free him only after the toys are calmed.",
+      "twist": "As dusk falls, the nutcracker’s jaw opens by itself. A voice inside whispers, “Not yet,” then adds, much more faintly, “Please bring the key.”",
+      "vote": {
+        "question": "How should the friends approach the forest search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Go together at first light, following the diary’s route.",
+            "outcome": "Mara packs lanterns, wool blankets, and enough cocoa for a small expedition.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Nim to lead, with a shiny button as a guide’s fee.",
+            "outcome": "Nim accepts the button and immediately hides it in the wrong pocket.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Send the toy train ahead to scout.",
+            "outcome": "The train returns with a pine needle on its roof and no useful explanation.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Hollow Tree",
+      "zone": "forest",
+      "locationName": "The Moonlit Workshop Clearing",
+      "ambience": "aurora",
+      "event": "Beyond the last pine, the old workshop ruins sit in a clearing washed with green aurora light. Frost rims the broken windows, and the hanging lanterns sway though the air is still. The diary’s final page is folded into a message, but the ink has rearranged itself into a cipher.",
+      "recap": "In the attic, you and your friends found Eamon’s green diary, checked the toy accounts against the market notes, and heard what the diary said about the chorus. As dusk settled, a quiet voice came from inside the nutcracker and asked for help.",
+      "goal": "Follow the diary’s directions through the old workshop clearing and identify the key Eamon needs.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Diary’s Hidden Message",
+          "kind": "cipher",
+          "story": "Eamon’s ink glimmers faintly on the page, pointing to the spirit-key’s hiding place. The message is scrambled, but the diary’s margin says, “Turn every letter back by three.”",
+          "instructions": "Decode the Caesar cipher using the hint and enter the original message.",
+          "winText": "Decode the diary’s hidden message.",
+          "scale2": "For 2 players, show the alphabet wheel and allow extra time.",
+          "scale6": "For 6 players, split the message into three parts and solve each part before combining them under a shorter timer.",
+          "meterReward": 15,
+          "why": "Decoding the diary’s rearranged ink helps the friends understand the message waiting at the workshop ruins.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "KEY BENEATH THE ROOTS",
+            "hint": "Each coded letter has been moved three places forward in the alphabet. Move it three places back."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Overgrown Trail",
+          "kind": "route",
+          "story": "The ruins’ garden path has twisted into a tangle of roots and old paving stones. The diary says the route begins at the workshop door and ends at the hollow tree, where moonlight shines through a split trunk.",
+          "instructions": "Rotate or slide the tiles to link the workshop ruins to the hollow tree.",
+          "winText": "Make a connected path from the workshop ruins to the hollow tree.",
+          "scale2": "For 2 players, use a 4-by-4 grid with two fewer turns needed.",
+          "scale6": "For 6 players, use a 6-by-6 grid and divide tile rows between teams, with a shorter timer.",
+          "meterReward": 12,
+          "why": "The overgrown garden path is the friends’ way through the clearing towards the place the diary describes.",
+          "data": {
+            "gridSize": 5,
+            "from": "Workshop ruins",
+            "to": "Hollow tree"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Eamon’s Last Riddle",
+          "kind": "riddle",
+          "story": "A ring of old keys hangs from a root, each one crusted with ice. The hollow tree gives a creaky chuckle and repeats Eamon’s final riddle, which distinguishes the spirit-key from ordinary workshop keys.",
+          "instructions": "Type the answer to Eamon’s riddle. The answer is the special key the whole search has been for—one that opens no door.",
+          "winText": "Name the key the riddle describes.",
+          "scale2": "For 2 players, reveal the hint after the first attempt.",
+          "scale6": "For 6 players, let each friend propose one answer before the group submits.",
+          "meterReward": 10,
+          "why": "Eamon’s riddle helps the friends distinguish the important key from the old workshop keys around it.",
+          "data": {
+            "riddle": "No door I turn, no chest I keep; / I wake the voice that dreams too deep. / I fit a heart of hollow wood— / what key can open what is not a room?",
+            "answer": "spirit key",
+            "accept": [
+              "spirit key",
+              "the spirit key",
+              "ghost key",
+              "soul key",
+              "key for a spirit"
+            ],
+            "hint": "It is named for the person—or spirit—it can release."
+          }
+        }
+      ],
+      "clue": "Beneath the hollow tree, the friends find a silver spirit-key wrapped in Eamon’s old workshop scarf. Its bow is shaped like a tiny lantern. The diary’s final instruction says: “Quiet the chorus with our work-song; turn the key only when the toys choose to let go.”",
+      "twist": "The nutcracker’s eyes glow through the manor window far away. From inside it comes a familiar tune, hummed one note at a time, as if Eamon is trying to remember the workshop chant.",
+      "vote": {
+        "question": "How will the friends bring the spirit-key to the ballroom?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carry it together, wrapped in Eamon’s scarf.",
+            "outcome": "The scarf warms in everyone’s hands, and the lantern-shaped key glows more steadily.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Nim ride in the scarf pocket as honorary guard.",
+            "outcome": "Nim accepts the post and pokes out of the pocket like a very small captain.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Put it on a cushion and give a formal procession.",
+            "outcome": "The procession is grand, slow, and interrupted by one friend walking into a snowbank.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Toymaker’s Dance",
+      "zone": "hall",
+      "locationName": "The Grand Ballroom of Gloamwick",
+      "ambience": "night",
+      "event": "The ballroom glows with candles, paper stars, and garlands that shiver whenever the old toys move. The nutcracker waits at the centre of the polished floor; behind its painted ribs, Eamon’s voice hums the workshop chant. The friends take their places, and Mara sets out the cocoa—“for everyone, and one cup for the extremely formal nutcracker.”",
+      "recap": "At the workshop clearing, you and your friends worked through the diary’s cipher, followed the tangled path, and solved Eamon’s riddle. They found the spirit-key and learned that the toys would need a familiar song before it could be used.",
+      "goal": "Bring the spirit-key to the nutcracker, calm the toys with the workshop chant, and welcome Eamon into the Christmas celebration.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Through the Toy-Soldier Maze",
+          "kind": "maze",
+          "story": "Toy soldiers have arranged themselves into a shifting maze around the nutcracker. The spirit-key must pass through their ranks without getting turned around by marching feet.",
+          "instructions": "Guide the spirit-key through the 9-by-9 ballroom maze to reach the nutcracker. Follow the open paths and avoid dead ends.",
+          "winText": "Navigate the maze and bring the spirit-key to the nutcracker.",
+          "scale2": "For 2 players, reduce the maze to 7-by-7 and reveal one safe turn.",
+          "scale6": "For 6 players, use an 11-by-11 maze and split into route-planning teams with a shorter timer.",
+          "meterReward": 15,
+          "why": "The toy soldiers’ shifting ranks stand between the friends and the nutcracker, so the key needs a careful path through the ballroom.",
+          "data": {
+            "size": 9,
+            "goalName": "The Hollow Nutcracker",
+            "goalAsset": "nutcracker"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Workshop Chant",
+          "kind": "rhythm",
+          "story": "Eamon’s old chant rises through the ballroom, accompanied by bells, chimes, and the soft tapping of wooden feet. The toys pause whenever the friends find the beat.",
+          "instructions": "Tap along to the named chant, “Turn the Little Wheels,” at 100 BPM. Land at least 10 of the 12 beats to calm the toy chorus.",
+          "winText": "Tap accurately on at least 10 of the 12 beats.",
+          "scale2": "For 2 players, lower the target to 8 accurate beats and allow a slower practice count.",
+          "scale6": "For 6 players, split into two groups of three with alternating beats and a shorter response window.",
+          "meterReward": 15,
+          "why": "Finding Eamon’s workshop beat together can help the toys settle and listen to the friends.",
+          "data": {
+            "song": "Turn the Little Wheels",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Farewell for Eamon",
+          "kind": "pitch",
+          "story": "The toys gather around the nutcracker, no longer marching in a loop. The friends must give Eamon a farewell that reminds the toys he was their maker, their friend, and the one who taught them when to stop.",
+          "instructions": "Write a farewell of at least 12 words: thank Eamon, reassure the toys, invite him back.",
+          "winText": "Create a farewell that thanks Eamon, comforts the toys, and welcomes him home.",
+          "scale2": "For 2 players, require at least 8 words and allow one prompt suggestion.",
+          "scale6": "For 6 players, each friend contributes a short line, then the group reads the combined farewell aloud.",
+          "meterReward": 15,
+          "why": "A warm farewell reminds the toys what Eamon means to them and makes space for him at the friends’ celebration.",
+          "data": {
+            "prompt": "Write a warm farewell that thanks Eamon for making the toys, assures them they are safe, and invites him to join the friends’ Christmas celebration.",
+            "criteria": "A successful response expresses gratitude to Eamon, reassures the toys that they are safe and loved, and welcomes Eamon back to the party in a warm, festive tone.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "As the friends finish the chant and speak their farewell, the toys bow—not in fear, but in recognition. The spirit-key turns in the nutcracker’s lantern-shaped keyhole; a ribbon of pale green light spills out, and Eamon steps free, blinking as if he has just woken from a very long workshop nap.",
+      "twist": "The toys go still, then begin moving again by choice: the drummer starts a dance beat, the train circles the cocoa table, and the wooden soldiers form a crooked but enthusiastic conga line. Eamon laughs, joins the line, and apologises for the nutcracker’s “terrible bedside manner.”",
+      "vote": {
+        "question": "How should everyone celebrate Eamon’s return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Start the Christmas supper and invite every toy to the dance.",
+            "outcome": "The manor fills with music, warm light, and the sound of friends celebrating together.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Let Eamon conduct a toy orchestra for one song.",
+            "outcome": "The orchestra plays beautifully, except for the train, which insists on adding a whistle solo.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold a grand toast to the nutcracker’s excellent listening skills.",
+            "outcome": "Everyone raises a mug. The nutcracker remains wooden, but its glass eyes glow like candlelight.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With at least 70 Hearthglow and 9 Memory Shards, the friends free Eamon, calm the toys, and celebrate Christmas together in the ballroom. Eamon leads the workshop chant, Mara serves cocoa, and the nutcracker is given the important job of holding the party’s place cards—facing the wall for everyone’s peace of mind.",
+    "softLoseText": "If Hearthglow is below 70 or the friends have fewer than 9 Memory Shards, the spirit-key still frees Eamon on Christmas night, but the toys remain shy and the party starts late. The friends make a gentle, candlelit supper together; by dessert, the toys have begun tapping along, and Eamon promises a proper dance next year."
+  },
+  "rewards": [
+    "Hollow Nutcracker Mantel Figurine",
+    "Lantern-Eyed Toy Soldier shoulder companion",
+    "Gloamwick Aurora Scarf",
+    "Eamon’s Workshop Chant emote",
+    "Silver Spirit-Key trail effect"
+  ]
+}

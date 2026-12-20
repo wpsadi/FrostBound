@@ -1,0 +1,848 @@
+{
+  "id": 61,
+  "title": "The Looking-Glass Workshop",
+  "theme": "dark",
+  "tagline": "When the toys in the mirror begin making friends disappear, only the originals can help you bring everyone home.",
+  "setting": {
+    "name": "Hearthglass Village",
+    "description": "A snug mountain village where friends gather for Christmas beneath strings of lanterns and a sky the colour of midnight blue. Behind the old communal hearth lies a sealed toy workshop—and, in its cracked mirror, an upside-down copy of the village where reflections move a heartbeat too late."
+  },
+  "hook": "The night before Hearthglass’s Christmas gathering, a mirror hidden behind the village hearth shows a workshop full of toys that were never made—and one reflection that waves before anyone does. By morning, Mara’s three workshop helpers—Hob, Wren and Lottie—have vanished, leaving unnervingly perfect mirror doubles in their places. The doubles smile, but they never fog a window with their breath, and the old mirror is slowly frosting over from the inside. You have five days to unmask the copies, find your missing friends, and get everyone back for the feast.",
+  "premise": {
+    "who": "You and your friends gather in Hearthglass Village for Christmas beneath lantern strings, ready to share a feast and explore the old communal hearth’s sealed workshop. Its cracked mirror has other ideas: the reflection moves a heartbeat late.",
+    "stakes": "If you fail, Hob, Wren and Lottie may remain enchanted behind the mirror, while perfect, breathless doubles take their places. Hearthglass’s Christmas gathering could go on without the friends it was meant to welcome.",
+    "goal": "Over five days, follow the signs from the hearth to the glass lake, identify the copies, reach the missing helpers, and bring everyone safely home. Then make sure the mirror can no longer turn friendship into a looking-glass trap."
+  },
+  "cast": [
+    {
+      "name": "Hob Fennick",
+      "who": "Mara’s toy-painter, who hums while he works and always holds his brush in his left hand."
+    },
+    {
+      "name": "Wren Ashby",
+      "who": "Pip’s bell apprentice, famous for a three-note signal with a patient pause for a reply."
+    },
+    {
+      "name": "Lottie Crumb",
+      "who": "The workshop’s gingerbread baker and festival volunteer, whose looping signature is on everything."
+    }
+  ],
+  "palette": {
+    "sky": "#111A3B",
+    "accent": "#4D7892",
+    "glow": "#9CF5E5"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glass Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "glimmer-reader",
+      "name": "Glimmer Reader",
+      "ability": "Once each day, ask the mirror for a free hint on any activity; a pale hand traces one useful detail in the frost.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy spotting patterns and connecting clues.",
+      "storyRole": "You’re the Glimmer Reader, the friend who spots patterns in a stubborn reflection and asks what the frost is trying to say. Your knack matters when the workshop’s strange details refuse to sit still."
+    },
+    {
+      "id": "market-listener",
+      "name": "Market Listener",
+      "ability": "Ask three extra NPC questions each day; even the shyest villager has one more thing to say to a good listener.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like gathering stories and comparing testimony.",
+      "storyRole": "You’re the Market Listener, the friend who gives people room to finish their stories—even when a bell rings in the middle. That patience matters when the village’s familiar voices don’t all sound quite right."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once each day, take a cosy cocoa-and-candle break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want a gentle way to steady the group meter.",
+      "storyRole": "You’re the Hearth Tender, the friend who notices when everyone needs cocoa, candlelight, and a moment to breathe. Your steady warmth matters as the search leads into chilly, unsettling places."
+    },
+    {
+      "id": "shard-keeper",
+      "name": "Shard Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, safe from shifting reflections.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping evidence organised for the whole group.",
+      "storyRole": "You’re the Shard Keeper, the friend who saves the details everyone else might lose in a swirl of frost and reflections. Your careful notes help the group keep its discoveries together."
+    },
+    {
+      "id": "chant-keeper",
+      "name": "Chant Keeper",
+      "ability": "Double the Hearthwarmth reward from a sequence or rhythm activity once each day.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy musical and memory challenges.",
+      "storyRole": "You’re the Chant Keeper, the friend who remembers a beat and coaxes everyone into keeping time. That musical instinct matters wherever a pause says as much as a note."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who like exploring cluttered spaces and moving quickly.",
+      "storyRole": "You’re the Lantern Scout, the friend who peers into cluttered corners and finds the path through the fog. Your quick eyes matter in a village where reflections can make a room feel twice as full."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-mothwick",
+      "name": "Mara Mothwick",
+      "title": "Workshop Keeper",
+      "personality": "Practical, kind, and privately sentimental about every toy she has ever repaired.",
+      "speechStyle": "Clipped sentences, then a sudden warm aside: “There. That’ll do. Oh—and mind the jam.”",
+      "knowledge": "She sealed the mirror workshop years ago after discovering it reflected objects that were not in the room. Hob, Wren and Lottie are her workshop helpers. She knows the copies cannot make breath-frost and that the mirror answers steady workshop rhythms.",
+      "secret": "She kept the workshop’s original brass tuning key in a flour tin, afraid someone would use it carelessly.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At the Hearthglass Repair Room, Mara Mothwick keeps the village’s toys in working order and speaks in clipped little bursts, then softens with a sudden “mind the jam.” You know her through the shared hearth and Christmas preparations.",
+      "wants": "She wants the workshop in good order and every treasured toy ready for the village’s Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#596D8A",
+        "secondary": "#D8BFA0",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-thistlewick",
+      "name": "Pip Thistlewick",
+      "title": "Market Bell-Mender",
+      "personality": "Bouncy, inventive, and incapable of leaving a bell untested.",
+      "speechStyle": "Makes tiny sound effects mid-sentence: “A bright ting, then a suspicious clunk!”",
+      "knowledge": "His apprentice Wren used a three-note bell signal at the market. One note was always followed by a pause for a reply; Wren’s double imitates the notes but rushes the pause.",
+      "secret": "Pip has been secretly repairing a cracked bell for the festival, and hid it under the gingerbread stall so nobody would worry.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Thistlewick mends market bells and can’t leave one untested: expect a tiny “ting” or suspicious “clunk” mid-sentence. Pip is an old friend from Snowbell Market Square, where the bells are part of the Christmas bustle.",
+      "wants": "Pip wants the market’s bells to sound bright and cheerful for the Christmas gathering.",
+      "look": {
+        "kind": "elf",
+        "primary": "#C14F72",
+        "secondary": "#F3D5A5",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "oona-bramble",
+      "name": "Oona Bramble",
+      "title": "Festival Hall Archivist",
+      "personality": "Cheerfully meticulous; labels everything, including her biscuits.",
+      "speechStyle": "Formal and precise, with a little “for the record” before a fact.",
+      "knowledge": "Everyone arrived at different times on the first night, and the sign-in book records it. Lottie’s double has signed in with a time before the mirror was opened, which is impossible—and Lottie never once arrived early in her life.",
+      "secret": "She once mislabelled the village’s entire ornament collection by colour instead of owner and is still correcting the tags.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Oona Bramble keeps the Festival Hall’s records, labels everything—including biscuits—and often begins a fact with “for the record.” You first got to know her from the hall and its Christmas preparations.",
+      "wants": "She wants the festival’s records and arrangements to be tidy enough that everyone can enjoy the gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#426A71",
+        "secondary": "#E4D4A8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tallow",
+      "name": "Tallow",
+      "title": "Clocktower Attic Automaton",
+      "personality": "A polite, creaky wind-up bird who takes every idiom literally.",
+      "speechStyle": "Careful pauses and mechanical metaphors: “I am… ticking along… nicely.”",
+      "knowledge": "The mirror world is an inverted workshop accessed through the observatory. A silver key opens the snow-covered courtyard, and a salve made from three specified ingredients softens the barrier.",
+      "secret": "Tallow has been practising a surprise tap-dance for the party, but his left foot squeaks on every third beat.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Tallow is a polite, creaky wind-up bird in the clocktower attic who takes idioms literally and pauses as if waiting for his gears to agree. He is a familiar face from the village’s clockwork corners.",
+      "wants": "He wants to keep ticking along nicely and be ready to join the friends’ Christmas celebration.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#6B7E91",
+        "secondary": "#B7DCCF",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "title": "Lantern-Path Fox",
+      "personality": "Clever, easily distracted by ribbons, and generous with directions once offered a biscuit.",
+      "speechStyle": "Short observations with a whispered “fox fact” at the end.",
+      "knowledge": "A real friend leaves a warm breath mark on cold glass. Mirror copies do not. Nix also saw three sets of boot prints—Hob’s, Wren’s and Lottie’s—lead towards the observatory and stop at a pane of frost.",
+      "secret": "Nix has been collecting shiny buttons to decorate a den doorway, and is embarrassed that one is stuck to his tail.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nix, a fox of the lantern path, offers brief observations and a whispered “fox fact”; a ribbon can briefly steal his attention. He is an old friend from the paths between the village and the woods.",
+      "wants": "Nix wants the lantern paths to stay bright and easy to follow through the Christmas season.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C47A4B",
+        "secondary": "#E8D5B8",
+        "accessory": "scarf",
+        "species": "fox"
+      }
+    },
+    {
+      "id": "edda-vale",
+      "name": "Edda Vale",
+      "title": "Lake-Candle Maker",
+      "personality": "Gentle, unflappable, and fond of making small ceremonies out of ordinary things.",
+      "speechStyle": "Soft, image-rich phrases: “Even a little flame knows which way is home.”",
+      "knowledge": "The original workshop chant can synchronise the mirror seal. A promise made together—not a command—will bind the door shut without trapping anyone.",
+      "secret": "She once made a candle shaped like a turnip by mistake and insists it was an artistic choice.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Edda Vale makes candles for the lake and speaks in gentle, image-rich phrases; even a small flame, she says, knows which way is home. You first got to know her from the village’s candlelit Christmas preparations.",
+      "wants": "She wants her candles to give the gathering a warm, welcoming glow.",
+      "look": {
+        "kind": "human",
+        "primary": "#7562A0",
+        "secondary": "#B9E7DF",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Prankster",
+    "pranks": [
+      "Swaps two players’ cocoa mugs for identical ones with tiny paper moustaches.",
+      "Leaves a trail of mitten-shaped footprints that end at a snowman holding a sign reading “I was framed.”",
+      "Adds a harmless squeaky bell to a friend’s boot, which rings only when they say “quiet.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Workshop Behind the Hearth",
+      "zone": "cottage",
+      "locationName": "Mara’s Hearthglass Repair Room",
+      "ambience": "night",
+      "event": "A seam of blue light opens behind the communal hearth, where the stone is warm but the iron tools are rimed with frost. Beyond it waits a toy workshop reflected upside down: tiny trains hang from the ceiling, and a wooden soldier waves with the wrong hand. In the deepest mirror stand reflections of Mara’s three helpers—Hob, Wren and Lottie—perfectly still, though the real ones are home in bed. Then one reflection blinks first.",
+      "goal": "Explore the workshop behind the hearth and learn what its unnerving reflections can—and cannot—do.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Mismatched Toy Parts",
+          "kind": "hidden",
+          "story": "The mirror-made toys have come apart in a tidy, deeply unsettling heap. Their missing pieces are scattered between cocoa tins, loose gears, and a teddy wearing a teacup as a hat.",
+          "instructions": "Search the workshop clutter for the six named toy parts, selecting each as you find it.",
+          "winText": "Find all six listed objects hidden among the broken mirror-toys.",
+          "scale2": "For two players, the workshop highlights one object at a time and gives extra search time.",
+          "scale6": "For six players, split into two search teams and find all six objects before the shorter shared timer ends.",
+          "meterReward": 8,
+          "why": "Mirror-made toys are scattered through the clutter. Their odd pieces may show what’s wrong here.",
+          "data": {
+            "room": "The upside-down workshop behind Mara’s hearth, cluttered with toy shelves, frost-glazed tools, and a mirror that reflects the room a second late.",
+            "items": [
+              {
+                "name": "Brass key",
+                "asset": "key"
+              },
+              {
+                "name": "Cracked handbell",
+                "asset": "bell"
+              },
+              {
+                "name": "Blue mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Tiny wooden train",
+                "asset": "train"
+              },
+              {
+                "name": "Silver gear",
+                "asset": "gear"
+              },
+              {
+                "name": "Glass snowglobe",
+                "asset": "snowglobe"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Words in the Crack",
+          "kind": "cipher",
+          "story": "A message shines through the cracked mirror, letters reversed in the glass as if the workshop itself is trying to speak. The frost gathers around the words whenever someone looks away.",
+          "instructions": "Decode the scrambled message with the cipher clue and enter it exactly. It reveals what the strange figures are.",
+          "winText": "Decode and enter the complete message from the cracked mirror.",
+          "scale2": "For two players, reveal one extra letter after each incorrect attempt.",
+          "scale6": "For six players, divide into small decoding teams; the ciphertext scrambles faster, but the hint remains visible.",
+          "meterReward": 10,
+          "why": "A message glimmers backward in the cracked glass, offering the workshop’s own unsettling description of its figures.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE HELPERS ARE COPIES",
+            "hint": "Read each word backward; the spaces are already in the right places."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Foreman’s Fear",
+          "kind": "riddle",
+          "story": "A little brass plaque has been bolted to the workbench by the old foreman, though nobody remembers seeing it before. Its letters shimmer whenever the mirror tries to show a smiling face.",
+          "instructions": "Type the riddle’s answer: something a reflection can’t truly imitate. Spelling variants count.",
+          "winText": "Name the thing a reflection cannot leave on the glass.",
+          "scale2": "For two players, the plaque’s first line remains lit while you consider the rhyme.",
+          "scale6": "For six players, take turns offering one guess each; the reflection gives less time but a brighter hint.",
+          "meterReward": 8,
+          "why": "The foreman’s riddle points towards a simple sign of life that a borrowed face may struggle to imitate.",
+          "data": {
+            "riddle": "I cloud a pane when winter bites,\nI vanish soon, though I am warm;\nA borrowed face can mimic smiles,\nBut cannot leave me on the glass. What am I?",
+            "answer": "warm breath",
+            "accept": [
+              "warm breath",
+              "breath",
+              "a warm breath",
+              "breath mark",
+              "breath frost",
+              "breath-frost",
+              "your breath",
+              "misty breath",
+              "foggy breath"
+            ],
+            "hint": "Think of what a living person leaves on a cold window."
+          }
+        }
+      ],
+      "clue": "Whatever stands in the mirror is a copy. Copies cannot leave breath marks on cold glass, and the mirror-made toys are assembled from pieces that do not belong together. Collect 3 Glass Shards.",
+      "twist": "By the time you leave, Hob, Wren and Lottie have vanished from their beds. In their places at the workshop stand smiling doubles, holding their hands very still; the window beside them stays perfectly clear of breath-frost.",
+      "vote": {
+        "question": "What should the group do before the next market morning?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tell Mara and compare everyone’s breath marks",
+            "outcome": "Mara sets out cold panes and cocoa; the group has a safe way to check who is real.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Keep watch in pairs through the night",
+            "outcome": "The doubles are politely watched, though one keeps asking whether the watchers are watching correctly.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Challenge the reflections to a staring contest",
+            "outcome": "The contest lasts until a toy soldier blinks. It was a wind-up toy, but everyone laughs anyway.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Market of Doubled Bells",
+      "zone": "market",
+      "locationName": "Snowbell Market Square",
+      "ambience": "fog",
+      "event": "Morning fog softens the market stalls until every lantern looks like a little moon in a wool hat. Wren’s double is minding Pip’s bell stall, Hob’s is painting a sign with the wrong hand, and Lottie’s is handing out gingerbread that tastes faintly of tin. Pip rings Wren’s old signal to test the double; it answers before the final note has finished.",
+      "recap": "Behind the hearth, the workshop’s message and strange toy pieces warned that the figures in the mirror were copies. As you left, Hob, Wren and Lottie had vanished, leaving smiling doubles that did not fog the nearby window.",
+      "goal": "Compare the market’s familiar tools and sounds to distinguish trustworthy signs from hurried imitations.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Tools Find Their Owners",
+          "kind": "match",
+          "story": "The workshop crew has left its tools on a mitten-covered table, and the doubles keep reaching for the wrong ones. Each real helper has one unmistakable tool they use every day.",
+          "instructions": "Drag each tool to the person who uniquely uses it, matching all six pairs. You win when every tool has its correct owner.",
+          "winText": "Match the six distinctive tools to their owners using the descriptions provided.",
+          "scale2": "For two players, show only four pairs at once and allow unlimited rearranging.",
+          "scale6": "For six players, split into pairs and match separate sets; the shared board has extra decoy tools and a shorter timer.",
+          "meterReward": 10,
+          "why": "Each helper’s everyday tool belongs with its owner, giving the group a practical way to compare the village’s familiar faces.",
+          "data": {
+            "theme": "Hearthglass workshop crew and their unmistakable work tools",
+            "pairs": [
+              {
+                "a": "Pip Thistlewick",
+                "b": "Bell-mender’s tuning fork"
+              },
+              {
+                "a": "Mara Mothwick",
+                "b": "Workshop repair awl"
+              },
+              {
+                "a": "Oona Bramble",
+                "b": "Festival sign-in book"
+              },
+              {
+                "a": "Hob Fennick",
+                "b": "Left-handed paintbrush"
+              },
+              {
+                "a": "Wren Ashby",
+                "b": "Apprentice’s handbell"
+              },
+              {
+                "a": "Lottie Crumb",
+                "b": "Star-shaped gingerbread cutter"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Pip’s Three-Note Signal",
+          "kind": "sequence",
+          "story": "Pip teaches you Wren’s signal: a pattern of bright bell notes with a pause long enough for a friend to answer. Wren’s double is eager to imitate it, but keeps hurrying the silence.",
+          "instructions": "Listen to the growing bell pattern, then repeat it in the same order. Complete four rounds, beginning with a pattern of three notes.",
+          "winText": "Repeat the bell pattern correctly through all four growing rounds.",
+          "scale2": "For two players, begin with a two-note pattern and replay each pattern once before answering.",
+          "scale6": "For six players, split into two teams that alternate rounds; each pattern has one extra note and less replay time.",
+          "meterReward": 12,
+          "why": "Pip’s three-note signal includes a pause for a friend’s reply, a small silence that may matter as much as the bells.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Who Answered Too Soon?",
+          "kind": "quiz",
+          "story": "Pip has written down what the group has learned, but the doubles have added their own version of events. Answer the questions from the day’s clues and the village’s familiar habits.",
+          "instructions": "Choose one answer for each of the four questions. You pass by answering at least three correctly.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "For two players, each question offers three choices instead of four and allows a quiet re-read of the clues.",
+          "scale6": "For six players, answer as a team under a shorter timer, with one extra question added.",
+          "meterReward": 10,
+          "why": "The group’s market observations need to hold together when the doubles offer their own version of events.",
+          "data": {
+            "questions": [
+              {
+                "q": "What can a real person leave on a cold pane that a mirror copy cannot?",
+                "options": [
+                  "A warm breath mark",
+                  "A bell note",
+                  "A boot print",
+                  "A candle wick"
+                ],
+                "answer": 0,
+                "explain": "The group learned that real friends fog cold glass with warm breath."
+              },
+              {
+                "q": "What signal did Wren use with Pip?",
+                "options": [
+                  "Two drumbeats",
+                  "A three-note bell pattern",
+                  "A lantern flash",
+                  "A knock on wood"
+                ],
+                "answer": 1,
+                "explain": "Pip recalls his apprentice’s three-note bell signal."
+              },
+              {
+                "q": "What did Wren’s double do wrong with the signal?",
+                "options": [
+                  "They hid the bell",
+                  "They hurried the pause",
+                  "They played it backward",
+                  "They sang instead"
+                ],
+                "answer": 1,
+                "explain": "The copies rush the pause that lets a friend answer."
+              },
+              {
+                "q": "Where did the mirror first appear?",
+                "options": [
+                  "Behind the communal hearth",
+                  "Under the market fountain",
+                  "In the lake ice",
+                  "Inside the festival hall"
+                ],
+                "answer": 0,
+                "explain": "The mirror workshop was discovered behind the hearth."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The doubles can copy faces and tools, but they hurry the important pause, hold Hob’s brush in the wrong hand, and cannot make breath-frost. Collect 2 Glass Shards.",
+      "twist": "At dusk, Oona finds a fresh entry in the festival sign-in book—Lottie’s looping signature, but timed before anyone had opened the hearth. She laughs once, then asks everyone to check the ink for frost.",
+      "vote": {
+        "question": "How should the friends investigate the first suspected replacement?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Compare arrival times with Oona’s sign-in book",
+            "outcome": "The group gets a clear timeline and leaves the helpers’ dignity intact.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask every helper to repeat the bell signal together",
+            "outcome": "The rushed pause stands out, though a real helper accidentally rings a mug.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Make everyone wear a paper moustache so copies are obvious",
+            "outcome": "No one becomes more identifiable, but the market looks wonderfully ridiculous.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Hall of Doubled Faces",
+      "zone": "hall",
+      "locationName": "Candlewick Festival Hall",
+      "ambience": "dusk",
+      "event": "The festival hall glows with candlelight, every window wearing a lace of frost and every brass ornament reflecting one extra face. The three doubles stand smiling side by side beneath portraits that seem to whisper when the flames lean. Oona opens the sign-in book: one arrival time has been written by someone who was not yet there.",
+      "recap": "At Snowbell Market, you matched the workshop crew with their tools and learned Wren’s bell signal, whose pause her double hurried. By dusk, Oona had found a suspiciously early entry in Lottie’s hand in the festival sign-in book.",
+      "goal": "Use the hall’s records and reflections to test the helpers’ accounts and prepare to follow their trail.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Count the Copies",
+          "kind": "count",
+          "story": "The portrait gallery has been enchanted to fill with toy-soldier reflections, all wearing the three doubles’ smiles. Count the mirror copies, not the honest faces painted in the original portraits.",
+          "instructions": "Count the toy-soldier copies among the portraits and reflections. Ignore the ornaments.",
+          "winText": "Enter the exact number of mirror copies in the gallery.",
+          "scale2": "For two players, highlight each portrait frame after the first scan and give extra counting time.",
+          "scale6": "For six players, split the gallery into sections, count each section separately, and combine the totals under a shorter timer.",
+          "meterReward": 10,
+          "why": "The portrait gallery fills with reflected figures, so counting carefully helps separate its extra faces from the honest painted ones.",
+          "data": {
+            "asset": "toy-soldier",
+            "decoy": "ornament",
+            "question": "How many toy-soldier mirror copies are hidden among the portraits and their reflections?",
+            "answer": 8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Impossible Arrival Order",
+          "kind": "sort",
+          "story": "Oona lays out the real arrival notes from the first night in a row. The mirror woke the moment the hearth was opened, so anyone claiming to be there earlier is in trouble.",
+          "instructions": "Arrange the arrival notes from earliest to latest using the clock time written on each note.",
+          "winText": "Order all six arrivals from earliest to latest.",
+          "scale2": "For two players, use four arrival notes and show the earliest time as a starting anchor.",
+          "scale6": "For six players, use eight notes, including decoy copies with impossible times, and a shorter timer.",
+          "meterReward": 10,
+          "why": "Oona’s arrival notes provide a timeline the group can check against the claims made around the hall.",
+          "data": {
+            "prompt": "Arrange the first night’s recorded arrivals from earliest to latest, using the clock time written on each note.",
+            "items": [
+              "5:40 — Mara opens the hearth workshop",
+              "5:50 — Pip arrives with the bells",
+              "6:05 — Oona arrives with the sign-in book",
+              "6:20 — Hob arrives with his paint pots",
+              "6:35 — Wren arrives, ringing her signal",
+              "6:50 — Lottie arrives with warm gingerbread"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "One Claim Too Many",
+          "kind": "fib",
+          "story": "Three of the crew and one smiling double make statements about the night the mirror opened. Three are consistent with the sign-in book and the breath-frost test; one claim quietly contradicts both.",
+          "instructions": "Spot the one lie of four. A copy can’t leave breath-frost on glass.",
+          "winText": "Identify the one statement that contradicts the sign-in timeline and the breath-frost rule.",
+          "scale2": "For two players, the false statement is underlined after one careful reread of the clues.",
+          "scale6": "For six players, add two honest statements and set a shorter discussion timer; exactly one statement remains false.",
+          "meterReward": 14,
+          "why": "One account in the candlelit hall does not fit the other clues, and the group must decide which statement deserves a second look.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Mothwick",
+                "statement": "I opened the hearth workshop at 5:40, and my breath fogged the iron window.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Thistlewick",
+                "statement": "I arrived at 5:50, and the bell signal had a pause between its notes.",
+                "isLie": false
+              },
+              {
+                "name": "Oona Bramble",
+                "statement": "I signed in at 6:05, after the workshop mirror had already been opened.",
+                "isLie": false
+              },
+              {
+                "name": "Lottie’s Double",
+                "statement": "I signed in at 5:30, before anyone opened the hearth, and I left breath-frost on the window.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The mirror only woke when Mara opened the hearth at 5:40, and the real Lottie arrived at 6:50—so nobody signed in at 5:30. The double also claims breath-frost, which copies can never make. The real Lottie is somewhere behind the glass."
+          }
+        }
+      ],
+      "clue": "The doubles cannot have arrived before the mirror opened, and they cannot fog cold glass. The sign-in book and the rushed bell pause expose them; the real Hob, Wren and Lottie left a trail leading upward to the mirror observatory. Collect 2 Glass Shards.",
+      "twist": "The hall’s largest portrait turns around in its frame and shows Hob, Wren and Lottie asleep behind a wall of silver glass. Lottie, still asleep, is holding up a little sign: “Please knock politely.”",
+      "vote": {
+        "question": "What should the group carry to the observatory tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the sign-in book and a cold pane for testing",
+            "outcome": "Oona’s evidence and the breath-frost test will travel safely with the group.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Bring Pip’s bell and practise leaving the pause",
+            "outcome": "The group will have a reliable rhythm for recognising one another.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Bring the portrait to ask it for directions",
+            "outcome": "It refuses to help until someone dusts its frame; the group does so, laughing.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Inverted Observatory",
+      "zone": "tower",
+      "locationName": "The Mirror Observatory Attic",
+      "ambience": "aurora",
+      "event": "Above the clocktower, the observatory’s brass dome reflects a green aurora even though the sky outside is navy and clouded. A mirror door stands in the telescope’s place, showing Hob, Wren and Lottie asleep in a snow-covered courtyard on the other side. Tallow winds his squeaky left foot, points to a silver key half-buried in snow, and whispers, “Please do not wake the floor.”",
+      "recap": "At Candlewick Festival Hall, the arrival notes and the breath-frost test unmasked Lottie’s double. A portrait showed the three real helpers asleep behind silver glass, and the trail pointed upward to the observatory.",
+      "goal": "Find a safe way through the inverted observatory and reach the sleeping helpers beyond its silver barrier.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Corridors That Turn Back",
+          "kind": "maze",
+          "story": "The mirrored corridors fold like a paper toy, returning you to your own footprints unless you find the route to the sleeping helpers. The chamber door glows like a tiny blue moon at the far end.",
+          "instructions": "Navigate the 9-by-9 mirrored maze to reach the chamber where the real helpers are held. You win when you arrive at the chamber entrance.",
+          "winText": "Reach the chamber door at the end of the mirrored corridor maze.",
+          "scale2": "For two players, use a 7-by-7 maze with a visible path hint and extra time.",
+          "scale6": "For six players, use an 11-by-11 maze with two teams racing separate routes and a shorter timer.",
+          "meterReward": 12,
+          "why": "The observatory’s mirrored corridors turn back on themselves, so finding a way through brings the group closer to the helpers.",
+          "data": {
+            "size": 9,
+            "goalName": "Sleeping Helpers’ Chamber",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Courtyard’s Silver Key",
+          "kind": "dig",
+          "story": "The inverted courtyard is roofed in snow, and the mirror-world wind makes every drift whisper the names of missing friends. Somewhere below lies the silver key; marked shards are harmless but will send you back to the courtyard edge.",
+          "instructions": "Tap tiles in the 6-by-6 snow grid to uncover the silver key while avoiding the marked mirror shards. You win as soon as the key is found.",
+          "winText": "Find the silver key buried in the snow without choosing a shard tile.",
+          "scale2": "For two players, use a 5-by-5 grid with fewer hazards and one free safe reveal.",
+          "scale6": "For six players, use a 7-by-7 grid with more hazards, split search teams, and a shorter timer.",
+          "meterReward": 12,
+          "why": "A silver key lies somewhere beneath the courtyard snow, and the gate ahead will need it.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Silver Key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Salve for the Silver Barrier",
+          "kind": "mix",
+          "story": "A note in the courtyard names three ingredients that will soften the barrier without breaking it. The other bottles are tempting, bright, and mostly smell like peppermint—which, Tallow says, is not a qualification.",
+          "instructions": "Pick the three ingredients that match the note’s clues. No decoys.",
+          "winText": "Select exactly the three ingredients the note describes, and nothing else.",
+          "scale2": "For two players, show the note’s three clues one at a time and allow a second selection attempt.",
+          "scale6": "For six players, add two more decoy ingredients and choose under a shorter timer.",
+          "meterReward": 14,
+          "why": "The barrier’s note names a gentle mixture that can soften the silver without breaking it.",
+          "data": {
+            "prompt": "The note says: “Choose something fallen from an evergreen, a warm spark left by a candle, and one silent crystal from the sky.”",
+            "clue": "Evergreen cone; candle’s warm spark; falling sky crystal.",
+            "ingredients": [
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Candle ember",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Fallen snowflake",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "Peppermint berry",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "Mirror shard",
+                "asset": "shard",
+                "correct": false
+              },
+              {
+                "name": "Lantern wick",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Silver bell",
+                "asset": "bell",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The real helpers are sleeping safely behind the barrier. The silver key opens the courtyard gate, and the salve—pinecone, candle ember, snowflake—softens the mirror enough to reach them. Collect 2 Glass Shards.",
+      "twist": "The barrier becomes transparent, revealing Hob, Wren and Lottie curled beneath a blanket of harmless silver snow. Their snores form the same three-note pattern as Wren’s bell signal, pause and all; Hob adds a tiny squeak on every third breath.",
+      "vote": {
+        "question": "How should the group prepare to bring everyone home tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carry the key, salve, and a warm blanket",
+            "outcome": "The sleeping helpers will be welcomed gently and the barrier approached carefully.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Practice the workshop chant together",
+            "outcome": "The group’s rhythm steadies the mirror door and raises everyone’s spirits.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Offer the sleeping helpers cocoa through the glass",
+            "outcome": "The mugs fog the mirror in a charming blur; no one drinks it, but the gesture is appreciated.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Gathering on the Glass Lake",
+      "zone": "lake",
+      "locationName": "Moonbell Lake and the Mirror Seal",
+      "ambience": "night",
+      "event": "At the lake beneath the tower, the sky is clear enough to show stars under the ice and above it, like the village has been given two heavens. Hob, Wren and Lottie wake inside the mirror gate as your friends form a warm circle with Mara, Pip and Oona, carrying the key, the salve, and the bell’s patient pause. Tonight, the reflection can either become a door home—or a door that stays shut forever.",
+      "recap": "In the observatory, you found the courtyard key and learned which ingredients could soften the barrier. The sleeping helpers were visible beyond the glass, their snores falling into a familiar three-note pattern.",
+      "goal": "Guide the helpers home, bring the group’s rhythm together, and make a welcoming promise at the mirror.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Pathways Home",
+          "kind": "route",
+          "story": "A glowing path must be joined from the workshop gate to the homeward shore, where the three helpers wait at the far edge of the ice. The mirror tiles swivel underfoot, but the route can be guided back towards home.",
+          "instructions": "Rotate or slide the tiles on the 5-by-5 ice grid to link the mirror workshop gate to the helpers’ shore.",
+          "winText": "Connect the mirror gate to the helpers’ shore with one continuous ice path.",
+          "scale2": "For two players, use a 4-by-4 grid and reveal one connected path tile as a starting hint.",
+          "scale6": "For six players, use a 6-by-6 grid and divide it into three sections, one per team, under a shorter timer.",
+          "meterReward": 14,
+          "why": "The mirror tiles must form clear pathways from the workshop gate to the helpers waiting across the ice.",
+          "data": {
+            "gridSize": 5,
+            "from": "Mirror Workshop Gate",
+            "to": "Hob, Wren and Lottie at the homeward shore"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Old Workshop Chant",
+          "kind": "rhythm",
+          "story": "The seal listens for the rhythm the helpers used to build toys together: a steady beat, a rest, then a bright finish. Edda keeps time with a candle snuffer while Tallow’s left foot squeaks precisely on the rest.",
+          "instructions": "Tap the workshop chant at 100 BPM.",
+          "winText": "Tap at least 9 of the 12 beats of “Mittens on the Mantel.”",
+          "scale2": "For two players, slow the chant to 85 BPM and require 8 of 12 beats.",
+          "scale6": "For six players, split into alternating tapping pairs; the chant speeds up to 110 BPM and requires 10 of 12 beats.",
+          "meterReward": 15,
+          "why": "The old workshop chant gives the returning helpers and the mirror seal a shared rhythm to follow.",
+          "data": {
+            "song": "Mittens on the Mantel",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Promise at the Mirror",
+          "kind": "pitch",
+          "story": "The final silver line waits across the ice, bright as a ribbon under moonlight. It does not ask for a password; it asks what kind of friends you will be when the strange night is over.",
+          "instructions": "Write a promise to the real helpers: welcome them home, mention friendship or Christmas, keep the workshop together.",
+          "winText": "Write an 8-word-or-longer promise welcoming the helpers home and celebrating friendship at Christmas.",
+          "scale2": "For two players, write at least 5 words together and use one required theme: welcome, friendship, or Christmas.",
+          "scale6": "For six players, each friend contributes one phrase to a shared promise under a shorter timer; the finished toast must be 12 words or longer.",
+          "meterReward": 16,
+          "why": "The final line asks the friends to offer a promise that welcomes the helpers back among them.",
+          "data": {
+            "prompt": "Promise the helpers they belong with you, and give the workshop a future built by friends.",
+            "criteria": "Warm, welcoming promise; clearly mentions friendship or Christmas; makes the helpers feel safe and included.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "The last Glass Shard is set into the seal. The route, chant, and shared promise align the mirror with the real workshop; the helpers can cross home safely, and the reflection can be closed without trapping anyone.",
+      "twist": "The mirror gives one final wobble, then goes still. Hob, Wren and Lottie step onto the real ice, breathing great clouds of frost, and the doubles melt into harmless silver glitter; one glittery toy soldier is left wearing a paper moustache, which nobody admits to drawing.",
+      "vote": {
+        "question": "How should the friends celebrate now that everyone is home?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open the shared Christmas feast and welcome every helper",
+            "outcome": "The workshop’s doors stay open, the cocoa flows, and the restored friends join the gathering.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Hold a lantern-lit lake dance before supper",
+            "outcome": "Everyone dances under the double stars; Tallow’s squeaky foot becomes the evening’s most requested instrument.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Give the mirror one last staring contest",
+            "outcome": "It remains perfectly still. The friends declare themselves winners and go inside for cookies.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The seal settles into the ice with a soft, bright chime. Hob, Wren and Lottie are home, the mirror can no longer make copies, and Hearthglass’s friends celebrate Christmas together in the workshop, sharing cocoa, Lottie’s real gingerbread, and the most lopsided cookies anyone has ever defended.",
+    "softLoseText": "The seal holds, but the final note lands a little crooked. Everyone is restored and safely home; the mirror stays dimly enchanted, so the friends hang a curtain over it and continue the Christmas feast with extra lanterns and a promise to tune it together next year."
+  },
+  "rewards": [
+    "Glass-Glow Lantern: a teal lantern with tiny drifting mirror flecks.",
+    "Hearthglass Scarf: a deep-blue scarf edged in shimmering frost thread.",
+    "Silver-Speckled Cocoa Mug: steam curls from it in the shape of a little bell."
+  ]
+}

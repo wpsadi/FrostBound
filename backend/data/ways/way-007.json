@@ -1,0 +1,854 @@
+{
+  "id": 7,
+  "title": "The Stolen Stocking Stitches",
+  "theme": "light",
+  "tagline": "Seven names, eight stockings, one yarn-loving kitten—and Christmas morning is coming.",
+  "setting": {
+    "name": "Thistle House",
+    "description": "A shared old townhouse with a fire-warmed living room, a yarn-stuffed craft room, and a very curious kitten called Pudding. Each year, landlady Nana Iris knits a named stocking for every friend who calls the house home. On December 20, the names have vanished in a tumble of yarn; the friends have five days to restore the stockings and welcome this year’s new neighbour."
+  },
+  "hook": "On the morning of December 20, six stockings hang limp and nameless above Thistle House’s fireplace. Loose loops trail over the rug, past a toppled tin of cinnamon biscuits, and beneath the craft-room door; one strand bears tiny tooth marks and smells faintly of fish treats. Nana Iris is coming downstairs for Christmas breakfast, and the friends know how much the tradition means to her. They must recover the scattered stitches, identify every stocking, and finish one extra for the new neighbour before Christmas morning.",
+  "premise": {
+    "who": "You and your friends share a home at Thistle House, where every Christmas brings Nana Iris’s hand-knitted stockings. This year, you’re gathered to restore the familiar stockings and welcome Milo, the new neighbour, into the house tradition.",
+    "stakes": "If you can’t get the stockings ready, Christmas morning may bring a row of blank cuffs instead of the warm welcome Nana hoped to give. The house’s cosiest tradition is counting on your teamwork.",
+    "goal": "Over five days, gather clues, restore the familiar stocking names, and finish a new stocking for Milo. Then bring everyone together for a Christmas celebration by the fire."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D4E5",
+    "accent": "#A83A2F",
+    "glow": "#F3C66A"
+  },
+  "meter": {
+    "name": "Cosy Points",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Yarn Scraps",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-colour-expert",
+      "name": "The Colour Expert",
+      "ability": "Once per day, reveal the true shade of one yarn scrap—even under candlelight or covered in kitten fluff.",
+      "abilityKind": "reveal",
+      "emoji": "🎨",
+      "bestFor": "Players who notice small details.",
+      "storyRole": "You’re the friend who notices the difference between two nearly identical shades, even in a room lit by candles. That eye helps the group sort out which yarn belongs with the stocking colours."
+    },
+    {
+      "id": "the-pet-charmer",
+      "name": "The Pet Charmer",
+      "ability": "Ask three extra NPC questions each day; Pudding may answer with a purr, a paw, or a stolen object.",
+      "abilityKind": "chatter",
+      "emoji": "🐾",
+      "bestFor": "Animal lovers and curious interviewers.",
+      "storyRole": "You’re the friend who can make a patient pause feel like an invitation to a kitten. Your knack for gentle questions may coax Pudding into giving the group a useful response."
+    },
+    {
+      "id": "the-cocoa-maker",
+      "name": "The Cocoa Maker",
+      "ability": "Once per day, restore 10 Cosy Points with a brave, cosy cocoa break after a mishap.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group cheerful.",
+      "storyRole": "You’re the friend who knows that a warm mug can rescue a chilly mood and get everyone talking again. When a mishap rattles the group, your cocoa break helps keep Christmas cheer within reach."
+    },
+    {
+      "id": "the-archivist",
+      "name": "The Archivist",
+      "ability": "Pin a private note or photo of any clue to the shared board, just like checking Nana’s old stocking album.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Players who like collecting and comparing clues.",
+      "storyRole": "You’re the friend who keeps little details from getting lost in the bustle, pinning notes and photos where everyone can compare them. That careful record helps the group make sense of what they find."
+    },
+    {
+      "id": "the-knitter",
+      "name": "The Knitter",
+      "ability": "Once per day, double the meter reward from a rhythm, sequence, or catch activity by keeping the group’s hands moving.",
+      "abilityKind": "double",
+      "emoji": "🧶",
+      "bestFor": "Crafty players and steady beat-keepers.",
+      "storyRole": "You’re the friend who can keep a steady rhythm and encourage everyone’s hands to follow along. That patient beat is handy when the group works through stitches, patterns, and other crafty challenges."
+    },
+    {
+      "id": "the-tidy-one",
+      "name": "The Tidy One",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight while clearing a messy room.",
+      "abilityKind": "scout",
+      "emoji": "🧹",
+      "bestFor": "Organisers and keen searchers.",
+      "storyRole": "You’re the friend who can find a clear path through a room that looks like a yarn basket sneezed. Your knack for organising the clutter gives the group more breathing room to search."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "iris-bellweather",
+      "name": "Iris Bellweather",
+      "title": "Upstairs Landlady and Master Knitter",
+      "personality": "Warm, sharp-eyed, and fond of pretending she has forgotten things she remembers perfectly.",
+      "speechStyle": "Calls everyone 'dear stitch' and punctuates advice with a pleased little 'there we are.'",
+      "knowledge": "She knitted the six familiar stockings and has kept a colour-and-pattern chart. She knows the new neighbour’s name and why there is an unfinished seventh stocking.",
+      "secret": "She was knitting a surprise stocking for the new neighbour, but hid it in a basket before the name was finished.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Iris Bellweather, Thistle House’s upstairs landlady, knits for the house and calls everyone “dear stitch.” She’s usually close by when the friends gather at home.",
+      "wants": "She wants the Christmas stockings to be ready and the house to feel welcoming for its new neighbour.",
+      "look": {
+        "kind": "human",
+        "primary": "#78966B",
+        "secondary": "#D9A06C",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pudding",
+      "name": "Pudding",
+      "title": "Kitten, Yarn Inspector",
+      "personality": "Bold, curious, and convinced every dangling thread is a personal invitation.",
+      "speechStyle": "Communicates in chirps, purrs, and sudden appearances inside places too small for a cat.",
+      "knowledge": "Her nest contains loose name letters and yarn scraps. She dragged the threads away to make a soft bed, not to ruin the stockings.",
+      "secret": "She has tucked the last knitting needle beneath a folded blanket and plans to sleep beside it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Pudding is Thistle House’s kitten, a bold little inspector who chirps at dangling things and appears in spots built for much smaller cats. She shares the house with the friends.",
+      "wants": "She wants the warmest nap in the house and any toy that dares to flutter past.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D79A55",
+        "secondary": "#F3E7D2",
+        "accessory": "none",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "milo-finch",
+      "name": "Milo Finch",
+      "title": "New Neighbour and Biscuit Enthusiast",
+      "personality": "Thoughtful and slightly shy, with an infectious laugh once he relaxes.",
+      "speechStyle": "Starts explanations with 'Well, now,' and offers biscuits as punctuation.",
+      "knowledge": "He moved in this year. He has noticed that Pudding likes red yarn and that the craft-room basket has been moved more than once.",
+      "secret": "He has been making a tiny paper decoration for the house and hiding it so it stays a surprise.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Milo Finch is the new neighbour, thoughtful and a little shy until he laughs. He’s settling into Thistle House, where the friends are making room for him at Christmas.",
+      "wants": "He hopes to feel at home with his new neighbours and is always glad when biscuits are involved.",
+      "look": {
+        "kind": "human",
+        "primary": "#567A9A",
+        "secondary": "#C6A06A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "Housemate and Amateur Birdwatcher",
+      "personality": "Practical, observant, and secretly sentimental about traditions.",
+      "speechStyle": "Speaks in tidy lists and says 'noted' when she is actually amused.",
+      "knowledge": "She saw small tooth marks in the yarn and remembers Nana’s old photo showing which friend had which stocking.",
+      "secret": "She borrowed a red skein to mend a mitten and forgot to put it back until the next morning.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Tamsin Reed is a practical housemate and amateur birdwatcher who keeps her observations in tidy order. The friends know her from daily life at Thistle House.",
+      "wants": "She wants the house’s Christmas traditions to carry on, and would like a quiet moment to enjoy them.",
+      "look": {
+        "kind": "human",
+        "primary": "#738A62",
+        "secondary": "#E5D8B9",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "bram-wicks",
+      "name": "Bram Wicks",
+      "title": "Market Stallholder and Candle-Maker",
+      "personality": "Cheerful, theatrical, and always prepared to demonstrate a candle’s scent.",
+      "speechStyle": "Declares 'a little glow fixes everything' and makes grand introductions for ordinary objects.",
+      "knowledge": "He gave Nana the coloured wool swatches used to identify the six original stockings.",
+      "secret": "He has been keeping a candle order for Nana under a misleading label so it can be a gift.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Bram Wicks makes candles and runs a market stall, where the friends can count on a cheerful demonstration of a candle’s scent. He insists that “a little glow fixes everything.”",
+      "wants": "He wants everyone’s Christmas to feel bright, cosy, and properly candlelit.",
+      "look": {
+        "kind": "human",
+        "primary": "#A83A2F",
+        "secondary": "#F0C66C",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "ada-pike",
+      "name": "Ada Pike",
+      "title": "Clock-Tower Caretaker",
+      "personality": "Meticulous, quick-witted, and very proud of her perfectly timed tea breaks.",
+      "speechStyle": "Uses clock metaphors: 'right on the tick,' 'give it a minute,' and 'that’s a turn of the hands.'",
+      "knowledge": "She saw a trail of red yarn near the stairs and can confirm the stocking chart was still on the living-room table that morning.",
+      "secret": "She has been practising a knitting chant for the Christmas gathering, but is embarrassed by how off-key it is.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Ada Pike cares for the clock tower and takes her tea breaks right on the tick. Around the neighbourhood she is famous for precise, clock-themed advice.",
+      "wants": "She wants the Christmas gathering to run smoothly, with enough time left for a well-timed cup of tea.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B6A92",
+        "secondary": "#E7D6B9",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "nell-frost",
+      "name": "Nell Frost",
+      "title": "Lake-Side Parcel Runner",
+      "personality": "Energetic, generous, and incapable of walking past someone carrying too many things.",
+      "speechStyle": "Speaks quickly and ends stories with 'and not a single parcel got soggy!'",
+      "knowledge": "She helped carry Nana’s baskets upstairs and noticed a loose red thread caught on a chair leg.",
+      "secret": "She has been saving a sprig of winter greenery for the house’s Christmas table.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Nell Frost runs parcels by the lake and can’t pass anyone carrying too much without lending a hand. Her brisk rounds bring her past your door most mornings.",
+      "wants": "She wants the Christmas preparations to reach everyone safely, and not a single parcel to get soggy.",
+      "look": {
+        "kind": "human",
+        "primary": "#4D8590",
+        "secondary": "#D67B55",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Secret Tangle",
+    "pranks": [
+      "Swap two harmless yarn scraps once a day and leave a tiny paper pawprint pointing towards the mix-up.",
+      "Hide one knitting needle beneath a cushion, then leave a dramatic note reading, 'The needle has gone on a very short holiday.'",
+      "Trade one player’s yarn basket for a basket of neatly folded scarves, then help put everything back before the next activity."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Nameless Stockings",
+      "zone": "cottage",
+      "locationName": "The Hearth-and-Holly Parlour",
+      "ambience": "morning",
+      "event": "Six stockings hang blank above the fireplace, their cuffs drooping like sleepy ears. Yarn loops cross the rug, wind around the brass fire tools, and disappear beneath the sofa beside a cinnamon biscuit with one very suspicious bite missing. A little bell on the mantel gives a nervous jingle when someone steps on a strand.",
+      "goal": "Search the Hearth-and-Holly Parlour, gather the scattered yarn, and use the old photo to begin identifying the stockings.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Yarn Gather",
+          "kind": "hidden",
+          "story": "Nana’s yarn scraps are hiding among cushion tassels, fireplace tools, and ornaments that have rolled under the furniture. Pudding watches from the sofa with the innocent expression of a kitten who has never seen yarn before.",
+          "instructions": "Search the parlour for the named scraps and tap each one when found. Find at least 6 of the 8 scraps to win.",
+          "winText": "The group finds six or more yarn scraps.",
+          "scale2": "Hide 6 scraps and allow extra search time; 5 found is enough.",
+          "scale6": "Hide 10 scraps for two teams; each team finds 6.",
+          "meterReward": 10,
+          "why": "The missing scraps are scattered through the parlour, and gathering them gives the group the yarn needed to restore the stockings.",
+          "data": {
+            "room": "Parlour: sofa cushions, hearth rug, mantel, and a side table dusted with cinnamon.",
+            "items": [
+              {
+                "name": "Red yarn scrap by the sofa pawprint",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Pine-green yarn tucked in a stocking cuff",
+                "asset": "stocking"
+              },
+              {
+                "name": "Gold yarn near the fireplace bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Blue yarn beneath a snowglobe",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "Cream yarn beside a mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Red yarn behind the candle",
+                "asset": "candle"
+              },
+              {
+                "name": "Green yarn under a pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Gold yarn beside the letter basket",
+                "asset": "letter"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Whose Stocking?",
+          "kind": "match",
+          "story": "Last year’s group photo shows six friends lined up in front of the fire, each holding a stocking with a distinctive colour and pattern. Match the photo’s clues to the friends’ stockings before the names are stitched back on.",
+          "instructions": "Flip the cards to pair each friend’s keepsake with the stocking colour and pattern from the photo. Match every pair to win.",
+          "winText": "Every keepsake is paired with its stocking.",
+          "scale2": "Use four pairs and allow the players to consult the photo together.",
+          "scale6": "Use all six pairs and split into two matching teams.",
+          "meterReward": 12,
+          "why": "Last year’s photo shows how the familiar stockings connect to the friends who have called Thistle House home.",
+          "data": {
+            "theme": "Last year’s Thistle House stocking photo",
+            "pairs": [
+              {
+                "a": "Tamsin’s birdwatching notebook",
+                "b": "Pine-green stocking with gold stripes"
+              },
+              {
+                "a": "Your cocoa mug",
+                "b": "Blue stocking with white stars"
+              },
+              {
+                "a": "Iris’s knitting basket",
+                "b": "Cream stocking with red zigzags"
+              },
+              {
+                "a": "Bram’s candle",
+                "b": "Red stocking with green stripes"
+              },
+              {
+                "a": "Ada’s clock key",
+                "b": "Gold stocking with blue stars"
+              },
+              {
+                "a": "Nell’s parcel tag",
+                "b": "Purple stocking with silver zigzags"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Loop Untangle",
+          "kind": "maze",
+          "story": "Three long strands have knotted themselves into a puzzle beside the hearth. The yarn is delicate, so the friends must guide each loop to its matching basket without cutting a strand or crossing another.",
+          "instructions": "Guide the yarn through the small maze from the hearth to the yarn baskets without snagging on a dead end.",
+          "winText": "The strand reaches the yarn baskets.",
+          "scale2": "Use a smaller maze with fewer turns and allow 20 moves.",
+          "scale6": "Split into two teams: one guides the strands and one checks for crossings.",
+          "meterReward": 14,
+          "why": "The strands are tangled beside the hearth, and guiding them back to their baskets keeps delicate yarn from becoming a bigger snarl.",
+          "data": {
+            "size": 7,
+            "goalName": "Three matching yarn baskets",
+            "goalAsset": "stocking"
+          }
+        }
+      ],
+      "clue": "The strands have small tooth marks, and one smells faintly of fish treats. The old photo confirms that every familiar stocking had its own colour and pattern.",
+      "twist": "A scratching sound comes from behind the locked craft-room door. A strand pokes under it, twitches twice, and is promptly pulled back inside.",
+      "vote": {
+        "question": "Which place should the friends investigate next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open the craft room carefully",
+            "outcome": "The group agrees to inspect the room together and brings a tray to collect any loose yarn.",
+            "meterDelta": 3
+          },
+          {
+            "id": "b",
+            "label": "Follow the trail through the hall",
+            "outcome": "They find a few extra loops but waste time chasing a strand caught on a coat hook.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Set out fish treats for Pudding",
+            "outcome": "Pudding appears immediately, sits on the treats, and refuses to move until someone compliments her whiskers.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Craft Room Trail",
+      "zone": "hall",
+      "locationName": "The Button-and-Bobbin Craft Room",
+      "ambience": "afternoon",
+      "event": "The craft-room door opens onto tipped baskets, chair legs webbed in yarn, and a thimble wearing a scrap of red wool like a hat. The windowpanes are fogged at the corners, while a paper pattern flutters each time the draft slips under the door. Somewhere in the tangle, a small bell rings whenever Pudding moves.",
+      "recap": "The friends found yarn scraps around the parlour and used last year’s photo to link familiar stockings with their owners. A strand led to the locked craft room, where a small sound came from inside.",
+      "goal": "Untangle a safe route through the craft room and compare the yarn with Nana’s stocking swatches and chart.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Web Walk",
+          "kind": "route",
+          "story": "A delicate yarn web stretches between the worktable and the door. The friends need to cross without snagging the strands or turning Nana’s tidy craft room into a woolly spider’s parlour.",
+          "instructions": "Rotate and slide tiles to link the worktable (left edge) to the door (right edge). Avoid yarn-web tiles.",
+          "winText": "Create a continuous safe path from the worktable to the door.",
+          "scale2": "Use a 4-by-4 grid with fewer hazards and offer extra planning time.",
+          "scale6": "Use a 5-by-5 grid; two teams plan alternate safe routes before voting on one.",
+          "meterReward": 14,
+          "why": "The yarn web blocks the route through the craft room, so the friends need a careful way to reach the door without snagging the strands.",
+          "data": {
+            "gridSize": 4,
+            "from": "Worktable, west edge",
+            "to": "Craft-room door, east edge"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Colour Sort",
+          "kind": "sort",
+          "story": "Nana’s colour swatches are pinned beside six labelled stocking sketches. Sort the scraps by the swatches; one odd piece is a shade that does not belong to any of the six finished stockings.",
+          "instructions": "Put the six scraps in order from palest to darkest, using each scrap’s shade description and Nana’s swatch names as the rule.",
+          "winText": "All six scraps run in order from palest to darkest.",
+          "scale2": "Sort 8 scraps and identify the unmatched one.",
+          "scale6": "Sort 15 scraps in two teams, then compare the unmatched scraps.",
+          "meterReward": 12,
+          "why": "Sorting scraps against Nana’s swatches helps the group distinguish the familiar stocking colours from anything that doesn’t fit.",
+          "data": {
+            "prompt": "Sort the yarn from palest to darkest. Nana’s swatch card says: cream is the palest and pine green the darkest; gold is lighter than red; purple sits between red and blue.",
+            "items": [
+              "Cream scrap — pale ivory",
+              "Gold scrap — sunny yellow",
+              "Red scrap — bright scarlet",
+              "Purple scrap — plum",
+              "Blue scrap — deep winter blue",
+              "Pine Green scrap — darkest green"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Pattern Detective",
+          "kind": "riddle",
+          "story": "Nana’s pattern chart has slipped behind a basket, leaving only a rhyme and several sketches visible. Use the rhyme to identify the stocking pattern that belongs to each friend.",
+          "instructions": "Solve the riddle by typing the pattern it describes. Use the answer to match the friend named in the riddle to the correct stocking pattern.",
+          "winText": "Name the pattern on the candle-maker’s stocking.",
+          "scale2": "Nana reads the rhyme aloud and points out the red-and-green swatch.",
+          "scale6": "Have two teams solve the clue independently and compare their reasoning.",
+          "meterReward": 14,
+          "why": "Nana’s rhyme preserves a pattern clue that can help the friends connect a stocking design with its owner.",
+          "data": {
+            "riddle": "I march in pairs, both red and green, along the stocking bright and keen. The candle-maker loves my parade—what pattern am I, on the cuff displayed?",
+            "answer": "stripes",
+            "accept": [
+              "stripes",
+              "stripe",
+              "striped",
+              "the stripes"
+            ],
+            "hint": "Think of repeated straight bands of colour, not points or zigzags."
+          }
+        }
+      ],
+      "clue": "The Colour Expert finds a scrap that matches none of the six swatches. It belongs to an unfinished seventh stocking hidden in a basket, where half a name is stitched: NE—.",
+      "twist": "When the friends lift the basket, a loose thread curls into a neat little loop. The unfinished stocking is new, and its half-name seems to be waiting for someone who moved in this year.",
+      "vote": {
+        "question": "Where should the group search for the rest of the name?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check the market for wool and neighbour clues",
+            "outcome": "Bram recognises the odd shade as yarn from Nana’s unfinished project.",
+            "meterDelta": 3
+          },
+          {
+            "id": "b",
+            "label": "Follow Pudding’s pawprints upstairs",
+            "outcome": "The trail ends at a blanket nest and a very smug kitten.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Search the attic boxes",
+            "outcome": "They find a box of old buttons and a note reading 'not the buttons, dear stitch.'",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Kitten Chase",
+      "zone": "forest",
+      "locationName": "The Snow-Dusted Stair and Conservatory",
+      "ambience": "dusk",
+      "event": "Pudding dashes past with a bright red strand in her mouth, skids on the runner, and vanishes up the stairs as if she meant to do that. Snow taps the conservatory glass, the house plants wear little knitted cosies, and a feather toy rolls out from under a chair with no kitten attached. A trail of letters leads towards her favourite blanket nest.",
+      "recap": "In the craft room, the friends found an unmatched shade and an unfinished seventh stocking with part of a name. Its loop of yarn seemed to point towards this year’s new neighbour.",
+      "goal": "Follow the trail through the stairs and conservatory, and gently gather the letters and yarn the group needs.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Kitten Chase",
+          "kind": "catch",
+          "story": "Pudding is racing from landing to landing, dropping yarn scraps whenever she pauses to admire her reflection. Catch the useful scraps while avoiding the toys she bats into the air.",
+          "instructions": "Catch the falling yarn scraps and avoid the flying toys. Collect 8 scraps before the 60-second timer ends.",
+          "winText": "Catch at least eight yarn scraps within the timer.",
+          "scale2": "The target is 3 scraps, and the players get an extra 60 seconds.",
+          "scale6": "The target is 6 scraps; split into teams and have players guard different exits.",
+          "meterReward": 16,
+          "why": "Pudding’s dash left useful scraps on the stairs. Grab them, and dodge the flying toys.",
+          "data": {
+            "catchItem": "ribbon",
+            "avoidItem": "feather",
+            "target": 8,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Toy Lure",
+          "kind": "mix",
+          "story": "Pudding has tucked herself into three hiding spots and is peeking out just enough to judge everyone’s toy choices. Use the clue to pick the toys and treats that will coax her out gently.",
+          "instructions": "Pudding likes a fluttering toy, a rolling toy and the smell of fish treats. Pick all three.",
+          "winText": "Pick the three things that will coax Pudding out.",
+          "scale2": "Give the pair three choices at a time and let them discuss each one.",
+          "scale6": "Split into two teams; each team selects the items, then combine the choices.",
+          "meterReward": 12,
+          "why": "A gentle lure coaxes Pudding out without turning the conservatory into an obstacle course.",
+          "data": {
+            "prompt": "Choose the three things Pudding likes: one toy that flutters, one toy that rolls, and one snack that smells fishy.",
+            "clue": "A feather wand flutters, a ball rolls, and fish treats smell like the treat-scented yarn from the trail.",
+            "ingredients": [
+              {
+                "name": "Feather wand",
+                "asset": "feather",
+                "correct": true
+              },
+              {
+                "name": "Wooden ball",
+                "asset": "ornament",
+                "correct": true
+              },
+              {
+                "name": "Fish treats",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Clock key",
+                "asset": "key",
+                "correct": false
+              },
+              {
+                "name": "Cinnamon candle",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Paper star",
+                "asset": "star",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Letter Nest",
+          "kind": "cipher",
+          "story": "Pudding’s blanket nest is full of loose letter tokens, which she has arranged like a very soft word puzzle. Rearrange the letters into the three familiar stocking names shown by the old photo.",
+          "instructions": "Unscramble each letter set into a friend’s name. The group photo and housemate list are fair clues.",
+          "winText": "Decode all three housemates’ names.",
+          "scale2": "Decode two names and allow the players to use the pinned photo.",
+          "scale6": "Decode four names in teams; each team tackles two anagrams.",
+          "meterReward": 16,
+          "why": "The letters in Pudding’s blanket nest may help the group match more familiar names to the stockings.",
+          "data": {
+            "cipherType": "anagram",
+            "plaintext": "TAMSIN BRAM ADA",
+            "hint": "The letters spell three familiar housemates whose stockings appear in last year’s photograph."
+          }
+        }
+      ],
+      "clue": "Pudding’s nest contains many loose name letters. The tooth-marked yarn was carried there to make a bed; the kitten was being a kitten, not trying to spoil Christmas.",
+      "twist": "Nana Iris finally explains that she began a stocking for the new neighbour. The half-stitched 'NE—' is for Milo, who moved in this year; she planned to finish his name as a Christmas surprise.",
+      "vote": {
+        "question": "How should the friends help Pudding return the last yarn?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Offer the feather wand and gather the nest gently",
+            "outcome": "Pudding pounces, loses interest, and leaves several letters behind.",
+            "meterDelta": 3
+          },
+          {
+            "id": "b",
+            "label": "Make a small blanket nest beside the fire",
+            "outcome": "Pudding relocates willingly, carrying one yarn scrap as a housewarming present.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask her to hand over the yarn",
+            "outcome": "Pudding gives the group a long, eloquent meow and keeps the yarn.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Stitch by Stitch",
+      "zone": "lake",
+      "locationName": "The Lantern-Lit Winter Garden",
+      "ambience": "night",
+      "event": "The friends gather around a low table beside the frosted garden windows, with Nana’s knitting chart spread beneath a glass paperweight. Cocoa steam curls around the hanging lanterns, and every time Ada tries her knitting chant, Pudding answers with a perfectly timed chirrup. Six familiar stockings wait for their names, while the seventh rests beside a fresh skein of wool.",
+      "recap": "The friends followed Pudding’s trail and found loose name letters tucked among yarn in her blanket nest. Nana explained that the unfinished stocking was for Milo, who moved in this year.",
+      "goal": "Use Nana’s chart and the clues gathered so far to restore the familiar names and prepare the stockings for Christmas morning.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Stitch Rhythm",
+          "kind": "rhythm",
+          "story": "Nana leads her knitting chant while the friends tap out a steady rhythm, one stitch for each beat. The needles click, the lanterns sway, and Pudding attempts to conduct with her tail.",
+          "instructions": "Tap in time with Nana’s chant for the full sequence of beats. Reach at least 80% accuracy to win.",
+          "winText": "Tap accurately on at least 80% of the beats.",
+          "scale2": "The accuracy target is 70% and the chant plays more slowly.",
+          "scale6": "Take turns letter by letter, with each player responsible for a short run of beats.",
+          "meterReward": 16,
+          "why": "Following Nana’s knitting chant together gives the group a steady pace for the final stretch of stocking work.",
+          "data": {
+            "song": "Nana’s Steady Stitch Chant",
+            "beats": 12,
+            "required": 10,
+            "bpm": 90
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Knitting-Chart Cipher",
+          "kind": "cipher",
+          "story": "Nana’s old chart uses a simple shifting stitch code, with each symbol standing in for a letter. Decode the two short messages to reveal which names the chart saved for emergencies.",
+          "instructions": "Each letter was shifted three forward (A became D). Step each coded letter back three.",
+          "winText": "Decode the two names the chart has preserved.",
+          "scale2": "Nana reveals the first letter of each answer.",
+          "scale6": "Split into two teams, one message each, then verify together.",
+          "meterReward": 16,
+          "why": "Nana’s chart holds name clues that can help the friends check their work before the stockings are finished.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "MILO TAMSIN",
+            "hint": "The stitch symbols are three letters ahead of the letters they mean; step back three places (D becomes A)."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Ask Nana",
+          "kind": "quiz",
+          "story": "Nana is happy to answer questions, provided the friends do not spoil Milo’s surprise. Ask about the details already found and use her careful hints to confirm the new neighbour’s full name.",
+          "instructions": "Answer Nana’s questions using the clues you’ve gathered.",
+          "winText": "Answer at least three of Nana’s four questions correctly.",
+          "scale2": "Nana gives a gentle reminder of the relevant clue before each question.",
+          "scale6": "Players answer in turn; the group may discuss before each choice.",
+          "meterReward": 14,
+          "why": "Nana can confirm details about the stocking tradition and Milo using clues the friends have already gathered.",
+          "data": {
+            "questions": [
+              {
+                "q": "Whose name was half-stitched as 'NE—' on the unfinished stocking?",
+                "options": [
+                  "Nell",
+                  "The new neighbour",
+                  "Nana",
+                  "Pudding"
+                ],
+                "answer": 1,
+                "explain": "Nana confirms that the extra stocking is for this year’s new neighbour."
+              },
+              {
+                "q": "What is the new neighbour’s name?",
+                "options": [
+                  "Milo Finch",
+                  "Bram Wicks",
+                  "Ada Pike",
+                  "Tamsin Reed"
+                ],
+                "answer": 0,
+                "explain": "Milo moved in this year, and Nana has been preparing his surprise stocking."
+              },
+              {
+                "q": "Why did Pudding carry the name letters away?",
+                "options": [
+                  "She wanted to trade them",
+                  "She was making a soft nest",
+                  "She was trying to write a note",
+                  "She was hiding them from Nana"
+                ],
+                "answer": 1,
+                "explain": "The letters were found among the yarn in Pudding’s cosy nest."
+              },
+              {
+                "q": "Which clue pointed to Pudding carrying the yarn?",
+                "options": [
+                  "A large bootprint",
+                  "A candle stain",
+                  "Small tooth marks and fish-treat smell",
+                  "A clock stopped at noon"
+                ],
+                "answer": 2,
+                "explain": "The yarn had small tooth marks and smelled faintly of fish treats."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The six familiar names can now be restored, and Milo is confirmed as the new neighbour for the seventh stocking. Pudding carried the yarn to build a nest, not to cause mischief.",
+      "twist": "Just as Nana threads the final name, Pudding trots off with the last knitting needle in her mouth. She needs a tiny stocking of her own—or, as Nana says, 'a very small place to put very large opinions.'",
+      "vote": {
+        "question": "What should the friends do about Pudding’s tiny stocking?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a mini stocking from a leftover scrap",
+            "outcome": "Nana approves a tiny stocking, and Pudding immediately tries to sit inside it.",
+            "meterDelta": 4
+          },
+          {
+            "id": "b",
+            "label": "Ask Pudding to return the needle first",
+            "outcome": "She drops it beside the cocoa, right on the beat of Ada’s chant.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Wait and see where she hides it",
+            "outcome": "Pudding gives a deliberate little blink, and everyone agrees to check the blanket nest.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Christmas Morning by the Fire",
+      "zone": "hall",
+      "locationName": "The Thistle House Christmas Hall",
+      "ambience": "morning",
+      "event": "Christmas morning fills Thistle House with orange firelight, toasted cinnamon, and the soft clink of mugs. Six named stockings hang beside Milo’s finished new one and a tiny stocking that could fit exactly one kitten paw; Nana Iris comes downstairs to find the whole house waiting with smiles and a very suspiciously tangled ribbon. Pudding curls beside the hearth as if she has personally arranged the celebration.",
+      "recap": "The friends confirmed the names for the familiar stockings and Milo’s new one, and learned that Pudding had gathered yarn and letters for a nest. As the last needle went missing, they made room for a tiny stocking of her own.",
+      "goal": "Finish the stockings, share a warm dedication, and bring the whole house together for Christmas morning by the fire.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "A Dedication for Milo and Pudding",
+          "kind": "pitch",
+          "story": "Before the stockings are filled, the friends write a warm dedication for Milo’s first Thistle House stocking and Pudding’s tiny one. Nana will read it aloud by the fire, so make it kind, specific, and just a little bit funny.",
+          "instructions": "Write a short dedication welcoming Milo, mentioning the house’s stocking tradition, with a playful nod to Pudding.",
+          "winText": "The group creates a dedication of 12 or more words that warmly welcomes Milo and includes Pudding.",
+          "scale2": "Write at least 8 words together and let Nana suggest a rhyming line.",
+          "scale6": "Each pair writes a line; combine the lines into one dedication.",
+          "meterReward": 14,
+          "why": "A dedication lets the friends welcome Milo into the house tradition and make Pudding’s tiny stocking part of the celebration too.",
+          "data": {
+            "prompt": "Write a Christmas dedication for Milo’s first Thistle House stocking and Pudding’s tiny stocking. Welcome Milo, mention the tradition, and give Pudding a gentle, funny compliment.",
+            "criteria": "Warmly welcomes Milo, references the shared stocking tradition, and includes a kind playful mention of Pudding.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Who Swapped the Yarn?",
+          "kind": "fib",
+          "story": "The friends compare their stories about the yarn, looking for the one claim that contradicts what they have learned. Pudding is cleared of the big mystery: she made the nest, but someone may still have switched scraps as a harmless prank.",
+          "instructions": "Find the one lie. Clues: Pudding’s yarn smelled of fish treats, the red skein went to mend a mitten, Ada saw Nana’s chart out that morning.",
+          "winText": "Identify the one statement that contradicts the clues.",
+          "scale2": "Use three statements and ask Nana to repeat the red-skein clue.",
+          "scale6": "Split into two groups, compare the statements, and agree on one answer.",
+          "meterReward": 16,
+          "why": "Comparing everyone’s stories helps the friends separate a harmless bit of yarn confusion from the main stocking tangle.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Tamsin",
+                "statement": "I saw small tooth marks on the yarn, and it smelled like Pudding’s fish treats.",
+                "isLie": false
+              },
+              {
+                "name": "Bram",
+                "statement": "Nana’s stocking chart was already missing from the living-room table before the yarn went astray.",
+                "isLie": true
+              },
+              {
+                "name": "Nell",
+                "statement": "A red strand was caught on a chair leg near the stairs.",
+                "isLie": false
+              },
+              {
+                "name": "Iris",
+                "statement": "Tamsin borrowed a red skein to mend a mitten, then returned it the next morning.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Bram is the only one lying: Ada saw Nana’s stocking chart still on the living-room table that morning. He swapped two scraps as a harmless prank, but Pudding caused the main tangle while carrying yarn to make her nest."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Nana’s Bell Pattern",
+          "kind": "sequence",
+          "story": "The final stitches need one last steady beat. Nana taps a growing pattern on the bells while the friends repeat it together; when they finish, the stockings are ready to be handed out.",
+          "instructions": "Listen to the growing bell pattern and repeat each round in the same order. Complete all four rounds without changing the sequence.",
+          "winText": "Repeat Nana’s bell pattern correctly through four growing rounds.",
+          "scale2": "Use three rounds and replay each pattern once before answering.",
+          "scale6": "Take turns adding one response to the pattern; the group may quietly rehearse together.",
+          "meterReward": 18,
+          "why": "Repeating Nana’s bell pattern gives the group one last shared rhythm before the finished stockings are handed out.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The mystery is resolved: Pudding gathered the loose yarn and letters for her nest, while Bram swapped two scraps as a small prank. Nana restores every familiar name, finishes Milo’s stocking, and makes Pudding a tiny one.",
+      "twist": "The group hands each friend the right stocking and places a small surprise inside. Nana Iris is delighted, Milo gets his first Thistle House stocking, and Pudding curls into hers so completely that only her ears remain visible.",
+      "vote": {
+        "question": "How should the friends begin their Christmas celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share cocoa and open the stockings together",
+            "outcome": "Mugs clink, the fire crackles, and everyone opens their stocking at once.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Nana read the dedication first",
+            "outcome": "Nana reads it with a smile; Pudding purrs loudly at her own mention.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give Pudding the first turn",
+            "outcome": "Pudding investigates the tiny stocking, then falls asleep inside it before choosing a surprise.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "Every familiar stocking is restored, Milo receives his first Thistle House stocking, Pudding gets a tiny one, and the friends celebrate by the fire with 70 or more Cosy Points. Nana Iris declares the tradition safe for another year.",
+    "softLoseText": "If a name is spelled wrong or the group finishes below 70 Cosy Points, the stockings still hang proudly by the fire. The friends adopt the accidental spelling as a fond nickname for the year, Nana adds an extra stitch, and everyone earns the Happy Typo badge."
+  },
+  "rewards": [
+    "Mini Stocking ornament",
+    "Pudding kitten companion",
+    "Master Stitcher badge",
+    "Hand-Knitted Jumper cosmetic",
+    "Golden Knitting Needle (perfect run)"
+  ]
+}

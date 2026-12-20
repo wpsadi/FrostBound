@@ -1,0 +1,799 @@
+{
+  "id": 33,
+  "title": "The Northern Lights Switch-Off",
+  "theme": "light",
+  "tagline": "A cracked prism, a sky gone quiet, and a group of friends who refuse to let Christmas lose its sparkle.",
+  "setting": {
+    "name": "Brindlewick Under the Aurora",
+    "description": "A snug mountain village where friends gather each winter for a Christmas lantern walk and a shared supper beneath the northern lights. Frost feathers the cottage windows, market lanterns sway on green ribbons, and every mug seems to hold more cocoa than it can possibly contain."
+  },
+  "hook": "On the first evening of Brindlewick’s Christmas week, the northern lights blink out as if someone has pinched the sky’s candle. The village’s sky-prism, which bends the aurora into its familiar ribbons, is cracked—and its scattered pieces have vanished into snow, workshop clutter, and suspiciously tidy hiding places. The star-gazer owl insists the break was an accident, though one witness remembers a very deliberate *clink*. Find the shards, mend the prism, and bring the lights back before the friends’ Christmas gathering begins.",
+  "premise": {
+    "who": "You and your friends gather in Brindlewick Under the Aurora for your Christmas lantern walk and shared supper. When the northern lights blink out and the sky-prism is found cracked, your cosy village tradition gets an unexpected mystery.",
+    "stakes": "If the prism stays broken, Brindlewick’s Christmas gathering will lose its familiar ribbons of light. The cocoa and lanterns will still be warm, but the celebration won’t shine quite the same.",
+    "goal": "Across five days, follow the clues, find the prism’s scattered pieces, and work together to mend it. Bring the northern lights back in time for your friends’ Christmas gathering."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#9CC9E8",
+    "accent": "#B83A32",
+    "glow": "#FFD66B"
+  },
+  "meter": {
+    "name": "Aurora Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Prism Shard",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, ask for a free hint on any activity; your lantern seems to know when a clue is hiding in plain sight.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like spotting patterns and nudging the group forward.",
+      "storyRole": "You’re the friend who studies the lantern glow and spots what others might miss. Your knack for seeing clues in plain sight helps the group keep its bearings as the sky grows quiet."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "+3 extra NPC questions per day; you can coax an extra story out of even the briskest stallholder.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy talking to the village cast and comparing stories.",
+      "storyRole": "You’re the friend who can draw out a story over a cocoa-counter chat. Your easy way with people helps the group compare what the village knows while Christmas preparations bustle around you."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy break to restore 10 Aurora Cheer; the first sip is always for whoever looks coldest.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to steady the group meter after a tricky activity.",
+      "storyRole": "You’re the friend who notices cold fingers before anyone admits to them. Your instinct for a warm pause keeps spirits up through snow, searching, and the occasional debate over whether cocoa counts as equipment."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board; your notebook has an uncanny knack for staying dry.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like organising evidence and tracking details.",
+      "storyRole": "You’re the friend who keeps the group’s discoveries in order, with a notebook that seems to dodge every snowflake. Your careful notes help everyone connect details gathered across Brindlewick."
+    },
+    {
+      "id": "chime-captain",
+      "name": "Chime Captain",
+      "ability": "Double the meter reward on sequence, rhythm, or catch activities; your tapping is alarmingly persuasive.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who love timing, memory, and musical challenges.",
+      "storyRole": "You’re the friend who can find a beat in bells, boots, and even a spoon clinking in a mug. Your musical timing matters when the observatory’s chimes and the returning lights call for a steady rhythm."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "+20% time on timed activities and one extra hidden-item highlight; you always notice the bootprint that goes the wrong way.",
+      "abilityKind": "scout",
+      "emoji": "🥾",
+      "bestFor": "Players who enjoy searching and taking their time on timed challenges.",
+      "storyRole": "You’re the friend who notices where the path—and everyone’s boots—has been. Your sharp eye is useful around buried steps and cluttered rooms, where one detail can lead the group onward."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "orla-hootwhistle",
+      "name": "Orla Hootwhistle",
+      "title": "Star-Gazer Owl",
+      "personality": "Brilliant, kind, and prone to explaining simple things with astronomical seriousness.",
+      "speechStyle": "A soft hoot before every answer; calls everyone “bright sparks.”",
+      "knowledge": "Knows the prism’s design, its five colour-bending facets, and the correct repair sequence.",
+      "secret": "She was polishing the prism when the lights went out, but she had set it down safely; she feels guilty because she was on duty.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orla Hootwhistle, the Star-Gazer Owl, knows the observatory’s sky-prism and greets the friends with a soft hoot and “bright sparks.” Her spectacles are never far from her star charts.",
+      "wants": "She wants the friends’ Christmas lantern walk to shine beneath the northern lights again.",
+      "look": {
+        "kind": "animal",
+        "primary": "#7C6654",
+        "secondary": "#EAD8B7",
+        "accessory": "glasses",
+        "species": "owl"
+      }
+    },
+    {
+      "id": "tamsin-vale",
+      "name": "Tamsin Vale",
+      "title": "Lantern-Mender",
+      "personality": "Practical, nimble-fingered, and secretly sentimental about every old lantern.",
+      "speechStyle": "Clipped little sentences, followed by “There. Sorted.”",
+      "knowledge": "On Day 2 she can explain that the prism’s brass cradle was bent outward, not inward, and that a loose roof shutter could have struck it.",
+      "secret": "She kept a bent brass screw from the observatory floor as a keepsake, and worried it would make her look careless.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, Tamsin Vale mends lanterns with nimble fingers and no wasted syllables. Her brisk little sentences often end with “There. Sorted.”",
+      "wants": "She wants the village lanterns ready and glowing for Christmas, without any more fuss than necessary.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83A32",
+        "secondary": "#E8B96D",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-nettle",
+      "name": "Pip Nettle",
+      "title": "Observatory Apprentice",
+      "personality": "Curious, eager, and unable to resist naming every piece of equipment.",
+      "speechStyle": "Fast chatter and enthusiastic asides: “Which is fascinating, because—”",
+      "knowledge": "He saw a blue-white flicker in the dome just before the crack; the light pulse pattern was recorded on the chime dial.",
+      "secret": "He borrowed a tiny polishing brush and forgot to return it; the brush did not damage the prism.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Pip Nettle is the observatory apprentice, always eager to explain the equipment and give it a name. His fast chatter tends to spill into “Which is fascinating, because—”",
+      "wants": "He wants to help the observatory get ready for Christmas and make himself useful among the friends.",
+      "look": {
+        "kind": "human",
+        "primary": "#517B69",
+        "secondary": "#D9C6A5",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mara-wicks",
+      "name": "Mara Wicks",
+      "title": "Cocoa Cart Keeper",
+      "personality": "Warm, sharp-eyed, and delighted by a mystery as long as nobody spills near her good napkins.",
+      "speechStyle": "Gentle questions, delicious metaphors, and a firm “sip first.”",
+      "knowledge": "On Day 3 she remembers the aurora dimmed in three pulses before the blackout, and the last pulse was blue.",
+      "secret": "She moved a snow-covered crate away from the observatory steps, but found no prism shard in it.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Mara Wicks keeps the cocoa cart at the market, where she serves warm mugs with a sharp eye on her good napkins. “Sip first,” she says, before any story can get properly underway.",
+      "wants": "She wants everyone at the Christmas gathering to have a warm mug and a moment to enjoy the lights.",
+      "look": {
+        "kind": "human",
+        "primary": "#6E4B3B",
+        "secondary": "#F1D7A7",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "The Observatory’s Sled Dog",
+      "personality": "Affectionate, distractible, and convinced that all ribbon is a personal invitation.",
+      "speechStyle": "Tail thumps, nose-snuffles, and a spectacularly loud sneeze when excited.",
+      "knowledge": "On Day 2, pawprints show Bramble was outside when the prism cracked; he nosed a shard-shaped glint beneath a drift.",
+      "secret": "He carried off one red ribbon from the repair table, then buried it in a snowbank beside the lower steps.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Bramble, the observatory’s sled dog, is an affectionate, distractible friend around the tower. Tail thumps and nose-snuffles are his usual greetings; excitement may bring a tremendous sneeze.",
+      "wants": "He wants to enjoy the Christmas bustle, stay close to the friends, and have a good time among the lanterns.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C8A276",
+        "secondary": "#F4E8D2",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "edda-frost",
+      "name": "Edda Frost",
+      "title": "Clock-and-Compass Repairer",
+      "personality": "Blunt, fair, and quietly generous; repairs things people claim are “probably fine.”",
+      "speechStyle": "Measured statements and a little click of her tongue before a correction.",
+      "knowledge": "On Day 4 she can confirm the roof shutter’s hinge was iced shut from the outside; the damage came from a gust, not a person pulling it.",
+      "secret": "She had warned the observatory committee to fix that hinge before the storm and is cross that nobody listened.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Edda Frost repairs clocks and compasses at her hearthside workshop, where pine shavings and orange peel share the air. A little tongue-click usually means a correction is coming.",
+      "wants": "She wants the village’s Christmas preparations to be sound and the things that need fixing to be properly mended.",
+      "look": {
+        "kind": "human",
+        "primary": "#455D78",
+        "secondary": "#C9D5E2",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Ribbon Bandit",
+    "pranks": [
+      "Swap the names on two cocoa mugs, then reveal the labels were written on removable paper ribbons.",
+      "Leave tiny paper stars in everyone’s boots with the note “excellent stargazing shoes.”",
+      "Hang a harmless ribbon trail that leads to a sign reading “You found… a very nice sign.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Sky Without Ribbons",
+      "zone": "lake",
+      "locationName": "Mirrorfrost Shore",
+      "ambience": "night",
+      "event": "The friends’ lantern walk begins with warm boots, colder noses, and a solemn debate about whether cocoa counts as a hand warmer. Then the northern lights flicker once—and disappear, leaving only the stars and the village lamps reflected on the frozen lake. Across the shore, Orla Hootwhistle flaps down from the observatory with a feather stuck to her spectacles: “Bright sparks, the sky-prism has gone quiet!”",
+      "goal": "Search the shore for clues and work out where the friends should head next.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Stargazer’s Clutter",
+          "kind": "hidden",
+          "story": "Orla’s workroom is a cheerful disaster of star charts, wool mittens, half-finished cocoa, and one chair wearing a scarf. Find the five objects that may help explain the missing aurora.",
+          "instructions": "Tap each listed object when you find it. Found objects stay marked on the shared board.",
+          "winText": "Find five objects from the list and add their names to the evidence board.",
+          "scale2": "With two players, the room highlights one extra object and gives more search time.",
+          "scale6": "With six players, split into two search teams; the room has extra harmless clutter and a shorter search timer.",
+          "meterReward": 12,
+          "why": "Orla’s cluttered workroom holds the first useful details about the missing aurora and the observatory.",
+          "data": {
+            "room": "Orla’s workroom, with frost-laced windows, leaning star charts, a steaming cocoa mug, and a pendulum that keeps tapping the wrong beat.",
+            "items": [
+              {
+                "name": "A prism sketch with five coloured facets",
+                "asset": "note"
+              },
+              {
+                "name": "A tiny brass screw from the prism cradle",
+                "asset": "gear"
+              },
+              {
+                "name": "A blue glass splinter",
+                "asset": "shard"
+              },
+              {
+                "name": "A roof-shutter repair note",
+                "asset": "letter"
+              },
+              {
+                "name": "A chime dial marked with three pulses",
+                "asset": "clock"
+              },
+              {
+                "name": "A mitten with a pine needle tucked inside",
+                "asset": "mitten"
+              },
+              {
+                "name": "A sleepy teddy wearing spectacles",
+                "asset": "teddy"
+              },
+              {
+                "name": "A jam jar full of buttons",
+                "asset": "button"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Villager’s Riddle",
+          "kind": "riddle",
+          "story": "Mara offers a riddle over a cocoa cart whose copper kettle puffs steam like a tiny dragon. “It isn’t a star,” she says, “but it can paint the whole sky.”",
+          "instructions": "Type the object that best answers the riddle. A gentle hint is available if the group gets stuck.",
+          "winText": "Name what once painted the sky above the village.",
+          "scale2": "With two players, Mara offers the hint after one incorrect guess.",
+          "scale6": "With six players, everyone gets one guess before the group chooses a final answer.",
+          "meterReward": 8,
+          "why": "Mara’s riddle gives the friends a chance to name what has vanished from the sky.",
+          "data": {
+            "riddle": "I ribbon the night, but I am no cloth; I shimmer in colours, yet have no flame. What am I?",
+            "answer": "aurora",
+            "accept": [
+              "aurora",
+              "northern lights",
+              "the aurora",
+              "aurora borealis",
+              "the northern lights",
+              "polar lights",
+              "the lights"
+            ],
+            "hint": "Think of the coloured lights that used to ripple above the village."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Note in Icy Code",
+          "kind": "cipher",
+          "story": "Under the darkened aurora lanterns, the friends find a note frozen to a post. The ink has run into little blue rivers, but the message can still be decoded.",
+          "instructions": "Decode the scrambled message using the cipher clue. Enter the plaintext words in the correct order.",
+          "winText": "Decode the full message.",
+          "scale2": "With two players, the cipher hint names the decoding method directly.",
+          "scale6": "With six players, split the message into two halves and compare solutions before submitting.",
+          "meterReward": 10,
+          "why": "The frozen note offers a direction for the friends’ next step.",
+          "data": {
+            "cipherType": "atbash",
+            "plaintext": "CLIMB THE TOWER",
+            "hint": "Each letter has been swapped with its opposite in the alphabet: A with Z, B with Y, and so on."
+          }
+        }
+      ],
+      "clue": "The evidence points uphill: the sky-prism sits in the observatory, and its cradle may have left behind a screw, a shard, and a record of the last light pulses.",
+      "twist": "As the friends turn towards the tower, a gust rattles the lanterns. A faint blue flash answers from its upper dome—then vanishes. Somewhere nearby, Bramble sneezes so hard that a ribbon flutters out of a snowbank.",
+      "vote": {
+        "question": "How should the group prepare for the climb?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pack spare lanterns and cocoa",
+            "outcome": "The group makes a sensible, steamy supply pack and feels ready for the stairs.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow Bramble’s ribbon trail",
+            "outcome": "The trail leads to a buried mitten and a very proud dog, but no shortcut.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Orla to fly ahead",
+            "outcome": "Orla scouts the roof while everyone else argues about whether owls need scarves.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Up the Observatory Steps",
+      "zone": "tower",
+      "locationName": "The Brass-Snow Observatory",
+      "ambience": "blizzard",
+      "event": "The tower steps curl around the hillside, each one wearing a soft cap of snow and a thin stripe of lamplight. At the top, the dome’s shutter bangs in the wind; inside, the sky-prism lies cracked in its brass cradle, its empty facets glittering like a spilled handful of frozen music. Tamsin points to the bent frame: “There. Sorted—except it isn’t.”",
+      "recap": "The northern lights vanished during the friends’ lantern walk, and the sky-prism was found cracked. Clues from Orla’s workroom and a decoded note point uphill towards the observatory.",
+      "goal": "Make your way through the snow and examine what happened at the observatory.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Route to the Upper Dome",
+          "kind": "route",
+          "story": "A drift has buried the obvious stair and the tower’s service paths are marked by swinging lanterns. Find a safe path from the observatory entrance to the upper dome.",
+          "instructions": "Rotate or slide the tiles to link Lower Door to Upper Dome.",
+          "winText": "Connect Lower Door to Upper Dome with an unbroken route.",
+          "scale2": "With two players, the board gives more time and one path tile is already oriented correctly.",
+          "scale6": "With six players, divide into two teams to plan routes; the board adds extra turns and a shorter timer.",
+          "meterReward": 14,
+          "why": "Buried stairs and swinging lanterns make a safe route to the upper dome essential.",
+          "data": {
+            "gridSize": 5,
+            "from": "Lower Door",
+            "to": "Upper Dome"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Intact Facets",
+          "kind": "count",
+          "story": "Pip has swept the workshop floor into neat little piles, except for one pile he calls “geologically surprising.” Count the tiny round crystal chips that flew off the prism, ignoring the jagged window glass.",
+          "instructions": "Count every tiny crystal chip shown in the scene, ignoring the jagged glass shards. Choose the number you counted.",
+          "winText": "Count the crystal chips correctly.",
+          "scale2": "With two players, the scene shows fewer decoy fragments and stays still longer.",
+          "scale6": "With six players, each half of the team counts a different side of the workshop, then compares totals.",
+          "meterReward": 10,
+          "why": "Counting the chips knocked off the prism shows the friends how hard it was struck.",
+          "data": {
+            "asset": "crystal",
+            "decoy": "shard",
+            "question": "How many tiny crystal chips (not jagged shards) are scattered across the workshop floor?",
+            "answer": 30
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Dome’s Clue Check",
+          "kind": "quiz",
+          "story": "Orla has found a chalkboard behind the telescope, and Pip has added three doodles of a very surprised owl. The group checks what the workshop evidence actually tells them.",
+          "instructions": "Answer using the story and clues found so far.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "With two players, the group may request one free explanation before answering.",
+          "scale6": "With six players, split into pairs; each pair answers a question, then the group checks together.",
+          "meterReward": 12,
+          "why": "The dome’s clues need to be checked together before the group follows the trail onward.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where was the sky-prism kept?",
+                "options": [
+                  "In the market cocoa cart",
+                  "In the observatory’s brass cradle",
+                  "Under the frozen lake",
+                  "In Orla’s nest"
+                ],
+                "answer": 1,
+                "explain": "The prism was mounted in the upper observatory dome."
+              },
+              {
+                "q": "What did the first day’s decoded note say?",
+                "options": [
+                  "CLIMB THE TOWER",
+                  "FEED THE OWL",
+                  "MIND THE DOG",
+                  "LIGHT THE MARKET"
+                ],
+                "answer": 0,
+                "explain": "The atbash message decoded to CLIMB THE TOWER."
+              },
+              {
+                "q": "What was found among the workroom clues?",
+                "options": [
+                  "A golden crown",
+                  "A blue glass splinter",
+                  "A lost bell",
+                  "A red mitten full of berries"
+                ],
+                "answer": 1,
+                "explain": "The hidden-object search included a blue glass splinter."
+              },
+              {
+                "q": "What does the bent cradle suggest?",
+                "options": [
+                  "The prism melted in a fire",
+                  "The prism was struck or jolted",
+                  "The prism was never there",
+                  "The telescope ate it"
+                ],
+                "answer": 1,
+                "explain": "A bent frame is consistent with a sudden impact or jolt."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The prism was jolted in its brass cradle, not dissolved or stolen. Only its clear centre is still in the cradle; the coloured facets cracked off as shards and were carried away from the dome.",
+      "twist": "A shutter bangs loose and swings inward; Edda catches it before it can hit anyone. She peers at the iced hinge and mutters, “That was stuck from the outside. Wind’s got a long arm tonight.”",
+      "vote": {
+        "question": "What should the group do with the damaged shutter before leaving?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tie it safely open and mark the hinge",
+            "outcome": "Edda approves the tidy fix and makes a note to replace the hinge properly.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Bramble to guard it",
+            "outcome": "Bramble sits proudly by the shutter, then gently tries to eat the rope.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Close the dome and use the stair lanterns",
+            "outcome": "The group keeps the snow out, but has to climb down by lamplight.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Shards Beneath the Snow",
+      "zone": "forest",
+      "locationName": "The Blue-Pine Reflection Walk",
+      "ambience": "fog",
+      "event": "A pale fog drifts between the pines, turning every lantern into a fuzzy golden moon. Mara remembers three pulses before the blackout—green, gold, then blue—and Orla hears the same rhythm in the tower chime recording. Beneath the old reflection walk, something answers with a tiny glassy *tink*.",
+      "recap": "At the observatory, the sky-prism lay cracked in its brass cradle, and clues suggested a sudden jolt rather than a disappearance. The shutter’s iced hinge and the scattered pieces leave the friends with more to investigate.",
+      "goal": "Follow the chime and search the snowy reflection walk for prism pieces.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Prism’s Chime Pattern",
+          "kind": "sequence",
+          "story": "The observatory’s chimes recorded the last pulses of aurora light as a pattern. Pip plays them on the hanging chimes, which are perfectly tuned except for one that sounds like a soup spoon.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in order. The pattern gets longer each round; complete all rounds to succeed.",
+          "winText": "Repeat the chime pattern correctly through all rounds.",
+          "scale2": "With two players, the sequence begins shorter and gives a longer replay pause.",
+          "scale6": "With six players, split the pattern between two teams; each team repeats its half, and the full group gets one combined attempt.",
+          "meterReward": 14,
+          "why": "The recorded chimes carry the last light pattern out towards the pines.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Dig for the Blue Shard",
+          "kind": "dig",
+          "story": "The chime’s final note points to a snowbank beneath the pine walkway. Tap through the drift carefully; the glass is tucked beside a buried stone marker.",
+          "instructions": "Tap snow tiles on the grid to uncover the treasure, avoiding hidden icy hazards. Find the shard before your safe taps run out.",
+          "winText": "Uncover the blue shard without running out of safe taps.",
+          "scale2": "With two players, the grid reveals one safe tile after several misses.",
+          "scale6": "With six players, players take turns choosing tiles and get fewer total safe taps.",
+          "meterReward": 12,
+          "why": "A small glassy sound beneath the snow gives the friends reason to search carefully.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "shard",
+            "treasureName": "Blue Prism Shard",
+            "hazards": 7
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Match the Light to the Shard",
+          "kind": "match",
+          "story": "The recovered pieces shimmer when held near Orla’s little beam-lantern. Match each shard to the colour it bends, using the notes recorded in the dome.",
+          "instructions": "Drag each prism shard to the colour it bends. Use the aurora pulses and Orla’s sketch.",
+          "winText": "Match all four shards with their correct colours.",
+          "scale2": "With two players, the labels include one gentle colour hint.",
+          "scale6": "With six players, each pair solves two matches, then the group checks the full set.",
+          "meterReward": 12,
+          "why": "Matching the recovered shards to their colours helps the group keep the prism pieces straight.",
+          "data": {
+            "theme": "Prism shard colors",
+            "pairs": [
+              {
+                "a": "Blue shard",
+                "b": "Blue light"
+              },
+              {
+                "a": "Red shard",
+                "b": "Red light"
+              },
+              {
+                "a": "Green shard",
+                "b": "Green light"
+              },
+              {
+                "a": "Gold shard",
+                "b": "Gold light"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The light pulses were green, gold, and blue; the prism’s four shard colours are blue, red, green, and gold. The blue shard was buried by the reflection walk, carried there by the wind after the shutter jolted the cradle. The same gust scattered the rest along the walk: the green shard glints in the crook of a lantern post, and the gold one rests in a snowman’s hat brim, so every coloured piece can be gathered tonight.",
+      "twist": "Bramble bounds in with a red ribbon in his mouth. He drops it beside the blue shard—with the red shard tangled in its knot— looks deeply pleased with his contribution, and sneezes snow all over Pip’s careful colour chart.",
+      "vote": {
+        "question": "How should the friends keep the recovered shards safe tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Wrap each shard in soft cloth and label its colour",
+            "outcome": "The shards settle into a padded case, each one marked in tidy ink.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Bramble carry the case",
+            "outcome": "Bramble wears the case like a very important backpack, under close supervision.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Keep the case beside Orla’s chart",
+            "outcome": "Orla guards the clues with a wing tucked over the chart and one eye open.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Owl’s Repair Plan",
+      "zone": "cottage",
+      "locationName": "Edda’s Hearthside Workshop",
+      "ambience": "afternoon",
+      "event": "Edda’s workshop smells of pine shavings, orange peel, and the cinnamon rolls she insists are “only for cooling.” Orla lays out the recovered shards and sketches a prism with five facets: four to bend the colours and a small clear centre to steady the beam. The group can mend it—but first everyone must agree on what the repair actually requires.",
+      "recap": "At the Blue-Pine Reflection Walk, the friends dug up the blue shard, gathered the green and gold pieces from the walk, and matched every piece to its colour. Bramble’s ribbon antics turned up the red shard, tangled in the knot.",
+      "goal": "Agree on the prism’s shape and put the repair steps in order.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Sketch the Rebuilt Prism",
+          "kind": "sketch",
+          "story": "Orla describes the prism while Edda holds the pieces up to the hearthlight. Draw the repaired prism with its four coloured facets and clear centre.",
+          "instructions": "Draw a sky-prism that includes every listed feature. The drawing is judged for the specified shapes and colours, not artistic polish.",
+          "winText": "Submit a drawing with all five required prism features.",
+          "scale2": "With two players, the guide outlines the prism frame before the drawing begins.",
+          "scale6": "With six players, split into teams to draw separate versions, then choose the one with the most features.",
+          "meterReward": 14,
+          "why": "A clear sketch gives everyone a shared picture of the prism the friends are trying to mend.",
+          "data": {
+            "subject": "A repaired sky-prism held in a brass cradle",
+            "features": [
+              "A clear central facet",
+              "A blue facet",
+              "A red facet",
+              "A green facet",
+              "A gold facet"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Claim Doesn’t Fit",
+          "kind": "fib",
+          "story": "The helpers compare notes while Edda warms the brass cradle near the hearth. One statement cannot be true: earlier evidence shows the shutter hinge was iced shut from the outside.",
+          "instructions": "Read the three statements and identify the one lie. Use clues from previous days; only one statement is false.",
+          "winText": "Pick the false statement and explain which earlier clue contradicts it.",
+          "scale2": "With two players, the group may review the clue board before choosing.",
+          "scale6": "With six players, each pair argues for one statement, then the full group votes.",
+          "meterReward": 12,
+          "why": "Comparing the helpers’ claims with earlier clues helps the group separate a solid account from a mismatch.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Orla Hootwhistle",
+                "statement": "The prism needs four coloured facets around a clear centre.",
+                "isLie": false
+              },
+              {
+                "name": "Edda Frost",
+                "statement": "The shutter hinge was iced shut from outside, so a person could not have pulled it open from inside.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Nettle",
+                "statement": "The hinge was warm and freshly opened from inside just before the prism broke.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Pip’s claim is the lie: Edda found the hinge iced shut from the outside, and its damage was caused by a gust. The evidence points to an accident, not sabotage."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Put the Repair in Order",
+          "kind": "sort",
+          "story": "Orla remembers the repair sequence from her old star-gazer training, though she keeps saying “facet” when she means “faucet.” Arrange the steps in order before the hearth cools.",
+          "instructions": "Drag the five steps into the only order that fits everything Orla remembers, from first to last.",
+          "winText": "Place all five repair steps in Orla’s order.",
+          "scale2": "With two players, the first and last steps are already placed.",
+          "scale6": "With six players, each pair orders two or three steps, then combines the sections into one sequence.",
+          "meterReward": 12,
+          "why": "A careful repair order gives the friends a clear plan before they handle the prism.",
+          "data": {
+            "prompt": "Orla remembers: “Nothing goes into a dirty cradle. The coloured facets hug the clear centre, so the centre has to be in first. You seal only once every facet is in—and you never aim a beam through an unsealed prism.”",
+            "items": [
+              "Clean the brass cradle",
+              "Set the clear central facet",
+              "Fit the coloured facets",
+              "Seal the seams",
+              "Aim the beam"
+            ]
+          }
+        }
+      ],
+      "clue": "The prism’s clear centre steadies the beam; its four coloured facets bend blue, red, green, and gold. The shutter was forced inward by a gust because its hinge had iced shut outside, so nobody deliberately broke the prism.",
+      "twist": "As the repaired prism catches the hearthlight, a narrow rainbow darts across the ceiling and lands on Edda’s cinnamon rolls. Everyone agrees the rolls look better that way. Orla announces that the tower is ready for the final beam test at dusk.",
+      "vote": {
+        "question": "Who should lead the final beam test?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Orla guides the aiming while Edda steadies the frame",
+            "outcome": "The owl and repairer make a practised team, with Pip keeping the chime notes.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Pip call the sequence from the chime dial",
+            "outcome": "Pip is thrilled, and everyone agrees to keep the soup-spoon chime out of the finale.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Bramble choose the direction by sniffing",
+            "outcome": "Bramble sniffs the cocoa, then points directly at Mara’s cart.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Sky Dances Again",
+      "zone": "hall",
+      "locationName": "The Lanternwake Festival Hall",
+      "ambience": "aurora",
+      "event": "At dusk, the friends carry the mended prism to the tower and turn its brass cradle towards the open sky. The first beam glides upward; green unfurls, gold follows, and blue spirals over the village roofs as the northern lights return in a dazzling, rippling dance. Down in Lanternwake Hall, cocoa steams, lanterns sway, and Bramble wears his red ribbon like a medal he absolutely did not earn.",
+      "recap": "At Edda’s workshop, the friends sketched the prism and settled on a repair plan. A little rainbow across the ceiling gave the group a cheerful reason to prepare for the beam test.",
+      "goal": "Keep the lantern-walk spirit alive as you welcome the northern lights back together.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Tap the Aurora Chant",
+          "kind": "rhythm",
+          "story": "The village begins its old lantern-walk chant, now fitted with a new verse about a prism, a gust, and one dog who insists he helped. Keep the beat as the returning lights begin to dance.",
+          "instructions": "Tap along to the beat of the named chant. Hit at least the required number of beats to keep the chorus together.",
+          "winText": "Land at least 10 of the 12 beats.",
+          "scale2": "With two players, the chant plays at a slower tempo and offers a longer timing window.",
+          "scale6": "With six players, divide the beats among two alternating teams and shorten the timing window.",
+          "meterReward": 16,
+          "why": "The village chant gives everyone a shared beat for celebrating beneath the returning lights.",
+          "data": {
+            "song": "Ribbons Over Brindlewick",
+            "beats": 12,
+            "required": 10,
+            "bpm": 92
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Catch the Aurora Sparks",
+          "kind": "catch",
+          "story": "Tiny harmless sparks drift down from the dancing lights like glowing snowflakes, while dark glassy fragments tumble after them. Catch the bright sparks and let the dark fragments clink safely into the snow.",
+          "instructions": "Move your catcher to collect aurora sparks and avoid dark fragments. Reach the target number of catches before time runs out.",
+          "winText": "Catch 12 aurora sparks without collecting dark fragments.",
+          "scale2": "With two players, the round lasts longer and sparks fall more slowly.",
+          "scale6": "With six players, split into two catchers; more items fall, but the timer is shorter.",
+          "meterReward": 16,
+          "why": "The glowing sparks invite the friends to join in the aurora’s lively dance.",
+          "data": {
+            "catchItem": "star",
+            "avoidItem": "shard",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to the Lights",
+          "kind": "pitch",
+          "story": "With the aurora shining above the hall’s frosted windows, Mara lifts her cocoa mug for one last round. The friends make room for everyone’s thanks—and for Bramble, who has somehow put the ribbon on his tail.",
+          "instructions": "Welcome back the northern lights and thank the friends who restored them. Add a warm, festive detail.",
+          "winText": "Submit a toast of at least five words that welcomes the lights and celebrates teamwork.",
+          "scale2": "With two players, write one toast together and take turns adding a line.",
+          "scale6": "With six players, each player contributes a phrase before the group submits its shared toast.",
+          "meterReward": 12,
+          "why": "A toast lets the friends give thanks for the lights, the teamwork, and the warmth they share.",
+          "data": {
+            "prompt": "Write a Christmas toast welcoming back the northern lights and thanking the friends who found and repaired the sky-prism.",
+            "criteria": "The toast welcomes the northern lights, thanks the group or helpers, feels festive and kind, and includes at least one vivid detail such as cocoa steam, lantern glow, frost, or the aurora’s colours.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The prism is repaired, the beam is steady, and the returning aurora confirms the final lesson: the blackout came from a wind-driven shutter striking the cradle, not from any deliberate act.",
+      "twist": "The friends’ lantern walk continues beneath the restored lights, now brighter than anyone remembers. Edda pins the mended brass screw to the shared clue board; Orla calls it “a modest but astronomically satisfying trophy,” and Bramble receives a biscuit for services to ribbon storage.",
+      "vote": {
+        "question": "What should the group toast first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The friends who solved the mystery together",
+            "outcome": "The hall answers with a cheerful clink of mugs and a bright new verse of the chant.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "The repaired prism and Edda’s steady hands",
+            "outcome": "Edda says “There. Sorted,” and pretends not to smile at the applause.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Bramble, honorary ribbon keeper",
+            "outcome": "Bramble gets a biscuit and tries to trade it for the ribbon.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends restore the sky-prism and bring the northern lights back in time for the Christmas gathering. Brindlewick celebrates beneath a sky full of green, gold, blue, and red ribbons, with warm cocoa, bright lanterns, and a certain ribbon-wearing dog at the centre of every story.",
+    "softLoseText": "The aurora returns in a quieter, patchier glow, but the friends still share a warm Christmas gathering beneath it. They leave the prism safely mended and plan a proper celebration for the next clear night—Bramble is still given a biscuit, mostly to keep him away from the ribbons."
+  },
+  "rewards": [
+    "Aurora-Ribbon Lantern skin",
+    "Brass Prism Badge",
+    "Bramble’s Red-Ribbon Scarf cosmetic",
+    "“Bright Sparks” group title"
+  ]
+}

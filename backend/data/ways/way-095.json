@@ -1,0 +1,802 @@
+{
+  "id": 95,
+  "title": "The Cursed Advent Calendar",
+  "theme": "dark",
+  "tagline": "Twelve little doors. Five backward days. One very determined group of friends.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug village tucked between pine-black hills and a frozen lake, where friends gather each Christmas in an old manor to share food, music, and a gift swap. This year, the manor’s windows frost from the inside, the market clocks run backward, and a black advent calendar has appeared on the doorstep—its tiny brass doors whispering in the dark."
+  },
+  "hook": "On the first evening of the friends’ Christmas gathering, a black advent calendar waits on the manor step, though nobody admits to bringing it. When its first door clicks open, every candle leans towards it—and one friend vanishes into a harmless, glittering snowglobe, visible inside and waving irritably. More doors open by themselves, freezing, scrambling, or enchanting little pieces of Gloamwick; meanwhile, the clocks begin to run backward. The calendar’s maker is hiding among the village stalls, and the friends have five days to discover the true order of the doors, open the final one safely, and get everyone back for the party.",
+  "premise": {
+    "who": "You and your friends are gathered in Gloamwick for Christmas at cosy Blackglass Manor, sharing food, music, and a gift swap. Then a black advent calendar appears on the doorstep, and the candlelight starts behaving oddly.",
+    "stakes": "If you can’t make sense of the calendar’s enchantments, friends may remain tucked away or spellbound, and Gloamwick’s Christmas gathering could be left waiting in the cold.",
+    "goal": "Over five days, follow the calendar’s clues, discover how to open its last door safely, and bring everyone back together for Christmas."
+  },
+  "cast": [
+    {
+      "name": "Elian Rook",
+      "who": "An old local toymaker whose calendar puzzle is at the heart of the friends’ five-day adventure."
+    }
+  ],
+  "palette": {
+    "sky": "#11162E",
+    "accent": "#6754A6",
+    "glow": "#83F3E1"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Door-Seals",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "whisper-listener",
+      "name": "Whisper Listener",
+      "ability": "Once per day, hear one free hint about any activity; the nearest candle whispers it in a voice like a sleepy aunt.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Players who enjoy solving clues and keeping the group pointed in the right direction.",
+      "storyRole": "You’re the friend who leans close when a room goes quiet, catching useful murmurs in the candlelit hush. That knack matters when the calendar’s clues seem to whisper rather than explain."
+    },
+    {
+      "id": "market-moth",
+      "name": "Market Moth",
+      "ability": "Ask three extra questions of NPCs per day; the moth-shaped badge on your coat makes even tight-lipped stallholders ramble.",
+      "abilityKind": "chatter",
+      "emoji": "🦋",
+      "bestFor": "Curious players who like interviewing suspects and collecting small details.",
+      "storyRole": "You’re the curious friend whose moth-shaped badge makes a market chat feel like a fireside ramble. Your knack matters when the group needs to hear what stallholders have to say."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight; the cocoa is mysteriously always warm.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who like supporting the team and keeping spirits up.",
+      "storyRole": "You’re the friend who knows a warm mug can steady a chilly nerve and coax everyone back into the conversation. That knack matters when fog, frost, and odd enchantments make the days feel long."
+    },
+    {
+      "id": "keepsake-scribe",
+      "name": "Keepsake Scribe",
+      "ability": "Pin a private note or photo of any clue to the shared board; your ink stays visible even when frost creeps over the page.",
+      "abilityKind": "snapshot",
+      "emoji": "📓",
+      "bestFor": "Players who enjoy organising evidence and making connections.",
+      "storyRole": "You’re the friend who keeps the group’s discoveries tidy, with a notebook ready even when the page edges frost over. Your knack matters when clues from different corners of Gloamwick need to stay in view."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell-Ringer",
+      "ability": "Double the Hearthlight reward from one sequence or rhythm activity each day; your sleeves jingle whether you move or not.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who like timing, patterns, and a little showmanship.",
+      "storyRole": "You’re the friend whose sleeves jingle before you do, with a good ear for a beat and a flair for making a pattern memorable. That knack matters wherever bells and rhythms answer the calendar’s riddles."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight; your lantern spots shiny things, including crumbs.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy searching and navigating tricky spaces.",
+      "storyRole": "You’re the friend who takes the lantern and checks the shadowy corners, crumbs and all. Your knack matters in fogbound lanes and cluttered rooms where the smallest detail can be easy to miss."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "Clockmaker of the Upper Tower",
+      "personality": "Practical, proud of her clocks, and secretly sentimental about their chimes.",
+      "speechStyle": "Precise little sentences; says “A clock is a promise.”",
+      "knowledge": "Knows the tower’s clocks all began reversing at the same moment the calendar’s second door opened. Her maintenance ledger records the backward readings.",
+      "secret": "She has been hiding a tiny clockwork mouse that keeps stealing her pencil; she fears people will blame its ticking for the curse.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Precise sentences and a pocket watch mark Mara Vell, Clockmaker of the Upper Tower, as someone who likes a promise kept. You know her from Gloamwick’s clockwork heart.",
+      "wants": "This Christmas, Mara wants the tower clocks to keep steady time and the village’s celebrations to run smoothly.",
+      "look": {
+        "kind": "human",
+        "primary": "#536A88",
+        "secondary": "#E1C99A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-bramble",
+      "name": "Pip Bramble",
+      "title": "Pine-Trail Keeper",
+      "personality": "Cheerful, observant, and incapable of passing a pinecone without naming it.",
+      "speechStyle": "Quick, breathless asides; calls everyone “twiglet.”",
+      "knowledge": "Found a strip of calendar-black paper beneath the snow. Its marks suggest the doors’ symbols have counterparts in ordinary objects.",
+      "secret": "Pip has been leaving pinecones on the manor windowsill as “woodland calling cards,” and one was mistaken for a curse token.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip Bramble, Pine-Trail Keeper, is cheerful company on the forest paths and gives every pinecone a name. Pip is an old friend from the snowy trails around Gloamwick.",
+      "wants": "Pip hopes the winter paths stay safe and that the forest gets its fair share of Christmas cheer.",
+      "look": {
+        "kind": "elf",
+        "primary": "#477A5C",
+        "secondary": "#D6B46D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "odo-wick",
+      "name": "Odo Wick",
+      "title": "Toy-Stall Repairer",
+      "personality": "Grumbly, careful, and deeply fond of the wooden toys he claims to dislike.",
+      "speechStyle": "Low mutters, followed by an unexpectedly good joke.",
+      "knowledge": "Recognises the calendar’s hinges as work by an old local maker. On Day 4, he admits the maker is hiding in the abandoned clock-and-toy stalls.",
+      "secret": "He repaired a nutcracker that now salutes people at inconvenient moments; it is not cursed, just badly balanced.",
+      "knowsFromDay": 4,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the toy stalls, Odo Wick, Toy-Stall Repairer, mutters over his work before slipping in a surprisingly good joke. You first got to know him from the market’s busy little workshops.",
+      "wants": "Odo wants the wooden toys to hold together through the holiday rush, even if he’d never admit how fond he is of them.",
+      "look": {
+        "kind": "human",
+        "primary": "#87543E",
+        "secondary": "#D6D2C8",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "sable-quill",
+      "name": "Sable Quill",
+      "title": "Keeper of the Manor’s Old Books",
+      "personality": "Dramatic, kind, and delighted by any mystery that does not involve her teapot.",
+      "speechStyle": "Grand pronouncements, then a whisper: “For atmosphere.”",
+      "knowledge": "Knows a rhyme about the calendar: its twelfth door must not be named aloud, and the doors reverse the mischief that came before them.",
+      "secret": "She has been practising spooky voices for the party’s shadow-puppet show, including one that sounds exactly like the calendar.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Sable Quill, Keeper of the Manor’s Old Books, can turn any discovery into a grand pronouncement, then whisper, “For atmosphere.” She is a familiar face from the manor library.",
+      "wants": "Sable wants a Christmas full of good stories, a lively shadow-puppet show, and no trouble for her teapot.",
+      "look": {
+        "kind": "human",
+        "primary": "#554A70",
+        "secondary": "#C8C4DD",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "Market Sled Dog",
+      "personality": "Patient, affectionate, and professionally interested in every dropped snack.",
+      "speechStyle": "Expressive huffs, paw-taps, and one very pointed bark at clock chimes.",
+      "knowledge": "Juniper’s pawprints lead from the market stalls to the old workshop door; she recognised the maker’s familiar cinnamon-biscuit scent there.",
+      "secret": "She has hidden a gingerbread biscuit in her harness pouch and will reveal it for a compliment.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Juniper, Market Sled Dog, greets familiar friends with a patient paw-tap and keeps a keen eye on snack-sized opportunities. She is an old friend from the market runs.",
+      "wants": "Juniper hopes for a pleasant Christmas, plenty of company, and perhaps a crumb or two that happens to fall her way.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C48A5A",
+        "secondary": "#F0E5D6",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "tamsin-bellweather",
+      "name": "Tamsin Bellweather",
+      "title": "Festival Hall Caretaker",
+      "personality": "Warm, direct, and a little superstitious about loose ornaments.",
+      "speechStyle": "Short practical advice, usually ending with “and mind the tinsel.”",
+      "knowledge": "The calendar’s final seal responds to the maker’s candle-lighting chant and the chime pattern in the doors’ true order.",
+      "secret": "She has been sleeping in the festival hall to finish decorations and is embarrassed by her collection of novelty slippers.",
+      "knowsFromDay": 5,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "At the festival hall, caretaker Tamsin Bellweather gives short, practical advice and always adds, “and mind the tinsel.” You first got to know her from Gloamwick’s holiday gatherings.",
+      "wants": "Tamsin wants the hall ready for Christmas and every ornament safely fastened before the festivities begin.",
+      "look": {
+        "kind": "human",
+        "primary": "#3A6772",
+        "secondary": "#E9D59C",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Fox",
+    "pranks": [
+      "Ties a tiny ribbon bow around the group’s clue board, then insists it looks more official.",
+      "Leaves a trail of cinnamon-scented paper pawprints that ends at the cocoa pot.",
+      "Turns one portrait slightly askew and gives it a paper party hat.",
+      "Hides a jingle bell in a teammate’s mitten so it rings whenever they gesture."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Doorstep That Knocked Back",
+      "zone": "cottage",
+      "locationName": "Blackglass Manor Entrance",
+      "ambience": "night",
+      "event": "Frost feathers the inside of the manor windows, and the friends’ cocoa steam curls sideways towards the front door. A black advent calendar sits on the step, its brass doors numbered in tiny silver script; when the first clicks open, a friend vanishes into a snowglobe on the hall table, still visible and tapping to be let out. The calendar gives a pleased little shiver, as if it has just told a joke.",
+      "goal": "Search Blackglass Manor’s doorstep and uncover what the calendar is warning you about.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Entryway’s Uninvited Inventory",
+          "kind": "hidden",
+          "story": "The manor entrance is piled with wet boots, gift-swap parcels, scarves, and a very offended umbrella. Somewhere in the clutter are the calendar’s wax key and the first evidence of its little enchantments.",
+          "instructions": "Search the entryway for the named objects, hidden among ordinary winter clutter.",
+          "winText": "Find the black calendar, the wax key, the silver note, the small snowglobe, the candle, the brass key, the blue mitten, and the bell.",
+          "scale2": "With 2 players, highlight two objects at a time and allow extra search time.",
+          "scale6": "With 6 players, split into pairs across the entryway and add a short timer; each pair calls out one found object.",
+          "meterReward": 10,
+          "why": "The entryway’s winter clutter may hold the calendar and the first things the friends need to understand it.",
+          "data": {
+            "room": "Blackglass Manor entryway, with frost-webbed windows, boot trays, a leaning umbrella stand, and a mirror fogged by cocoa steam.",
+            "items": [
+              {
+                "name": "black advent calendar",
+                "asset": "book"
+              },
+              {
+                "name": "wax key",
+                "asset": "key"
+              },
+              {
+                "name": "silver warning note",
+                "asset": "note"
+              },
+              {
+                "name": "snowglobe with a waving friend inside",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "half-melted candle",
+                "asset": "candle"
+              },
+              {
+                "name": "brass cupboard key",
+                "asset": "key"
+              },
+              {
+                "name": "blue mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "tiny bell",
+                "asset": "bell"
+              },
+              {
+                "name": "pinecone calling card",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Rhyme Under the Hinge",
+          "kind": "riddle",
+          "story": "A folded strip of paper is tucked beneath the calendar’s hinge. Its rhyme has been written in ink that slowly crawls uphill, against the pull of gravity.",
+          "instructions": "Read the rhyme and type the answer it describes. The answer is a thing, not a person; try a common word or a close synonym.",
+          "winText": "Fill in the rhyme’s missing word of warning about the twelfth door.",
+          "scale2": "With 2 players, show the final line of the rhyme again after one incorrect try.",
+          "scale6": "With 6 players, let everyone propose an answer, then make one shared submission.",
+          "meterReward": 8,
+          "why": "A rhyme tucked beneath the hinge offers the friends a warning in verse.",
+          "data": {
+            "riddle": "I open in order, though I have no mouth; / I keep little winters tucked in my house. / Count every hinge, but heed what I claim: / The last one stays shut if you speak its _____.",
+            "answer": "name",
+            "accept": [
+              "name",
+              "its name",
+              "the name",
+              "door name"
+            ],
+            "hint": "The warning is about saying something aloud, not touching or counting it."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Scratch-Marks in the Black Wax",
+          "kind": "cipher",
+          "story": "Under the calendar, a sentence has been scratched into the wax in letters that shimmer blue when viewed by candlelight. The warning is short, but its message feels much less polite than the calendar itself.",
+          "instructions": "Decode the message: each letter moved three forward, so shift each back three.",
+          "winText": "Decode the warning scratched into the black wax.",
+          "scale2": "With 2 players, reveal one decoded letter after a minute.",
+          "scale6": "With 6 players, split the message into three parts and combine the decoded pieces.",
+          "meterReward": 12,
+          "why": "The scratched message in black wax may tell the group how to treat the calendar’s doors.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "KEEP THE TWELFTH DOOR SHUT",
+            "hint": "Each cipher letter is three steps ahead of its real letter; step back three (D becomes A)."
+          }
+        }
+      ],
+      "clue": "The first three Door-Seals are found: the calendar’s wax key, its warning rhyme, and the scratched message. The twelfth door must not be named aloud. Sable says the old calendar stories describe doors that undo mischief, not cause it.",
+      "twist": "A second door opens without a hand touching it. Every clock in Gloamwick gives one backward tick, and the snowglobe friend’s muffled voice says, “I am fine, but the tiny snowman has stolen my scarf!”",
+      "vote": {
+        "question": "How should the friends protect the calendar overnight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Wrap it in the silver warning note and keep it in the entryway",
+            "outcome": "The paper glows faintly and the calendar stays quiet until morning.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Carry it to the tower under a lantern escort",
+            "outcome": "The group learns the way to the tower, though the calendar gives one smug click.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Sable to guard it with her scariest story voice",
+            "outcome": "The calendar stays still; everyone agrees Sable’s ghost impression is alarmingly good.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Hour That Unhappened",
+      "zone": "tower",
+      "locationName": "Gloamwick Clock Tower",
+      "ambience": "fog",
+      "event": "Fog pours through the clock tower’s open arches, beading on the iron stairs and turning each lantern halo into a small moon. Every clock runs backward: the great face counts from six towards five, while Mara’s pocket watch solemnly winds itself to breakfast. Somewhere above, the pendulum beats a pattern in reverse, like the tower is trying to remember tomorrow.",
+      "recap": "A black advent calendar appeared at Blackglass Manor, and its first door left a friend waving from inside a snowglobe. The friends found a wax key, a warning rhyme, and a message telling them to keep the twelfth door shut; then the clocks gave a backward tick.",
+      "goal": "Study Gloamwick’s backward-running clocks and recover the pattern the tower is trying to play.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Backward Chime Memory",
+          "kind": "sequence",
+          "story": "The tower’s bell mechanism answers only to a remembered pattern, and it has decided to play each chime sequence backward. Mara waits below with a hand cupped around her pocket watch, listening hard.",
+          "instructions": "Listen to the growing bell chimes and repeat them in order. Each round adds one chime.",
+          "winText": "Repeat the backward-chime pattern through 4 rounds, beginning with a 2-chime pattern.",
+          "scale2": "With 2 players, use 3 rounds and allow one replay per round.",
+          "scale6": "With 6 players, assign one player per chime cue and shorten the response timer slightly.",
+          "meterReward": 12,
+          "why": "The tower’s bell mechanism may preserve a pattern the friends can use to understand its strange timekeeping.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Ledger’s Backward Hours",
+          "kind": "sort",
+          "story": "Mara’s maintenance ledger has slipped down the stairwell, and its readings are scattered across the steps. The ink runs uphill, but the rule is refreshingly ordinary: each recorded hour moves back by exactly one hour.",
+          "instructions": "Order the readings as recorded, first to last. Each reading is one hour earlier than the one before.",
+          "winText": "Put the ledger’s readings in the order they were recorded.",
+          "scale2": "With 2 players, remove one reading and give extra time.",
+          "scale6": "With 6 players, have two teams order separate halves, then join them at the landing.",
+          "meterReward": 9,
+          "why": "Mara’s scattered maintenance readings can help the friends make sense of the tower’s impossible hours.",
+          "data": {
+            "prompt": "The tower clock is moving backward one hour at a time. Arrange these readings in the order they were recorded, first to last: the sequence begins at 6:00, then each reading is one hour earlier.",
+            "items": [
+              "6:00 — six bells",
+              "5:00 — five bells",
+              "4:00 — four bells",
+              "3:00 — three bells",
+              "2:00 — two bells"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Pendulum’s Missing Track",
+          "kind": "route",
+          "story": "A clockwork track is built into the tower floor, its brass tiles turned askew by the backward-running mechanism. The pendulum’s blue glow needs a continuous route to the reversing lever before the next bell tolls.",
+          "instructions": "Rotate or slide the tower tiles to link the pendulum’s start to the reversing lever.",
+          "winText": "Connect the stopped pendulum to the reversing mechanism.",
+          "scale2": "With 2 players, show the correct first tile orientation and allow extra time.",
+          "scale6": "With 6 players, divide the grid into two sections and assign each team a section to route.",
+          "meterReward": 12,
+          "why": "A continuous route through the clockwork floor may bring the tower’s mechanism back under control.",
+          "data": {
+            "gridSize": 5,
+            "from": "Stopped Pendulum",
+            "to": "Reversing Lever"
+          }
+        }
+      ],
+      "clue": "The tower ledger confirms the clocks began reversing just after the calendar’s second door opened. Mara’s notes say the calendar’s hinges are not built to trap anyone: each door can reverse a specific enchantment. The fourth Door-Seal is a backward chime pattern.",
+      "twist": "The great clock catches itself for one bright second. Then it runs backward again—but now the hour hand points towards the pine forest, and a line of tiny silver footprints appears on the tower stairs.",
+      "vote": {
+        "question": "What should the friends do with the tower’s recovered chime pattern?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Write it in the shared clue book",
+            "outcome": "The pattern is safely recorded, and the ink refuses to run backward.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Teach it to Juniper by tapping on the stairs",
+            "outcome": "Juniper learns it immediately and taps the rhythm with her tail against a railing.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ring it loudly across the whole village",
+            "outcome": "The clocks briefly pause; a flock of startled pigeons joins the final note.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Forest Keeps the Right Order",
+      "zone": "forest",
+      "locationName": "Pineglass Clearing",
+      "ambience": "aurora",
+      "event": "The snowbound clearing glows teal beneath an aurora, and the pine branches creak like old floorboards. A half-buried strip of calendar paper points towards a hollow stump; beside it, five symbols have been sketched in snow, each paired with an everyday object. Pip insists the stump is “definitely a mailbox,” though it has no slot and is full of pinecones.",
+      "recap": "At the tower, the friends found the clocks running backward and learned that the calendar’s doors can reverse enchantments. A chime pattern became their fourth Door-Seal, and silver footprints led towards the pine forest.",
+      "goal": "Explore Pineglass Clearing and piece together the clues that point to the doors’ proper order.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Door Symbols, Ordinary Answers",
+          "kind": "match",
+          "story": "Pip has pinned the calendar’s symbols to a tree, but the objects that can undo each curse are scattered among the clues. The right pairs feel obvious once the friends remember what each enchantment did.",
+          "instructions": "Drag each door symbol to the one object that reverses its curse, using your clues.",
+          "winText": "Match every curse symbol to the object that reverses it.",
+          "scale2": "With 2 players, reveal the clue text beside each symbol and allow extra time.",
+          "scale6": "With 6 players, split into three pairs and have each pair solve two or three matches.",
+          "meterReward": 12,
+          "why": "Matching symbols with familiar objects helps the friends connect the calendar’s mischief to possible reversals.",
+          "data": {
+            "theme": "Calendar curses and their reversals",
+            "pairs": [
+              {
+                "a": "Backward clock",
+                "b": "Bell that rings forward"
+              },
+              {
+                "a": "Vanished friend",
+                "b": "Snowglobe opened from outside"
+              },
+              {
+                "a": "Frozen candle",
+                "b": "Warm ember"
+              },
+              {
+                "a": "Scrambled memory",
+                "b": "Clear mirror"
+              },
+              {
+                "a": "Sealed door",
+                "b": "Wax key"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Buried Door-Order List",
+          "kind": "dig",
+          "story": "A paper list lies beneath the clearing’s snow, marked by five little hollows where someone planted acorns. Tap through the grid carefully; the harmless frost-puffs merely leave everyone’s boots sparkly.",
+          "instructions": "Tap tiles on the snow grid to find the buried list. Avoid the icy hazard tiles and uncover the treasure before you run out of turns.",
+          "winText": "Find the buried list of Door-Seals while avoiding the snow-puff hazards.",
+          "scale2": "With 2 players, reduce hazards to 3 and allow extra taps.",
+          "scale6": "With 6 players, keep all hazards and let players take turns choosing tiles quickly.",
+          "meterReward": 12,
+          "why": "A list buried beneath the clearing’s snow may put the friends’ scattered discoveries in order.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "scroll",
+            "treasureName": "the five-door reversal list",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "What the Clues Already Say",
+          "kind": "quiz",
+          "story": "Pip’s chalkboard quiz is propped against a pine, next to a mug wearing a tiny knitted hat. The questions check what the friends have learned—not what they could possibly know by luck.",
+          "instructions": "Answer each question using clues from the manor, tower and forest.",
+          "winText": "Answer at least 3 of the 4 clue questions correctly.",
+          "scale2": "With 2 players, remove one incorrect option from each question and allow discussion time.",
+          "scale6": "With 6 players, split into two teams and compare answers before submitting.",
+          "meterReward": 10,
+          "why": "Reviewing what the group already knows can keep guesses from outrunning the clues.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the calendar’s first warning say about the twelfth door?",
+                "options": [
+                  "Name it loudly",
+                  "Keep it shut",
+                  "Paint it silver",
+                  "Open it at dawn"
+                ],
+                "answer": 1,
+                "explain": "The scratched warning reads: KEEP THE TWELFTH DOOR SHUT."
+              },
+              {
+                "q": "What happened to the clocks after the second door opened?",
+                "options": [
+                  "They stopped forever",
+                  "They rang only at noon",
+                  "They ran backward",
+                  "They turned into snowglobes"
+                ],
+                "answer": 2,
+                "explain": "Mara’s ledger and the tower clocks show backward-running time."
+              },
+              {
+                "q": "Which object is paired with the backward clock as its reversal?",
+                "options": [
+                  "A mirror",
+                  "A bell that rings forward",
+                  "A pinecone",
+                  "A candle"
+                ],
+                "answer": 1,
+                "explain": "The door-symbol clues pair backward clock with a forward bell."
+              },
+              {
+                "q": "Where was the buried reversal list found?",
+                "options": [
+                  "In the manor mirror",
+                  "Under snow in the clearing",
+                  "Inside Mara’s pocket watch",
+                  "Behind the market clock"
+                ],
+                "answer": 1,
+                "explain": "The friends dug the list from the snowbound clearing."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The scroll names the true order: BELL, SNOWGLOBE, EMBER, MIRROR, KEY. These are the first five reversal objects, not door numbers; each door must be opened in the order of the curse it repairs. The final door is still never to be named aloud.",
+      "twist": "A friend pops out of the snowglobe with a little glitter on their nose and a very stern opinion about the snowman’s scarf. In the same instant, every pinecone in the clearing rolls uphill towards the market.",
+      "vote": {
+        "question": "How should the friends carry the reversal list to the market?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it in the shared clue book, under a warm lantern",
+            "outcome": "The parchment stays legible, and the aurora curls around the book like a ribbon.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Juniper carry it in her harness pouch",
+            "outcome": "Juniper trots proudly ahead, stopping only once to inspect a biscuit crumb.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Memorise it by singing it to the clock rhythm",
+            "outcome": "The group keeps the order in mind; the song acquires an unnecessary chorus about pinecones.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Maker in the Market Fog",
+      "zone": "market",
+      "locationName": "The Clockwork Row",
+      "ambience": "dusk",
+      "event": "The village market stalls stand abandoned beneath hanging lanterns, their brass clocks ticking backward and their toy soldiers saluting the fog. Odo’s workshop door is locked from the inside; a line of silver keys glints on the counter beside a half-eaten cinnamon biscuit. A voice behind the shutters asks, very quietly, whether the friends have come to break the calendar or fix it.",
+      "recap": "In Pineglass Clearing, the friends matched door symbols with ordinary objects and dug a reversal list from the snow. They learned that the objects must be used in a particular order, and the snowglobe friend popped free as pinecones rolled uphill towards the market.",
+      "goal": "Search the market stalls, compare the accounts you hear, and find a kind way to ask for help.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Three Stories, One Slip",
+          "kind": "fib",
+          "story": "Three people have left accounts of where the calendar-maker went, but one statement contradicts the tower’s backward-clock evidence. Listen for the detail that cannot be true.",
+          "instructions": "Find the single lie. The clocks run backward: each new hour is one earlier (six, then five, then four).",
+          "winText": "Find the one statement that breaks the backward-clock rule.",
+          "scale2": "With 2 players, highlight the words “after” and “before” in the statements.",
+          "scale6": "With 6 players, each pair checks one statement against the clock clue, then vote on the lie.",
+          "meterReward": 12,
+          "why": "Comparing the market accounts with what the friends know about the clocks can help sort reliable details from mistakes.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Vell",
+                "statement": "I saw the maker leave the tower at six; the clock then slipped back to five.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Bramble",
+                "statement": "The maker crossed the market before the clock showed four, and the next chime showed three.",
+                "isLie": false
+              },
+              {
+                "name": "Odo Wick",
+                "statement": "The maker passed my stall after the clock struck six, and then it struck seven.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The clocks run backward. After six, the next reading must be five, not seven; Odo’s account is the one lie. Odo admits he was trying to hide the maker’s trail because he feared the calendar would be blamed on them."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Silver Keys in the Brass Scatter",
+          "kind": "count",
+          "story": "The workshop counter is covered in brass decoys, little gears, and one alarming number of toy hats. The maker’s silver keys have a pale blue glint that stands out even in the fog.",
+          "instructions": "Count the silver keys among the brass decoys. The keys all look identical; decoys look different.",
+          "winText": "The group’s count matches the silver keys on the counter.",
+          "scale2": "With 2 players, highlight one section of the counter at a time and allow extra time.",
+          "scale6": "With 6 players, split the counter into two halves and combine each half’s count under a short timer.",
+          "meterReward": 10,
+          "why": "Among the workshop’s brass clutter, the silver keys may matter to the group’s next step.",
+          "data": {
+            "asset": "key",
+            "decoy": "gear",
+            "question": "How many silver keys are on the workshop counter?",
+            "answer": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Toast Through the Shutter",
+          "kind": "pitch",
+          "story": "The maker is listening behind the workshop shutter, afraid that opening the calendar will worsen the enchantment. The friends need to persuade them with kindness, evidence, and a promise that nobody will be left behind.",
+          "instructions": "Write 5+ words reassuring the maker, mentioning your clues or shared effort, and inviting them to help restore everyone.",
+          "winText": "Give a reassuring, evidence-based invitation that promises the maker will help safely with the whole group.",
+          "scale2": "With 2 players, allow extra time and accept a two-voice shared toast.",
+          "scale6": "With 6 players, have each friend contribute one short line to a single group toast.",
+          "meterReward": 12,
+          "why": "A warm, evidence-minded invitation may give someone behind the shutter reason to trust the friends.",
+          "data": {
+            "prompt": "Persuade the frightened calendar-maker to reveal how the final door can be opened safely.",
+            "criteria": "A warm reassurance; mention the Door-Seals or the proven reversal order; invite the maker to help; do not say the twelfth door’s name.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The maker is Elian Rook, an old local toymaker who built the calendar as a puzzle for friends—not a trap. Elian hid after the curses began because the calendar’s final seal reacts to the maker’s candle-lighting chant, and they feared their own voice would open it incorrectly. The five reversal objects must be used in the order found: bell, snowglobe, ember, mirror, key.",
+      "twist": "Elian steps from the stall with a bundle of warm scarves and admits the calendar was meant to be a five-night game. Behind the shutters, the remaining enchanted friends answer with a chorus of muffled “we heard that,” and one of the toy soldiers salutes Elian upside down.",
+      "vote": {
+        "question": "How should the friends prepare for the final opening?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Elian to lead the candle chant, with the clue list in view",
+            "outcome": "Elian agrees, visibly relieved, and the workshop lanterns steady into a warm line.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Practice the five reversal objects together first",
+            "outcome": "The friends rehearse the order; Juniper proudly barks at the key on the last beat.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Odo’s nutcracker conduct the rehearsal",
+            "outcome": "It conducts magnificently, then salutes the cocoa pot and falls gently into a scarf basket.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Door, Properly Opened",
+      "zone": "hall",
+      "locationName": "Gloamwick Festival Hall",
+      "ambience": "aurora",
+      "event": "The festival hall glows beneath a frost-rimmed chandelier, where every ornament hangs perfectly still and the friends’ breath makes tiny clouds between the ribbons. Elian sets the black calendar beneath the lights; all the vanished, frozen, and enchanted friends are safe inside its gentle spells, calling suggestions through the paper-thin doors. Outside, the village has gathered with lanterns, steaming cocoa, and enough gingerbread to make Juniper’s tail wag in circles.",
+      "recap": "At the market, the friends pieced together the reversal order and met Elian Rook, the old local toymaker behind the calendar puzzle. Elian agreed to help prepare for the last opening, while enchanted friends called back through the shutters.",
+      "goal": "Work together in the festival hall to open the calendar safely and bring the gathering back to Christmas.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Hall’s Shifting Frost Maze",
+          "kind": "maze",
+          "story": "The icy floor has rearranged itself into a harmless maze of glittering paths, with the final door waiting at its centre. Every ornament is enchanted to jingle if brushed, so careful steps matter more than speed.",
+          "instructions": "Walk the maze to the final door without touching the cursed ornaments.",
+          "winText": "Navigate the shifting hall maze and reach the final door without disturbing the ornaments.",
+          "scale2": "With 2 players, use a smaller 7-by-7 maze and allow extra time.",
+          "scale6": "With 6 players, split into two scouting teams and shorten the movement timer; each team reports a safe route.",
+          "meterReward": 12,
+          "why": "The shifting frost maze stands between the friends and the calendar’s last door.",
+          "data": {
+            "size": 9,
+            "goalName": "Final Calendar Door",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Elian’s Candle-Lighting Chant",
+          "kind": "rhythm",
+          "story": "Elian’s chant is a steady little tune learned while lighting candles for winter gatherings; it sounds less ominous when everyone sings it together. The hall’s lanterns pulse in time, and one chandelier ornament is wearing a paper moustache.",
+          "instructions": "Tap along to the beat of Elian’s named chant. Keep time for the full sequence; hit at least 10 of the 12 beats to synchronise the seal.",
+          "winText": "Tap accurately on at least 10 of 12 beats.",
+          "scale2": "With 2 players, use a slower 80 BPM and require 9 hits.",
+          "scale6": "With 6 players, divide the beats among three pairs and use a slightly shorter response window.",
+          "meterReward": 12,
+          "why": "Elian’s candle-lighting chant gives the hall a shared rhythm for the careful work ahead.",
+          "data": {
+            "song": "Elian’s Candle-Lighting Chant",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Five Reversals",
+          "kind": "sequence",
+          "story": "The calendar’s brass chimes wait in a row, each engraved with one of the five reversal symbols. Elian steadies the cover, and the friends are ready to open the final door without speaking its forbidden name.",
+          "instructions": "Repeat the growing chime pattern for five rounds, in the reversal order: bell, snowglobe, ember, mirror, key.",
+          "winText": "Repeat all 5 rounds, beginning with the 5-object reversal order: bell, snowglobe, ember, mirror, key.",
+          "scale2": "With 2 players, use 4 rounds and allow one replay per round.",
+          "scale6": "With 6 players, assign each player one cue in the order and shorten the response timer slightly.",
+          "meterReward": 18,
+          "why": "The five reversal symbols need to be recalled in order before the friends can attempt the final opening.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 5
+          }
+        }
+      ],
+      "clue": "Elian confirms the last Door-Seal is not a curse but a release latch. The friends use the five reversals in order, follow the candle chant, and keep the twelfth door’s name unspoken. Every enchantment lifts safely: the scrambled memories clear, the frost melts, the backward clocks turn forward, and each missing friend returns with a complaint about the acoustics.",
+      "twist": "There is no new curse. The calendar’s final door opens onto a tiny painted scene of the friends arriving together at the manor, and its brass hinges turn into ordinary gold. Juniper retrieves her hidden biscuit; the Tinsel Fox is revealed as the playful secret prankster among the friends, who bows and offers to refill everyone’s cocoa.",
+      "vote": {
+        "question": "What should the friends do first now that everyone is restored?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Start the Christmas party with the candle chant",
+            "outcome": "Elian lights the hall candles, the friends sing together, and the chandelier gives one happy chime.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Open the gift swap and let Juniper inspect the ribbons",
+            "outcome": "The gifts are shared, Juniper approves every bow, and one parcel turns out to contain a scarf for the snowglobe snowman.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Tell the whole mystery as a shadow-puppet show",
+            "outcome": "Sable performs the calendar’s voice so dramatically that the calendar itself seems embarrassed.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70+ Hearthlight, the friends restore every missing or enchanted neighbour, turn the clocks forward, and open the calendar safely. Gloamwick celebrates Christmas together in the festival hall with candlelight, music, cocoa, a joyful gift swap, and Elian’s very sincere promise to build puzzles with fewer ominous hinges.",
+    "softLoseText": "Below 70 Hearthlight, the friends still solve the calendar and restore everyone—Elian and the townsfolk lend a hand when the group needs a little extra courage. The party begins late, the cocoa has a skin on it, and the calendar keeps one harmless secret: every clock in the hall is five minutes slow. Nobody minds; the friends have a new story to tell."
+  },
+  "rewards": [
+    "Blackglass Calendar Keepsake: a tiny decorative calendar whose doors glow teal when friends gather.",
+    "Gloamwick Lantern Trail: a cosmetic lantern skin with drifting aurora motes.",
+    "Juniper’s Party Scarf: a festive scarf with a little jingling bell and a hidden biscuit pocket."
+  ]
+}

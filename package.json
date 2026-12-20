@@ -1,0 +1,14 @@
+{
+  "name": "frostbound",
+  "private": true,
+  "description": "Frostbound — collaborative Christmas adventure. Two independent services: front-end/ (Next.js, PixiJS) and backend/ (Bun + Hono + PostgreSQL).",
+  "scripts": {
+    "dev:api": "cd backend && bun run dev",
+    "dev:web": "cd front-end && bun run dev",
+    "start:api": "cd backend && bun run start",
+    "build:web": "cd front-end && bun run build",
+    "start:web": "cd front-end && bun run start",
+    "e2e": "cd backend && bun scripts/e2e.ts",
+    "validate": "cd backend && bun ../tools/validate-ways.ts"
+  }
+}

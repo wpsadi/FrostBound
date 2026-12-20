@@ -1,0 +1,802 @@
+{
+  "id": 53,
+  "title": "The Whispering Ornaments",
+  "theme": "dark",
+  "tagline": "Every bauble remembers. One remembers being left behind.",
+  "setting": {
+    "name": "Gloamglass Manor",
+    "description": "A snowbound manor where six friends have gathered for Christmas: candlelight pools on the old oak floors, evergreen garlands tick softly against the windows, and a glass ornament tree stands in the drawing room. The manor’s clock tower, shuttered winter market, moonlit fir clearing, and grand ballroom all hold pieces of the same strange story. A vanished guest is not lost forever—only caught in the manor’s enchanted glass."
+  },
+  "hook": "On the first night of Christmas at Gloamglass Manor, the tree starts telling secrets. The glass ornaments whisper little private truths to the room: who burned the gingerbread, who cries at old songs, who secretly wraps their presents in newspaper. Then the tree goes silent and Mara Vell, your host, is simply gone, with nothing left but a frosty handprint on the inside of the oldest bauble. One ornament still speaks, but only backward, as if it’s afraid to say its own name. Find the cracked bauble’s first memory, tell it the truth it has waited years to hear, and bring Mara home before the last candle gutters.",
+  "premise": {
+    "who": "You and your friends have gathered for Christmas at snowbound Gloamglass Manor, where cocoa steams beside the fire and a glass ornament tree has begun whispering private little truths.",
+    "stakes": "A friend has vanished into enchanted glass, and the manor’s Christmas gathering may be left with more silence than songs if you cannot make things right.",
+    "goal": "Across five days, follow the ornaments’ whispers, uncover the memory behind them, and bring your friend back into the warmth of the gathering."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A3D",
+    "accent": "#65529B",
+    "glow": "#7DF4D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glass Echoes",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "glimmer-listener",
+      "name": "Glimmer Listener",
+      "ability": "Once each day, hear a free hint whispered by any activity’s enchanted glass.",
+      "abilityKind": "reveal",
+      "emoji": "🔮",
+      "bestFor": "Players who like spotting patterns and asking for one careful nudge.",
+      "storyRole": "You’re the friend who notices when a quiet room has something to say. Your knack for listening closely matters when the manor’s enchanted glass starts whispering."
+    },
+    {
+      "id": "parlour-sleuth",
+      "name": "Parlour Sleuth",
+      "ability": "Ask three extra questions of the manor’s guests each day; they may share what they know.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who love interviewing the whole cast and comparing stories.",
+      "storyRole": "You’re the curious friend who can turn a polite chat into a useful conversation. Your knack for asking the right questions helps make sense of the manor’s many guests."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy, brave cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want a gentle way to steady the group’s shared meter.",
+      "storyRole": "You’re the friend who remembers that bravery improves with a warm mug in hand. Your knack for keeping spirits cosy matters when the manor’s mysteries make the night feel long."
+    },
+    {
+      "id": "memory-curator",
+      "name": "Memory Curator",
+      "ability": "Pin a private note or photo of any clue to the shared evidence board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like collecting details and keeping discoveries organised.",
+      "storyRole": "You’re the group’s careful keeper of little details, from a strange phrase to a telling sketch. Your knack for saving discoveries helps everyone compare what the glass has shown."
+    },
+    {
+      "id": "chime-conductor",
+      "name": "Chime Conductor",
+      "ability": "Double the Hearthlight reward from sequence, rhythm, or catch activities once per day.",
+      "abilityKind": "double",
+      "emoji": "🎶",
+      "bestFor": "Players who enjoy timing, patterns, and helping the group earn a little extra.",
+      "storyRole": "You’re the friend who can find a beat in almost anything—even a creaky old manor. Your knack for rhythm matters when the echoes and chimes begin to sound like clues."
+    },
+    {
+      "id": "frostpath-scout",
+      "name": "Frostpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching carefully and guiding the group through a rush.",
+      "storyRole": "You’re the patient friend who spots a useful path through clutter, fog, and winter’s rush. Your knack for searching carefully matters when the manor hides things in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "The Missing Friend",
+      "personality": "A bold, affectionate host who makes everyone take home leftovers and pretends not to love sentimental songs. Labels every leftover tub with a guest’s name and a terrible little drawing of their face.",
+      "speechStyle": "Warm, brisk, and full of teasing asides; often says, “That’s going in the story later.” Sample: “Sit. Eat. You’re taking the stuffing home, don’t argue. And that face you just pulled? That’s going in the story later.”",
+      "knowledge": "Before vanishing, Mara noticed the oldest ornament whispering from the back of the tree and had just begun to investigate it. Once she is found, she admits she sobbed through “Silent Night” last year and blamed the onions.",
+      "secret": "She found a faded invitation addressed to Ilyra, the manor’s former glassblower, but kept it quiet so the gathering would not turn into a history lecture.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Mara Vell is your host at Gloamglass Manor. She keeps a scarf ready for every chilly guest, sends everyone home with leftovers in tubs labelled with their name and a terrible doodle of their face, and has a habit of saying, “That’s going in the story later.”",
+      "wants": "Mara wants everyone to feel at home and to leave with enough leftovers for tomorrow.",
+      "look": {
+        "kind": "human",
+        "primary": "#B85C6A",
+        "secondary": "#F1C36D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "ilyra-voss",
+      "name": "Ilyra Voss",
+      "title": "The Former Glassblower",
+      "personality": "A prickly, elegant glass-spirit—the spark of herself Ilyra blew into the oldest ornament before she moved away to the coast—jealous of the friends’ easy warmth but not cruel. Cannot resist correcting the way people hold their teacups.",
+      "speechStyle": "Soft and formal, with a dry little laugh. Sample: “Glass keeps what people forget. It also keeps fingerprints. Was that you? Hold your cup by the handle, dear; it isn’t a bird.”",
+      "knowledge": "She made the old ornament long ago and believes the manor’s guests forgot her after she left. She knows the backward voice is asking to be heard, not to frighten anyone. She remembers the manor’s first Christmas gathering in detail, down to the goose that escaped the kitchen and was found asleep on the piano.",
+      "secret": "She once made a matching set of ornaments for the manor’s first Christmas gathering, but one was given away without her knowledge.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Ilyra is a spirit with beautiful manners and a dry little laugh, and somehow she is bound up with the manor’s old glasswork. She speaks formally and in an old-fashioned way, and she will gently correct how you’re holding your teacup.",
+      "wants": "She wants the manor’s Christmas gathering to feel thoughtful rather than hurried.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#A5F4E2",
+        "secondary": "#59679A",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "oren-pike",
+      "name": "Oren Pike",
+      "title": "The Clock-Tender",
+      "personality": "A meticulous, nervous tinkerer who apologises to clocks when winding them. Keeps a pocket notebook of every clock’s ‘mood’.",
+      "speechStyle": "Precise, quick, and full of little corrections. Sample: “Sorry—sorry, not you. Technically, that was a chime, not a bong. There is a difference. A large one.”",
+      "knowledge": "The clock’s bell chamber amplifies the ornament’s backward voice. He can confirm the voice came from a glass bauble stored in the attic, not from the tower machinery. He will confide that Pip once tried to teach a candle to sing and that, for a moment, Oren believed it had worked.",
+      "secret": "He stopped the clock for ten minutes to fix a loose gear and is mortified that everyone might think he caused the enchantment.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Oren Pike tends the manor’s clocks and apologises to each one as he winds it. He also keeps a pocket notebook recording every clock’s mood. The tall one in the hall has been sulking since the first frost.",
+      "wants": "Oren wants the manor’s clocks to keep good time through the Christmas festivities.",
+      "look": {
+        "kind": "human",
+        "primary": "#536A9E",
+        "secondary": "#B6C7D7",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "The Market Cat",
+      "personality": "A plump grey cat who patrols the market stalls as if they are a private kingdom. Lets out one very loud “mrrp” whenever anyone nearby tells a fib, and is rarely wrong.",
+      "speechStyle": "Mostly purrs and pointed stares, plus one very loud “mrrp” whenever someone lies. Sample: (a long, unblinking stare) … “MRRP.”",
+      "knowledge": "Bramble saw three whisper-fragments on stall tags and can lead the friends to the order they were found.",
+      "secret": "He stole a ribbon from a stall and tucked it under a bench; it has nothing to do with the mystery, but he is proud of the work.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Bramble, a plump grey cat, patrols the winter market as if it were his private kingdom. He gives pointed stares to everybody, and a sudden loud “mrrp” to anyone who tells even a small fib, which the stallholders find very inconvenient.",
+      "wants": "Bramble wants a comfortable perch and a market that runs according to his standards.",
+      "look": {
+        "kind": "animal",
+        "primary": "#717984",
+        "secondary": "#E5C9A1",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "The Orchard Keeper",
+      "personality": "A practical, kind woodskeeper who makes excellent spiced tea and terrible puns. Keeps a tally of groans her puns have earned and is very proud of the number.",
+      "speechStyle": "Cheery and plainspoken, with pine puns. Sample: “Well, that’s a fir-midable clue. Tea? It’s spruce-tacular. No, I won’t stop. I’m pining for a groan.”",
+      "knowledge": "She found the discarded ornaments in the clearing and remembers which one had a crack shaped like a tiny crescent moon. Over tea she tells how the manor once held a carol contest that ended when a goose joined in.",
+      "secret": "She keeps a broken ornament in her coat pocket because it was the first thing her sister ever made; she did not break the missing bauble.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Tamsin Reed tends the fir clearing, brews excellent spiced tea, and tells truly terrible puns. She keeps a tally of the groans they get and the number is enormous.",
+      "wants": "Tamsin wants the winter’s woods and the people in them to stay warm and well cared for.",
+      "look": {
+        "kind": "human",
+        "primary": "#48785D",
+        "secondary": "#D9B67A",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip-wicks",
+      "name": "Pip Wicks",
+      "title": "The Candle Steward",
+      "personality": "A cheerful, distractible manor helper who treats every candle as if it has a personality. Can tell you which candle is nosy, which is sulking, and which one is “a bit dramatic.”",
+      "speechStyle": "Breezy and rambling. Sample: “If it flickers, it’s probably listening. That one’s nosy. That one’s sulking. And that one’s—shh—a bit dramatic. Don’t tell her I said.”",
+      "knowledge": "The tree’s candles never went out during the first whispers. The room’s cold came from the old ornament, not an open window or a draft.",
+      "secret": "Pip has been practising a dramatic ghost voice for the Christmas toast and accidentally frightened himself in a mirror.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Pip Wicks is in charge of the manor’s candlelight and treats every candle as a person. He’ll tell you which one is nosy, which one is sulking, and which one is “a bit dramatic,” and he always says, “If it flickers, it’s probably listening.”",
+      "wants": "Pip wants the Christmas candles to glow steadily and the rooms to feel welcoming.",
+      "look": {
+        "kind": "human",
+        "primary": "#D39A46",
+        "secondary": "#5E4E83",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "A secret friend-prankster",
+    "pranks": [
+      "Swap two harmless place cards so everyone has to find their seat by a clue.",
+      "Leave a tiny paper crown on Bramble and insist he has been elected market mayor.",
+      "Add a comically grand title—‘Keeper of the Emergency Biscuit’—to a friend’s evidence-board note.",
+      "Make a mug appear to have a paper moustache; the cocoa inside remains perfectly safe."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Tree That Knows Too Much",
+      "zone": "cottage",
+      "locationName": "The Candlelit Drawing Room",
+      "ambience": "night",
+      "event": "Outside, snow hushes the manor into a soft, blue silence; inside, cocoa steams beside the fire and the glass ornaments sway though the air is still. One by one, they whisper small secrets about the guests—until a frost line races across the oldest bauble and Mara Vell vanishes from the room. Her chair tips over gently, and a single handprint blooms on the inside of the glass.",
+      "goal": "Search the drawing room, listen to the ornaments, and record what their first whispers reveal.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Whispers in the Clutter",
+          "kind": "hidden",
+          "story": "The drawing room is a cheerful jumble of ribbon, teacups, spare mittens, and tree decorations. Five named ornaments seem to be whispering towards the people they recognise.",
+          "instructions": "Find five of the seven hidden objects. Loudest whispers: moon, cracked, blue, bell and star ornaments.",
+          "winText": "Find at least five hidden objects and record their whispers.",
+          "scale2": "For 2 players, highlight one extra object at a time and allow a longer search timer.",
+          "scale6": "For 6 players, split into three pairs, add two decoy decorations, and use a shorter shared timer.",
+          "meterReward": 8,
+          "why": "The cluttered drawing room may hide the ornaments’ first whispers about the people gathered around the tree.",
+          "data": {
+            "room": "Candlelit Drawing Room",
+            "items": [
+              {
+                "name": "moon ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "cracked ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "blue ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "bell ornament",
+                "asset": "bell"
+              },
+              {
+                "name": "star ornament",
+                "asset": "star"
+              },
+              {
+                "name": "Mara’s mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "cocoa mug",
+                "asset": "mug"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Bauble’s Riddle",
+          "kind": "riddle",
+          "story": "A silver bauble fogs from within and speaks in a tiny, offended voice. It has watched one guest return to the tree whenever the room grows quiet.",
+          "instructions": "Type the riddle’s answer: a person’s role in this gathering, not a place or object.",
+          "winText": "Name the friend who keeps returning to check on the tree.",
+          "scale2": "For 2 players, the bauble repeats the final line once and gives a longer answer timer.",
+          "scale6": "For 6 players, give each player a chance to propose one answer, then let the group choose before the timer ends.",
+          "meterReward": 6,
+          "why": "A fogging silver bauble has a riddle about the guest who keeps returning to check on the tree.",
+          "data": {
+            "riddle": "I welcome each guest and fuss over the fire; I check every ribbon, each plate, each desire. When everyone’s settled, I still circle back—who am I, keeping the gathering on track?",
+            "answer": "host",
+            "accept": [
+              "host",
+              "the host",
+              "party host",
+              "gathering host",
+              "mara",
+              "mara vell"
+            ],
+            "hint": "Think of the person who invited everyone and keeps making sure they are comfortable."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Whispers Find Their Keepers",
+          "kind": "match",
+          "story": "Five ornaments murmur at once, each describing a keepsake or habit from the gathering. Their voices become clearer when matched to the right guest.",
+          "instructions": "Drag each whisper to its guest: Mara, Oren, Bramble, Tamsin or Pip. Think about their habits.",
+          "winText": "Match all five whispers to the correct guests.",
+          "scale2": "For 2 players, show one pair at a time and allow unlimited reconsideration before locking answers.",
+          "scale6": "For 6 players, split into two teams; each team matches a different set, then compare results.",
+          "meterReward": 7,
+          "why": "Matching each whisper to its familiar guest helps turn the tree’s gossip into useful observations.",
+          "data": {
+            "theme": "Guests and their recognisable habits",
+            "pairs": [
+              {
+                "a": "Checks the tree after everyone settles",
+                "b": "Mara"
+              },
+              {
+                "a": "Apologises to clocks while winding them",
+                "b": "Oren"
+              },
+              {
+                "a": "Patrols the stalls as if they are a kingdom",
+                "b": "Bramble"
+              },
+              {
+                "a": "Brews spiced tea and tells terrible puns",
+                "b": "Tamsin"
+              },
+              {
+                "a": "Insists a flickering candle is probably listening",
+                "b": "Pip"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The ornaments’ first clear message is that the cold came from the oldest ornament, not from an open window. Mara was investigating it before she vanished; collect this as the first Glass Echo.",
+      "twist": "The drawing-room tree gives one soft chime. For a heartbeat a face appears in the oldest bauble. It isn’t Mara’s. It looks at all of you, then turns away like someone embarrassed to have been seen.",
+      "vote": {
+        "question": "What should the friends do before leaving the drawing room?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Write every whisper down together",
+            "outcome": "The group makes a careful shared record, and the tree’s shivering slows.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Oren to inspect the clockwork",
+            "outcome": "Oren checks the nearby mechanism; the effort is useful, though he insists it is “technically not clockwork.”",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Hold a polite argument with the bauble",
+            "outcome": "The friends take turns asking it to be less cryptic. It answers with a rude little puff of frost.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Warning in the Market",
+      "zone": "market",
+      "locationName": "The Shuttered Winter Market",
+      "ambience": "fog",
+      "event": "The market stalls stand under a blanket of pearly fog, their lanterns swaying though no wind can be felt. Scratches on the wood repeat the ornaments’ phrases, and Bramble sits beside the last tag like a furry, unimpressed librarian. Somewhere above the rooftops, the manor clock gives a chime that seems to arrive a second too late.",
+      "recap": "The tree whispered everyone’s little secrets, and then Mara was gone, leaving only a frosty handprint inside the oldest bauble. The friends searched the drawing room, answered a sulky bauble’s riddle and matched every whisper to its guest. Then a face that wasn’t Mara’s looked out of the glass and turned away.",
+      "goal": "Piece together the market’s warning and learn how its fragments were heard.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Warning in Plain Letters",
+          "kind": "cipher",
+          "story": "Fragments of the tree’s whisper have been scratched onto stall tags, then scrambled by the cold. Put the message back together before the fog swallows the marks.",
+          "instructions": "Decode the message with the game’s cipher. The hint names the kind of transformation.",
+          "winText": "Decode the stall tags’ warning.",
+          "scale2": "For 2 players, provide one extra hint and allow a longer decode timer.",
+          "scale6": "For 6 players, split into two groups to decode separate copies, then compare answers under a shorter timer.",
+          "meterReward": 10,
+          "why": "The stall tags carry a scrambled warning that may clarify what the ornaments are trying to say.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE GLASS REMEMBERS",
+            "hint": "Each word has been written backward; reverse the letters of every word, keeping the words in their places."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Market’s Chime Pattern",
+          "kind": "sequence",
+          "story": "Each recovered fragment came with a little chime, as if the stall itself had spoken. Bramble’s ears twitch whenever the sequence is played correctly.",
+          "instructions": "Repeat the growing chime pattern in order. Each round adds one chime.",
+          "winText": "Repeat the pattern through all five rounds.",
+          "scale2": "For 2 players, start with a shorter pattern and replay each round once before the response.",
+          "scale6": "For 6 players, players take turns tapping one note each, with a shorter response timer.",
+          "meterReward": 9,
+          "why": "The market’s chimes echo the fragments, giving the group a chance to hear their pattern together.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Tags Before Midnight",
+          "kind": "sort",
+          "story": "The stall tags carry times, but their corners are smudged with frost. Sort the fragments by the time written on each tag, earliest first, to recover the order in which the guests heard them.",
+          "instructions": "Drag the five fragments into chronological order using the time written on each tag; read the time labels as you place each one.",
+          "winText": "Place every fragment in time order from 6:10 to 6:50.",
+          "scale2": "For 2 players, show the time labels more clearly and allow a longer sorting timer.",
+          "scale6": "For 6 players, split into pairs and give each pair a different subset to place before combining them.",
+          "meterReward": 7,
+          "why": "Sorting the tags by time can show the order in which the whisper-fragments were heard.",
+          "data": {
+            "prompt": "Sort by the times on the tags, earliest to latest.",
+            "items": [
+              "6:10 — THE",
+              "6:20 — GLASS",
+              "6:30 — REMEMBERS",
+              "6:40 — WHAT",
+              "6:50 — WE FORGET"
+            ]
+          }
+        }
+      ],
+      "clue": "The full warning reads: “The glass remembers what we forget.” Oren confirms the tower bell chamber can carry a bauble’s voice backward, and the tags show the warning was heard in order, not assembled by a prankster.",
+      "twist": "As the group leaves, one stall lantern turns towards the manor on its own. Its glass is fogged from the inside, and a quiet voice says, “Not the bell. The one behind it.”",
+      "vote": {
+        "question": "How should the group use the warning?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Copy it onto the shared evidence board",
+            "outcome": "Everyone can consult the same wording, and the fragments stop shifting in the fog.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Bramble to lead the route back",
+            "outcome": "Bramble leads them efficiently, pausing only to inspect a suspiciously good ribbon.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let each friend invent a different ending",
+            "outcome": "The market fills with silly theories; the fog enjoys the performance a little too much.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "A Voice Backward",
+      "zone": "tower",
+      "locationName": "The Frozen Bell Chamber",
+      "ambience": "aurora",
+      "event": "In the clock tower, frost feathers the round windows and the bell hangs still as a dark moon. A backward murmur seeps from the attic stair, turning ordinary words into a soft, uneasy blur. Oren steadies the lantern and says, “Technically, echoes shouldn’t have opinions.”",
+      "recap": "In the fogbound market the friends unscrambled a warning from the stall tags, chimed the fragments into order and sorted them by the minute: the glass remembers what we forget. As they left, a lantern turned to face the manor all by itself and whispered, “Not the bell. The one behind it.”",
+      "goal": "Follow the backward voice’s clues towards the ornament behind the bell.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Tap the Backward Chant",
+          "kind": "rhythm",
+          "story": "The reversed voice leaves a rhythm even when its words cannot be understood. Match its steady beat to isolate the ornament speaking beneath the bell’s echo.",
+          "instructions": "Tap the chant’s beat, not the words. Keep the pace steady.",
+          "winText": "Land at least 10 of the 12 beats.",
+          "scale2": "For 2 players, slow the chant slightly and allow two extra beats of recovery time.",
+          "scale6": "For 6 players, split into two tapping teams and use a shorter response window.",
+          "meterReward": 8,
+          "why": "The voice’s rhythm may be easier to follow than its backward words.",
+          "data": {
+            "song": "The Glass Keeps Time",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Passage to the Attic",
+          "kind": "route",
+          "story": "The tower’s little passage tiles have twisted around the bell chamber, leaving a route that doubles back on itself. Turn or slide the tiles until the glowing path reaches the attic store where old decorations sleep.",
+          "instructions": "Rotate or slide the tiles to link the bell chamber to the attic, with no gaps.",
+          "winText": "Connect the Bell Chamber to the Attic Store.",
+          "scale2": "For 2 players, use a smaller board and give one extra route preview.",
+          "scale6": "For 6 players, split into two teams to solve mirrored boards before the shorter timer ends.",
+          "meterReward": 9,
+          "why": "The tangled tower passage is the route towards the attic store and its sleeping decorations.",
+          "data": {
+            "gridSize": 5,
+            "from": "Bell Chamber",
+            "to": "Attic Store"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "What the Voice Hides",
+          "kind": "quiz",
+          "story": "The tower’s echo clears enough for the group to compare it with the market warning and the friends’ earlier discoveries. The questions focus on what the clues establish, not on guessing a culprit.",
+          "instructions": "Answer using the warning, the clock-tender’s testimony and the room’s first clues.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "For 2 players, remove one incorrect option from each question and allow a longer answer timer.",
+          "scale6": "For 6 players, let each player answer one question independently before the group checks them together.",
+          "meterReward": 8,
+          "why": "Comparing the tower’s echo with earlier clues helps the group understand what the voice is—and is not—saying.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the market warning say the glass remembers?",
+                "options": [
+                  "What we forget",
+                  "The names of every town",
+                  "The song of the wind",
+                  "Where the cocoa is kept"
+                ],
+                "answer": 0,
+                "explain": "The sorted fragments spelled “THE GLASS REMEMBERS WHAT WE FORGET.”"
+              },
+              {
+                "q": "What did Oren confirm about the tower chamber?",
+                "options": [
+                  "It made the ornaments",
+                  "It can carry a bauble’s voice backward",
+                  "It was open to the snow",
+                  "It stopped the Christmas gathering"
+                ],
+                "answer": 1,
+                "explain": "Oren confirmed the bell chamber amplifies a bauble’s backward voice."
+              },
+              {
+                "q": "What caused the unusual cold in the drawing room?",
+                "options": [
+                  "A broken window",
+                  "A draft from the tower",
+                  "The oldest ornament",
+                  "A bucket of market ice"
+                ],
+                "answer": 2,
+                "explain": "The candles stayed lit, and the cold came from the oldest ornament."
+              },
+              {
+                "q": "What did the final market voice say to look behind?",
+                "options": [
+                  "The tree",
+                  "The bell",
+                  "The lantern",
+                  "The clock face"
+                ],
+                "answer": 1,
+                "explain": "The whisper said, “Not the bell. The one behind it.”"
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The voice is coming from an ornament kept behind the bell, in the attic store. Its backward rhythm is a plea to look past the tower’s echo, not a threat; the group earns another Glass Echo.",
+      "twist": "At the bottom of the attic stairs, a round glass reflection appears where no mirror hangs. It shows a woman in old-fashioned work clothes, then fogs over with the words: “You remembered the tree. Not me.”",
+      "vote": {
+        "question": "What should the group do with the voice’s plea?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Search the attic for the ornament behind the bell",
+            "outcome": "The friends agree to follow the evidence and leave the bell undisturbed.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Ilyra’s name aloud, even if she is not present",
+            "outcome": "The reflection brightens briefly; saying the name feels like an honest beginning.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Try to out-echo the tower with a carol",
+            "outcome": "The group’s enthusiastic singing makes the bell vibrate, and Oren asks everyone to please stop harmonising at the clock.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Memory Beneath the Snow",
+      "zone": "forest",
+      "locationName": "The Moonlit Fir Clearing",
+      "ambience": "night",
+      "event": "The forest clearing glows with moonlit snow, and scattered glass ornaments gleam beneath the firs like fallen stars. Tamsin brushes away a drift to reveal a crescent-shaped crack in one bauble; within it, a tiny figure watches the friends with guarded curiosity. The hush is eerie, but the pine needles smell warm and clean, like a room waiting to be welcomed into.",
+      "recap": "In the frozen bell chamber the friends tapped out the backward voice’s rhythm, untwisted the passage to the attic and worked out what the echo was really saying. Then, where no mirror hangs, a reflection showed a woman in a work apron, and the frost spelled out: “You remembered the tree. Not me.”",
+      "goal": "Search the fir clearing for the ornament’s first memory and give it a careful hearing.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Does Not Fit",
+          "kind": "fib",
+          "story": "The guests compare their accounts of the ornaments. Earlier clues make one statement impossible, and catching that lie reveals why the spirit has been hiding.",
+          "instructions": "Find the lie. Drawing-room candles stayed lit; the cold came from the oldest ornament; the bell chamber only carries voices backward.",
+          "winText": "Select the one claim that contradicts the earlier evidence.",
+          "scale2": "For 2 players, highlight the earlier evidence notes and allow extra discussion time.",
+          "scale6": "For 6 players, each player reviews one statement, then the group votes on the single lie under a shorter timer.",
+          "meterReward": 10,
+          "why": "Comparing the guests’ accounts with the earlier clues can reveal which explanation does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Oren Pike",
+                "statement": "The bell chamber’s draft caused the drawing room to turn cold before Mara vanished.",
+                "isLie": true
+              },
+              {
+                "name": "Pip Wicks",
+                "statement": "The tree’s candles stayed lit throughout the first whispers.",
+                "isLie": false
+              },
+              {
+                "name": "Tamsin Reed",
+                "statement": "The cracked bauble had a crescent-shaped break.",
+                "isLie": false
+              },
+              {
+                "name": "Bramble",
+                "statement": "The market tags were marked with different times.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Oren’s statement conflicts with the first clue: the drawing-room cold came from the oldest ornament, and the candles never went out. The tower chamber only carried the voice backward; it did not cause the original cold. Oren’s lie came from embarrassment about stopping the clock, not from causing Mara’s disappearance."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Dig for the First Memory",
+          "kind": "dig",
+          "story": "The crescent-cracked bauble is buried beneath the clearing, cushioned by snow rather than broken shards. Tamsin marks the likely patch of ground while the friends search carefully for the ornament’s first memory.",
+          "instructions": "Tap snow tiles to find the cracked ornament. Cold pockets just frost your gloves briefly.",
+          "winText": "Find the cracked ornament before uncovering too many cold pockets.",
+          "scale2": "For 2 players, reduce the cold pockets and reveal one nearby tile after each careful search.",
+          "scale6": "For 6 players, use more cold pockets and let players split the grid into sections before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "The crescent-shaped crack offers a way to find the buried bauble and the memory it holds.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "ornament",
+            "treasureName": "Crescent-cracked bauble",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Draw the Glassblower’s Memory",
+          "kind": "sketch",
+          "story": "The bauble shows Ilyra as she remembers herself: careful hands, a bright apron, and a small moon-shaped crack in the glass she made. Sketch the memory gently; it is a welcome, not a summons.",
+          "instructions": "Draw Ilyra: the glassblower’s apron, careful hands, a crescent-cracked bauble, a soft spirit-glow and a kind face.",
+          "winText": "Include at least three of the five remembered features.",
+          "scale2": "For 2 players, give more drawing time and show the feature list throughout.",
+          "scale6": "For 6 players, draw in pairs on one shared canvas with a shorter drawing timer.",
+          "meterReward": 7,
+          "why": "Sketching the glassblower’s remembered likeness gives the group a gentle way to acknowledge the figure in the bauble.",
+          "data": {
+            "subject": "Ilyra, a glassblower remembered inside an ornament",
+            "features": [
+              "a work apron",
+              "careful hands",
+              "a crescent crack in a bauble",
+              "a soft spirit-glow",
+              "a kind or guarded expression"
+            ]
+          }
+        }
+      ],
+      "clue": "The memory reveals Ilyra Voss, a glassblower who made the manor’s first ornament set. The glass-spirit she blew into that first ornament, before moving away, became jealous when she believed the friends remembered her work but forgot her; the backward voice was asking to be included again, not to harm anyone.",
+      "twist": "A second figure appears in the bauble: Mara, safely asleep inside a still, bright reflection, with snowflakes turning slowly around her like paper decorations. Ilyra whispers, “I did not mean to keep her. I only wanted someone to notice.”",
+      "vote": {
+        "question": "How should the friends answer Ilyra’s memory?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Promise to tell her story at the gathering",
+            "outcome": "The spirit’s outline steadies, and the friends make room for her name in the evening’s celebration.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Tamsin to share her own keepsake story",
+            "outcome": "Tamsin tells the story of her sister’s ornament, and the clearing feels less lonely.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Demand that the spirit explain herself immediately",
+            "outcome": "Ilyra shrinks back into the bauble; the group can still help, but the moment grows tense.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Honest Light",
+      "zone": "hall",
+      "locationName": "The Grand Ballroom of Reflections",
+      "ambience": "aurora",
+      "event": "The ballroom’s chandeliers glow teal through the fogged glass, and the great tree waits beneath a canopy of paper stars made by the friends. Ilyra’s reflection trembles at the centre of a maze of mirror panels while Mara sleeps safely within the oldest bauble. The friends gather in a warm circle, ready to tell the truth that turns a lonely memory into a welcome.",
+      "recap": "Under the moonlit firs the friends caught the one story that didn’t fit, dug up the crescent-cracked bauble and drew the glassblower it remembered: Ilyra Voss. Inside the glass, Mara was asleep and safe, with slow snow turning around her, and Ilyra whispered, “I only wanted someone to notice.”",
+      "goal": "Guide the reflection to the tree and offer an honest welcome that brings the gathering back together.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Reflection Through the Mirrors",
+          "kind": "maze",
+          "story": "The spirit’s reflection can reach the tree only by following the ballroom’s twisting glass panels. Guide the glowing path through the maze without losing sight of the tree at its centre.",
+          "instructions": "Walk the maze to the star beneath the Christmas tree. It’s a puzzle, not a danger.",
+          "winText": "Guide the reflection to the star at the tree’s heart.",
+          "scale2": "For 2 players, use a smaller maze and provide a brief route preview.",
+          "scale6": "For 6 players, split into two teams on mirrored mazes and use a shorter shared timer.",
+          "meterReward": 10,
+          "why": "The mirror maze stands between the reflection and the Christmas tree at the ballroom’s heart.",
+          "data": {
+            "size": 9,
+            "goalName": "Star beneath the Christmas tree",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Welcome, Not a Spell",
+          "kind": "pitch",
+          "story": "Ilyra waits beside the tree, wary of promises that sound like another beautiful thing people will forget. The friends offer honest words about what they have overlooked and what they want to remember together.",
+          "instructions": "Write a welcome that admits one honest truth, invites Ilyra in, and promises to remember.",
+          "winText": "Write at least five words that show honesty and welcome Ilyra into the celebration.",
+          "scale2": "For 2 players, let each friend write a short line and combine them into one toast.",
+          "scale6": "For 6 players, write the toast in turns, with each player adding one sentence before the shorter timer ends.",
+          "meterReward": 12,
+          "why": "An honest welcome can make the gathering feel like a place where the spirit’s story belongs.",
+          "data": {
+            "prompt": "Offer Ilyra a heartfelt Christmas toast: admit something the friends forgot or overlooked, welcome her, and promise to remember her story.",
+            "criteria": "Score for a sincere admission, a warm welcome to Ilyra, and a concrete promise to remember her or include her work in future gatherings.",
+            "minWords": 5
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Count the Clear Ornaments",
+          "kind": "count",
+          "story": "The spell loosens, and the tree’s glass begins to settle. Count the uncracked ornaments among the scattered decoy shards to confirm the tree is ready to shine without whispering.",
+          "instructions": "Count the uncracked ornaments in the display; ignore the loose glass shards, which are decoys. Submit the number you see.",
+          "winText": "Submit the exact number of uncracked ornaments.",
+          "scale2": "For 2 players, show the scene longer and add a gentle highlight pulse to each ornament.",
+          "scale6": "For 6 players, divide the display into sections and combine each player’s count before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "Counting the clear ornaments helps the group know the tree is ready to shine quietly again.",
+          "data": {
+            "asset": "ornament",
+            "decoy": "shard",
+            "question": "How many uncracked ornaments are on the tree?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The friends speak honestly, name Ilyra’s work, and invite her into the Christmas gathering. The cracked bauble opens like a flower of glass; Mara wakes, safe and laughing, while Ilyra’s spirit steps out into the candlelight at last.",
+      "twist": "The tree gives one last chime, an ordinary one this time. Mara, yawning, reaches into her cardigan and pulls out a faded envelope: an invitation to the manor’s Christmas, addressed to Ilyra Voss and never posted. She found it on the first night and kept it quiet so supper wouldn’t turn into a history lecture. Ilyra’s spirit goes very still. “You didn’t forget,” she says. “Someone just forgot to post it.” The friends post it that night to the coast, where the real Ilyra lives now. On Christmas morning a reply arrives in beautiful slanted handwriting: “I’ll bring the glass.” Bramble sits on the evidence board and takes credit for all of it.",
+      "vote": {
+        "question": "How should the friends celebrate the restored gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a place for Ilyra and share everyone’s favourite memory",
+            "outcome": "The friends welcome Ilyra, Mara serves cocoa, and each guest adds one honest memory to the tree’s new storybook.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Hold a tiny ceremony for the oldest ornament",
+            "outcome": "Ilyra laughs at the solemn speeches and requests that the ornament be displayed where everyone can see it.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Bramble choose the first song",
+            "outcome": "Bramble chooses silence by sitting on the music book; the friends sing anyway, slightly off-key and very happily.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthlight, the friends’ honesty frees Ilyra from the glass and Mara wakes up safe, demanding cocoa. The manor’s Christmas gathering becomes a celebration of every story remembered and every friend welcomed. On the mantelpiece, propped against the oldest ornament, sits a reply from the coast promising a visit.",
+    "softLoseText": "The friends still free Ilyra and wake Mara on the last night, but the ballroom celebration starts late and the tree lets out a few shy whispers before it settles. The cocoa is warm and the friends are together, and Mara writes “MAKE THE WELCOME LOUDER” on next year’s list, then underlines it twice."
+  },
+  "rewards": [
+    "Crescent Glass Bauble: a teal-glowing ornament for the shared manor tree.",
+    "Ilyra’s Storybook: a cosmetic evidence-board keepsake filled with the friends’ best clues.",
+    "Bramble’s Market Mayor Crown: a tiny paper crown displayed proudly in the cottage.",
+    "Aurora Ballroom Lights: a room decoration that glows softly after the mystery is solved."
+  ]
+}

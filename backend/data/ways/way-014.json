@@ -1,0 +1,769 @@
+{
+  "id": 14,
+  "title": "The Wandering Toy Train",
+  "theme": "light",
+  "tagline": "One tiny locomotive, five increasingly ridiculous detours, and a whole house full of friends determined to get the gifts delivered.",
+  "setting": {
+    "name": "Pinebutton House",
+    "description": "A rambling, friendly chalet where five friends host a Christmas gift swap each year. Its workshop smells of cedar shavings and orange peel; cocoa steams on the kitchen stove, frost feathers the windowpanes, and brass lanterns sway whenever someone runs up the stairs. The house’s prize toy train, the Brightwhistle, has a habit of making its whistle sound like a giggle."
+  },
+  "hook": "On the first morning of the friends’ Christmas week, the Brightwhistle gives a cheerful toot, rolls off its velvet display, and vanishes beneath the workshop door. It leaves behind a brass button, a wheel, and a trail of tiny tracks that seem to have opinions about where they’re going. Over five days, the friends follow its route through the house and village, uncovering a harmless mechanical secret and a very familiar set of fingerprints. Can they catch the little runaway and turn its misadventure into the most memorable gift delivery in Pinebutton House history?",
+  "premise": {
+    "who": "You and your friends gather at Pinebutton House for your annual Christmas gift swap, where cedar-scented workshop bustle and stove-warmed cocoa make a fine excuse to stay close.",
+    "stakes": "If the little train’s route stays in a muddle, the mini-gifts may miss their cheerful delivery lap. The friends can still share them by hand, but the grand Christmas tradition deserves a proper toot.",
+    "goal": "Over five days, follow the Brightwhistle’s trail through the house and village, understand its wandering route, and prepare a cosy gift delivery for your Christmas celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D6E8",
+    "accent": "#B84235",
+    "glow": "#F4C66A"
+  },
+  "meter": {
+    "name": "House Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Track Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-whistle-listener",
+      "name": "The Whistle Listener",
+      "ability": "Once per day, listen for the Brightwhistle’s hidden rhythm and receive a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🎺",
+      "bestFor": "Players who enjoy spotting patterns and connecting clues.",
+      "storyRole": "You're the friend who notices a tune hiding beneath the chatter, whether it comes from a toy whistle or a chime. Your ear for patterns can help the group make sense of the Brightwhistle’s curious journey."
+    },
+    {
+      "id": "the-friendly-conductor",
+      "name": "The Friendly Conductor",
+      "ability": "Once per day, your warm conductor’s patter earns the group 3 extra NPC questions.",
+      "abilityKind": "chatter",
+      "emoji": "🚂",
+      "bestFor": "Players who love chatting with the house’s odd and charming helpers.",
+      "storyRole": "You're the group’s cheerful station-keeper, able to turn a question into a warm conversation before anyone’s cocoa cools. Your easy patter helps the friends get to know Pinebutton’s helpful locals."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, call a cosy cocoa break to restore 10 House Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who like keeping the whole crew encouraged.",
+      "storyRole": "You're the friend who remembers that a warm mug and a kind word can rescue a chilly search party. Keeping spirits cosy matters when a Christmas adventure fills the house with detours."
+    },
+    {
+      "id": "the-pocket-archivist",
+      "name": "The Pocket Archivist",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who keep track of details and love a useful scrapbook.",
+      "storyRole": "You're the group’s keeper of little details, ready with a pocket notebook or a quick snap when something deserves remembering. Your notes help the friends keep their growing trail of clues in order."
+    },
+    {
+      "id": "the-rhythm-engineer",
+      "name": "The Rhythm Engineer",
+      "ability": "Once per day, double your meter reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who are quick with a beat or a repeating pattern.",
+      "storyRole": "You're the friend who taps a spoon against a mug and somehow turns the beat into a plan. A steady sense of rhythm suits a mystery with a whistling little train at its heart."
+    },
+    {
+      "id": "the-track-scout",
+      "name": "The Track Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who like exploring every corner and moving fast.",
+      "storyRole": "You're the first to peer behind a basket, under a bench, or around the next corner. Your sharp eyes and quick feet are useful in a house where even the toy train seems to have places to be."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marnie-bramble",
+      "name": "Marnie Bramble",
+      "title": "Workshop Keeper",
+      "personality": "Practical, kind, and incapable of leaving a loose screw alone.",
+      "speechStyle": "Speaks in tidy lists and ends with “There, that’s sensible.”",
+      "knowledge": "She set the Brightwhistle on its velvet stand after testing it the night before. Its motor was wound, but its track switch was set to the short loop.",
+      "secret": "She secretly fitted a soft felt bumper to the train after it once nudged a mug off the workbench.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Marnie Bramble keeps Pinebutton Workshop running, apron pockets likely to contain a spare screw or two. You and your friends know her from the annual Christmas preparations, where her tidy lists keep the bustle from winning.",
+      "wants": "She wants the workshop and its Christmas jobs to stay in sensible working order.",
+      "look": {
+        "kind": "human",
+        "primary": "#B84235",
+        "secondary": "#E3B06B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thimble",
+      "name": "Pip Thimble",
+      "title": "Apprentice Track-Mender",
+      "personality": "Inventive, excitable, and always carrying one more tool than pockets can reasonably hold.",
+      "speechStyle": "Races through sentences, then whispers, “That bit’s important.”",
+      "knowledge": "The little tracks pass the kitchen and the parlour; one rail bears a smear of blueberry jam.",
+      "secret": "Pip borrowed a curved track piece to repair a wobbly shelf and forgot to put it back.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Thimble is the village’s excitable apprentice track-mender, with more tools than pockets seem able to hold. You and your friends know Pip through the house’s toy-train and track-making bustle.",
+      "wants": "Pip wants to prove that careful track work can make this Christmas’s gift swap extra memorable.",
+      "look": {
+        "kind": "human",
+        "primary": "#467B59",
+        "secondary": "#E9C985",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "juniper-bell",
+      "name": "Juniper Bell",
+      "title": "Parlour Pianist",
+      "personality": "Dryly funny, observant, and very fond of the house cat’s supposed musical talent.",
+      "speechStyle": "Speaks in gentle rhymes when amused; otherwise gives a theatrical sigh.",
+      "knowledge": "The Brightwhistle’s whistle pattern matches three notes played on the parlour chimes. It passed the parlour after the kitchen.",
+      "secret": "Juniper rehearsed beside the train’s display and accidentally left a ribbon caught on its track.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Juniper Bell is the parlour pianist, fond of a theatrical sigh and a dry little joke. You and your friends know Juniper from the music and Christmas gatherings that make Pinebutton House feel lively.",
+      "wants": "Juniper hopes the Christmas music will be warm enough to coax even the house cat into appreciating a tune.",
+      "look": {
+        "kind": "human",
+        "primary": "#5B618E",
+        "secondary": "#E7D3B0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "title": "House Cat and Unofficial Inspector",
+      "personality": "Majestic, sleepy, and convinced every warm surface is reserved for him.",
+      "speechStyle": "Communicates through dramatic meows, slow blinks, and the occasional sneeze.",
+      "knowledge": "Biscuit saw something small circle the parlour tree, then head towards the hall. His whiskers still have a fleck of green paint from the toy train’s wheel.",
+      "secret": "He sat on the train’s winding key once, leaving a small dent. He insists this was “for safety.”",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Biscuit is Pinebutton House’s sleepy cat and self-appointed inspector, certain every warm seat belongs to him. You and your friends know him from Christmas gatherings, where a slow blink can pass for an official review.",
+      "wants": "He wants a warm place to supervise the festivities, preferably one already occupied by someone else.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D3A66E",
+        "secondary": "#F4E7D0",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "Village Lantern Tender",
+      "personality": "Patient, soft-spoken, and quietly delighted by other people’s excitement.",
+      "speechStyle": "Uses small, thoughtful pauses and says, “Let’s see what the tracks say.”",
+      "knowledge": "The track marks on the hall floor show the train made a loop around the tree, then turned towards the workshop. The curved rail is essential to that turn.",
+      "secret": "Oren left a lantern too close to the window; its swaying shadow briefly made the train look much larger than it was.",
+      "knowsFromDay": 5,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Oren Vale tends the village lanterns and speaks in thoughtful pauses. You and your friends know him from the gentle glow he brings to winter evenings and Pinebutton’s Christmas preparations.",
+      "wants": "He wants the village’s Christmas lights to make the season feel welcoming to everyone.",
+      "look": {
+        "kind": "human",
+        "primary": "#3E6575",
+        "secondary": "#F1C96C",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Leave one enormous felt button beside a trail of tiny brass buttons, with a note reading “I may have grown.”",
+      "Switch the labels on two cocoa mugs so both say “Conductor’s Fuel,” then act surprised when nobody knows whose mug is whose.",
+      "Place a paper moustache on the Brightwhistle’s display portrait and insist it looks more official."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Great Workshop Departure",
+      "zone": "cottage",
+      "locationName": "Pinebutton Workshop",
+      "ambience": "morning",
+      "event": "The Brightwhistle gives a bright little toot, rocks once on its velvet stand, and chugs straight through a gap beneath the workshop door. A wooden wheel spins to a stop beside Marnie’s toolbox, while cocoa steam curls around the empty display like a question mark. Marnie adjusts her apron and says, “Well. That was not on today’s list.”",
+      "goal": "Search Pinebutton Workshop and get your first clear sense of the Brightwhistle’s departure.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Workshop Clue Hunt",
+          "kind": "hidden",
+          "story": "The workbench is a cheerful jumble of ribbon spools, cedar curls, and half-finished toys. Somewhere in that clutter are the tiny signs the runaway left behind.",
+          "instructions": "Search the workshop for the named objects. Call out finds as you spot them.",
+          "winText": "Find the lantern, wheel, button, note, and key hidden in the workshop.",
+          "scale2": "For 2 players, highlight one item after a short search and allow extra time.",
+          "scale6": "For 6 players, split into two search teams and add two harmless decoy objects.",
+          "meterReward": 10,
+          "why": "The workshop is still full of the train’s colourful jumble, and spotting what belongs to the scene can give the friends a place to begin.",
+          "data": {
+            "room": "A cedar-scented workbench room with frost at the windows, a ticking wall clock, and toy boxes stacked up to the rafters.",
+            "items": [
+              {
+                "name": "brass wheel",
+                "asset": "gear"
+              },
+              {
+                "name": "tiny lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "brass button",
+                "asset": "button"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "workbench key",
+                "asset": "key"
+              },
+              {
+                "name": "striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "gingerbread biscuit",
+                "asset": "cookie"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Count the Carriages",
+          "kind": "count",
+          "story": "A shelf of toy soldiers and toy trains has been jostled by the Brightwhistle’s escape. The friends need to count the actual little trains before they can tell which one is missing from the display.",
+          "instructions": "Count only the toy trains in the crowded workshop scene; the toy soldiers are decoys. Enter the number you see.",
+          "winText": "Enter the correct number of toy trains.",
+          "scale2": "For 2 players, separate the scene into left and right halves and allow a second look.",
+          "scale6": "For 6 players, divide the scene into three sections and shorten the timer slightly.",
+          "meterReward": 8,
+          "why": "The crowded toy shelves make it worth checking what remains before the friends follow the runaway’s trail.",
+          "data": {
+            "asset": "train",
+            "decoy": "toy-soldier",
+            "question": "How many toy trains are on the shelves?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Little Whistle’s Riddle",
+          "kind": "riddle",
+          "story": "On the empty velvet stand, a note is tucked beneath a brass rail. Its neat handwriting has a suspiciously cheerful flourish.",
+          "instructions": "Read the riddle together and type the object it describes. The answer is a short name for the missing toy.",
+          "winText": "Name the missing toy the riddle describes.",
+          "scale2": "For 2 players, reveal the gentle hint after one guess.",
+          "scale6": "For 6 players, let each player offer one guess before the group decides.",
+          "meterReward": 8,
+          "why": "A note by the empty display offers a playful way to confirm what the friends are searching for.",
+          "data": {
+            "riddle": "I have no feet, yet I roam; I whistle without a throat. I carry no real passengers, but I pull a little parade. What am I?",
+            "answer": "toy train",
+            "accept": [
+              "toy train",
+              "train",
+              "little train",
+              "the train"
+            ],
+            "hint": "It has wheels, a whistle, and tiny carriages."
+          }
+        }
+      ],
+      "clue": "The brass wheel has a dab of green paint and a trace of blueberry jam. The note reads: “A loop is not a line. Find the curve.” The Brightwhistle was wound before it left, so it did not simply roll away by accident.",
+      "twist": "A cheerful whistle floats up through the floorboards, followed by three quick clacks. Marnie swears the workshop has no hidden track beneath it, then quietly checks anyway.",
+      "vote": {
+        "question": "How should the friends begin the search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the tiny tracks together",
+            "outcome": "Everyone marks the trail on the shared board before setting out.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Marnie to inspect the workshop",
+            "outcome": "Marnie finds a loose screw and looks pleased, though it is not the train.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Build a very large decoy train",
+            "outcome": "The cardboard locomotive has excellent eyebrows but does not move.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Tracks Through the House",
+      "zone": "cottage",
+      "locationName": "The Long-Socks Hallway",
+      "ambience": "afternoon",
+      "event": "A line of tiny tracks crosses the hallway runner, dodges a basket of scarves, and vanishes under the kitchen door. A warm smell of cinnamon rolls follows it into the parlour, where one blue chime is still wobbling. Pip points at a jam-smudged rail and whispers, “That bit’s important.”",
+      "recap": "The Brightwhistle tootled away from its stand, leaving the workshop in a cheerful muddle. The friends began their search among the toys and found a note to help frame the mystery.",
+      "goal": "Trace the Brightwhistle’s path through the hallway and house.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Route Through the House",
+          "kind": "route",
+          "story": "The little train has left a trail from the workshop through the hallway and kitchen, ending beside the parlour. Rebuild its route by connecting the house locations.",
+          "instructions": "Rotate or slide the path tiles to make one continuous route from Workshop to Parlour, passing through Hallway and Kitchen in that order.",
+          "winText": "Connect Workshop to Parlour by way of Hallway and Kitchen.",
+          "scale2": "For 2 players, use a 4-by-4 grid and reveal one correctly oriented tile.",
+          "scale6": "For 6 players, use a 5-by-5 grid and have teams solve separate halves before joining them.",
+          "meterReward": 12,
+          "why": "A route through familiar rooms will help the friends connect the train’s scattered traces into a journey.",
+          "data": {
+            "gridSize": 4,
+            "from": "Workshop",
+            "to": "Parlour"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Message on the Rail",
+          "kind": "cipher",
+          "story": "A short message is stamped into the brass rail near the kitchen threshold. The letters are backwards, as if the train wrote them while running away.",
+          "instructions": "Decode the reversed message. Each word is stamped back to front; read every word from right to left to discover the next stop.",
+          "winText": "Decode the rail’s message to find the next stop.",
+          "scale2": "For 2 players, show the hint after one minute.",
+          "scale6": "For 6 players, split the message in half between two teams, then combine the answers.",
+          "meterReward": 10,
+          "why": "The rail’s little message can point the group towards the next part of the house to consider.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "PARLOUR TREE",
+            "hint": "The words are in the right order, but each word is spelled backwards, one letter at a time."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Order of the Stops",
+          "kind": "sort",
+          "story": "Pip has found four bits of track evidence, but their labels fell off. A tea stain on the note gives away the order in which the friends found them.",
+          "instructions": "Arrange the listed clues in the order the train passed them, using the route the friends have just rebuilt through the house.",
+          "winText": "Place all four track clues in the order the train passed them.",
+          "scale2": "For 2 players, use four large cards and allow one reorder.",
+          "scale6": "For 6 players, each pair orders two cards, then the group assembles the full sequence.",
+          "meterReward": 8,
+          "why": "Putting the house’s track notes in order gives the friends a clearer picture of how the trail unfolded.",
+          "data": {
+            "prompt": "Put the clues in the order the trail passed them, from the room where the Brightwhistle set off to the room where its trail ends.",
+            "items": [
+              "Workshop: brass button by the toolbox",
+              "Hallway: tiny track beside the scarf basket",
+              "Kitchen: blueberry jam on the rail",
+              "Parlour: blue chime wobbling by the tree"
+            ]
+          }
+        }
+      ],
+      "clue": "The Brightwhistle’s route is workshop → hallway → kitchen → parlour. The jam on the rail came from the kitchen counter, and the single blue chime was brushed aside as the train passed the parlour doorway.",
+      "twist": "A line of buttons appears on the floor in a perfect little arrow pointing at a cocoa mug. Inside the mug is a note that says, “I am not a clue,” though the handwriting looks suspiciously like Pip’s.",
+      "vote": {
+        "question": "Which trail should the group follow tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Search the snowy window ledge for a missing curve",
+            "outcome": "The friends agree the route needs a curved rail to turn back towards the workshop.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Juniper about the parlour chimes",
+            "outcome": "Juniper gives a dramatic sigh and plays three notes that sound very much like a train.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Put the cocoa mug on the track as bait",
+            "outcome": "The mug does not move, but Biscuit sits beside it like a railway official.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Missing Curve",
+      "zone": "forest",
+      "locationName": "Snowcap Window Walk",
+      "ambience": "fog",
+      "event": "Beyond the frosted greenhouse windows, soft snow has drifted into a shallow patch beneath the sill. A curved track piece should be there, but the only visible things are two pinecones, a mitten, and one suspiciously smug snowman made of packed snow. Juniper’s three-note chime pattern rings from inside the house.",
+      "recap": "The friends set off from the workshop and followed the trail through the hallway, kitchen, and parlour. A backwards message and a wobbly chime helped turn the house’s small signs into a route.",
+      "goal": "Search the snowy window walk and compare the trail’s marks and rhythms.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Dig for the Curved Rail",
+          "kind": "dig",
+          "story": "A gust sent the missing curved rail into the snow beneath the window. The buried patch is scattered with harmless hazards and clues.",
+          "instructions": "Tap tiles on the 6-by-6 snow grid to uncover the curved rail. Avoid the marked hazards.",
+          "winText": "Uncover the curved rail before the group runs out of safe searches.",
+          "scale2": "For 2 players, use a 5-by-5 grid with fewer hazards.",
+          "scale6": "For 6 players, keep the 6-by-6 grid and split it into three search zones.",
+          "meterReward": 14,
+          "why": "The snowy patch beneath the window may hold a piece the friends need to understand the train’s winding route.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "train",
+            "treasureName": "curved brass track",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Whistle Pattern",
+          "kind": "sequence",
+          "story": "Juniper plays the three-note pattern the train repeats whenever it approaches a turn. The chimes are bright, clear, and just a little smug.",
+          "instructions": "Repeat the growing chime pattern in order. It starts with two notes.",
+          "winText": "Repeat the chime pattern correctly through all five rounds.",
+          "scale2": "For 2 players, play four rounds and repeat the first pattern once.",
+          "scale6": "For 6 players, let each pair echo one round; use the full five-round pattern.",
+          "meterReward": 12,
+          "why": "Repeating the bright chime pattern helps the group listen closely to the train’s musical clues.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Track Mark Match",
+          "kind": "match",
+          "story": "The friends have sketched the distinctive marks left at four stops. Match each mark to the room where it appeared.",
+          "instructions": "Drag each track clue to its room: button by the toolbox, scarf print in the hallway, jam in the kitchen, blue chime mark in the parlour.",
+          "winText": "Match all four track marks to their correct rooms.",
+          "scale2": "For 2 players, remove one pair and reveal one correct match.",
+          "scale6": "For 6 players, assign one pair to each team, then check the full set together.",
+          "meterReward": 10,
+          "why": "Matching each mark to its room lets the friends check their growing map of the Brightwhistle’s trip.",
+          "data": {
+            "theme": "Brightwhistle’s trail",
+            "pairs": [
+              {
+                "a": "Brass button",
+                "b": "Workshop"
+              },
+              {
+                "a": "Scarf-shaped track",
+                "b": "Hallway"
+              },
+              {
+                "a": "Blueberry jam smear",
+                "b": "Kitchen"
+              },
+              {
+                "a": "Blue chime scratch",
+                "b": "Parlour"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The curved rail fits a gap in the parlour loop. The Brightwhistle’s three-note whistle matches Juniper’s chime pattern, but the chimes are only echoes of the train’s own turn signal. The track marks confirm its route circles the parlour tree.",
+      "twist": "A snowball rolls in through the open greenhouse door, wearing a tiny paper conductor’s cap. Under the cap is a note: “Tomorrow, try catching something that is moving.”",
+      "vote": {
+        "question": "Where should the friends set their gentle catch plan?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Around the parlour tree, with a soft blanket",
+            "outcome": "The group prepares a safe landing spot and keeps the ornaments out of the way.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "At the workshop door with a cardboard station",
+            "outcome": "Pip draws an impressive timetable, though it has no times on it.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask Biscuit to be the conductor",
+            "outcome": "Biscuit accepts the title and immediately sits on the timetable.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Lap Around the Tree",
+      "zone": "hall",
+      "locationName": "The Lanternleaf Ballroom",
+      "ambience": "dusk",
+      "event": "The friends find the Brightwhistle circling the great Christmas tree, its tiny headlamp shining through tinsel like a determined firefly. Ornaments sway overhead, and the train’s whistle keeps time with the ticking hall clock. Oren lays a folded blanket beside the track while Biscuit supervises from a chair he has clearly claimed.",
+      "recap": "The friends found the curved rail and matched the train’s three-note whistle to Juniper’s chimes. Their notes showed that its route circled the parlour tree, and a paper-capped snowball urged them to catch something in motion.",
+      "goal": "Safely catch the Brightwhistle and compare the helpers’ accounts with the route you know.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Catch the Brightwhistle",
+          "kind": "catch",
+          "story": "The little train loops around the tree, dodging hanging decorations and the occasional falling ornament. The friends have a soft blanket ready for a safe catch.",
+          "instructions": "Catch the falling toy trains and avoid the falling ornaments. Reach the target before the timer ends.",
+          "winText": "Catch at least 12 toy trains in 45 seconds without collecting ornaments.",
+          "scale2": "For 2 players, lower the target to 8 and extend the timer.",
+          "scale6": "For 6 players, raise the target to 18, add more falling items, and split the catch area between teams.",
+          "meterReward": 15,
+          "why": "The train is making a lively circuit around the Christmas tree, so a careful catch can bring the friends face to face with their runaway.",
+          "data": {
+            "catchItem": "train",
+            "avoidItem": "ornament",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Which Route Claim Is False?",
+          "kind": "fib",
+          "story": "Three helpers describe what they saw as the train circled the tree. One claim cannot be true, because the friends already know the train passed the kitchen before the parlour.",
+          "instructions": "Read each statement and identify the single lie contradicted by the shared track clues.",
+          "winText": "Choose the one route claim the track clues prove false.",
+          "scale2": "For 2 players, show the route clue beside the statements.",
+          "scale6": "For 6 players, have each pair examine one statement before the group votes.",
+          "meterReward": 12,
+          "why": "Comparing the helpers’ words with the friends’ route notes helps separate a playful claim from a useful account.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marnie",
+                "statement": "The train left the workshop after its motor was wound.",
+                "isLie": false
+              },
+              {
+                "name": "Pip",
+                "statement": "There was blueberry jam on the rail near the kitchen.",
+                "isLie": false
+              },
+              {
+                "name": "Juniper",
+                "statement": "The train visited the parlour before the kitchen.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Juniper’s claim is the lie: the friends’ route clues place the kitchen before the parlour. Juniper was joking after being asked whether the train had heard her rehearsal first."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Brightwhistle Route Quiz",
+          "kind": "quiz",
+          "story": "With the train safely on the blanket, the friends compare notes and confirm its journey before choosing how to repair its route.",
+          "instructions": "Answer the four questions using the clues gathered so far. Each question has four choices.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "For 2 players, pass with two correct answers.",
+          "scale6": "For 6 players, answer as a group but allow only one final choice per question.",
+          "meterReward": 10,
+          "why": "A shared review of the trail gives the group a chance to prepare the train’s next festive journey.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the brass wheel have on it?",
+                "options": [
+                  "Blueberry jam and green paint",
+                  "Red paint and cocoa",
+                  "Snow and candle wax",
+                  "A ribbon and flour"
+                ],
+                "answer": 0,
+                "explain": "The wheel carried a dab of green paint and a trace of blueberry jam."
+              },
+              {
+                "q": "Which room came after the kitchen on the train’s route?",
+                "options": [
+                  "Workshop",
+                  "Parlour",
+                  "Hallway",
+                  "Market"
+                ],
+                "answer": 1,
+                "explain": "The route was workshop, hallway, kitchen, then parlour."
+              },
+              {
+                "q": "What does the curved rail help the train do?",
+                "options": [
+                  "Stop its whistle",
+                  "Turn around the parlour loop",
+                  "Climb the tree",
+                  "Open the workshop door"
+                ],
+                "answer": 1,
+                "explain": "The missing curved piece fits the parlour loop around the tree."
+              },
+              {
+                "q": "Which helper’s route claim was false?",
+                "options": [
+                  "Marnie",
+                  "Pip",
+                  "Juniper",
+                  "Oren"
+                ],
+                "answer": 2,
+                "explain": "Juniper said the parlour came before the kitchen, contradicting the track clues."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The train was never deliberately stolen: it was wound, released, and followed its loop. The missing curved track piece explains why it wandered into the parlour tree circuit. Pip admits borrowing the curve for a shelf repair; the train kept going because the loop still connected to the house route.",
+      "twist": "When the friends set the curved rail back in place, the Brightwhistle gives one triumphant toot. A tiny carriage door pops open, revealing a folded scrap of gift-wrap paper and a handwritten list of every room in Pinebutton House.",
+      "vote": {
+        "question": "How should the Brightwhistle make its grand return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Repair the loop and let it deliver mini-gifts",
+            "outcome": "The group plans a little present for every room and a soft, slow test run.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Give Pip a proper track-mender badge",
+            "outcome": "Pip pins on the badge upside down and calls it “advanced engineering.”",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Biscuit ride in the first carriage",
+            "outcome": "Biscuit looks interested until he notices the carriage is smaller than his paw.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Little Christmas Express",
+      "zone": "tower",
+      "locationName": "Clocktower Trackworks",
+      "ambience": "aurora",
+      "event": "By evening, the repaired track loops neatly from the workshop through the house, and tiny wrapped gifts wait in the Brightwhistle’s carriages. The clocktower windows glow gold against a green-ribbon aurora, while the friends’ voices echo like a very enthusiastic train station. Pip stands ready with the missing curve, Marnie has a wrench tucked behind one ear, and Biscuit is wearing the conductor’s cap backward.",
+      "recap": "The friends safely caught the Brightwhistle and compared its route with the helpers’ stories. With the missing curve back in place, the little train gave a triumphant toot and revealed that its carriages were ready for a gift run.",
+      "goal": "Guide the Brightwhistle through its Christmas delivery and welcome it to the celebration.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The House-Sized Track Maze",
+          "kind": "maze",
+          "story": "The repaired Brightwhistle must travel through the house and deliver one mini-gift to every room. Guide it through the branching track maze to the final station.",
+          "instructions": "Steer the train from the workshop entrance to Celebration Hall, passing every room stop.",
+          "winText": "Reach Celebration Hall and complete the gift run through every room.",
+          "scale2": "For 2 players, use a 9-by-9 maze with fewer dead ends and a slower train.",
+          "scale6": "For 6 players, use a 12-by-12 maze, split navigation into teams, and shorten the decision timer at each junction.",
+          "meterReward": 18,
+          "why": "The repaired train needs a clear path through the house to carry its little gifts to the celebration.",
+          "data": {
+            "size": 10,
+            "goalName": "Celebration Hall",
+            "goalAsset": "present"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Conductor’s Christmas Chant",
+          "kind": "rhythm",
+          "story": "Juniper taps a rhythm on the parlour chimes while the friends chant the Brightwhistle along its final delivery lap. The pattern keeps the little train moving at a cosy pace.",
+          "instructions": "Tap along with the beat of “Clickety-Clack, Bring It Back.” Hit at least 10 of the 12 beats to keep the train on time.",
+          "winText": "Tap accurately on at least 10 beats.",
+          "scale2": "For 2 players, require 8 accurate beats.",
+          "scale6": "For 6 players, form two tap teams and require 10 accurate beats from the group.",
+          "meterReward": 14,
+          "why": "A shared Christmas beat can keep the friends and their tiny locomotive moving in cheerful time.",
+          "data": {
+            "song": "Clickety-Clack, Bring It Back",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Welcome from the Conductor",
+          "kind": "pitch",
+          "story": "The Brightwhistle reaches the last room to a chorus of laughter, cocoa clinks, and a magnificent whistle from its tiny brass horn. The friends are invited to announce the train’s arrival and welcome everyone to the gift swap.",
+          "instructions": "Write a joyful conductor’s announcement of at least 12 words. Mention the Brightwhistle, the mini-gifts, and the friends’ celebration.",
+          "winText": "Write a cheerful announcement that welcomes the train, names its gifts, and celebrates the friends together.",
+          "scale2": "For 2 players, write one shared announcement of at least 8 words.",
+          "scale6": "For 6 players, each pair writes one line and the group performs the three lines as a station announcement.",
+          "meterReward": 12,
+          "why": "A warm station announcement gives everyone a chance to celebrate the Brightwhistle’s arrival together.",
+          "data": {
+            "prompt": "Welcome the Brightwhistle as it finishes delivering mini-gifts to every room at the friends’ Christmas celebration.",
+            "criteria": "A joyful tone, a mention of the Brightwhistle, a reference to mini-gifts or deliveries, and a sense of friendship and celebration.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The route is repaired, the Brightwhistle’s loop runs smoothly, and the full gift list is delivered. Pip returns the borrowed curved track and promises to ask before borrowing anything “longer than a biscuit.”",
+      "twist": "The Brightwhistle circles the celebration one final time and stops beside Biscuit’s chair. Its last carriage opens to reveal a tiny felt badge reading “Honorary Conductor.” Biscuit sits on it immediately, which everyone agrees is a very official acceptance.",
+      "vote": {
+        "question": "What should the friends do for the train’s triumphant final lap?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ride the full loop together and share the mini-gifts",
+            "outcome": "Every room gets a tiny present, and House Cheer rises with every delighted discovery.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Play Juniper’s three-note whistle theme",
+            "outcome": "The train answers with a toot that is almost, but not quite, in tune.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Give Biscuit the conductor’s chair",
+            "outcome": "Biscuit claims the chair, the badge, and a spare ribbon. The train waits politely.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The Brightwhistle completes its gentle route, delivering a mini-gift to every room before the friends gather in the Lanternleaf Ballroom. They share cocoa, laugh about the cardboard decoy train, and add a new tradition: every year, the first gift goes to the train’s very serious honorary conductor.",
+    "softLoseText": "The Brightwhistle is not quite ready for its full delivery loop, so the friends carry the mini-gifts by hand and finish the route together. The little train makes a proud toot from its repaired track, and everyone agrees the best part was solving the mystery side by side."
+  },
+  "rewards": [
+    "Brightwhistle Conductor Cap",
+    "Pinebutton Track-Builder Apron",
+    "Brass Button Trail Emote",
+    "Cocoa-Cloud Workshop Lantern"
+  ]
+}

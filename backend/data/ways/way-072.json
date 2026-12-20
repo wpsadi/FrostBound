@@ -1,0 +1,831 @@
+{
+  "id": 72,
+  "title": "The Locked Chimney Room",
+  "theme": "dark",
+  "tagline": "Old friends, one impossible room, and a chimney that remembers a Christmas nobody else does.",
+  "setting": {
+    "name": "Gloamglass Manor",
+    "description": "A candlelit manor above a frozen lake, its blue windows filmed with frost and its brass pipes forever ticking. Friends have gathered here for a Christmas gift swap and supper; the house answers their laughter with whispers, soot that falls upward, and a fireplace that seems much deeper than its bricks allow."
+  },
+  "hook": "Somebody is knocking from inside the fireplace—politely, in rhythm, as if trying very hard not to wake the house. On the first evening of the friends’ Christmas gathering, a brick slides out of the manor’s hearth without a sound, and behind it lies a room with no door, walls warm as a sleeping cat, and a hearth full of fresh ash. Find the way in, meet whoever is so courteously scratching, and untangle the old time-lock before Christmas morning carries them farther from home.",
+  "premise": {
+    "who": "You and your friends have gathered at Gloamglass Manor for a Christmas gift swap and supper, where blue windows frost over and the brass pipes tick even when nobody winds them.",
+    "stakes": "If you cannot make sense of the manor’s strange interruption, its Christmas gathering may be shared with an unsettlingly quiet house—and someone beyond its walls may be left waiting.",
+    "goal": "Over five days, explore the manor’s whispers, follow its curious old workings, and help make sure Christmas can be celebrated together."
+  },
+  "cast": [
+    {
+      "name": "Great-Aunt Vella",
+      "who": "Great-Aunt Vella appears in a sitting-room portrait that the friends jokingly challenge when the manor’s fireplace starts acting peculiar."
+    }
+  ],
+  "palette": {
+    "sky": "#11182F",
+    "accent": "#7656A8",
+    "glow": "#83F3E4"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Soot Seals",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "keeper-of-the-blue-flame",
+      "name": "Keeper of the Blue Flame",
+      "ability": "Once per day, the manor’s blue hearth-flame offers a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Players who like mysteries and a timely nudge.",
+      "storyRole": "You’re the friend who trusts a flicker when everyone else is arguing over the map. At a manor where even the hearth seems to have opinions, your knack for listening to its blue flame can steady the group."
+    },
+    {
+      "id": "parlour-whisperer",
+      "name": "Parlour Whisperer",
+      "ability": "Once per day, ask three extra questions of the manor’s residents.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy chatting with NPCs and comparing stories.",
+      "storyRole": "You’re the group’s gentle conversationalist, happiest when a quiet question gets someone talking. The manor is full of residents with their own Christmas worries, and your curiosity helps friends compare what they hear."
+    },
+    {
+      "id": "cocoa-steward",
+      "name": "Cocoa Steward",
+      "ability": "Once per day, share a cosy, brave break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who like keeping the group’s spirits bright.",
+      "storyRole": "You’re the friend who knows a warm mug can make a dark, draughty room feel kinder. When the house grows whispery and the search gets tiring, you help keep everyone’s spirits bright."
+    },
+    {
+      "id": "evidence-curator",
+      "name": "Evidence Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who spot details and keep the group organised.",
+      "storyRole": "You’re the group’s detail-keeper, the one who remembers which scrap came from where. In a manor of soot, shifting reflections, and busy friends, your careful notes help the discoveries stay together."
+    },
+    {
+      "id": "chime-keeper",
+      "name": "Chime Keeper",
+      "ability": "Once per day, double the Hearthwarmth reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy timing, patterns, and quick reactions.",
+      "storyRole": "You’re the friend who can hear a pattern hiding inside a jumble of clinks and taps. That ear for rhythm matters in a house where clocks and chimneys seem to have their own conversation."
+    },
+    {
+      "id": "attic-scout",
+      "name": "Attic Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔦",
+      "bestFor": "Players who like searching rooms and exploring every corner.",
+      "storyRole": "You’re the group’s eager searcher, always checking the dusty corner everyone else walked past. With rafters, clutter, and candlelit rooms to explore, your sharp eyes are right at home."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "Manor caretaker",
+      "personality": "Practical, kind, and fiercely protective of the manor’s old secrets. Carries a spare hinge in every apron pocket “for emergencies” and has never once explained what a hinge emergency is.",
+      "speechStyle": "Clipped, tidy sentences; says “Mind the hinges” whenever anything creaks, including people. Sample: “Mind the hinges. Boots on the mat, coats on the hooks, mysteries after supper.”",
+      "knowledge": "She knows the fireplace’s bricks were relaid in an unusual pattern, and remembers a blue thread snagged there years ago. Gossip she will share over the washing-up: Brindle sets his own pocket watch two minutes fast “to be polite to the future”, and Edda once polished the same doorknob for a whole carol.",
+      "secret": "She has been quietly repairing the manor’s hidden draft shutters and feared the friends would think she had tampered with the fireplace.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Vell has kept Gloamglass Manor running for twenty winters and carries a spare hinge in every apron pocket, just in case. Anything that creaks gets a crisp “Mind the hinges”—furniture, floorboards and, occasionally, guests’ knees.",
+      "wants": "She wants the manor and its guests to have a comfortable, well-run Christmas, preferably with nothing important getting knocked askew.",
+      "look": {
+        "kind": "human",
+        "primary": "#355577",
+        "secondary": "#D3C8A8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-wick",
+      "name": "Pip Wick",
+      "title": "Clockmaker’s apprentice",
+      "personality": "Bright, fidgety, and delighted by anything with gears. Names every spring he repairs (current favourite: Reginald) and is never without a smear of jam somewhere unexpected.",
+      "speechStyle": "Talks quickly, punctuates thoughts with “tick-tick!”, and apologises to machinery. Sample: “Tick-tick! Sorry—not you, the escapement. Lovely escapement. Very brave.”",
+      "knowledge": "His stall holds a partial set of manor construction blueprints, including stages marked in red ink. He will happily tell anyone that Mr. Brindle hums carols to clocks that run slow, and that Nettle the magpie once flew off with a whole minute hand and returned it a week later, polished.",
+      "secret": "He borrowed a blueprint fragment to copy its clever hinge design and forgot to return it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Wick is the clockmaker’s apprentice, quick with a thought and quicker with “tick-tick!” He gives every spring he mends a name, apologises to cogs he drops, and has a jam smudge on his badge that nobody has the heart to mention.",
+      "wants": "He hopes to make the most of Christmas by learning something clever from every gear, spring, and curious conversation.",
+      "look": {
+        "kind": "human",
+        "primary": "#B66A43",
+        "secondary": "#E8CF83",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "edda-quill",
+      "name": "Edda Quill",
+      "title": "Retired chimney sweep",
+      "personality": "Grandly theatrical, warm-hearted, and prone to polishing already clean things. Still tells, with relish, the story of the Christmas she got wedged in the vicarage chimney for an hour and was fed scones down the flue.",
+      "speechStyle": "Rhymes by accident, calls everyone “my bright little ember,” and coughs politely at soot. Sample: “Mind the flue, my bright little ember, or you’ll come out blue in late December!”",
+      "knowledge": "She recognises the scratching rhythm as an old sweep’s work chant and knows it ends with three soft beats. She loves telling how she got stuck in the vicarage chimney one Christmas and the vicar lowered scones to her on a string; she insists they were the best scones of her life.",
+      "secret": "She has kept a brass key-shaped sugar mould for decades; it is not the missing time-lock key.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Retired chimney sweep Edda Quill polishes things that already shine and calls everyone “my bright little ember.” Ask her about the vicarage chimney and the scones; she has been waiting forty years for someone to ask.",
+      "wants": "She wants everyone to feel welcome and merry, and worries that a chilly evening might dampen the festive spirit.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B4A36",
+        "secondary": "#D9D2C0",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mr-brindle",
+      "name": "Mr. Brindle",
+      "title": "Clockmaker",
+      "personality": "Patient, exacting, and secretly sentimental about every broken clock. Keeps a drawer of clocks that refuse to be fixed and visits them every weekend.",
+      "speechStyle": "Measured pauses; begins explanations with “In a properly behaved minute…” Sample: “In a properly behaved minute… there are sixty seconds. This house’s minutes have sixty-one. I have chosen not to discuss it.”",
+      "knowledge": "The blueprints show a narrow passage from the fireplace to a concealed stair entrance, and the time-lock needs a remembered chant. He mentions that the parish ledger records every clock in the manor stopping one Christmas Eve long ago, at 11:59, and nobody ever wrote down why.",
+      "secret": "He once stopped the manor clock to prolong a Christmas supper with friends, and is embarrassed by the sentimental reason.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Clockmaker Mr. Brindle speaks in measured pauses and begins most explanations with “In a properly behaved minute…” His stall ticks in forty slightly different rhythms, and he can tell you which one is sulking.",
+      "wants": "He hopes for a peaceful Christmas among friends and would like the clocks to keep agreeable time for once.",
+      "look": {
+        "kind": "human",
+        "primary": "#4E667A",
+        "secondary": "#C6A66B",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "The manor’s resident magpie",
+      "personality": "Curious, possessive of shiny things, and not remotely sorry about it. Keeps an attic ‘museum’ of stolen buttons arranged by colour.",
+      "speechStyle": "Repeats the last interesting word, then adds a sharp “kraa!” Sample: “Biscuit? Biscuit. BISCUIT. Kraa!”",
+      "knowledge": "She saw a blue-threaded key near the old fireplace and remembers it was carried into the sealed room long ago. She knows where everybody’s lost things are and will trade the information for biscuits: Pip’s missing pencil, Mara’s good thimble, and one of Brindle’s spare minute hands.",
+      "secret": "She has been stealing buttons for a nest in the attic; all are safely gathered in a teacup.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Nettle, Gloamglass Manor’s resident magpie, repeats the last interesting word anyone says and follows it with a sharp “kraa!” She accepts payment in biscuits and gives change in other people’s buttons.",
+      "wants": "She wants her Christmas to include shiny treasures, a comfortable perch, and perhaps a biscuit or two.",
+      "look": {
+        "kind": "animal",
+        "primary": "#28323E",
+        "secondary": "#54BFC1",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "silas-soot",
+      "name": "Silas Soot",
+      "title": "The stranded chimney sweep",
+      "personality": "Exhausted, funny, and determined to be polite even when bewildered. Finds the friends’ modern Christmas jumpers both alarming and wonderful.",
+      "speechStyle": "Old-fashioned turns of phrase, followed by a tiny sneeze whenever he says “soot.” Sample: “Much obliged, I’m sure. Is there—atchoo—is there still soot in your century, or have you cured it?”",
+      "knowledge": "He remembers his home era, the time-lock’s three-part chant, and the recipe for a safe warming draught. He will describe his Christmas at home: an orange in his stocking, his mother’s plum pudding with a silver sixpence hidden inside, and his little sister who sings every carol a beat too early.",
+      "secret": "He entered the chamber in 1893 to repair a time-lock and became trapped when its brass key slipped beneath the ice.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Silas Soot is a chimney sweep with impeccable old-fashioned manners and a tiny sneeze every time he says his own surname. He is very interested in your woolly jumpers and would like to know who knitted the one with the reindeer.",
+      "wants": "He wants a little warmth, a welcoming supper, and a chance to understand the very unusual circumstances of his Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#493A48",
+        "secondary": "#C5D9D2",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Quiet Prankster",
+    "pranks": [
+      "Leaves a tiny paper crown on the sternest portrait, then claims it looks more approachable.",
+      "Swaps two cocoa mugs so each friend discovers a cinnamon stick with their name carved into it.",
+      "Ties a harmless ribbon around a creaky chair; it squeaks “ho-ho” when someone sits.",
+      "Places a polite note in the pantry reading, “The biscuits are being watched,” beside a very guilty magpie."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Wall That Wasn’t There",
+      "zone": "cottage",
+      "locationName": "The Soot-Black Sitting Room",
+      "ambience": "night",
+      "event": "A brick slips inward from the manor fireplace, though nobody has touched it; behind it, a narrow chamber glows with the colour of moonlit ice. There is no door, only warm brick, a clean little hearth, and a line of black handprints that stop at the wall. The cocoa goes quiet in its mugs, and Mara says, “Mind the hinges,” to a room with no hinges at all.",
+      "goal": "Explore the sitting room and learn what the fireplace’s impossible change might mean.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Hearthside Evidence Hunt",
+          "kind": "hidden",
+          "story": "The sitting room is crowded with brass pokers, folded blankets, dusty books, and stockings that seem to have been hung by someone with very long arms. Five objects near the fireplace look as if they were recently moved.",
+          "instructions": "Search the room for the named objects before the hearth’s blue glow fades.",
+          "winText": "Find at least five clues hidden around the sitting room.",
+          "scale2": "For two players, highlight one clue and allow extra search time.",
+          "scale6": "For six players, split into two search teams and add three decoy objects to the clutter.",
+          "meterReward": 10,
+          "why": "The crowded hearthside holds the first signs that the room has been disturbed, tucked among the ordinary comforts of Christmas.",
+          "data": {
+            "room": "Soot-Black Sitting Room",
+            "items": [
+              {
+                "name": "Brass poker",
+                "asset": "key"
+              },
+              {
+                "name": "Half-burnt note",
+                "asset": "note"
+              },
+              {
+                "name": "Blue glass ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "Wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Small brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Sooty book",
+                "asset": "book"
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Caretaker’s Rhyme",
+          "kind": "riddle",
+          "story": "Mara finds a rhyme tucked beneath the ash shovel. Her handwriting is careful, but the last line ends in a smudge shaped suspiciously like a thumbprint.",
+          "instructions": "Read the riddle and type the answer. The answer is the hidden place described by the rhyme.",
+          "winText": "Name the hidden place the rhyme describes.",
+          "scale2": "For two players, reveal the first letter of the answer after one guess.",
+          "scale6": "For six players, have everyone offer one guess before the group locks in an answer.",
+          "meterReward": 8,
+          "why": "Mara’s ash-side rhyme may give the friends a way to describe the strange space the fireplace seems to conceal.",
+          "data": {
+            "riddle": "I have four walls, a hearth, and no door to be found; I keep ash in my belly and secrets around. What am I?",
+            "answer": "room",
+            "accept": [
+              "room",
+              "the room",
+              "a room",
+              "chamber",
+              "the chamber",
+              "hidden room",
+              "hidden chamber",
+              "secret room",
+              "secret chamber",
+              "locked room",
+              "chimney room"
+            ],
+            "hint": "It is not an object in the fireplace; it is the space behind it."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Handprints in the Brickwork",
+          "kind": "count",
+          "story": "The clean bricks show a scatter of black handprints, all pointing towards the vanished brick. Someone has counted them before: tiny chalk marks make a tally on the mantel.",
+          "instructions": "Count the black handprints on the bricks: sooty, smudged, a bit paw-like. Ignore the glowing ember smudges in the mortar.",
+          "winText": "Enter the exact number of black handprints.",
+          "scale2": "For two players, show the bricks in two close-up panels and allow a second look.",
+          "scale6": "For six players, split the wall into sections; each team reports its count before the group submits a total.",
+          "meterReward": 8,
+          "why": "The black handprints offer a peculiar detail for the friends to compare with the otherwise clean brickwork.",
+          "data": {
+            "asset": "pawprint",
+            "decoy": "ember",
+            "question": "How many black handprints are on the clean bricks?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The handprints are not fresh soot: they are stamped into the bricks beneath the glaze. The note reads, “A room can remember a visitor even when the door forgets.” Collect the first two Soot Seals: the chamber is real, and someone has entered it before.",
+      "twist": "At midnight, three slow scratches travel down the chimney from inside the wall: scrape, scrape, tap. A thread of blue light slips out beneath the hearth, then vanishes the instant anyone looks straight at it. Somewhere behind the bricks, very faintly, someone says, “I do beg your pardon.”",
+      "vote": {
+        "question": "How should the friends investigate the strange chamber tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to show the old fireplace records",
+            "outcome": "Mara fetches a ledger and a plate of ginger biscuits; one page has a sketch of a brick that should not be there, and a margin note in faded ink: “Do not let the clocks stop.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Stay up listening by the hearth",
+            "outcome": "The friends hear the scratching again and agree it ends with a soft tap, like a knock from someone trying not to wake the house.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Challenge the portrait of Great-Aunt Vella to explain itself",
+            "outcome": "The portrait says nothing, but its painted eyebrow seems to rise. The group laughs, and the fireplace gives one offended pop.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Scratches Above the Ash",
+      "zone": "tower",
+      "locationName": "The Rafters Above the Chimney",
+      "ambience": "fog",
+      "event": "The attic smells of cedar boxes, cold iron, and the last orange curl of a candle. From inside the chimney comes the same scrape-scrape-tap rhythm, close enough to stir dust from the rafters. Nettle the magpie drops a button into a teacup, looks pleased with herself, and says, “Tap! Tap!”",
+      "recap": "A brick slid into the fireplace of its own accord and showed the friends a warm room with no door. Black handprints sat sealed under the glaze, Mara’s rhyme put a name to the hidden place, and at midnight someone behind the wall scratched scrape-scrape-tap and murmured, “I do beg your pardon.”",
+      "goal": "Listen closely in the rafters and find a way to understand the chimney’s message.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Chime the Scratching Pattern",
+          "kind": "sequence",
+          "story": "Five little chimes hang beside the attic hatch, their tones as clear as ice in a glass. The sound from the chimney seems to answer them in a pattern.",
+          "instructions": "Listen to the growing chime pattern and repeat it in order.",
+          "winText": "Repeat the chime pattern correctly through four rounds.",
+          "scale2": "For two players, use three rounds and replay each pattern once.",
+          "scale6": "For six players, let teammates take turns repeating the pattern and shorten the pause between rounds.",
+          "meterReward": 12,
+          "why": "The attic chimes let the friends compare the sound from the chimney with a clear, repeatable pattern.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Soot-Smeared Message",
+          "kind": "cipher",
+          "story": "A strip of paper has been pushed through a crack in the chimney. The letters are smudged but legible, as if someone on the other side was writing with a mitten.",
+          "instructions": "Decode the message using the stated cipher type. Keep spaces between the words; the result gives a place to investigate.",
+          "winText": "Decode the four-word message from the chimney.",
+          "scale2": "For two players, reveal that each letter has been shifted forward by three places, so step each one back three.",
+          "scale6": "For six players, assign pairs of words to teammates, then combine the decoded message.",
+          "meterReward": 10,
+          "why": "A soot-marked note from the chimney may reveal what its unseen writer is trying to say.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "LISTEN BELOW THE ASH",
+            "hint": "Each letter in the hidden message has been moved three steps forward in the alphabet; step each one back three (D becomes A)."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Coalfall Catch",
+          "kind": "catch",
+          "story": "The chimney coughs out a shower of coal scraps and pale plaster flakes. The scratching speeds up; the coal has a warm ember-glow, while the plaster is chalk-white and harmless.",
+          "instructions": "Catch falling coal scraps and avoid pale plaster scraps. Collect at least 12 coal pieces before the 45-second timer ends.",
+          "winText": "Catch 12 coal scraps without treating plaster as coal.",
+          "scale2": "For two players, set a 60-second timer and lower the target to 8 coal scraps.",
+          "scale6": "For six players, split into two catch teams, raise the target to 18 scraps, and shorten the timer to 40 seconds.",
+          "meterReward": 12,
+          "why": "The chimney’s harmless shower of falling scraps gives the friends a closer look at what the old flue is shedding.",
+          "data": {
+            "catchItem": "ember",
+            "avoidItem": "shard",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The message points below the ash, where the friends find a brass vent cover and another Soot Seal. Nettle saw a blue-threaded key carried into the chamber long ago; the scratching is rhythmic, not frantic. Someone inside is trying to communicate.",
+      "twist": "That night every clock in the manor stops at 11:59. The fireplace breathes out a puff of soot shaped exactly like a question mark, and from deep in the wall comes a small, very tired sneeze. Edda, halfway up the stairs with a candle, freezes and says, “I know that chant.”",
+      "vote": {
+        "question": "What should the group do with the message from the chimney?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow its instruction and inspect beneath the hearth",
+            "outcome": "The friends uncover a vent and a faint line of blue thread caught beneath its rim.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Nettle what she remembers",
+            "outcome": "Nettle repeats “blue thread, blue thread,” then demands a biscuit as payment for her excellent memory.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Whisper a dramatic ghost story back into the chimney",
+            "outcome": "The chimney answers with one polite sneeze. The friends add “good manners” to the list of suspects.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Blueprint Beneath the Biscuits",
+      "zone": "market",
+      "locationName": "Brindle’s Ticking Market Stall",
+      "ambience": "afternoon",
+      "event": "At Brindle’s market stall, clocks tick out of step beneath a canopy stiff with frost. A mug of cocoa steams beside three rolls of old manor blueprints, and Pip Wick’s apprentice badge is stuck to one with jam. The drawings show a passage behind the fireplace—but the entrance is hidden by the stair wall.",
+      "recap": "In the rafters the friends chimed the scratching back to the chimney and decoded a message that said to look below the ash. Nettle traded a memory of a blue-threaded key for a biscuit, every clock stopped at 11:59, and the wall sneezed.",
+      "goal": "Study the old plans and work out how the hidden passage is laid out.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Blueprint Stages",
+          "kind": "sort",
+          "story": "The blueprint has broken into fragments, each marked with a construction-stage number in its corner. Put the pieces in numerical order to reveal the wall’s hidden entrance.",
+          "instructions": "Order the fragments by their numbered corners, lowest first. Then read the revealed instruction.",
+          "winText": "Arrange all four blueprint fragments by their stage numbers.",
+          "scale2": "For two players, show the number on one fragment and give extra time to arrange the rest.",
+          "scale6": "For six players, give each pair one fragment to place and have the group check the full order together.",
+          "meterReward": 10,
+          "why": "Putting the blueprint fragments in order helps the friends read how the manor’s passage was meant to be built.",
+          "data": {
+            "prompt": "Arrange the fragments by the construction-stage numbers printed in their corners, from the lowest number to the highest.",
+            "items": [
+              "Stage 1: Build the hearth arch",
+              "Stage 2: Leave a narrow passage",
+              "Stage 3: Fit the turning stone",
+              "Stage 4: Conceal the stair-side latch"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Turn the Passage",
+          "kind": "route",
+          "story": "A little paper model of the passage has been folded into a square of tiles. The fireplace is marked at one end and the concealed entrance beneath the stairs at the other.",
+          "instructions": "Rotate or slide the tiles to link the fireplace to the stair-side entrance.",
+          "winText": "Connect the fireplace marker to the concealed entrance marker with an unbroken path.",
+          "scale2": "For two players, use a 4-by-4 board with one tile already correctly placed.",
+          "scale6": "For six players, use the full 5-by-5 board and let each pair control one section of tiles.",
+          "meterReward": 12,
+          "why": "The paper passage model gives the friends a way to follow the route from the fireplace towards the stairs.",
+          "data": {
+            "gridSize": 5,
+            "from": "Fireplace",
+            "to": "Concealed entrance beneath the stairs"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Symbols of the Hidden Hinge",
+          "kind": "match",
+          "story": "The blueprint uses tiny symbols instead of labels: a crescent, three teeth, a loop of blue thread, a turning stone, three dots, and a stair outline. Brindle lays out the tools and masonry sketches, then insists that “a properly behaved symbol matches only one thing.”",
+          "instructions": "Match each blueprint symbol to the single tool or feature it clearly represents. Make all six pairs to identify the entrance mechanism.",
+          "winText": "Match every blueprint symbol to its unique tool or masonry feature.",
+          "scale2": "For two players, start with two pairs already matched and allow one hint.",
+          "scale6": "For six players, split into three pairs; each pair solves two matches and explains its choices.",
+          "meterReward": 10,
+          "why": "Matching the blueprint’s symbols to the stall’s tools and masonry sketches helps clarify what the old drawings depict.",
+          "data": {
+            "theme": "Blueprint symbols and their exact matches",
+            "pairs": [
+              {
+                "a": "Crescent mark",
+                "b": "Crescent-shaped key bow"
+              },
+              {
+                "a": "Three short teeth",
+                "b": "Three-toothed brass key"
+              },
+              {
+                "a": "Blue loop",
+                "b": "Thread tied to the key"
+              },
+              {
+                "a": "Turning stone",
+                "b": "Rotating brick beside the hearth"
+              },
+              {
+                "a": "Three dotted marks",
+                "b": "Three pressure points on the latch"
+              },
+              {
+                "a": "Stair outline",
+                "b": "Concealed entrance below the stairs"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The blueprint’s fourth stage says to press three points on a turning brick beneath the stair rail. Behind it waits a narrow passage and a brass keyhole shaped like a crescent. The next Soot Seal shows the key had three teeth and a blue thread tied through its bow.",
+      "twist": "The wall opens just long enough for a soot-black hand to push out a folded scrap. In beautiful copperplate it reads, “1893. Kindly knock before entering; I am attempting to mend a clock.” Then the passage closes with a small, embarrassed click, and Pip whispers, “Tick-tick… eighteen ninety-three?”",
+      "vote": {
+        "question": "How should the friends approach the hidden entrance?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Knock and introduce themselves",
+            "outcome": "Three gentle knocks bring back three gentle taps. A voice from within says, “Much obliged.”",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Brindle to examine the latch",
+            "outcome": "Brindle confirms the lock is old, not damaged, and gives the group a very small, apologetic nod.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Try the loudest knock anyone can manage",
+            "outcome": "A shower of harmless soot lands on Pip’s hair; he looks like a tiny clockmaker statue.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Guest from 1893",
+      "zone": "hall",
+      "locationName": "The Sealed Chimney Room",
+      "ambience": "aurora",
+      "event": "The turning brick gives way, revealing a warm little room with no door, a narrow bed, and a clock stopped at 11:59. Silas Soot sits beside the hearth in an old-fashioned coat, blinking at the friends as if they have stepped out of a very elaborate dream. He is shivering but unharmed, and his first question is whether anyone has seen his key—or his supper.",
+      "recap": "At Brindle’s stall the friends ordered the blueprints, traced the passage from fireplace to stair and matched the strange symbols. A soot-black hand delivered a very polite note dated 1893, and three gentle knocks got three gentle knocks back.",
+      "goal": "Welcome the unexpected guest and learn what he can share about the strange room.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Draw the Missing Key",
+          "kind": "sketch",
+          "story": "Silas describes the brass key he needs, then demonstrates the shape in the air with a very sooty finger. His sketch on the wall is mostly a smudge and one surprisingly cheerful smile.",
+          "instructions": "Draw the key from Silas’s description. Include a crescent-shaped bow, exactly three teeth, and a short blue thread tied through the bow.",
+          "winText": "The drawing must show the crescent bow, three teeth, and blue thread.",
+          "scale2": "For two players, show a faint outline of the crescent bow before drawing.",
+          "scale6": "For six players, have teammates contribute one feature each in a shared drawing.",
+          "meterReward": 12,
+          "why": "Silas’s description gives the friends a chance to record the shape of the object he is looking for.",
+          "data": {
+            "subject": "Silas’s missing brass time-lock key",
+            "features": [
+              "Crescent-shaped bow",
+              "Exactly three teeth",
+              "Short blue thread tied through the bow",
+              "Brass-coloured key"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Safe Warming Draught",
+          "kind": "mix",
+          "story": "Silas offers a soot-stained recipe for a gentle warming drink, insisting it is “not magic, merely excellent hospitality.” The chamber’s little kettle rattles like it wants to be included.",
+          "instructions": "Choose exactly the three ingredients named in the recipe clue. Leave tempting but incorrect ingredients out of the draught.",
+          "winText": "Brew the draught with exactly the three ingredients Silas’s recipe calls for, and nothing else.",
+          "scale2": "For two players, highlight the recipe’s three ingredient words after one minute.",
+          "scale6": "For six players, have each pair pick one ingredient, then agree before mixing.",
+          "meterReward": 10,
+          "why": "A gentle warming drink helps the shivering visitor feel more at home in the sealed room.",
+          "data": {
+            "prompt": "Make Silas’s warming draught using the ingredients named in the clue.",
+            "clue": "Silas’s note says: “Stir cocoa with cinnamon, then sweeten with honey. Nothing sharp, nothing sparkling, and no coal, however fragrant.”",
+            "ingredients": [
+              {
+                "name": "Cocoa",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Honey",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Coal",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "Snowflake sugar",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Peppermint",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Blue crystal",
+                "asset": "crystal",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "What the Sweep Remembered",
+          "kind": "quiz",
+          "story": "Silas answers questions between sips of cocoa, while the friends compare his memories with the blueprints and the manor’s old Christmas customs. Every answer brings the stopped clock a little closer to waking.",
+          "instructions": "Answer the multiple-choice questions using Silas’s account and the clues collected so far. Pass at least three of the four questions.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "For two players, allow one shared hint and reduce the passing score to two correct answers.",
+          "scale6": "For six players, answer in pairs; each pair takes one question, then the group decides the final two.",
+          "meterReward": 12,
+          "why": "Silas’s memories can help the friends connect his account with the old manor customs they have encountered.",
+          "data": {
+            "questions": [
+              {
+                "q": "What year does Silas say he came from?",
+                "options": [
+                  "1793",
+                  "1893",
+                  "1993",
+                  "2093"
+                ],
+                "answer": 1,
+                "explain": "The note pushed through the wall was signed 1893."
+              },
+              {
+                "q": "What marks the missing key?",
+                "options": [
+                  "A red ribbon",
+                  "A silver bell",
+                  "Blue thread",
+                  "A green feather"
+                ],
+                "answer": 2,
+                "explain": "Nettle saw the blue-threaded key, and the blueprint symbols show a blue loop."
+              },
+              {
+                "q": "What did the friends discover beneath the stairs?",
+                "options": [
+                  "A hidden entrance",
+                  "A frozen pond",
+                  "A second fireplace",
+                  "A market stall"
+                ],
+                "answer": 0,
+                "explain": "The blueprint and turning-brick passage revealed the concealed stair-side entrance."
+              },
+              {
+                "q": "Which drink did the friends make for Silas?",
+                "options": [
+                  "Peppermint tea",
+                  "Cocoa with cinnamon and honey",
+                  "Sparkling crystal water",
+                  "Warm broth with coal"
+                ],
+                "answer": 1,
+                "explain": "Silas’s recipe named cocoa, cinnamon, and honey."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Silas explains that the chamber is a time-lock, not a prison: when its key slipped through a crack in the frozen lake, the clock stopped at 11:59 and held him in place. The final Soot Seal records the remembered chant: “Three taps, two chimes, one warm hearth.” The key is beneath the lake’s old reflection-mark.",
+      "twist": "Silas recognises the friends’ gift-swap ribbon as a pattern used in his own era and laughs until soot puffs from his cuffs. The stopped clock gives one tick, then waits; tomorrow’s Christmas gathering can still be shared, if the key and chant bring the minutes home.",
+      "vote": {
+        "question": "What should the friends prepare for Silas before the finale?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A welcoming place at the Christmas table",
+            "outcome": "Mara lays out an extra mug and a napkin; Silas practises modern table manners with grave concentration and asks if crackers are meant to be that loud.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "A search team for the frozen lake",
+            "outcome": "The friends mark a safe search grid with lanterns and warm blankets, ready for the morning.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "A tiny soot-brushing parade",
+            "outcome": "Everyone marches around Silas with a pastry brush. He accepts the honour, though Nettle steals the ribbon.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Minute That Came Home",
+      "zone": "lake",
+      "locationName": "The Blue-Glass Reflection on the Lake",
+      "ambience": "dusk",
+      "event": "Beneath the manor, the frozen lake reflects every window twice: once in gold, once in ghostly blue. Silas’s old time-lock gleams under the ice like a small captured moon, and the friends gather close with lanterns, cocoa, and the three-part chant. When the key turns, the lake’s reflection begins to tick.",
+      "recap": "Behind the turning brick the friends found Silas Soot, shivering, unharmed and very polite, beside a clock stopped at 11:59. Over cocoa he explained the time-lock, recited a three-part chant, and admitted the key he needs went through the ice a very long time ago.",
+      "goal": "Gather at the lake and help Silas make his Christmas journey safely.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Sweep’s Christmas Chant",
+          "kind": "rhythm",
+          "story": "Silas teaches the friends the work chant he remembers from 1893, tapping the rhythm on his mug while the ice answers with a faint bell-like ring. The time-lock needs the whole beat, not a perfect singing voice.",
+          "instructions": "Tap along with the chant’s steady beat. Hit at least 10 of its 12 beats to start the time-lock’s bells moving.",
+          "winText": "Tap accurately on at least 10 of 12 beats.",
+          "scale2": "For two players, slow the chant to 82 BPM and allow one practice run.",
+          "scale6": "For six players, split into two tapping teams, increase the target to 12 accurate beats, and keep the chant at full speed.",
+          "meterReward": 15,
+          "why": "Silas’s remembered work chant gives the friends a shared rhythm for the old time-lock.",
+          "data": {
+            "song": "Three Taps, Two Chimes, One Warm Hearth",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Key Beneath the Ice",
+          "kind": "dig",
+          "story": "The time-lock’s reflection points to a patch of snow beside the lakeside lantern. Beneath the crust are soft snow tiles, cracked ice patches, and the brass key Silas has been waiting to find.",
+          "instructions": "Tap tiles on the 6-by-6 grid to uncover the brass key. Avoid cracked-ice hazards and keep searching until the treasure is found.",
+          "winText": "Find the brass time-lock key while avoiding the cracked patches.",
+          "scale2": "For two players, use a 5-by-5 grid with only four hazards.",
+          "scale6": "For six players, use the full 6-by-6 grid and add two hazards; teammates take turns choosing tiles.",
+          "meterReward": 15,
+          "why": "The frozen lake holds a crucial part of Silas’s story beneath its snow and ice.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Brass Time-Lock Key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Send-Off Across the Years",
+          "kind": "pitch",
+          "story": "The key fits, and the time-lock opens a quiet ring of blue light around Silas. Before the last turn, the friends offer him a send-off worthy of a Christmas table shared across centuries.",
+          "instructions": "Write a send-off of 5+ words: thank Silas, name his home year, wish him a safe journey.",
+          "winText": "Give Silas a kind send-off that includes “1893,” thanks him, and wishes him a safe journey.",
+          "scale2": "For two players, allow a shared sentence starter: “Silas, thank you for…”.",
+          "scale6": "For six players, have each teammate add one phrase before the group reads the final send-off.",
+          "meterReward": 15,
+          "why": "A thoughtful send-off lets the friends offer Silas kindness before he continues his journey.",
+          "data": {
+            "prompt": "Write a heartfelt send-off for Silas before the time-lock sends him home.",
+            "criteria": "Must thank Silas, name 1893 as his home era, wish him a safe journey, and sound warm and friendly.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The key turns; the chant lands on its final warm beat. Silas returns safely to Christmas Eve, 1893, carrying a note from the friends and the sound of their laughter. All five Soot Seals glow together, proving the locked chamber was a time-lock and its visitor was a stranded friend from another Christmas.",
+      "twist": "The last blue glimmer fades, and every stopped clock in the manor starts again at once, each a minute fast, apart from Brindle’s, which is two minutes fast and which he calls “a generous improvement.” Then it all fits: the handprints under the glaze, the blue thread Mara remembered and the chant Edda knew were all Silas, trying to say he was there. At breakfast a new brick has appeared in the hearth with a small sooty handprint and three words in copperplate: “Much obliged. —S.”",
+      "vote": {
+        "question": "How should the friends celebrate the time-lock’s safe return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set an extra place for Silas in the story they tell",
+            "outcome": "The friends leave an empty chair beside the fire and raise their mugs to a guest who found his way home.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Hold a tiny victory parade around the lake",
+            "outcome": "The group marches behind Nettle, who has stolen a ribbon and appointed herself parade marshal.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Brindle to reset every clock perfectly",
+            "outcome": "Brindle gets three clocks right and one to display the word “COCOA.” Nobody minds.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthwarmth and the Soot Seals gathered, the friends tap out the chant, bring up the key and send Silas safely home to his own Christmas Eve, his pocket stuffed with their biscuits. The manor’s clocks start again, the frost on the lake turns to harmless glitter, and Great-Aunt Vella’s portrait looks, for the first time anyone can remember, very slightly pleased.",
+    "softLoseText": "The time-lock hasn’t quite settled by midnight, but Silas is safe and warm in the chamber with cocoa, blankets and every one of the friends keeping him company and teaching him charades. They promise to try again after breakfast. Meanwhile the clocks tick softly, and Nettle steals one last ribbon for the celebration."
+  },
+  "rewards": [
+    "Blue-Flame Mantel Lantern",
+    "Soot-Speckled Friend Scarf",
+    "Gloamglass Clockwork Ornament",
+    "Nettle’s Tiny Paper Crown"
+  ]
+}

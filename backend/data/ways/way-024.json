@@ -1,0 +1,826 @@
+{
+  "id": 24,
+  "title": "The Sugar Plum Fairy’s Lost Wand",
+  "theme": "light",
+  "tagline": "A circle of friends, one vanishing sparkle, and a ballet that refuses to stay still.",
+  "setting": {
+    "name": "Merrymint Village",
+    "description": "A snug mountain village where the Christmas ballet is a friends’ tradition, staged in the old glass-roofed Jubilee Hall. Frost feathers the cottage windows, market lanterns sway above peppermint stalls, and a candy garden curls around the frozen lake. Every year, the Sugar Plum Fairy joins the village dancers for a finale; this year her wand has vanished just before curtain."
+  },
+  "hook": "At the final rehearsal, the Sugar Plum Fairy—known offstage as Maribel Plum—reaches for her wand where it always hangs on the dressing-room mirror hook, and finds only its violet ribbon loop dangling there. A line of violet glitter wanders out of the door at roughly knee height, through the peppermint market and into the candy garden, beside a set of wide, round tracks that nobody can explain. The dancers have five days before the Christmas performance, and the friends must follow the sparkle without turning the investigation into a full-blown confectionery incident. The answer was sitting right beside the mirror all along—it just did not stay there.",
+  "premise": {
+    "who": "You and your friends are gathered in Merrymint Village, where the Christmas ballet is your snug mountain tradition. At the final rehearsal, the Sugar Plum Fairy’s wand vanishes from the dressing-room mirror just before its first cue.",
+    "stakes": "If the trail stays tangled, the dancers may have to perform their Christmas finale without its familiar sparkle. The show can still go on, but the friends’ tradition deserves a brighter finish.",
+    "goal": "Use the five days before the performance to follow the wand’s trail, compare what the company has seen, and help the dancers reach their Christmas finale together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D6E8",
+    "accent": "#B93A48",
+    "glow": "#FFD878"
+  },
+  "meter": {
+    "name": "Company Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Sparkle Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "glimmer-reader",
+      "name": "Glimmer-Reader",
+      "ability": "Once per day, ask for a free hint on any activity; the hint arrives as a brief, useful shimmer in the air.",
+      "abilityKind": "reveal",
+      "emoji": "✨",
+      "bestFor": "Players who enjoy solving puzzles and spotting what others miss.",
+      "storyRole": "You’re the Glimmer-Reader: the friend who spots the telling detail when everyone else is admiring the frost on the window. Your knack matters when the wand’s trail leaves the group choosing which way to look."
+    },
+    {
+      "id": "company-gossip",
+      "name": "Company Gossip",
+      "ability": "Ask three extra NPC questions per day; the cast is surprisingly chatty once someone offers cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who like interviewing characters and comparing stories.",
+      "storyRole": "You’re the Company Gossip, the friendly question-asker who can turn a cocoa break into a lively exchange of rehearsal stories. Your knack matters because the company has plenty to say when it feels at ease."
+    },
+    {
+      "id": "cocoa-captain",
+      "name": "Cocoa Captain",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Company Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group encouraged when a puzzle gets sticky.",
+      "storyRole": "You’re the Cocoa Captain, the friend who notices when everyone needs warmth, a laugh, or a moment to reset. Your knack matters when a puzzle gets sticky and the Christmas show still needs a cheerful crew."
+    },
+    {
+      "id": "clue-keeper",
+      "name": "Clue-Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, so everyone can inspect it later.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting details and keeping the investigation organised.",
+      "storyRole": "You’re the Clue-Keeper, the organised friend who saves the little details before they disappear under mittens and rehearsal notes. Your knack matters as the group compares a trail scattered across several village stops."
+    },
+    {
+      "id": "step-counter",
+      "name": "Step-Counter",
+      "ability": "Double the meter reward from a sequence, rhythm, or catch activity once per day.",
+      "abilityKind": "double",
+      "emoji": "🩰",
+      "bestFor": "Players who enjoy timing, patterns, and energetic mini-games.",
+      "storyRole": "You’re the Step-Counter, the rhythm-loving friend who catches a pattern with a tap of the toe. Your knack matters when the dancers’ movements and the company’s timing help keep the search in step."
+    },
+    {
+      "id": "backstage-scout",
+      "name": "Backstage Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy searching quickly and exploring every corner.",
+      "storyRole": "You’re the Backstage Scout, the friend who checks behind the curtain and remembers to look in the corners. Your knack matters in a village where props, costumes, and festive clutter all share a busy backstage."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "maribel-plum",
+      "name": "Maribel Plum",
+      "title": "Sugar Plum Fairy and guest lead",
+      "personality": "Warm, theatrical, and a little absent-minded; she apologises to furniture when she bumps into it.",
+      "speechStyle": "Grand stage whispers, followed by a practical aside: “A little sparkle, please—and mind the tea.”",
+      "knowledge": "She hung the wand by its ribbon loop on the mirror hook before rehearsal, as always. When she came back, the loop was still there but the knot had slipped and the wand was gone. She remembers the floor beside the mirror felt “unusually roomy” afterwards, but has not yet worked out why.",
+      "secret": "Two days ago she borrowed the giant hollow candy plum from the garden display and parked it beside her mirror to hide a chipped floor tile, with its seam flap open—and forgot to tell anyone. When the ribbon knot slipped, the wand dropped straight into the plum.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Grand stage whispers and a practical aside about minding the tea belong to Maribel Plum, the Sugar Plum Fairy and guest lead. You’ll find her at the ballet, making the room feel like opening night.",
+      "wants": "She wants the Christmas performance to feel magical for the village and the dancers who share the stage with her.",
+      "look": {
+        "kind": "human",
+        "primary": "#B94C75",
+        "secondary": "#F6D4E5",
+        "accessory": "crown"
+      }
+    },
+    {
+      "id": "tansy-twirl",
+      "name": "Tansy Twirl",
+      "title": "First dancer",
+      "personality": "Precise, competitive, and secretly kind; she straightens crooked bows even while pretending not to care.",
+      "speechStyle": "Clipped counts and dance terms: “Five, six—no, that was a clue, not a cue.”",
+      "knowledge": "She saw a streak of violet glitter at the dressing-room threshold at knee height, then more on the path towards the market and garden. She also remembers the stage crew rolling “something enormous and purple” out of the stage door after rehearsal.",
+      "secret": "She has been practising a surprise comic bow for the finale and does not want the others to see it yet.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Tansy Twirl is the precise first dancer who straightens crooked bows between counts, however much she pretends not to care. In her rehearsals, a five-six can become a full conversation.",
+      "wants": "She wants the company’s Christmas dancing to be polished and the group to keep its nerve under the lights.",
+      "look": {
+        "kind": "human",
+        "primary": "#437A57",
+        "secondary": "#EBD6A6",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble-bell",
+      "name": "Bramble Bell",
+      "title": "Market candymaker",
+      "personality": "Cheerful, generous, and incapable of telling a short story about sugar.",
+      "speechStyle": "“Well, sugar!” followed by a rambling comparison to a pastry.",
+      "knowledge": "The garden’s giant candy plum is a hollow prop, not edible candy, with a decorative seam flap that opens safely with something warm, something that ties and something that glitters. He hid a little bell inside it years ago, so it jingles when it rolls.",
+      "secret": "He made the prop and hid a tiny bell inside it as a joke, then forgot which one of his many bells he used.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "“Well, sugar!” is Bramble Bell’s usual opening, followed by a pastry comparison that may outlast the market queue. The market candymaker knows the friends through the peppermint stalls and their sweet-toothed Christmas visits.",
+      "wants": "He wants the market to feel merry and generous, with plenty of treats for the company and its guests.",
+      "look": {
+        "kind": "human",
+        "primary": "#A74638",
+        "secondary": "#F3C97A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-pipkin",
+      "name": "Pip Pipkin",
+      "title": "Garden caretaker",
+      "personality": "A practical, quick-footed rabbit who takes immense pride in tidy paths and untangled vines.",
+      "speechStyle": "Short observations, often followed by a nose twitch: “Not a berry. Prop. Look at the seam.”",
+      "knowledge": "Sparkles led through the candy garden towards the lake; the wide tracks were made by a rolling prop, not a person carrying the wand. The giant plum had been missing from the garden display for two days before it came rolling back.",
+      "secret": "Pip swept up a pile of glitter at the top of the lantern walk instead of reporting it, because it was clogging the garden gate hinge—which erased the last part of the trail.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip Pipkin is a quick-footed rabbit caretaker who takes tidy paths and untangled vines very seriously; a twitching nose often punctuates the shortest report. Pip is an old friend from the candy garden and its gate.",
+      "wants": "Pip wants the garden paths and gate in good order for everyone visiting the Christmas celebration.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D7B69B",
+        "secondary": "#8B5A44",
+        "accessory": "scarf",
+        "species": "rabbit"
+      }
+    },
+    {
+      "id": "oona-frost",
+      "name": "Oona Frost",
+      "title": "Stage carpenter",
+      "personality": "Inventive, dryly funny, and fussy about anything that wobbles.",
+      "speechStyle": "Matter-of-fact workshop talk: “If it has a seam, it has a plan.”",
+      "knowledge": "Her prop ledger shows the giant plum went from the garden display to the dressing room two days ago (“borrowed—M.P.”), and that her crew rolled it back down to the lake-garden storage drift after the last rehearsal. Nobody looked inside; it is far too round to carry.",
+      "secret": "She replaced a loose prop hinge with a ribbon loop; it looks suspiciously like the wand’s missing ribbon, but it is only a repair.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "At the workshop, Oona Frost has a dry answer for every wobble and a plan for anything with a seam. The stage carpenter keeps Jubilee Hall’s backstage standing on sawdust, string, and sheer stubbornness.",
+      "wants": "She wants the hall and its props ready for a safe, smooth Christmas performance.",
+      "look": {
+        "kind": "human",
+        "primary": "#46657D",
+        "secondary": "#D8E2E8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nettle-nib",
+      "name": "Nettle Nib",
+      "title": "Costume mender",
+      "personality": "Quietly observant and fond of tiny pockets; she knows where every button has been for three years.",
+      "speechStyle": "Soft, exact details: “The thread was gold. The glitter was plum. Those are not the same thing.”",
+      "knowledge": "The violet glitter at the dressing-room door is at knee height—too low to have dripped from anyone’s hand—and the wand sheds glitter whenever it is bumped. No one took the wand from there by hand.",
+      "secret": "She keeps a spare costume button in her shoe for emergencies, which makes her dance with one very lumpy foot.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Nettle Nib, the costume mender, notices tiny details and keeps track of buttons as if each has its own address. You first got to know her from the dancers’ costumes and the quiet bustle of getting ready for the show.",
+      "wants": "She wants every costume to be comfortable, presentable, and ready for its turn beneath the stage lights.",
+      "look": {
+        "kind": "human",
+        "primary": "#75568A",
+        "secondary": "#F0E1C7",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle-Joker",
+    "pranks": [
+      "Swap the group’s cocoa labels so every mug claims to be ‘mystery flavour’ (they are all cinnamon).",
+      "Leave a tiny paper crown on the clue board with ‘I AM THE BOSS OF SPARKLES’ written inside.",
+      "Make a harmless prop bell jingle whenever someone says ‘wand’ by secretly tapping it from behind a curtain."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Wand That Wasn’t There",
+      "zone": "cottage",
+      "locationName": "The Frosted Mirror Dressing Room",
+      "ambience": "morning",
+      "event": "The dressing-room windows are laced with frost, and a row of costume sleeves sways gently whenever the old radiator coughs. Maribel reaches for the wand on the mirror hook for her first cue—and finds only its ribbon loop, the knot slipped open. A single violet sparkle twinkles on the floor beside a cocoa ring, as if the missing wand has politely left a calling card.",
+      "goal": "Search the Frosted Mirror Dressing Room and gather the company’s first accounts of the missing wand.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Dressing-Room Sweep",
+          "kind": "hidden",
+          "story": "The performers’ dressing room is a festive jumble of feathered cuffs, warm mugs, and half-fastened costumes. Find the listed props and traces before the company tidies them away.",
+          "instructions": "Search the room for each named object and tap it when found. Find at least 8 of the 10 items to earn the clue.",
+          "winText": "Find eight objects, including the violet ribbon and the glittering trace.",
+          "scale2": "Use the same room and items, but highlight two objects at the start and allow extra search time.",
+          "scale6": "Split into two search teams; add two extra harmless props and shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "A busy dressing room holds the first traces of the wand’s disappearance among costumes, mugs, and rehearsal clutter.",
+          "data": {
+            "room": "The Frosted Mirror Dressing Room",
+            "items": [
+              {
+                "name": "violet ribbon loop",
+                "asset": "ribbon"
+              },
+              {
+                "name": "cocoa mug with a lipstick mark",
+                "asset": "mug"
+              },
+              {
+                "name": "silver hand mirror",
+                "asset": "mirror"
+              },
+              {
+                "name": "plum-coloured costume button",
+                "asset": "button"
+              },
+              {
+                "name": "folded rehearsal note",
+                "asset": "note"
+              },
+              {
+                "name": "small stage bell",
+                "asset": "bell"
+              },
+              {
+                "name": "pine sprig in a boot",
+                "asset": "pinecone"
+              },
+              {
+                "name": "brass costume key",
+                "asset": "key"
+              },
+              {
+                "name": "sugar cookie crumb",
+                "asset": "cookie"
+              },
+              {
+                "name": "glittering star ornament",
+                "asset": "star"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Dressing-Room Rhyme",
+          "kind": "riddle",
+          "story": "Maribel remembers a little rhyme she made up while warming her voice, but the last line has gone missing. Solve it together before she invents a much worse version.",
+          "instructions": "Read the riddle and type the object or place that best completes its meaning. A gentle hint is available if the company gets stuck.",
+          "winText": "Name the place where the wand was last set.",
+          "scale2": "Give the pair the hint immediately and accept a broader answer.",
+          "scale6": "Let each player suggest one answer, then vote on the group’s final entry.",
+          "meterReward": 8,
+          "why": "Maribel’s half-remembered rhyme may help the friends pin down where the wand was last set.",
+          "data": {
+            "riddle": "I show your face but keep no name, I catch the light but hold no flame. Beside me ribbons wait in rows—where did the wand rest before the shows?",
+            "answer": "mirror",
+            "accept": [
+              "mirror",
+              "the mirror",
+              "looking glass",
+              "glass",
+              "dressing mirror"
+            ],
+            "hint": "It is the thing Maribel checked her costume in."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Accounts Before Curtain",
+          "kind": "quiz",
+          "story": "The dancers remember the morning in different beats: a bell, a door, a glimmer, and one very loud sneeze. Tansy is certain she saw a streak of violet glitter at the dressing-room threshold, and nobody saw anyone carry the wand away. Sort the reliable details from the rosy exaggerations.",
+          "instructions": "Answer the questions about the accounts you’ve heard so far.",
+          "winText": "Get at least three of four questions right to establish where the wand was last seen and which way its sparkle went.",
+          "scale2": "Use three questions and pass with two correct.",
+          "scale6": "Answer all four as a group, but require unanimous agreement on each before locking it in.",
+          "meterReward": 10,
+          "why": "The company’s different recollections need sorting before guesses start dancing ahead of the facts.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did Maribel last set the wand?",
+                "options": [
+                  "Beside the dressing-room mirror",
+                  "On the market fountain",
+                  "In the frozen lake",
+                  "Inside the costume trunk"
+                ],
+                "answer": 0,
+                "explain": "Maribel remembers placing it beside the mirror before rehearsal."
+              },
+              {
+                "q": "What was found on the floor?",
+                "options": [
+                  "A blue feather",
+                  "A violet sparkle",
+                  "A silver key",
+                  "A peppermint wrapper"
+                ],
+                "answer": 1,
+                "explain": "The first trace was a violet sparkle beside a cocoa ring."
+              },
+              {
+                "q": "What did Tansy see near the threshold?",
+                "options": [
+                  "A streak of violet glitter",
+                  "A trail of wet footprints",
+                  "A dropped bell",
+                  "A broken star"
+                ],
+                "answer": 0,
+                "explain": "Tansy saw the glitter at the dressing-room threshold."
+              },
+              {
+                "q": "Did anyone report seeing the wand carried away by hand?",
+                "options": [
+                  "Yes, by Bram’s apprentice",
+                  "Yes, by a dancer",
+                  "No",
+                  "Only after the curtain rose"
+                ],
+                "answer": 2,
+                "explain": "No one saw anyone take it; the clues suggest it moved another way."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The wand was hanging beside the mirror until its ribbon knot slipped. The violet glitter leading out of the door sits at knee height—far too low for a hand—so the wand left the room low to the ground, not in anyone’s pocket.",
+      "twist": "Outside the stage door, the knee-high glitter carries on along the lane towards the market, running neatly beside a wide, shallow groove in the snow. Bramble Bell sniffs the air and insists the trail “smells like a very promising tart.”",
+      "vote": {
+        "question": "Where should the company follow the next sparkle?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Bramble at the market",
+            "outcome": "Bramble produces a map of the candy garden and three unrelated cookie recipes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search every costume pocket",
+            "outcome": "The search finds four buttons, two crumbs, and a pocket-sized argument about laundry.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Follow the glitter outside",
+            "outcome": "The group follows the glitter and the groove towards the market, though someone’s scarf gets a dramatic billowing moment.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Candy-Garden Trail",
+      "zone": "market",
+      "locationName": "Peppermint Market and the Candy Garden Gate",
+      "ambience": "afternoon",
+      "event": "The market smells of toasted nuts and orange peel; its lanterns sway above stalls stacked with ribbon-tied sweets. Beyond the last stall, tiny violet flecks wind through the candy garden, where sugar leaves rattle in the breeze. Pip the rabbit points to the tracks and says, “Not a berry. Prop. Look at the seam.”",
+      "recap": "In the dressing room, the friends found the wand’s empty ribbon loop on the mirror hook and a line of knee-high glitter leading out of the door. Outside, the glitter ran beside a wide groove in the snow towards the market.",
+      "goal": "Follow the sparkle trail through the peppermint market and candy garden, and compare the marks along the way.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Path to the First Sparkle",
+          "kind": "route",
+          "story": "The garden paths fork between peppermint hedges and plum-coloured shrubs. Connect the market entrance to the first sparkling marker without leaving the tiled path.",
+          "instructions": "Rotate or slide tiles to link Market Gate to Violet Sparkle and earn the route clue.",
+          "winText": "Connect Market Gate to Violet Sparkle with an unbroken path.",
+          "scale2": "Use a smaller, simpler layout and give the pair extra time.",
+          "scale6": "Divide into two teams to plan alternate routes, then let the group choose one; add a few more movable tiles.",
+          "meterReward": 12,
+          "why": "The garden’s branching paths make it important to trace how the sparkle moves beyond the market entrance.",
+          "data": {
+            "gridSize": 4,
+            "from": "Market Gate",
+            "to": "Violet Sparkle"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Who Left These Marks?",
+          "kind": "match",
+          "story": "The garden floor is stamped with odd little signs: a tiny paw, a curved leaf, and a round dent that looks much too large for a rabbit. Match each mark to its most likely source.",
+          "instructions": "Drag each trail mark to its unique source. Pair all six correctly to earn Pip’s observation.",
+          "winText": "Match every trail mark to its source.",
+          "scale2": "Use four pairs first; reveal the remaining two after the first four are matched.",
+          "scale6": "Split the six pairs among three duos, then compare the matches as a group.",
+          "meterReward": 10,
+          "why": "Different marks crowd the garden trail, and telling them apart helps the friends understand what has passed through.",
+          "data": {
+            "theme": "Candy-garden trail marks and their sources",
+            "pairs": [
+              {
+                "a": "Tiny pawprint",
+                "b": "Pip the rabbit"
+              },
+              {
+                "a": "Curved sugar-leaf mark",
+                "b": "Windblown candy leaf"
+              },
+              {
+                "a": "Wide round dent",
+                "b": "Rolling plum prop"
+              },
+              {
+                "a": "Thread caught on a thorn",
+                "b": "Costume fringe"
+              },
+              {
+                "a": "Violet glitter fleck",
+                "b": "The wand’s trail"
+              },
+              {
+                "a": "Little brass jingle mark",
+                "b": "Bramble’s prop bell"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Catch the Floating Sparkles",
+          "kind": "catch",
+          "story": "A gust lifts violet sugar-sparkles into the air while sugared acorns tumble from the candy-garden oaks after them. Catch the sparkles for the trail; let the acorns drop past.",
+          "instructions": "Catch 12 falling sugar-plum sparkles and avoid the sugared acorns before time runs out. The round lasts 45 seconds.",
+          "winText": "Catch at least 12 sparkles without collecting too many sugared acorns.",
+          "scale2": "Lower the target to 8 and give the pair extra time.",
+          "scale6": "Players take turns in quick shifts; raise the target to 18 and shorten the round slightly.",
+          "meterReward": 12,
+          "why": "The breeze lifts the garden’s sparkles into the air, giving the company a chance to follow their fluttering trail.",
+          "data": {
+            "catchItem": "star",
+            "avoidItem": "acorn",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The marks show that a large round prop rolled from the market into the candy garden, and the violet glitter runs alongside it the whole way. The brass jingle marks come from Bramble’s old bell—which, he admits, lives inside the giant plum prop.",
+      "twist": "Pip follows the round tracks to the top of the lantern walk that winds down to the lake garden—and stops. The trail is gone, swept as clean as a kitchen floor, and Pip’s nose twitches rather guiltily.",
+      "vote": {
+        "question": "How should the company investigate the missing prop?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Oona to trace its route",
+            "outcome": "Oona checks the prop ledger, frowns at one entry, and promises to explain it—along with a suspicious ribbon repair—tomorrow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the glitter without a map",
+            "outcome": "The group makes it to the lake eventually, after one very committed lap around a hedge.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Accuse the nearest candy stall",
+            "outcome": "Bramble offers a free cookie and a highly offended explanation of his inventory.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Steps in the Sparkle",
+      "zone": "forest",
+      "locationName": "The Lantern Rehearsal Walk",
+      "ambience": "dusk",
+      "event": "At dusk, little lanterns sway along the woods trail that winds down to the lake garden, and each gust makes their chimes answer one another. Pip owns up to sweeping a pile of glitter off the path “for the hinge’s sake,” and Tansy demonstrates a four-step turn that the remaining flecks seem to follow. Oona’s prop ledger confirms that her crew rolled the giant plum down this very path after the last rehearsal.",
+      "recap": "The garden marks showed that a large round prop had rolled from the market into the candy garden, with the glitter beside it all the way. At the top of the lantern walk, the trail vanished under a suspiciously tidy sweep.",
+      "goal": "Use the lantern walk’s chimes, dance steps, and backstage notes to follow the rolling prop’s trail.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Chime-Step Memory",
+          "kind": "sequence",
+          "story": "The dancers heard a pattern of chimes whenever the wand’s sparkle passed a lantern. Repeat the growing sequence to learn the steps that carry the trail onward.",
+          "instructions": "Listen to the chime pattern, then repeat it in the same order. Complete five rounds, beginning with a two-note pattern.",
+          "winText": "Repeat all five growing patterns correctly.",
+          "scale2": "Play four rounds and slow the pattern slightly.",
+          "scale6": "Play six rounds; players can take turns repeating one round each.",
+          "meterReward": 14,
+          "why": "The lantern chimes offer a rhythm the dancers can connect to the moving sparkle trail.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Order the Rehearsal Steps",
+          "kind": "sort",
+          "story": "Tansy demonstrates the route with four steps, though she insists the final flourish was “not a flourish, just a correction.” She shouts her notes at you instead of showing it twice.",
+          "instructions": "Arrange the four step cards using Tansy’s shouted notes. Every note must be true in your final order.",
+          "winText": "Place all four steps in the order Tansy danced them.",
+          "scale2": "Use three steps, omitting the bow, and allow extra time.",
+          "scale6": "Have each player take responsibility for one step, then review the full line together.",
+          "meterReward": 10,
+          "why": "Tansy’s rehearsal sequence gives the friends a clear pattern to compare with the trail’s turns.",
+          "data": {
+            "prompt": "Tansy’s notes: “The turn comes before the side-step. The side-step comes before the bow. The leap is never before the bow.” Put the steps in the order she danced them.",
+            "items": [
+              "Turn",
+              "Side-step",
+              "Bow",
+              "Leap"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Dancers’ Coded Note",
+          "kind": "cipher",
+          "story": "A folded note tucked into a dance shoe is written in a simple shift-code. Tansy says the dancers used it to keep backstage messages private from the audience, who once mistook a prop list for a poem.",
+          "instructions": "Each letter was shifted three forward (A became D). Step back three and enter the message in uppercase.",
+          "winText": "Decode the dancers’ note to learn what to inspect next.",
+          "scale2": "Reveal the first decoded word and allow the pair to try again without penalty.",
+          "scale6": "Let each player decode a different word, then combine the result.",
+          "meterReward": 12,
+          "why": "The dancers’ coded note may clarify what happened to the prop without relying on guesswork.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "THE PLUM ROLLED",
+            "hint": "Move each letter back three places in the alphabet (D becomes A); the note describes what the prop did."
+          }
+        }
+      ],
+      "clue": "The glitter flecks that survived Pip’s broom follow the dancers’ four-step pattern down the slope, and the coded note confirms the giant plum rolled rather than being carried. The ledger says the crew rolled it to the lake-garden storage drift.",
+      "twist": "A gust rattles the lanterns and blows Oona’s ledger page onto the trail. Two entries are underlined: “Giant plum — garden display to dressing room (borrowed, M.P.)” and, two days later, “Giant plum — dressing room back to lake storage.”",
+      "vote": {
+        "question": "What should the company do before opening the plum prop?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Oona to inspect its seam",
+            "outcome": "Oona agrees to bring her safe prop tools and explains that no force is needed.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to sweep the rest of the path",
+            "outcome": "Pip sweeps with enormous dignity and uncovers one more fleck of violet glitter, pointing straight at the lake.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Shake the plum to hear what’s inside",
+            "outcome": "A harmless bell jingles, and Bramble swears he has no idea why.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Great Plum Search",
+      "zone": "lake",
+      "locationName": "Plumshine Lake Garden",
+      "ambience": "aurora",
+      "event": "The aurora lays green and rose ribbons over Plumshine Lake, and the snow around the garden glows softly beneath the lanterns. Somewhere under last night’s drift lies the giant candy-plum prop, big as a laundry basket and dusted with violet sugar. Oona insists the group open it gently once it is found—“We are rescuing a prop, not wrestling a pudding.”",
+      "recap": "On the lantern walk, the friends matched the glitter to the dancers’ steps and decoded a note about the plum rolling. Oona’s ledger showed the plum had visited the dressing room before being rolled back to the lake garden.",
+      "goal": "Find the giant plum prop in Plumshine Lake Garden and work out how to open it gently.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dig for the Giant Plum",
+          "kind": "dig",
+          "story": "Fresh snow has drifted over the garden tiles, hiding the plum prop’s outline and a few harmless garden hazards. Tap carefully and uncover the treasure without disturbing too many tiles.",
+          "instructions": "Tap snow tiles on the 6-by-6 grid to uncover the giant candy plum. Avoid the hidden hazards and find the treasure to win.",
+          "winText": "Uncover the giant candy plum before tapping three hazards.",
+          "scale2": "Reduce the grid to 5 by 5 and use fewer hazards.",
+          "scale6": "Split the grid into three search zones and add a few hazards, keeping the same treasure location logic.",
+          "meterReward": 14,
+          "why": "Snow has hidden the garden’s bulky prop, so the friends must uncover it before they can inspect it.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "present",
+            "treasureName": "Giant candy-plum prop",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Which Plum Holds the Wand?",
+          "kind": "count",
+          "story": "A scatter of little candy plums has gathered around the giant prop, mixed in with sugared acorns, because someone used the garden display as a very peculiar storage shelf. Count the candy plums before deciding which round thing deserves a closer look.",
+          "instructions": "Count only the round candy plums; ignore the sugared acorns. Enter the total number shown.",
+          "winText": "Enter the number of candy plums around the giant prop.",
+          "scale2": "Show fewer decoy sweets and provide a slow pan of the scene.",
+          "scale6": "Add extra small sweets and let players count separate sections before combining totals.",
+          "meterReward": 10,
+          "why": "The display is full of plum lookalikes, and counting the little candy plums helps the friends rule them out and focus on the giant prop.",
+          "data": {
+            "asset": "berry",
+            "decoy": "acorn",
+            "question": "How many little candy plums are scattered around the giant prop?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Gentle Plum-Opening Mix",
+          "kind": "mix",
+          "story": "Oona has a safe, non-sticky way to loosen the prop’s decorative seal, but her note is written in her usual workshop riddles rather than as a shopping list.",
+          "instructions": "Read Oona’s note and choose exactly the three items that fit it. The wrong choices are tempting but break one of her rules.",
+          "winText": "Choose the three items that satisfy Oona’s note, then open the plum prop safely.",
+          "scale2": "Highlight one correct ingredient after the first attempt.",
+          "scale6": "Let the group discuss choices, but lock the final three together.",
+          "meterReward": 12,
+          "why": "A gentle opening mix matters because the friends need to inspect the prop without damaging it.",
+          "data": {
+            "prompt": "Choose exactly three items that follow Oona’s note.",
+            "clue": "Oona’s note: “One warm thing to soften the seal. One soft thing that ties, to lift the flap. One thing that glitters, to show the seam. Nothing metal, nothing sticky, nothing that jingles.”",
+            "ingredients": [
+              {
+                "name": "Warm cocoa mug",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Gold ribbon",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "Star sparkle",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Brass key",
+                "asset": "key",
+                "correct": false
+              },
+              {
+                "name": "Peppermint candy cane",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Small stage bell",
+                "asset": "bell",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Inside the giant plum lies Maribel’s wand, a little sticky but perfectly safe. It slipped off its ribbon loop on the mirror hook and dropped into the open plum sitting beside the dressing table, then rode inside, shedding glitter through the seam, when the crew rolled the plum back to the lake garden. No one stole it.",
+      "twist": "Maribel turns the colour of her costume and confesses: she borrowed the giant plum to hide a chipped floor tile beside her mirror, left its flap open, and forgot to tell a soul. “So technically,” she says, “I hid my own wand.” Its tip has a smudge of cocoa-coloured paint, which she calls “a very respectable plum disguise.”",
+      "vote": {
+        "question": "How should the company prepare the recovered wand for tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Nettle clean it with a soft cloth",
+            "outcome": "Nettle finds a clean costume cloth and carefully removes the paint smudge.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Polish it with cookie crumbs",
+            "outcome": "The group learns that cookie crumbs are not a polishing compound, despite Bramble’s claims.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Wrap it in a ribbon and rehearse gently",
+            "outcome": "The wand is secured, and Tansy leads one quiet run-through by the lake.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Wand Takes Its Cue",
+      "zone": "hall",
+      "locationName": "Jubilee Hall, Beneath the Glass Stars",
+      "ambience": "night",
+      "event": "Jubilee Hall glows with candlelight; frost feathers the high windows while cocoa steam curls above the audience’s scarves. Maribel raises the recovered wand, and this time its first shimmer paints a trail of tiny plum blossoms across the ceiling. The friends take their places, the dancers begin, and the lost-wand mystery becomes the best bit of backstage gossip the village has ever applauded.",
+      "recap": "The friends dug the giant plum out of the garden snow and opened it carefully. Inside was Maribel’s wand, which had fallen in beside her own mirror; now the company is ready for its Christmas performance.",
+      "goal": "Bring the company together beneath Jubilee Hall’s glass stars for a bright, joyful Christmas finale.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Finale on the Beat",
+          "kind": "rhythm",
+          "story": "The company’s finale chant has a steady pulse that helps the wand’s glow travel safely across the stage. Keep the rhythm together so every dancer catches the same sparkling cue.",
+          "instructions": "Tap on the beat of “Plum, plum, turn and glow.” Hit at least 10 of the 12 beats; the tempo is lively but friendly.",
+          "winText": "Land 10 beats or more to bring the wand’s magic to life for the finale.",
+          "scale2": "Use 8 beats and a slower tempo.",
+          "scale6": "Players take turns tapping a few beats each; keep 12 beats but slightly shorten the interval between them.",
+          "meterReward": 16,
+          "why": "The dancers need a shared beat to carry the wand’s glow safely through the finale.",
+          "data": {
+            "song": "Plum, plum, turn and glow",
+            "beats": 12,
+            "required": 10,
+            "bpm": 104
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Toast to the Company",
+          "kind": "pitch",
+          "story": "Before the curtain rises, Maribel invites the friends to offer a short toast to everyone who followed the sparkle trail. Keep it heartfelt, cheerful, and just a little bit silly.",
+          "instructions": "Write a toast of at least 12 words welcoming Maribel back and celebrating teamwork, with Christmas cheer and a nod to the wand or plum.",
+          "winText": "Write a joyful toast that welcomes Maribel, celebrates the group, and mentions the wand or the plum.",
+          "scale2": "Lower the minimum to 8 words and let the pair revise once.",
+          "scale6": "Have each player contribute one phrase, then combine them into one toast.",
+          "meterReward": 12,
+          "why": "A warm toast lets the friends welcome Maribel back to the stage and celebrate the company’s teamwork.",
+          "data": {
+            "prompt": "Give a cheerful toast welcoming Maribel back to the stage and celebrating the friends who found her wand.",
+            "criteria": "Warm, inclusive Christmas celebration; welcomes Maribel; mentions the wand or giant plum; sounds like a toast rather than an accusation.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Sketch the Sparkling Finale",
+          "kind": "sketch",
+          "story": "The final curtain call is ready, but Maribel wants a keepsake of the moment before the confetti drifts away. Draw the fairy, her glowing wand, and the delighted dancers under Jubilee Hall’s glass stars.",
+          "instructions": "Sketch the finale scene; the judge checks for the Sugar Plum Fairy, glowing wand, dancers, sparkling stage, and glass-star ceiling.",
+          "winText": "Include at least four of the five requested features in the sketch.",
+          "scale2": "Accept three features and give the pair a larger canvas.",
+          "scale6": "Each player draws one feature, then the group combines them into one shared scene.",
+          "meterReward": 14,
+          "why": "A keepsake sketch gives the company a way to remember its sparkling Christmas curtain call.",
+          "data": {
+            "subject": "The Sugar Plum Fairy leading the Christmas ballet finale in Jubilee Hall",
+            "features": [
+              "a fairy in a plum-coloured costume",
+              "a glowing wand",
+              "dancers moving together",
+              "a sparkling stage",
+              "glass stars above the hall"
+            ]
+          }
+        }
+      ],
+      "clue": "The case is solved: the wand slipped off its ribbon into the borrowed plum beside Maribel’s mirror and rode inside it all the way down to the lake garden. The empty ribbon loop, the knee-high glitter, the wide tracks and Bramble’s jingling bell all belonged to that accidental journey.",
+      "twist": "At the final bow, the harmless bell inside Bramble’s plum prop rings at exactly the wrong moment. Maribel turns it into a comic dance cue, the company follows, and the audience applauds a completely improvised extra turn.",
+      "vote": {
+        "question": "What should become the company’s new post-show tradition?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A yearly plum-prop dance",
+            "outcome": "The friends agree to give the giant plum one silly turn in every future finale.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "A cocoa-and-clue scrapbook",
+            "outcome": "The clue board becomes a scrapbook page, complete with a tiny ribbon loop and cocoa ring.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "A very serious lost-prop committee",
+            "outcome": "The committee elects Pip, who immediately adds “no glitter near the hinge” to its first rule.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Company Cheer and at least 8 Sparkle Clues, the wand shines through the finale, Maribel leads the company in a joyful final turn, and the friends celebrate with warm cocoa beneath Jubilee Hall’s glass stars.",
+    "softLoseText": "If Company Cheer falls short or the clue board is incomplete, the ballet still goes on: the dancers perform a cosy, wand-free version while Maribel leads the audience in a clapping finale. The wand is recovered safely, and the friends finish the night with cocoa, a promise to label every borrowed prop, and a standing invitation to try again next Christmas."
+  },
+  "rewards": [
+    "Violet Sparkle Trail: a harmless glitter trail cosmetic for the group’s shared board.",
+    "Plum-Puff Scarf: a soft plum-coloured scarf with tiny embroidered stars.",
+    "Jubilee Hall Curtain Call: a group photo frame with frost-patterned corners and a glowing-wand flourish."
+  ]
+}

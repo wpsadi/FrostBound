@@ -1,0 +1,822 @@
+{
+  "id": 5,
+  "title": "The Scrambled Gift-Swap List",
+  "theme": "light",
+  "tagline": "Six friends, six wishes, one goat with a paper appetite—and a gift swap that must be pieced back together.",
+  "setting": {
+    "name": "Hollyfield Farmhouse",
+    "description": "A big, creaky countryside farmhouse with quilted chairs, a wood stove, a hay-filled barn and windows feathered with frost. Clove-scented cocoa steams in chipped mugs; lanterns sway over the yard, and Clementine the goat can open nearly any door."
+  },
+  "hook": "For the friends gathered at Hollyfield Farmhouse, the annual gift swap is a week of sledding, carols and lovingly chosen surprises. The host’s folded master list holds six giver-to-receiver pairs and six private wish notes—but on the first morning, Clementine is found in the kitchen chewing paper confetti, with scraps stuck to her beard. The friends must rebuild the list without spoiling who drew whom, untangle the wishes and fix a suspicious tag mix-up before the party. The bright pink fuzzy socks, everyone agrees, must go to exactly the right person.",
+  "premise": {
+    "who": "You and your friends are gathered at Hollyfield Farmhouse for your annual Christmas gift swap: five days of sledding, carols and lovingly chosen surprises. Then Clementine the goat turns the folded master list into paper confetti, and the friends must piece it back together.",
+    "stakes": "If the list stays scrambled, carefully chosen gifts may land with the wrong friends and private wishes could be spoiled. The celebration can still be merry, but the right surprise is worth saving.",
+    "goal": "Over five days, rebuild the giver-to-receiver list, untangle the wishes and sort out a suspicious tag mix-up without ruining the surprises. Keep the clues cosy, the cocoa hot and the gifts headed to the right friends."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#D8EAF2",
+    "accent": "#B94238",
+    "glow": "#F5C96A"
+  },
+  "meter": {
+    "name": "Snowflake Spirit",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "List Fragments",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-host",
+      "name": "The Host",
+      "ability": "Once per day, check one list fragment against the farmhouse handwriting key for a free hint.",
+      "abilityKind": "reveal",
+      "emoji": "🗝️",
+      "bestFor": "Organisers who notice a familiar loop or flourish.",
+      "storyRole": "You're the friend who keeps everyone pointed towards the next warm mug and the next useful clue. Your eye for a familiar flourish matters when scraps need to be compared with the farmhouse handwriting."
+    },
+    {
+      "id": "the-goat-whisperer",
+      "name": "The Goat Whisperer",
+      "ability": "Ask three extra NPC questions per day; Clementine may answer with a scrap, a bleat or an aggressively chewed clue.",
+      "abilityKind": "chatter",
+      "emoji": "🐐",
+      "bestFor": "Animal lovers and patient question-askers.",
+      "storyRole": "You're the patient animal-lover in the group, willing to ask Clementine a question even when the answer might be a bleat and a nibble. That knack matters when a very nosy goat is close to the story."
+    },
+    {
+      "id": "the-caroller",
+      "name": "The Caroller",
+      "ability": "Once per day, take a cosy carol-and-cocoa break to restore 10 Snowflake Spirit.",
+      "abilityKind": "restore",
+      "emoji": "🎶",
+      "bestFor": "Music lovers who can calm a room full of frantic wrappers.",
+      "storyRole": "You're the friend who can turn a tense room into a singalong, preferably with cocoa nearby. Your knack matters when the group needs a cosy pause and a little Christmas cheer."
+    },
+    {
+      "id": "the-snoop",
+      "name": "The Snoop",
+      "ability": "Once per day, pin a private note or photo of any wish clue to the shared board without revealing whose wish it is.",
+      "abilityKind": "snapshot",
+      "emoji": "🔎",
+      "bestFor": "Sneaky-but-kind players who respect the spoiler rule.",
+      "storyRole": "You're the careful note-keeper who likes clues visible to the group but private wishes protected. That instinct matters when the friends need to compare discoveries without giving away a gift."
+    },
+    {
+      "id": "the-wrapper",
+      "name": "The Wrapper",
+      "ability": "Double the meter reward on sequence, rhythm or catch activities by turning flurries into a tidy little routine.",
+      "abilityKind": "double",
+      "emoji": "🎀",
+      "bestFor": "Crafty players with quick hands and a talent for bows.",
+      "storyRole": "You're the crafty friend who can make ribbon, paper and a flurry of hands behave like a tidy routine. Your knack matters when wrapping-room chaos threatens to become a festive paper storm."
+    },
+    {
+      "id": "the-logician",
+      "name": "The Logician",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight; once per event, fill one deduction-grid cell for free.",
+      "abilityKind": "scout",
+      "emoji": "🧩",
+      "bestFor": "Puzzle lovers who enjoy finding the one clue everyone else missed.",
+      "storyRole": "You're the puzzle-minded friend who enjoys sorting a muddle one detail at a time. Your knack matters when the list, the wishes and the group’s deductions need patient untangling."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Host of Hollyfield",
+      "personality": "Warm, capable and mortified that the list was left within goat reach.",
+      "speechStyle": "Speaks in brisk, affectionate instructions: “Mittens first, mysteries second.”",
+      "knowledge": "Kept the master list and handwriting key. Knows the list had six giver-receiver pairs, and that its folded inner panel protected the wish notes.",
+      "secret": "She accidentally drew her own name as giver; she meant to fix it quietly, not hide a clue.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Bellweather hosts the friends at Hollyfield, briskly shepherding mittens, mugs and plans with the affectionate order of someone who knows where the spare blankets live.",
+      "wants": "She wants the friends to enjoy a warm, well-organised Christmas swap, with time for cocoa between the cheerful chaos.",
+      "look": {
+        "kind": "human",
+        "primary": "#9D3E36",
+        "secondary": "#E8C88E",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thistle",
+      "name": "Pip Thistle",
+      "title": "Barn-and-Sled Fixer",
+      "personality": "Restless, cheerful and permanently carrying one tool too many.",
+      "speechStyle": "Fast, with sound effects: “Whizz, clunk, solved!”",
+      "knowledge": "Saw Clementine nose into the barn; knows the old sled’s runners catch scraps on their way downhill.",
+      "secret": "Practised wrapping a lopsided parcel for Mara and is embarrassed by its resemblance to a turnip.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Thistle keeps the barn and sleds in working order, usually with a tool in hand and a sound effect ready: “Whizz, clunk, solved!” Visits to the yard are never quiet.",
+      "wants": "Pip hopes the sleds are ready for a smooth run and that the Christmas plans leave room for a little tinkering.",
+      "look": {
+        "kind": "human",
+        "primary": "#557A56",
+        "secondary": "#D7A65B",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Wish-Note Poet",
+      "personality": "Thoughtful, observant and fond of making ordinary errands sound legendary.",
+      "speechStyle": "Uses gentle metaphors and says “for the plot” when she is curious.",
+      "knowledge": "Recognises three recovered wish fragments: a cookbook, ice skates and a request for something purple and warm.",
+      "secret": "Her own wish is a purple scarf, but she refuses to confirm whose note it was.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Juniper Vale brings a poet’s eye to ordinary errands, turning a trip through the barn into an epic “for the plot.” The friends know her as a thoughtful keeper of Christmas wishes.",
+      "wants": "She wants each wish treated gently and the swap to keep its surprises until the right moment.",
+      "look": {
+        "kind": "elf",
+        "primary": "#6B7E9E",
+        "secondary": "#C5A2C0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "ollie-brindle",
+      "name": "Ollie Brindle",
+      "title": "Carolling Cocoa Seller",
+      "personality": "Sociable, dramatic and convinced every problem improves with a harmony.",
+      "speechStyle": "Sings the last word of a sentence whenever he can get away with it.",
+      "knowledge": "Remembers the friends’ hobby hints and can tell which scraps were carried to the hill on the sled.",
+      "secret": "He swapped two harmless practice tags while learning ribbon knots, then put them back; he did not alter the master list.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Ollie Brindle sells cocoa and leads carols, often singing the last word of a sentence just to see if anyone joins in. The friends can find him where the mugs and music gather.",
+      "wants": "He wants the friends’ Christmas to have good harmonies, warm cocoa and a happy crowd around the carol sheets.",
+      "look": {
+        "kind": "human",
+        "primary": "#A64D3B",
+        "secondary": "#F1D99B",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "clementine",
+      "name": "Clementine",
+      "title": "The Very Nosy Goat",
+      "personality": "Bold, curious and deeply pleased whenever a door opens.",
+      "speechStyle": "Communicates in impatient bleats, hoof taps and paper-chewing pauses.",
+      "knowledge": "Nibbled the list and carried wish scraps to the barn. A few scraps are stuck under the old sled’s wooden runner.",
+      "secret": "She likes carrot ends, ribbon loops and the sound of people saying her name; she did not deliberately sabotage the swap.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Clementine, the very nosy goat, is a bold, door-opening regular around Hollyfield; she communicates through impatient bleats, hoof taps and long pauses that may involve chewing.",
+      "wants": "She wants doors opened, ribbon loops inspected and carrot ends considered for sharing—preferably in that order.",
+      "look": {
+        "kind": "animal",
+        "primary": "#E6D7B9",
+        "secondary": "#754D39",
+        "accessory": "scarf",
+        "species": "hoofed"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tag-Twiddler",
+    "pranks": [
+      "Once a day, secretly switch two harmless practice gift tags or add a doodled goat moustache to a decoy wish.",
+      "On Day 5, admit the prank if caught; the prankster wears the Goat Hat for the swap and the group gains 10 Snowflake Spirit.",
+      "day1"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Nibbled List",
+      "zone": "cottage",
+      "locationName": "Clover-Kettle Kitchen",
+      "ambience": "morning",
+      "event": "Clementine stands amid paper confetti, chewing with the serene confidence of a goat who believes she has improved the décor. Frost feathers the kitchen windows, cocoa steams beside a cooling clove cake, and Mara lays out every salvageable scrap on the table. “Mittens first, mysteries second,” she says, while Clementine tries to eat the handwriting key.",
+      "goal": "Gather the kitchen scraps, recover what you can from Clementine and learn how the farmhouse handwriting key works.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Scrap Scramble",
+          "kind": "sort",
+          "story": "Seven ragged list scraps lie across the kitchen table, their torn edges like a very small, very rude jigsaw. The kettle whistles as the friends try to restore the list’s heading before Clementine returns.",
+          "instructions": "The last word of each scrap repeats at the start of the next. Start with the scrap whose first word appears nowhere else.",
+          "winText": "Rebuild the whole heading from the seven scraps.",
+          "scale2": "Use six scraps and allow extra time to compare edges together.",
+          "scale6": "Use ten scraps and split into two teams; combine the finished lines at the table.",
+          "meterReward": 10,
+          "why": "Sorting the torn lines gives the friends a first readable shape of the list before Clementine can redecorate the table.",
+          "data": {
+            "prompt": "Match the torn edges: the last word of each scrap is repeated at the start of the next one. Begin with the only scrap whose first word appears nowhere else.",
+            "items": [
+              "THE MASTER LIST",
+              "LIST HOLDS SIX PAIRS",
+              "PAIRS OF GIVERS",
+              "GIVERS AND RECEIVERS",
+              "RECEIVERS KEEP WISHES",
+              "WISHES STAY PRIVATE",
+              "PRIVATE UNTIL SWAP DAY"
+            ]
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Goat Chase",
+          "kind": "catch",
+          "story": "Clementine trots through the snowy yard, leaving hoofprints between the woodpile and the lantern post. Each time she skids around a corner, a paper scrap flutters loose from her beard.",
+          "instructions": "Catch 8 falling List Fragments within 60 seconds while avoiding the carrots Clementine tosses as decoys.",
+          "winText": "Catch 8 List Fragments before the timer ends.",
+          "scale2": "Take turns steering the basket and call out the carrots for each other.",
+          "scale6": "Split into a herding team that calls out carrots and a catching team that steers.",
+          "meterReward": 12,
+          "why": "Clementine’s dash through the snowy yard offers a chance to collect scraps she has carried along for the ride.",
+          "data": {
+            "catchItem": "note",
+            "avoidItem": "carrot",
+            "target": 8,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Handwriting Key",
+          "kind": "cipher",
+          "story": "Mara’s alphabet sheet is smudged with cocoa and decorated with one suspicious hoofprint. The surviving marks still make a message, if the friends compare each letter with her loopy key.",
+          "instructions": "Decode the host’s nibbled handwriting using the key and enter the revealed three-word phrase.",
+          "winText": "Decode the whole message.",
+          "scale2": "Reveal the first word and decode four words total.",
+          "scale6": "Split the alphabet key between two groups and decode seven words total.",
+          "meterReward": 14,
+          "why": "Mara’s loopy handwriting key can make the surviving marks legible, and the message itself is a reminder about the gift swap’s golden rule.",
+          "data": {
+            "cipherType": "symbols",
+            "plaintext": "KEEP WISHES PRIVATE",
+            "hint": "The key maps each doodle to one letter; the message reminds you not to reveal who drew whom."
+          }
+        }
+      ],
+      "clue": "Two giver-to-receiver pairs are confirmed on the shared board. The list has six pairs, and the wishes must stay private while the remaining scraps are found.",
+      "twist": "A bell jingles in the barn. Clementine has slipped inside, where the wish notes are tucked among the hay bales.",
+      "vote": {
+        "question": "Where should the friends search first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The barn hayloft",
+            "outcome": "The group prepares lanterns and finds the safest path through the hay; the search begins with a useful lead.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "The wrapping room",
+            "outcome": "The friends tidy the ribbon table ahead of time, though they find only a lonely button.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Follow Clementine’s hoofprints",
+            "outcome": "Everyone follows her tracks in a ridiculous loop around the woodpile; the laughter lifts spirits, but the detour costs time.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Wish Detectives",
+      "zone": "market",
+      "locationName": "Hollyfield Barnyard Market",
+      "ambience": "afternoon",
+      "event": "The barn smells of hay, apple peel and warm wood, while sled runners hang overhead like sleeping fish. Clementine’s hoofprints zigzag between the bales, and wish notes peek from straw in crooked little corners. Juniper asks everyone to keep the clues general: nobody should have to announce whose gift they drew.",
+      "recap": "Clementine left the kitchen in a confetti-worthy state, and the friends salvaged scraps and learned to read Mara’s handwriting key. The list has six pairs, but there are still wishes to find and keep private.",
+      "goal": "Search the barn, connect recovered wishes with their receivers carefully and act out clues without naming anyone.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Hay Bale Search",
+          "kind": "hidden",
+          "story": "The barn’s hay bales form a maze under strings of warm lanterns; a mitten is wedged where no mitten belongs. Six wish scraps are scattered through the clutter.",
+          "instructions": "Search the barn scene for the named items—six wish scraps plus the decoy carrot Clementine hid. Find at least five of the seven.",
+          "winText": "Find at least five wish scraps.",
+          "scale2": "Find four scraps and reveal one extra highlight.",
+          "scale6": "Split into two teams; search for seven scraps across both sides of the barn.",
+          "meterReward": 15,
+          "why": "Searching the lantern-lit hay bales matters because the scattered wish notes may be tucked anywhere in the barn clutter.",
+          "data": {
+            "room": "Hollyfield barn: hay bales, a tipped sled, apple baskets and swaying lanterns.",
+            "items": [
+              {
+                "name": "Cookbook wish scrap",
+                "asset": "book"
+              },
+              {
+                "name": "Ice-skates wish scrap",
+                "asset": "boot"
+              },
+              {
+                "name": "Purple and warm wish scrap",
+                "asset": "scarf"
+              },
+              {
+                "name": "Clementine’s nibbled corner",
+                "asset": "note"
+              },
+              {
+                "name": "Ribbon-marked fragment",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Clove-smudged wish scrap",
+                "asset": "letter"
+              },
+              {
+                "name": "Decoy carrot under a bale",
+                "asset": "carrot"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Twenty Questions, Holiday Edition",
+          "kind": "quiz",
+          "story": "Ollie offers cocoa while the friends sort out which hobby hints match which recovered wishes. The barn door thumps in the wind, and each answer must protect the gift-swap surprise.",
+          "instructions": "Ask yes-or-no questions about hobbies and likes to match wishes to receivers. The supplied questions give fair clues.",
+          "winText": "Correctly match three wishes to their receivers.",
+          "scale2": "Match two wishes and discuss the clues together without a question limit.",
+          "scale6": "Match four wishes; split the questions between two teams before sharing answers.",
+          "meterReward": 16,
+          "why": "The friends’ hobby hints can help connect wishes with receivers while leaving the gift-swap surprise intact.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which friend’s wish is a cookbook? Mara likes trying new recipes, and no one else mentioned cooking.",
+                "options": [
+                  "Mara",
+                  "Pip",
+                  "Juniper",
+                  "Ollie"
+                ],
+                "answer": 0,
+                "explain": "Mara’s recipe experiments are the hobby clue."
+              },
+              {
+                "q": "Who wished for ice skates? Pip has been practising turns on the frozen lake.",
+                "options": [
+                  "Mara",
+                  "Pip",
+                  "Juniper",
+                  "Ollie"
+                ],
+                "answer": 1,
+                "explain": "Pip’s skating practice points to the skates."
+              },
+              {
+                "q": "Whose wish says “something purple and warm”? Juniper has been admiring purple wool.",
+                "options": [
+                  "Mara",
+                  "Pip",
+                  "Juniper",
+                  "Ollie"
+                ],
+                "answer": 2,
+                "explain": "The purple-wool hint identifies Juniper’s wish."
+              },
+              {
+                "q": "Who asked for a small hand drum? Ollie keeps time during carols.",
+                "options": [
+                  "Mara",
+                  "Pip",
+                  "Juniper",
+                  "Ollie"
+                ],
+                "answer": 3,
+                "explain": "Ollie is the caroller who keeps a beat."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Wish Charades",
+          "kind": "pitch",
+          "story": "A recovered note has only a drawing of a steaming mug, a crooked book and a question mark. The friends take turns acting out a wish without saying its owner’s name.",
+          "instructions": "Act out a recovered wish silently while the others guess it. Keep the receiver secret.",
+          "winText": "The group correctly guesses four wishes within two minutes.",
+          "scale2": "Guess three wishes and allow extra time for each turn.",
+          "scale6": "Split into two teams and aim for four correct guesses in total.",
+          "meterReward": 10,
+          "why": "Acting out a wish lets the group recognise its meaning without saying whose surprise it belongs to.",
+          "data": {
+            "prompt": "Act out a recovered wish without speaking or naming its owner: cookbook, ice skates, purple scarf or hand drum.",
+            "criteria": "The group identifies the acted-out wish from the known recovered clues; accept a clear mime or a written guess.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "Three wishes are matched: Mara’s cookbook, Pip’s ice skates and Juniper’s request for something purple and warm. The wishes belong to receivers, not to the friends who happen to be holding the scraps.",
+      "twist": "A gift tag reading “To: ?” turns up pinned to a bright purple scarf in the wrapping room. Its ribbon is tied with an unusually neat double loop.",
+      "vote": {
+        "question": "What should the friends do with the purple scarf tag?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pin it to the shared board as an unknown clue",
+            "outcome": "The scarf stays out of the gift pile while Juniper’s wish is protected and the tag can be compared later.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Juniper privately whether the scarf suits her",
+            "outcome": "Juniper smiles and says, “For the plot,” but keeps the owner secret; the group learns to ask more carefully.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Give the scarf to Clementine as a goat-sized cape",
+            "outcome": "Clementine looks magnificent for three seconds, then eats the tag; it is funny, but the clue needs rewriting.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Wrapping Room Chaos",
+      "zone": "cottage",
+      "locationName": "The Ribbon-and-Tape Room",
+      "ambience": "dusk",
+      "event": "The spare room is buried under paper, ribbon and tape; a pine-green bow hangs from the lampshade like it gave up halfway. Several gifts have lost their tags, and two practice parcels appear to have swapped places. Pip insists the room only looks messy because “the paper is staging a coup.”",
+      "recap": "The barn search turned up wish scraps, and the friends began matching wishes without announcing their owners. A tag marked for an unknown recipient appeared on a purple scarf, so the group kept it aside for comparison.",
+      "goal": "Match the gift tags, wrap practice parcels and follow the ribbon message to the next useful place.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Tag Match",
+          "kind": "match",
+          "story": "Five untagged gifts sit in a row beneath the frosty window, each with a clue about its shape or the person who would love it. The friends must restore the tags without exposing the secret giver list.",
+          "instructions": "Match each gift to its receiver using the clues, then drag the pairs together.",
+          "winText": "Correctly match all five gifts and receivers.",
+          "scale2": "Use four gifts and reveal one deduction clue.",
+          "scale6": "Use six gifts and divide the clue cards between two teams.",
+          "meterReward": 16,
+          "why": "Matching gifts and tags helps the friends restore order without exposing the secret giver list.",
+          "data": {
+            "theme": "Gift shape and hobby clues uniquely identify the receiver.",
+            "pairs": [
+              {
+                "a": "Round cookbook parcel",
+                "b": "Mara, who loves trying recipes"
+              },
+              {
+                "a": "Long narrow skate guards",
+                "b": "Pip, who practises skating"
+              },
+              {
+                "a": "Soft purple wool bundle",
+                "b": "Juniper, who wished for something purple and warm"
+              },
+              {
+                "a": "Small hand drum box",
+                "b": "Ollie, who keeps carol time"
+              },
+              {
+                "a": "Clementine’s carrot tin",
+                "b": "Clementine, who is not a swap receiver"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Speed Wrap",
+          "kind": "sequence",
+          "story": "Mara sets out tissue paper, tape and bows while the wood stove ticks gently behind her. A loose roll of ribbon keeps escaping the table like a very festive snake.",
+          "instructions": "Repeat the wrapping sequence in order: fold the paper, add tape, tie the bow.",
+          "winText": "Complete all four rounds of the wrapping sequence in the right order.",
+          "scale2": "Wrap two gifts and allow extra time between steps.",
+          "scale6": "Play as a relay in two teams, with each player completing one step.",
+          "meterReward": 15,
+          "why": "A calm wrapping routine can keep runaway ribbon and scattered parcels from making the room even more confusing.",
+          "data": {
+            "instrument": "ornaments",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Ribbon Code",
+          "kind": "cipher",
+          "story": "A ribbon trail runs from the table to the old sled sketch pinned above the door. Mara’s colour key turns the knots and loops into a short instruction.",
+          "instructions": "Decode the ribbon-colour message using the cipher hint.",
+          "winText": "Decode the instruction that tells the friends where to look next.",
+          "scale2": "Reveal the first word and allow a second hint.",
+          "scale6": "Decode in two groups and compare answers before entering the phrase.",
+          "meterReward": 18,
+          "why": "The ribbon-colour message gives the friends a direction to check as they search for the remaining scraps.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CHECK THE SLED",
+            "hint": "Mara shifted every letter three places forward when writing the code; shift each cipher letter back three places (F becomes C)."
+          }
+        }
+      ],
+      "clue": "Four of the six giver-to-receiver pairs are now confirmed. The purple scarf’s tag is a real clue, but the neat double loop is not proof of who tied it.",
+      "twist": "The last scraps are stuck to the underside of the old wooden sled. Tomorrow’s neighbourhood sledding race is already planned, so the friends decide to retrieve them on the hill.",
+      "vote": {
+        "question": "How should the friends prepare for tomorrow’s sled hill?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark a safe route and bring a scrap basket",
+            "outcome": "The team plans a steady run and has somewhere to keep the clues dry.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Practise carols at the cocoa stand",
+            "outcome": "Ollie leads a warm-up that sounds more like a cheerful kettle than a choir.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Challenge Clementine to a sled race",
+            "outcome": "Clementine declines to board, then steals the starting ribbon; everyone laughs, but the race plan is delayed.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Carols on the Hill",
+      "zone": "lake",
+      "locationName": "Bellwether Sled Hill",
+      "ambience": "aurora",
+      "event": "The friends reach the hill as the lake glitters beneath a ribbon of green aurora. Cocoa stands puff steam into the dusk, carol sheets flap on their clips, and the old sled rattles downhill with scraps tucked under its runner. At the bottom, Mara spots a familiar fold in the final piece of the master list—and, on one line, her own name written in both the giver and the receiver column.",
+      "recap": "The friends confirmed more pairings, found that the scarf tag needed careful checking and followed a ribbon message towards the old sled. They decided to retrieve the scraps there during the planned hill outing.",
+      "goal": "Retrieve the sled’s scraps, enjoy the hill’s carols and check the completed list carefully.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Sled Run",
+          "kind": "route",
+          "story": "The sled points down a winding hill bordered by snowmen and lanterns. List scraps skip across the snow like tiny paper sledders.",
+          "instructions": "Rotate or slide the path tiles to connect the hilltop lantern to the cocoa stand, steering the sled’s route clear of the snowmen.",
+          "winText": "Connect a safe sled route from the hilltop to the cocoa stand.",
+          "scale2": "Collect four scraps and give the pair extra time to steer.",
+          "scale6": "Split into tandem sled teams and collect five scraps between both runs.",
+          "meterReward": 18,
+          "why": "A careful sled run can bring the friends to the scraps beneath the runner while keeping the hill outing cheerful.",
+          "data": {
+            "gridSize": 5,
+            "from": "Hilltop starting lantern",
+            "to": "Cocoa stand at the foot of the hill"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Carol Swap",
+          "kind": "rhythm",
+          "story": "Ollie starts a familiar carol, but the lyric sheets have been edited with odd little replacement words. Each swapped word points to one of the recovered wishes.",
+          "instructions": "Tap the beat as the carol plays, then use the lyric hints to name the wishes.",
+          "winText": "Tap at least 10 of the 12 carol beats in time.",
+          "scale2": "Use a slower beat and require eight successful taps.",
+          "scale6": "Split the beat across two teams; each team decodes one lyric hint.",
+          "meterReward": 15,
+          "why": "Ollie’s carol gives the friends a musical way to connect lyric hints with wishes already found.",
+          "data": {
+            "song": "Ollie’s Cocoa-Carol Wish Verse",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Inconsistent Claim",
+          "kind": "fib",
+          "story": "The final scraps complete a neat row of clues, but one claim about the giver-receiver grid cannot be true. Even Clementine pauses her chewing to listen.",
+          "instructions": "Check each suspect’s claim against the clues on the shared board. Find the one that doesn’t fit.",
+          "winText": "Identify the one false claim and complete the final giver-to-receiver grid.",
+          "scale2": "Show all four confirmed pairs and allow a second review.",
+          "scale6": "Split into two teams, then compare which claim conflicts with the grid.",
+          "meterReward": 20,
+          "why": "Checking the claims against the clues helps the friends make sure the completed giver-receiver grid holds together.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "I accidentally drew myself as giver, so my gift needs a new giver before the swap.",
+                "isLie": false
+              },
+              {
+                "name": "Pip",
+                "statement": "The purple scarf wish belongs to Juniper, and the gift tag was found on that scarf.",
+                "isLie": false
+              },
+              {
+                "name": "Juniper",
+                "statement": "The final scraps confirm that all six original giver-to-receiver pairs are still valid without any replacement.",
+                "isLie": true
+              },
+              {
+                "name": "Ollie",
+                "statement": "The neat double loop is a clue worth checking, but it does not prove who tied the scarf tag.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Juniper’s claim is the inconsistent one: Mara’s own confirmed giver name cannot remain in the grid because she drew herself by accident. The group must choose a new giver for Mara’s gift; all other confirmed pairs stay intact."
+          }
+        }
+      ],
+      "clue": "The complete list is rebuilt. One surprise is that Mara drew herself by accident, so her gift needs a new giver; the old list’s other five pairings remain valid.",
+      "twist": "The friends must secretly choose a last-minute giver for Mara’s gift before tomorrow’s swap. The revealed scraps show the purple scarf belongs to Juniper, while the suspicious double loop came from Ollie’s practice wrapping—he swapped two practice tags while learning ribbon knots—not a malicious change to the real list.",
+      "vote": {
+        "question": "Who should secretly make Mara’s replacement gift?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Choose Pip, who can make a sturdy sled-side trinket",
+            "outcome": "Pip accepts the quiet mission and immediately asks whether a tiny wrench can be festive.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Choose Juniper, who can knit a little keepsake",
+            "outcome": "Juniper agrees, provided nobody calls it “plot armour.”",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Choose Ollie, who can make a carol-and-cocoa bundle",
+            "outcome": "Ollie promises a gift with “excellent harmonies and only a little cinnamon.”",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Gift Swap",
+      "zone": "hall",
+      "locationName": "Hollyfield Farmhouse Celebration Hall",
+      "ambience": "night",
+      "event": "The farmhouse glows by the wood stove, its windows bright against the snow and its rafters hung with paper stars. Clementine wears a bow and a look of immense importance as the friends gather with the rebuilt list, the last-minute gift for Mara and a tin ready to keep future lists goat-proof. One by one, gifts find their receivers, and the room fills with surprised smiles, cocoa clinks and a carol that is only slightly off-key.",
+      "recap": "The friends rebuilt the list and discovered that Mara’s gift needed a new giver. They also learned that the purple scarf belongs to Juniper, and that the neat double loop came from Ollie swapping two practice tags while learning ribbon knots, not from any change to the real list.",
+      "goal": "Make Mara’s last-minute gift, settle the practice-tag question and deliver the parcels with care.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Last-Minute Gift",
+          "kind": "mix",
+          "story": "The friends have a basket of pine cones, yarn and cookies, plus one empty parcel for Mara. The stove crackles while the group makes something warm, useful or funny enough to feel like it came from the whole farmhouse.",
+          "instructions": "Pick only the materials the clue supports and turn them into a last-minute gift.",
+          "winText": "Make a gift from exactly the three fitting materials and earn three or more heartwarming votes.",
+          "scale2": "Choose two ingredients together and allow extra time to explain the idea.",
+          "scale6": "Two teams build separate concepts; the group votes for the most heartwarming one.",
+          "meterReward": 18,
+          "why": "A handmade parcel gives the friends a warm way to make sure Mara is included in the swap.",
+          "data": {
+            "prompt": "Create a last-minute gift for Mara using the materials that suit a cosy farmhouse keepsake. It should be handmade, warm and safe to eat or display.",
+            "clue": "Use pine cones for a natural keepsake, yarn to tie or decorate it, and cookies as a sweet extra for the wood-stove evening. Do not use Clementine’s carrot or the fragile glass ornament.",
+            "ingredients": [
+              {
+                "name": "Pine cones",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Soft yarn",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Clove cookies",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Clementine’s carrot",
+                "asset": "carrot",
+                "correct": false
+              },
+              {
+                "name": "Glass snowglobe",
+                "asset": "snowglobe",
+                "correct": false
+              },
+              {
+                "name": "Loose tag from the purple scarf",
+                "asset": "tag",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Trickster Reveal",
+          "kind": "fib",
+          "story": "A practice tag has turned up with a doodled goat moustache, and the friends gather around it while Clementine inspects the evidence. The clues point to harmless wrapping-room mischief, not a change to the master list.",
+          "instructions": "Compare the statements with the earlier clues, then vote for the one person whose account does not fit.",
+          "winText": "Spot the one account that doesn’t fit the earlier clues—without accusing anyone of changing the real list.",
+          "scale2": "Read the earlier clues aloud and allow one shared hint before voting.",
+          "scale6": "Split into two teams to review the tag and timeline, then make one group vote.",
+          "meterReward": 15,
+          "why": "Checking the practice tag against earlier clues lets the friends close out the harmless wrapping-room mischief.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "The real master list was nibbled before the friends found Clementine in the kitchen.",
+                "isLie": false
+              },
+              {
+                "name": "Pip",
+                "statement": "The purple scarf wish belongs to Juniper, as the recovered wish fragment showed.",
+                "isLie": false
+              },
+              {
+                "name": "Juniper",
+                "statement": "Ollie’s double-loop practice wrapping explains why his style appeared on the tag, but it does not prove he changed the real list.",
+                "isLie": false
+              },
+              {
+                "name": "Ollie",
+                "statement": "I never swapped any practice tags in the wrapping room.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Ollie’s denial is the one that doesn’t fit: his double loop gave him away, and he did swap two practice tags while learning ribbon knots. He owns up with a sung apology—he never touched the real list or the actual receiver tags. Any goat-moustache doodles belong to the group’s Tag-Twiddler, if one is playing."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Final Deliveries",
+          "kind": "dig",
+          "story": "A soft blanket of fresh snow covers the courtyard, and the friends uncover the final delivery markers beneath it. The rebuilt list and the six wishes are ready; all that remains is to place every parcel with care.",
+          "instructions": "Dig the snow tiles to find the last delivery marker. Avoid tiles that cave in.",
+          "winText": "Uncover the final delivery marker so every parcel, including Mara’s replacement gift, can be handed over.",
+          "scale2": "Use a smaller board and only four active deliveries, with virtual friends completing the rest.",
+          "scale6": "Split the search and delivery list between two teams; reunite for the final hand-off.",
+          "meterReward": 20,
+          "why": "The final delivery markers help the friends use their rebuilt list to send each parcel towards the right receiver.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "present",
+            "treasureName": "The last delivery marker",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "Every friend gets the chance to receive a thoughtful gift matched to their wish. Clementine gets a carrot, the Trickster owns up to the practice-tag prank, and the real master list is safely rebuilt.",
+      "twist": "The friends place next year’s names into a goat-proof tin, then dance around the kitchen while Clementine tries to steal the bow from the lid. The swap ends with cocoa, a warm re-swap round for any mixed-up parcels, and a promise to keep wish notes above goat height.",
+      "vote": {
+        "question": "How should the friends close the swap?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give every gift to its matched receiver and read the wishes aloud only with permission",
+            "outcome": "The surprises land gently, the list stays private, and the room fills with the happy rustle of unwrapping.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Hold a silly re-swap round for any parcel that went astray",
+            "outcome": "The friends trade again amid giggles until every gift finds a happy home.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Let Clementine choose the last parcel by sniffing the tags",
+            "outcome": "Clementine picks the carrot tin; everyone laughs and agrees she has excellent taste but no list privileges.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "Rebuild all six giver-to-receiver pairs, keep Snowflake Spirit at 70 or higher, and deliver at least five of six gifts correctly. The farmhouse erupts in carols, cocoa and delighted wish-matching; Clementine receives a carrot and wears her bow like a medal.",
+    "softLoseText": "If the list or meter falls short, a few parcels land with the wrong friends. Nobody minds for long: the group holds a giggling re-swap round, protects every private wish and earns the Happy Accident badge for turning a muddle into a memory."
+  },
+  "rewards": [
+    "Paper Snowflake ornament",
+    "Clementine goat companion",
+    "List Fixer badge",
+    "Fuzzy Purple Scarf cosmetic",
+    "Golden Gift Tag ornament for a perfect swap"
+  ]
+}

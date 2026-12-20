@@ -1,0 +1,813 @@
+{
+  "id": 19,
+  "title": "The Frosty Postal Mix-Up",
+  "theme": "light",
+  "tagline": "Five days, a blizzard of wrong addresses, and one very determined group of friends.",
+  "setting": {
+    "name": "Bellweather Village",
+    "description": "A snug mountain village where friends gather each Christmas Eve to share supper, swap gifts, and help the little post office deliver every last letter. Its red-roofed post office smells of ink, pine needles, and cocoa; frost feathers the windows while brass lamps cast warm pools of light on the snow."
+  },
+  "hook": "On the morning of Bellweather’s Christmas gift swap, every single letter in the village has gone to the wrong house. Invitations are turning up in tool sheds, a recipe card has reached the clock tower, and one very important apology seems to be wearing a snow boot. The post team swears nobody did it on purpose, but the postmarks are smudged, the route map is in knots, and a trail of blue sealing wax leads somewhere nobody expected. You and your friends have five days to untangle it and get every letter home before the party.",
+  "premise": {
+    "who": "You and your friends gather in snug Bellweather Village each Christmas Eve to share supper, swap gifts, and help the little post office deliver every last letter. This Christmas, the gift-swap invitations have landed at the wrong houses, so the post team needs your help.",
+    "stakes": "If the mix-up lingers, the letters may miss the Christmas gathering and their heartfelt messages may arrive fashionably late. The party’s warmth depends on getting every letter where it belongs.",
+    "goal": "Across five days, untangle the wrong-house deliveries, restore the routes, and bring every letter home. Then celebrate Christmas together with the village post team."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9CBE0",
+    "accent": "#B94438",
+    "glow": "#F7C96A"
+  },
+  "meter": {
+    "name": "Village Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Delivery Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "ink-sleuth",
+      "name": "Ink-Sleuth",
+      "ability": "Once per day, ask for a free hint on any activity; your magnifying glass catches the detail everyone else missed.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy spotting small clues and keeping the mystery moving.",
+      "storyRole": "You’re the Ink-Sleuth, the friend who peers at a smudge while everyone else is still admiring the envelope. Your magnifying glass and sharp eye help the group notice small details as you sort out the mail."
+    },
+    {
+      "id": "tea-rounder",
+      "name": "Tea-Rounder",
+      "ability": "Once per day, ask three extra NPC questions; you always know who has a fresh pot and a fresh opinion.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who like talking to characters and comparing stories.",
+      "storyRole": "You’re the Tea-Rounder, the friend who can turn a warm drink into a lively conversation. You know how to draw out the post team’s opinions and keep everyone talking as the route puzzle unfolds."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy break to restore 10 Village Cheer.",
+      "abilityKind": "restore",
+      "emoji": "🫖",
+      "bestFor": "Players who keep the group upbeat when a puzzle gets fiddly.",
+      "storyRole": "You’re the Cocoa Keeper, the friend who knows when a fiddly puzzle needs a pause and a steaming mug. Your cosy breaks help the group keep its spirits up through the wintry mix-up."
+    },
+    {
+      "id": "board-curator",
+      "name": "Board Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so the group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like organising evidence and remembering details.",
+      "storyRole": "You’re the Board Curator, the friend who saves the important bits before they get buried under mittens and biscuit crumbs. Your knack for keeping notes and pictures together helps the group revisit what it has found."
+    },
+    {
+      "id": "chime-captain",
+      "name": "Chime Captain",
+      "ability": "Once per day, double the meter reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy listening closely and leading musical challenges.",
+      "storyRole": "You’re the Chime Captain, the friend who listens for the beat beneath the post office’s bustle. When bells and rhythms enter the day, your musical ear helps bring the group into time."
+    },
+    {
+      "id": "lantern-runner",
+      "name": "Lantern Runner",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy searching quickly and navigating busy scenes.",
+      "storyRole": "You’re the Lantern Runner, the friend who likes to get moving and look in every snowy corner. Your quick eye and steady navigation are handy when the letters and the weather refuse to stay put."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-quill",
+      "name": "Mara Quill",
+      "title": "Village Postmistress",
+      "personality": "Steady, kind, and quietly competitive about neat handwriting. Every December she dots her i’s with tiny snowflakes, and she has noticed that nobody else does.",
+      "speechStyle": "Clipped postal phrases, followed by a warm little laugh. Sample: “Right on the line, please. No—on the line. Lovely. Ha!”",
+      "knowledge": "She knows the outgoing mail was correctly bundled, but the route slips were shuffled after the last bell. From Day 3, she recalls seeing blue sealing wax on the map cabinet. She will gossip, fondly, that Oren jumps out of his skin every hour on the hour and has done for thirty years, and that Pip counts in his sleep.",
+      "secret": "She has been secretly writing cheerful replies to lonely residents in the village's shared holiday mailbox.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Quill runs the Bellweather Post Office with tidy hands and handwriting that is tidier still. Every December she dots her i’s with tiny snowflakes, and her clipped “Right on the line, please” always comes with a warm little laugh.",
+      "wants": "This Christmas, she wants the village mail delivered neatly so the friends can enjoy their gift swap.",
+      "look": {
+        "kind": "human",
+        "primary": "#9C4239",
+        "secondary": "#E8D8B8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-patter",
+      "name": "Pip Patter",
+      "title": "Apprentice Sorter",
+      "personality": "Bubbly, easily distracted, and devoted to counting things aloud. Has counted the post office’s floorboards (212), its biscuits (fewer every hour) and Button’s whiskers (disputed).",
+      "speechStyle": "Quick and sing-song, always counting. Sample: “One, two, three—oh, that one’s upside down! Four, five—sorry, Button, you are not a parcel.”",
+      "knowledge": "Pip remembers sorting letters by house colour, not street name, just before the first snow gust rattled the shutters. From Day 2, Pip remembers a stack of blue envelopes was moved beside the drying rack. Pip will proudly share that the post office has 212 floorboards and that the third from the stove squeaks in B flat.",
+      "secret": "Pip has been practising calligraphy on scrap envelopes and is embarrassed that some look like official route slips.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Patter is the bubbly apprentice sorter at the busy sorting table, and counts everything out loud: floorboards, biscuits, and Button’s whiskers, a figure the cat disputes. “One, two, three—oh, that one’s upside down!”",
+      "wants": "Pip wants to help the postal team get the Christmas mail sorted and make a good impression as an apprentice.",
+      "look": {
+        "kind": "elf",
+        "primary": "#52794D",
+        "secondary": "#F0C9A8",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "tamsin-tallow",
+      "name": "Tamsin Tallow",
+      "title": "Candle-Maker and Route Runner",
+      "personality": "Practical, brisk, and secretly sentimental about the letters people send. Always smells faintly of her latest candle; this week it’s a failed batch that smells of burnt toast and regret.",
+      "speechStyle": "Dry observations with a soft finish. Sample: “Snow is a poor filing cabinet. Wind is a worse postman. Candle?”",
+      "knowledge": "She saw a loose map flap blow towards the clock tower and noticed the blue wax came from her shop's winter-blue sealing kit. From Day 4, she can identify its distinctive notch: a tiny crescent pressed into each seal. She will happily describe her candle range, including Pine Morning, Grandma’s Cardigan, and the regrettable Burnt Toast.",
+      "secret": "She borrowed the post office's sled to deliver a candle to the lake cottage and forgot to return its brass bell.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tamsin Tallow makes candles and runs routes, so she knows every snowy path as well as every market stall. She always smells faintly of her newest candle; this week’s failed batch smells of burnt toast and regret. Her observations are brisk, but they soften at the end: “Snow is a poor filing cabinet.”",
+      "wants": "She wants the village’s Christmas deliveries to go smoothly and the letters people send to reach the right hands.",
+      "look": {
+        "kind": "human",
+        "primary": "#C48555",
+        "secondary": "#355947",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "oren-tick",
+      "name": "Oren Tick",
+      "title": "Clock-Tower Keeper",
+      "personality": "Fussy about punctuality, generous with warm buns, and startled by his own clock every hour, on the hour, after thirty years.",
+      "speechStyle": "Everything comes with a time. Sample: “At precisely—well, nearly—three o’clock. AH! Oh. Oh, that was the clock. Bun?”",
+      "knowledge": "A bundle of letters arrived at the tower by mistake. From Day 2, he recalls one envelope had a postmark rubbed into a crescent shape; from Day 3, he remembers hearing the route bell ring twice during a single delivery round.",
+      "secret": "He has been quietly adjusting the village clock to give his late-running friends a few extra minutes.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Oren Tick has kept the clock tower for thirty years and still jumps every time it strikes the hour. He is generous with warm buns and gives a time check in every conversation: “At precisely—well, nearly—three o’clock.”",
+      "wants": "Oren wants the village clocks and Christmas plans to stay on schedule, or at least close enough for warm buns.",
+      "look": {
+        "kind": "human",
+        "primary": "#56677B",
+        "secondary": "#E2B763",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "nell-snowdrop",
+      "name": "Nell Snowdrop",
+      "title": "Lake-Side Baker",
+      "personality": "Cheerful, observant, and inclined to feed anyone asking a question. Talks to her bread dough when it is being stubborn.",
+      "speechStyle": "Bakes her sayings into conversation. Sample: “Let that thought rise a little, love. Bun? Buns help thinking. That’s science.”",
+      "knowledge": "She found two letters tucked beneath her flour sack and remembers the route labels were damp, not torn. From Day 3, she says the blue seals were still sticky when the letters arrived. She gossips that every year someone posts a secret, beautifully handwritten reply to anybody who writes to the shared holiday mailbox, and the whole village has a theory about who it is.",
+      "secret": "She has been making a surprise batch of cinnamon buns for the postal team and hiding them from the village's overenthusiastic taste-testers.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Nell Snowdrop is the cheerful lake-side baker. Ask her a question and something fresh from the oven comes with the answer, and when the dough is being stubborn she has a quiet word with it.",
+      "wants": "Nell wants the postal team and their friends to have something warm and festive to share this Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#D27658",
+        "secondary": "#F3E3C7",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "button",
+      "name": "Button",
+      "title": "Post Office Cat",
+      "personality": "Regal, sleepy, and convinced every warm parcel is a throne. Has never once caught the ribbon she chases and considers this a matter of choice.",
+      "speechStyle": "Mostly slow blinks and tiny chirps; the postal team translates confidently. Sample: (slow blink) “Mrrp.” Pip’s translation: “Her Majesty requests a warmer parcel.”",
+      "knowledge": "Button knocked the map cabinet open while pursuing a ribbon. From Day 3, the cat's pawprints show a short path from the cabinet to the drying rack; from Day 4, the ribbon was found looped around the cabinet's latch.",
+      "secret": "Button has been napping on the warmest outgoing mail and is not sorry.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Button is the post office cat, regal and sleepy, and the postal team’s most confident interpreter of slow blinks and tiny chirps. A warm parcel is, in Button’s view, a perfectly suitable throne.",
+      "wants": "Button wants a cosy Christmas, preferably with a warm spot and a cushion within paw’s reach.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D7B88E",
+        "secondary": "#F3E8D5",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Label Shuffler",
+    "pranks": [
+      "Swap two harmless parcel labels on the shared board, then leave a tiny note: “The letters requested a change of scenery.”",
+      "Add a squeaky-toy sound when a player examines an empty mail slot.",
+      "Make a harmless paper snowflake drift across the screen whenever someone says “postmark.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Great Wrong-House Morning",
+      "zone": "cottage",
+      "locationName": "Bellweather Post Office",
+      "ambience": "morning",
+      "event": "Warm cocoa steams beside the sorting table, and frost lacework blurs the red village roofs beyond the windows. Mara Quill opens the outgoing sacks—and finds every route label pointing to the wrong house. A letter addressed to the baker is wearing a floury bootprint, while Button the cat sits smugly on the only map that still looks sensible.",
+      "goal": "Search the post office, match the misdelivered letters to their mistaken destinations, and get everyone on the same page about the mix-up.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Mailroom Scavenger Hunt",
+          "kind": "hidden",
+          "story": "The post office is a snowfall of envelopes, twine, mittens, and misplaced parcels. Pip swears the street map was “right here, beside the extremely important biscuit.”",
+          "instructions": "Search the cluttered room for the named objects. Find at least 6 of the 8 clues to reveal what was disturbed.",
+          "winText": "Find six or more objects, including the map and the blue-sealed letter.",
+          "scale2": "With two players, the room highlights one extra object after a short search.",
+          "scale6": "With six players, split into two search teams; eight targets are active and the timer is shorter.",
+          "meterReward": 12,
+          "why": "The cluttered sorting room may hold the map and other everyday post-office items the team needs to understand what was disturbed.",
+          "data": {
+            "room": "The post office sorting room, with crooked pigeonholes, drying envelopes, cocoa rings, and a sleepy cat-shaped dent in the mail sack.",
+            "items": [
+              {
+                "name": "street map",
+                "asset": "map"
+              },
+              {
+                "name": "blue-sealed letter",
+                "asset": "letter"
+              },
+              {
+                "name": "returned envelope",
+                "asset": "note"
+              },
+              {
+                "name": "brass route key",
+                "asset": "key"
+              },
+              {
+                "name": "dropped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "postmaster's clock",
+                "asset": "clock"
+              },
+              {
+                "name": "cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "green ribbon",
+                "asset": "ribbon"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Where Did This Letter Land?",
+          "kind": "match",
+          "story": "The envelopes carry smudged destination notes, and the houses have left their own distinctive clues. Match each letter to the wrong house it reached; every misplaced delivery has a telltale detail.",
+          "instructions": "Drag each letter clue to the house it was mistakenly delivered to, using the unique connection in each pair.",
+          "winText": "Match all five letters to their mistaken destinations.",
+          "scale2": "With two players, begin with one pair already matched and no timer.",
+          "scale6": "With six players, split into two teams and match five pairs before the shorter timer ends.",
+          "meterReward": 10,
+          "why": "Matching each letter to the house it reached shows how widely the Christmas mail has wandered.",
+          "data": {
+            "theme": "Misdelivered letters and their mistaken houses",
+            "pairs": [
+              {
+                "a": "Baker's cinnamon recipe, now smelling of clock oil",
+                "b": "Clock tower keeper's house"
+              },
+              {
+                "a": "Clock tower repair note, dusted with flour",
+                "b": "Lake-side bakery"
+              },
+              {
+                "a": "Candle order, tangled in sack twine and spare stamps",
+                "b": "Post office supply shed"
+              },
+              {
+                "a": "Post office party invitation, stuck with pine needles",
+                "b": "Forest path cottage"
+              },
+              {
+                "a": "Forest path directions, dripping with candle wax",
+                "b": "Candle-maker's stall"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Post Office Pop Quiz",
+          "kind": "quiz",
+          "story": "Mara pins the first recovered clues beside the kettle, then asks the group to make sure everyone is reading the same evidence. Pip adds a tally mark for every answer, including the one Button appears to give with a paw.",
+          "instructions": "Answer the four questions about the scene and the clues found today. Choose one of four options for each.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "With two players, one question is removed and the pass mark is two correct answers.",
+          "scale6": "With six players, split into teams and answer all four questions together against a shorter timer.",
+          "meterReward": 10,
+          "why": "Mara’s check-in helps the group make sure it has the day’s basic evidence straight before investigating further.",
+          "data": {
+            "questions": [
+              {
+                "q": "What was wrong with the outgoing mail?",
+                "options": [
+                  "Every route label pointed to the wrong house",
+                  "All the letters had been eaten",
+                  "The post office had run out of envelopes",
+                  "The village clock had stopped"
+                ],
+                "answer": 0,
+                "explain": "Mara found every route label directing letters to the wrong house."
+              },
+              {
+                "q": "What colour was the unusual sealing wax?",
+                "options": [
+                  "Gold",
+                  "Blue",
+                  "Green",
+                  "White"
+                ],
+                "answer": 1,
+                "explain": "The recovered clue was a letter sealed with blue wax."
+              },
+              {
+                "q": "Which animal was sitting on the map?",
+                "options": [
+                  "A rabbit",
+                  "A village deer",
+                  "Button the cat",
+                  "A sled dog"
+                ],
+                "answer": 2,
+                "explain": "Button the cat was sitting on the street map."
+              },
+              {
+                "q": "What does the post office need to untangle the deliveries?",
+                "options": [
+                  "A new chimney",
+                  "A brass bell",
+                  "A baking recipe",
+                  "The street map and correct route clues"
+                ],
+                "answer": 3,
+                "explain": "The map and the route clues will help restore the correct deliveries."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The wrong-house pattern began after the route labels were shuffled. A blue-sealed letter was in the sorting room, and the street map had been moved near the cabinet.",
+      "twist": "A gust rattles the post office shutters. When the snow settles, there is a fresh crescent of blue sealing wax on the map cabinet latch, and Button is sitting beside it looking far too innocent.",
+      "vote": {
+        "question": "What should the group investigate first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Compare the smudged postmarks",
+            "outcome": "Mara brings the old sorting ledger and the group gains a little confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Button to explain the map",
+            "outcome": "Button yawns grandly, then sits on the ledger. Everyone laughs, but the cat contributes no useful testimony.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Deliver one letter by guessing",
+            "outcome": "The guess sends a recipe to the wrong doorstep again; the baker supplies consolation buns.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Smudge-Date Shuffle",
+      "zone": "market",
+      "locationName": "Tinsel Lane Letter Stalls",
+      "ambience": "afternoon",
+      "event": "By afternoon, the market stalls are striped with snow and bright with lanterns that sway in the wind. Tamsin lays out the rescued envelopes beside a tray of warm buns: their postmarks are smudged, but each still carries enough ink to tell when it passed through town. Oren Tick arrives with three clocks, all showing different times, and insists this is “a useful demonstration.”",
+      "recap": "Every route label in Bellweather pointed to the wrong house. The friends dug the map out from beside the extremely important biscuit, matched wandering letters to the doors they’d reached, and were watching when a fresh blue crescent of wax turned up on the cabinet latch with Button sitting right next to it.",
+      "goal": "Compare the smudged postmarks, open the cabinet, and piece together what the dates can tell you about the route confusion.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Sort the Postmarks",
+          "kind": "sort",
+          "story": "The market's sheltered sorting table is covered in envelopes, and their dates have come through the smudges. Put them in the order they were stamped, earliest to latest, to reveal when the route confusion began.",
+          "instructions": "Drag the postmark cards into chronological order using the dates stated on each card. The cards start shuffled.",
+          "winText": "Place all five postmarks from earliest to latest.",
+          "scale2": "With two players, sort four cards instead of five and get extra time.",
+          "scale6": "With six players, split into teams; sort six cards under a shorter timer.",
+          "meterReward": 12,
+          "why": "Putting the dates in order can help the friends understand when the route confusion began.",
+          "data": {
+            "prompt": "Arrange the postmarks from earliest to latest. Read the stamped dates as written: December 18, 19, 20, 21, then 22.",
+            "items": [
+              "December 18 — first route trial",
+              "December 19 — lake-side collection",
+              "December 20 — tower mail pickup",
+              "December 21 — market stall collection",
+              "December 22 — labels found shuffled"
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Cabinet's Chime Code",
+          "kind": "sequence",
+          "story": "A locked cabinet holds the postmark blotter, but its latch opens only to the little tune the post team uses at closing time. The brass chimes give a bright, slightly lopsided jingle, as though one has eaten too many buns.",
+          "instructions": "Listen to the growing pattern of chimes, then repeat it in the same order. Complete three rounds, starting with two chimes.",
+          "winText": "Repeat all three patterns correctly.",
+          "scale2": "With two players, play two rounds with a slower pattern.",
+          "scale6": "With six players, have two teams take turns; the pattern grows faster on the final round.",
+          "meterReward": 12,
+          "why": "The post team’s closing chime is the way into the cabinet where useful sorting records are kept.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Sorting Clerk's Riddle",
+          "kind": "riddle",
+          "story": "A note from the previous sorting clerk is wedged beneath the blotter. It asks which mark belongs to the village—and Pip claims the answer is “probably the one that looks least like porridge.”",
+          "instructions": "Read the verse and type the object it describes. The hint gives a gentle nudge if the postmarks have you stumped.",
+          "winText": "Name the mark the clerk’s verse describes.",
+          "scale2": "With two players, the hint is shown after the first attempt.",
+          "scale6": "With six players, the group gets one shared answer and may discuss it before submitting.",
+          "meterReward": 10,
+          "why": "The previous sorting clerk’s riddle offers the group a small puzzle tucked among the postmark records.",
+          "data": {
+            "riddle": "I fall without a footstep, I stamp the roofs in white; no two of me are quite the same, yet I mark a winter night. What am I?",
+            "answer": "snowflake",
+            "accept": [
+              "snowflake",
+              "a snowflake",
+              "snowflakes",
+              "flake",
+              "snow"
+            ],
+            "hint": "It is a small shape made of ice crystals that drifts down from the sky."
+          }
+        }
+      ],
+      "clue": "The labels were already shuffled on December 22. The blue wax is from Tamsin's winter-blue sealing kit, but the postmarks were damp rather than scraped away. Oren heard the route bell ring twice during one round.",
+      "twist": "The cabinet opens with a lopsided chime and a dry map slip flutters out. On the back, in neat blue ink: “ROUTES TO BE CHECKED—CLOCK TOWER.” Up in the tower, right on cue, the bell rings twice when it should have rung once.",
+      "vote": {
+        "question": "Where should the friends follow the evidence next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Decode the address notes at the post office",
+            "outcome": "Mara lays out the route key and reserves a warm table for tomorrow's puzzle.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Oren to set every clock to noon",
+            "outcome": "Oren gleefully winds three clocks at once; they chime in a cheerful muddle.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Accuse the nearest envelope",
+            "outcome": "Pip makes the envelope stand trial, complete with a paper hat. It remains unrepentant.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "An Address in the Frost",
+      "zone": "tower",
+      "locationName": "Clocktower Map Room",
+      "ambience": "dusk",
+      "event": "At dusk, the clock tower windows glow amber over the snowy rooftops, and the map room smells of old paper and orange peel. Inside a folded route sheet, the friends find an address written in a simple letter-shift code. Blue wax marks the corner, but Button's tiny pawprints lead from the map cabinet to the drying rack.",
+      "recap": "At the Tinsel Lane stalls the friends sorted the smudged postmarks and found the muddle began on December 22. They chimed the cabinet open, worked out the clerk’s riddle, and found a slip sending them to the clock tower, whose bell then rang twice for no reason anyone could give.",
+      "goal": "Decode the address, reconnect the snowy routes, and make a clear case for the corrected delivery plan.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Decode the Address",
+          "kind": "cipher",
+          "story": "The route manager's note uses a letter-shift: each coded letter stands three places after the letter it should be. Moving each letter back three reveals the correct street.",
+          "instructions": "Each letter is shifted three forward. Step each one back three, then enter the address.",
+          "winText": "Decode the street named on the route manager’s note.",
+          "scale2": "With two players, the cipher hint is shown immediately and there is no timer.",
+          "scale6": "With six players, split into decoding teams; each team gets a different section before combining answers.",
+          "meterReward": 15,
+          "why": "The letter-shifted note gives the friends an address to use when checking the village routes.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "MAPLE STREET",
+            "hint": "The coded letters each stepped three places forward (A became D); walk each one back three letters."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Reconnect the Snowy Routes",
+          "kind": "route",
+          "story": "A gust has scattered the route-map tiles across the tower table. Rotate and slide them until the post office connects to Maple Street and the three houses waiting for their mail.",
+          "instructions": "Rotate or slide the path tiles to make one continuous route from the Post Office to Maple Street Homes. Every connection must meet cleanly.",
+          "winText": "Connect the post office to the Maple Street homes without a broken path.",
+          "scale2": "With two players, use a 4-by-4 grid with fewer dead-end tiles.",
+          "scale6": "With six players, use the full 5-by-5 grid and split into tile teams.",
+          "meterReward": 15,
+          "why": "A connected map will show how the post office can reach the homes awaiting their mail.",
+          "data": {
+            "gridSize": 5,
+            "from": "Post Office",
+            "to": "Maple Street Homes"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "A Note for the Route Manager",
+          "kind": "pitch",
+          "story": "The route manager won't approve a new delivery plan without a clear explanation. The friends draft a short, friendly note that explains what the evidence shows and why the letters should be sent along the corrected route.",
+          "instructions": "Ask the route manager to approve the Maple Street plan. Mention the smudged postmarks and the blue wax clue.",
+          "winText": "Write at least 10 words that make a clear, polite case for the corrected route and include both clues.",
+          "scale2": "With two players, a five-word note is enough and the group may use the on-screen clue list.",
+          "scale6": "With six players, each player contributes one sentence, then the group combines them into a single note.",
+          "meterReward": 12,
+          "why": "The route manager needs a thoughtful explanation before approving the friends’ delivery plan.",
+          "data": {
+            "prompt": "Write a convincing note to the route manager explaining why the corrected Maple Street delivery plan should be approved.",
+            "criteria": "The note is polite and persuasive, mentions the smudged postmarks and blue wax, and supports correcting the route labels rather than blaming a person without proof.",
+            "minWords": 10
+          }
+        }
+      ],
+      "clue": "The cipher confirms the correct street is Maple Street. Tamsin's blue wax is on the route sheet, but Button's ribbon was looped around the map cabinet latch; the cat could have knocked the labels loose while chasing it. The mail was misrouted by a tangle of loose labels, not by a deliberate plot.",
+      "twist": "The route manager approves the corrected plan. Then the tower bell rings twice—exactly as Oren described—and a flurry of letters blows out of the open delivery basket towards the neighbourhood.",
+      "vote": {
+        "question": "How should the group handle the fresh delivery rush?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Plan a careful sled relay for tomorrow",
+            "outcome": "The team marks the corrected routes and readies sleds with bright lanterns.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Button lead the route",
+            "outcome": "Button sits in the lead sled and refuses to move until a blanket is added.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Race all the letters at once",
+            "outcome": "The mail basket tips, and the team spends a moment collecting envelopes from a snowbank.",
+            "meterDelta": -4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Maple Street Mail Dash",
+      "zone": "forest",
+      "locationName": "Lanternhook Neighbourhood Trail",
+      "ambience": "blizzard",
+      "event": "Snow whirls across the neighbourhood trail, and every lantern swings like a little golden lighthouse. The friends lash corrected letters to their sleds, while Tamsin's missing brass bell jingles from one runner. The first gust lifts a handful of envelopes into the air—and fat, wet snowflakes swirl in after them, ready to smudge any address they touch.",
+      "recap": "In the clock tower’s map room the friends decoded Maple Street, joined the scattered routes back up and wrote a note that won the route manager over. The bell rang twice again and a whole basket of letters blew out over the rooftops.",
+      "goal": "Carry the corrected letters through the snowy neighbourhood and make sure each parcel reaches the proper doorstep.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Catch the Flying Letters",
+          "kind": "catch",
+          "story": "The wind has swept loose letters and fat, wet snowflakes into a swirling delivery storm. Catch the letters before they land in drifts, and dodge the snowflakes.",
+          "instructions": "Catch the falling letters while avoiding snowflakes. Reach the target before the 45-second delivery window ends.",
+          "winText": "Catch at least 12 letters without catching snowflakes.",
+          "scale2": "With two players, the target is 8 letters and the timer is extended to 60 seconds.",
+          "scale6": "With six players, the target is 18 letters in 35 seconds; players can split between catching and dodging.",
+          "meterReward": 15,
+          "why": "The blustery trail is scattering letters, so the team must gather the mail before it disappears into the drifts.",
+          "data": {
+            "catchItem": "letter",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Sled Through the Side Streets",
+          "kind": "maze",
+          "story": "A misdelivered envelope names Maple Street's red-door house, but the usual trail is drifted over. Guide the sled through the snowy neighbourhood maze to the correct doorstep.",
+          "instructions": "Walk the maze from the starting lane to the red-door house marked by the goal parcel. Avoid dead ends and reach the named destination.",
+          "winText": "Guide the sled through the maze to the red-door house.",
+          "scale2": "With two players, use a 7-by-7 maze with extra path markers.",
+          "scale6": "With six players, use a 9-by-9 maze and let two players call directions while the others steer.",
+          "meterReward": 15,
+          "why": "The red-door house is the named destination on a misdelivered envelope, and the sled needs a safe path there.",
+          "data": {
+            "size": 9,
+            "goalName": "Maple Street red-door house",
+            "goalAsset": "letter"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Sled-Load Count",
+          "kind": "count",
+          "story": "The last sled has letters mixed with gift boxes for tomorrow's party. Pip insists counting is easy, then begins at the wrong end of the basket.",
+          "instructions": "Count only the matching letter parcels in the scene and ignore the decoy gift boxes. Enter the total you see.",
+          "winText": "The group’s count matches the letter parcels, ignoring every gift box.",
+          "scale2": "With two players, allow a second look and pan the sled slowly.",
+          "scale6": "With six players, split the scene into sections to count, then combine totals.",
+          "meterReward": 12,
+          "why": "An accurate count of the letter parcels helps the friends keep the delivery load straight amid the party gifts.",
+          "data": {
+            "asset": "letter",
+            "decoy": "present",
+            "question": "How many letter parcels are in the sled-load?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The letters are now on their correct routes. The blue crescent seals match Tamsin's wax, but she used the wax to secure a loose route-sheet corner; Button's ribbon snagged the cabinet latch and knocked the labels into the wrong stack.",
+      "twist": "The final sled arrives with every letter intact, and Tamsin returns the brass bell with an apologetic grin. In one envelope, Button has left a pawprint beside the words “please add one extra cushion.”",
+      "vote": {
+        "question": "What should the post office prepare before the final party day?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check every delivery against its address",
+            "outcome": "The group makes a careful checklist and puts the corrected route map by the door.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Make Button honorary route inspector",
+            "outcome": "Button accepts the title and immediately inspects the warmest chair.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Let the wind decide the last few",
+            "outcome": "The wind chooses the roof. The friends retrieve the letters with a long pole and a lot of giggling.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Every Letter Home",
+      "zone": "hall",
+      "locationName": "The Bellweather Post Hall",
+      "ambience": "aurora",
+      "event": "By evening, every letter has reached its proper home, and the post hall glows with lanterns, evergreen garlands, and windows bright with frost. Friends arrive carrying handwritten replies, cinnamon buns, and an unreasonable number of scarves; Mara reads the last delivery aloud while Button claims the stamp desk as a throne. Outside, the aurora ripples green and gold above the rooftops as the post team begins its Christmas party.",
+      "recap": "The friends sledged through a blizzard after flying envelopes, threaded the drifted side streets to a red front door and counted every letter twice. Tamsin gave back a borrowed brass bell with a sheepish grin, and Button sent in a formal request for an extra cushion.",
+      "goal": "Celebrate the letters’ safe arrival with the post team and make the Christmas party a cheerful close to the five-day effort.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Delivery Chant",
+          "kind": "rhythm",
+          "story": "The post team celebrates each completed route with a cheerful chant, tapping the beat on the sorting table. The letters are home; now keep the final rhythm steady while the whole hall joins in.",
+          "instructions": "Tap along with the delivery chant for 12 beats. Match at least 9 beats to keep the rhythm.",
+          "winText": "Tap accurately on at least 9 of the 12 beats.",
+          "scale2": "With two players, play 8 beats and require 6 accurate taps.",
+          "scale6": "With six players, split into two tapping teams; play 16 beats and require 12 accurate taps.",
+          "meterReward": 15,
+          "why": "The delivery chant gives the post team a shared rhythm for celebrating a job brought safely home.",
+          "data": {
+            "song": "Letters Home, Lanterns High",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Post Office Party Punch",
+          "kind": "mix",
+          "story": "Nell offers to make a warming party punch, but the recipe card is smudged around the ingredients. Her clue is clear enough: choose the bright red berries and the spice that makes a kitchen smell like Christmas.",
+          "instructions": "Select the ingredients that match Nell's clue. Choose exactly the two correct ingredients from the tempting alternatives.",
+          "winText": "Choose only the ingredients Nell’s clue describes.",
+          "scale2": "With two players, remove one decoy ingredient.",
+          "scale6": "With six players, add two decoys and let each team discuss the recipe before choosing.",
+          "meterReward": 12,
+          "why": "Nell’s festive punch brings a warming taste of the bakery to the Christmas gathering.",
+          "data": {
+            "prompt": "Choose the ingredients for Nell's festive party punch.",
+            "clue": "Use bright red winter berries and the warm brown spice that perfumes Christmas baking. Do not add anything that is a drink, decoration, or letter.",
+            "ingredients": [
+              {
+                "name": "winter berries",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "cinnamon",
+                "asset": "gingerbread",
+                "correct": true
+              },
+              {
+                "name": "cocoa mug",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "blue sealing wax",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "evergreen sprig",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "snowflake",
+                "asset": "snowflake",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Sketch the Post Office Party",
+          "kind": "sketch",
+          "story": "The village wants a picture for next year's route board: the post office full of friends, laughter, and letters finally home. Draw the celebration, including the details that made this five-day mystery memorable.",
+          "instructions": "Draw the party scene for the AI judge. Include returned letters, a glowing lantern, and cheering postal workers.",
+          "winText": "Create a joyful post office celebration containing all three requested features.",
+          "scale2": "With two players, draw together on one shared canvas with no timer.",
+          "scale6": "With six players, each player adds one detail to the shared drawing before judging.",
+          "meterReward": 15,
+          "why": "A picture of the party will preserve the friends, lanterns, and returned letters that made this Christmas memorable.",
+          "data": {
+            "subject": "A joyful Christmas party at the Bellweather post office",
+            "features": [
+              "Returned letters or envelopes safely delivered",
+              "A glowing lantern",
+              "Cheering postal workers or friends celebrating together"
+            ]
+          }
+        }
+      ],
+      "clue": "The route confusion is solved: Button's ribbon snagged the map cabinet latch, a gust scattered the labels into the wrong stacks, and Tamsin's blue wax merely secured the loosened map corner. No one meant to misdeliver a thing; the friends' careful checks brought every letter home.",
+      "twist": "Mara pins the mended route map by the door, and then reads out the last undelivered letter, the very important apology that turned up wearing a snow boot. It’s from Tamsin: “Dear Post Office, sorry about the sled bell. —T.” She posted it, then found it in her own boot four days later. The hall falls about laughing. Then Nell holds up one of the secret replies from the holiday mailbox. Its i’s are dotted with tiny snowflakes, everyone turns to look at Mara, and Mara goes pink and says, “Right on the line, please.”",
+      "vote": {
+        "question": "How should the friends celebrate their perfectly delivered Christmas mail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Read the kindest replies aloud",
+            "outcome": "The friends share warm notes and raise Village Cheer together.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Give Button the ceremonial stamp",
+            "outcome": "Button stamps a blank envelope with one paw and receives a cushion-shaped medal.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a very serious envelope parade",
+            "outcome": "The letters march around the hall, led by Pip and an extremely dignified cat.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "Every letter reaches its proper home, the route map is mended, and the friends celebrate in the glowing post hall with cinnamon punch, answered letters and a cheerful gift swap. Oren jumps when the clock strikes the hour, and so does everyone else, on purpose.",
+    "softLoseText": "A few letters arrive fashionably late, so the friends deliver them by hand and turn the delay into a second round of cocoa and stories. The party starts a little later, with every address checked twice, and Button asleep on the warmest parcel, which is technically the most important one."
+  },
+  "rewards": [
+    "Blue Crescent Seal badge",
+    "Lantern Runner scarf",
+    "Button's Official Route Inspector portrait frame",
+    "Bellweather Post Hall snowglobe"
+  ]
+}

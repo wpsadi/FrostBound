@@ -1,0 +1,107 @@
+/* Front-door extras: "how it works" tags, lobby tale cards, the yarn-ball wardrobe.
+   Every loop animates transform/opacity only (compositor), and everything stops for reduced motion. */
+
+/* ---------- how it works: three paper tags dangling under the sign ---------- */
+.tags { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 6px; padding: 0; list-style: none; }
+.tagWrap { position: relative; padding-top: 16px; transform-origin: 50% 0; transform: rotate(var(--tilt, 0deg)); animation: sway 5.2s ease-in-out infinite var(--d, 0s); will-change: transform; }
+@keyframes sway { 0%, 100% { transform: rotate(var(--tilt, 0deg)) } 50% { transform: rotate(calc(var(--tilt, 0deg) * -1)) } }
+.string { position: absolute; top: -2px; left: 50%; width: 2px; height: 22px; margin-left: -1px; border-radius: 1px; background: repeating-linear-gradient(180deg, #e9d6b4 0 3px, #b48e62 3px 6px); }
+.tag {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 6px 8px;
+  border-radius: 10px 10px 12px 12px; background: linear-gradient(180deg, var(--paper), var(--paper-2)); color: var(--paper-ink);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) inset, 0 6px 14px -6px rgba(0, 0, 0, 0.55), 0 0 0 1px color-mix(in srgb, var(--paper-edge) 60%, transparent);
+  transition: transform 0.25s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+/* the eyelet the string passes through */
+.tag::before { content: ''; position: absolute; top: 4px; left: 50%; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: color-mix(in srgb, var(--paper-ink) 70%, transparent); box-shadow: 0 0 0 1.5px var(--rim); }
+.tagWrap:hover .tag { transform: translateY(-3px) scale(1.04); }
+.tagNum { position: absolute; top: 6px; left: 7px; font-family: var(--font-display, serif); font-size: 13px; line-height: 1; color: color-mix(in srgb, var(--paper-ink) 55%, transparent); }
+.beatArt { width: 58px; height: auto; margin-top: 4px; overflow: visible; }
+.tagText { margin: 0; text-align: center; font-size: 11.5px; font-weight: 700; line-height: 1.2; text-wrap: balance; }
+/* same query as the `phone-l:` variant: swap the dangling tags for the compact row */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) { .tags { display: none } .beatRow { display: grid } }
+@media (max-width: 380px) { .beatArt { width: 46px } .tagText { font-size: 10.5px } }
+
+/* compact row (short landscape phones): sits under the title, beside the sign */
+.beatRow { display: none; gap: 4px; margin: 10px 0 0; padding: 0; list-style: none; }
+.beatInline { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; color: var(--color-frost); text-align: left; }
+.beatNum { display: grid; place-items: center; width: 18px; height: 18px; flex: none; border-radius: 50%; background: var(--rim); color: var(--paper-ink); font-size: 11px; }
+.beatArtSm { width: 34px; height: auto; flex: none; overflow: visible; }
+
+/* ---------- lobby: open rooms as little tale cards ---------- */
+.tale {
+  position: relative; display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 12px 12px 10px;
+  border-radius: 16px; overflow: hidden; color: var(--paper-ink);
+  background: linear-gradient(100deg, color-mix(in srgb, var(--tale-tint, #e5b454) 24%, var(--paper)) 0 54px, var(--paper) 54px);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--paper-edge) 70%, transparent), 0 8px 18px -10px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s ease;
+}
+.tale:hover { transform: translateY(-2px); }
+/* a stitched seam between the glyph strip and the card body */
+.tale::after { content: ''; position: absolute; top: 8px; bottom: 8px; left: 54px; border-left: 2px dashed color-mix(in srgb, var(--paper-edge) 55%, transparent); }
+.taleGlyph { width: 44px; height: 44px; overflow: visible; }
+.taleDark { --tale-tint: #6d5bd0; }
+.seats { display: inline-flex; gap: 2px; vertical-align: middle; }
+.seat { width: 8px; height: 8px; border-radius: 50%; background: var(--paper-ink); }
+.seatFree { background: transparent; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--paper-ink) 45%, transparent); }
+.status { display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.statusLobby { background: color-mix(in srgb, #2f5d46 22%, transparent); color: #24503b; }
+.statusPlay { background: color-mix(in srgb, #b8323f 18%, transparent); color: #8f2430; }
+
+/* ---------- continue-your-tale card ---------- */
+.ember { position: absolute; inset: auto -40px -60px auto; width: 220px; height: 220px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, color-mix(in srgb, var(--glow) 55%, transparent), transparent 65%); opacity: 0.55; animation: emberPulse 3.4s ease-in-out infinite; }
+@keyframes emberPulse { 0%, 100% { opacity: 0.4; transform: scale(0.96) } 50% { opacity: 0.7; transform: scale(1.04) } }
+.dayPips { display: inline-flex; gap: 4px; }
+.pip { width: 18px; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--frame-text) 22%, transparent); }
+.pipDone { background: var(--rim); }
+.pipNow { background: var(--glow); box-shadow: 0 0 8px var(--glow); }
+
+/* ---------- wardrobe ---------- */
+.yarnRow { display: flex; flex-wrap: wrap; gap: 8px; }
+.yarn { position: relative; width: 42px; height: 42px; border-radius: 50%; padding: 0; border: 0; cursor: pointer; transition: transform 0.2s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.yarn:hover { transform: translateY(-3px) rotate(-8deg); }
+.yarn:focus-visible { outline: 3px solid var(--rim); outline-offset: 3px; }
+.yarn svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.yarnOn { transform: translateY(-4px) scale(1.12); }
+.yarnOn:hover { transform: translateY(-5px) scale(1.12) rotate(-8deg); }
+/* the knitting needle that marks the chosen ball */
+.yarnOn::after { content: ''; position: absolute; left: 50%; bottom: -9px; width: 16px; height: 3px; margin-left: -8px; border-radius: 2px; background: var(--rim); box-shadow: 0 0 8px var(--glow); }
+
+.stand { position: relative; padding: 6px 4px 0; }
+/* the wooden rail the hats sit on */
+.stand::after { content: ''; position: absolute; left: 0; right: 0; bottom: 6px; height: 7px; border-radius: 4px; background: linear-gradient(180deg, #a06a3f, #6b4226); box-shadow: 0 3px 6px -2px rgba(0, 0, 0, 0.5); }
+.hats { position: relative; z-index: 1; display: flex; gap: 4px; overflow-x: auto; padding: 8px 2px 12px; scrollbar-width: none; }
+.hats::-webkit-scrollbar { display: none; }
+.peg { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; width: 64px; padding: 4px 0 0; border: 0; border-radius: 12px; background: transparent; color: inherit; cursor: pointer; transition: transform 0.2s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.peg:hover { transform: translateY(-3px); }
+.peg:focus-visible { outline: 3px solid var(--rim); outline-offset: 1px; }
+.peg svg { width: 52px; height: 40px; overflow: visible; }
+.pegLabel { font-size: 11px; font-weight: 700; opacity: 0.8; white-space: nowrap; }
+.pegOn { transform: translateY(-6px); }
+.pegOn .pegLabel { opacity: 1; color: var(--glow); }
+.pegOn svg { filter: drop-shadow(0 0 6px color-mix(in srgb, var(--glow) 70%, transparent)); }
+
+/* scarf toggle: a little knitted switch */
+.knit { position: relative; width: 58px; height: 30px; flex: none; border-radius: 15px; border: 0; padding: 0; cursor: pointer;
+  background: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0 2px, transparent 2px 7px), color-mix(in srgb, var(--frame-text) 20%, transparent); }
+.knit[aria-checked='true'] { background: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0 2px, transparent 2px 7px), var(--knit, #e5b454); }
+.knit:focus-visible { outline: 3px solid var(--rim); outline-offset: 2px; }
+.knitDot { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fbefd9; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4); transition: transform 0.25s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.knit[aria-checked='true'] .knitDot { transform: translateX(28px); }
+
+/* randomise puff: a ring of snow-tufts that bursts once (keyed remount) */
+.puffWrap { position: absolute; left: 50%; top: 55%; width: 0; height: 0; pointer-events: none; }
+.puff { position: absolute; width: 22px; height: 22px; margin: -11px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff, #dfeaf2 70%); opacity: 0;
+  animation: puff 0.75s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+@keyframes puff { 0% { opacity: 0.95; transform: rotate(var(--a)) translateX(10px) scale(0.6) } 100% { opacity: 0; transform: rotate(var(--a)) translateX(var(--r, 90px)) scale(1.5) } }
+.dice { display: inline-block; transition: transform 0.4s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.diceBtn:hover .dice { transform: rotate(-20deg); }
+.diceBtn:active .dice { transform: rotate(200deg) scale(0.9); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tagWrap, .ember, .puff { animation: none !important; }
+  .puff { display: none; }
+}
+:root[data-motion='reduce'] .tagWrap, :root[data-motion='reduce'] .ember { animation: none; }
+:root[data-motion='reduce'] .puff { display: none; }

@@ -1,0 +1,832 @@
+{
+  "id": 16,
+  "title": "Frostbound: The Tangled Lights Festival",
+  "theme": "light",
+  "tagline": "Five evenings. One impossible knot. A whole village ready to shine.",
+  "setting": {
+    "name": "Hearthglow Village",
+    "description": "A snug mountain village where friends gather each winter for the Tangled Lights Festival. Its lights are usually looped from the market square to the frozen lake, forest gate, old clock tower, and the windows of Hearthhall. This year, the entire festival supply has been found in one enormous, blinking knot."
+  },
+  "hook": "On the first night of the festival, the friends arrive to find every strand of village lights wound around the square’s central pole in a knot so grand it has its own little weather system: snow gathers on top, and a lone bulb blinks like a patient eye. The party is tomorrow night, and without the lights, Hearthglow’s favourite tradition will be a very dim gathering around several perfectly nice candles. The villagers insist nobody meant to make the tangle—but each remembers one oddly specific thing about how it formed. Untangle the strands, replace the dead bulbs, and discover whether the knot was an accident, a prank, or both.",
+  "premise": {
+    "who": "You and your friends gather in Hearthglow Village for the Tangled Lights Festival, a Christmas celebration of shared food, warm windows, and bright streets. This year, every strand has wound itself into one enormous, blinking knot in Bellweather Square.",
+    "stakes": "If the lights stay tangled, the village’s favourite tradition will become a very dim gathering around several perfectly nice candles. The friends’ Christmas festival deserves more sparkle than that.",
+    "goal": "Over five days, trace the strands’ route, understand what went wrong, and get the lights ready to shine together. Along the way, help the village prepare a celebration worthy of all that cocoa."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9C9D8",
+    "accent": "#C83E3A",
+    "glow": "#FFD27A"
+  },
+  "meter": {
+    "name": "Festival Glow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glow Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, ask the lanterns for a free hint on any activity; they answer with a warm flicker.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like noticing details and nudging the group towards a solution.",
+      "storyRole": "You’re the friend who notices the little things—the pause before a bulb blinks, the way a lantern leans, the clue hiding in plain sight. That knack matters when the strands seem to have more twists than a holiday story."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Once per day, ask three extra questions of the village characters.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy interviewing NPCs and collecting gossip.",
+      "storyRole": "You’re the friend who can turn a market hello into a proper conversation, with room for one more question and perhaps a bun. Your curiosity helps the group hear how different villagers remember the festival preparations."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Festival Glow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who like helping the whole group reset and rally.",
+      "storyRole": "You’re the friend who knows when everyone needs to set down the tools and wrap cold hands around a mug. A cosy reset keeps the group’s spirits up through a long day of festive untangling."
+    },
+    {
+      "id": "clue-collector",
+      "name": "Clue Collector",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who spot patterns and like keeping evidence organised.",
+      "storyRole": "You’re the friend who saves the useful scraps: a sketch, a note, or the detail everyone else nearly forgets. Your tidy shared board helps the group keep its growing picture of the lights in one place."
+    },
+    {
+      "id": "chime-captain",
+      "name": "Chime Captain",
+      "ability": "Double the Festival Glow reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with good timing and a knack for team mini-games.",
+      "storyRole": "You’re the friend with a feel for a beat, whether it comes from a clock, a chant, or someone tapping a mug with a spoon. That timing helps when the village needs everyone working in rhythm."
+    },
+    {
+      "id": "snow-scout",
+      "name": "Snow Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who like searching, exploring, and keeping the team on schedule.",
+      "storyRole": "You’re the friend who spots the path through the snow and remembers to check the clock before the cocoa gets cold. Your exploring eye is useful around cluttered sheds, village posts, and busy festival preparations."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Festival electrician",
+      "personality": "Brilliant, fussy about wire safety, and secretly sentimental about every old bulb.",
+      "speechStyle": "Precise little observations, followed by a muttered “There, now.”",
+      "knowledge": "She can explain which strands were working before the tangle and identify the three bulb colours that failed.",
+      "secret": "She stayed late to mend a loose strand and left a spool of copper wire beside the central pole. She worries that the spool made her look responsible for the knot.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "With glasses perched just so, Mara Bellweather makes precise little observations and finishes them with a muttered “There, now.” The festival electrician has rewired Bellweather Square so many times she can hear a loose bulb sulking.",
+      "wants": "Mara wants the festival lights safe and ready, and worries that a rushed repair could leave someone with more tangle than sparkle.",
+      "look": {
+        "kind": "human",
+        "primary": "#8B4B3F",
+        "secondary": "#E5BC72",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tavi-pine",
+      "name": "Tavi Pine",
+      "title": "Lantern maker",
+      "personality": "Cheerful, inventive, and inclined to describe ordinary problems as “excellent little puzzles.”",
+      "speechStyle": "Bouncy sentences and a delighted “Oh, splendid!”",
+      "knowledge": "Tavi knows the village posts and their strand patterns, and later reveals the intended route around the central pole.",
+      "secret": "They tested a new lantern hook on the pole, but removed it when it snagged a strand. The hook left a harmless bright scratch.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Tavi Pine, the village lantern maker, calls ordinary problems “excellent little puzzles” and greets good news with “Oh, splendid!” You’ll meet Tavi at Lantern Shed and Pine Gate as the friends trace the festival route.",
+      "wants": "Tavi hopes the village’s lanterns and posts will guide everyone home in a cheerful glow this Christmas.",
+      "look": {
+        "kind": "elf",
+        "primary": "#4A7A58",
+        "secondary": "#F0C96E",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nell-frost",
+      "name": "Nell Frost",
+      "title": "Village baker and festival singer",
+      "personality": "Warm-hearted, exuberant, and incapable of whispering when there are buns nearby.",
+      "speechStyle": "Talks in cheerful bursts; calls everyone “dear spark.”",
+      "knowledge": "Nell remembers which lights went dark first from her bakery window, and knows the festival’s old switch-on chant.",
+      "secret": "She borrowed a strand to decorate a tray of cinnamon buns, then returned it. A dab of icing on one wire is hers, not evidence of sabotage.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "A tray of cinnamon buns usually arrives before Nell Frost does; the village baker and festival singer calls everyone “dear spark” at full, bun-powered volume, and hums carols to her dough so it rises in tune.",
+      "wants": "Nell wants the Christmas gathering to be bright, musical, and generously supplied with buns—and worries the singing might have to compete with too many candles.",
+      "look": {
+        "kind": "human",
+        "primary": "#B84B42",
+        "secondary": "#F4D6AD",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "Clock-tower caretaker",
+      "personality": "Patient, dryly funny, and fond of treating the tower as if it has opinions.",
+      "speechStyle": "Measured pauses and a fond “The old girl says…”",
+      "knowledge": "Oren saw the strands being carried past the tower and can describe the sequence of colours that dimmed.",
+      "secret": "He used a spare bell cord to hang a lantern in his window, then promptly forgot where he put the cord.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Oren Vale, the clock-tower caretaker, speaks in measured pauses and treats the old tower as if it has opinions: “The old girl says…” The friends find him at the Clocktower Lantern Loft.",
+      "wants": "Oren hopes the village can enjoy its festival in a steady, welcoming glow, without asking the old clock to do quite so much heavy lifting.",
+      "look": {
+        "kind": "human",
+        "primary": "#526E83",
+        "secondary": "#D8C9A1",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The village magpie",
+      "personality": "Curious, shiny-object obsessed, and less helpful than he believes.",
+      "speechStyle": "A sharp “Kik!” followed by a stolen phrase repeated in a different tone.",
+      "knowledge": "Pip collected the brass clips that fell near the square. His perch gives him a good view of the pole and its anchor points.",
+      "secret": "He stole a bright button from Mara’s coat, but has no interest in wires. He returns it if offered a pinecone.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip is the village magpie: a quick “Kik!” followed by a stolen phrase in a new tone, usually from a perch with a good view. The friends spot him around the festival route, where shiny things rarely stay unnoticed.",
+      "wants": "Pip wants interesting things to admire and a cosy place to watch the Christmas bustle—preferably with a pinecone nearby.",
+      "look": {
+        "kind": "animal",
+        "primary": "#343A43",
+        "secondary": "#9EA7AA",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "juniper-reed",
+      "name": "Juniper Reed",
+      "title": "Hearthhall host",
+      "personality": "A calm organiser with an unstoppable supply of blankets and a soft spot for terrible puns.",
+      "speechStyle": "Gentle questions and occasional groan-worthy wordplay.",
+      "knowledge": "Juniper knows the bulb-maker’s recipe for replacements and has the original festival plan for the final light sequence.",
+      "secret": "They planned a surprise lantern arch for the friends and hid its spare bulbs in a cupboard. It was meant as a welcome, not a plot.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Juniper Reed hosts at Hearthhall, where blankets appear as reliably as gentle questions and the occasional groan-worthy pun. The friends can count on Juniper for a warm welcome as the village prepares to gather.",
+      "wants": "Juniper wants everyone to feel at home for the Christmas celebration, with enough warmth, room, and cheer to go around.",
+      "look": {
+        "kind": "human",
+        "primary": "#725E83",
+        "secondary": "#E4C878",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Flicker",
+    "pranks": [
+      "Quietly swaps two harmless paper labels on the tool baskets, then leaves a tiny sketch of a smiling bulb.",
+      "Adds a little wool scarf to the festival’s practice lantern and insists it looked chilly.",
+      "Leaves a trail of cinnamon-scented paper stars that leads to a cocoa station instead of a clue."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Great Tangle",
+      "zone": "market",
+      "locationName": "Bellweather Square",
+      "ambience": "dusk",
+      "event": "Snow dusts the market awnings as the friends arrive, and every lantern sways in the evening breeze. Around the square’s central pole, the entire festival light supply has been braided into one enormous knot; one golden bulb blinks steadily while the rest make a faint, embarrassed crackle. Nell appears with a tray of cinnamon buns and says, “Well, dear sparks, at least the tangle is dressed for the occasion.”",
+      "goal": "Survey Bellweather Square, search the storehouse, and begin tracing the great knot without disturbing its loops.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Strands in the Storehouse",
+          "kind": "hidden",
+          "story": "The first five strands were rescued from the knot and carried into the square’s cluttered storehouse. Frost feathers the little window, while a kettle hisses beside a stack of crate lids.",
+          "instructions": "Find the five objects listed on the shared board, tucked among the festival clutter, before the timer ends.",
+          "winText": "Find all five listed light-festival objects in the storehouse.",
+          "scale2": "For two players, highlight one item at a time and allow extra search time.",
+          "scale6": "For six players, split into two search teams, add extra clutter, and shorten the timer.",
+          "meterReward": 8,
+          "why": "The rescued strands are in a cluttered storehouse, and its festival supplies may help make sense of the lights.",
+          "data": {
+            "room": "A wooden storehouse with frost-laced windows, a humming kettle, piled crates, coiled rope, and lantern light swaying across the rafters.",
+            "items": [
+              {
+                "name": "brass strand clip",
+                "asset": "button"
+              },
+              {
+                "name": "spare lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "festival map",
+                "asset": "map"
+              },
+              {
+                "name": "red ribbon marker",
+                "asset": "ribbon"
+              },
+              {
+                "name": "bulb-maker's note",
+                "asset": "note"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Knot's Bright Eye",
+          "kind": "riddle",
+          "story": "One bulb shines from the tangle as if it knows a secret. Mara says it may be the easiest way to spot where the knot begins.",
+          "instructions": "Read the riddle and type the object it describes. Spelling variants and simple synonyms are accepted.",
+          "winText": "Answer the riddle with the object that shines in darkness and can be carried by its handle.",
+          "scale2": "For two players, reveal the first line again after a short pause.",
+          "scale6": "For six players, have everyone submit an answer, then choose the group’s final response.",
+          "meterReward": 8,
+          "why": "A lone bulb blinks from the knot’s outer loop, offering a bright starting point for the friends’ first look.",
+          "data": {
+            "riddle": "I hold a little captured sun,\nI travel where the dark has won.\nWith handle held and glass aglow,\nI guide the feet through falling snow.",
+            "answer": "lantern",
+            "accept": [
+              "lantern",
+              "a lantern",
+              "light",
+              "lamp"
+            ],
+            "hint": "It is a portable light, not the tiny bulb itself."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Lanterns Still Alight",
+          "kind": "count",
+          "story": "Nell has gathered the square’s lit lanterns onto the storehouse steps, tucked among a clutter of stubby festival candles. Count only the lanterns; the candles are decoys that glow almost as brightly beneath the snow.",
+          "instructions": "Count the lanterns among the decoys and enter the number. Ignore the candles.",
+          "winText": "The group’s count matches the lanterns on the steps.",
+          "scale2": "For two players, allow a second look at the steps.",
+          "scale6": "For six players, show a larger scattered scene and let teams compare counts.",
+          "meterReward": 7,
+          "why": "The square’s lit lanterns show that even with the strands tangled, the village has not lost every bit of Christmas glow.",
+          "data": {
+            "asset": "lantern",
+            "decoy": "candle",
+            "question": "How many lanterns are on the steps?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The lone bright bulb sits at the knot’s outer loop, not its centre. The strands have been twisted together after they were gathered, and no bulbs were deliberately removed.",
+      "twist": "A gust shakes the pole and the tangle answers with a tiny chorus of jingles. Mara spots her copper spool at its base; the loose end is caught around a fallen post hook, making her look suspicious until the friends notice the wire is still neatly wound.",
+      "vote": {
+        "question": "How should the friends spend their first evening’s energy?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark the knot’s outer loop",
+            "outcome": "The group carefully tags the visible strand ends, making tomorrow’s work easier.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Try one heroic tug",
+            "outcome": "The knot squeaks, the friends wobble, and absolutely nothing untangles. Nell hands out buns for morale.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Warm up with a lantern walk",
+            "outcome": "The villagers escort the group around the square and point out the posts on the festival route.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Route Through the Loops",
+      "zone": "forest",
+      "locationName": "Lantern Shed and Pine Gate",
+      "ambience": "morning",
+      "event": "By morning, the storehouse windows have bloomed with fern-shaped frost, and the rescued strands sparkle where their ice has melted. Tavi lays out a route map on a crate and cheers, “Excellent little puzzle!” while Pip the magpie drops three brass clips into a cocoa mug. The first strand can be traced from the lantern shed, through the village posts, back to the square.",
+      "recap": "At Bellweather Square, you found the knot’s bright outer loop and rescued the first strands, while a copper spool caught at a fallen post hook made Mara look suspicious for a moment. The friends marked the strands and got a first glimpse of the village route.",
+      "goal": "Trace the first strand’s route through the village posts and map how the strands cross the central pole.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Light the Way Home",
+          "kind": "route",
+          "story": "The strand’s route is hidden beneath sliding path tiles in the snow. The lantern shed’s warm window glows at one end; Bellweather Square waits at the other.",
+          "instructions": "Rotate or slide the path tiles to connect the route from Lantern Shed to Bellweather Square. Complete a continuous path through the grid.",
+          "winText": "Connect Lantern Shed to Bellweather Square with an unbroken path.",
+          "scale2": "For two players, use a smaller, less tangled layout and grant extra solving time.",
+          "scale6": "For six players, assign tile sections to teams, add extra branches, and use a shorter timer.",
+          "meterReward": 12,
+          "why": "The strand must be followed from the lantern shed back to Bellweather Square if the friends are to understand its route.",
+          "data": {
+            "gridSize": 5,
+            "from": "Lantern Shed",
+            "to": "Bellweather Square"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Which Post Gets Which Strand?",
+          "kind": "match",
+          "story": "Tavi’s field notes describe each strand by its distinctive pattern, while the village posts are marked by the object beside them. The notes are damp at the edges but perfectly legible.",
+          "instructions": "Drag each strand pattern to the uniquely matching festival post. Every pattern and post has exactly one correct partner.",
+          "winText": "Match all five strand patterns to their posts.",
+          "scale2": "For two players, reveal one matched pair as an example.",
+          "scale6": "For six players, split into teams and give each team a subset of the pairs.",
+          "meterReward": 10,
+          "why": "Matching each strand pattern to its post gives the group a careful way to untangle the route without yanking everything at once.",
+          "data": {
+            "theme": "Festival strand patterns and their marked posts",
+            "pairs": [
+              {
+                "a": "Three gold bells in a row",
+                "b": "The post beside the bell-shaped fountain"
+              },
+              {
+                "a": "A red ribbon tied every fourth bulb",
+                "b": "The post beside the ribbon seller's stall"
+              },
+              {
+                "a": "Two green bulbs, then one gold",
+                "b": "The post beside the pine-garland arch"
+              },
+              {
+                "a": "A tiny paper star on the first clip",
+                "b": "The post beside the star-shaped window"
+              },
+              {
+                "a": "A blue glass bead at the strand's end",
+                "b": "The post beside the frozen pond gate"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Sketch the Crossing",
+          "kind": "sketch",
+          "story": "Tavi draws the central pole in the snow, then hands over a piece of charcoal. The strands must cross the pole in the right order or the knot will simply learn a new trick.",
+          "instructions": "Draw the strands around the pole through three anchors: the top lantern hook, the middle brass clip and the low red post.",
+          "winText": "Submit a drawing that shows three distinct anchor points and strands routed around the pole without crossing the same anchor twice.",
+          "scale2": "For two players, provide a simple pole outline with the three anchors already marked.",
+          "scale6": "For six players, draw in pairs, with each pair responsible for one strand route.",
+          "meterReward": 10,
+          "why": "A clear sketch of the pole’s anchor points lets the friends see how separate strands pass around it.",
+          "data": {
+            "subject": "Festival light strands routed around the central pole",
+            "features": [
+              "A tall central pole",
+              "A top lantern hook",
+              "A middle brass clip",
+              "A low red post anchor",
+              "Three distinct strands routed between the anchors"
+            ]
+          }
+        }
+      ],
+      "clue": "The strands’ original route is shed to square, then the bell fountain, ribbon stall, pine arch, star window, and frozen pond gate. The pattern clips identify each strand, so the tangle can be undone without pulling the whole bundle tight.",
+      "twist": "A hidden spring in the old pole releases a loop with a theatrical *boing*. Tavi’s lantern hook rolls out of the snow, but its bright scratch is on the wrong side to have caused the knot. Pip steals the hook, then returns it in exchange for a pinecone.",
+      "vote": {
+        "question": "Which route should the group untangle first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Start with the bell fountain strand",
+            "outcome": "The first strand comes free without disturbing the others.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Untangle the whole knot at once",
+            "outcome": "The group makes a cheerful mess and loses a little time, but everyone learns which loops are loose.",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Ask Tavi to mark every post",
+            "outcome": "Tavi makes neat, colourful tags for the full route before work continues.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Colours That Went Quiet",
+      "zone": "tower",
+      "locationName": "Clocktower Lantern Loft",
+      "ambience": "afternoon",
+      "event": "The clocktower loft smells of pine sap and warm dust, and its frosted panes turn the afternoon sun to pale honey. From the tower window, Oren remembers seeing three colours go dark in sequence, though he insists the old clock has “a better memory than I do.” Nell hums the festival tune below, and the rescued strands answer with three faint, out-of-order twinkles.",
+      "recap": "You traced the route from the lantern shed through the village posts and learned how the strand patterns identify their places. A spring-loaded loop let one strand slip free, while Tavi’s lantern hook turned out to be an innocent bit of extra shine.",
+      "goal": "Use the tower’s observations and the village’s records to understand the bulbs’ failure pattern.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Chime the Colour Pattern",
+          "kind": "sequence",
+          "story": "Mara has rigged coloured chimes to mimic the bulbs that failed. Each round adds another note, and the friends must repeat the growing pattern to identify the fault order.",
+          "instructions": "Repeat the growing sequence of coloured chimes in order to reveal the broken-bulb colours.",
+          "winText": "Repeat the full five-round chime sequence correctly.",
+          "scale2": "For two players, begin with a shorter pattern and allow one replay per round.",
+          "scale6": "For six players, take turns repeating rounds and shorten the response timer.",
+          "meterReward": 13,
+          "why": "The coloured chimes give the friends a way to compare the bulbs’ changes and keep their order straight.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "When the Bulbs Went Dark",
+          "kind": "sort",
+          "story": "Oren has sorted the reports by what villagers saw, not by when they happened. Put the clues in the stated order from the earliest blackout to the latest.",
+          "instructions": "Order the four bulb clues earliest to latest, using the prompt’s time-of-day rule.",
+          "winText": "Order the clues from morning through night.",
+          "scale2": "For two players, leave the time-of-day labels visible while sorting.",
+          "scale6": "For six players, have each team order two clues, then combine and check the full sequence.",
+          "meterReward": 9,
+          "why": "Putting the reports in time order helps the group build a reliable picture of how the lights went quiet.",
+          "data": {
+            "prompt": "The reports are listed out of order. Arrange them by the time named, from earliest to latest: morning, noon, dusk, night.",
+            "items": [
+              "Morning: the green bulb flickered twice",
+              "Noon: the blue bulb dimmed",
+              "Dusk: the red bulb went dark",
+              "Night: the gold bulb finally failed"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Message in the Wire",
+          "kind": "cipher",
+          "story": "A strip of paper is caught between two coils of dead wire, protected from the snow. Mara recognises the marks as a simple reversal cipher used on old repair tags.",
+          "instructions": "Decode the scrambled message using the reversal clue. The server encodes the message according to the selected cipher type.",
+          "winText": "Decode the message to learn where the broken bulbs are stored.",
+          "scale2": "For two players, show a brief example of reversing a short word.",
+          "scale6": "For six players, split the message into chunks and compare the decoded words.",
+          "meterReward": 12,
+          "why": "The old repair-tag cipher offers a practical lead about where the friends should look for replacement bulbs.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "BULBS IN LOFT",
+            "hint": "Read each word backward, one letter at a time."
+          }
+        }
+      ],
+      "clue": "The broken bulbs are stored in the clocktower loft. The failures happened in this order: green flickered, blue dimmed, red failed, and gold went out last; the pattern points to worn bulbs, not cut wires.",
+      "twist": "Oren finds a bell cord around the loft ladder and admits he borrowed it to hang a lantern in his window. It was never connected to the lights. He offers a sheepish bow, and the clock gives one approving tick—possibly because it likes being included.",
+      "vote": {
+        "question": "How should the friends handle the old bulbs?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep the failed bulbs as evidence",
+            "outcome": "Mara labels each bulb by its colour and failure order for the shared board.",
+            "meterDelta": 4
+          },
+          {
+            "id": "b",
+            "label": "Replace them immediately",
+            "outcome": "The group discovers the proper replacements are still needed, but Mara safely sorts the sockets.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Ask the clock for advice",
+            "outcome": "The clock ticks once. Oren translates this as “probably check the loft.”",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Spare-Bulb Scramble",
+      "zone": "lake",
+      "locationName": "Mirrorfrost Rink",
+      "ambience": "afternoon",
+      "event": "At Mirrorfrost Rink, the frozen lake shines like a sheet of blue glass, with lanterns bobbing along the shore. Juniper brings the bulb-maker’s recipe in a mitten-lined tin, while Nell sets out a table of tempting festival materials and declares, “We are absolutely not putting a cinnamon bun in a light socket, dear sparks.” Replacement bulbs must be made, gathered, and checked before the final switch-on.",
+      "recap": "From the clocktower loft, you learned the bulbs had failed in a sequence and found the old bulbs stored there; the evidence pointed to worn bulbs rather than cut wires. Oren’s borrowed bell cord proved to be a separate, harmless tower matter.",
+      "goal": "Prepare suitable replacement bulbs and check that the friends are ready to repair the festival strands.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Maker's Three Ingredients",
+          "kind": "mix",
+          "story": "Juniper’s note describes a simple recipe for new bulbs, but the worktable is piled with shiny decoys. Pick only the materials named by the clue.",
+          "instructions": "Choose the ingredients that match the recipe clue. There are three correct choices; the other materials are tempting but unsuitable.",
+          "winText": "Select only the materials the maker’s note calls for.",
+          "scale2": "For two players, reveal one ingredient category at a time: shell, conductor, then heat source.",
+          "scale6": "For six players, split into teams and give each team a different part of the recipe clue.",
+          "meterReward": 13,
+          "why": "Juniper’s maker’s note guides the friends towards the materials needed for bulbs that can bring the strands back to life.",
+          "data": {
+            "prompt": "The maker’s note says: “A clear shell, a copper path for the current, and a gentle warm ember to test the glow. No painted shell, no paper decoration, and no cold stone.”",
+            "clue": "Choose the clear shell, the copper conductor, and the gentle warm test source.",
+            "ingredients": [
+              {
+                "name": "Clear glass bulb",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Copper wire coil",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "Warm ember in a safe tin",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Painted glass ornament",
+                "asset": "ornament",
+                "correct": false
+              },
+              {
+                "name": "Paper star",
+                "asset": "star",
+                "correct": false
+              },
+              {
+                "name": "Cold lake stone",
+                "asset": "snowflake",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Bulbs Over the Rink",
+          "kind": "catch",
+          "story": "The replacement bulbs are packed in padded little parcels and float down from the testing gantry. Unfortunately, loops of dead wire tumble down with them like particularly unhelpful party streamers.",
+          "instructions": "Move to catch falling replacement bulbs and avoid falling knots of dead wire. Reach the target number of bulbs before time runs out.",
+          "winText": "Catch 18 replacement bulbs and avoid the dead-wire knots.",
+          "scale2": "For two players, lower the target to 12 and extend the timer.",
+          "scale6": "For six players, split into three catching lanes, raise the target to 24, and shorten the timer.",
+          "meterReward": 15,
+          "why": "The replacement bulbs need a careful trip from the testing gantry to the group before the repairs can continue.",
+          "data": {
+            "catchItem": "crystal",
+            "avoidItem": "ribbon",
+            "target": 18,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Festival Glow Check",
+          "kind": "quiz",
+          "story": "Mara has laid out the village notes beside the new bulbs. A few questions will confirm that everyone understands the repair before the group climbs back to the central pole.",
+          "instructions": "Answer the questions using the clues so far and how lights work.",
+          "winText": "Answer at least four of the five questions correctly.",
+          "scale2": "For two players, allow one team discussion before each answer.",
+          "scale6": "For six players, take turns answering and give each player one question.",
+          "meterReward": 12,
+          "why": "Reviewing the village’s repair notes helps everyone carry out the next steps safely and with the route in mind.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where were the broken bulbs stored?",
+                "options": [
+                  "In the clocktower loft",
+                  "Under the frozen lake",
+                  "Inside Nell's oven",
+                  "In the forest gate"
+                ],
+                "answer": 0,
+                "explain": "The reversed wire message said “BULBS IN LOFT,” and the friends found them in the clocktower loft."
+              },
+              {
+                "q": "Which bulb colour flickered first?",
+                "options": [
+                  "Gold",
+                  "Green",
+                  "Blue",
+                  "Red"
+                ],
+                "answer": 1,
+                "explain": "The first report was the green bulb flickering in the morning."
+              },
+              {
+                "q": "Which three materials make the replacement bulbs?",
+                "options": [
+                  "Paper, ice, and cinnamon",
+                  "Clear glass, copper wire, and a warm ember",
+                  "Painted glass, ribbon, and lake water",
+                  "Pinecone, bell, and candle wax"
+                ],
+                "answer": 1,
+                "explain": "Juniper's maker note calls for a clear shell, copper path, and gentle warm test source."
+              },
+              {
+                "q": "What is the safest first step before replacing a bulb?",
+                "options": [
+                  "Pull the wire hard",
+                  "Pour cocoa on the socket",
+                  "Make sure the strand is switched off",
+                  "Hang the strand from a wet branch"
+                ],
+                "answer": 2,
+                "explain": "Always switch off a light strand before replacing a bulb."
+              },
+              {
+                "q": "Which post comes after the pine arch on the route?",
+                "options": [
+                  "The bell fountain",
+                  "The star window",
+                  "The lantern shed",
+                  "The ribbon stall"
+                ],
+                "answer": 1,
+                "explain": "The route continues from the pine arch to the star window, then the frozen pond gate."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The replacements are ready, and the original strand failures came from old bulbs rather than tampering. The only odd-looking evidence—a spool, a hook, a cord, and icing—each belongs to a harmless task the friends or villagers were doing.",
+      "twist": "Juniper admits they hid a small set of spare bulbs in the hall cupboard for a surprise lantern arch. The stash is safe and adds a few extra spares, but the reveal prompts an immediate chorus of “You had bulbs this whole time?” Juniper offers the arch as the festival’s grand finale.",
+      "vote": {
+        "question": "What should the friends do with Juniper’s surprise lantern arch?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make it the finale's centre",
+            "outcome": "The arch is moved to the square, where everyone can gather beneath it.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Use it as a repair station",
+            "outcome": "The arch becomes a bright, tidy workspace for fitting the replacement bulbs.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Give it to Pip",
+            "outcome": "Pip gets a tiny lantern perch and immediately tries to nest in the ribbon.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Whole Village Shines",
+      "zone": "hall",
+      "locationName": "Hearthhall and the Festival Square",
+      "ambience": "aurora",
+      "event": "By dusk, every strand is untangled and laid in its proper path, while new bulbs gleam in their sockets like drops of honey. Hearthhall’s windows glow against the snow, the cocoa steam curls beneath the rafters, and a green aurora waves above the square. Then Nell raises her mittened hands and calls, “Dear sparks—on the beat, together!”",
+      "recap": "At Mirrorfrost Rink, you prepared replacement bulbs, gathered them from the testing gantry, and checked the repair notes together. Juniper also shared a surprise lantern arch, adding a bright gathering place for the village celebration.",
+      "goal": "Bring the village together to switch on the restored festival lights and celebrate beneath them.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Switch-On Chant",
+          "kind": "rhythm",
+          "story": "Nell leads the old festival chant while each group stands by a strand’s switch. The timing must be steady so all the lights rise together, not one strand at a time like sleepy fireflies.",
+          "instructions": "Tap in time with the named chant’s beat. Land enough taps on the beat to synchronise the festival lights.",
+          "winText": "Hit at least 12 of the 16 beats on time.",
+          "scale2": "For two players, use 10 beats and a slower tempo.",
+          "scale6": "For six players, split into two groups of three, keep 16 beats, and use a slightly shorter timing window.",
+          "meterReward": 18,
+          "why": "Nell’s old festival chant gives the friends a shared beat for bringing the strands to life together.",
+          "data": {
+            "song": "Nell's Lantern-Lighting Chant",
+            "beats": 16,
+            "required": 12,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One Last Sequence",
+          "kind": "fib",
+          "story": "As the strands are tested, each villager shares one claim about the final switch-on order. One claim contradicts the clues: the colour sequence recorded by the chimes and the order in which bulbs failed.",
+          "instructions": "Find the one lie. The bulb sequence is green, blue, red, gold.",
+          "winText": "Identify the one statement that breaks the recorded bulb sequence.",
+          "scale2": "For two players, display the established sequence beside the statements.",
+          "scale6": "For six players, assign one statement to each player, then vote on the contradiction.",
+          "meterReward": 14,
+          "why": "Comparing the villagers’ statements with the recorded bulb sequence helps the group keep the final switch-on order straight.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "The green bulb flickered before the blue one dimmed.",
+                "isLie": false
+              },
+              {
+                "name": "Nell Frost",
+                "statement": "The red bulb went dark after the blue bulb dimmed.",
+                "isLie": false
+              },
+              {
+                "name": "Oren Vale",
+                "statement": "The gold bulb was the last colour to fail.",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Pine",
+                "statement": "The blue bulb failed before the green one flickered.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The recorded order is green, blue, red, gold. Mara, Nell, and Oren agree with it; Tavi reverses the first two. Tavi explains they mixed up two notes while rushing to help, not because they made the tangle."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast Beneath the Lights",
+          "kind": "pitch",
+          "story": "The new lantern arch stands ready, and the villagers gather shoulder to shoulder beneath it. Before the switches are thrown, Juniper invites the friends to offer the first toast of the night.",
+          "instructions": "Write a toast inviting the village to switch on the lights. Judged on a festive welcome, friendship and a clear invitation to celebrate.",
+          "winText": "Submit a toast of at least 8 words that welcomes the village, celebrates the friends' teamwork, and invites everyone to enjoy the lights.",
+          "scale2": "For two players, write the toast together and allow extra time.",
+          "scale6": "For six players, each player contributes one phrase before the group submits the final toast.",
+          "meterReward": 18,
+          "why": "A toast beneath Juniper’s lantern arch gives the friends and villagers a warm invitation to celebrate as one.",
+          "data": {
+            "prompt": "Give a brief celebratory toast inviting everyone to switch on Hearthglow's festival lights together.",
+            "criteria": "The toast welcomes the village, celebrates friendship or teamwork, and clearly invites everyone to enjoy the lights together.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "The mystery is solved: the lights were gathered for a repair and route check, then a spring-loaded loop on the central pole let the strands slip into a huge tangle. Old bulbs failed in sequence; nobody sabotaged the festival. Tavi’s false claim was a muddled memory, not a confession.",
+      "twist": "The friends call the switch-on together. Every strand lights in a golden rush from the lantern shed to the frozen pond gate, and the arch glitters above the square. Pip drops Mara’s stolen button into her cocoa, Nell declares the buns “electrically excellent,” and everyone laughs as the village begins the festival at last.",
+      "vote": {
+        "question": "How should Hearthglow celebrate the first fully lit festival in years?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lead a lantern procession",
+            "outcome": "Friends and villagers parade along the restored route, singing Nell’s chant beneath the glowing strands.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Hold a cocoa-and-bun feast",
+            "outcome": "The square fills with cinnamon, cocoa steam, and the sound of friends trading stories.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Give Pip the first switch",
+            "outcome": "Pip pecks the switch, startles at the lights, and becomes the festival’s unwilling mascot.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the strands routed, the failed bulbs replaced, and the village chanting together, Hearthglow’s festival lights burst into colour. Friends lead the first lantern procession beneath Juniper’s arch, and the square glows long into the snowy night.",
+    "softLoseText": "The lights are restored, but the final sequence starts a little unevenly: one strand blinks late and the lantern arch flickers like it is telling a joke. The friends laugh, fix the timing together, and celebrate beneath a warm, imperfect glow."
+  },
+  "rewards": [
+    "Lantern Listener scarf cosmetic",
+    "Golden Chime badge",
+    "Tangled Lights photo-frame border",
+    "Cinnamon Glow lantern trail"
+  ]
+}

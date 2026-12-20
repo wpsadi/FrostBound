@@ -1,0 +1,778 @@
+{
+  "id": 99,
+  "title": "The Clockmaker’s Final Gift",
+  "theme": "dark",
+  "tagline": "Five clocks. Five strangers. One home that was waiting for them all.",
+  "setting": {
+    "name": "Gloambridge",
+    "description": "A snug village tucked between pine-dark hills and a frozen lake. Candlelight warms its crooked windows, while fog curls around the old clock tower and makes every ordinary ticking sound faintly suspicious."
+  },
+  "hook": "On the first evening of the village’s Christmas gathering, five strangers find clocks bearing their names on the doorstep of an abandoned workshop. Each clock begins counting down to a different hour—and every time one chimes, another villager vanishes into a harmless, perfectly preserved spell of sleep. The clockmaker, Oren Vale, left behind a trail of riddles, strange messages, and one baffling instruction: bring the clocks together before the last chime. The friends have five days to discover why Oren chose these five people, recover the clocks from a rival’s clutches, and wake everyone in time for a Christmas party no one will forget.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Gloambridge, a snug village of candlelit windows and foggy lanes. On the first evening, five strangers find clocks bearing their names at Oren Vale’s abandoned workshop.",
+    "stakes": "Each chime leaves another villager safely asleep in a spell, while the clocks count down towards a final hour. If you fail, Gloambridge’s Christmas gathering may be delayed—and its new friends may never find the home Oren imagined.",
+    "goal": "Over five days, follow Oren’s riddles, bring the five clocks together, and discover why he chose these people. Help the village wake in time to share Christmas beneath one welcoming roof."
+  },
+  "cast": [
+    {
+      "name": "Oren Vale",
+      "who": "The clockmaker whose riddles, unusual clocks, and plans for a shared home guide your Christmas adventure."
+    }
+  ],
+  "palette": {
+    "sky": "#10162F",
+    "accent": "#536C9C",
+    "glow": "#8AF4D4"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Clockmarks",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-telltale-listener",
+      "name": "The Telltale Listener",
+      "ability": "Once per day, ask the clockwork for a free hint on any activity; it answers in a little burst of ticking.",
+      "abilityKind": "reveal",
+      "emoji": "👂",
+      "bestFor": "Players who love spotting patterns and asking just the right question.",
+      "storyRole": "You’re the friend who hears patterns other people miss, from a pause in a conversation to a clock’s faint tick. That knack matters when Oren’s trail speaks in riddles and rhythms."
+    },
+    {
+      "id": "the-fireside-friend",
+      "name": "The Fireside Friend",
+      "ability": "Once per day, ask three extra questions of the villagers; even the most guarded suspect softens over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy talking with NPCs and gathering the whole story.",
+      "storyRole": "You’re the group’s warm conversationalist, good at making a guarded villager feel welcome over cocoa. Your knack matters when the clocks’ story is tangled up with the people of Gloambridge."
+    },
+    {
+      "id": "the-steady-heart",
+      "name": "The Steady Heart",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who like keeping the group’s spirits warm when the fog gets thick.",
+      "storyRole": "You’re the friend who steadies everyone when fog curls under the door and another chime sounds. Your calm, cosy courage helps the group keep its spirits bright through a strange Christmas."
+    },
+    {
+      "id": "the-keepsake-keeper",
+      "name": "The Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Players who like keeping evidence organised for later puzzles.",
+      "storyRole": "You’re the group’s careful rememberer, saving the small details that might otherwise vanish among notes, gears, and frosty windows. Your knack matters as Oren’s clues gather across five days."
+    },
+    {
+      "id": "the-bell-ringer",
+      "name": "The Bell-Ringer",
+      "ability": "Once per day, double the Hearthlight reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy music, timing, and remembering a pattern under pressure.",
+      "storyRole": "You’re the friend who can hold a tune and keep a group in time, even when five clocks seem to disagree. That knack matters when the adventure asks you to listen, remember, and answer together."
+    },
+    {
+      "id": "the-lantern-scout",
+      "name": "The Lantern Scout",
+      "ability": "Gain 20% extra time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who like exploring busy scenes before the clock runs out.",
+      "storyRole": "You’re the group’s sharp-eyed explorer, happy to search a busy stall or follow a dim path by lanternlight. Your knack matters when useful details hide in Gloambridge’s foggy corners."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-quill",
+      "name": "Mara Quill",
+      "title": "Tower Keeper",
+      "personality": "Exacting, kind underneath, and deeply suspicious of clocks that disagree with her.",
+      "speechStyle": "Clipped sentences. “Minute matters.” She taps her pocket watch when annoyed.",
+      "knowledge": "She maintains the tower and knows the five clocks count down to different local hours, not different destinations.",
+      "secret": "She secretly fixed one of Oren’s clocks years ago and kept its tiny brass screw as a keepsake.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Mara Quill, the Tower Keeper, keeps Gloambridge’s hours with clipped precision and a pocket watch she taps when patience runs thin. You’ll find her among the tower’s brass dials.",
+      "wants": "She wants the village clocks to agree and the Christmas gathering to run on time; minute matters, as she’d say.",
+      "look": {
+        "kind": "human",
+        "primary": "#26324D",
+        "secondary": "#B9C9D8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-wren",
+      "name": "Pip Wren",
+      "title": "Watch Repairer",
+      "personality": "Cheerfully nosy, generous with tools, and incapable of whispering.",
+      "speechStyle": "Rapid chatter and delighted asides. “I’m not prying; I’m observing loudly!”",
+      "knowledge": "Oren bought five mismatched clock springs from Pip and asked for each to be tuned to the same final chime.",
+      "secret": "Pip has been sneaking ginger biscuits to a sleepy fox under the market steps.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, Pip Wren, the Watch Repairer, chatters cheerfully over a spread of tools and spare parts. The friends know Pip through the village’s clock-and-watch repairs.",
+      "wants": "Pip hopes to keep the market in good spirits and make sure nobody’s watch misses the Christmas festivities.",
+      "look": {
+        "kind": "human",
+        "primary": "#9D594E",
+        "secondary": "#F1C878",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "alder-voss",
+      "name": "Alder Voss",
+      "title": "Oren’s Former Apprentice",
+      "personality": "Proud, theatrical, and much less confident than his polished boots suggest.",
+      "speechStyle": "Grand declarations followed by a muttered correction. “I claim nothing! Except perhaps the right to be misunderstood.”",
+      "knowledge": "He knows the old workshop’s hidden workbench latch and recognises Oren’s private mark: a five-pointed home-shaped gear.",
+      "secret": "He borrowed Oren’s good carving knife and has been too embarrassed to admit it.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Oren’s Former Apprentice, Alder Voss, wears polished boots and makes grand declarations that often end in a muttered correction. You’ll cross paths with him as Oren’s old workshop and clocks bring former colleagues into the story.",
+      "wants": "He wants Oren’s work to be treated fairly and worries that people will mistake his pride for certainty.",
+      "look": {
+        "kind": "human",
+        "primary": "#4C526B",
+        "secondary": "#C8D3E5",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nessa-bell",
+      "name": "Nessa Bell",
+      "title": "Forest Guide",
+      "personality": "Calm, observant, and amused by everyone’s dramatic guesses.",
+      "speechStyle": "Soft questions that make people reconsider. “And what did the snow say?”",
+      "knowledge": "She saw several sets of bootprints leading to the forest clearing, but the only prints that left again belonged to the rival heirs.",
+      "secret": "She has been building a tiny lantern path for the sleepy villagers to follow when they wake.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nessa Bell, the Forest Guide, meets the friends with quiet questions and a patient look towards the pines. Her soft, amused “And what did the snow say?” can cool even the boldest guess.",
+      "wants": "She wants everyone to travel safely through the winter woods and hopes the village can celebrate together.",
+      "look": {
+        "kind": "human",
+        "primary": "#496C63",
+        "secondary": "#D2AF83",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "title": "The Tower’s Resident Fox",
+      "personality": "Bold, clever, and very pleased with himself whenever someone offers a snack.",
+      "speechStyle": "A series of expressive chirps, paw taps, and pointed looks at pockets.",
+      "knowledge": "Moss watched Alder carry a clock away from the market and hide it beneath a snow-covered log marked with a carved gear.",
+      "secret": "He has been collecting mittens and returning them to the wrong owners.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Moss, the Tower’s Resident Fox, communicates with chirps, paw taps, and pointed looks at pockets. The friends can spot him around the tower and village, especially when snacks are nearby.",
+      "wants": "Moss would like a comfortable Christmas, a few treats, and perhaps for everyone to appreciate his excellent taste in snacks.",
+      "look": {
+        "kind": "animal",
+        "primary": "#B96C42",
+        "secondary": "#F1D3A4",
+        "accessory": "scarf",
+        "species": "fox"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Cocoa Committee",
+    "pranks": [
+      "Swap two friends’ cocoa mugs, then leave a note saying, “The cups have formed a committee.”",
+      "Put a tiny paper crown on a snowman and insist it has been promoted to Deputy Fog Inspector.",
+      "Add a squeaky mitten to the clue table so it chirps whenever someone reaches for a clock.",
+      "Leave harmless bootprints that end at a plate of ginger biscuits, as if the snow itself got hungry."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Five Names in the Frost",
+      "zone": "cottage",
+      "locationName": "Oren Vale’s Shuttered Workshop",
+      "ambience": "night",
+      "event": "Frost feathers the workshop windows, and five silent clocks sit beneath a web of copper chains. Beside them, five names are written on a card: Mara, Pip, Alder, Nessa, and Oren himself—though no clock bears Oren’s name. When the friends step inside, every clock ticks once, and a voice from the workbench whispers, “A home is not a house until the door is shared.”",
+      "goal": "Explore Oren Vale’s Shuttered Workshop and work out what connects the five named clocks.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Cracked Silver Face",
+          "kind": "riddle",
+          "story": "A verse is scratched into the workbench beside a clock with a hairline crack across its silver face. The answer will tell you which stranger received it.",
+          "instructions": "Solve the verse and type the answer. The riddle points to the person who keeps the village’s hours.",
+          "winText": "Name the person the verse describes.",
+          "scale2": "With two players, the verse’s key phrase glows after one minute.",
+          "scale6": "With six players, split into two teams and compare answers before submitting.",
+          "meterReward": 8,
+          "why": "A verse scratched beside a cracked clock face points towards the kind of villager entrusted with keeping Gloambridge’s hours.",
+          "data": {
+            "riddle": "I climb the stair when frost is white; I wind the hands that guide the night. The tower bells obey my care—who keeps the hours ticking there?",
+            "answer": "clock keeper",
+            "accept": [
+              "clock keeper",
+              "the clock keeper",
+              "clockkeeper",
+              "tower keeper",
+              "the tower keeper",
+              "keeper",
+              "mara",
+              "mara quill",
+              "timekeeper",
+              "the timekeeper"
+            ],
+            "hint": "Think of the person who maintains the village clock tower."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Names for the Ticking",
+          "kind": "match",
+          "story": "Five clocks have five distinct engravings, and five strangers have left their names in Oren’s visitor ledger. Match the people to the clues their clocks carry.",
+          "instructions": "Drag each person to the clock engraving that describes them. Each engraving fits exactly one person.",
+          "winText": "Match all five people to their engraved clues.",
+          "scale2": "With two players, remove one pair at a time from the board and allow extra time.",
+          "scale6": "With six players, split into three pairs; each pair solves a section, then compare the full set.",
+          "meterReward": 10,
+          "why": "Oren’s visitor ledger and the clocks’ engravings may show how each stranger fits into his curious design.",
+          "data": {
+            "theme": "Match each named friend to the clock engraving that describes them.",
+            "pairs": [
+              {
+                "a": "Mara",
+                "b": "Keeps the village hours"
+              },
+              {
+                "a": "Pip",
+                "b": "Mends watches at the market"
+              },
+              {
+                "a": "Alder",
+                "b": "Learned clockmaking from Oren"
+              },
+              {
+                "a": "Nessa",
+                "b": "Knows every trail through the pines"
+              },
+              {
+                "a": "Oren",
+                "b": "Carved the home-shaped gear"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Five Clocks, One Chime",
+          "kind": "sequence",
+          "story": "The workbench lock has five brass studs that ring when pressed. A faint sequence of clock chimes begins behind the wall.",
+          "instructions": "Listen to the growing pattern of chimes and repeat it on the matching clock studs. Complete each round without changing the order.",
+          "winText": "Repeat four growing rounds of chimes.",
+          "scale2": "With two players, begin with a two-note pattern and allow one replay per round.",
+          "scale6": "With six players, split into two teams that alternate rounds; the pattern grows by one note each time.",
+          "meterReward": 12,
+          "why": "The workbench’s brass studs carry a chime pattern that could reveal how the five clocks belong together.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "Inside the workbench is a five-toothed brass gear stamped with a house outline. The teeth are numbered in a circle, suggesting that all five clocks are pieces of one mechanism.",
+      "twist": "At midnight, one clock strikes early. Its owner, Mara, vanishes in a swirl of blue frost and reappears asleep in a glassy, enchanted stillness—safe, warm, and breathing softly. The other four clocks begin counting down.",
+      "vote": {
+        "question": "What should the friends do before the countdown advances?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara’s tower keeper friends to document every clock face.",
+            "outcome": "The group starts a careful clock log; the ticking becomes easier to compare.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the loudest clock immediately.",
+            "outcome": "Everyone chases a very convincing tick and finds only a squeaky floorboard.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Make cocoa and question Pip at the market stall.",
+            "outcome": "Pip talks through two biscuits and gives the group a useful lead.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Hours Out of Step",
+      "zone": "tower",
+      "locationName": "The Fogbound Clock Tower",
+      "ambience": "fog",
+      "event": "The clock tower looms above Gloambridge, its brass hands shining through fog like two watchful eyes. Five countdown dials show five different hours, while a ribbon of frost creeps down the stair rail. At the landing, a folded note from Mara reads, “They do not count towards five endings. They count towards one beginning.”",
+      "recap": "At Oren Vale’s workshop, you matched five strangers to their clock clues and found a house-marked gear. When one clock struck early, Mara vanished into a safe, enchanted sleep, and the others began counting down.",
+      "goal": "Search the Fogbound Clock Tower for the meaning behind its mismatched hours and Oren’s house-shaped mark.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Gearwork Crest",
+          "kind": "count",
+          "story": "The tower’s old gears are each stamped with a repeating crest: Oren’s little five-toothed house. Loose brass buttons have rolled among them, and the frost has made every surface glitter, so count carefully.",
+          "instructions": "Count every crest-stamped gear on the tower wall; ignore the loose brass buttons scattered among them.",
+          "winText": "The group’s count matches the crest-stamped gears.",
+          "scale2": "With two players, highlight one quadrant at a time and give the team extra time.",
+          "scale6": "With six players, assign two quadrants to each of three pairs; combine counts before submitting.",
+          "meterReward": 8,
+          "why": "The repeated crest among the tower gears may help connect the clockmaker’s mark to the tower’s workings.",
+          "data": {
+            "asset": "gear",
+            "decoy": "button",
+            "question": "How many crest-stamped gears are on the tower wall?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Mara’s Countdown Notes",
+          "kind": "quiz",
+          "story": "Mara’s notes are pinned beside the dials, their edges curled by warm lamp smoke. The questions are based on the clocks’ displayed hours and the note from Day 1.",
+          "instructions": "Choose the best answer for each question. Use the five countdown notes and the clues already found in the workshop.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "With two players, reduce the pass threshold to two correct answers.",
+          "scale6": "With six players, split into three pairs; each pair answers two questions, then check together.",
+          "meterReward": 10,
+          "why": "Mara’s notes offer a keeper’s perspective on the countdowns and the strange hours displayed on the dials.",
+          "data": {
+            "questions": [
+              {
+                "q": "How many clocks are part of Oren’s mechanism?",
+                "options": [
+                  "Three",
+                  "Four",
+                  "Five",
+                  "Seven"
+                ],
+                "answer": 2,
+                "explain": "The workbench and the countdown notes both describe five clocks."
+              },
+              {
+                "q": "What does the house-shaped mark suggest?",
+                "options": [
+                  "The clocks belong to one shared mechanism",
+                  "The tower is being sold",
+                  "The clocks are decorations",
+                  "The village must move away"
+                ],
+                "answer": 0,
+                "explain": "The five-toothed gear is stamped with the same house outline."
+              },
+              {
+                "q": "What do the different displayed hours mean?",
+                "options": [
+                  "Five different destinations",
+                  "Five separate endings",
+                  "One clock is broken",
+                  "Different countdowns towards one beginning"
+                ],
+                "answer": 3,
+                "explain": "Mara’s note says they count towards one beginning."
+              },
+              {
+                "q": "Who maintained the tower’s clock?",
+                "options": [
+                  "Nessa",
+                  "Mara",
+                  "Pip",
+                  "Alder"
+                ],
+                "answer": 1,
+                "explain": "Mara is the tower keeper."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "A Path Through the Gears",
+          "kind": "route",
+          "story": "A stairwell door has locked behind a shifting floor of gear-shaped tiles. A cool glow marks the route up to the clock chamber.",
+          "instructions": "Rotate or slide the path tiles to connect the stairwell entrance to the clock chamber. Every section of the path must join without a gap.",
+          "winText": "Connect the stairwell entrance to the clock chamber.",
+          "scale2": "With two players, use a 4-by-4 route and allow one extra reset.",
+          "scale6": "With six players, assign one row to each pair and use a 5-by-5 route with a shorter timer.",
+          "meterReward": 12,
+          "why": "A route through the shifting gears leads towards the clock chamber, where the tower’s workings can be examined.",
+          "data": {
+            "gridSize": 5,
+            "from": "stairwell entrance",
+            "to": "clock chamber"
+          }
+        }
+      ],
+      "clue": "The five dials are set to different hours, but their tiny second hands all pause on the same mark: the house-shaped tooth on Oren’s gear. Mara’s notes explain that the clocks will strike together when each has completed its own count.",
+      "twist": "At the tower’s first bell, Pip disappears from the market stall, leaving behind a warm mug and a half-finished biscuit. A little blue frost curls around the mug; inside, Pip is fast asleep in a snowglobe-like shimmer.",
+      "vote": {
+        "question": "The next lead points towards the market. How should the group investigate?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip’s neighbours to preserve the repair notes.",
+            "outcome": "The market folk gather the notes in a dry tin and share what they saw.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Poke every gear with a long stick.",
+            "outcome": "One gear squeaks a tune and refuses to explain itself.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Use the tower stair tiles as a map and search by lantern.",
+            "outcome": "The friends find the safest route through the fog and keep the clues together.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Message Between Ticks",
+      "zone": "market",
+      "locationName": "The Snowbound Market Square",
+      "ambience": "dusk",
+      "event": "The market stalls sit quiet beneath white awnings, their lanterns swaying in the fog and lighting curls of steam above abandoned cocoa pots. Nessa lays five clock slips on a dry crate: each bears a piece of Oren’s mark. Together, their first letters read like the beginning of a message, but the rest is locked inside a clock spring.",
+      "recap": "In the tower, you found the same house-shaped tooth on five dials, all pausing at one mark. Mara’s note spoke of one beginning, and after the first bell Pip vanished from the market, asleep in a gentle shimmer.",
+      "goal": "Investigate the Snowbound Market Square and piece together the message hidden among Pip’s clockwork and Oren’s slips.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Words in the Spring",
+          "kind": "cipher",
+          "story": "Pip’s repair stall holds a message twisted into a spring so tight it can barely be read. Its words are written backward, as if the clock itself is keeping a secret.",
+          "instructions": "Decode the message by reversing the letters in each word. Enter the plaintext in its original order.",
+          "winText": "Decode the message twisted into the spring.",
+          "scale2": "With two players, reveal the first decoded word after one minute.",
+          "scale6": "With six players, split into two teams; each team decodes half the message, then combine it.",
+          "meterReward": 10,
+          "why": "A backward message caught in a clock spring may reveal what Oren wants the friends to do next.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "OPEN THE HALL",
+            "hint": "Read each word from its last letter to its first."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Pip’s Clue Drawer",
+          "kind": "hidden",
+          "story": "The watch-repair stall is a delightful jumble of springs, biscuit crumbs, and tools tucked into the wrong drawers. Pip’s notes list five objects to find.",
+          "instructions": "Search the stall and find the five objects named in the repair notes. Each object appears at least once.",
+          "winText": "Find the key, feather, ribbon, compass, and crystal.",
+          "scale2": "With two players, show the drawer labels and allow extra search time.",
+          "scale6": "With six players, divide the stall into three sections and give each pair a separate search area.",
+          "meterReward": 10,
+          "why": "Pip’s crowded repair stall holds objects noted among the market’s scattered repair clues.",
+          "data": {
+            "room": "Pip’s crowded watch-repair stall",
+            "items": [
+              {
+                "name": "A brass key",
+                "asset": "key"
+              },
+              {
+                "name": "A grey feather",
+                "asset": "feather"
+              },
+              {
+                "name": "A red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A pocket compass",
+                "asset": "compass"
+              },
+              {
+                "name": "A blue crystal",
+                "asset": "crystal"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Hours in Order",
+          "kind": "sort",
+          "story": "Five slips have fallen from a clock case and landed among market price tags. Their times are clear, but the slips must be ordered before the message can be read.",
+          "instructions": "Arrange the slips from the hour that arrives soonest to the hour that arrives last. Use the times printed on each slip.",
+          "winText": "Place every slip in the order its hour arrives.",
+          "scale2": "With two players, remove two slips from play and give extra time for the remaining order.",
+          "scale6": "With six players, give each pair two slips to place, then resolve the full order together.",
+          "meterReward": 8,
+          "why": "Putting the clock slips in order may make their shared message easier to understand.",
+          "data": {
+            "prompt": "Arrange these clock slips by the hour printed on them, from earliest to latest.",
+            "items": [
+              "1 o’clock",
+              "2 o’clock",
+              "3 o’clock",
+              "4 o’clock",
+              "5 o’clock"
+            ]
+          }
+        }
+      ],
+      "clue": "The spring’s message reads OPEN THE HALL. Oren’s five slips describe five separate people: a keeper, a mender, an apprentice, a guide, and one still-unclaimed place. Nessa says the missing fifth place was never meant for an heir; it was meant for whoever needed a home.",
+      "twist": "Alder appears at the edge of the market, looking alarmed and holding a clock with its hands still ticking. Before anyone can ask where he got it, a gust of fog sweeps the stall—and Nessa vanishes into a glittering sleep spell.",
+      "vote": {
+        "question": "Alder is carrying one of the clocks. What should the friends do?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask him to explain while keeping the clock in view.",
+            "outcome": "Alder starts to protest, then admits he is worried about the rival heirs.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Accuse him of stealing all five clocks.",
+            "outcome": "Alder makes a dramatic bow and says, “I have stolen one clock, not five!”",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Let Nessa’s trail guide the group to the forest.",
+            "outcome": "The friends find bootprints leading towards a clearing beyond the pines.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Rival Heirs",
+      "zone": "forest",
+      "locationName": "The Pine-Shadow Clearing",
+      "ambience": "blizzard",
+      "event": "Snow whispers through the forest clearing, where five empty spaces have been stamped into the drifts like clock faces. Three rival heirs—each convinced Oren’s workshop should belong to them—have hidden the clocks beneath the snow. Alder stands between them and the friends, his scarf flapping like a surrender flag he insists is “purely decorative.”",
+      "recap": "At the market, a spring’s message read “OPEN THE HALL,” and Nessa described a place at the table for whoever needed a home. Alder appeared with a clock; then Nessa vanished into a safe sleep spell as fog swept through.",
+      "goal": "Search the Pine-Shadow Clearing, recover the hidden clock, and persuade the rival heirs to respect Oren’s wishes.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Buried Clock",
+          "kind": "dig",
+          "story": "The rivals have hidden one clock beneath a field of soft snow. A faint metallic glimmer marks the treasure, while harmless buried lantern caps make the wrong tiles sparkle.",
+          "instructions": "Tap tiles on the snowy grid to uncover the clock. Avoid the buried lantern caps, which make a harmless puff of snow.",
+          "winText": "Find the clock hidden beneath the snow.",
+          "scale2": "With two players, use a 5-by-5 grid and give one extra reveal.",
+          "scale6": "With six players, use a 7-by-7 grid; three pairs search separate zones at once.",
+          "meterReward": 12,
+          "why": "A clock lies beneath the clearing’s snow, among harmless buried objects that sparkle in the cold.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "clock",
+            "treasureName": "Oren’s silver-faced clock",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Which Heir Is Bluffing?",
+          "kind": "fib",
+          "story": "The rival heirs offer three explanations for how the clock reached the clearing. Their claims can be checked against Nessa’s bootprint report and Moss’s sharp-eyed observation.",
+          "instructions": "Find the one statement that cannot be true. Exactly one heir is lying; the others tell the truth.",
+          "winText": "Identify the bluffing statement and the evidence that disproves it.",
+          "scale2": "With two players, reveal Moss’s observation before the statements are chosen.",
+          "scale6": "With six players, split into three pairs, assign one statement to each pair, then compare evidence.",
+          "meterReward": 10,
+          "why": "The heirs’ claims can be weighed against what the friends have already learned about the clearing.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Alder",
+                "statement": "I did not carry the clock to the clearing or hide it beneath the marked log.",
+                "isLie": true
+              },
+              {
+                "name": "Eldest heir",
+                "statement": "Nessa saw bootprints leading into the clearing, and Moss the fox watched Alder carry the clock.",
+                "isLie": false
+              },
+              {
+                "name": "Youngest heir",
+                "statement": "The marked log has a carved gear, just like the one Moss described.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Alder’s denial is the one lie: Moss saw him carry the clock to the marked log, and Nessa’s tracks confirm that the rivals visited this clearing. Alder hid it to keep the other heirs from claiming Oren’s work—not to keep it for himself."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Plea for the Clocks",
+          "kind": "pitch",
+          "story": "The rival heirs have stopped arguing long enough to listen, though one keeps polishing a boot and another keeps calling the clearing a “temporary ownership zone.” The friends can persuade them to return the clocks and respect Oren’s wishes.",
+          "instructions": "Ask the heirs to return the clocks, share Oren’s legacy and honour the home-shaped gear. Give one reason to trust you.",
+          "winText": "Write a respectful, convincing plea that mentions the clocks, the shared home, and Oren’s wishes.",
+          "scale2": "With two players, accept a three-sentence plea and allow one revision.",
+          "scale6": "With six players, each pair writes one sentence; combine the sentences into one appeal.",
+          "meterReward": 12,
+          "why": "A calm, welcoming appeal could help the heirs set aside their quarrel and return the clocks.",
+          "data": {
+            "prompt": "Convince the rival heirs to return the clocks so Oren’s shared home can be opened to everyone.",
+            "criteria": "Score for mentioning Oren’s wishes, the clocks, a welcoming shared home, and a calm or kind reason to trust the group.",
+            "minWords": 15
+          }
+        }
+      ],
+      "clue": "Alder admits he hid one clock after the other heirs began arguing over ownership. He gives it back, revealing a paper tucked beneath its face: Oren planned to restore the abandoned grand hall as a home for the five chosen friends—and for anyone else who needed a place at the table.",
+      "twist": "The last clock is found under the marked log. Its final tick rings through the trees, and a faint line of blue light stretches from the clearing towards the abandoned hall. In the glow, even the snow seems to point the way.",
+      "vote": {
+        "question": "How should the friends prepare the hall for the final chime?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite the rival heirs to help bring the clocks together.",
+            "outcome": "The heirs agree, and the clocks travel to the hall under careful hands.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Challenge the heirs to a snowball contest for the clocks.",
+            "outcome": "The contest ends in a draw and one very surprised snowman.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Follow the blue line and let the clocks choose the route.",
+            "outcome": "The line leads directly to the hall’s front doors, though it briefly loops around a tree.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The House Between Hours",
+      "zone": "hall",
+      "locationName": "The Abandoned Grand Hall",
+      "ambience": "aurora",
+      "event": "The five clocks stand beneath a frozen chandelier, their hands trembling towards the same mark. As the friends gather around them, the fog outside turns teal and violet, and the sleeping villagers arrive in glittering curls of frost, safe and softly snoring. At the first shared chime, the hall’s dark windows brighten from within—and a house-shaped door appears in the centre of the floor.",
+      "recap": "In the clearing, Alder admitted hiding a clock amid the heirs’ dispute and gave it back. A line of blue light pointed towards the abandoned hall, while a note described Oren’s hope for a home shared by the chosen friends and others who needed one.",
+      "goal": "Bring the clocks together at the Abandoned Grand Hall and make it a welcoming place for Christmas.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Christmas Chime",
+          "kind": "rhythm",
+          "story": "The five clocks begin Oren’s Christmas chant, a melody Pip remembers from the old workshop. Its rhythm sounds like a knock at a friendly door: steady, bright, and impossible not to tap along with.",
+          "instructions": "Tap along to the chant’s beat as the clocks play. You do not need every tap to be perfect; keep the rhythm together.",
+          "winText": "Land at least ten taps on the beat.",
+          "scale2": "With two players, the beat slows and the target drops to eight accurate taps.",
+          "scale6": "With six players, split into two groups that alternate measures; shorten the response window slightly.",
+          "meterReward": 15,
+          "why": "Pip remembers a Christmas chant whose rhythm can bring the five clocks into a shared beat.",
+          "data": {
+            "song": "Five Friends at the Door",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Hall’s Hidden Way",
+          "kind": "maze",
+          "story": "A shifting pattern of floor tiles opens beneath the chandelier, winding towards a small glowing house-shaped door. The maze is made of old clockwork and squeaks like a very nervous staircase.",
+          "instructions": "Walk through the maze to reach the house-shaped door. Follow the open path and avoid the harmless shifting tiles.",
+          "winText": "Reach the house-shaped door at the centre of the maze.",
+          "scale2": "With two players, use an 8-by-8 maze and allow a longer route timer.",
+          "scale6": "With six players, use a 12-by-12 maze; pairs scout separate branches before choosing the route.",
+          "meterReward": 12,
+          "why": "The hall’s shifting clockwork floor leads towards a house-shaped door at its centre.",
+          "data": {
+            "size": 10,
+            "goalName": "the home-shaped door",
+            "goalAsset": "present"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Draw a Welcome",
+          "kind": "sketch",
+          "story": "The door opens to an empty, warm room that seems to be waiting for its first drawing on the frosted glass. Oren’s last note says, “Build the kind of home whose door opens both ways.”",
+          "instructions": "Draw a warm, useful shared home for the five friends, open to anyone who needs a place to celebrate.",
+          "winText": "Draw a home with at least three welcoming features, such as a shared table, a glowing hearth, a wide doorway, or a place to rest.",
+          "scale2": "With two players, each person draws one half of the home; the judge considers the combined picture.",
+          "scale6": "With six players, each pair adds one feature, then the group approves the finished home together.",
+          "meterReward": 15,
+          "why": "A drawing of a warm, open home gives the friends a way to honour Oren’s welcoming idea.",
+          "data": {
+            "subject": "A welcoming shared home for Christmas",
+            "features": [
+              "a shared table",
+              "a glowing hearth or warm lights",
+              "a wide open doorway",
+              "a comfortable place to rest",
+              "a festive decoration"
+            ]
+          }
+        }
+      ],
+      "clue": "The clocks strike together. Their five engraved marks align into Oren’s full message: “OPEN THE HALL.” The spell breaks gently: Mara, Pip, Nessa, and the other enchanted villagers wake with a yawn, a laugh, and a great many questions about why their scarves are so sparkly.",
+      "twist": "The hidden door swings wide, revealing Oren’s restored hall: a shared home with a long table, warm lamps, a kitchen, and rooms for anyone who needs them. The rival heirs help hang the clocks above the entrance, and the whole village gathers for Christmas—where Moss steals one mitten, returns two, and is loudly congratulated for his improving record.",
+      "vote": {
+        "question": "What should the friends do first in their new shared hall?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set a place at the table for everyone who helped.",
+            "outcome": "The hall fills with laughter, cocoa steam, and the sound of five clocks keeping one friendly time.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Moss choose the first decoration.",
+            "outcome": "Moss chooses a mitten. It is hung proudly beside the door.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold a formal ribbon-cutting ceremony.",
+            "outcome": "Alder gives a speech so long that Pip cuts the ribbon during the second paragraph.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The clocks strike together, the sleeping villagers wake, and Oren’s abandoned hall becomes a warm shared home. The friends celebrate Christmas beneath the five clocks, with the door open to every neighbour who needs a seat, a story, or another mug of cocoa.",
+    "softLoseText": "The clocks do not quite reach the same beat before the last chime—but the group’s Hearthlight is enough to wake everyone safely. The hall opens a little late, the cocoa is reheated twice, and the friends promise to finish tuning the clocks together next Christmas."
+  },
+  "rewards": [
+    "Five-Face Clockwork Badge",
+    "Gloambridge Lantern Trail",
+    "Home-at-the-Hour Clock Display",
+    "Moss’s Very Official Deputy Fog Inspector Scarf"
+  ]
+}

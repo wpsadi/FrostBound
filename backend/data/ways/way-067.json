@@ -1,0 +1,846 @@
+{
+  "id": 67,
+  "title": "The Wolf in the Woods",
+  "theme": "dark",
+  "tagline": "A vanished gift trail, a midnight howl, and one friend who needs help more than blame.",
+  "setting": {
+    "name": "Brindlewick",
+    "description": "A close-knit village tucked between dark pine woods and a frozen lake, where friends gather each winter for a candlelit Christmas feast and a cheerful gift swap. Tonight the market lanterns sway in the fog, porch gifts keep disappearing, and a silver howl crosses the rooftops—though the snow there is perfectly smooth."
+  },
+  "hook": "On the first night of Brindlewick’s Christmas week, gifts vanish from porches as a howl rolls over the village without leaving so much as a pawprint on the roofs. The friends find real wolf tracks at the forest edge, a red ribbon torn from a familiar cloak, and a coded message scratched beneath a windowsill. Someone in Brindlewick changes under the full moon—but the enchanted wolf is a frightened friend, not a monster, and every missing gift is waiting to be returned. Before the fifth night’s feast, the friends must uncover the truth, brew a gentle remedy, and make sure no one faces the moon alone.",
+  "premise": {
+    "who": "You and your friends gather in Brindlewick for a candlelit Christmas feast and cheerful gift swap, but the market lanterns sway in the fog as porch gifts vanish and a silver howl crosses the rooftops.",
+    "stakes": "If the mystery goes unanswered, gifts may stay scattered and a frightened friend could face the full moon alone. The feast is meant to bring everyone together, not leave anyone shivering at the edge of it.",
+    "goal": "Over five days, follow the trail, compare stories, and find a gentle way to help. Bring the missing gifts home in time for the Christmas feast."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11172F",
+    "accent": "#5361A6",
+    "glow": "#8EF0D0"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Moonclues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, ask the lantern light for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like nudges before a puzzle gets too foggy.",
+      "storyRole": "You’re the friend who studies the lantern glow when a puzzle turns murky, trusting its small flickers to point towards a useful next question."
+    },
+    {
+      "id": "hearth-listener",
+      "name": "Hearth Listener",
+      "ability": "Once per day, ask three extra NPC questions.",
+      "abilityKind": "chatter",
+      "emoji": "🫖",
+      "bestFor": "Players who enjoy collecting stories and comparing alibis.",
+      "storyRole": "You’re the group’s patient listener, happiest collecting people’s stories and setting them side by side while Brindlewick’s alibis grow tangled."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy break together to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Groups who want a warm breather after a spooky surprise.",
+      "storyRole": "You’re the friend who knows a warm mug and a shared pause can steady the group after a spooky surprise; you keep the Christmas spirit from getting frostbitten."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping evidence tidy and visible.",
+      "storyRole": "You’re the group’s careful keeper of scraps and snapshots, making sure a ribbon, note, or curious detail doesn’t vanish into the blizzard of guesses."
+    },
+    {
+      "id": "beat-keeper",
+      "name": "Beat Keeper",
+      "ability": "Once per day, double the Hearthwarmth reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Friends with good timing and a fondness for musical puzzles.",
+      "storyRole": "You’re the friend who taps the table when a tune catches on, helping everyone find a steady rhythm among the bells and other strange sounds."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Once per day, gain 20% more time on a timed activity and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who spot small details hiding in busy scenes.",
+      "storyRole": "You’re the sharp-eyed friend who notices what the fog nearly hides, from a small object in a crowded stall to the next safe step through the dark."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-venn",
+      "name": "Mara Venn",
+      "title": "Village Healer",
+      "personality": "Gentle, observant, and quietly stubborn about treating frightened people kindly.",
+      "speechStyle": "Soft questions, practical advice, and the occasional dry joke.",
+      "knowledge": "She knows moonflowers can reverse a harmless lunar enchantment, and that three ingredients—a moonflower, a clean bell tone, and a drop of warm honey—help a healer test for it.",
+      "secret": "She has kept a pressed moonflower in a book for years, hoping never to need it. She did not cast the enchantment.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "At Mara Venn’s candlelit cottage, the air smells of pine resin and reheated cocoa; her soft questions and practical advice make her a steady friend to turn to.",
+      "wants": "This Christmas, she wants frightened people treated kindly and hopes the village can share its feast in peace.",
+      "look": {
+        "kind": "human",
+        "primary": "#3A6572",
+        "secondary": "#E2C99B",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tobin-bell",
+      "name": "Tobin Bell",
+      "title": "Village Lamplighter",
+      "personality": "Cheerful, nosy, and incapable of telling a short story.",
+      "speechStyle": "Rhymes when nervous; ends many sentences with “light enough!”",
+      "knowledge": "He heard a bell-like howl from the rooftops, but insists the sound had no paws. He keeps the tower bell schedule.",
+      "secret": "He once fell asleep inside a market wreath and woke up wearing it as a hat.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tobin Bell tends Brindlewick’s market lanterns and can turn a quick question into a full-length tale; he rhymes when nervous and signs off, “light enough!”",
+      "wants": "He wants the village lamps bright for Christmas and worries when the fog makes the square feel gloomy.",
+      "look": {
+        "kind": "human",
+        "primary": "#AF754B",
+        "secondary": "#F0D28B",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "ivo-bramble",
+      "name": "Ivo Bramble",
+      "title": "Apprentice Toymaker",
+      "personality": "Inventive, bashful, and always repairing something that was not broken.",
+      "speechStyle": "Fast explanations, lots of “technically,” and little gear-click sound effects.",
+      "knowledge": "A toy bell in his workshop rang by itself near midnight. He saw red thread on the forest trail.",
+      "secret": "He borrowed a red ribbon to mend a toy-soldier’s sash and forgot to return the leftover piece.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Ivo Bramble is an apprentice toymaker who is forever fixing things that were not broken; you can find him tinkering around the village and explaining each repair with a tiny gear-click.",
+      "wants": "He wants his toys ready for the Christmas gift swap and hopes his latest handiwork will bring someone a smile.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#6B7E91",
+        "secondary": "#C65C61",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nell-quill",
+      "name": "Nell Quill",
+      "title": "Clock-Tower Archivist",
+      "personality": "Precise, theatrical, and delighted by a properly labelled drawer.",
+      "speechStyle": "Formal declarations followed by a whispered “for the record.”",
+      "knowledge": "The tower bell rang at 11:40, while the final porch gift disappeared shortly after midnight. The clock log records the bell’s timing.",
+      "secret": "She has been secretly writing a very dramatic mystery play about the village; its wolf character is embarrassingly based on Tobin.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Nell Quill keeps the clock-tower archive in impeccable order, complete with formal declarations and a whispered “for the record”; the friends can consult her among the tower’s drawers and ledgers.",
+      "wants": "She wants the village’s Christmas week properly documented, with every date, bell, and biscuit labelled.",
+      "look": {
+        "kind": "human",
+        "primary": "#554A79",
+        "secondary": "#C8B8D9",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Woods’ Bell-Wearing Fox",
+      "personality": "Curious, bold, and extremely interested in other people’s snacks.",
+      "speechStyle": "Short chirps translated by the villagers as if Pip were a very opinionated neighbour.",
+      "knowledge": "Pip followed the pawprints from the forest clearing to the lake and saw the wolf leave gifts beneath a fallen pine.",
+      "secret": "Pip has been stealing gingerbread crumbs from the market stalls, one crumb at a time.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip is a bold, snack-minded fox of the woods, wearing a bell that gives a tidy jingle; villagers translate Pip’s brief chirps as if they came from a very opinionated neighbour.",
+      "wants": "Pip wants a cheerful Christmas and, if possible, a few more gingerbread crumbs.",
+      "look": {
+        "kind": "animal",
+        "primary": "#BD7041",
+        "secondary": "#F1D4A5",
+        "accessory": "scarf",
+        "species": "fox"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "Keeper of the Frozen Lake",
+      "personality": "Thoughtful and steady, with a habit of noticing what everyone else steps over.",
+      "speechStyle": "Slow, warm sentences; calls everyone “neighbour.”",
+      "knowledge": "He found a line of gifts tucked safely under the lakeside pine. The prints leading there match the wide, deep tracks found on the forest trail.",
+      "secret": "He has been practising a surprise skating routine for the feast and wants nobody to see him wobble.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Oren Vale keeps watch over the frozen lake and notices what everyone else steps over; his slow, warm greetings make him an easy neighbour to find by the shore.",
+      "wants": "He wants the lake kept safe and the Christmas gathering to feel welcoming to everyone.",
+      "look": {
+        "kind": "human",
+        "primary": "#476A73",
+        "secondary": "#D8E5DF",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Prankster",
+    "pranks": [
+      "Replace one clue-board pin with a tiny paper hat, then put the pin back beside it.",
+      "Make a harmless pawprint trail that ends at a mug of cocoa.",
+      "Give one friend a note that says, “The wolf demands one compliment for the cookies.”",
+      "Quietly put a jingle bell in a friend’s inventory; it rings whenever they say “alibi.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Howl Above the Square",
+      "zone": "market",
+      "locationName": "Lantern Square and the Shuttered Gift Stalls",
+      "ambience": "fog",
+      "event": "Fog curls around the market stalls, frosting their painted shutters while lanterns rock on their hooks. A wrapped gift slides off a porch by itself, and a silver howl skims over the rooftops—where the snow is smooth and unmarked. Tobin Bell peers into his cocoa and murmurs, “A sound with no feet? That’s not light enough.”",
+      "goal": "Search Lantern Square, test Tobin’s riddle, and catch the gifts tumbling through the fog.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Stall-Side Search",
+          "kind": "hidden",
+          "story": "A gust has scattered the night’s strange evidence through the market’s porch-side stalls. The gingerbread seller’s window is fogged from the inside, and a knitted mitten sits on a tiny snowdrift.",
+          "instructions": "Search the stalls for the named objects hidden among the decorations before the timer runs out.",
+          "winText": "Find five or more of the named objects to uncover the first signs of the gift thief.",
+          "scale2": "For two players, the stalls contain fewer visual decoys and the timer is longer.",
+          "scale6": "For six players, split into two search teams; the room contains extra decoys and the timer is shorter.",
+          "meterReward": 10,
+          "why": "The shuttered stalls may hold the first signs of what has been happening to Brindlewick’s porch gifts.",
+          "data": {
+            "room": "Lantern Square’s shuttered gift stalls",
+            "items": [
+              {
+                "name": "A red ribbon snagged on a stall latch",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A pawprint pressed into a drift",
+                "asset": "pawprint"
+              },
+              {
+                "name": "A bell with a dusting of frost",
+                "asset": "bell"
+              },
+              {
+                "name": "A missing-gift tag",
+                "asset": "tag"
+              },
+              {
+                "name": "A tiny pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "A lantern key",
+                "asset": "key"
+              },
+              {
+                "name": "A dropped mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Lamplighter’s Riddle",
+          "kind": "riddle",
+          "story": "Tobin taps his long pole against the lamppost and offers a riddle, claiming he wrote it himself. “I did,” he says, “though the lamp improved the rhyme.”",
+          "instructions": "Type the answer to Tobin’s riddle. Think about the thing that can travel over roofs without leaving footprints there.",
+          "winText": "Type the answer that solves Tobin’s riddle.",
+          "scale2": "For two players, Tobin gives a gentle extra nudge after one wrong answer.",
+          "scale6": "For six players, everyone gets one quick guess before the group submits a final answer.",
+          "meterReward": 8,
+          "why": "Tobin’s riddle helps separate a rooftop sound from the footprints—or lack of them—below.",
+          "data": {
+            "riddle": "I cross the roof but leave no track; I steal a song and send it back. I tug the bows and shake the pane—what carries a howl through fog and rain?",
+            "answer": "wind",
+            "accept": [
+              "wind",
+              "the wind",
+              "winds",
+              "breeze",
+              "the breeze",
+              "gust",
+              "a gust",
+              "winter wind",
+              "north wind"
+            ],
+            "hint": "It can rattle a window without ever touching the snow."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Gifts from the Grey Sky",
+          "kind": "catch",
+          "story": "As the square’s lanterns sway, wrapped gifts tumble from the fog as if the night itself has fumbled its pockets. Wolf-shaped shadows dart between them, but the shadows are only shadows.",
+          "instructions": "Catch falling presents and avoid the shadowy pawprint tokens. Collect at least eight presents before the 45-second timer ends.",
+          "winText": "Catch eight or more presents without grabbing the shadowy pawprints.",
+          "scale2": "For two players, the fall is slower and the round lasts 55 seconds.",
+          "scale6": "For six players, split into two catcher teams; more objects fall and the timer is 35 seconds.",
+          "meterReward": 8,
+          "why": "Catching the gifts in the swaying lanternlight may reveal whether the strange night is taking things away for good.",
+          "data": {
+            "catchItem": "present",
+            "avoidItem": "pawprint",
+            "target": 8,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The pawprint is real, but the rooftop howl is not proof of a wolf walking there. The red ribbon, the frost-ringed bell, and the gift tags suggest someone has been carrying the missing gifts rather than destroying them. Collect 2 Moonclues.",
+      "twist": "That night, three more gifts vanish. In the morning, fresh pawprints begin at the last cottage and point into the forest; every porch roof remains untouched.",
+      "vote": {
+        "question": "How should the friends spend the rest of the evening?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leave a warm lantern and note by the trail",
+            "outcome": "The note reads, “If you need help, follow the light.” The group’s kindness steadies the village.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Set a harmless cocoa-and-cookie decoy",
+            "outcome": "The decoy is untouched, but Pip steals a crumb and looks deeply pleased with the experiment.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic rooftop stakeout",
+            "outcome": "Everyone gets cold, nobody sees a wolf, and Tobin’s scarf becomes stuck to a weather vane.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Tracks Beyond the Last Cottage",
+      "zone": "forest",
+      "locationName": "The Blackpine Trail and Foxglove Clearing",
+      "ambience": "night",
+      "event": "The forest darkens blue between the pines, where snow hushes every footstep and small bells seem to ring from nowhere. The pawprints lead past the last cottage to a clearing; beside them, someone has dragged a wrapped parcel through the powder. Pip the fox trots ahead, wearing a bell that gives one suspiciously tidy jingle.",
+      "recap": "More gifts vanished overnight, and fresh pawprints began at the last cottage, pointing into the forest while the roofs stayed untouched. The friends also left a warm lantern and note by the trail, hoping anyone who needed help would follow its light.",
+      "goal": "Follow the pawprints into Foxglove Clearing and search the snowy trail for what was left behind.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Trail Tiles",
+          "kind": "route",
+          "story": "A veil of fallen snow has hidden the forest path’s turns. A trail of pawprints appears on the uncovered tiles, leading from the village edge to Foxglove Clearing.",
+          "instructions": "Rotate or slide the tiles to link the village edge to the clearing.",
+          "winText": "Connect the village-edge entrance to the clearing entrance with an unbroken path.",
+          "scale2": "For two players, use a smaller, less tangled board and allow extra time.",
+          "scale6": "For six players, divide the board into two sections and race to solve them; the board has extra turns.",
+          "meterReward": 12,
+          "why": "The snow has hidden the trail’s turns, and the prints are the friends’ best guide from the village edge to the clearing.",
+          "data": {
+            "gridSize": 5,
+            "from": "Village Edge",
+            "to": "Foxglove Clearing"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Bells in the Brambles",
+          "kind": "sequence",
+          "story": "From somewhere deeper in the woods, a bell pattern rings through the branches: three clear notes, then a pause. Pip swivels both ears and gives a very serious fox nod.",
+          "instructions": "Listen to the growing pattern of bell notes, then repeat it in the same order. Complete four rounds to follow the sound to its source.",
+          "winText": "Repeat all four growing bell patterns correctly.",
+          "scale2": "For two players, start with a shorter pattern and allow one replay per round.",
+          "scale6": "For six players, split into two listening teams; patterns grow faster and each team gets one replay total.",
+          "meterReward": 10,
+          "why": "The bell pattern ringing through the brambles may connect the forest’s strange sounds to the village’s mystery.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Ribbon Under Snow",
+          "kind": "dig",
+          "story": "At the clearing, the largest pawprints circle a stand of firs. The ground is crusted with glittering snow, and frozen roots twist beneath it like sleeping fingers.",
+          "instructions": "Tap the snow tiles on the grid to search for the torn red ribbon. Avoid the frozen roots; they cost time but are harmless.",
+          "winText": "Uncover the ribbon before the search timer expires.",
+          "scale2": "For two players, use a smaller search area with fewer frozen roots.",
+          "scale6": "For six players, search in pairs across a larger grid with extra roots.",
+          "meterReward": 12,
+          "why": "Searching beneath the snow in the clearing may recover a piece of the story carried along the trail.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "ribbon",
+            "treasureName": "Torn Red Ribbon",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The largest pawprints lead to the clearing, then towards the lake. The torn ribbon matches the red thread from the village stalls. The repeated bell pattern is the same as the midnight howl’s hidden rhythm: a bell is helping carry or disguise the sound. Collect 2 Moonclues.",
+      "twist": "A distant howl rings out from the lake. When the friends reach the shore, they find no wolf—only a line of gifts tucked beneath a fallen pine and one set of human footprints walking away.",
+      "vote": {
+        "question": "What should the friends do with the gifts found by the lake?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep them safe and leave a kind note",
+            "outcome": "The gifts are wrapped in dry scarves and a note promises help without blame.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Take one gift back to town as evidence",
+            "outcome": "The group labels it carefully; Oren promises the rest will stay dry and safe.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Follow the human footprints alone",
+            "outcome": "The trail ends in a snowdrift. Everyone returns together, a little colder and a lot less mysterious.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Healer’s Candle Test",
+      "zone": "cottage",
+      "locationName": "Mara’s Candlelit Cottage",
+      "ambience": "dusk",
+      "event": "Mara’s cottage smells of pine resin, honey, and the cocoa she has definitely reheated twice. Candle flames bend towards the frosted windows as she lays out the ribbon and bell, then says, “There is a kind of moon-magic that changes a person without changing who they are.” A floorboard creaks overhead, although the attic has been empty all week.",
+      "recap": "The forest tracks led to Foxglove Clearing and onward towards the lake, where the friends found gifts tucked beneath a fallen pine and human footprints walking away. A red ribbon lay under the snow, and a repeated bell pattern sounded like the hidden rhythm in the midnight howl.",
+      "goal": "Help Mara examine the clues and make sense of the message beneath her cottage window.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "A Figure in the Frost",
+          "kind": "sketch",
+          "story": "A witness saw a figure cross the clearing during the howl, but fog and frightened imagination blurred the details. Mara describes the silhouette as she remembers it.",
+          "instructions": "Sketch the figure: torn red cloak, pointed wolfish ears, pale moonlit eyes, a bell at its neck. Polish not required.",
+          "winText": "Include at least three of the four described features in the drawing.",
+          "scale2": "For two players, the judge accepts two clear features and offers a larger drawing canvas.",
+          "scale6": "For six players, make one shared sketch with a different player adding each feature; the judge expects all four.",
+          "meterReward": 10,
+          "why": "Mara’s remembered silhouette can give the friends a shared picture to compare with the other signs they have found.",
+          "data": {
+            "subject": "A foggy figure in a torn cloak at the forest clearing",
+            "features": [
+              "torn red cloak",
+              "pointed wolfish ears",
+              "pale moonlit eyes",
+              "bell at the neck"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "A Gentle Moon-Test",
+          "kind": "mix",
+          "story": "Mara offers a safe test, not a trap: “Moonflower, bell, and honey; warm the sound and sweeten the glow.” Her kettle whistles as if it wants credit for the rhyme.",
+          "instructions": "Pick the three ingredients in Mara’s clue. Leave the tempting extras.",
+          "winText": "Select moonflower, bell, and honey to prepare the gentle test.",
+          "scale2": "For two players, the correct choices glow faintly after the clue is read twice.",
+          "scale6": "For six players, divide the ingredients among three teams and let each team defend one choice before combining them.",
+          "meterReward": 10,
+          "why": "A safe test at Mara’s cottage may help the friends understand the moon-magic without frightening anyone.",
+          "data": {
+            "prompt": "Choose the three ingredients Mara names: “Moonflower, bell, and honey; warm the sound and sweeten the glow.”",
+            "clue": "The recipe names a flower, a sound-maker, and a sweetener—in that order.",
+            "ingredients": [
+              {
+                "name": "Moonflower",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "A clear little bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Warm honey",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "A red ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "A pinecone",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "A silver key",
+                "asset": "key",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Words Beneath the Windowsill",
+          "kind": "cipher",
+          "story": "While Mara warms the honey, a glint catches beneath the cottage windowsill. There, scratched into the frost on the inside, is a short message in a simple old code.",
+          "instructions": "Each letter was shifted three steps forward. Shift each one three back to read it.",
+          "winText": "Decode the three-word message scratched into the frost.",
+          "scale2": "For two players, show the alphabet strip after the first attempt.",
+          "scale6": "For six players, let each pair decode one word, then combine the words.",
+          "meterReward": 12,
+          "why": "The message scratched into the frost may clarify why the moon keeps appearing in the clues.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "THE MOON CALLS",
+            "hint": "Each letter was moved three places forward when it was scratched; step each one back three to read it (D back to A, E back to B)."
+          }
+        }
+      ],
+      "clue": "The test glows silver when held near the torn ribbon. Mara explains that a person enchanted by the full moon may become a wolf at night, but remains themselves inside. The scratched message says THE MOON CALLS; the ribbon and bell point towards someone with a torn red cloak and access to a bell. Collect 2 Moonclues.",
+      "twist": "A sudden howl shakes frost from the cottage eaves. By morning, Tobin’s lamplighter pole is leaning neatly beside the door—and the tower bell schedule has a blank mark at 11:40.",
+      "vote": {
+        "question": "Who should the friends ask to help explain the tower bell’s blank mark?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Nell to read the tower archive with them",
+            "outcome": "Nell arrives with three ledgers, two pencils, and a biscuit she labels “evidence.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tobin about the sound he heard",
+            "outcome": "Tobin tells a very long story, but agrees to meet at the tower in the morning.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Wait for another howl and guess from the window",
+            "outcome": "They hear a kettle whistle instead. The friends agree that windows are poor detectives.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Bell Loft Alibis",
+      "zone": "tower",
+      "locationName": "The Old Clock Tower Archive and Bell Loft",
+      "ambience": "night",
+      "event": "In the tower, candlelight trembles over brass gears and rows of neat archive drawers. Nell produces the bell schedule with a flourish; Tobin stares at a line of ink as if it has personally offended him. Outside, the full moon rises, bright enough to paint every clock hand silver.",
+      "recap": "At Mara’s cottage, the friends sketched a foggy figure, prepared a gentle moon-test, and decoded the words “THE MOON CALLS.” After a howl shook the eaves, Tobin’s lamplighter pole was left by the door and the tower schedule showed a blank mark at 11:40.",
+      "goal": "Compare the tower records and witness stories, then put the night’s events in order.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Alibi Archive",
+          "kind": "quiz",
+          "story": "The tower ledgers, forest clues, and witness notes provide enough facts to check the villagers’ stories. Nell insists that every answer be “properly recorded for the record.”",
+          "instructions": "Answer using the clues so far.",
+          "winText": "Answer at least three of the four questions correctly to reconstruct the key facts.",
+          "scale2": "For two players, offer three choices per question and allow one reread of each clue.",
+          "scale6": "For six players, divide into two teams; use all four choices and give less discussion time per question.",
+          "meterReward": 12,
+          "why": "The archive’s ledgers and the friends’ earlier clues can help make the village stories easier to compare.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did the largest pawprints lead after the forest clearing?",
+                "options": [
+                  "To the frozen lake",
+                  "To the clock tower roof",
+                  "To Mara’s cupboard",
+                  "To the market well"
+                ],
+                "answer": 0,
+                "explain": "The trail from the clearing continued to the lake, where gifts were found beneath a fallen pine."
+              },
+              {
+                "q": "What did the rooftop snow tell the friends?",
+                "options": [
+                  "A wolf had walked across every roof",
+                  "Nobody crossed the roofs, despite the howl",
+                  "The snow had melted in a circle",
+                  "Pip had slept on every chimney"
+                ],
+                "answer": 1,
+                "explain": "The roofs were smooth and unmarked; the howl did not mean a wolf had walked there."
+              },
+              {
+                "q": "Which three things does Mara’s gentle test use?",
+                "options": [
+                  "Ribbon, pinecone, and cocoa",
+                  "Moonflower, bell, and honey",
+                  "Snow, ice, and silver thread",
+                  "Key, book, and candle"
+                ],
+                "answer": 1,
+                "explain": "Mara’s rhyme named moonflower, bell, and honey."
+              },
+              {
+                "q": "When did the tower bell ring on the night the last gift disappeared?",
+                "options": [
+                  "At 10:10",
+                  "At 11:40",
+                  "At midnight",
+                  "At dawn"
+                ],
+                "answer": 1,
+                "explain": "Nell’s tower log records the bell at 11:40; the last gift disappeared later."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Impossible Story",
+          "kind": "fib",
+          "story": "Three villagers offer statements about the night the howl began. Nell lays the clock schedule beside the forest map and says, “One claim contradicts the record. Kindly catch it.”",
+          "instructions": "Exactly one statement is false. The bell schedule and pawprint trail give it away.",
+          "winText": "Pick the one statement that contradicts the tower record.",
+          "scale2": "For two players, highlight the bell schedule and allow the statements to be compared side by side.",
+          "scale6": "For six players, split into three pairs, each checking one statement against the shared clues before voting.",
+          "meterReward": 15,
+          "why": "Checking each account against the bell schedule and trail notes can show where the stories disagree.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Tobin Bell",
+                "statement": "I was ringing the tower bell at midnight, when the howl began.",
+                "isLie": true
+              },
+              {
+                "name": "Nell Quill",
+                "statement": "The tower log says the bell rang at 11:40, and I was in the archive afterward.",
+                "isLie": false
+              },
+              {
+                "name": "Ivo Bramble",
+                "statement": "I saw red thread on the forest trail before the last gift went missing.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tobin’s alibi cannot be true: the bell rang at 11:40, not at midnight, and the howl began after the final gift disappeared. He was near the tower bell when the sound began, but the sound’s wolfish echo does not prove he was the wolf."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Night in Order",
+          "kind": "sort",
+          "story": "Nell spreads her clock notes, a map, and three witness accounts across the archive table. The order of events will show how the bell’s echo, the howl, and the gifts fit together.",
+          "instructions": "Order the events earliest to latest using the bell record, the forest trail and the reports.",
+          "winText": "Place the events in the correct evening order, from the tower bell at 11:40 to the gifts being found at the lake.",
+          "scale2": "For two players, show the times beside the first and last events as anchors.",
+          "scale6": "For six players, divide the events among three pairs and ask each pair to defend its placement before the group locks the order.",
+          "meterReward": 12,
+          "why": "Putting the evening in order helps the friends understand how the bell, the howl, and the gifts fit together.",
+          "data": {
+            "prompt": "Put these events in order from earliest to latest. The tower bell rang at 11:40; the last gift vanished shortly after midnight; the howl began after the gift vanished; the pawprints were followed to the clearing; the gifts were found beneath the lakeside pine.",
+            "items": [
+              "The tower bell rings at 11:40",
+              "The last porch gift vanishes shortly after midnight",
+              "The howl begins after the gift vanishes",
+              "The friends follow pawprints to the clearing",
+              "The gifts are found beneath the lakeside pine"
+            ]
+          }
+        }
+      ],
+      "clue": "The bell’s recorded time disproves Tobin’s midnight alibi—but it does not make him a villain. His torn red cloak, the bell’s strange echo, and the pawprints all point to Tobin as the person changing under the moon. The gifts were carried to safety, not stolen for keeps. Collect 2 Moonclues.",
+      "twist": "The moonlight turns Tobin’s shadow into a tall, pointed-eared wolf shape against the tower wall. Tobin steps back, frightened; his voice is still his own. “I’m sorry,” he says. “I kept trying to hide it. I didn’t know how to ask for help.”",
+      "vote": {
+        "question": "How should the friends support Tobin before the full moon reaches its peak?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tell Tobin he belongs with them, then follow Mara’s remedy plan",
+            "outcome": "Tobin’s shoulders loosen. Mara prepares a safe path to the moonflowers at the lake.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Ask Tobin to explain every detail before helping",
+            "outcome": "He answers honestly, though the questions take time. The group keeps the remedy plan ready.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Make a silly wolf welcome sign for the shore",
+            "outcome": "The sign reads “Tobin, paws welcome!” He laughs despite himself, and someone draws a tiny scarf on the wolf.",
+            "meterDelta": 4
+          },
+          {
+            "id": "d",
+            "label": "Shut the tower door and wait for the moon to pass",
+            "outcome": "The friends quickly realise a locked door will not make anyone feel less alone, and change their minds.",
+            "meterDelta": -4
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Moonflowers and the Returned Gifts",
+      "zone": "lake",
+      "locationName": "Moonflower Shore on the Frozen Lake",
+      "ambience": "aurora",
+      "event": "The aurora ripples green and violet across the frozen lake, and moonflowers shine beneath the clear ice like little stars. Mara sets out the remedy while Tobin waits beside the shore, wrapped in a familiar red cloak; the friends stand close enough that no one has to be brave alone. Beneath the fallen pine, every missing gift is stacked in a tidy pile—with a note that says, “I meant to bring these back before anyone noticed. I am very bad at clocks.”",
+      "recap": "The tower records placed the bell at 11:40, before the last gift vanished and the howl began. Under the rising full moon, Tobin’s shadow took on a wolfish shape; frightened, he asked for help, and the friends chose to stand by him.",
+      "goal": "Prepare Mara’s remedy, find the lakeside bundles, and welcome Tobin to the Christmas feast.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Healer’s Recovery Chant",
+          "kind": "rhythm",
+          "story": "Mara hums a steady recovery chant as the moonflowers glow under the ice. Its beat helps the remedy open a safe, warm channel through the frozen surface.",
+          "instructions": "Tap in time with the named chant, following its steady beat. Hit at least nine of its twelve beats to open the moonflower pocket.",
+          "winText": "Tap nine or more beats in time with the chant.",
+          "scale2": "For two players, use a slower tempo and require eight accurate beats.",
+          "scale6": "For six players, split into two tapping circles; add extra beats and use a shorter response window.",
+          "meterReward": 15,
+          "why": "Mara’s steady chant helps prepare the moonflower remedy at the frozen shore.",
+          "data": {
+            "song": "Moonflower, wake and shine",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Gifts Beneath the Pine",
+          "kind": "hidden",
+          "story": "The lakeside bundles are buried in soft snow, lit by the faint green glow above the ice. Somewhere among them are the moonflower, Mara’s remedy vial, and the gifts Tobin carried to keep them from the weather.",
+          "instructions": "Search the shadowy lakeside bundles for the named objects.",
+          "winText": "Find all three required objects: the moonflower, the remedy vial, and a returned present.",
+          "scale2": "For two players, reduce the number of decoys and extend the search timer.",
+          "scale6": "For six players, split into three search pairs; add extra decoys and shorten the timer.",
+          "meterReward": 12,
+          "why": "The bundles beneath the pine hold what the friends need to finish helping Tobin and bring the gifts home.",
+          "data": {
+            "room": "Moonflower Shore beneath the fallen pine",
+            "items": [
+              {
+                "name": "A glowing moonflower",
+                "asset": "snowflake"
+              },
+              {
+                "name": "Mara’s remedy vial",
+                "asset": "potion"
+              },
+              {
+                "name": "A wrapped gift returned from the forest",
+                "asset": "present"
+              },
+              {
+                "name": "The red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A little bell",
+                "asset": "bell"
+              },
+              {
+                "name": "A snowy mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "A pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 3
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Place at the Table",
+          "kind": "pitch",
+          "story": "The remedy is ready, but Mara says it will work best when Tobin knows he will be welcomed back as himself. The lake wind carries the smell of pine, warm honey, and the gingerbread someone has been hiding in a pocket.",
+          "instructions": "Toast Tobin: promise friendship and a place at Christmas. Judged on reassurance, welcome and the shared celebration.",
+          "winText": "Write a toast of at least five words that welcomes Tobin, offers support, and includes him in the celebration.",
+          "scale2": "For two players, write one shared toast of five or more words.",
+          "scale6": "For six players, each player contributes one short line to a shared toast; the group must include all three ideas.",
+          "meterReward": 15,
+          "why": "A warm toast can remind Tobin that the feast—and his friends—have a place for him.",
+          "data": {
+            "prompt": "Offer Tobin a warm, friendly toast before the remedy. Tell him he is welcome, that his friends will help, and that there is a place for him at the Christmas feast.",
+            "criteria": "The toast should welcome Tobin, promise support or friendship, and mention sharing the feast or Christmas celebration. Keep it kind, specific, and non-judgmental.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "Mara gathers moonflower, bell, and honey into the remedy. The friends offer Tobin a place at the table before he drinks it, and the silver glow fades from his eyes. His wolf-shape melts away like frost in morning sun; Tobin is safe, himself, and very relieved that nobody is asking him to keep time.",
+      "twist": "The gifts are returned to their porches, every porch receives an apology note, and Pip is caught with one gingerbread crumb on each whisker. Tobin admits he carried the parcels to the lake during his enchanted nights because the forest felt safer than the crowded square; he never meant for anyone to worry.",
+      "vote": {
+        "question": "How should the friends begin their Christmas feast?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Tobin to ring the welcome bell",
+            "outcome": "Tobin rings it once, gently; the sound is warm, clear, and entirely free of howling.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Start the gift swap together",
+            "outcome": "Every returned parcel finds its friend, and one contains the red ribbon Tobin thought he had lost.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a tiny parade for the newly cured wolf-shape",
+            "outcome": "The parade lasts one round of the square. Pip steals the lead, and Tobin laughs all the way back to the cocoa.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthwarmth, the friends solve the mystery, find and return every gift, and restore Tobin with Mara’s moonflower remedy. The Christmas feast begins beneath the aurora, with a place saved at the table for everyone—including the fox, who has somehow acquired a whole gingerbread cookie.",
+    "softLoseText": "If Hearthwarmth is below 70, the friends still find the moonflower remedy and bring Tobin home safe. The feast starts late, a few gifts need rewrapping, and everyone agrees that next year they will leave a lantern by the trail—and perhaps keep a better eye on the gingerbread."
+  },
+  "rewards": [
+    "Aurora Wolf Cloak cosmetic",
+    "Moonflower Lantern shoulder charm",
+    "Pip’s Bell Trail particle effect",
+    "Tobin’s Very Sorry Gift Tag decoration",
+    "Clock-Tower Cocoa mug skin"
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "id": 43,
+  "title": "The Holly Hedge Maze",
+  "theme": "light",
+  "tagline": "A runaway hedge, a missing gardener, and five days to turn a botanical blunder into the village’s loveliest party.",
+  "setting": {
+    "name": "Brindlewick",
+    "description": "A snug village tucked between snowy woods and a frozen lake, where friends gather each winter to make a Christmas garden together. The old garden workshop smells of cedar shavings, orange peel, and cocoa; its windows wear feathery frost, and the lanterns outside sway whenever the wind remembers it has somewhere to be."
+  },
+  "hook": "On the morning of the village’s Christmas garden party, a towering holly hedge has grown around the workshop courtyard—and straight across the path to the festival hall. Its glossy leaves glitter with frost, its red berries glow like tiny lanterns, and somewhere inside, the workshop gardener, Pippa Bramble, has vanished from sight. The hedge has swallowed tools, tangled the woodland paths, and left a trail of berry-coloured ribbons that seems almost deliberate. Find Pippa, discover what made the hedge grow wild, and help your friends trim it into a festive garden attraction before the party begins.",
+  "premise": {
+    "who": "You and your friends gather in Brindlewick each winter to make a Christmas garden together. This year, a towering holly hedge has wrapped around the workshop courtyard and blocked the way to the festival hall.",
+    "stakes": "If the hedge stays wild, the friends may miss their chance to welcome everyone to the Christmas garden party. The party can still be cosy, but an overgrown path is a tricky place to serve cocoa.",
+    "goal": "Across five days, follow the hedge’s trail, learn how to shape it safely, and get the garden ready for the friends’ Christmas celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#DCEAF0",
+    "accent": "#B83B36",
+    "glow": "#F3C86A"
+  },
+  "meter": {
+    "name": "Hearthspark",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Holly Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-lighter",
+      "name": "Lantern-Lighter",
+      "ability": "Once each day, ask your lantern to reveal a free hint for any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who enjoy spotting the next bright idea.",
+      "storyRole": "You’re the friend who looks for the next bright idea, and you rarely leave a lantern unconsulted. That knack matters when the winter paths and leafy corners need careful attention."
+    },
+    {
+      "id": "market-murmur",
+      "name": "Market-Murmur",
+      "ability": "Once each day, ask three extra questions of the village characters.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Curious investigators who love a good conversation.",
+      "storyRole": "You’re the curious friend who can coax a story out of anyone between market stalls. Your knack matters when the village’s busy helpers have details to share."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa-Keeper",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Hearthspark.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who know every mystery improves with a warm drink.",
+      "storyRole": "You’re the friend who knows that cold hands and tangled thoughts both improve after a cocoa pause. Your knack matters when the group needs a cosy moment to regroup."
+    },
+    {
+      "id": "clue-curler",
+      "name": "Clue-Curler",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Careful observers who like keeping the little details.",
+      "storyRole": "You’re the careful friend who notices the small details others might hurry past, then keeps them close. Your knack matters when the group needs to compare what it has found."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell-Ringer",
+      "ability": "Double the Hearthspark reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a sharp beat and a sharper memory.",
+      "storyRole": "You’re the friend with a sharp beat and a sharper memory, ready to keep everyone in time. Your knack matters when the work calls for a shared rhythm or sequence."
+    },
+    {
+      "id": "hedge-scout",
+      "name": "Hedge-Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Explorers who can find a mitten in a snowdrift.",
+      "storyRole": "You’re the exploring friend who can spot a mitten in a snowdrift and keep your bearings among the branches. Your knack matters when the group has to search or move briskly."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pippa-bramble",
+      "name": "Pippa Bramble",
+      "title": "Village Gardener",
+      "personality": "Inventive, earnest, and prone to apologising to plants.",
+      "speechStyle": "Speaks softly to hedges and says, “Let’s not make a fuss, little leaf.”",
+      "knowledge": "She knows the growth spell was meant to make a low, tidy arch for the party. She can explain the spell’s ingredients and the charm needed to focus the trimming spell.",
+      "secret": "She secretly practised the spell after hours because she wanted the garden to feel extra welcoming for her friends. She is embarrassed, not malicious, and has sheltered in the lookout tower while trying to stop the hedge from growing further.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Pippa Bramble, the Village Gardener, is the friends’ plant-whispering neighbour; she speaks softly to hedges and asks, “Let’s not make a fuss, little leaf.”",
+      "wants": "She wants Brindlewick’s Christmas garden to feel welcoming, with a comfortable place for everyone to gather.",
+      "look": {
+        "kind": "elf",
+        "primary": "#4B8058",
+        "secondary": "#D9A35E",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mallow-quill",
+      "name": "Mallow Quill",
+      "title": "Workshop Note-Keeper",
+      "personality": "Organised, theatrical, and deeply fond of labels.",
+      "speechStyle": "Adds, “For the record!” to nearly every sentence.",
+      "knowledge": "She wrote the workshop note and remembers it said to use the garden lantern as a marker. She saw the berry-coloured ribbons tied to the safe route before the maze grew.",
+      "secret": "She has been relabelling everyone’s tool drawers to make them “more intuitive”; one label is now on a biscuit tin.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Workshop Note-Keeper Mallow Quill keeps the friends’ plans in order, adding “For the record!” to nearly every sentence and labelling things with theatrical care.",
+      "wants": "She wants the workshop’s notes and supplies to be properly organised before the Christmas party.",
+      "look": {
+        "kind": "human",
+        "primary": "#9B5147",
+        "secondary": "#E8C77B",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tavi-thistle",
+      "name": "Tavi Thistle",
+      "title": "Market Ribbon-Seller",
+      "personality": "Cheerful, quick-witted, and incapable of standing still.",
+      "speechStyle": "Talks in brisk little bursts: “Well! Look! That’s a clue!”",
+      "knowledge": "She recognises the red, blue, and gold ribbons used to mark the safe route. A market note records the lantern-wash ingredients: water, berry juice, and a pinch of sugar.",
+      "secret": "She traded a spool of red ribbon for three ginger biscuits and has been pretending this was a formal business arrangement.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At her Berrybright Market Stall, the friends find Tavi Thistle darting between ribbons and baskets; her brisk verdict is often, “Well! Look! That’s a clue!”",
+      "wants": "She wants her market stall to be lively and useful to the village as Christmas approaches.",
+      "look": {
+        "kind": "human",
+        "primary": "#C65A46",
+        "secondary": "#E7C66F",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nimble",
+      "name": "Nimble",
+      "title": "Woodland Magpie",
+      "personality": "Nosy, shiny-object-obsessed, and unexpectedly helpful.",
+      "speechStyle": "Repeats appealing words twice: “Ribbon, ribbon! Shiny, shiny!”",
+      "knowledge": "Nimble watched someone carry a sun-shaped charm towards the lookout tower and knows the first safe route begins at the workshop’s east gate.",
+      "secret": "Nimble has a collection of buttons, including one from Mallow’s coat. The bird insists it is “borrowing.”",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nimble, the woodland magpie, keeps watch from the trees along the friends’ winter paths and repeats appealing words twice: “Ribbon, ribbon! Shiny, shiny!”",
+      "wants": "Nimble wants to keep an eye on interesting goings-on—and, naturally, anything that catches the light.",
+      "look": {
+        "kind": "animal",
+        "primary": "#343A43",
+        "secondary": "#F0C15F",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "odo-fen",
+      "name": "Odo Fen",
+      "title": "Lookout-Tower Caretaker",
+      "personality": "Patient, practical, and delighted by small repairs.",
+      "speechStyle": "Ends observations with, “And that is how you keep a hinge happy.”",
+      "knowledge": "He found a dropped mitten on the tower steps and heard Pippa rehearsing a spell involving a sun charm. He can confirm the charm focuses a trimming spell; it does not cause growth.",
+      "secret": "He has been trying to teach the tower clock to chime on the half-hour. It currently chimes whenever it feels appreciated.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Lookout-Tower Caretaker Odo Fen knows the friends from their visits up the snowy steps; he delights in small repairs and says, “And that is how you keep a hinge happy.”",
+      "wants": "He wants the lookout tower to stay in good order and its visitors to have a safe, pleasant climb.",
+      "look": {
+        "kind": "human",
+        "primary": "#60748A",
+        "secondary": "#D3B37A",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Garden-Hall Host",
+      "personality": "Warm, resourceful, and always prepared with an extra chair.",
+      "speechStyle": "Calls everyone “dear heart” and offers snacks mid-sentence.",
+      "knowledge": "She has the party’s trimming chant and knows the final lantern pattern. The hedge can be safely shaped once the growth spell’s ingredient and focusing charm are understood.",
+      "secret": "She has been hiding a crooked gingerbread arch until she can decorate it with icing. It is crooked on purpose now.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Garden-Hall Host Juniper Vale welcomes the friends with an extra chair, a snack, and a warm “dear heart,” often all in the same breath.",
+      "wants": "She wants the Christmas gathering to have room for everyone, with a warm welcome and enough treats to go around.",
+      "look": {
+        "kind": "human",
+        "primary": "#657B4D",
+        "secondary": "#D5A168",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Tinkerer",
+    "pranks": [
+      "Secretly tie a tiny ribbon bow around one player’s boot lace; it is harmless and easy to remove.",
+      "Swap the labels on two cocoa mugs so the group has to guess whose is whose.",
+      "Leave a miniature paper holly leaf beside a clue with the note, “This leaf has excellent manners.”",
+      "Make one lantern sway in time with the trimming chant, then act as surprised as everyone else."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Hedge at the Door",
+      "zone": "cottage",
+      "locationName": "Bramblewick Workshop Courtyard",
+      "ambience": "morning",
+      "event": "A holly hedge has sprung up around the workshop overnight, glossy leaves pressed against the windows and red berries glowing between the snowbanks. The front door is hidden behind a leafy wall, while cocoa steam curls from a forgotten mug on the sill. From somewhere inside comes Mallow’s muffled voice: “For the record, this was not on the inventory!”",
+      "goal": "Find a way into the workshop courtyard and take stock of the hedge’s first tangle.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Lantern Note",
+          "kind": "cipher",
+          "story": "A scrap of Mallow’s workshop note is pinned beneath a frost-rimmed window latch. Its letters have been jumbled by a gust that smelled strongly of pine.",
+          "instructions": "Decode the scrambled message to discover which lantern marks a gap in the new hedge. Work together and enter the plaintext words.",
+          "winText": "Decode Mallow’s note to learn which lantern marks the gap.",
+          "scale2": "With two players, the note stays visible longer and the free hint can reveal the cipher style.",
+          "scale6": "With six players, split into two decoding teams and compare your answers before submitting; the message remains the same.",
+          "meterReward": 12,
+          "why": "Mallow’s frost-pinned workshop note may help the friends find a clear way through the new leafy wall.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "EAST LANTERN GATE",
+            "hint": "The letters are in the right order of words, but each word has been written backwards."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Tools in the Tangle",
+          "kind": "hidden",
+          "story": "The hedge has nosed through the open workshop shutters and scattered gardening gear among spools of ribbon, cookie tins, and a snow-dusted toy train.",
+          "instructions": "Search the cluttered workshop for the five named gardening tools. Select each hidden object as you find it.",
+          "winText": "Find the five misplaced tools: shears, trowel, watering can, rake, and seed packet.",
+          "scale2": "With two players, the room is smaller and each found object briefly glints.",
+          "scale6": "With six players, divide the room into search zones; there are extra harmless props, but the same five tools are required.",
+          "meterReward": 10,
+          "why": "The hedge has scattered gardening gear through the warm, cluttered workshop, and the friends will need to know what is where.",
+          "data": {
+            "room": "The warm workshop, with frosted windows, cedar shavings, ribbon spools, cocoa mugs, and an overstuffed tool bench.",
+            "items": [
+              {
+                "name": "Trowel",
+                "asset": "key"
+              },
+              {
+                "name": "Watering Can",
+                "asset": "mug"
+              },
+              {
+                "name": "Garden Shears",
+                "asset": "scarf"
+              },
+              {
+                "name": "Rake",
+                "asset": "gear"
+              },
+              {
+                "name": "Seed Packet",
+                "asset": "note"
+              },
+              {
+                "name": "A Very Suspicious Biscuit",
+                "asset": "cookie"
+              },
+              {
+                "name": "Mallow’s Mislabelled Drawer",
+                "asset": "button"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Berries or Baubles?",
+          "kind": "count",
+          "story": "On the worktable, holly berries have tumbled into a bowl of red Christmas baubles. Mallow has placed a tiny label beside them: “Please count only the real berries. For the record!”",
+          "instructions": "Count the bright holly berries in the scene, ignoring the red baubles. Enter the number you see.",
+          "winText": "Count every real holly berry, and none of the baubles.",
+          "scale2": "With two players, the berries are spaced farther apart and the scene remains still longer.",
+          "scale6": "With six players, each friend checks a different side of the table, then the group submits one shared count.",
+          "meterReward": 8,
+          "why": "Real holly berries and Christmas baubles share the worktable, so the friends must look closely before counting.",
+          "data": {
+            "asset": "berry",
+            "decoy": "ornament",
+            "question": "How many bright holly berries are on the table?",
+            "answer": 8
+          }
+        }
+      ],
+      "clue": "The note says EAST LANTERN GATE. The hedge is growing towards warmth: each new shoot curls towards the workshop’s glowing lanterns. Mallow confirms the note was written before the hedge appeared.",
+      "twist": "At dusk, the east lantern flickers and a fresh green shoot curls around its post. A ribbon tied there is berry-red on one side and blue on the other. The hedge has not stopped growing, but it has left a narrow gap just wide enough for one determined friend carrying cocoa.",
+      "vote": {
+        "question": "What should the friends do before entering the hedge tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark the east gate with a bright lantern ribbon",
+            "outcome": "The group marks the entrance clearly, and Juniper sends over a basket of warm biscuits.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mallow to label every hedge",
+            "outcome": "Mallow produces a label maker. The hedge receives one label and immediately grows around it.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Follow the first shiny thing Nimble spots",
+            "outcome": "Nimble proudly leads everyone to a button. It is not a route, but it is a very nice button.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Hedgewood Trail",
+      "zone": "forest",
+      "locationName": "The Snow-Soft Hedgewood",
+      "ambience": "afternoon",
+      "event": "The hedge spills beyond the courtyard and threads between the pine trees, its glossy leaves brushing snow from low branches. Blue shadows stripe the path, while little red ribbons bob at the corners like cheerful breadcrumbs. Nimble the magpie watches from a branch and announces, “Ribbon, ribbon! Definitely not a button!”",
+      "recap": "A towering holly hedge has appeared around the workshop, and a workshop note points the friends towards an entrance. They have spotted how the hedge leans towards warm lanterns and marked a narrow gap to approach.",
+      "goal": "Follow the marked trail through the Snow-Soft Hedgewood and piece together where it leads.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Path Through the Green",
+          "kind": "route",
+          "story": "The first section of the maze is a patchwork of turning path tiles, with the workshop gate behind you and a snowy clearing ahead.",
+          "instructions": "Rotate or slide the path tiles to connect the workshop gate to the first clearing. Make one continuous walkable route from start to finish.",
+          "winText": "Connect the workshop gate to the first clearing with an unbroken path.",
+          "scale2": "With two players, use a 4-by-4 board and allow extra time to adjust tiles.",
+          "scale6": "With six players, use a 5-by-5 board and split into tile-planning pairs; the timer is shorter, so agree on the route first.",
+          "meterReward": 15,
+          "why": "A continuous path through the hedgewood will give the friends a way from the workshop gate to the first clearing.",
+          "data": {
+            "gridSize": 5,
+            "from": "Workshop Gate",
+            "to": "First Clearing"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Pippa’s Trail Times",
+          "kind": "sort",
+          "story": "Four wooden trail markers lie half buried in the snow. Each shows a time, and Odo says Pippa placed them in the order she passed each spot.",
+          "instructions": "Sort the markers from earliest time to latest time. The times are printed on the markers, so no guesswork is needed.",
+          "winText": "Order all four markers from earliest to latest.",
+          "scale2": "With two players, show the four markers side by side and allow extra time.",
+          "scale6": "With six players, give each friend one marker to inspect; combine them into the correct earliest-to-latest order.",
+          "meterReward": 8,
+          "why": "Pippa’s trail markers can help the friends reconstruct her route through the snowy woods.",
+          "data": {
+            "prompt": "Put Pippa’s trail markers in chronological order, earliest time first.",
+            "items": [
+              "9:10 — Workshop Gate",
+              "9:25 — Pine Bend",
+              "9:40 — Snowdrop Clearing",
+              "10:05 — Lookout Steps"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "What the Trail Told Us",
+          "kind": "quiz",
+          "story": "At the clearing, three clues are pinned beneath a pinecone: the east gate lantern marked the entrance, blue ribbon marked safe turns, and the hedge leaned towards warm lights.",
+          "instructions": "Answer using the clues gathered so far.",
+          "winText": "Answer at least 3 of the 4 questions correctly.",
+          "scale2": "With two players, the questions remain visible and you may review the day’s clues between answers.",
+          "scale6": "With six players, divide the questions among pairs, then compare answers before submitting; the countdown is shorter.",
+          "meterReward": 12,
+          "why": "The trail’s lanterns, ribbons, and markers hold details the friends need to keep straight as they explore.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which lantern marks the gap in the hedge?",
+                "options": [
+                  "East lantern",
+                  "West lantern",
+                  "Tower lantern",
+                  "Market lantern"
+                ],
+                "answer": 0,
+                "explain": "The decoded note reads EAST LANTERN GATE."
+              },
+              {
+                "q": "What colour marks safe turns in the first trail section?",
+                "options": [
+                  "Gold",
+                  "Blue",
+                  "White",
+                  "Green"
+                ],
+                "answer": 1,
+                "explain": "The blue side of the ribbon marks safe turns."
+              },
+              {
+                "q": "What does the hedge curl towards?",
+                "options": [
+                  "The frozen lake",
+                  "The tallest pine",
+                  "Warm lanterns",
+                  "The market bell"
+                ],
+                "answer": 2,
+                "explain": "New shoots curl towards the workshop’s glowing lanterns."
+              },
+              {
+                "q": "Which place did Pippa reach last, according to the markers?",
+                "options": [
+                  "Pine Bend",
+                  "Workshop Gate",
+                  "Snowdrop Clearing",
+                  "Lookout Steps"
+                ],
+                "answer": 3,
+                "explain": "The latest time is 10:05 at the Lookout Steps."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The markers place Pippa at the Lookout Steps at 10:05. Odo says a gardener carrying a sun-shaped charm climbed those steps shortly afterward. The blue ribbon is a safe-route marker, not a spell ingredient.",
+      "twist": "A breeze rattles the hedge, and a mitten drops from a high branch into the clearing. Its cuff is embroidered with P.B. and smells faintly of mint tea. Beyond the trees, the old lookout tower’s windows glow amber.",
+      "vote": {
+        "question": "How should the group approach the lookout trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the blue ribbon and check each marker",
+            "outcome": "The friends keep to the known safe route and leave a clear trail for anyone following.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Nimble to scout from above",
+            "outcome": "Nimble scouts successfully, but returns with a button and an air of great importance.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Race the hedge to the tower",
+            "outcome": "The friends arrive quickly but spend the journey untangling scarves from twigs.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Ribbon Market",
+      "zone": "market",
+      "locationName": "Tavi’s Berrybright Market Stall",
+      "ambience": "afternoon",
+      "event": "The village market is tucked between snow-capped roofs, with striped awnings snapping gently in the breeze and cinnamon steam drifting from the cocoa stand. Tavi has spread berry-coloured ribbons across her stall, each one pinned beside a little wooden marker. “Well! Look! That’s a clue!” she says, before a spool rolls into a basket of ginger biscuits.",
+      "recap": "The friends followed the hedgewood trail, where markers placed Pippa at the Lookout Steps. A mitten fell from a branch, and the lookout tower’s amber windows showed beyond the trees.",
+      "goal": "Use the market’s ribbons and recipe notes to make the safe way through the hedge easier to follow.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Ribbon to Route",
+          "kind": "match",
+          "story": "Tavi’s ribbons were used to mark distinct safe-path turns through the hedge, but the labels have blown off in the market breeze.",
+          "instructions": "Drag each ribbon to its route marker by pattern and colour: red dots, blue stripes, gold stars, green checks.",
+          "winText": "Match all four ribbons to the marker with the same colour and pattern.",
+          "scale2": "With two players, show four pairs at a time and allow extra time for each match.",
+          "scale6": "With six players, split into pairs and assign each pair two matches; all pairs must be connected before time runs out.",
+          "meterReward": 12,
+          "why": "Matching Tavi’s ribbons to their route markers will help the friends recognise the path’s signals.",
+          "data": {
+            "theme": "Berry-coloured ribbons and safe-path markers",
+            "pairs": [
+              {
+                "a": "Red ribbon with white dots",
+                "b": "Red-dotted safe marker"
+              },
+              {
+                "a": "Blue ribbon with white stripes",
+                "b": "Blue-striped safe marker"
+              },
+              {
+                "a": "Gold ribbon with tiny stars",
+                "b": "Gold-star safe marker"
+              },
+              {
+                "a": "Green ribbon with little checks",
+                "b": "Green-checked safe marker"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Lantern Wash",
+          "kind": "mix",
+          "story": "Tavi finds a recipe note tucked beneath a ribbon spool. It says the wash should reveal safe paths without making the lantern glass sticky.",
+          "instructions": "Choose the ingredients named in the note. The recipe calls for water, berry juice, and a pinch of sugar; leave the tempting extras behind.",
+          "winText": "Select water, berry juice, and sugar—and nothing else.",
+          "scale2": "With two players, the recipe note stays beside the ingredient choices and there are only five options.",
+          "scale6": "With six players, use seven options and have two teams agree on the recipe before submitting.",
+          "meterReward": 10,
+          "why": "A clear lantern wash can help the friends see coloured marks on the hedge without leaving sticky glass.",
+          "data": {
+            "prompt": "The market note reads: “For a clear lantern wash, use water, berry juice, and one pinch of sugar. No oil or spice.”",
+            "clue": "Water carries the wash, berry juice gives it its colour, and sugar keeps the mixture clear as it dries.",
+            "ingredients": [
+              {
+                "name": "Water",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Berry juice",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Sugar",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon",
+                "asset": "potion",
+                "correct": false
+              },
+              {
+                "name": "Cooking oil",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Peppermint syrup",
+                "asset": "candycane",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Berrybright Run",
+          "kind": "maze",
+          "story": "The lantern wash makes hidden coloured marks shimmer across the hedge. The safe route twists from a small gate to the glove Pippa dropped near a snowy bench.",
+          "instructions": "Follow the berry-colour route to the dropped glove before the timer ends.",
+          "winText": "Reach the dropped glove at the end of the marked safe route.",
+          "scale2": "With two players, use a 7-by-7 maze and give the group more time to follow the glowing markers.",
+          "scale6": "With six players, use a 9-by-9 maze and divide into a navigator team and a path-checking team; the timer is shorter.",
+          "meterReward": 16,
+          "why": "The berry-colour route offers the friends a careful way through the maze towards a dropped mitten.",
+          "data": {
+            "size": 9,
+            "goalName": "Pippa’s Dropped Mitten",
+            "goalAsset": "mitten"
+          }
+        }
+      ],
+      "clue": "The glove is Pippa’s, and a faint red berry stain marks its thumb. The lantern wash reveals that the red route leads towards the lookout tower. Tavi confirms she sold Pippa a spool of ribbon, but the ribbon only marked the path; the wash’s recipe did not cause the hedge’s growth.",
+      "twist": "Inside the mitten is a tiny folded note: “Sun charm first. Then I can make the arch behave.” The word “first” is underlined twice. A small bell rings from the lookout tower, followed by Odo’s voice: “That is not how the clock normally says hello.”",
+      "vote": {
+        "question": "What should the friends bring up to the lookout tower?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The mitten and a fresh lantern wash",
+            "outcome": "The group brings Pippa’s mitten and enough wash to keep the marked route visible.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "A basket of Tavi’s biscuits",
+            "outcome": "The biscuits make the climb cheerful; one is mysteriously missing by the time the group arrives.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Every spool of ribbon in the market",
+            "outcome": "The friends reach the tower with a very colourful bundle and three knots they cannot explain.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Lookout and the Little Sun",
+      "zone": "tower",
+      "locationName": "Old Odo’s Garden Lookout",
+      "ambience": "dusk",
+      "event": "The lookout tower rises over a sea of green hedges, its stone steps softened by snow and its brass telescope wearing a knitted cover. Pippa opens the door with a startled squeak; behind her, a little sun-shaped charm swings from a string beside a cold cup of mint tea. “Let’s not make a fuss, little leaf,” she says to the hedge curling through the doorway.",
+      "recap": "At the market, the friends matched route markers and found a lantern-wash recipe to reveal the coloured path. Following it led to Pippa’s mitten and a note mentioning a sun charm and the lookout.",
+      "goal": "Compare the stories and prepare what the friends need to understand the hedge and shape it safely.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Does Not Fit",
+          "kind": "fib",
+          "story": "Three friends tell what they know about the hedge’s first growth. One statement contradicts the clues gathered from the note, trail markers, and ribbon route.",
+          "instructions": "Pick the lie. Clues: the lantern note marked the gate, the ribbons were safe-route markers, the sun charm came before trimming.",
+          "winText": "Identify the one statement that contradicts the clues.",
+          "scale2": "With two players, keep the day’s clue board visible and allow more time to compare statements.",
+          "scale6": "With six players, split into three pairs and have each pair test one statement against the clues before choosing together.",
+          "meterReward": 14,
+          "why": "The friends can compare what they have heard with the trail and ribbon clues before trusting any one account.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mallow Quill",
+                "statement": "“For the record, the east lantern note was written before the hedge appeared.”",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Thistle",
+                "statement": "“I saw Pippa stir blue ribbon into the growth spell; that ribbon made the hedge grow.”",
+                "isLie": true
+              },
+              {
+                "name": "Odo Fen",
+                "statement": "“The sun charm helps focus the trimming spell; it is not a growth ingredient.”",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tavi’s statement is the lie. The ribbon marked a safe route and was sold after the growth spell had already gone wrong; Odo’s earlier account says the sun charm focuses trimming, while the note and trail clues confirm the timing."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Pippa’s Garden Rhyme",
+          "kind": "riddle",
+          "story": "Pippa has written a rhyme to remember which ingredient made the hedge grow too eagerly. She has pinned it to the tower window with a small holly leaf.",
+          "instructions": "Solve the typed-answer riddle. Think of a common garden ingredient that keeps a plant growing, but in a spell can make it grow too much.",
+          "winText": "Name the garden ingredient the rhyme describes.",
+          "scale2": "With two players, reveal the final line after one minute and allow more time to type.",
+          "scale6": "With six players, let each pair suggest one answer, then submit the group’s best choice.",
+          "meterReward": 10,
+          "why": "Pippa’s garden rhyme gives the friends a way to think through what might have fed the hedge’s growth.",
+          "data": {
+            "riddle": "I start as scraps and help roots grow, / But too much of me makes green things overflow. / What fed this hedge till it climbed out of sight?",
+            "answer": "compost",
+            "accept": [
+              "compost",
+              "the compost",
+              "garden compost",
+              "compost heap",
+              "compost pile",
+              "leaf mould",
+              "leaf mold"
+            ],
+            "hint": "Think of the garden heap where peelings and fallen leaves slowly rot down into rich food for roots."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Charm That Catches Sun",
+          "kind": "sketch",
+          "story": "Pippa describes the charm she needs to focus the trimming spell: a small, bright sun with short rays and a warm centre. The tower’s sketch pad is open beside a jar of stubby pencils.",
+          "instructions": "Draw a sun charm: round centre, 3+ rays, a cheerful face, a hanging loop, and a warm glow or colour.",
+          "winText": "Draw a recognisable sun charm with a centre and rays, plus at least three of the described details.",
+          "scale2": "With two players, allow a longer drawing time and display the feature list throughout.",
+          "scale6": "With six players, each friend contributes one detail to a shared sketch; the judge checks the finished charm for the listed features.",
+          "meterReward": 12,
+          "why": "A clear sketch of the sun-shaped charm will help the friends recognise the tool needed for the garden work.",
+          "data": {
+            "subject": "A small sun-shaped garden charm",
+            "features": [
+              "round sun centre",
+              "at least three sun rays",
+              "a cheerful face",
+              "a hanging loop",
+              "warm gold, yellow, or orange colouring"
+            ]
+          }
+        }
+      ],
+      "clue": "Pippa admits the mistake: she used a spoonful of compost in a growth spell meant for a tiny garden arch. She added far too much, and the hedge kept reaching for the lanterns. The sun charm can focus a reverse-trimming spell; the blue and berry ribbons were only route markers.",
+      "twist": "Pippa places the little sun charm in the group’s hands, and its brass rays catch the last orange light of the day. The hedge stops growing for the first time, though one sprig still curls around Odo’s hat. Odo sighs, “And that is how you keep a hinge happy,” then carefully frees his hat.",
+      "vote": {
+        "question": "How should the friends prepare for tomorrow’s final trimming?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use the charm, follow the safe route, and work together",
+            "outcome": "Pippa lays out a careful trimming plan and invites everyone to shape the new garden arch.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Let Pippa explain the spell over cocoa first",
+            "outcome": "The group gets a clear plan, two blankets, and a cocoa mug that is definitely not labelled.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask the hedge to trim itself",
+            "outcome": "The hedge politely does not. Nimble applauds anyway.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Garden That Grew Too Big",
+      "zone": "hall",
+      "locationName": "Brindlewick’s Hollybright Festival Hall",
+      "ambience": "aurora",
+      "event": "By evening, the hall glows with lanterns and paper stars, its frosted windows reflecting a ribbon of green aurora above the village. Pippa, the friends, and a cheerful crowd gather beside the maze, where the sun charm shines in her mittened hand. Together they will guide the hedge into a low holly arch, then open the garden paths for the Christmas party.",
+      "recap": "At the lookout, Pippa spoke with the friends about the overgrown hedge, and they learned that a sun charm could help focus careful trimming. With the charm in hand, they prepared to shape the garden together.",
+      "goal": "Work together to guide the hedge into a welcoming garden feature and open the way for the Christmas gathering.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Trimming Chant",
+          "kind": "rhythm",
+          "story": "Pippa’s chant keeps every pair of shears in time, while Juniper taps a wooden spoon against a cocoa tin to set the beat.",
+          "instructions": "Tap along to the trimming chant’s steady beat to time the final snips.",
+          "winText": "Tap accurately on at least 10 of 12 beats.",
+          "scale2": "With two players, use eight beats at a gentler tempo and give extra time before the chant begins.",
+          "scale6": "With six players, split into two trimming teams that take turns tapping; the full twelve-beat chant plays at a quicker tempo.",
+          "meterReward": 16,
+          "why": "A steady trimming chant can help the friends keep their shears moving together instead of snipping in a muddle.",
+          "data": {
+            "song": "Snip on the Beat, Dear Friends",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Lanterns in Bloom",
+          "kind": "sequence",
+          "story": "As the safe paths open, Juniper’s lanterns light in a growing pattern of bell-like notes. Repeat each pattern so the maze’s lights wake in the right order.",
+          "instructions": "Listen to the growing pattern of chime notes and repeat it exactly. Each successful round adds one more note to remember.",
+          "winText": "Complete all 5 growing rounds, beginning with a 3-note pattern.",
+          "scale2": "With two players, play four rounds starting with two notes and allow a slower playback.",
+          "scale6": "With six players, play six rounds starting with three notes; friends may take turns repeating the pattern, but the whole team must finish.",
+          "meterReward": 16,
+          "why": "The hall’s lantern pattern can bring the newly opened garden paths to life for the gathering.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast Beneath the Holly",
+          "kind": "pitch",
+          "story": "The hedge now forms a welcoming arch beside the festival hall. Juniper lifts a mug, Pippa has a smudge of soil on her nose, and the village waits for a toast to the friends who made a maze into a garden.",
+          "instructions": "Celebrate Pippa, the friends’ teamwork, and the maze’s new life as a garden attraction. Keep it warm.",
+          "winText": "Write a toast of at least 12 words that praises Pippa, teamwork, and the new garden attraction.",
+          "scale2": "With two players, use a minimum of 8 words and allow a little more writing time.",
+          "scale6": "With six players, each friend contributes a phrase to one shared toast; the group has a shorter time to polish it.",
+          "meterReward": 12,
+          "why": "A warm toast gives the friends a chance to celebrate Pippa, their teamwork, and the garden they have made welcoming.",
+          "data": {
+            "prompt": "Raise a toast to Pippa, your friends’ teamwork, and the holly maze’s new life as a Christmas garden attraction.",
+            "criteria": "Celebrate Pippa kindly, mention friends or teamwork, describe the maze as a welcoming garden attraction, and sound festive and warm.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Pippa accidentally overfed a small growth spell with compost, so the hedge reached for the lanterns and grew far beyond its planned arch. The sun charm focused the trimming spell, and the ribbons safely guided the friends through the maze.",
+      "twist": "With the last snip, the great hedge settles into a graceful arch, its berries glowing above a clear, winding garden path. Pippa laughs as Nimble drops a button into the wreath basket, and Juniper declares the crooked gingerbread arch a perfect match. The friends’ Christmas party begins beneath the holly, with warm cocoa, swaying lanterns, and a maze that everyone can wander together.",
+      "vote": {
+        "question": "What should the friends name their new garden attraction?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The Hollybright Maze",
+            "outcome": "The name goes on a little wooden sign by the gate, and everyone applauds Pippa’s careful new arch.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Pippa’s Very Large Oops",
+            "outcome": "Pippa laughs, then adds a smaller subtitle: “Now a Rather Lovely Garden.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "The Button Collection",
+            "outcome": "Nimble claims the name is excellent. The sign is politely changed back before the cocoa cools.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthspark and at least 9 Holly Clues, the friends solve Pippa’s growth-spell mishap, focus the trimming charm, and open the Hollybright Maze as a festive garden attraction. The Christmas party begins beneath the new holly arch, with Pippa welcomed as the gardener who made the village’s loveliest accident.",
+    "softLoseText": "The friends still solve the mystery and help Pippa steady the hedge, but the group runs short on time to finish every trim before the party. The hall celebrates beside a cosy, slightly overgrown garden path; everyone shares cocoa, promises a second trimming day, and gives Pippa a hand-painted “Excellent Hedge Wrangler” ribbon."
+  },
+  "rewards": [
+    "Hollybright Lantern: a warm gold lantern skin with tiny red berry cut-outs.",
+    "Bramblewick Gardener Scarf: a pine-green scarf embroidered with a little sun charm.",
+    "Nimble’s Button Badge: a cheerful bird-and-button cosmetic pin.",
+    "Festival Arch Trail: a path effect of softly glowing holly leaves and gold sparks."
+  ]
+}

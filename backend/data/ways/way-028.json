@@ -1,0 +1,813 @@
+{
+  "id": 28,
+  "title": "The Missing Sleigh Runner",
+  "theme": "light",
+  "tagline": "A scrape in the snow, a curve in the blueprint, and one very wobbly Christmas test ride.",
+  "setting": {
+    "name": "Pineglass Village",
+    "description": "A snow-dusted mountain village where six old friends gather each Christmas to share a feast, trade handmade gifts, and take a lantern-lit sleigh ride. Their sleigh, the Juniper, belongs to the friend group; its polished runners have carried them over the village paths for years."
+  },
+  "hook": "The friends are polishing the Juniper for their Christmas Eve ride when they discover one of its iron runners has vanished—and the sleigh now lists like a tipsy duck. A trail of odd scrape marks points towards the village blacksmith, but everyone has a different theory about who moved the heavy piece and why. The friends uncover a forgotten blueprint, gather the right materials, and build a replacement before the party. By the final test ride, the truth is less a crime than a very inconvenient act of kindness.",
+  "premise": {
+    "who": "You and your friends are six old pals reunited in snow-dusted Pineglass Village to share a Christmas feast, swap handmade gifts, and take your beloved Juniper sleigh for its lantern-lit ride.",
+    "stakes": "With one runner missing, the Juniper lists like a tipsy duck, and the Christmas Eve ride is in doubt. If you cannot make it safe, the friends’ tradition will have to wait.",
+    "goal": "Over five days, follow the trail, understand the old repair plan, and gather what you need to make the Juniper ready for Christmas. There’ll be ironwork, teamwork, and hopefully cocoa that stays in its mug."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B8D7E8",
+    "accent": "#B74735",
+    "glow": "#F6C85F"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Runner Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "keen-eyed-scout",
+      "name": "Keen-Eyed Scout",
+      "ability": "Once per day, ask for a free hint on any activity; you notice the little mark everyone else walked past.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy spotting details and guiding the group through puzzles.",
+      "storyRole": "You’re the group’s detail-spotter, the one who notices a small mark while everyone else is admiring the lanterns. That knack matters when a trail needs careful reading."
+    },
+    {
+      "id": "village-mixer",
+      "name": "Village Mixer",
+      "ability": "Ask three extra NPC questions per day; somehow every conversation ends with a useful anecdote.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who like chatting with the cast and collecting everyone’s version of events.",
+      "storyRole": "You’re the friendly conversationalist who can turn a quick hello into a stall-side story. In a village full of opinions, your easy chat helps the friends hear everyone out."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want a gentle safety net for the shared group meter.",
+      "storyRole": "You’re the group’s champion of warm mugs and sensible pauses, keeping spirits up when the workshop gets chilly. A cocoa break can be excellent teamwork in disguise."
+    },
+    {
+      "id": "memory-keeper",
+      "name": "Memory Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board; your pocket notebook never gets cocoa on it. Probably.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like organising evidence and keeping the group’s discoveries in view.",
+      "storyRole": "You’re the friend who keeps notes, sketches, and discoveries in order, even when the rest of the group gets distracted by festive clutter. Your tidy record helps everyone compare what they’ve found."
+    },
+    {
+      "id": "rhythm-ringleader",
+      "name": "Rhythm Ringleader",
+      "ability": "Double the Hearthlight reward from a sequence or rhythm activity once per day.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy timing, musical patterns, and a satisfying group beat.",
+      "storyRole": "You’re the one who can get friends tapping, listening, and working to the same beat. That knack brings a little music—and some welcome coordination—to the repair."
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight per day.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like exploring busy scenes and taking the lead in timed challenges.",
+      "storyRole": "You’re the friend happiest exploring a busy scene and choosing a clear route through it. Your eye for paths helps the group search workshop clutter and navigate the sleigh’s test preparations."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "brinna-forgebell",
+      "name": "Brinna Forgebell",
+      "title": "Village Blacksmith",
+      "personality": "Bluntly kind, proud of her craft, and easily distracted by a crooked hinge.",
+      "speechStyle": "Short sentences, then a delighted “Now that’s a proper curve!”",
+      "knowledge": "She knows how the runner was moved and how to make a safe replacement from the old blueprint.",
+      "secret": "She secretly kept the Juniper’s original blueprint because she worried the friends would retire the old sleigh before she could repair its hairline cracks.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Proud Village Blacksmith Brinna Forgebell keeps an eye out for crooked hinges and has a delighted “Now that’s a proper curve!” ready for good work; you know her through the Juniper’s repairs.",
+      "wants": "She wants the friends’ Christmas sleigh ride to be safe and the forge work to be done properly.",
+      "look": {
+        "kind": "human",
+        "primary": "#72463A",
+        "secondary": "#E7A34B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tavi-threadneedle",
+      "name": "Tavi Threadneedle",
+      "title": "Lantern-Mender",
+      "personality": "Meticulous, warm, and unable to pass a loose thread without fixing it.",
+      "speechStyle": "Soft, precise observations; ends with “There. Better already.”",
+      "knowledge": "She saw fresh scrape tracks near the workshop and knows the dragged piece was wrapped in canvas.",
+      "secret": "She borrowed the friends’ canvas sleigh cover to mend a tear and forgot to return it until the next morning.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Lantern-Mender Tavi Threadneedle is meticulous and warm, always ready to fix a loose thread with a soft “There. Better already.” Hardly a lantern in the village has escaped her care.",
+      "wants": "She wants the village lanterns to shine neatly for the Christmas gathering.",
+      "look": {
+        "kind": "elf",
+        "primary": "#55755B",
+        "secondary": "#D7B18A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-alder",
+      "name": "Pip Alder",
+      "title": "Market Runner and Errand-Keeper",
+      "personality": "Bouncy, curious, and forever carrying something in the wrong pocket.",
+      "speechStyle": "Fast, cheerful bursts with a running tally of snacks.",
+      "knowledge": "He saw a long object being hauled towards the forge and can identify the wheel-width scrape marks.",
+      "secret": "He used the workshop handcart to deliver a tower of gingerbread, leaving confusing tracks everywhere.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Market Runner and Errand-Keeper Pip Alder bounces through the stalls with a cheerful snack tally and something forever in the wrong pocket; he knows you from the village’s busy Christmas market.",
+      "wants": "He wants to finish his Christmas errands without missing a snack—or a chance to help.",
+      "look": {
+        "kind": "human",
+        "primary": "#5D7795",
+        "secondary": "#E7C579",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "title": "The Forge Cat",
+      "personality": "Serene, soft-pawed, and certain that every warm surface is reserved seating.",
+      "speechStyle": "Slow blinks, one emphatic meow, and the occasional paw on the relevant clue.",
+      "knowledge": "Moss naps near the forge and saw Brinna carry the runner to the old fitting bay, not away from it.",
+      "secret": "Moss has been sleeping in a basket of polishing rags and is responsible for the mysterious silver hairs on the sleigh.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Moss, the Forge Cat, has soft paws, slow blinks, and a firm belief that every warm surface is reserved seating; you’ll find the cat near Brinna’s forge.",
+      "wants": "Moss wants a warm place to nap, preferably one already occupied by someone’s coat.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8A8078",
+        "secondary": "#E9E1D5",
+        "accessory": "none",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "edda-bellweather",
+      "name": "Edda Bellweather",
+      "title": "Clocktower Keeper",
+      "personality": "Dramatic, musical, and convinced every problem improves with a cue.",
+      "speechStyle": "Rhymes by accident and gives ordinary news a grand introduction.",
+      "knowledge": "She remembers the old runner blueprint’s bell-lock and knows the forge’s test chant keeps a sleigh steady.",
+      "secret": "She has been practising a surprise bell arrangement for the friends’ Christmas supper and once mistook a spoon for a chime.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Clocktower Keeper Edda Bellweather gives ordinary news a grand, musical introduction and sometimes rhymes without meaning to; the tower bells above the village are hers to keep.",
+      "wants": "She wants the Christmas supper to have just the right festive flourish.",
+      "look": {
+        "kind": "human",
+        "primary": "#6E5A8C",
+        "secondary": "#E9C66A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "Sleigh-ride Guide",
+      "personality": "Patient, practical, and fond of terrible animal comparisons.",
+      "speechStyle": "Calm instructions followed by a groan-worthy pun.",
+      "knowledge": "He can confirm which test-ride reports match the actual tracks and how the sleigh should feel when level.",
+      "secret": "He has been secretly practising a harmless, very slow celebratory loop so the friends can wave at the whole village.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Sleigh-ride Guide Oren Vale offers patient instructions followed by groan-worthy animal comparisons; every sleigh ride in the village seems to come with him.",
+      "wants": "He wants everyone to enjoy a safe, smooth ride and arrive with their cocoa still in hand.",
+      "look": {
+        "kind": "human",
+        "primary": "#3E695E",
+        "secondary": "#D5E0E5",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Jingle",
+    "pranks": [
+      "Move one player’s mitten to the other mitten’s hook, with a tiny note reading “They missed each other.”",
+      "Make a lantern sway whenever someone says “runner,” as if it is nodding along.",
+      "Leave a perfectly harmless trail of pinecones ending beside the cocoa kettle.",
+      "Swap two labels on the workshop’s empty tool drawers; both tools remain safely on the bench."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Sleigh on One Foot",
+      "zone": "cottage",
+      "locationName": "Juniper Sleigh Workshop",
+      "ambience": "morning",
+      "event": "Frost feathers the workshop windows, and cocoa steam curls around the Juniper’s brass bells. One runner is missing; the sleigh sits at a lopsided angle, while a single screw rolls in a slow circle beneath it. Outside, fresh scrape marks cross the snow—then stop under a suspiciously neat pinecone.",
+      "goal": "Search the Juniper workshop, identify what is missing, and get ready to follow the scrape marks.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Workshop Clutter Search",
+          "kind": "hidden",
+          "story": "The bench is buried under mittens, spare bells, polished ornaments, and enough ribbon to wrap a cottage. Find the useful bits before the cocoa cools.",
+          "instructions": "Search the room for the named objects. Collect at least five of the six listed items to win.",
+          "winText": "The friends gather the runner’s loose hardware and find a strip of canvas with fresh iron dust on it.",
+          "scale2": "Only five objects are required, and the hidden-item highlights are more generous.",
+          "scale6": "Split into two search teams; the room contains extra clutter and the timer is shorter.",
+          "meterReward": 10,
+          "why": "The cluttered workbench may hold useful hardware and small signs of what happened before the friends arrived.",
+          "data": {
+            "room": "The Juniper’s cluttered workshop, with frosted panes, a stove puffing smoke, and lanterns swaying overhead.",
+            "items": [
+              {
+                "name": "Loose screw",
+                "asset": "gear"
+              },
+              {
+                "name": "Blacksmith’s note",
+                "asset": "note"
+              },
+              {
+                "name": "Blue ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Canvas tag",
+                "asset": "tag"
+              },
+              {
+                "name": "Warm mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "What Has Gone Missing?",
+          "kind": "riddle",
+          "story": "A note tucked into the sleigh’s tool tin is written like a riddle, apparently by someone who believes every repair needs a flourish.",
+          "instructions": "Type the object described by the riddle. Any accepted answer counts.",
+          "winText": "The friends name the missing part—not a bell, brake, or oddly shaped serving spoon.",
+          "scale2": "The group gets a gentler hint and more time to type an answer.",
+          "scale6": "The riddle stays the same; players can propose answers together before submitting.",
+          "meterReward": 8,
+          "why": "The note’s riddle helps the friends name the missing part before they decide how to search.",
+          "data": {
+            "riddle": "I am the sleigh’s long, shining shoe; I kiss the snow and guide you through. One of my pair has slipped from sight—what part is missing tonight?",
+            "answer": "runner",
+            "accept": [
+              "runner",
+              "sleigh runner",
+              "iron runner",
+              "skid",
+              "sleigh skid"
+            ],
+            "hint": "Think of the metal part that glides over snow."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Count the Sleigh Feet",
+          "kind": "count",
+          "story": "The friends spread the runner’s loose fittings beneath a swaying lantern, among a scatter of spare buttons from the cushion-maker. A careful count should settle whether every gear-shaped fitting came off neatly with the missing runner.",
+          "instructions": "Count the gear-shaped runner fittings among the scattered parts, ignoring the spare buttons. Enter the number of gears.",
+          "winText": "Every gear-shaped fitting is accounted for: whoever took the runner unbolted it neatly, without losing a single piece.",
+          "scale2": "The scene shows fewer distracting buttons and allows an extra count check.",
+          "scale6": "The scene includes more spare buttons, so split the counting into two teams and compare totals.",
+          "meterReward": 7,
+          "why": "Counting the gear-shaped fittings shows whether the runner’s hardware was removed carefully, piece by piece.",
+          "data": {
+            "asset": "gear",
+            "decoy": "button",
+            "question": "How many gear-shaped runner fittings are there?",
+            "answer": 19
+          }
+        }
+      ],
+      "clue": "One runner is truly missing. Its hardware was removed neatly, and fresh iron dust clings to a strip of canvas; the scrape trail outside is too narrow for the market handcart.",
+      "twist": "A cold gust rattles the shutters. Beneath the workshop door, the scrape marks continue towards the square, where the snow has been brushed aside in a straight, deliberate line.",
+      "vote": {
+        "question": "How should the friends follow the trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the scrape marks together",
+            "outcome": "The group traces the clearest line across the square and keeps everyone’s footprints easy to compare.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask the market stalls first",
+            "outcome": "Pip produces a gingerbread map of the square; it is delicious, if not to scale.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Search every snowbank at once",
+            "outcome": "The friends find three pinecones and one mitten, but briefly lose sight of each other.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Scrapes to the Forge",
+      "zone": "market",
+      "locationName": "Bellowside Square",
+      "ambience": "afternoon",
+      "event": "The square smells of cinnamon buns and hot iron, and strings of lanterns bob above the snow-dusted stalls. The scrape trail curves around a gingerbread cart, passes the blacksmith’s sign, and ends at Brinna Forgebell’s workshop door. Brinna opens it with a sigh: “If you’ve come about the runner, at least let me finish my tea first.”",
+      "recap": "The Juniper is missing one runner, and a strip of canvas with iron dust turns up in the workshop. Fresh scrape marks lead from the door towards Bellowside Square.",
+      "goal": "Trace the scrape trail through the square and compare what you find with the villagers’ accounts.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Trail Through the Square",
+          "kind": "route",
+          "story": "Scrape marks cross the market’s snowy paving, weaving between stalls and a politely indignant snowman. Trace the route to Brinna’s forge without getting turned around.",
+          "instructions": "Rotate or slide the tiles to link the workshop entrance to Brinna’s forge.",
+          "winText": "The route leads straight to the forge, where the scrape marks match a runner dragged on a padded cart.",
+          "scale2": "Use a smaller, less tangled path layout and allow more moves.",
+          "scale6": "Players can work on two sections of the route at once; the layout has extra bends and fewer spare moves.",
+          "meterReward": 12,
+          "why": "Following the marks through the busy square gives the friends a clear route to where the trail ends.",
+          "data": {
+            "gridSize": 4,
+            "from": "Workshop archway",
+            "to": "Brinna’s forge"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Blacksmith’s Account",
+          "kind": "quiz",
+          "story": "Brinna describes the marks while warming her hands around a mug. Pip keeps trying to add a snack-related detail to every answer.",
+          "instructions": "Answer the four questions using the trail and the characters’ accounts. Choose the best answer for each.",
+          "winText": "The answers show that the runner was moved carefully on a narrow padded cart, not stolen by a passing wagon.",
+          "scale2": "The group gets extra time and one optional gentle hint per question.",
+          "scale6": "Split the questions between two teams, then compare answers before submitting.",
+          "meterReward": 10,
+          "why": "Brinna’s account and the trail details help separate the runner’s route from the square’s other traffic.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did the scrape trail end?",
+                "options": [
+                  "At Brinna’s forge",
+                  "At the frozen lake",
+                  "At the clocktower",
+                  "At the bakery oven"
+                ],
+                "answer": 0,
+                "explain": "The tracks end at the blacksmith’s workshop door."
+              },
+              {
+                "q": "What was wrapped around the runner?",
+                "options": [
+                  "A wool scarf",
+                  "A strip of canvas",
+                  "A paper map",
+                  "A string of bells"
+                ],
+                "answer": 1,
+                "explain": "Tavi saw canvas around the long object, and the group found canvas with iron dust."
+              },
+              {
+                "q": "What made the trail misleading near the market?",
+                "options": [
+                  "Pip’s gingerbread cart",
+                  "A herd of deer",
+                  "A fallen clock",
+                  "A line of candles"
+                ],
+                "answer": 0,
+                "explain": "Pip used the handcart for gingerbread deliveries, but those marks are wider than the runner trail."
+              },
+              {
+                "q": "What did Brinna say about the runner?",
+                "options": [
+                  "It was moved carefully",
+                  "It melted in the forge",
+                  "It was traded for tea",
+                  "It never belonged to the Juniper"
+                ],
+                "answer": 0,
+                "explain": "The narrow, padded-cart marks and Brinna’s account point to careful handling."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Marks, Tools, and Materials",
+          "kind": "match",
+          "story": "Brinna lays out four rubbings of the scrape marks beside likely tools and materials. The friends must match each mark to the one thing that could have made it.",
+          "instructions": "Drag each scrape pattern to its uniquely matching tool or material, using the clues from the investigation. Make all four pairs.",
+          "winText": "Every scrape pattern finds its maker, and the trail’s story starts to make sense.",
+          "scale2": "Only three pairs are used and the descriptions have extra distinguishing detail.",
+          "scale6": "Two teams solve different pairs, then join to check all four matches.",
+          "meterReward": 9,
+          "why": "Matching the marks to tools and materials helps the friends make sense of the different tracks.",
+          "data": {
+            "theme": "Evidence from the market trail",
+            "pairs": [
+              {
+                "a": "Two narrow parallel grooves",
+                "b": "Padded runner cart"
+              },
+              {
+                "a": "Fine silvery dust",
+                "b": "Iron filing brush"
+              },
+              {
+                "a": "Soft woven fibres",
+                "b": "Canvas wrap"
+              },
+              {
+                "a": "Wide, crumbly tracks",
+                "b": "Pip’s gingerbread handcart"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Brinna confirms she moved the runner on her padded cart. It was not stolen: she removed it after spotting a hairline crack, then kept the old blueprint safe until she could show the friends a proper repair.",
+      "twist": "A shutter bangs open, revealing a blueprint cabinet in the forge. Brinna admits it has a bell-lock: “I set it years ago. I’d forgotten the tune—though I do remember it annoyed the cat.”",
+      "vote": {
+        "question": "What should the friends do with Brinna’s explanation?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Trust her and inspect the blueprint cabinet",
+            "outcome": "Brinna unlocks the forge for a proper repair plan and agrees to answer questions.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to retrace the trail",
+            "outcome": "Pip retraces it while narrating every pastry he passed; the team gets a useful second look.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Accuse Brinna of hiding the runner forever",
+            "outcome": "Brinna gives a patient stare so powerful that even the bellows seem embarrassed.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Blueprint’s Bell-Lock",
+      "zone": "tower",
+      "locationName": "Bellweather Clocktower Workshop",
+      "ambience": "dusk",
+      "event": "Edda leads the friends up the clocktower stairs, where bells hum softly in the rafters and snow feathers the high windows. The old repair blueprint is kept here because the tower stays dry; its cabinet opens only to Brinna’s familiar forging pattern. A curled corner bears a sketch of a shallow, outward-bending runner—plus a note that says, in Brinna’s handwriting, “Do not let Pip use this as a menu.”",
+      "recap": "At Bellowside Square, the scrape trail ends at Brinna’s forge, and she confirms the runner was moved carefully. She also reveals that the old blueprint cabinet has a bell-lock.",
+      "goal": "Open the blueprint cabinet and work out the repair instructions the friends will need.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Brinna’s Bell Pattern",
+          "kind": "sequence",
+          "story": "The cabinet answers the forge’s old bell-lock with a growing sequence of notes. Edda swears she remembers it, then admits she may have been humming a biscuit recipe.",
+          "instructions": "Listen to the bell pattern and repeat it as it grows. Complete three rounds, starting with a two-note pattern.",
+          "winText": "The cabinet clicks open, and the friends retrieve the runner blueprint.",
+          "scale2": "The pattern starts shorter and the group gets an extra replay.",
+          "scale6": "Split the group into listening and repeating teams; the pattern grows quickly to keep everyone involved.",
+          "meterReward": 12,
+          "why": "The cabinet’s bell-lock answers to a familiar pattern, and the blueprint inside can guide the repair.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Forge It in the Right Order",
+          "kind": "sort",
+          "story": "The blueprint lists the repair steps in a messy column, while Brinna explains the sequence as if teaching a very patient kettle. Get the process in order before anyone polishes raw metal.",
+          "instructions": "Order the steps as Brinna says: heat, curve, cool, fit, then polish.",
+          "winText": "The team reconstructs a safe forging sequence, with polishing saved for last.",
+          "scale2": "There are four steps instead of five and the group gets more rearranging time.",
+          "scale6": "Split the steps between teams, then assemble one final shared order.",
+          "meterReward": 9,
+          "why": "Putting the forging steps in order helps the friends plan a safe, careful replacement.",
+          "data": {
+            "prompt": "Order these steps exactly as Brinna describes the repair: heat the iron, curve it to match the old runner, cool it, fit it to the sleigh, then polish it.",
+            "items": [
+              "Heat the iron",
+              "Curve the iron",
+              "Cool the iron",
+              "Fit it to the sleigh",
+              "Polish the runner"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Blueprint’s Secret Instruction",
+          "kind": "cipher",
+          "story": "A pencilled message is tucked under the blueprint’s curve diagram. The letters have been shifted forward, the sort of code Brinna used when apprentices kept borrowing her notes.",
+          "instructions": "Decode the short instruction using the hint. The server applies the cipher to the given plaintext; enter the recovered message.",
+          "winText": "The decoded instruction tells the friends how the new runner must be shaped.",
+          "scale2": "The cipher hint includes a worked example and extra decoding time.",
+          "scale6": "Work in pairs on separate words, then combine the decoded instruction.",
+          "meterReward": 11,
+          "why": "The pencilled instruction tucked into the blueprint adds an important detail to the repair plan.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CURVE OUTWARD GENTLY",
+            "hint": "Each letter was shifted three places forward in the coded version (A became D); move each coded letter back three places."
+          }
+        }
+      ],
+      "clue": "The blueprint calls for a shallow outward curve. Brinna’s old notes specify a sound iron core, careful cooling, a snug fit, and a final polish; the repair is designed to make the Juniper safer than before.",
+      "twist": "Moss steps onto the blueprint, sits squarely on the materials list, and purrs. Under the cat is a note: “Two ingots, beeswax polish, and a pinch of clean ash—never coal grit.”",
+      "vote": {
+        "question": "How should the friends prepare for the repair?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use the blueprint’s exact materials",
+            "outcome": "Brinna reserves sound iron and keeps the polishing ingredients clean and separate.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Pip improvise a materials list",
+            "outcome": "Pip suggests gingerbread as a “structural snack”; the friends gently veto the idea.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Polish first and ask questions later",
+            "outcome": "The rag is ready, but Brinna reminds everyone that raw iron is not improved by premature buffing.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Materials for a Merry Repair",
+      "zone": "forest",
+      "locationName": "Pineglass Forgewood Yard",
+      "ambience": "afternoon",
+      "event": "The forgewood yard glitters with frost, and the open chute clanks above bins of iron while coal lumps tumble down with theatrical thuds. Brinna needs two clean ingots, beeswax, and sifted ash; Pip volunteers to catch supplies, then asks whether catching snacks counts too. At the edge of the yard, lanterns sway as Oren arrives with the Juniper’s old fitting bolts.",
+      "recap": "The friends open the blueprint cabinet and learn the runner needs a shallow outward curve. They now have a repair plan and a list of materials to prepare.",
+      "goal": "Gather clean iron and the right polishing supplies, then encourage the forge crew to begin the repair.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Catch the Good Iron",
+          "kind": "catch",
+          "story": "Usable iron ingots slide from the forge chute, mixed with coal lumps that will ruin the clean metal. Keep your eyes on the falling cargo and your hands off the coal.",
+          "instructions": "Catch iron ingots and avoid coal lumps. Collect at least 12 ingots before the 60-second timer ends.",
+          "winText": "The friends catch enough clean iron for a replacement runner.",
+          "scale2": "The target drops to 8 ingots, and the round lasts 75 seconds.",
+          "scale6": "The target rises to 18 ingots, but players can split into catcher teams; the round lasts 45 seconds.",
+          "meterReward": 14,
+          "why": "The forge needs sound iron for a replacement runner, so the friends must separate usable metal from the coal.",
+          "data": {
+            "catchItem": "gear",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Clean Polish Mix",
+          "kind": "mix",
+          "story": "The blueprint’s note is still smudged with pencil, but Brinna reads it aloud: three careful ingredients make the right polish—one for shine, one for a fine buff that keeps forge dust from scratching the metal, and one to spread it.",
+          "instructions": "Choose the ingredients named by the clue. There are three correct choices among the tempting decoys.",
+          "winText": "Beeswax, clean ash, and a soft cloth make a smooth, mark-free polish.",
+          "scale2": "The decoy list is shorter and the clue is repeated once.",
+          "scale6": "Split the ingredients into two trays, then agree on the three correct choices together.",
+          "meterReward": 10,
+          "why": "A clean polish mix will help finish the runner without leaving anything gritty on its surface.",
+          "data": {
+            "prompt": "Prepare the runner’s polish: Brinna specifies beeswax for shine, clean sifted ash for a fine buff, and a soft cloth to spread it. Avoid anything gritty or sugary.",
+            "clue": "Pick the three named ingredients: beeswax, clean sifted ash, and a soft cloth. Coal grit scratches; sugar is for Pip.",
+            "ingredients": [
+              {
+                "name": "Beeswax",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Clean sifted ash",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Soft cloth",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Coal grit",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "Sugar crystals",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Pep Talk for the Forge Crew",
+          "kind": "pitch",
+          "story": "The iron is ready, the polish is mixed, and the workshop crew has gone quiet in the way people do when they are trying not to drop anything. Give them a short, cheerful pep talk before the shaping begins.",
+          "instructions": "In 12+ words, mention the clean iron, the outward curve and the friends’ teamwork. Keep it warm.",
+          "winText": "The crew leaves the forge smiling and ready to shape a runner worthy of the Juniper.",
+          "scale2": "The minimum drops to 8 words and players get more time to write together.",
+          "scale6": "Each half of the group contributes a line, then the team combines them into one speech.",
+          "meterReward": 8,
+          "why": "A cheerful word from the friends can help the forge crew approach the careful shaping work with confidence.",
+          "data": {
+            "prompt": "Encourage the forge crew before the runner is shaped.",
+            "criteria": "A warm, encouraging pep talk that mentions clean iron, the runner’s shallow outward curve, and teamwork among friends; Christmas cheer or a playful joke earns extra credit.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The right materials are ready: two clean iron ingots, a shallow outward curve, beeswax, clean sifted ash, and a soft cloth. The replacement will fit the Juniper’s original bolts.",
+      "twist": "As the new runner cools, Oren spots a test lane through the workshop’s obstacle maze. “A careful sleigh goes far,” he says. “A careful sleigh also avoids the cocoa table.”",
+      "vote": {
+        "question": "How should the friends prepare for the fitting?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Clear the test lane and check the bolts",
+            "outcome": "The fitting bay is made safe, and Oren marks a broad, gentle test route.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Decorate the runner before it is fitted",
+            "outcome": "A ribbon is tied nearby for morale, then sensibly removed from the actual metalwork.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Race the unfinished sleigh through the maze",
+            "outcome": "The friends decide against this after the sleigh gives a tiny, unconvinced wobble.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Juniper Runs True",
+      "zone": "lake",
+      "locationName": "Lanternwake Test Loop",
+      "ambience": "aurora",
+      "event": "Green aurora ripples above the frozen lake as lanterns sway along the cleared test loop, turning the snow gold at the edges. Brinna fits the new runner with the old bolts, and the Juniper settles level with a happy little creak. The friends take a careful test ride, return with rosy cheeks and unspilled cocoa, and discover Brinna had repaired the runner so their beloved sleigh would be safe for many more Christmases.",
+      "recap": "The friends prepared clean iron and polishing supplies, and the replacement runner cooled after shaping. Oren pointed out a test lane and reminded everyone to make the route safe.",
+      "goal": "Guide the Juniper to the fitting bay, keep the test ride steady, and compare the ride reports with what you know.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Guide the Juniper to the Fitting Bay",
+          "kind": "maze",
+          "story": "The sleigh is ready, but workshop crates make a winding route to the fitting bay. Guide the Juniper around the obstacles and bring the new runner safely to its place.",
+          "instructions": "Walk through the maze to reach the fitting bay and its runner-shaped marker. Avoid dead ends and guide the sleigh to the goal.",
+          "winText": "The Juniper reaches the bay without bumping a single crate, and Brinna fits the new runner securely.",
+          "scale2": "Use a smaller maze and allow more time to reach the goal.",
+          "scale6": "Players can scout the maze in pairs before the group chooses a route; use a larger layout with a tighter timer.",
+          "meterReward": 14,
+          "why": "The new runner needs to reach the fitting bay safely before Brinna can secure it to the Juniper.",
+          "data": {
+            "size": 7,
+            "goalName": "Fitting bay",
+            "goalAsset": "gear"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Steady Test-Ride Chant",
+          "kind": "rhythm",
+          "story": "Oren calls a simple chant to keep the test ride steady while the friends tap along. The Juniper’s runner glides; the sleigh bells answer; nobody spills a drop.",
+          "instructions": "Tap along with the named chant’s beat, keeping time for at least 10 of its 12 beats. The tempo is steady and moderate.",
+          "winText": "The friends keep a smooth rhythm, and the new runner stays level all the way around the loop.",
+          "scale2": "The group needs only 8 correct beats and gets a slower tempo.",
+          "scale6": "Players divide the beats among partners; the chant speeds up slightly to keep the whole group alert.",
+          "meterReward": 12,
+          "why": "A steady chant helps the friends keep their test ride smooth and coordinated.",
+          "data": {
+            "song": "Juniper, glide home",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Wobbly Test-Ride Report",
+          "kind": "fib",
+          "story": "After the ride, Brinna, Oren, and Pip each give a report. One detail is plainly false when compared with the trail, the blueprint, and what the friends just felt beneath the sleigh.",
+          "instructions": "Read the three reports and identify the single lie. Exactly one statement is false; use the earlier clues to catch it.",
+          "winText": "The false report is spotted by checking it against the blueprint and the decoded instruction.",
+          "scale2": "The group gets an extra hint linking the blueprint to the ride’s smooth turn.",
+          "scale6": "Split the three statements between players, then compare evidence before choosing the lie.",
+          "meterReward": 12,
+          "why": "Comparing the ride reports with the blueprint and the friends’ own experience helps them check what happened.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Brinna Forgebell",
+                "statement": "The new runner was shaped to the blueprint’s shallow outward curve and fitted with the Juniper’s old bolts.",
+                "isLie": false
+              },
+              {
+                "name": "Oren Vale",
+                "statement": "The Juniper stayed level on the test loop and returned with its cocoa unspilled.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Alder",
+                "statement": "Brinna made the replacement runner straight, because the blueprint said not to curve it.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Pip’s report is the lie: the Day 3 cipher decoded to “CURVE OUTWARD GENTLY,” and Brinna’s blueprint required a shallow outward curve. The Juniper passed its level test ride with the runner fitted to those instructions."
+          }
+        }
+      ],
+      "clue": "The runner is fitted, the test ride is smooth, and the clues make the truth clear: Brinna temporarily removed the cracked original to protect the friends’ sleigh, then helped them forge a safer replacement.",
+      "twist": "Back at the cottage, the friends celebrate with cocoa, warm buns, and a lantern-lit gift swap. Brinna unveils the original runner, repaired and polished as a keepsake beside the new one; Moss claims the empty ribbon basket as a throne.",
+      "vote": {
+        "question": "How should the friends celebrate the Juniper’s new runner?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take one more gentle lap beneath the aurora",
+            "outcome": "The Juniper glides past the village windows as friends wave from every doorway.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Bring the runner’s keepsake to the supper table",
+            "outcome": "Brinna tells the story of the repair, and everyone raises a mug to careful friends.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Let Pip lead a victory parade on the handcart",
+            "outcome": "Pip makes it six feet before stopping to eat a gingerbread wheel; the parade continues on foot.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends fit the new runner and the Juniper passes its smooth, level test ride. With Hearthlight at 70 or higher, the village gathers for a lantern-lit Christmas supper, a warm gift swap, and a victory lap beneath the aurora.",
+    "softLoseText": "The runner is fitted and the Christmas gathering still happens, but the Juniper’s test ride is postponed until morning while Brinna double-checks every bolt. The friends share cocoa, laugh at Pip’s gingerbread cart, and promise the first ride to everyone together."
+  },
+  "rewards": [
+    "Juniper Runner Keepsake: a polished iron ornament shaped like a sleigh runner.",
+    "Forgebell Lantern: a warm amber lantern with a tiny swaying bell charm.",
+    "Moss’s Workshop Ribbon: a pine-green scarf pattern featuring the forge cat’s pawprints."
+  ]
+}

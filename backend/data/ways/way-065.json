@@ -1,0 +1,829 @@
+{
+  "id": 65,
+  "title": "The Haunted Toy Attic",
+  "theme": "dark",
+  "tagline": "Some toys only want to be remembered—and the old house has five nights to find them homes.",
+  "setting": {
+    "name": "Gloamwick Manor",
+    "description": "A many-windowed manor above a snowbound village, where blue dusk gathers in the stairwells and the old attic smells of cedar, dust, and the cinnamon cakes your friends brought for Christmas. Frost feathers the glass from the edges inward; brass lanterns sway even when the halls are still. The manor belongs to the friend group’s longtime host, Mara Vell, and is full of toys collected over generations of village gift swaps."
+  },
+  "hook": "On the first Christmas Eve of your friends’ reunion at Gloamwick Manor, a music box begins playing behind the attic’s locked door. By morning, the forgotten toys inside have arranged themselves in a perfect circle—and five of your friends’ guests are frozen in place, vanished into mirrors, or enchanted into a sleep so deep they snore tiny tune-shaped bubbles. The toys aren’t malicious: they’re trying to tell you something, though their idea of a message involves rattling teeth and one extremely judgmental rocking horse. Follow the clues, mend what was left unfinished, and give the toys new homes before the manor’s midnight carol reaches its last note.",
+  "premise": {
+    "who": "You and your friends have reunited for Christmas at Gloamwick Manor, bringing cinnamon cakes to your longtime host, Mara Vell. When a music box plays behind the locked attic door, your cosy visit turns deliciously peculiar.",
+    "stakes": "Forgotten toys are trying to tell you something, while several guests are enchanted, vanished into mirrors, or frozen in place. If the old carol reaches its last note before the toys find homes, the Christmas celebration may not be ready in time.",
+    "goal": "Over five days, follow the toys’ clues, mend what was left unfinished, and help each toy find a loving new home. Keep the friends together and the cocoa warm while the manor’s mystery unfolds."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10182F",
+    "accent": "#51447C",
+    "glow": "#9DF4E8"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once each day, ask the lantern to cast a free hint over any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a gentle nudge before the mystery gets too creaky.",
+      "storyRole": "You’re the friend who listens when a room falls quiet and treats the lantern’s flicker like a voice worth hearing. That knack can help your group find a gentle nudge when Gloamwick’s clues grow cryptic."
+    },
+    {
+      "id": "parlor-host",
+      "name": "Parlour Host",
+      "ability": "Once each day, make three extra NPC questions available to the group.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who love chatting, gossip, and finding the kind truth under a suspicious story.",
+      "storyRole": "You’re the welcoming friend who can coax a story out of someone with a warm seat and a well-timed question. In a manor full of uneasy guests, your knack makes it easier to keep conversation kind and curious."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🧣",
+      "bestFor": "Friends who want a warm reserve for the group during a spooky night.",
+      "storyRole": "You’re the friend who remembers that cocoa and a breather can steady everyone’s spirits. Your cosy breaks matter when candlelit searching and strange old tunes make the nights feel long."
+    },
+    {
+      "id": "memory-keeper",
+      "name": "Memory Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "The detail-spotter who remembers every ribbon, footprint, and suspicious button.",
+      "storyRole": "You’re the detail-spotter who saves a note or a picture before the rest of the group forgets what they saw. In an attic crowded with old keepsakes, your careful record-keeping helps clues stay in view."
+    },
+    {
+      "id": "chime-keeper",
+      "name": "Chime Keeper",
+      "ability": "Double the group’s Hearthlight reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with quick ears and quicker hands.",
+      "storyRole": "You’re the friend with a sharp ear for a tune and a quick hand to match it. That knack matters when the manor answers questions with chimes, rhythms, and a very old carol."
+    },
+    {
+      "id": "dusting-scout",
+      "name": "Dusting Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🕯️",
+      "bestFor": "Friends who can spot a tiny key beneath a mountain of haunted hats.",
+      "storyRole": "You’re the friend who spots a small thing beneath a mountain of dusty hats and keeps searching when everyone else sneezes. Your patience matters in Gloamwick’s cluttered, frost-edged attic."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "Manor host and village archivist",
+      "personality": "Warm, capable, and privately embarrassed that her attic lock has a habit of choosing its own hours.",
+      "speechStyle": "Gentle and precise; starts serious explanations with “Now, the practical thing is…”",
+      "knowledge": "She inherited the toys with the manor and knows the old ledger records when they were first given. She can explain that the attic’s melody is a wind-up tune, not a ghost’s warning.",
+      "secret": "She planned a gift swap for the village children but never found a way to repair the toys safely; she hid the ledger because she feared the toys would be thrown away.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Vell is your longtime host at Gloamwick Manor and the village archivist, with neat glasses and a gentle, precise way of beginning serious explanations: “Now, the practical thing is…”",
+      "wants": "She wants Christmas at the manor to feel welcoming and hopes the village’s old traditions will bring everyone closer.",
+      "look": {
+        "kind": "human",
+        "primary": "#334A68",
+        "secondary": "#E0B87A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-thistle",
+      "name": "Pip Thistle",
+      "title": "Apprentice toymaker",
+      "personality": "Bright, fidgety, and incapable of passing a loose screw without naming it.",
+      "speechStyle": "Fast and full of sound effects: “Whirr, click, ta-da!”",
+      "knowledge": "He recognises the music-box tune as the old “Home Again” carol and knows the winding key is missing from the toy-soldier’s repair kit.",
+      "secret": "He tried to oil the attic lock with peppermint syrup. It worked for three seconds and now the lock smells like a sweet shop.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the village market, apprentice toymaker Pip Thistle can’t pass a loose screw without naming it; conversation with him tends to arrive in a flurry of “Whirr, click, ta-da!”",
+      "wants": "He wants to prove he can make and mend toys that bring people joy, and worries about letting anyone down.",
+      "look": {
+        "kind": "human",
+        "primary": "#A84B42",
+        "secondary": "#F2D48A",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "The manor’s elderly snowshoe cat",
+      "personality": "Imperious, sleepy, and fascinated by anything that rolls.",
+      "speechStyle": "Short pronouncements, usually followed by a purr or a sneeze.",
+      "knowledge": "Bramble was in the attic the night the toys formed their circle. The circle faced the old gift ledger, not the locked window.",
+      "secret": "He sat on the ledger to keep a draft from turning its pages, then fell asleep on the page with the children’s names.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Bramble, Gloamwick Manor’s elderly snowshoe cat, treats rolling objects as urgent business and nearly everything else as nap time; you’ll find him ruling a warm patch of the manor.",
+      "wants": "He wants a comfortable Christmas, a reliable place to doze, and perhaps the occasional interesting thing to watch roll by.",
+      "look": {
+        "kind": "animal",
+        "primary": "#59606F",
+        "secondary": "#C7D1D8",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "odelia-quill",
+      "name": "Odelia Quill",
+      "title": "Retired gift-wrapper and keeper of the village toy stall",
+      "personality": "Sharp-eyed, theatrical, and fiercely protective of a clean bow.",
+      "speechStyle": "Every sentence sounds like a stage whisper: “The ribbon remembers.”",
+      "knowledge": "The market stall’s old ledger lists the toys in the order they were given. Its marked initials spell the message that the toys want to be gifted again.",
+      "secret": "She secretly kept a box of the toys’ original tags because their handwriting made her nostalgic.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "The keeper of the village toy stall is retired gift-wrapper Odelia Quill, whose sharp eyes can spot a crooked bow from across the market; she delivers even a greeting like a stage whisper.",
+      "wants": "She wants the toy stall’s Christmas bustle to be merry and every present to be wrapped with proper care.",
+      "look": {
+        "kind": "human",
+        "primary": "#693F72",
+        "secondary": "#E9D2A9",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tomas-wren",
+      "name": "Tomas Wren",
+      "title": "The craft hall’s night caretaker",
+      "personality": "Quietly funny, patient, and happiest surrounded by tools that have labels.",
+      "speechStyle": "Low, calm, and full of practical comparisons: “A hinge is a promise with screws.”",
+      "knowledge": "The repair notes call for a brass key, a felt washer, and a dab of beeswax. He can show the group how the toys’ mechanisms fit together.",
+      "secret": "He has been sleeping in the craft hall to keep the old stove warm for repairs, and he is embarrassed that he talks to the toys while working.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Tomas Wren is the craft hall’s night caretaker, happiest among tools with labels; his quiet jokes include, “A hinge is a promise with screws.”",
+      "wants": "He wants the hall’s work to be useful and safe, and hopes everyone has a warm place to gather this Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#42615B",
+        "secondary": "#B7A28D",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "nell-soot",
+      "name": "Nell Soot",
+      "title": "Village lantern-lighter",
+      "personality": "Brave, observant, and a little too fond of spooky stories.",
+      "speechStyle": "Hushed and dramatic, then abruptly cheerful: “A whisper! Anyway, would you like a biscuit?”",
+      "knowledge": "The children who will receive the repaired toys are waiting safely in the lantern-lit clearing with their families. She knows the safest route from the wagon to each doorstep.",
+      "secret": "She practices ghost voices in the empty hall and once frightened herself with an echo.",
+      "knowsFromDay": 5,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Village lantern-lighter Nell Soot knows the dark paths and loves a spooky tale, though her dramatic hush can end in a cheerful offer of biscuits; every village light is lit by her long brass pole.",
+      "wants": "She wants the Christmas paths to stay bright and safe, with enough time for a good story and a biscuit.",
+      "look": {
+        "kind": "human",
+        "primary": "#263D60",
+        "secondary": "#A7E8DD",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Ribbon Bandit",
+    "pranks": [
+      "Quietly ties a bow around someone’s boot while they inspect a clue.",
+      "Moves one harmless ornament a few inches and insists it “looked lonely over there.”",
+      "Leaves a tiny paper crown on the most serious-looking toy.",
+      "Makes the group’s cocoa mugs wear knitted cosies, including the one nobody admits is theirs."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Tune Behind the Door",
+      "zone": "cottage",
+      "locationName": "Gloamwick Manor’s Frost-Laced Attic Stair",
+      "ambience": "night",
+      "event": "The manor’s floorboards give a long, thoughtful creak as a music box starts playing behind the attic door. Frost curls around the keyhole like fern leaves, and a row of toys on the landing turns its painted eyes towards you. Somewhere above, a rocking horse whispers, “Not that key,” then immediately adds, “Probably.”",
+      "goal": "Investigate the music behind the attic door and learn what the old tune is trying to tell you.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Dust, Trinkets, and a Missing Key",
+          "kind": "hidden",
+          "story": "The attic is a tumble of cedar chests, paper stars, and hats that look faintly offended to be disturbed. Somewhere in the clutter are the music box, its cracked lid, and the winding key that might tell you who once owned the tune.",
+          "instructions": "Search the attic for the named keepsakes, including the winding key and cracked music box.",
+          "winText": "Find at least five of the seven listed attic objects.",
+          "scale2": "With 2 players, highlight two objects at a time and allow a little extra search time.",
+          "scale6": "With 6 players, split into pairs across the attic and add two extra clutter objects to the search.",
+          "meterReward": 10,
+          "why": "Searching the attic’s cedar chests and paper stars may turn up keepsakes that connect the locked door’s music to a familiar toy.",
+          "data": {
+            "room": "Gloamwick Manor attic: sloped rafters, frosted round window, cedar chests, and a rocking horse that slowly turns its head.",
+            "items": [
+              {
+                "name": "winding key",
+                "asset": "key"
+              },
+              {
+                "name": "cracked music box",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "toy-soldier drum",
+                "asset": "drum"
+              },
+              {
+                "name": "blue mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "old gift tag",
+                "asset": "tag"
+              },
+              {
+                "name": "tiny brass gear",
+                "asset": "gear"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Music Box’s Riddle",
+          "kind": "riddle",
+          "story": "The cracked lid shivers open, though nobody touches it. A voice as soft as a felt lining asks a riddle about the toy whose melody has been waiting in the dark.",
+          "instructions": "Read the riddle and type the toy that fits it. The answer is a familiar Christmas toy, not a person.",
+          "winText": "Name the toy that owned the old melody.",
+          "scale2": "With 2 players, the music box repeats the final line of the riddle once.",
+          "scale6": "With 6 players, let each player propose one answer before the group locks in its choice.",
+          "meterReward": 8,
+          "why": "The music box’s riddle may reveal which toy the old melody remembers.",
+          "data": {
+            "riddle": "I stand at attention, yet march not away; I guard a small tune that remembers a day. A painted red coat and a drum at my side—what toy once kept music tucked safe inside?",
+            "answer": "toy soldier",
+            "accept": [
+              "toy soldier",
+              "the toy soldier",
+              "soldier",
+              "toy-soldier",
+              "toy soldiers",
+              "tin soldier",
+              "drummer soldier"
+            ],
+            "hint": "Look for the small painted guard who would carry a drum."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Chimes in the Keyhole",
+          "kind": "sequence",
+          "story": "The attic lock answers the music box with a run of clear, uncanny notes. They sound almost like someone practising a Christmas tune from the next room.",
+          "instructions": "Listen to the chimes, then repeat the growing pattern in the same order. Complete the sequence through the final round to open the door.",
+          "winText": "Repeat all five rounds of the chime pattern correctly.",
+          "scale2": "With 2 players, begin with a shorter first pattern and allow one replay per round.",
+          "scale6": "With 6 players, divide the pattern into turns so each pair repeats one section; use a slightly shorter response timer.",
+          "meterReward": 12,
+          "why": "The lock answers the music with chimes, and matching their pattern may open the way upstairs.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The cracked music box is marked with a toy-soldier holding a drum. Inside the lid, a note reads, “HOME AGAIN,” and the old ledger’s edge shows a faded circle drawn around the words “to be given again.”",
+      "twist": "The attic door opens with a sigh. In the room beyond, several guests have become perfectly still: one is frozen in a snow-dusted pose, two have vanished into a standing mirror, and one snores softly inside a glass snowglobe. Their faces look peaceful, and a note on the mirror says, “Only until the tune finds its home.”",
+      "vote": {
+        "question": "How should the group spend the last quiet minutes of the night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep watch beside the enchanted guests",
+            "outcome": "The friends set lanterns around the room and promise to stay together until everyone is restored.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question the toys one at a time",
+            "outcome": "The rocking horse gives a solemn interview, then asks whether it can have a biscuit.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Follow the melody straight to the market",
+            "outcome": "The group reaches the door, remembers it is the middle of the night, and returns with a tray of cocoa.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Circle of Forgotten Toys",
+      "zone": "cottage",
+      "locationName": "The Moonlit Centre of the Manor Attic",
+      "ambience": "aurora",
+      "event": "Green-blue light ripples across the attic window, turning every cobweb into a fine silver thread. The forgotten toys sit in a neat circle around a bare patch of floor, each facing the old music box; a porcelain doll’s painted smile seems to say, “Well? You’re late.”",
+      "recap": "A music box played behind the locked attic door, and the friends found a winding key and a cracked box marked with a toy-soldier. The attic opened to enchanted guests and forgotten toys arranged in a circle.",
+      "goal": "Study the toys’ circle and its keepsakes to work out what the attic is asking you to notice.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "How Many Dolls in the Circle?",
+          "kind": "count",
+          "story": "The toys’ circle is crowded by drifting masks that bob down from the rafters, and a few porcelain ornaments are tucked between larger figures. Count the porcelain ornaments carefully; the masks are convincing, but they are only shadows playing dress-up.",
+          "instructions": "Count the porcelain ornaments in the scene, ignoring the mask decoys. Select the number you see.",
+          "winText": "Count every porcelain ornament in the circle exactly.",
+          "scale2": "With 2 players, show the circle in two slow camera passes and give more time to count.",
+          "scale6": "With 6 players, split the circle into sections; each team counts one section before combining totals.",
+          "meterReward": 8,
+          "why": "Counting the porcelain ornaments carefully helps distinguish the toys’ keepsakes in the circle from the shadows along the rafters.",
+          "data": {
+            "asset": "ornament",
+            "decoy": "mask",
+            "question": "How many porcelain ornaments are in the circle?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Who Set the Circle?",
+          "kind": "fib",
+          "story": "Mara, Pip, Odelia Quill (the village toy-stall keeper, who once sold half these toys) and one very indignant cat claim they know who arranged the circle. One statement conflicts with the music-box clue: the tune was waiting for its toy-soldier owner, not a stranger at the window.",
+          "instructions": "Spot the impossible statement. Clues: the tune is the toy-soldier’s (Day 1); the circle faces the music box.",
+          "winText": "Pick the one witness whose statement cannot be true.",
+          "scale2": "With 2 players, reveal each statement one at a time and allow a second look at the Day 1 clue.",
+          "scale6": "With 6 players, split into pairs to check the statements against the evidence, then vote on the contradiction.",
+          "meterReward": 12,
+          "why": "The circle’s arrangement and yesterday’s music-box clue give you a way to weigh what each witness claims.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Vell",
+                "statement": "The circle faced the music box, and the toy-soldier sat nearest its cracked lid.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Thistle",
+                "statement": "The toy-soldier’s drum was placed inside the circle, beside the old key.",
+                "isLie": false
+              },
+              {
+                "name": "Bramble",
+                "statement": "I saw them face the window. The music box was on the other side of the room.",
+                "isLie": true
+              },
+              {
+                "name": "Odelia Quill",
+                "statement": "The dolls were arranged in a circle around the bare patch of floor.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Bramble’s claim is the lie: the Day 1 clue and the circle’s arrangement show the toys facing the music box. Bramble was actually sitting on the old ledger, asleep."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Toys and Their Old Keepsakes",
+          "kind": "match",
+          "story": "Each toy has a small object tucked nearby, left by the child who once loved it. Match the toys to their keepsakes using the distinct details in the attic’s notes.",
+          "instructions": "Drag each toy to its keepsake: drummer–bell, doll–blue mitten, train–map, teddy–ribbon-tied tag.",
+          "winText": "Match all four toys to their uniquely described keepsakes.",
+          "scale2": "With 2 players, reveal the matching clues one at a time and keep solved pairs visible.",
+          "scale6": "With 6 players, make three pairs of players solve one toy’s match each, then check the full set together.",
+          "meterReward": 10,
+          "why": "The toys’ old keepsakes preserve small memories that may help your friends understand their story.",
+          "data": {
+            "theme": "Forgotten toys and the keepsakes their former owners left behind",
+            "pairs": [
+              {
+                "a": "Toy-soldier drummer",
+                "b": "Brass bell"
+              },
+              {
+                "a": "Porcelain doll",
+                "b": "Blue mitten"
+              },
+              {
+                "a": "Tin train",
+                "b": "Folded map"
+              },
+              {
+                "a": "Teddy bear",
+                "b": "Ribbon-tied gift tag"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "A paper tucked beneath the circle reads, “The tune remembers its first friend; the toys remember their next.” Bramble’s pawprint crosses the ledger, but the circle is clearly meant to draw attention to the written records, not accuse the cat.",
+      "twist": "The mirror’s surface ripples like a pond and briefly shows a toy stall under a snow-covered awning. On its fogged glass, a finger writes: “Read us in the order we arrived.”",
+      "vote": {
+        "question": "Which lead should the friends follow tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Find the village toy stall and its old ledger",
+            "outcome": "Mara recognises the clue and promises to meet you at the market when morning arrives.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Bramble guard the circle",
+            "outcome": "Bramble accepts the assignment, then immediately sits on the most important-looking note.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask the mirror to show the future",
+            "outcome": "The mirror shows everyone wearing very large hats and refuses further questions.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Ledger’s Gentle Secret",
+      "zone": "market",
+      "locationName": "Odelia’s Abandoned Toy Stall",
+      "ambience": "fog",
+      "event": "The market stalls stand closed beneath a fog that beads on the painted signs like tiny glass buttons. Odelia unlocks the old toy stall, and its bell rings three times though no one has touched the door; a ledger slides from a shelf and lands open at a page of names.",
+      "recap": "The attic’s circle drew attention to the old gift records, while clues connected the toys with keepsakes and a melody they remembered. A message on the mirror pointed the friends towards the village toy stall and its ledger.",
+      "goal": "Put the ledger’s records in order and learn what the toys want for their next chapter.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Order They Arrived",
+          "kind": "sort",
+          "story": "The ledger lists the toys by the dates they were first given, but the page has been shuffled by a very determined draft. Put the entries in date order, earliest to latest, to reveal the note written down the margin.",
+          "instructions": "Drag the entries into date order using the dates in their names, earliest first.",
+          "winText": "Arrange all five ledger entries from 2018 through 2022.",
+          "scale2": "With 2 players, show the dates clearly and give extra time to arrange the five entries.",
+          "scale6": "With 6 players, split into two teams to order the entries, then compare before submitting.",
+          "meterReward": 10,
+          "why": "Putting the ledger entries in order gives the friends a clearer view of the toys’ recorded histories.",
+          "data": {
+            "prompt": "Put these gift-ledger entries in date order, from earliest year to latest year.",
+            "items": [
+              "2018 Toy-soldier",
+              "2019 Porcelain doll",
+              "2020 Tin train",
+              "2021 Teddy bear",
+              "2022 Music box"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Initials in the Margin",
+          "kind": "cipher",
+          "story": "The first letters beside the gift records glow as if a candle has been lit behind the paper. Decipher their message; it explains what the toys have been asking for all along.",
+          "instructions": "Decode with Atbash: each letter swaps with its opposite (A↔Z, B↔Y). Type it in ordinary words.",
+          "winText": "Decode the glowing initials into a three-word message.",
+          "scale2": "With 2 players, display the A-to-Z mirror alphabet beside the message.",
+          "scale6": "With 6 players, split the alphabet into two halves and let teams decode one half each before combining the words.",
+          "meterReward": 15,
+          "why": "The glowing initials in the ledger’s margin may turn its old records into a message you can understand.",
+          "data": {
+            "cipherType": "atbash",
+            "plaintext": "GIVE US HOMES",
+            "hint": "In this alphabet mirror, letters at opposite ends trade places: A with Z, B with Y, and so on."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Ledger Questions",
+          "kind": "quiz",
+          "story": "The old records are full of small, ordinary histories: who wound the toy, what it wore, and which child carried it home. Answer the questions to show the toys their memories have not been lost.",
+          "instructions": "Answer using the ledger, the attic clues and what you’ve learned so far.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "With 2 players, show the relevant clue again before each question.",
+          "scale6": "With 6 players, assign one question to each pair and combine the answers; keep the response timer brisk.",
+          "meterReward": 12,
+          "why": "Answering questions from the ledger and your earlier discoveries shows how well the friends have kept the toys’ memories.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which toy owned the melody behind the attic door?",
+                "options": [
+                  "The toy-soldier",
+                  "The tin train",
+                  "The porcelain doll",
+                  "The teddy bear"
+                ],
+                "answer": 0,
+                "explain": "The music-box riddle described the painted guard with a drum."
+              },
+              {
+                "q": "What did the toys’ message ask for?",
+                "options": [
+                  "A new lock",
+                  "A trip to the lake",
+                  "Homes where they would be cherished",
+                  "A larger attic"
+                ],
+                "answer": 2,
+                "explain": "The ledger’s cipher reads GIVE US HOMES."
+              },
+              {
+                "q": "Where did the circle point the friends?",
+                "options": [
+                  "To the tower clock",
+                  "To the old gift ledger",
+                  "To the frozen lake",
+                  "To the manor kitchen"
+                ],
+                "answer": 1,
+                "explain": "The circle faced the music box, and the toys left the ledger’s clue in its centre."
+              },
+              {
+                "q": "Which keepsake was paired with the porcelain doll?",
+                "options": [
+                  "A brass bell",
+                  "A folded map",
+                  "A ribbon-tied tag",
+                  "A blue mitten"
+                ],
+                "answer": 3,
+                "explain": "The match puzzle paired the porcelain doll with the blue mitten."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The ledger’s message is plain at last: GIVE US HOMES. Its final page lists a toy-soldier, porcelain doll, tin train, teddy bear, and music box, each beside a child’s name and a blank line marked “new home.”",
+      "twist": "A row of toys begins to sway in time with the old carol. Behind the music, the friends hear the enchanted guests humming along from the manor—still safe, still waiting, and much louder than anyone expected.",
+      "vote": {
+        "question": "What should the friends prepare first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Repair the toys before choosing their new homes",
+            "outcome": "Tomas Wren opens the craft hall and lays out his labelled tools.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Choose the recipients from the ledger",
+            "outcome": "Odelia finds the original tags and promises to bring them to the hall.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask the toys to repair themselves",
+            "outcome": "The toy-soldier salutes, falls over gently, and receives a sympathetic dusting.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Mending by Lanternlight",
+      "zone": "hall",
+      "locationName": "The Shuttered Town Craft Hall",
+      "ambience": "dusk",
+      "event": "The craft hall’s shutters rattle softly while warm lamplight gathers on the scarred worktables. Tomas lays out his repair notes beside a kettle of cocoa, and the toys sit in a row with the solemn patience of tiny customers waiting for their names to be called.",
+      "recap": "The friends followed the toys’ clues to Odelia Quill’s stall, where the ledger’s message asked for homes. Its records named toys and children, while the enchanted guests hummed along from the manor.",
+      "goal": "Prepare a careful repair and a kind promise for the toys before they leave the attic.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Right Things for a Repair",
+          "kind": "mix",
+          "story": "The notes say exactly what each toy needs, though the supply box is full of tempting substitutes. Choose only the materials listed in the repair note: a brass key, a felt washer, and beeswax.",
+          "instructions": "Select the three correct repair ingredients from the supply tray. Use the clue to reject lookalike or unsuitable items.",
+          "winText": "Choose the brass key, felt washer, and beeswax; do not select the peppermint syrup or iron chain.",
+          "scale2": "With 2 players, show the repair-note clue beside the ingredients and give extra selection time.",
+          "scale6": "With 6 players, divide the choices among three pairs; each pair checks one part of the repair note.",
+          "meterReward": 14,
+          "why": "Choosing the materials named in the repair note gives the toys’ old mechanism what it needs to work properly.",
+          "data": {
+            "prompt": "Choose the materials named in the repair note.",
+            "clue": "The mechanism needs a brass key to wind it, a soft felt washer to keep the gear from scraping, and beeswax to quiet the hinge. Peppermint syrup is sticky; an iron chain is far too heavy.",
+            "ingredients": [
+              {
+                "name": "Brass winding key",
+                "asset": "key",
+                "correct": true
+              },
+              {
+                "name": "Felt washer",
+                "asset": "mitten",
+                "correct": true
+              },
+              {
+                "name": "Beeswax",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Peppermint syrup",
+                "asset": "potion",
+                "correct": false
+              },
+              {
+                "name": "Iron chain",
+                "asset": "gear",
+                "correct": false
+              },
+              {
+                "name": "Glass marble",
+                "asset": "crystal",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw the Replacement Key",
+          "kind": "sketch",
+          "story": "The old key turns once, then gives a tiny metallic cough and splits at the tooth. The repair note describes a replacement so clearly that even the toy-soldier appears ready to grade your drawing.",
+          "instructions": "Draw a small brass winding key: round bow, straight stem, two square teeth at the end.",
+          "winText": "Draw a key showing a round bow, a straight stem, and two square teeth.",
+          "scale2": "With 2 players, allow a second sketch attempt and show the three feature prompts while drawing.",
+          "scale6": "With 6 players, let pairs sketch separate designs, then choose one final key together.",
+          "meterReward": 12,
+          "why": "A clearly drawn replacement key can show the shape needed to wind the music box again.",
+          "data": {
+            "subject": "A replacement brass winding key for the old music box",
+            "features": [
+              "round bow or handle",
+              "straight narrow stem",
+              "two square teeth at the tip",
+              "brass or golden colour"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Promise for the Toys",
+          "kind": "pitch",
+          "story": "Before the toys will leave the attic, they want to know what kind of home is waiting for them. Write them a short promise that sounds sincere, specific, and warm enough to thaw a painted heart.",
+          "instructions": "Write a short note or spoken promise of at least 12 words. Mention how the toys will be cared for, remembered, or shared in their new homes.",
+          "winText": "Submit a promise of at least 12 words that describes a kind, lasting home for the toys.",
+          "scale2": "With 2 players, allow extra writing time and let each player contribute one sentence.",
+          "scale6": "With 6 players, have each pair write one line and combine the lines into a shared promise.",
+          "meterReward": 12,
+          "why": "A sincere promise can reassure the toys that their next homes will care for them and remember their stories.",
+          "data": {
+            "prompt": "Promise the toys that their next homes will cherish them.",
+            "criteria": "A warm promise that names at least one concrete act of care, such as playing together, keeping the toy safe, repairing it if needed, or remembering its story.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The repairs reveal a small inscription inside the music box: “A gift is not finished until it is loved again.” The new key fits perfectly, and the toys’ notes identify the children waiting for each one in the village clearing.",
+      "twist": "The music box plays the whole carol without faltering. At its final note, every enchanted guest at the manor opens their eyes or steps out of the mirror, blinking and asking whether anyone saved them cocoa.",
+      "vote": {
+        "question": "How should the group carry the repaired toys to their new homes?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take the lantern-lit forest path together",
+            "outcome": "Nell Soot promises to guide the group and the toy wagon safely to the clearing.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let the toys ride in the wagon like a parade",
+            "outcome": "The toy-soldier insists on sitting at the front, though it cannot see over the handle.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask the toys to choose the route",
+            "outcome": "The rocking horse points in three directions at once, then politely bows.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Note and the New Homes",
+      "zone": "forest",
+      "locationName": "Lanternfall Clearing in the Pinewood",
+      "ambience": "aurora",
+      "event": "Lanterns glow between the pines, and their light pools on snow soft as icing. The children and their families wait by the toy wagon with warm mittens and bright, nervous smiles; as each repaired toy is lifted out, the manor’s distant music box plays one last gentle note, and the old attic windows go dark.",
+      "recap": "At the craft hall, the friends gathered the repair materials, planned a replacement key, and promised the toys a lasting home. The music box played its carol, and the enchanted guests at the manor were restored.",
+      "goal": "Match each toy with its gift tag and guide the wagon along the clearing’s lantern-marked paths.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Gift Tags Beneath the Snow",
+          "kind": "dig",
+          "story": "A small drift has swallowed the gift tags that match each toy to its new child. Search the clearing’s snow tiles carefully; the tags are buried among harmless frosty patches and a few clumps of decorative pinecones.",
+          "instructions": "Tap the snow tiles on the grid to uncover the buried gift tag. Avoid the cold false leads, and keep searching until you find the tag.",
+          "winText": "Find the buried gift tag in the clearing.",
+          "scale2": "With 2 players, use a 5-by-5 grid with fewer hazard tiles and reveal one nearby safe tile.",
+          "scale6": "With 6 players, use the full 6-by-6 grid and divide the search into three two-person teams.",
+          "meterReward": 12,
+          "why": "The buried gift tag helps connect a repaired toy with the child who is waiting to welcome it.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "tag",
+            "treasureName": "the music box’s gift tag",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Toys’ Farewell Carol",
+          "kind": "rhythm",
+          "story": "The repaired toys play their old farewell carol as the group prepares the final deliveries. The melody is lively, a little lopsided, and somehow includes a squeak that sounds exactly like Bramble demanding supper.",
+          "instructions": "Tap in time with the named carol’s beat as the toys play it. Keep a steady rhythm and land at least 10 of the 12 beats.",
+          "winText": "Hit at least 10 of the 12 beats of “Home Again.”",
+          "scale2": "With 2 players, slow the tempo slightly and give each player a clear practice beat before the song begins.",
+          "scale6": "With 6 players, split into two groups that alternate beats, with a shorter gap between taps.",
+          "meterReward": 15,
+          "why": "Playing the farewell carol together gives the toys a warm send-off as they leave the manor’s old attic.",
+          "data": {
+            "song": "Home Again",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Paths from the Wagon",
+          "kind": "route",
+          "story": "The children’s homes are scattered along little paths through the clearing, where fresh snow muffles every footstep. Connect the toy wagon to the marked doorstep route so each gift reaches the right child before the cocoa cools.",
+          "instructions": "Rotate the path tiles to make one continuous lantern-lit route from the Toy Wagon to the Round Window doorstep.",
+          "winText": "Connect the Toy Wagon to the Round Window doorstep in one unbroken path.",
+          "scale2": "With 2 players, use a 4-by-4 grid with fewer fixed tiles and show the next lantern marker.",
+          "scale6": "With 6 players, use a 5-by-5 grid and let teams solve separate sections before joining the route.",
+          "meterReward": 15,
+          "why": "Following the lantern-lit path helps the wagon reach the right doorstep through the snowy clearing.",
+          "data": {
+            "gridSize": 5,
+            "from": "Toy Wagon",
+            "to": "Round Window doorstep"
+          }
+        }
+      ],
+      "clue": "The last tag matches the music box to the child who once wound it every Christmas. The repaired toys are welcomed into new homes, and the restored guests join everyone beside the lanterns—sleepy, safe, and already arguing about who gets the first slice of cake.",
+      "twist": "As the group shares cocoa and gingerbread in the clearing, Gloamwick Manor’s attic windows glow once, softly, then settle into ordinary darkness. Bramble curls on the empty toy wagon, purrs like a tiny engine, and refuses to explain why he has a ribbon tied around his tail.",
+      "vote": {
+        "question": "What should the friends do to celebrate the toys’ new beginning?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold a lantern-lit gift welcome for every child",
+            "outcome": "Each toy is introduced with its old story and its new name; the whole clearing joins the carol.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Give the toys a seat at the cocoa table",
+            "outcome": "The toys get honorary cups, and the toy-soldier is promoted to chief marshmallow guard.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask the rocking horse to lead the dancing",
+            "outcome": "It performs one dignified turn, then insists the floor is “slightly too festive.”",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight and at least 9 Memory Shards, the friends deliver every repaired toy to a child who will cherish it. The manor’s enchantment lifts, every guest is restored, and the old music box becomes the first song at a warm, noisy Christmas celebration shared by friends, families, and the toys’ new keepers.",
+    "softLoseText": "If the group falls short, the toys still find safe, loving homes and every enchanted guest is restored—but the final carol fades before the celebration is ready. Your friends share cocoa in the clearing, promise to finish the party together tomorrow, and discover that the rocking horse has quietly saved everyone a seat."
+  },
+  "rewards": [
+    "Lanternfall Glow: a soft teal aura for player lanterns",
+    "Gloamwick Attic Key: a brass key charm for the shared board",
+    "Bramble’s Ribbon: a tiny scarf-and-bow cosmetic that sways when you walk",
+    "Home Again Carol: the repaired music-box tune as a lobby ambience track"
+  ]
+}

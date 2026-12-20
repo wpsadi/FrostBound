@@ -1,0 +1,42 @@
+# deps / build
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+backend/data/.jwt-secret
+
+# databases
+backend/data/*.sqlite*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# logs / QA output
+*.log
+qa/
+tmp/
+**/tmp/
+test-results/
+playwright-report/
+screenshots/
+shots/
+tmp/**/*.png
+qa/**/*.png
+
+# local tooling / not part of the repo
+.claude/
+.agents/
+skills-lock.json
+input.json
+.DS_Store

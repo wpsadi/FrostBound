@@ -1,0 +1,822 @@
+{
+  "id": 84,
+  "title": "The Fog Over Evergreen Village",
+  "theme": "dark",
+  "tagline": "Five candlelit nights, one hungry fog, and a village that refuses to let its friends wander alone.",
+  "setting": {
+    "name": "Evergreen Village",
+    "description": "A snug mountain village of crooked timber houses, pine garlands, and warm windows, where friends gather each Christmas to share food and a gift swap. This year, blue-black fog curls through the lanes, swallowing familiar corners and carrying whispers that sound almost like someone you love calling from just out of sight."
+  },
+  "hook": "The first fog rolls into Evergreen Square during the friends’ Christmas gathering, and familiar stalls vanish only a few steps from view. By dusk, three villagers have disappeared into its folds; they are safe, but trapped in enchanted, snow-glass sleep somewhere beyond the village. The fog grows bolder each night, and clues point towards an abandoned observatory, an old iron cauldron, and a brew that answers to sound, memory, and welcome. Find its source, reverse the spell, and bring every friend home before Christmas morning.",
+  "premise": {
+    "who": "You and your friends have gathered in Evergreen Village this Christmas to share food and swap gifts among crooked timber houses and warm windows. Then blue-black fog swallows the market stalls, and familiar voices begin whispering from just out of sight.",
+    "stakes": "Three villagers are trapped in enchanted, snow-glass sleep, and the fog grows bolder each night. If it keeps spreading, even the village’s Christmas gathering may become hard to find.",
+    "goal": "Over five days, follow the village’s clues from the vanished market square to the old festival hall. Find how to loosen the fog’s enchantment and welcome every missing friend home."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11182F",
+    "accent": "#426C88",
+    "glow": "#9CF6D5"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Waymarks",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-lore-keeper",
+      "name": "Lantern-Lore Keeper",
+      "ability": "Once per day, your lantern reveals a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like spotting the detail everyone else walked past.",
+      "storyRole": "You’re the Lantern-Lore Keeper, the friend who notices the little story hidden in a wick’s glow or a lantern’s shadow. In a village where familiar corners vanish, your eye for detail helps the group look twice."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Once per day, you can ask three extra questions of the village’s NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy chatting, comparing stories, and asking one more thing.",
+      "storyRole": "You’re the Market Mingle, the friend who can turn a stall-side hello into a useful conversation. When everyone has a different bit of the story, your easy curiosity helps the group compare notes."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that a warm pause can help everyone think.",
+      "storyRole": "You’re the Hearth Tender, the friend who knows that cold hands and worried thoughts both loosen around cocoa. Your knack for making room for a warm pause helps the group keep its spirits up."
+    },
+    {
+      "id": "waymark-scribe",
+      "name": "Waymark Scribe",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping the group’s discoveries neatly in view.",
+      "storyRole": "You’re the Waymark Scribe, the friend who keeps the group’s discoveries from getting lost in the fog or the chatter. Your tidy notes give everyone a clear place to look back and think together."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell-Ringer",
+      "ability": "Once per day, double your Hearthlight reward on a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with quick hands, sharp ears, and a good sense of timing.",
+      "storyRole": "You’re the Bell-Ringer, the friend with a good ear for patterns and a knack for catching the beat. That matters when the village’s sounds are part of how you find your way together."
+    },
+    {
+      "id": "fogpath-scout",
+      "name": "Fogpath Scout",
+      "ability": "Once per day, gain 20% more time on a timed activity and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like exploring every corner before the fog can blink.",
+      "storyRole": "You’re the Fogpath Scout, the friend who checks the corners while everyone else is watching the main path. Your patient, sharp-eyed exploring helps keep the group together when landmarks slip from view."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-brindle",
+      "name": "Mara Brindle",
+      "title": "Keeper of the Market Lanterns",
+      "personality": "Practical, kind, and quietly terrified of being caught without a spare wick.",
+      "speechStyle": "Short sentences, followed by a brisk 'There. Sorted.'",
+      "knowledge": "She saw the fog arrive from the forest side and remembers that the old oak sign kept pointing towards the forest even when every other landmark vanished.",
+      "secret": "She has been secretly repairing the old observatory’s lanterns, hoping to make the abandoned place useful again.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Mara Brindle keeps the market lanterns, and her brisk “There. Sorted.” makes even a foggy errand sound manageable. You can find her among the stalls where the wick-smoke curls under the awnings.",
+      "wants": "She wants the market to stay welcoming and well-lit for the Christmas gathering, with a spare wick ready before anyone needs one.",
+      "look": {
+        "kind": "human",
+        "primary": "#31546B",
+        "secondary": "#D6A85B",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-widders",
+      "name": "Pip Widders",
+      "title": "Apprentice Bell-Mender",
+      "personality": "Cheerful, fidgety, and incapable of leaving a bell un-rung.",
+      "speechStyle": "Fast, bright chatter and the occasional 'Hear that? No? Listen!'",
+      "knowledge": "The whispers copy voices but cannot copy a real bell’s uneven, handmade rhythm. A bell pattern led him to a safe crossing on the lake.",
+      "secret": "He has been practising a new bell-chant in the woods and is embarrassed that the villagers heard his terrible first attempts.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Pip Widders is an apprentice bell-mender whose bright chatter often ends, “Hear that? No? Listen!” You’ll find him wherever a bell might need tuning—and wherever someone will listen to a new tune.",
+      "wants": "He wants the village’s Christmas bells to ring clearly enough for everyone to join in.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B4D74",
+        "secondary": "#E8C983",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "title": "The Pine-Trail Guide",
+      "personality": "A sharp-eyed village deer with a soft spot for lost mittens and nervous people.",
+      "speechStyle": "Gentle snorts, hoof taps, and occasional perfectly timed nudges.",
+      "knowledge": "She saw a tall antlered silhouette at the trail’s edge. Its eyes glowed like lanterns, but it left no hoofprints and smelled faintly of burnt sugar.",
+      "secret": "She has been stealing scarves from the lost-and-found basket to line her nest; she returns them washed and folded.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Sable, the Pine-Trail Guide, is a sharp-eyed village deer with a soft spot for lost mittens and nervous people. Look for her gentle hoof taps along the frosted trail beyond the cottages.",
+      "wants": "She wants travellers to feel safe on the winter paths, especially when the pines crowd close and the fog makes everyone uneasy.",
+      "look": {
+        "kind": "animal",
+        "primary": "#7A5944",
+        "secondary": "#D7C9A3",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "Retired Observatory Caretaker",
+      "personality": "Absent-minded, tender-hearted, and deeply loyal to old tools.",
+      "speechStyle": "Thoughtful pauses and phrases like 'The gears remember.'",
+      "knowledge": "The observatory attic contains an iron cauldron and a notebook describing a fog brew. The brew was made to gather lost voices, not to take people away.",
+      "secret": "He hid the cauldron’s iron key under the attic snow after deciding the old spell was too risky to use.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Oren Vale is the retired observatory caretaker, tender-hearted and loyal to old tools; he likes to say, “The gears remember.” He is seldom far from the tower, pausing to check on its familiar machinery.",
+      "wants": "He hopes the old observatory can still be useful to the village and worries that its neglected tools may not be ready for winter.",
+      "look": {
+        "kind": "human",
+        "primary": "#4D5D7A",
+        "secondary": "#B8C9D6",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nessa-quill",
+      "name": "Nessa Quill",
+      "title": "Festival Hall Cook and Chorus Leader",
+      "personality": "Big-hearted, decisive, and never more than a spoonful away from a snack.",
+      "speechStyle": "Warm declarations, kitchen metaphors, and a frequent 'Stir together, then!'",
+      "knowledge": "The counter-brew needs three things: a pinecone, a candle ember, and a bell. A welcome spoken together at the village’s old bell-chant tempo can send the fog home.",
+      "secret": "She has been hiding an extra tray of gingerbread in the hall’s flour cupboard so the anxious villagers will have something to nibble after the mystery.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Nessa Quill cooks at the festival hall and leads its chorus, bringing warm declarations and a spoonful of kitchen wisdom wherever she goes. She is usually by the serving table, ready to say, “Stir together, then!”",
+      "wants": "She wants the Christmas gathering to feel welcoming and well-fed, especially for anyone worried by the fog.",
+      "look": {
+        "kind": "human",
+        "primary": "#8E4D45",
+        "secondary": "#E9C78F",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Moth-Mitten",
+    "pranks": [
+      "Swaps two friends’ mittens, leaving each with a mitten that is mysteriously warmer than expected.",
+      "Ties a tiny bell to a chair so it jingles whenever someone sits down to investigate.",
+      "Leaves a trail of perfectly arranged pinecones that spells 'LOOK UP' towards a harmless, very silly paper snowflake."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Square That Moved",
+      "zone": "market",
+      "locationName": "Evergreen’s Vanishing Market Square",
+      "ambience": "fog",
+      "event": "Fog pours over the market roof like milk from an enormous blue jug, and the familiar stalls disappear one by one. A few moments later, Mara’s lantern swings back into view, though Mara is standing beside you the whole time. Somewhere in the white hush, a voice calls a missing villager’s name—and three windows answer with a soft, sleeping glow.",
+      "goal": "Search the vanished market square, find a landmark that still points true, and gather enough light to prepare for the forest.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Lost in the Stalls",
+          "kind": "hidden",
+          "story": "The fog has swallowed the market’s usual landmarks, and five dropped belongings glint beneath the stalls. Find the little trail of things their owners left while trying to get home.",
+          "instructions": "Search the cluttered 3D market room for the named objects. Find at least five before the fog thickens.",
+          "winText": "Win by finding at least five of the listed lost objects.",
+          "scale2": "With two players, show one gentle highlight and give extra search time.",
+          "scale6": "With six players, split into three pairs and scatter extra stall clutter, with a slightly shorter timer.",
+          "meterReward": 10,
+          "why": "The fog has hidden the market’s familiar landmarks, so finding what was dropped may show how people tried to make their way home.",
+          "data": {
+            "room": "A crooked market square with striped awnings, frost-capped apples, steaming cocoa mugs, and lanterns swaying above the stalls.",
+            "items": [
+              {
+                "name": "Mara’s spare lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "a dropped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "a folded street map",
+                "asset": "map"
+              },
+              {
+                "name": "a brass key",
+                "asset": "key"
+              },
+              {
+                "name": "a jingling bell",
+                "asset": "bell"
+              },
+              {
+                "name": "a pinecone wrapped in ribbon",
+                "asset": "pinecone"
+              },
+              {
+                "name": "a scribbled note",
+                "asset": "note"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Sign That Stayed Put",
+          "kind": "riddle",
+          "story": "A fog-dweller leaves a rhyme on the square’s frost-rimmed noticeboard. Its answer may point to the one landmark that did not seem to drift.",
+          "instructions": "Read the rhyme and type the landmark that still gives a true direction. You can try again if the first answer is close.",
+          "winText": "Win by entering the landmark named by the riddle.",
+          "scale2": "With two players, the rhyme includes a gentle extra hint about the landmark’s shape.",
+          "scale6": "With six players, each friend can suggest one answer before the group locks in a guess.",
+          "meterReward": 8,
+          "why": "With roofs and stalls seeming to drift, the frost-rimmed rhyme may point you towards something steadier.",
+          "data": {
+            "riddle": "I stand where four cold streets all meet, / My wooden face points through the sleet. / The fog may twist each roof and tree— / Which old sign still tells where to be?",
+            "answer": "oak sign",
+            "accept": [
+              "oak sign",
+              "the oak sign",
+              "old oak sign",
+              "wooden sign",
+              "old sign",
+              "the old sign",
+              "street sign",
+              "signpost",
+              "the signpost",
+              "sign post",
+              "wooden signpost",
+              "fingerpost"
+            ],
+            "hint": "Look for the landmark that is planted in the square, not a moving lantern or a distant roof."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Lanterns Through the Hush",
+          "kind": "catch",
+          "story": "From safe windows, villagers toss glowing lanterns down to guide their friends. Dark whisper-wisps tumble between them, trying to distract anyone watching.",
+          "instructions": "Catch the falling lanterns and avoid the dark wisps. Catch at least eight lanterns before time runs out.",
+          "winText": "Win by catching eight lanterns without collecting the dark wisps.",
+          "scale2": "With two players, the lanterns fall more slowly and the round lasts longer.",
+          "scale6": "With six players, split into two teams, add more falling objects, and shorten the timer.",
+          "meterReward": 12,
+          "why": "The villagers’ lanterns offer a friendly glow through the hush, helping the group stay focused amid the distractions.",
+          "data": {
+            "catchItem": "lantern",
+            "avoidItem": "ember",
+            "target": 8,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "The square’s old oak sign points towards the forest even when the fog makes the other streets seem to move. Mara notices that the whispers are strongest beyond the village, not in the square.",
+      "twist": "Three villagers are found asleep inside bright, snow-glass bubbles at the edge of the square. They are warm, breathing, and unreachable; each bubble whispers in a friend’s voice.",
+      "vote": {
+        "question": "How should the friends prepare before following the whispers?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a lantern line and check every wick.",
+            "outcome": "Mara equips the group with steady lanterns and a clear return line.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask the square’s stallholders what they heard.",
+            "outcome": "The stallholders share useful details over cocoa and a suspicious number of ginger biscuits.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Follow the loudest whisper immediately.",
+            "outcome": "The fog leads the friends in one harmless circle around a fish stall before they regroup.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Pines That Answer",
+      "zone": "forest",
+      "locationName": "Whisperpine Trail",
+      "ambience": "fog",
+      "event": "Beyond the last cottage, pines crowd close enough to brush the friends’ sleeves, each branch wearing a white ruffle of frost. The whispers skip from trunk to trunk, borrowing voices and calling people towards the older woods. Sable paws the snow, then looks back pointedly: the antlered silhouette ahead has no tracks at all.",
+      "recap": "At the market, the old oak sign seemed to point true even as the fog swallowed the stalls. Three villagers were found safe but asleep inside unreachable snow-glass bubbles.",
+      "goal": "Follow the trail beyond the last cottage, compare what the pines reveal, and keep the group from being led astray.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Scratches in the Bark",
+          "kind": "cipher",
+          "story": "A message has been cut into a pine trunk, its letters warped by frost. Decode it to learn what the whispers are trying to do.",
+          "instructions": "Decode the shift cipher: move each letter three places back in the alphabet. Enter the plaintext.",
+          "winText": "Win by decoding the message correctly.",
+          "scale2": "With two players, reveal the first decoded letter as a gentle nudge.",
+          "scale6": "With six players, split the message into sections and combine your decoded words.",
+          "meterReward": 12,
+          "why": "The frost-warped writing on the trunk may explain what the borrowed voices are trying to do.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "THEY CALL YOU DEEPER",
+            "hint": "Each coded letter has been moved three steps forward in the alphabet; move it back three to read the warning."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Whispers and Waymarks",
+          "kind": "match",
+          "story": "Pip has collected accounts from villagers who heard different whispers along the trail. Match each account to the landmark where it was heard.",
+          "instructions": "Drag each whisper account to its uniquely matching landmark. Use the distinct sounds and details in each description.",
+          "winText": "Win by matching all five accounts to the correct trail landmarks.",
+          "scale2": "With two players, show the landmark names beside each account and allow more time.",
+          "scale6": "With six players, assign one or two pairs to each section and compare matches before submitting.",
+          "meterReward": 10,
+          "why": "Putting each account beside its trail landmark helps the group compare the whispers without chasing them.",
+          "data": {
+            "theme": "Whispers heard along Whisperpine Trail",
+            "pairs": [
+              {
+                "a": "A voice called from behind a trunk that smelled of crushed needles.",
+                "b": "Needle-Scent Pine"
+              },
+              {
+                "a": "A whisper echoed twice beside a fallen log shaped like a bridge.",
+                "b": "Echo Log"
+              },
+              {
+                "a": "A tiny silver bell rang where the path split around a boulder.",
+                "b": "Forked Boulder"
+              },
+              {
+                "a": "A voice sang through a gap in a ring of three close pines.",
+                "b": "Three-Pine Ring"
+              },
+              {
+                "a": "A whisper fizzed like a candle wick beside the old stone marker.",
+                "b": "Wickstone Marker"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Sketch the Shadow",
+          "kind": "sketch",
+          "story": "Sable and two hikers describe the same antlered figure at the trail’s edge, then disagree about everything else. Draw what all three accounts have in common.",
+          "instructions": "Draw the shadowy figure. The judge looks for an antlered silhouette, trailing fog, and lantern-like eyes; extra details may help.",
+          "winText": "Win by drawing a figure that includes all three shared features.",
+          "scale2": "With two players, allow a longer drawing turn and let both friends contribute to one sketch.",
+          "scale6": "With six players, split into teams and let each team submit a sketch before comparing.",
+          "meterReward": 10,
+          "why": "The shared descriptions disagree on details, so sketching what they have in common gives the group a clearer picture.",
+          "data": {
+            "subject": "The shadowy figure at the edge of Whisperpine Trail",
+            "features": [
+              "antlered silhouette",
+              "fog trailing from its body",
+              "two lantern-like glowing eyes"
+            ]
+          }
+        }
+      ],
+      "clue": "The bark message warns that the voices call travellers deeper. Sable’s account matches the two hikers’: the figure has antlers, no tracks, and lantern-bright eyes, but the smell of burnt sugar suggests something made rather than something living.",
+      "twist": "A whisper borrows the voice of Nessa, the festival-hall cook, and calls from the trees. The friends find a fourth villager asleep in a snow-glass bubble beside the trail; on its surface, a tiny iron key is drawn in frost.",
+      "vote": {
+        "question": "What should the group use to keep the voices from leading anyone astray?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Pip’s handmade bell rhythm.",
+            "outcome": "The uneven bell pattern is hard for the whispers to imitate and keeps the group together.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Tie a bright ribbon between the trees.",
+            "outcome": "The ribbon works well, though the Moth-Mitten ties one end into a very dignified bow.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Answer every whisper with a louder whisper.",
+            "outcome": "The forest produces a noisy chorus and one deeply confused owl; the friends lose a little confidence.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Safe Sound",
+      "zone": "lake",
+      "locationName": "Lanternwake Shore",
+      "ambience": "dusk",
+      "event": "Fog lies flat on the frozen lake, turning every lantern into a soft green moon. Across the ice, a bell answers from the dark boathouse, then another answers from nearer the shore. Pip smiles: those are not echoes, but the village’s old guide pattern, still ringing in the cold. “The whispers can borrow any voice,” he says, “but never a real bell’s uneven, handmade rhythm.”",
+      "recap": "The oak sign pointed towards the forest, where a bark message warned that the voices called travellers deeper. On the trail, the friends found another villager asleep in a snow-glass bubble, with a tiny iron key drawn in frost.",
+      "goal": "Use the shore’s bell pattern and lantern markers to find a safe way across the frozen lake.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Bells Across the Ice",
+          "kind": "sequence",
+          "story": "Pip plays the safe-crossing pattern on a row of little bells. Repeat the growing sequence to keep the path bright and the whispers quiet.",
+          "instructions": "Listen to the bell pattern and repeat it in the same order. Each round adds another sound; complete all five rounds.",
+          "winText": "Win by repeating the pattern correctly through all five rounds.",
+          "scale2": "With two players, begin with a shorter pattern and allow an extra replay.",
+          "scale6": "With six players, take turns repeating a section of the pattern, then join for the final round.",
+          "meterReward": 14,
+          "why": "Pip’s bells offer a clear pattern to follow while the fog lies across the ice.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Path to the Boathouse",
+          "kind": "route",
+          "story": "A grid of buried stepping-stones hides the safe way across the ice. Rotate or slide the path tiles until the shore lantern connects to the far-side boathouse without crossing cracked ice.",
+          "instructions": "Arrange the tiles into a safe route from Shore Lantern to Far Boathouse. Avoid the cracked-ice gaps.",
+          "winText": "Win by connecting Shore Lantern to Far Boathouse with a continuous path.",
+          "scale2": "With two players, use a smaller, clearer tile layout with extra time.",
+          "scale6": "With six players, divide the grid into sections, then coordinate tile changes before the final check.",
+          "meterReward": 15,
+          "why": "The buried stepping-stones can reveal a safe connection between the shore and the boathouse.",
+          "data": {
+            "gridSize": 4,
+            "from": "Shore Lantern",
+            "to": "Far Boathouse"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Lanterns in Order",
+          "kind": "sort",
+          "story": "The villagers remember finding six lantern markers along the crossing. Sort them from the first one near shore to the last one beside the boathouse.",
+          "instructions": "Drag the markers into order. The number in each name gives its place: 1 at the shore to 6 at the boathouse.",
+          "winText": "Win by putting all six markers in numbered order from the shore to the boathouse.",
+          "scale2": "With two players, show the numbers clearly and allow a second try.",
+          "scale6": "With six players, assign each friend a pair of markers and assemble the full line together.",
+          "meterReward": 10,
+          "why": "The villagers’ remembered lantern markers can help the group keep its bearings across the frozen lake.",
+          "data": {
+            "prompt": "Order these lantern markers by their number, from marker 1 nearest the shore to marker 6 nearest the boathouse.",
+            "items": [
+              "Marker 1: Shore Wick",
+              "Marker 2: Reed Lantern",
+              "Marker 3: Blue Bell",
+              "Marker 4: Split-Pine Light",
+              "Marker 5: Frost Arch",
+              "Marker 6: Boathouse Beacon"
+            ]
+          }
+        }
+      ],
+      "clue": "The bell sequence, safe path, and numbered markers all lead to the old observatory above the village clock tower. Oren confirms that an iron cauldron once gathered lost voices there, and its key was hidden in the attic snow.",
+      "twist": "Across the lake, the friends see the four sleeping villagers floating gently in their glass bubbles beneath the fog. Their faces are peaceful, and every bubble drifts towards the same high, dark window in the observatory.",
+      "vote": {
+        "question": "How should the friends approach the observatory attic?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take the safe lantern route and keep the bell pattern going.",
+            "outcome": "The group reaches the tower together, and the whispers fall behind like a forgotten tune.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Oren to lead and explain what he remembers.",
+            "outcome": "Oren shares useful old notes, though he stops twice to apologise to a gear.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Race the fog up the tower stairs.",
+            "outcome": "The friends arrive first but breathlessly; the fog reaches the landing just in time to sneeze frost on everyone.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Cauldron Above the Clock",
+      "zone": "tower",
+      "locationName": "The Abandoned Observatory Attic",
+      "ambience": "night",
+      "event": "The attic door opens with a sigh, revealing frost-laced star charts, a crooked telescope, and an iron cauldron breathing blue fog. Oren’s old notebook lies open beside it, its pages fluttering though every window is shut. The iron key is somewhere under the snow-dusted floorboards, and the cauldron’s shadow has antlers. Pip arrives breathless with word from Nessa at the festival hall: the counter-brew needs a pinecone, a candle ember, and a bell.",
+      "recap": "At Lanternwake Shore, the bells and lantern markers helped the friends find their way across the ice. They learned that an old observatory stood above the village clock tower, and saw the sleeping villagers’ bubbles drift towards its dark window.",
+      "goal": "Search the observatory attic, study its old notes, and prepare what the group needs to undo the enchantment.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Read the Observatory Notes",
+          "kind": "quiz",
+          "story": "The notebook’s clues point to the cauldron, its key, and the ingredients needed to undo the spell. Answer what the friends have learned so far.",
+          "instructions": "Choose the best answer for each question. Use the clues from the square, forest, lake, and Oren’s notebook.",
+          "winText": "Win by answering at least three of the four questions correctly.",
+          "scale2": "With two players, show a clue reminder before each question.",
+          "scale6": "With six players, let different friends lead each question and discuss before choosing.",
+          "meterReward": 12,
+          "why": "The notebook’s old observations may help the group connect what it has learned along the way.",
+          "data": {
+            "questions": [
+              {
+                "q": "What landmark still pointed true when the fog swallowed the square?",
+                "options": [
+                  "The oak sign",
+                  "The tallest chimney",
+                  "The fish-stall bell",
+                  "The clock face"
+                ],
+                "answer": 0,
+                "explain": "The old oak sign stayed planted and pointed towards the forest."
+              },
+              {
+                "q": "What warning was scratched into the pine?",
+                "options": [
+                  "The lake is sleeping",
+                  "They call you deeper",
+                  "Bring another candle",
+                  "The tower has fallen"
+                ],
+                "answer": 1,
+                "explain": "The decoded bark message read THEY CALL YOU DEEPER."
+              },
+              {
+                "q": "What sound can the whispers not imitate properly?",
+                "options": [
+                  "A real bell’s uneven rhythm",
+                  "A wind-up toy’s ticking",
+                  "A snowflake landing",
+                  "A spoken name"
+                ],
+                "answer": 0,
+                "explain": "Pip explained that the whispers cannot copy a handmade bell’s uneven rhythm."
+              },
+              {
+                "q": "Which three items does Nessa say the counter-brew needs?",
+                "options": [
+                  "A pinecone, a candle ember, and a bell",
+                  "A key, a mitten, and a ribbon",
+                  "A map, a mug, and a lantern",
+                  "A snowflake, a clock, and a feather"
+                ],
+                "answer": 0,
+                "explain": "Nessa named a pinecone, candle ember, and bell."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Key Under the Frost",
+          "kind": "dig",
+          "story": "Oren remembers hiding the iron key somewhere beneath the attic’s snow-packed boards. Find it among the cold ash and scattered observatory keepsakes.",
+          "instructions": "Tap the snow tiles on the attic grid to uncover the iron key. Avoid the fog-chilled embers and use Oren’s hints to search carefully.",
+          "winText": "Win by finding the iron key before uncovering too many fog-chilled embers.",
+          "scale2": "With two players, mark one safe tile and reduce the number of embers.",
+          "scale6": "With six players, let friends call out separate rows and add a few extra tiles to search.",
+          "meterReward": 14,
+          "why": "The attic’s frost-covered floor hides something important to the cauldron, and Oren remembers its general hiding place.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Oren’s iron cauldron key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Counter-Brew",
+          "kind": "mix",
+          "story": "The notebook describes a brew that will loosen the fog’s hold on the sleeping villagers. Select the three ingredients Nessa identified, not the attic’s many tempting distractions.",
+          "instructions": "Choose exactly three ingredients: use the notebook clue and Nessa’s explanation to decide which ones belong in the counter-brew.",
+          "winText": "Win by brewing with exactly the three ingredients Nessa named and none of the attic’s distractions.",
+          "scale2": "With two players, highlight the relevant line of the notebook and allow extra selection time.",
+          "scale6": "With six players, give each friend one ingredient to argue for or against before the group submits.",
+          "meterReward": 15,
+          "why": "Choosing the right ingredients from the attic’s tempting clutter gives the group a chance to prepare a careful counter-brew.",
+          "data": {
+            "prompt": "The notebook says the counter-brew needs one forest seed, one piece of hearth-fire, and one clear sound. Nessa names the exact three.",
+            "clue": "Nessa’s clue is literal: pinecone for the forest seed, candle ember for the hearth-fire, and bell for the clear sound.",
+            "ingredients": [
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Candle ember",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Frosted berry",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "Silver key",
+                "asset": "key",
+                "correct": false
+              },
+              {
+                "name": "Blue crystal",
+                "asset": "crystal",
+                "correct": false
+              },
+              {
+                "name": "Ribbon",
+                "asset": "ribbon",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The notebook confirms that the cauldron was meant to gather lost voices so separated friends could find one another in storms. The brew went wrong when its ingredients were left out of balance; the antlered shadow is the fog’s borrowed shape, not a person hiding inside it.",
+      "twist": "The key turns, and the cauldron stops hissing. Inside its black iron belly, the friends hear all four sleeping villagers humming the same faint tune, waiting for the village’s bell-chant to give them a way home.",
+      "vote": {
+        "question": "Who should help lead the counter-brew at the festival hall?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite every villager to bring one warm memory.",
+            "outcome": "The hall fills with stories, chairs, and enough cocoa to make the windows sweat.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Nessa to lead the song and keep the recipe.",
+            "outcome": "Nessa promises to keep the brew steady and the gingerbread within reach.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let the cauldron choose the leader.",
+            "outcome": "The cauldron bubbles a tune that sounds suspiciously like a kettle with hiccups.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "A Welcome Through the Fog",
+      "zone": "hall",
+      "locationName": "Evergreen’s Old Festival Hall",
+      "ambience": "aurora",
+      "event": "The festival hall glows with candlelight, pine garlands, and frost on every high window; outside, the fog presses its pale face against the glass. Friends gather around the cauldron with the three true ingredients, while the missing villagers’ snow-glass bubbles hover above the floor like sleepy ornaments. Nessa lifts her spoon, Pip raises his bell, and the whole village leans in to welcome their friends home.",
+      "recap": "At the observatory, the friends found an old cauldron and learned it had once gathered lost voices. They recovered its key and prepared a counter-brew; inside the quiet cauldron, the sleeping villagers’ voices hummed together.",
+      "goal": "Gather the hall, carry the counter-brew with a steady chant, and give the missing villagers a warm welcome home.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Village Bell-Chant",
+          "kind": "rhythm",
+          "story": "The counter-brew needs a steady rhythm to carry each voice back to its owner. Pip begins the old bell-chant while the cauldron’s blue steam curls in time.",
+          "instructions": "Tap along with the named chant’s beat. Hit at least ten of the twelve beats to steady the brew and send the song through the fog.",
+          "winText": "Win by tapping at least ten beats correctly.",
+          "scale2": "With two players, slow the chant slightly and allow two practice beats.",
+          "scale6": "With six players, split into three pairs, add more cheering distractions, and shorten the response window.",
+          "meterReward": 16,
+          "why": "The counter-brew needs the village’s shared rhythm to carry each voice back through the fog.",
+          "data": {
+            "song": "Evergreen Welcome Chant",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One Last False Note",
+          "kind": "fib",
+          "story": "As the bubbles begin to shine, the helpers compare what they know about the spell. One claim cannot be true, and the earlier clues are enough to catch it.",
+          "instructions": "Read the four statements and identify the one lie. Exactly one helper is wrong; use the square, trail, bell, and notebook clues.",
+          "winText": "Win by spotting the one helper whose claim the clues disprove.",
+          "scale2": "With two players, show the earlier clues beside the statements.",
+          "scale6": "With six players, divide into pairs to test each statement against the clues, then agree on one answer.",
+          "meterReward": 12,
+          "why": "Checking the helpers’ claims against what the group has already learned can keep a false note from throwing off the welcome.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "The oak sign kept pointing towards the forest when the square disappeared.",
+                "isLie": false
+              },
+              {
+                "name": "Pip",
+                "statement": "The whispers can copy a real bell’s uneven rhythm perfectly.",
+                "isLie": true
+              },
+              {
+                "name": "Sable",
+                "statement": "The antlered shadow left no tracks in the forest snow.",
+                "isLie": false
+              },
+              {
+                "name": "Oren",
+                "statement": "The cauldron was made to gather lost voices so friends could find one another.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip’s statement is the lie. He himself explained that the whispers cannot imitate a real bell’s uneven, handmade rhythm. The other three statements match the square, trail, and notebook clues."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Found",
+          "kind": "pitch",
+          "story": "The final bubbles drift above the cauldron, waiting for the hall to sound like home. Give a short toast that welcomes the missing villagers and invites everyone to celebrate together.",
+          "instructions": "Write a toast. The judge wants a friendly welcome, togetherness and Christmas; warmth or humour helps.",
+          "winText": "Win with a toast of at least five words that welcomes the villagers and brings the group together.",
+          "scale2": "With two players, write one toast together and allow extra time to polish it.",
+          "scale6": "With six players, take turns adding a phrase to one shared toast before submitting.",
+          "meterReward": 18,
+          "why": "A warm toast gives the gathered friends a way to make the hall sound like home again.",
+          "data": {
+            "prompt": "Welcome the missing villagers home, invite everyone to share the Christmas celebration, and send the last of the fog away with a warm, friendly toast.",
+            "criteria": "At least five words; clearly welcomes the missing friends home; encourages everyone to join together; mentions a shared celebration, Christmas, or the feast; conveys warmth and reassurance.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The friends combine the pinecone, candle ember, and bell in the cauldron, then tap the village bell-chant together. The false claim falls away, the antlered shadow dissolves into harmless curling steam, and every snow-glass bubble opens like a softly chiming ornament.",
+      "twist": "The fog lifts in ribbons, revealing the village roofs and a sky bright with green aurora. The four villagers wake, blinking and perfectly safe; one asks whether the gingerbread is still warm, and Nessa answers by presenting the tray she hid in the flour cupboard.",
+      "vote": {
+        "question": "How should the friends welcome everyone back?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open the feast and share a toast together.",
+            "outcome": "The whole hall answers the toast, and the returning friends are swept into a warm, noisy Christmas celebration.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ring Pip’s welcome chant and invite a dance.",
+            "outcome": "The bell-chant becomes a slightly lopsided dance; Sable contributes an excellent hoof-tap.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a quiet cocoa circle first.",
+            "outcome": "The friends settle in with cocoa, steam fogging their cups instead of the streets.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The counter-brew sings through the festival hall, and the last fog unspools from Evergreen Village in a luminous green ribbon. Every missing friend wakes safe and sound, the cauldron becomes a harmless soup pot, and the village celebrates Christmas together around one very crowded table.",
+    "softLoseText": "The fog lingers in the pine branches, but the counter-brew still wakes every missing friend and clears the village paths enough to reach the festival hall. Evergreen’s friends celebrate by lanternlight, promising to finish lifting the last curls of fog together tomorrow; the Moth-Mitten is asked to stop tying bows on the soup ladle."
+  },
+  "rewards": [
+    "Lanternwake Glow: a soft mint-green lantern trail for the group.",
+    "Fogpath Friend: an antlered shadow scarf cosmetic, with bright friendly eyes and no spooky whispers.",
+    "Evergreen Toast Emote: raise a cocoa mug and say, “Together, we found the way!”",
+    "Bell-Chant Keepsake: a tiny handbell that plays the village’s uneven, unmistakable welcome rhythm."
+  ]
+}

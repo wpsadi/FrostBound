@@ -1,0 +1,833 @@
+{
+  "id": 92,
+  "title": "The Hollow Mask",
+  "theme": "dark",
+  "tagline": "When a borrowed face steals the warmth from Christmas, six friends follow the thread back to its maker.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug mountain village of slate roofs, blue-hour snow, and windows bright with candlelight. Its friends gather each Christmas for a communal feast and gift swap; this year, an uncanny masked visitor is leaving their homes colder with every visit."
+  },
+  "hook": "On the first night of Gloamwick’s Christmas gathering, a tall figure in an old-fashioned winter mask is seen slipping from doorstep to doorstep. By morning, the homes it visited are still standing—but their candles burn blue, their ornaments hang dull, and their residents are trapped in perfectly harmless, perfectly inconvenient enchantments: frozen in place, fast asleep, or vanished into reflections. The village’s six visiting friends take up the search, following a trail of odd fabric, contradictory alibis, and one very suspicious smell of pear soap. The masked visitor must be unmasked before the festival hall’s midnight candle-lighting, when every spell can still be undone together.",
+  "premise": {
+    "who": "You and your friends are six visitors gathered in Gloamwick for your Christmas feast and gift swap. When a masked figure leaves homes cold and neighbours caught in harmless enchantments, the celebration turns into a friendly village-wide search.",
+    "stakes": "If the enchantments linger until the festival’s midnight candle-lighting, Gloamwick’s homes may stay dim and its neighbours trapped in inconvenient spells. The feast and gift swap are waiting, but so are friends who need help getting back to them.",
+    "goal": "Across five days, follow the masked visitor’s trail, compare what the villagers remember, and bring everyone together to undo the enchantments. Your search should lead to a warmer, kinder Christmas gathering for all of Gloamwick."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A39",
+    "accent": "#7457A6",
+    "glow": "#72F3D1"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, ask for one free hint on any activity; a tiny lantern-light points to the useful detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy solving riddles and spotting the important detail.",
+      "storyRole": "You’re the friend who notices a small glow in the fog or a detail everyone else walked past. Your knack matters in Gloamwick, where candlelit clues can be easy to miss."
+    },
+    {
+      "id": "parlor-sleuth",
+      "name": "Parlour Sleuth",
+      "ability": "Ask three extra NPC questions per day; even the most talkative neighbour has a useful pause between stories.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like interviewing the village and comparing accounts.",
+      "storyRole": "You’re the group’s patient conversationalist, happy to let a neighbour finish the story and then ask one more careful question. That knack helps friends compare accounts without turning the parlours into a courtroom."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to steady the group after a chilly setback.",
+      "storyRole": "You’re the one who knows a chilly pause is sometimes the bravest part of an investigation. Your cosy steadiness helps your friends gather themselves and keep going through the long Christmas nights."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board, so the whole group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping evidence organised.",
+      "storyRole": "You’re the friend who pins the scraps, sketches, and remembered details where everyone can see them. In a village full of foggy windows and tangled stories, your tidy notes help the group think together."
+    },
+    {
+      "id": "chime-keeper",
+      "name": "Chime Keeper",
+      "ability": "Double the Hearthwarmth reward from a sequence or rhythm activity once per day.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who like patterns, memory, and music.",
+      "storyRole": "You’re the group’s rhythm-finder, catching the beat in a bell, a chant, or a neighbour’s story. That ear for patterns matters when Gloamwick’s quiet clues keep time with its Christmas traditions."
+    },
+    {
+      "id": "snowstep-scout",
+      "name": "Snowstep Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight once per day.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching quickly and navigating tricky spaces.",
+      "storyRole": "You’re the quick-eyed pathfinder who checks the corners, drifts, and crowded porches before the rest of your friends arrive. Your knack matters when fog and busy village spaces hide little things in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-moth",
+      "name": "Mara Moth",
+      "title": "Square Lantern-Lighter",
+      "personality": "Warm, observant, and incapable of passing a crooked ribbon without fixing it.",
+      "speechStyle": "Softly emphatic; says “Now, that’s a detail.”",
+      "knowledge": "Saw the masked visitor cross the square from the old bell arch towards the homes on the east lane. The visitor’s coat had a narrow silver seam.",
+      "secret": "She quietly collects bent spoons and has several in her apron; none are connected to the mystery.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Mara Moth tends the square’s lanterns and has a soft, emphatic way of spotting what others miss: “Now, that’s a detail.” She knows you as the visiting friends keeping Christmas together in Gloamwick.",
+      "wants": "She wants the square to feel welcoming for the feast and gift swap, with every crooked ribbon straightened before the neighbours arrive.",
+      "look": {
+        "kind": "human",
+        "primary": "#A76E61",
+        "secondary": "#D8C9E5",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble-wick",
+      "name": "Bramble Wick",
+      "title": "Candle-Maker",
+      "personality": "Grandly theatrical, but more likely to trip over his own cape than scare anyone.",
+      "speechStyle": "Dramatic declarations followed by a tiny cough: “Behold—oh, pardon.”",
+      "knowledge": "His blue-flamed candles were not used in the visited homes; the spell has a colder, almost mirror-like shimmer.",
+      "secret": "He secretly makes tiny candle hats for the village mice and is embarrassed by their excellent craftsmanship.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Bramble Wick makes candles and delivers grand declarations with a tiny cough at the end: “Behold—oh, pardon.” You know him from Gloamwick’s Christmas gathering, where his cape nearly gets as much attention as his candles.",
+      "wants": "He hopes his candles will make the festival hall glow beautifully and worries his dramatic entrances may upstage the decorations.",
+      "look": {
+        "kind": "human",
+        "primary": "#55416E",
+        "secondary": "#F2B94B",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "nell-bellweather",
+      "name": "Nell Bellweather",
+      "title": "Household Recipe-Keeper",
+      "personality": "Practical and generous; believes most problems improve with warm bread.",
+      "speechStyle": "Short, clear sentences, often followed by “Eat something first.”",
+      "knowledge": "The enchantment weakens around cinnamon, orange peel, and a lit candle shared by friends.",
+      "secret": "She has been trying to teach the village clock to keep time by humming. It has not helped.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Nell Bellweather keeps household recipes and meets you with practical hospitality, usually in the form of warm bread and “Eat something first.” She is one of the neighbours looking after Gloamwick’s Christmas gathering.",
+      "wants": "She wants everyone fed, comfortable, and ready to share the feast, even if the recipe cards need a little sorting.",
+      "look": {
+        "kind": "human",
+        "primary": "#3D796F",
+        "secondary": "#E6A66A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-pinyon",
+      "name": "Pip Pinyon",
+      "title": "Forest Trail-Guide",
+      "personality": "Bright, restless, and delighted by every footprint, including his own.",
+      "speechStyle": "Quick bursts of speech and frequent “Look, look!”",
+      "knowledge": "Found a violet cloth thread snagged on a pine branch; it has a tiny silver stitch running through it.",
+      "secret": "He has been leaving pinecones in amusing places to see how long it takes anyone to notice.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip Pinyon guides forest trails and greets every footprint—including his own—with a delighted “Look, look!” He knows you as the friends exploring Gloamwick together this Christmas.",
+      "wants": "He wants the forest paths to stay safe and cheerful for the gathering, and is eager to show off every interesting track.",
+      "look": {
+        "kind": "elf",
+        "primary": "#7161A8",
+        "secondary": "#B8E4D3",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "oona-quill",
+      "name": "Oona Quill",
+      "title": "Clock-Tower Repairer",
+      "personality": "Meticulous, dryly funny, and secretly fond of melodramatic stories.",
+      "speechStyle": "Precise observations followed by a wry aside: “The clock disagrees, as clocks do.”",
+      "knowledge": "The tower clock logged a visit to the tailor’s lane just after the quarter-hour. Its bell was muffled by cloth.",
+      "secret": "She stopped the clock for six minutes last week to rescue a moth from the gears.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Oona Quill repairs the clock tower, offering precise observations and the occasional dry aside: “The clock disagrees, as clocks do.” She is an old friend through the village’s Christmas preparations and its many time-sensitive traditions.",
+      "wants": "She wants the tower clock to keep good time for the festivities, preferably without anyone blaming it for ordinary human lateness.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#8D9BA8",
+        "secondary": "#524778",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tallow",
+      "name": "Tallow",
+      "title": "The Inn’s Old Cat",
+      "personality": "A sleepy cat with an uncanny talent for appearing beside the most relevant clue.",
+      "speechStyle": "One slow blink, one loud purr, and an occasional very pointed meow.",
+      "knowledge": "The masked visitor smelled of pear soap and carried a little tailor’s chalk dust on one cuff.",
+      "secret": "He steals warm mittens for naps, but returns them with a single tuft of grey fur.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Tallow is the inn’s old cat, known to you as a sleepy, striped presence with one slow blink, a loud purr, and a very pointed meow. He tends to nap wherever the Christmas gathering is warmest.",
+      "wants": "He wants a snug place to sleep and perhaps a warm mitten nearby—though nobody can explain his standards for a pillow.",
+      "look": {
+        "kind": "animal",
+        "primary": "#68727D",
+        "secondary": "#D9B879",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "sable-stitch",
+      "name": "Sable Stitch",
+      "title": "Costumer and Festival Seamstress",
+      "personality": "Kind, private, and fiercely protective of her friends’ dignity.",
+      "speechStyle": "Gentle questions, exact words, and “Let’s mend this properly.”",
+      "knowledge": "The silver seam is from her reversible stage cloak; one side is violet, the other charcoal. She loaned it to someone who promised to return it before the feast.",
+      "secret": "She has been practising a surprise puppet show and is worried the puppets are more expressive than she is.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Sable Stitch makes costumes and festival clothes, asking gentle questions before saying, “Let’s mend this properly.” You first got to know her from the preparations for Gloamwick’s Christmas gathering.",
+      "wants": "She wants the festival costumes and decorations to be cared for, and hopes everyone can speak kindly while they sort out any mix-ups.",
+      "look": {
+        "kind": "human",
+        "primary": "#302D55",
+        "secondary": "#C7A8E8",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Frost-Finger",
+    "pranks": [
+      "Swap one player’s cocoa mug for a clean mug wearing a tiny paper hat.",
+      "Leave a trail of very small mitten prints that leads to a cookie tin.",
+      "Make a lantern appear to wink by briefly dimming its glow.",
+      "Put a snowflake sticker on the back of a friend’s coat; it is revealed with a cheerful sparkle."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Footsteps at the Bell Arch",
+      "zone": "market",
+      "locationName": "Bluebell Square",
+      "ambience": "fog",
+      "event": "Fog curls around the square’s lampposts, and the snow muffles the usual clatter of market carts. Mara points out a tall visitor in a winter mask, seen at three doorsteps; each home now glows cold blue, and its residents are caught in harmless spells. A bell gives one lonely clink, then stops—as if the square is holding its breath.",
+      "goal": "Trace the masked visitor’s route through Bluebell Square and gather the details that can guide your search.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Visitor’s Route",
+          "kind": "route",
+          "story": "Mara’s chalk map shows where the masked visitor was seen, but the fog has smudged the lanes into a little puzzle.",
+          "instructions": "Rotate or slide the tiles to link the Bell Arch to East Lane Door.",
+          "winText": "Connect the Bell Arch to East Lane Door with a continuous path.",
+          "scale2": "Use a smaller, clearly marked route with fewer turns and no timer.",
+          "scale6": "Split the map into two teams; use a larger route and a shorter timer, then compare paths.",
+          "meterReward": 12,
+          "why": "Mara’s chalk map offers a way to follow the visitor through lanes blurred by fog.",
+          "data": {
+            "gridSize": 4,
+            "from": "Bell Arch",
+            "to": "East Lane Door"
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Porch-Things in the Fog",
+          "kind": "hidden",
+          "story": "A cluttered porch is scattered with evidence the visitor dropped while fumbling with a stiff mask. The porch lamp swings and throws every shadow the length of a scarf.",
+          "instructions": "Search the porch for the named objects and select each one when found. You need to find at least four of the five objects.",
+          "winText": "Find at least four of the five objects the visitor dropped on the porch.",
+          "scale2": "Show four objects and give extra search time with a gentle highlight.",
+          "scale6": "Add several harmless clutter objects; split the porch into search zones and shorten the timer.",
+          "meterReward": 10,
+          "why": "The cluttered porch holds small things the visitor may have dropped while moving between doorsteps.",
+          "data": {
+            "room": "A narrow village porch crowded with boots, a tipped umbrella stand, snow-dusted parcels, and a swaying lantern.",
+            "items": [
+              {
+                "name": "silver button",
+                "asset": "button"
+              },
+              {
+                "name": "pear soap",
+                "asset": "potion"
+              },
+              {
+                "name": "tailor’s chalk",
+                "asset": "rune"
+              },
+              {
+                "name": "violet thread",
+                "asset": "ribbon"
+              },
+              {
+                "name": "small brass key",
+                "asset": "key"
+              }
+            ],
+            "required": 4
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Mask’s Missing Detail",
+          "kind": "riddle",
+          "story": "A witness remembers the visitor’s voice but cannot remember the most telling thing about the mask. Their riddle is written on a fogged window, where every breath makes it vanish again.",
+          "instructions": "Read the rhyme and type the answer. Spelling variants and the listed accepted answers count.",
+          "winText": "Name the detail the visitor’s mask was missing.",
+          "scale2": "Allow a gentle hint immediately and accept a broad synonym.",
+          "scale6": "Let everyone submit one guess, then discuss and lock in a shared answer.",
+          "meterReward": 8,
+          "why": "A witness’s fading window-riddle may preserve a memorable detail about the visitor’s mask.",
+          "data": {
+            "riddle": "I copy your smile, but I’m not in the room; / I copy your frown, though I never feel gloom. / The visitor’s face showed no twin in the glass— / What was missing when they hurried past?",
+            "answer": "reflection",
+            "accept": [
+              "reflection",
+              "a reflection",
+              "mirror image",
+              "their reflection"
+            ],
+            "hint": "Think of what a glass pane normally gives back."
+          }
+        }
+      ],
+      "clue": "The masked visitor’s path ended at East Lane Door. Witnesses found pear soap, tailor’s chalk, violet thread with a silver stitch, and a brass key. Most chillingly, the mask showed no reflection in a window.",
+      "twist": "After dusk, the homes visited by the stranger lose their remaining candlelight. One resident vanishes into a hallway mirror, still visible inside it and waving with growing impatience.",
+      "vote": {
+        "question": "How should the friends investigate the strange reflection?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to keep a lantern watch on the square",
+            "outcome": "Mara’s steady watch reveals which lanes fog over first; the group gains confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the bell arch for a second trail",
+            "outcome": "The search finds a funny mitten wedged in the bell, but costs time and chills the group.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Leave a friendly note at every affected door",
+            "outcome": "Neighbours feel less alone and leave warm drinks for the investigators.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Cold Parlours",
+      "zone": "cottage",
+      "locationName": "The Blue-Flame Parlours",
+      "ambience": "night",
+      "event": "Inside the affected homes, cocoa steam curls into shapes that look like tiny question marks before disappearing. Garlands droop, ornaments sit dull as pebbles, and the residents’ enchantments are unnerving but gentle: a frozen wave, a sleepy snore, a face behind a mirror. Nell says the spell is feeding on loneliness, not cold—and insists everyone take a biscuit before investigating.",
+      "recap": "In Bluebell Square, you followed Mara’s smudged map, searched a foggy porch, and considered what a witness’s riddle said about the mask. By night, the affected homes had grown dimmer, and someone was waving from inside a hallway mirror.",
+      "goal": "Compare the cold traces in the parlours and learn what might bring a little shared warmth back to the homes.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Counting the Cold",
+          "kind": "count",
+          "story": "A parlour’s candle tray is muddled with ornaments, and the blue light makes every dark shape look suspicious.",
+          "instructions": "Count the blackened candles among the decoy ornaments. Select the number you see in the scene.",
+          "winText": "Enter the exact number of blackened candles on the tray.",
+          "scale2": "Show fewer candles and give extra time to count carefully.",
+          "scale6": "Show more decoys and divide the scene into sections among the team.",
+          "meterReward": 10,
+          "why": "Counting the blackened candles helps you read the parlour’s scattered scene without mistaking ornaments for clues.",
+          "data": {
+            "asset": "candle",
+            "decoy": "ornament",
+            "question": "How many blackened candles are on the tray?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Embers in the Chimney Draft",
+          "kind": "catch",
+          "story": "A few warm embers are tumbling from a chimney that is definitely not on fire—Nell insists it is “just overenthusiastic.” Dark mask tokens drift among them.",
+          "instructions": "Catch glowing embers and avoid dark mask tokens. Catch 12 embers before time runs out.",
+          "winText": "Catch 12 embers without collecting the mask tokens.",
+          "scale2": "Slow the fall, extend the timer, and reduce the mask tokens.",
+          "scale6": "Use a brisker fall and shorter timer; split the team into two catchers and two spotters.",
+          "meterReward": 12,
+          "why": "Sorting glowing embers from drifting mask shapes gives the group a closer look at the strange chimney draft.",
+          "data": {
+            "catchItem": "ember",
+            "avoidItem": "mask",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Nell’s Cheer Recipe",
+          "kind": "mix",
+          "story": "Nell’s recipe card has been scattered among tempting pantry odds and ends. The clues are clear, she says, “provided nobody mistakes cinnamon for a small tree.”",
+          "instructions": "Select exactly three: the spice that warms, the fruit peel that smells bright, the little flame shared between friends.",
+          "winText": "Choose cinnamon, orange peel, and candlelight.",
+          "scale2": "Present only five choices and highlight the clue’s three descriptive phrases.",
+          "scale6": "Add two extra decoys and have players explain each choice before submitting.",
+          "meterReward": 10,
+          "why": "Nell’s recipe may show how ordinary Christmas comforts can help the friends care for the affected homes.",
+          "data": {
+            "prompt": "Choose the three ingredients Nell names: the warming spice, the bright citrus peel, and the little shared flame.",
+            "clue": "Her card reads: “A pinch of cinnamon, a twist of orange peel, and one candle lit together.”",
+            "ingredients": [
+              {
+                "name": "cinnamon",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "orange peel",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "candlelight",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "peppermint",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "pine resin",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "blue sugar",
+                "asset": "crystal",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The spell dims when friends share cinnamon, orange peel, and candlelight. Pear soap and tailor’s chalk keep appearing near the affected homes; the cold enchantment seems to have been prepared, not improvised.",
+      "twist": "A woman asleep beneath a wreath wakes long enough to whisper, “The visitor said the clock was running late,” then drifts off again. Oona Quill insists the clock has never been late, except for the moth incident.",
+      "vote": {
+        "question": "What should the group do with the recipe’s warmth?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring a shared candle and warm drink to each affected home",
+            "outcome": "The homes brighten a little, and residents trapped in spells can hear their friends nearby.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Save every ingredient for the final night",
+            "outcome": "The pantry stays neat, but the homes remain dim and the group feels less hopeful.",
+            "meterDelta": -4
+          },
+          {
+            "id": "c",
+            "label": "Ask Oona to check the tower clock’s old notes",
+            "outcome": "Oona finds an odd late-night entry and a note about a borrowed cloak.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Threads in the Pines",
+      "zone": "forest",
+      "locationName": "Pineglass Clearing",
+      "ambience": "fog",
+      "event": "In the pine clearing, witness sketches flap from a line between two trees, each pinned with a snowflake-shaped button. Pip has gathered a violet thread, while Tallow the cat sits squarely on the rest of the evidence as if guarding it from amateurs. The forest smells of wet bark, pear soap, and the unmistakable mystery of a cat who has found something warm.",
+      "recap": "The parlour search brought you among darkened candles, wandering embers, and Nell’s recipe card. Afterward, an awakened neighbour murmured that the visitor mentioned a late-running clock, giving the group another thread to follow.",
+      "goal": "Use the forest witnesses’ memories and the scraps along the trail to piece together what the visitor wore.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Sketch the Visitor",
+          "kind": "sketch",
+          "story": "Witnesses remember a tall figure in a charcoal-and-violet coat, a stiff winter hat, and an expressionless mask. Their descriptions disagree on the boots, but all agree the silver seam glinted like a sliver of moon.",
+          "instructions": "Draw the masked visitor: tall figure, winter hat, blank mask, two-sided charcoal-and-violet coat, silver seam.",
+          "winText": "Include all five distinctive features in the sketch.",
+          "scale2": "Require three of the five features and allow a simple outline.",
+          "scale6": "Have players draw separate features or collaborate on one shared silhouette with a shorter drawing timer.",
+          "meterReward": 12,
+          "why": "A shared sketch lets the witnesses’ memories of the masked figure sit side by side, even where they disagree.",
+          "data": {
+            "subject": "The masked visitor seen crossing Gloamwick’s snowy lanes",
+            "features": [
+              "tall figure",
+              "winter hat",
+              "blank expressionless mask",
+              "reversible charcoal-and-violet coat",
+              "narrow silver seam"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Who Recognised the Cloth?",
+          "kind": "match",
+          "story": "Four fabric scraps have been found along the trail, and four witnesses recognise different patterns. Pip promises he did not label them with pinecones; he labelled them with little bits of bark.",
+          "instructions": "Drag each fabric scrap to the witness who recognised it. Every pattern has one unique match.",
+          "winText": "Match each scrap to the witness by the evidence they reported.",
+          "scale2": "Show three pairs and keep each witness’s identifying clue visible.",
+          "scale6": "Use six pairs and split them between two teams, then check the full set together.",
+          "meterReward": 12,
+          "why": "Matching scraps with the people who recognise their patterns can clarify which fabrics belong in the search.",
+          "data": {
+            "theme": "Fabric scraps and the witnesses who recognized them",
+            "pairs": [
+              {
+                "a": "Violet cloth with a silver running stitch",
+                "b": "Sable Stitch — her reversible stage cloak"
+              },
+              {
+                "a": "Blue wool with a square patch",
+                "b": "Mara Moth — the lantern apron she mended"
+              },
+              {
+                "a": "Green tweed with a pinecone button",
+                "b": "Pip Pinyon — his trail-guide coat"
+              },
+              {
+                "a": "Charcoal felt with pear-soap scent",
+                "b": "Bramble Wick — his candle-maker cape"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "A Tailor’s Note",
+          "kind": "cipher",
+          "story": "A note tucked inside a pinecone has been scrambled by the damp. Sable’s handwriting is neat enough to make the letters look as if they are standing at attention.",
+          "instructions": "Decode the reversed message. Read the plaintext once the letters are turned around; spaces stay in place.",
+          "winText": "Decode Sable’s four-word note.",
+          "scale2": "Provide a short, immediate hint that the message is written backwards.",
+          "scale6": "Let one player read from each end of the note, then agree on the decoded phrase.",
+          "meterReward": 10,
+          "why": "Sable’s neat note may help the friends understand what happened to a borrowed piece of festival clothing.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE CLOAK CAME HOME",
+            "hint": "Read each word from right to left; the spaces are already in the right places."
+          }
+        }
+      ],
+      "clue": "The visitor wore Sable Stitch’s reversible stage cloak: charcoal on one side, violet on the other, joined by a narrow silver seam. A tailor’s note says “THE CLOAK CAME HOME,” but Sable says it was borrowed and returned after the spell began.",
+      "twist": "The returning cloak is discovered folded on a chair in the festival hall—still faintly dusted with tailor’s chalk. Its silver seam is frayed, and a small brass key has been tucked inside the lining.",
+      "vote": {
+        "question": "How should the friends handle Sable’s borrowed cloak?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Sable to show how it reverses and inspect the seam together",
+            "outcome": "Sable demonstrates the cloak’s two sides and is relieved the group asks rather than accuses.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Lock it away until the visitor is caught",
+            "outcome": "The evidence is safe, but Sable feels mistrusted and the group’s warmth dips.",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Follow the brass key to the clock tower",
+            "outcome": "Oona recognises it as a key to the attic evidence cabinet.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Alibis Above the Clock",
+      "zone": "tower",
+      "locationName": "The Clockmaker’s Attic",
+      "ambience": "night",
+      "event": "The attic is all sloping rafters, ticking gears, and lanterns that sway even when the air is still. Oona lays out the witness times beside the fabric scraps; one suspect’s story no longer fits the silver seam, the pear-soap scent, or the clock’s muffled quarter-hour. Beneath the floorboards, something knocks three times, then politely waits for a reply.",
+      "recap": "In Pineglass Clearing, you compared witness sketches, matched fabric scraps, and worked through a note written backwards. By evening, the cloak had turned up at the festival hall with its seam frayed and a small brass key tucked inside.",
+      "goal": "Set the witness statements and clock-tower timings beside the gathered clues, then make sense of the route.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Clues, Not Rumours",
+          "kind": "quiz",
+          "story": "Oona has prepared a short review of the evidence. She says the clock is not a witness, though it is “a very loud opinion.”",
+          "instructions": "Answer four questions using the clues gathered so far.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "Use three questions and display the relevant clue notes beside them.",
+          "scale6": "Use four questions, divide them among the group, and answer within a shorter shared timer.",
+          "meterReward": 12,
+          "why": "Oona’s review brings the clues gathered so far into one place, where the group can separate remembered details from rumours.",
+          "data": {
+            "questions": [
+              {
+                "q": "What colour was one side of the visitor’s reversible cloak?",
+                "options": [
+                  "Violet",
+                  "Orange",
+                  "White",
+                  "Green"
+                ],
+                "answer": 0,
+                "explain": "The violet fabric had the distinctive silver running stitch."
+              },
+              {
+                "q": "Which three things weaken the household enchantment?",
+                "options": [
+                  "Mint, snow, and bells",
+                  "Cinnamon, orange peel, and shared candlelight",
+                  "Pear soap, chalk, and wool",
+                  "Pinecones, cocoa, and blue sugar"
+                ],
+                "answer": 1,
+                "explain": "Nell’s recipe named cinnamon, orange peel, and one candle lit together."
+              },
+              {
+                "q": "What did the witness notice about the mask in the window?",
+                "options": [
+                  "It smiled",
+                  "It had a silver nose",
+                  "It showed no reflection",
+                  "It was upside down"
+                ],
+                "answer": 2,
+                "explain": "The mask had no reflection in the glass."
+              },
+              {
+                "q": "What clue points to the visitor having prepared for the spell?",
+                "options": [
+                  "A trail of cookie crumbs",
+                  "Pear soap and tailor’s chalk found near every visited home",
+                  "A broken bell",
+                  "A muddy bootprint"
+                ],
+                "answer": 1,
+                "explain": "Pear soap and tailor’s chalk kept turning up near the affected homes, suggesting the enchantment was prepared, not improvised."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "Three suspects have given statements about the cloak and the clock. The clues are pinned beside them; exactly one statement is a lie.",
+          "instructions": "Read all three statements and identify the single lie that contradicts earlier evidence. There is exactly one lie.",
+          "winText": "Identify the one statement that contradicts the cloth evidence.",
+          "scale2": "Show two statements with the contradictory clue highlighted after the first attempt.",
+          "scale6": "Have players each defend one statement, then submit a single group decision.",
+          "meterReward": 15,
+          "why": "Comparing the statements against earlier evidence helps the friends see which account does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Sable Stitch",
+                "statement": "My cloak has a silver seam on both sides, and I left it in the hall before the quarter-hour bell.",
+                "isLie": false
+              },
+              {
+                "name": "Bramble Wick",
+                "statement": "The visitor’s cloak had no violet side; I saw only charcoal cloth at every house.",
+                "isLie": true
+              },
+              {
+                "name": "Oona Quill",
+                "statement": "The tower bell was muffled at the quarter-hour, and I heard the attic cabinet key turn afterward.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Bramble’s claim that the cloak had no violet side contradicts the violet scrap with its silver running stitch and Sable’s reversible cloak. Sable’s timing and Oona’s report are consistent with the evidence; the clue exposes Bramble’s lie, though his reason remains to be established."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Quarter-Hour Trail",
+          "kind": "sort",
+          "story": "Oona has reconstructed the visitor’s route from the clock’s ticks, witness notes, and one extremely opinionated cat. Put the locations in the order the visitor passed them.",
+          "instructions": "Sort the stops from earliest to latest. The quarter-hour bell came first, then the hall, then the east lane, and finally the tower attic.",
+          "winText": "Put all four stops in the order the witness log gives.",
+          "scale2": "Use four labelled tiles and keep the time rule visible throughout.",
+          "scale6": "Add two decoy stops and have two teams arrange the order independently before comparing.",
+          "meterReward": 12,
+          "why": "Ordering the stops by their times can show how the visitor moved through Gloamwick.",
+          "data": {
+            "prompt": "Put the visitor’s stops in time order. The witness log says: the quarter-hour bell rang first; the visitor was seen at the hall next; the east-lane visit followed; the attic key turned last.",
+            "items": [
+              "Bell Arch — quarter-hour bell",
+              "Festival Hall — next sighting",
+              "East Lane Door — after the hall",
+              "Clock Tower Attic — key turned last"
+            ]
+          }
+        }
+      ],
+      "clue": "Bramble falsely claimed the cloak had no violet side, though its silver-stitched violet fabric was seen on the trail. Pear soap and chalk dust point towards his candle-maker’s workshop; the attic key links the route to the tower.",
+      "twist": "The attic mirror fogs from the inside. A hand appears in its reflection and writes, backwards, “I DID NOT MEAN TO KEEP THEM.” Someone inside the enchantment is asking to be found.",
+      "vote": {
+        "question": "How should the group approach the festival hall tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Bramble to come and explain himself among friends",
+            "outcome": "Bramble agrees, shaken but not cornered; the group prepares a kinder confrontation.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Set a silent trap with the mirror as bait",
+            "outcome": "The plan is clever, but the sudden shadows unsettle the group.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Gather neighbours to bring warm candles and cocoa",
+            "outcome": "The hall fills with familiar voices and a comforting smell of spice.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Face Beneath the Mask",
+      "zone": "hall",
+      "locationName": "Gloamwick Festival Hall",
+      "ambience": "aurora",
+      "event": "The festival hall’s windows shimmer green-blue beneath the aurora, and the crowd’s candlelight makes the snow outside look full of stars. Bramble arrives wearing no mask, carrying a tin of pear soap and looking smaller than his dramatic cape; he admits he used Sable’s cloak and the mirror spell to make the homes “feel a little like the old storybook winters,” then lost control of it. The friends can restore everyone together, and the music starts as soon as the last trapped neighbour is brought home.",
+      "recap": "Above the clock, you reviewed the evidence, weighed three accounts, and ordered the visitor’s stops. Later, a message appeared inside the attic mirror, asking to be found.",
+      "goal": "Bring the neighbours together at the festival hall, find the mask, and make room for a kinder ending to the search.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Curtains of the Looking Hall",
+          "kind": "maze",
+          "story": "Bramble’s mask has slipped through a maze of velvet curtains, hiding near the mirror that anchors the enchantment. The curtains whisper when brushed, but only because the hall’s draft is showing off.",
+          "instructions": "Navigate the maze to reach the mask. Walk the clear passages; the goal is the mask at the far end.",
+          "winText": "Reach the winter mask and bring it back to the gathered neighbours.",
+          "scale2": "Use a smaller maze with a visible route hint and no timer.",
+          "scale6": "Use a larger maze; split into scouts and navigators, with a shorter timer.",
+          "meterReward": 15,
+          "why": "Finding the mask in the curtain maze brings the object at the heart of the hall’s uneasy whispers within reach.",
+          "data": {
+            "size": 7,
+            "goalName": "Hollow winter mask",
+            "goalAsset": "mask"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Candle-Lighting Chant",
+          "kind": "rhythm",
+          "story": "Nell begins the simple chant the neighbours sing whenever a candle is shared. The rhythm is steady enough for Tallow to purr along, although he insists on adding an unnecessary extra beat.",
+          "instructions": "Tap on the beat of “Light One, Pass One,” keeping time with the group. Land at least 10 of the 12 beats.",
+          "winText": "Tap at least 10 beats in time and keep the shared rhythm going.",
+          "scale2": "Slow the chant slightly and allow extra time between beats.",
+          "scale6": "Split players into two alternating tapping teams and use a brisker tempo.",
+          "meterReward": 15,
+          "why": "The neighbours’ candle-lighting chant gives everyone a shared rhythm for welcoming warmth back into the hall.",
+          "data": {
+            "song": "Light One, Pass One",
+            "beats": 12,
+            "required": 10,
+            "bpm": 92
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast and a Promise",
+          "kind": "pitch",
+          "story": "Bramble has taken off the mask and set it on the table, where it looks much less frightening and rather like a confused pudding bowl. Offer him a warm, honest appeal that gives the neighbours room to forgive him—and asks him to help mend what he changed.",
+          "instructions": "Write 12+ words inviting Bramble to make amends, restore the enchanted residents and join in. Be kind, offer concrete help.",
+          "winText": "Give Bramble a compassionate appeal that names the harm and offers a way to repair it.",
+          "scale2": "Lower the minimum to eight words and let players build one shared toast together.",
+          "scale6": "Each player contributes one line to a joint appeal; meet the word minimum together.",
+          "meterReward": 18,
+          "why": "A thoughtful toast can invite Bramble to help repair the gathering and make amends among friends.",
+          "data": {
+            "prompt": "Give Bramble a brief, kind appeal before the friends restore the homes and begin the celebration.",
+            "criteria": "Acknowledge the frightened or inconvenienced neighbours; encourage Bramble to take responsibility; offer concrete help repairing the homes or decorations; welcome him to make amends among friends.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Bramble confesses: he borrowed Sable’s reversible cloak and made a hollow mask to recreate a spooky winter tale. The mirror spell was meant to be temporary, but the homes’ fear fed it until neighbours became frozen, asleep, or trapped in reflections. No one was harmed, and the mask can now be safely unmade with shared candlelight, cinnamon, and orange peel.",
+      "twist": "As the group lights candles together, the mask gives a tiny sneeze of silver glitter and collapses into harmless velvet folds. Every enchanted neighbour returns to the hall, blinking, yawning, or checking whether their hair looks strange in the mirror; Tallow emerges with a mitten on his head.",
+      "vote": {
+        "question": "How should Gloamwick welcome Bramble back into the Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Bramble help mend every home and then join the feast",
+            "outcome": "Bramble repairs the decorations with the neighbours he frightened, and the shared work brings the village together.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ask him to tell the whole story as a cautionary puppet show",
+            "outcome": "Bramble’s puppets reenact the mystery; the one shaped like a cat steals the scene.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Make him wear the harmless mask while everyone sings",
+            "outcome": "The crowd laughs, Bramble bows too deeply, and a paper hat lands on Tallow.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthwarmth, the friends and neighbours light the hall together, undo every enchantment, and restore the homes’ Christmas glow. Bramble helps repair the decorations, Sable forgives the borrowed cloak, and the whole village celebrates with a feast, music, and a gift swap—while Tallow sleeps in a basket of clean mittens.",
+    "softLoseText": "Below 70 Hearthwarmth, all the enchanted neighbours are still safely restored on Day 5, but the homes remain a little dim and the festival begins late. The friends and neighbours share cocoa, mend the last garlands together, and promise to make next year’s gathering brighter; Bramble’s very small apology puppet gets a surprisingly large round of applause."
+  },
+  "rewards": [
+    "Hollow Mask Lantern: a tiny velvet mask charm that glows softly rather than frightening anyone.",
+    "Gloamwick Aurora Scarf: a reversible charcoal-and-violet scarf with a silver seam.",
+    "Tallow’s Mitten Pin: a little cat-shaped pin wearing a paper hat.",
+    "Bluebell Bell Ornament: a clear glass bell that chimes warmly when friends gather."
+  ]
+}

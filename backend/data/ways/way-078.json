@@ -1,0 +1,819 @@
+{
+  "id": 78,
+  "title": "The Fractured Hearthstar",
+  "theme": "dark",
+  "tagline": "Old friends, one haunted holiday, and a star that remembers every promise.",
+  "setting": {
+    "name": "Mistlewick Hall",
+    "description": "A snowbound village hall built around a candlelit observatory. Friends gather here each Christmas for a shared feast and gift swap; its five-point crystal Hearthstar has always warmed their lanterns, sleigh-ride wagon, and winter celebrations. Tonight, frost feathers the windows from the inside, toys whisper in empty corners, and the hall’s old magic is coming apart."
+  },
+  "hook": "At the first Christmas gathering, the Hearthstar cracks with a sound like a glass bell—and five familiar friends vanish into silvery frost, safe but unreachable. The sleigh-ride wagon settles onto the frozen lake, the village lanterns gutter blue, and a wooden nutcracker begins politely accusing the curtains. Clues point towards the scattered shards, but the star’s old magic is tangled with a promise someone tried to keep alone. Find the truth, mend the star, and bring everyone back before the last candle gutters on Day 5.",
+  "premise": {
+    "who": "You and your friends gather at snowbound Mistlewick Hall for your Christmas feast and gift swap, where candlelight warms a five-point crystal called the Hearthstar. Tonight, its magic falters—and the celebration turns deliciously peculiar.",
+    "stakes": "Five familiar friends are safe but unreachable inside the star’s frosty reflections, while the village lanterns gutter blue and the sleigh-ride wagon sits grounded. If the Hearthstar stays dim, Christmas together may become a very chilly, very quiet affair.",
+    "goal": "Over five days, follow the star’s trail through the hall, lake, firwood, and observatory, then bring its scattered magic back into harmony. Work together so the Hearthstar can shine and everyone can share the celebration again."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A38",
+    "accent": "#6754A6",
+    "glow": "#72F4DF"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Starshards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "glimmer-sleuth",
+      "name": "Glimmer-Sleuth",
+      "ability": "Once each day, ask the star for a free hint on any activity; it answers in a brief, glowing image.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who like spotting patterns and connecting clues.",
+      "storyRole": "You’re the friend who spots patterns hiding in plain sight, especially when candlelight makes the clues shimmer. That knack matters when the Hearthstar’s old magic is difficult to read."
+    },
+    {
+      "id": "cocoa-confidant",
+      "name": "Cocoa Confidant",
+      "ability": "Once each day, coax three extra questions out of the village folk, who answer with useful gossip.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy NPC conversations and colourful details.",
+      "storyRole": "You’re the friend who can turn a mug of cocoa and a gentle question into a proper conversation. Around a village full of worried Christmas hosts, your easy warmth helps people open up."
+    },
+    {
+      "id": "hearthkeeper",
+      "name": "Hearthkeeper",
+      "ability": "Once each day, call a cosy courage-break: share a warm drink and restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who want to steady the group when the mystery feels eerie.",
+      "storyRole": "You’re the group’s steady hand when the shadows grow long and the corridors sigh. A warm drink and a kind word help your friends find their courage without making a fuss about it."
+    },
+    {
+      "id": "memory-keeper",
+      "name": "Memory-Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board for everyone to review.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Players who like documenting evidence and keeping the team organised.",
+      "storyRole": "You’re the friend who saves the little details everyone else might forget, from a strange marking to a useful thought. Keeping the clues together gives the group a clearer view of the trail."
+    },
+    {
+      "id": "chime-caller",
+      "name": "Chime-Caller",
+      "ability": "Double the Hearthglow reward from one sequence, rhythm, or catch activity each day.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who love timing, music, and high-energy teamwork.",
+      "storyRole": "You’re the friend who hears a rhythm in the ticking, ringing, and clinking around Mistlewick. Your sense of timing helps the group make music of even a rather suspicious-sounding silence."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern-Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy exploring rooms and searching every corner.",
+      "storyRole": "You’re the friend who checks the dim corners and carries light where the rest of the group needs it. In fog, frost, and shadow, your careful eye can make a room feel less mysterious."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Hall caretaker and keeper of the star’s old records",
+      "personality": "Practical, kind, and privately sentimental; fusses over everyone’s mittens.",
+      "speechStyle": "Crisp instructions followed by an unexpected tender aside: “Boots by the grate, please. Feelings may stay on.”",
+      "knowledge": "Knows the Hearthstar was made to be lit by shared effort, not a single keeper. On Day 1 she can explain the star’s five points and the old assembly sketch; from Day 4 she can identify the correct sealing materials.",
+      "secret": "She hid the star’s original assembly sketch in the clock tower because she feared careless hands would damage it.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "At Mistlewick Hall, caretaker Mara Bellweather keeps everyone’s mittens in order and her instructions crisp: “Boots by the grate, please. Feelings may stay on.” She knows you through the friends’ Christmas gatherings.",
+      "wants": "She wants the hall warm, welcoming, and ready for the friends’ Christmas celebration.",
+      "look": {
+        "kind": "human",
+        "primary": "#34516A",
+        "secondary": "#D8B77B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tavin-wick",
+      "name": "Tavin Wick",
+      "title": "Apprentice toymaker",
+      "personality": "Earnest, jumpy, and determined to repair every object before anyone notices it is broken.",
+      "speechStyle": "Speaks in tiny workshop metaphors: “That theory needs another screw.”",
+      "knowledge": "From Day 2, he knows the grounded wagon’s lanterns failed when the star dimmed, and that no one tampered with its runners. From Day 3, he recognises the scorched ribbon as a deliberate warning, not a shard mark.",
+      "secret": "He tested a harmless glow-powder on a ribbon; it scorched the edge and made him too embarrassed to admit it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Apprentice toymaker Tavin Wick is usually found near the village market, peering through his glasses at something that might need fixing. His workshop metaphors come in tiny doses: “That theory needs another screw.”",
+      "wants": "He hopes the Christmas gathering brings cheerful work and no new objects in need of emergency repairs.",
+      "look": {
+        "kind": "human",
+        "primary": "#B76647",
+        "secondary": "#E7C78A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "edda-frostfern",
+      "name": "Edda Frostfern",
+      "title": "Observatory astronomer",
+      "personality": "Dramatic about weather, secretly afraid of the dark, and delighted by any excuse to name a cloud.",
+      "speechStyle": "Grand pronouncements interrupted by nervous little truths: “The fog is most suspicious. Also, I dislike it.”",
+      "knowledge": "From Day 2, she knows the star’s last flare travelled towards the fir woods. From Day 4, she can explain the five-point assembly sequence recorded in the observatory diagram.",
+      "secret": "She borrowed a shard-shaped crystal lens for stargazing and returned it before the crack; the lens is unrelated but looks incriminating.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Observatory astronomer Edda Frostfern watches the winter sky from the tower and gives every cloud a grand introduction. Her pronouncements sometimes pause for a nervous truth: “Also, I dislike it.”",
+      "wants": "She wants a clear, memorable Christmas sky—and fewer reasons to worry about the weather.",
+      "look": {
+        "kind": "elf",
+        "primary": "#625184",
+        "secondary": "#A6D6CE",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "pipkin",
+      "name": "Pipkin",
+      "title": "The hall’s clockwork nutcracker",
+      "personality": "A solemn little automaton with a soft spot for jokes and a permanent suspicion of fruitcake.",
+      "speechStyle": "Announces observations like courtroom testimony: “Exhibit A: one suspicious crumb.”",
+      "knowledge": "From Day 1, he heard a chime before the star cracked. From Day 3, he knows a figure carried a candle and ribbon towards the woods; from Day 5, he can confirm the star’s magic responds to voices joined in friendship.",
+      "secret": "He has been practising a comedy routine and blames the curtains whenever his wind-up laughter escapes.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "The hall’s clockwork nutcracker, Pipkin, delivers observations like courtroom testimony and remains suspicious of fruitcake. You’ll find him keeping a solemn eye on the Christmas festivities.",
+      "wants": "He wants the gathering to be orderly, amusing, and entirely free of suspicious crumbs.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#A77942",
+        "secondary": "#D9C790",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Fir-woods guide",
+      "personality": "Unflappable, observant, and generous with snacks she claims are “just trail provisions.”",
+      "speechStyle": "Short, vivid sentences: “The snow remembers. So do I.”",
+      "knowledge": "From Day 3, she knows the ice golems guarded shards but did not break the star. Their tracks circle a ribbon scorched at one end; from Day 4 she can confirm that someone tried to gather the shards before asking for help.",
+      "secret": "She once befriended the golems by leaving them warm pinecone tea, which they insist is a formal treaty.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Fir-woods guide Juniper Vale travels with trail provisions she insists are “just snacks.” She knows the friends from their visits around Mistlewick and offers directions in short, vivid sentences.",
+      "wants": "She wants everyone to enjoy the winter woods safely and save room for a proper Christmas feast.",
+      "look": {
+        "kind": "human",
+        "primary": "#52705B",
+        "secondary": "#C3D5C6",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "marmalade",
+      "name": "Marmalade",
+      "title": "A village deer with a jingling collar",
+      "personality": "Curious, bossy, and convinced that every basket of berries is meant for her.",
+      "speechStyle": "Communicates with expressive snorts, hoof taps, and impeccable timing.",
+      "knowledge": "From Day 2, she knows the sleigh-ride wagon stopped because its guiding lanterns went dark, not because anything frightened the herd. From Day 3, she can lead the group to the first shard’s snowbank.",
+      "secret": "She stole one mitten from the market to line her nest, then dropped it beside the wagon.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Village deer Marmalade announces her opinions with snorts, hoof taps, and impeccable timing. Her jingling collar is hard to miss when you find her near the lake with the herd.",
+      "wants": "She wants the Christmas festivities to include suitable berry baskets and plenty of attention.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8B6246",
+        "secondary": "#D9C5A5",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Jester",
+    "pranks": [
+      "Tuck tiny paper crowns onto the cocoa mugs, including one on the nutcracker’s nose.",
+      "Swap two harmless mitten pairs and leave a note reading, “The evidence is warm and woolly.”",
+      "Make a lantern shadow look like it is bowing whenever someone tells a joke."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Star’s First Crack",
+      "zone": "hall",
+      "locationName": "Mistlewick Hall’s Gloaming Feastroom",
+      "ambience": "night",
+      "event": "The Hearthstar cracks above the feast table, and five friends vanish into gentle, glittering frost—visible as sleeping silhouettes inside the crystal’s pale reflections, unharmed but unreachable. The cocoa keeps steaming, the Christmas tree’s paper chains shiver without a breeze, and Pipkin solemnly asks whether this counts as a very unusual party game.",
+      "goal": "Search the feastroom, read the star’s message, and learn what its riddle asks of friends.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Feastroom’s Frosted Evidence",
+          "kind": "hidden",
+          "story": "Search the hall while the candles throw long shadows across the gift-swap table and frost scribbles little arrows on the windowpanes. The star’s first fracture left clues among familiar Christmas clutter.",
+          "instructions": "Find the five named objects hidden in the cluttered 3D room. Tap each object when you spot it; the search ends when all five are found.",
+          "winText": "Find all five objects: the fallen crystal sliver, scorched ribbon, cold candle, cracked ornament, and star sketch.",
+          "scale2": "For 2 players, highlight one clue at a time and allow a longer search timer.",
+          "scale6": "For 6 players, split into two search teams, add extra harmless clutter, and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "The frost-laced feastroom is full of familiar Christmas clutter, and the first fracture may have left something important among it.",
+          "data": {
+            "room": "Mistlewick Hall’s candlelit feastroom, with frost-laced windows, steaming mugs, swaying garlands, and a tree casting too many shadows.",
+            "items": [
+              {
+                "name": "fallen crystal sliver",
+                "asset": "shard"
+              },
+              {
+                "name": "scorched ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "cold candle",
+                "asset": "candle"
+              },
+              {
+                "name": "cracked ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "star sketch",
+                "asset": "note"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Star’s Last Words",
+          "kind": "cipher",
+          "story": "A few letters glow in the fracture, reflected backward across the hall’s dark window. Mara says the star sometimes leaves a message when it has no strength left to speak aloud.",
+          "instructions": "Decode the scrambled message with the cipher clue. It tells you what has happened.",
+          "winText": "Decode the star’s four-word message and enter it in order.",
+          "scale2": "For 2 players, reveal the cipher type after one attempt and give extra time.",
+          "scale6": "For 6 players, divide into small decoding teams and compare answers before submitting; use a shorter timer.",
+          "meterReward": 10,
+          "why": "The dim letters in the crystal offer a rare chance to hear what the Hearthstar can still say.",
+          "data": {
+            "cipherType": "symbols",
+            "plaintext": "THE HEART IS FRACTURED",
+            "hint": "The star is describing itself in a way that sounds like a feeling, but means its centre has broken."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Riddle in the Crystal",
+          "kind": "riddle",
+          "story": "The shard pulses with a voice like a spoon circling the bottom of an empty mug. Its riddle sounds solemn until Pipkin insists that all riddles should include a snack.",
+          "instructions": "Read the riddle and type a short answer. Try the hint if you need a gentle nudge.",
+          "winText": "Name the bond the star’s riddle is asking for.",
+          "scale2": "For 2 players, show the hint after the first guess and allow a second answer.",
+          "scale6": "For 6 players, let everyone suggest an answer, then submit one team response before a shorter timer ends.",
+          "meterReward": 8,
+          "why": "The shard’s riddle may help the group understand what kind of bond the star is asking for.",
+          "data": {
+            "riddle": "Five points shine, yet none shines alone; / I mend what is broken when hearts share a home. / Not glue, not gold, not a spell from above— / What seals my bright centre?",
+            "answer": "friendship",
+            "accept": [
+              "friendship",
+              "trust",
+              "friends",
+              "together",
+              "friendship bond"
+            ],
+            "hint": "The answer is the bond among the people gathered for Christmas."
+          }
+        }
+      ],
+      "clue": "The star’s fracture is real, and its last message says its heart is broken. A warm ribbon was scorched near the break; the star’s riddle says the repair needs a bond shared by friends, not a stronger spell.",
+      "twist": "A fifth silhouette appears in the star’s reflection—Mara’s own—but she is standing right beside you. She quietly admits the star has tucked the missing friends inside its reflections, where they are safe and asleep.",
+      "vote": {
+        "question": "How should the group spend the last hour before dawn?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Write down every clue together",
+            "outcome": "The friends make a neat evidence board, though Pipkin labels the cocoa stain “possibly a suspect.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to tell the star’s history",
+            "outcome": "Mara shares the old story of a star made for shared celebrations, not solitary wishes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Follow the nutcracker’s curtain accusation",
+            "outcome": "The curtain is cleared of charges; the detour earns a few laughs and a tiny chill.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Lanterns on the Still Lake",
+      "zone": "lake",
+      "locationName": "Mirror-Sheen Lake and the Grounded Sleigh-Ride Wagon",
+      "ambience": "fog",
+      "event": "The lake lies smooth as a plate beneath the fog, with the village’s sleigh-ride wagon resting at its edge and Marmalade’s deer herd waiting calmly beside it. No one is in danger, but every lantern has gone dim; a blue shimmer trails from the wagon’s runners towards the fir woods.",
+      "recap": "At Mistlewick Hall, the Hearthstar cracked and five friends vanished into its gentle reflections, safe but unreachable. The star’s last message and a frosty riddle left the group searching for a way forward.",
+      "goal": "Find a safe way to the grounded wagon and follow the fading lantern trail through the lake fog.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Path to the Lead Wagon",
+          "kind": "route",
+          "story": "The lake’s safe stepping-stones are hidden under a thin skin of snow, and the fog makes the wagon’s bell seem to ring from everywhere at once. Tavin offers a compass, then admits he has been holding it upside down.",
+          "instructions": "Rotate or slide the icy tiles to link the lake shore to the grounded lead wagon.",
+          "winText": "Connect the lakeshore path to the lead sleigh-ride wagon.",
+          "scale2": "For 2 players, use a smaller tile set and allow extra moves.",
+          "scale6": "For 6 players, split into route-planning and tile-turning teams, add a few extra tiles, and shorten the move timer.",
+          "meterReward": 12,
+          "why": "A clear path across the snowy lakeshore will bring the group to the wagon and its dark guiding lanterns.",
+          "data": {
+            "gridSize": 4,
+            "from": "Mirror-Sheen lakeshore",
+            "to": "grounded lead sleigh-ride wagon"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Lanterns Through the Fog",
+          "kind": "catch",
+          "story": "Marmalade’s collar bells jingle as emergency lanterns tumble from a nearby storage loft, glowing warmly as they fall. Smouldering blue-black embers from the dimmed star tumble with them, and the deer herd watches as though judging everyone’s catching form.",
+          "instructions": "Catch falling lanterns and avoid the smouldering embers. Move to catch the named lantern item; the round ends when the timer runs out.",
+          "winText": "Catch 12 lanterns without catching an ember.",
+          "scale2": "For 2 players, use a slower fall speed and extend the timer.",
+          "scale6": "For 6 players, assign separate catch lanes, add more falling objects, and shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The emergency lanterns can brighten the way through the fog where the wagon’s lights no longer reach.",
+          "data": {
+            "catchItem": "lantern",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Quiet Wagon Quiz",
+          "kind": "quiz",
+          "story": "Tavin and Edda compare notes while the wagon’s dark lanterns give off the occasional polite puff of smoke. Their answers may explain where the star’s magic went—and where the trail leads next.",
+          "instructions": "Answer three questions using the hall’s clues and the lake investigation.",
+          "winText": "Answer at least two questions correctly.",
+          "scale2": "For 2 players, show one hint after an incorrect answer and allow a second try.",
+          "scale6": "For 6 players, divide the questions among pairs, then let the full group agree on each answer; shorten discussion time.",
+          "meterReward": 10,
+          "why": "Comparing the wagon-side notes can connect what happened at the hall to the strange glow beyond the lake.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the star’s last message say?",
+                "options": [
+                  "THE HEART IS FRACTURED",
+                  "THE WAGON IS LOST",
+                  "THE CANDLE IS COLD",
+                  "THE WOODS ARE EMPTY"
+                ],
+                "answer": 0,
+                "explain": "The cipher revealed THE HEART IS FRACTURED."
+              },
+              {
+                "q": "What made the wagon stop lighting its lanterns?",
+                "options": [
+                  "The deer were frightened away",
+                  "The Hearthstar’s magic dimmed",
+                  "The lake swallowed the wagon",
+                  "Marmalade stole every lantern"
+                ],
+                "answer": 1,
+                "explain": "The wagon is safe and grounded because its guiding lanterns lost the star’s power."
+              },
+              {
+                "q": "What does the riddle say can seal the star’s bright centre?",
+                "options": [
+                  "Silver coins",
+                  "A stronger candle",
+                  "Friendship",
+                  "A new wagon bell"
+                ],
+                "answer": 2,
+                "explain": "The riddle points to friendship and shared effort."
+              }
+            ],
+            "passRatio": 0.66
+          }
+        }
+      ],
+      "clue": "The wagon’s failure began when the Hearthstar dimmed, and the blue shimmer points into the fir woods. Marmalade confirms the herd was calm; the missing friends remain safe inside the star’s reflections.",
+      "twist": "A lantern flares by itself, projecting a five-point shadow onto the fog. One point points directly towards a trail of tiny, perfectly round footprints—and one suspicious mitten.",
+      "vote": {
+        "question": "What should the group do with the evening’s recovered lanterns?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carry them into the fir woods together",
+            "outcome": "The group makes a cheerful lantern line, and the deer herd adds a jingling escort.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Leave a lantern with each village stall",
+            "outcome": "The market folk feel safer, though the forest trail will be a little dimmer.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Marmalade to choose the route",
+            "outcome": "Marmalade leads everyone to the cocoa stand first. It is a good route for cocoa.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Golems’ Firwood Riddle",
+      "zone": "forest",
+      "locationName": "The Frost-Choked Firwood Clearing",
+      "ambience": "blizzard",
+      "event": "Fir branches bend under soft snow, and the ice golems stand in a ring around a scatter of fallen crystal shards, stern as statues in an art gallery. Juniper leaves them pinecone tea; one golem takes a careful sip and makes a sound like a very large, approving kettle.",
+      "recap": "The Hearthstar’s message described a broken heart, and the lake wagon’s lanterns had gone dim with its magic. A five-point shadow and a trail into the fir woods drew the friends onward.",
+      "goal": "Explore the clearing, learn from its guardians, and piece together the story of the scattered crystal.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Dig for a Starshard",
+          "kind": "dig",
+          "story": "A shard glimmers somewhere beneath the clearing’s blanket of snow, while the golems’ harmless frost-traps sparkle on nearby tiles. The golems promise not to move until someone tells a good joke.",
+          "instructions": "Tap snow tiles to find the hidden shard. Avoid the marked frost traps; you have limited safe attempts.",
+          "winText": "Uncover the hidden crystal shard without triggering too many frost traps.",
+          "scale2": "For 2 players, reduce the hazards and highlight one safe tile after a few misses.",
+          "scale6": "For 6 players, divide the grid into search sectors, add a few hazards, and use a shorter turn timer.",
+          "meterReward": 15,
+          "why": "The snowy clearing may hold a crystal piece needed to understand how the Hearthstar came apart.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "shard",
+            "treasureName": "the blue Hearthstar shard",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Match the Fracture Marks",
+          "kind": "match",
+          "story": "The recovered shards carry different curving lines, like frozen river maps. Edda finds an old sketch of the intact star and asks the group to match each shard’s fracture pattern to its place.",
+          "instructions": "Drag each shard label to the one uniquely matching mark in the old star sketch. Match all six pairs to complete the comparison.",
+          "winText": "Match all six shard patterns to their corresponding sketch marks.",
+          "scale2": "For 2 players, begin with two pairs already matched and allow extra time.",
+          "scale6": "For 6 players, split the pairs among three teams, add two extra decoy marks, and shorten the timer.",
+          "meterReward": 12,
+          "why": "Comparing the shards with the old outline can show how the pieces relate to the star’s shape.",
+          "data": {
+            "theme": "Crystal fracture patterns and their matching sketch marks",
+            "pairs": [
+              {
+                "a": "blue shard with one straight crack",
+                "b": "single-line mark"
+              },
+              {
+                "a": "silver shard with a forked crack",
+                "b": "two-prong mark"
+              },
+              {
+                "a": "violet shard with a curled crack",
+                "b": "spiral mark"
+              },
+              {
+                "a": "clear shard with three tiny cracks",
+                "b": "three-dot mark"
+              },
+              {
+                "a": "teal shard with a zigzag crack",
+                "b": "lightning mark"
+              },
+              {
+                "a": "smoky shard with a ring-shaped crack",
+                "b": "circle mark"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "One Golem’s Story Does Not Fit",
+          "kind": "fib",
+          "story": "The golems recount the shard hunt in solemn, echoing voices, each statement delivered with the gravity of a snowman announcing a hat. One account contradicts the scorched ribbon found in the hall.",
+          "instructions": "Read each suspect’s statement and identify the one lie using the earlier clues. Exactly one statement is false; submit that speaker’s name.",
+          "winText": "Name the one speaker whose statement cannot be true, given the scorched ribbon found in the hall.",
+          "scale2": "For 2 players, restate the ribbon clue before the final choice.",
+          "scale6": "For 6 players, let each pair argue for a suspect, then vote once as a group with less discussion time.",
+          "meterReward": 15,
+          "why": "The golems’ accounts and the group’s earlier observations may help make sense of a troubling mismatch.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "I saw the star crack before anyone touched it; I brought the assembly sketch to the tower later.",
+                "isLie": false
+              },
+              {
+                "name": "Tavin Wick",
+                "statement": "I never carried glow-powder or a ribbon anywhere near the Hearthstar.",
+                "isLie": true
+              },
+              {
+                "name": "Edda Frostfern",
+                "statement": "The blue flare crossed the forest after the star broke; I saw it from the observatory.",
+                "isLie": false
+              },
+              {
+                "name": "Juniper Vale",
+                "statement": "The golems guarded the shards after they fell; they did not break the star.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tavin admits he tested glow-powder on the ribbon. The scorched edge is the same ribbon from the hall, but he insists he only meant to make a harmless guiding light. The golems confirm the shards fell after the crack; their guard duty was an attempt to keep the pieces safe."
+          }
+        }
+      ],
+      "clue": "The golems did not crack the star: they gathered and guarded its fallen shards. The scorched ribbon belongs to Tavin’s glow-powder experiment, but his attempt was a clumsy effort to guide the friends together, not sabotage. The star’s missing pieces lie along the path towards the observatory.",
+      "twist": "The smallest golem produces a note, written in careful icy capitals: “WE KEPT THE PIECES SAFE. PLEASE DO NOT ASK US TO DANCE.” It then performs a tiny, rigid shuffle anyway.",
+      "vote": {
+        "question": "What should the group tell the golems before leaving the clearing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Thank them and invite them to the Christmas gathering",
+            "outcome": "The golems brighten like moonlit ice and promise to bring their own cups for pinecone tea.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask them to guard the trail while you go ahead",
+            "outcome": "The golems form a very dignified line and wave with one finger each.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Challenge them to a snow-dance contest",
+            "outcome": "The golems win by standing perfectly still; the group laughs and loses a little time.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Observatory’s Assembly Plan",
+      "zone": "tower",
+      "locationName": "The Clocktower’s Frozen Star Room",
+      "ambience": "aurora",
+      "event": "At the tower’s top, frost coats the brass clockwork, and an aurora sways beyond the glass dome like green silk. Mara’s old diagram shows how the shards fit, but the star-shaped table is hidden somewhere inside corridors that politely rearrange themselves when nobody is looking.",
+      "recap": "In the firwood, the golems described guarding the fallen pieces, and the group traced the shard trail towards the observatory. The clearing’s cold hush gave way to a promise of more answers in the tower.",
+      "goal": "Recover the observatory’s assembly plan and prepare the star for a careful, shared repair.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Order the Five Points",
+          "kind": "sort",
+          "story": "The assembly diagram has numbered places for each shard, and the crystal pieces hum when held near their proper point. Edda steadies the page with a mug, which is not what mugs are for but is effective.",
+          "instructions": "Order the shards as the diagram numbers them: point 1 is the top, then clockwise round the star.",
+          "winText": "Place the five shards in the numbered sequence from point 1 to point 5.",
+          "scale2": "For 2 players, reveal the first placement and allow extra sorting time.",
+          "scale6": "For 6 players, split into two groups to sort separate halves, then join the sequences; shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The observatory diagram can help the group make sense of how the star’s five points fit together.",
+          "data": {
+            "prompt": "The diagram numbers the points clockwise, starting with the upper point. Place the shards from point 1 to point 5.",
+            "items": [
+              "blue shard, upper point",
+              "silver shard, right point",
+              "violet shard, lower-right point",
+              "clear shard, lower-left point",
+              "teal shard, left point"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Corridor That Keeps Moving",
+          "kind": "maze",
+          "story": "The tower’s halls shift like a puzzle box, their clock hands ticking softly behind the walls. Somewhere beyond the last bend sits the star-fitting table, dusted with glittering frost and one remarkably fresh cookie crumb.",
+          "instructions": "Walk the shifting maze to the star-fitting table. Its star-shaped top glows faintly when you’re close.",
+          "winText": "Reach the star-fitting table at the heart of the maze.",
+          "scale2": "For 2 players, reduce the maze size and show a brief direction hint after a wrong turn.",
+          "scale6": "For 6 players, use a larger maze with a few extra dead ends and a shorter timer; let players call directions as a team.",
+          "meterReward": 12,
+          "why": "The star-fitting table is somewhere beyond corridors that seem to rearrange themselves whenever nobody looks.",
+          "data": {
+            "size": 9,
+            "goalName": "star-fitting table",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Draw the Hearthstar Whole",
+          "kind": "sketch",
+          "story": "The fitting table projects the star’s outline, but its centre is still a pale ring of frost. A clear drawing may help the shards remember their shape before the final repair.",
+          "instructions": "Draw the restored Hearthstar: five distinct points and a sealing ring around the centre.",
+          "winText": "Draw a five-point star with a clear centre ring sealing its cracks.",
+          "scale2": "For 2 players, accept a rough silhouette and one visible centre ring.",
+          "scale6": "For 6 players, let each player draw one feature in turn and use a shorter drawing timer.",
+          "meterReward": 10,
+          "why": "A clear outline gives the group a shared picture of the star they are preparing to mend.",
+          "data": {
+            "subject": "The restored five-point crystal Hearthstar",
+            "features": [
+              "five distinct star points",
+              "crystal-like outline",
+              "circular ring around the centre",
+              "visible repaired cracks sealed by the ring"
+            ]
+          }
+        }
+      ],
+      "clue": "The diagram confirms five shards belong in a numbered sequence. The star can be rebuilt by hands working together, but it will need a sealing ring and a shared light to awaken safely.",
+      "twist": "The assembled star holds its shape but stays dark. In its centre, a reflection shows the five vanished friends smiling as if they can hear the group—then the reflection fades to a single blue spark.",
+      "vote": {
+        "question": "What promise should the group make before the final lighting?",
+        "options": [
+          {
+            "id": "a",
+            "label": "No one will carry the repair alone",
+            "outcome": "Each friend takes responsibility for one part of the lighting ritual, and the star gives a small approving pulse.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Mara lead while everyone supports her",
+            "outcome": "Mara agrees, then hands the first task straight back to the group with a fond smile.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Promise to banish every suspicious curtain",
+            "outcome": "Pipkin salutes the curtains; the curtains remain deeply unimpressed.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Hearthstar Rekindled",
+      "zone": "hall",
+      "locationName": "Mistlewick Hall’s Starbright Feastroom",
+      "ambience": "morning",
+      "event": "The friends return to the hall as dawn paints the frost-covered windows rose and gold; the rebuilt Hearthstar rests above a table laid with cocoa, gingerbread, and mismatched mugs. Its five points glow faintly, and the five missing friends stir in the crystal’s reflections, ready to come home when the group lights it together.",
+      "recap": "The observatory’s diagram showed that the shards belong in a particular arrangement, and the star held its shape when the friends worked together. It still needs the group’s care before the celebration can feel complete.",
+      "goal": "Awaken the star’s points, prepare its seal, and welcome your friends home with a Christmas toast.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Wake the Five Points",
+          "kind": "sequence",
+          "story": "Each point answers with a different chime, and the pattern grows as the star remembers the Christmas songs shared in this hall. Pipkin asks whether the last note can be “a tasteful kazoo,” and Mara firmly says no.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in the same order. Complete three rounds, starting with a pattern of three chimes.",
+          "winText": "Repeat all three growing chime patterns accurately to awaken the star’s five points.",
+          "scale2": "For 2 players, start with two chimes and allow one replay per round.",
+          "scale6": "For 6 players, have each pair repeat a round together, add one extra round, and shorten the replay window.",
+          "meterReward": 15,
+          "why": "The star’s answering chimes can help the friends find a shared rhythm as they prepare to bring it to life.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Mix the Star-Sealing Glow",
+          "kind": "mix",
+          "story": "Mara opens the caretaker’s old lighting recipe: silver dust for the shine, pine resin for the seal, and a candlewick to carry the warmth. A jar labelled “possibly edible glitter” is emphatically not part of the recipe.",
+          "instructions": "Choose the ingredients named by the clue and leave the tempting decoys behind. Select exactly three correct ingredients.",
+          "winText": "Choose silver dust, pine resin, and candlewick.",
+          "scale2": "For 2 players, remove one decoy and reveal the clue again before submission.",
+          "scale6": "For 6 players, let small teams review the ingredients, add extra decoys, and shorten the selection timer.",
+          "meterReward": 12,
+          "why": "Mara’s caretaker recipe offers the group a practical way to prepare a seal for the repaired crystal.",
+          "data": {
+            "prompt": "The caretaker’s clue says: “Silver dust gives the shine; pine resin seals the cracks; a candlewick carries the living warmth.” Choose those three ingredients only.",
+            "clue": "Silver dust shines, pine resin seals, and a candlewick carries warmth.",
+            "ingredients": [
+              {
+                "name": "silver dust",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "pine resin",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "candlewick",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "black ice",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "berry syrup",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "glow-powder",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "ribbon thread",
+                "asset": "ribbon",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast That Brings Everyone Home",
+          "kind": "pitch",
+          "story": "The star is ready, but it needs a few true words from the people who gather around it. Raise a mug, speak to your friends, and make room for the five voices still waiting in the crystal.",
+          "instructions": "Write a toast that welcomes the friends back and celebrates Christmas together.",
+          "winText": "Give a toast of five or more words that mentions hope, friendship, and Christmas or the gathering.",
+          "scale2": "For 2 players, accept a simple heartfelt toast meeting the three criteria with extra writing time.",
+          "scale6": "For 6 players, let each player contribute a phrase to one group toast and use a shorter writing timer.",
+          "meterReward": 15,
+          "why": "A welcome spoken over the feast table reminds everyone what the gathering—and the Hearthstar—means to the friends.",
+          "data": {
+            "prompt": "Write a warm toast to welcome your friends back and light the Hearthstar.",
+            "criteria": "At least 5 words; expresses hope; mentions friendship or friends; mentions Christmas or celebrating together.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The shards are fitted, the sealing ingredients are chosen, and the star’s chimes answer the group. The last step is not a secret password: it is the friends choosing to celebrate together.",
+      "twist": "The Hearthstar bursts into a gentle aurora of teal and silver light. The five friends step safely out of its reflections, blinking and laughing; the golems arrive with pinecone tea, and Pipkin’s kazoo solo is politely interrupted by the whole room singing.",
+      "vote": {
+        "question": "How should the friends begin the restored Christmas celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share cocoa and start the gift swap",
+            "outcome": "Mugs clink, paper bows fly, and the friends trade thoughtful gifts beneath the fully lit Hearthstar.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Invite the golems and deer herd to the feast",
+            "outcome": "The hall fills with gentle clinks, hoof taps, and an unexpectedly popular pinecone-tea station.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Let Pipkin perform his kazoo routine first",
+            "outcome": "The routine lasts four seconds before Pipkin makes himself laugh; everyone cheers anyway.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Hearthglow at 70 or higher and at least 9 Starshards collected, the friends restore the Hearthstar, free every vanished friend, and celebrate Christmas together beneath its warm, steady light.",
+    "softLoseText": "If Hearthglow falls short, the Hearthstar still brings everyone home on Day 5, but its light stays small and blue. The party becomes a candlelit cocoa gathering while the friends plan a brighter relighting together next Christmas; everyone is safe, and Pipkin’s kazoo remains mercifully untested."
+  },
+  "rewards": [
+    "Hearthstar Halo: a soft teal crystal glow for each player’s winter outfit.",
+    "Golem’s Pinecone Cup: a little pinecone-tea mug companion cosmetic.",
+    "Marmalade’s Jingle Trail: festive hoof-bell sparkles that follow players through the snow.",
+    "Pocket Jester’s Paper Crown: a tiny, wobbling crown accessory that appears during emotes."
+  ]
+}

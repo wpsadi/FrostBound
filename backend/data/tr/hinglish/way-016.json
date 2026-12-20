@@ -1,0 +1,1255 @@
+{
+ "id": 16,
+ "lang": "hinglish",
+ "at": 1797762804393,
+ "fields": {
+  "title": {
+   "h": "165bae3681a2",
+   "t": "Frostbound: The Tangled Lights Festival"
+  },
+  "tagline": {
+   "h": "9a215c95f0d7",
+   "t": "Paanch shaamein. Ek namumkin gaanth. Poora gaon roshan hone ko taiyaar."
+  },
+  "setting.description": {
+   "h": "4cc82b24df43",
+   "t": "Pahaadon ke beech ek cozy sa gaon, jahan dost har sardi Tangled Lights Festival ke liye milte hain. Aam taur par iski lights market square se frozen lake, forest gate, old clock tower aur Hearthhall ki khidkiyon tak lapeti jaati hain. Is saal, poore festival ki lights ek hi bahut badi, blink karti gaanth mein mili hain."
+  },
+  "hook": {
+   "h": "fd9605a8004d",
+   "t": "Festival ki pehli raat, dost aate hain aur dekhte hain ki gaon ki lights ki har taar square ke beech wale pole ke gird aisi gaanth mein lipti hai, jo itni kamaal ki hai ki uska apna chhota sa weather system hai: upar barf jamti hai, aur ek akela bulb sabr se intezaar karti aankh ki tarah blink karta hai. Party kal raat hai, aur lights ke bina Hearthglow ki sabse pasandeeda riwaayat kai bilkul achhi candles ke aas-paas ek bahut feeki si mehfil ban jayegi. Gaon waale kehte hain ki kisi ne jaanbujhkar yeh uljhan nahi banayi—but har kisi ko yaad hai ki yeh kaise bani, uski ek ajeeb si khaas baat. Taaron ko suljhao, kharaab bulbs badlo, aur pata lagao ki yeh gaanth haadsa thi, shararat thi, ya dono."
+  },
+  "premise.who": {
+   "h": "92128045fd51",
+   "t": "Tum aur tumhare dost Hearthglow Village mein Tangled Lights Festival ke liye ikattha hote ho, Christmas ka jashn jahan saath milkar khaana, garam khidkiyan aur roshan sadkein hoti hain. Is saal, har taar Bellweather Square mein ek bahut badi, blink karti gaanth mein khud hi ulajh gayi hai."
+  },
+  "premise.stakes": {
+   "h": "59df54e1c017",
+   "t": "Agar lights uljhi hi reh gayin, toh gaon ki sabse pasandeeda riwaayat kai bilkul achhi candles ke aas-paas ek bahut feeki si mehfil ban jayegi. Doston ka Christmas festival isse zyada chamak ka haqdaar hai."
+  },
+  "premise.goal": {
+   "h": "02ceb82766b8",
+   "t": "Paanch dinon mein, taaron ka raasta dhoondo, samjho ki kya gadbad hui, aur lights ko saath milkar chamakne ke liye taiyaar karo. Beech beech mein, gaon ko itne saare cocoa ke laayak jashn ki taiyaari mein help karo."
+  },
+  "meter.name": {
+   "h": "30df1f5fb290",
+   "t": "Festival ki Raunak"
+  },
+  "tokenName": {
+   "h": "e3a411f20086",
+   "t": "Raunak ke Clues"
+  },
+  "roles.0.name": {
+   "h": "d0b31a55a69b",
+   "t": "Lantern Listener"
+  },
+  "roles.0.ability": {
+   "h": "f7cbc844ebd9",
+   "t": "Roz ek baar, kisi bhi puzzle ke liye lanterns se ek free hint maango; woh garam si jhilmilahat se jawaab dete hain."
+  },
+  "roles.0.bestFor": {
+   "h": "aec9a693c597",
+   "t": "Aise players jinhe chhoti details notice karna aur group ko solution ki taraf badhana pasand ho."
+  },
+  "roles.0.storyRole": {
+   "h": "397d997b4958",
+   "t": "Tum woh dost ho jo chhoti chhoti baatein notice karta hai—bulb blink hone se pehle ka woh pal, lantern ka jhukna, sabke saamne chhupa clue. Jab taaron mein chhuttiyon ki kahaani se bhi zyada twists hon, tab tumhari yeh khaas nazar kaam aati hai."
+  },
+  "roles.1.name": {
+   "h": "2835969c9f1e",
+   "t": "Market ki Gupshup"
+  },
+  "roles.1.ability": {
+   "h": "6418eab05aef",
+   "t": "Roz ek baar, gaon ke characters se teen extra sawaal poochho."
+  },
+  "roles.1.bestFor": {
+   "h": "e4cbf8164081",
+   "t": "Aise players jinhe NPCs se baat karna aur gossip jama karna pasand ho."
+  },
+  "roles.1.storyRole": {
+   "h": "841b53124f00",
+   "t": "Tum woh dost ho jo market mein ek hello ko proper conversation bana sakta hai, jismein ek aur sawaal aur shaayad ek bun ki bhi jagah ho. Tumhari curiosity group ko yeh sunne mein help karti hai ki alag alag gaon waalon ko festival ki taiyaari kaise yaad hai."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa Sambhaalne Wala"
+  },
+  "roles.2.ability": {
+   "h": "7dc8fec919a4",
+   "t": "Roz ek baar, 10 Festival ki Raunak wapas paane ke liye ek cozy cocoa break lo."
+  },
+  "roles.2.bestFor": {
+   "h": "29edddf9a3be",
+   "t": "Aise players jinhe poore group ko sambhalne aur phir se josh dilane mein help karna pasand ho."
+  },
+  "roles.2.storyRole": {
+   "h": "be976ea43f56",
+   "t": "Tum woh dost ho jo jaanta hai ki kab sabko tools rakhkar thande haathon ko mug ke gird lapetna chahiye. Ek cozy break lambe din ki festive uljhan ke dauraan group ka josh banaye rakhta hai."
+  },
+  "roles.3.name": {
+   "h": "5b69e01e3235",
+   "t": "Clue Jama Karne Wala"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "b6b0af4b1885",
+   "t": "Aise players jo patterns dekhte hain aur saboot ko tarteeb se rakhna pasand karte hain."
+  },
+  "roles.3.storyRole": {
+   "h": "3c51172c277b",
+   "t": "Tum woh dost ho jo kaam ke chhote saboot sambhaal kar rakhta hai: ek sketch, ek note, ya woh detail jo baaki sab lagbhag bhool jaate. Tumhara saaf-suthra shared board group ko lights ke baare mein banti tasveer ek jagah rakhne mein help karta hai."
+  },
+  "roles.4.name": {
+   "h": "13c62dd201e3",
+   "t": "Chime Captain"
+  },
+  "roles.4.ability": {
+   "h": "e44f85e468a5",
+   "t": "Sequence, rhythm ya catch activities ka Festival ki Raunak reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "7fa323abbb36",
+   "t": "Aise players jinhein timing achhi aati ho aur team mini-games mein maza aata ho."
+  },
+  "roles.4.storyRole": {
+   "h": "5ce36f22a1da",
+   "t": "Tum woh dost ho jise beat ki samajh hai, chahe woh clock se aaye, kisi chant se, ya kisi ke spoon se mug par tap karne se. Jab gaon ko sabke saath rhythm mein kaam karne ki zaroorat ho, tab tumhari timing kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "23e49858d19d",
+   "t": "Snow Scout"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed activities mein 20% zyada waqt aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "503fc3f7b55f",
+   "t": "Aise players jinhe dhoondhna, explore karna aur team ko schedule par rakhna pasand ho."
+  },
+  "roles.5.storyRole": {
+   "h": "2208696d1a30",
+   "t": "Tum woh dost ho jo barf mein raasta dekh leta hai aur cocoa thanda hone se pehle clock check karna yaad rakhta hai. Tumhari khoji nazar bhare hue sheds, gaon ke posts aur festival ki bhaag-daud bhari taiyaari mein kaam aati hai."
+  },
+  "npcs.0.title": {
+   "h": "3b5fd4e0a4ff",
+   "t": "Festival electrician"
+  },
+  "npcs.0.personality": {
+   "h": "805c7d956773",
+   "t": "Kamaal ka, taaron ki safety ko lekar bahut satark, aur har purane bulb se chupke se juda hua."
+  },
+  "npcs.0.speechStyle": {
+   "h": "2519f673ba69",
+   "t": "Bilkul sateek chhoti observations, phir budbuda kar “Lo, ho gaya.”"
+  },
+  "npcs.0.bio": {
+   "h": "b22fd63e932b",
+   "t": "Chashme ko bilkul theek jagah tikaye, Mara Bellweather sateek chhoti observations karti hai aur aakhir mein budbudaati hai “Lo, ho gaya.” Festival electrician ne Bellweather Square ki itni baar wiring theek ki hai ki use dheele bulb ki khafa si awaaz bhi sunai de jaati hai."
+  },
+  "npcs.0.wants": {
+   "h": "887a839e3d7b",
+   "t": "Mara chahti hai ki festival lights safe aur taiyaar hon, aur use fikr hai ki jaldi mein ki gayi repair se kisi ko chamak se zyada uljhan mil sakti hai."
+  },
+  "npcs.1.title": {
+   "h": "36a13f542588",
+   "t": "Lantern banane wala"
+  },
+  "npcs.1.personality": {
+   "h": "a0005c987837",
+   "t": "Khushmizaaj, nayi tarkeebon wala, aur aam problems ko “chhoti chhoti behtareen paheliyan” kehne ka shaukeen."
+  },
+  "npcs.1.speechStyle": {
+   "h": "52a553454f1a",
+   "t": "Uchhalti-koodti baatein aur khushi se bhara “Oh, splendid!”"
+  },
+  "npcs.1.bio": {
+   "h": "7fdf0cd32d76",
+   "t": "Tavi Pine, gaon ka lantern banane wala, aam problems ko “excellent little puzzles” kehta hai aur achhi khabar par “Oh, splendid!” bolkar greet karta hai. Dost festival route ka pata lagate hue Tavi se Lantern Shed and Pine Gate par milenge."
+  },
+  "npcs.1.wants": {
+   "h": "3f5b7dea50c3",
+   "t": "Tavi chahta hai ki is Christmas gaon ke lanterns aur posts sabko khushi bhari roshni mein ghar tak raasta dikhayein."
+  },
+  "npcs.2.title": {
+   "h": "3373446170ec",
+   "t": "Gaon ka baker aur festival singer"
+  },
+  "npcs.2.personality": {
+   "h": "981abb7a4c1e",
+   "t": "Dil ka bahut achha, joshila, aur paas mein buns hon toh dheemi awaaz mein baat kar hi nahi sakta."
+  },
+  "npcs.2.speechStyle": {
+   "h": "ea4429662281",
+   "t": "Khushi-khushi chhoti bursts mein baat karta hai; sabko “dear spark” kehta hai."
+  },
+  "npcs.2.bio": {
+   "h": "b69793b07618",
+   "t": "Nell Frost ke aane se pehle aam taur par cinnamon buns ki tray aa jaati hai; gaon ki baker aur festival singer sabko poori bun-powered volume mein “dear spark” kehti hai, aur apne dough ko carols gungunati hai taaki woh sur mein phool jaye."
+  },
+  "npcs.2.wants": {
+   "h": "141ea1892c1d",
+   "t": "Nell chahti hai ki Christmas ki gathering roshan, musical aur buns se bharpoor ho—and use fikr hai ki gaane ko bahut saari candles ke shor se compete karna padega."
+  },
+  "npcs.3.title": {
+   "h": "6dddf1016799",
+   "t": "Clocktower ka dekhbhaal karne wala"
+  },
+  "npcs.3.personality": {
+   "h": "f175addb01a1",
+   "t": "Sabr wala, sookhe andaaz mein funny, aur tower ko aise treat karta hai jaise uski apni rai ho."
+  },
+  "npcs.3.speechStyle": {
+   "h": "92e882aa2564",
+   "t": "Soch-samajh kar ruk-ruk ke bolta hai aur pyaar se kehta hai, “The old girl says…”"
+  },
+  "npcs.3.bio": {
+   "h": "3e06fe2b551e",
+   "t": "Oren Vale, clocktower ka dekhbhaal karne wala, soch-samajh kar ruk-ruk ke bolta hai aur purane tower ko aise treat karta hai jaise uski apni rai ho: “The old girl says…” Dost usse Clocktower Lantern Loft par milte hain."
+  },
+  "npcs.3.wants": {
+   "h": "c9e45e3d6b13",
+   "t": "Oren chahta hai ki gaon waale apne festival ka maza ek sthir, swagat bhari roshni mein lein, aur purani ghadi se itna bhaari kaam na karwayein."
+  },
+  "npcs.4.title": {
+   "h": "d7c5e494cc50",
+   "t": "Gaon ki magpie"
+  },
+  "npcs.4.personality": {
+   "h": "41677bf32207",
+   "t": "Jigyasu, chamakti cheezon ka deewana, aur jitna woh samajhta hai usse kam madadgaar."
+  },
+  "npcs.4.speechStyle": {
+   "h": "2714c0657fd7",
+   "t": "Ek tez “Kik!” aur phir churaya hua jumla, jo alag tone mein dohraya jaata hai."
+  },
+  "npcs.4.bio": {
+   "h": "2a2ca4a65ac0",
+   "t": "Pip gaon ki magpie hai: ek tez “Kik!” ke baad nayi tone mein churaya hua jumla, aksar aisi jagah se jahan se sab kuch achhi tarah dikhe. Dost use festival route ke aas-paas dekhte hain, jahan chamakti cheezein uski nazar se bachna mushkil hota hai."
+  },
+  "npcs.4.wants": {
+   "h": "38b57f955c37",
+   "t": "Pip ko dekhne ke liye interesting cheezein aur Christmas ki chahal-pahal dekhne ki ek cozy jagah chahiye—behtar hoga paas mein pinecone bhi ho."
+  },
+  "npcs.5.title": {
+   "h": "e00a195f5eed",
+   "t": "Hearthhall ka host"
+  },
+  "npcs.5.personality": {
+   "h": "6206eee3b357",
+   "t": "Ek shaant organiser jiske paas kambalon ka kabhi na khatam hone wala stock hai aur bekaar puns ke liye dil mein khaas jagah."
+  },
+  "npcs.5.speechStyle": {
+   "h": "6836115bd908",
+   "t": "Naram sawaal aur kabhi-kabhi aise wordplay jisse log groan karne lagen."
+  },
+  "npcs.5.bio": {
+   "h": "d3714dab662d",
+   "t": "Juniper Reed Hearthhall mein host karta hai, jahan kambal utni hi pakki tarah milte hain jitne pyaar se pooche gaye sawaal aur kabhi-kabhi groan-worthy pun. Gaon ke log jama hone ki taiyaari karte hain, toh dost Juniper ke warm welcome par bharosa kar sakte hain."
+  },
+  "npcs.5.wants": {
+   "h": "cd6716447e27",
+   "t": "Juniper chahta hai ki Christmas celebration mein sabko ghar jaisa lage, aur sabke liye kaafi warmth, jagah aur cheer ho."
+  },
+  "trickster.name": {
+   "h": "360f34dd92bf",
+   "t": "Friendly Flicker"
+  },
+  "trickster.pranks.0": {
+   "h": "ce2449463789",
+   "t": "Chupke se tool baskets par lage do be-nuksaan paper labels aapas mein badal deta hai, phir muskurate bulb ka chhota sa sketch chhod jaata hai."
+  },
+  "trickster.pranks.1": {
+   "h": "e5f66fe7e5c0",
+   "t": "Festival ke practice lantern par oon ka ek chhota muffler daalta hai aur kehta hai ki woh thand se kaanp raha tha."
+  },
+  "trickster.pranks.2": {
+   "h": "8185a68a09f2",
+   "t": "Cinnamon ki khushboo wale paper stars ka trail chhodta hai, jo clue ke bajaye cocoa station tak le jaata hai."
+  },
+  "days.0.title": {
+   "h": "2557c436fc26",
+   "t": "The Great Tangle"
+  },
+  "days.0.locationName": {
+   "h": "61e9bbc7d9d5",
+   "t": "Bellweather Square"
+  },
+  "days.0.event": {
+   "h": "132a453e8f58",
+   "t": "Dost pahunchte hain toh bazaar ke chajjon par barf ki halki parat hai aur har lantern shaam ki hawa mein jhool raha hai. Square ke beech wale pole ke ird-gird, festival ki saari lights ko ek bahut badi gaanth mein gundh diya gaya hai; ek golden bulb lagataar blink kar raha hai, jabki baaki dheemi, sharminda-si chatkh de rahe hain. Nell cinnamon buns ki tray lekar aati hai aur kehti hai, “Well, dear sparks, kam se kam yeh tangle mauke ke liye saj-dhaj kar aaya hai.”"
+  },
+  "days.0.goal": {
+   "h": "f889e6ee0815",
+   "t": "Bellweather Square ka survey karo, storehouse dhoondo, aur gaanth ke loops ko hilaaye bina uska pata lagana shuru karo."
+  },
+  "days.0.clue": {
+   "h": "29be72798edd",
+   "t": "Akela chamakta bulb gaanth ke baahari loop par hai, beech mein nahi. Strands ko ikattha karne ke baad aapas mein ghumaya gaya hai, aur koi bulb jaan-boojhkar nahi nikala gaya."
+  },
+  "days.0.twist": {
+   "h": "20e4e2a6f4b0",
+   "t": "Hawa ka jhonka pole ko hilaata hai aur tangle chhoti-si jhankaar se jawab deta hai. Mara ko uska copper spool neeche pada dikhta hai; uska khula sira gire hue post hook ke ird-gird fansa hai, jisse woh shak ke ghere mein aa jaati hai—jab tak dost dekhte hain ki wire abhi bhi bade salike se lapeta hua hai."
+  },
+  "days.0.vote.question": {
+   "h": "b5949bce48cd",
+   "t": "Doston ko apni pehli shaam ki energy kaise lagaani chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "8f7f8fe3fe51",
+   "t": "Gaanth ke baahari loop ko mark karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "bc86f2d057c3",
+   "t": "Group dikh rahe strand ke siron par dhyaan se tags laga deta hai, jisse kal ka kaam aasaan ho jaata hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "70a91c78ea25",
+   "t": "Ek zabardast jhatka laga kar dekho"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "41658976069d",
+   "t": "Gaanth cheenkhti hai, dost ladkhadaate hain, aur bilkul kuch bhi nahi sulajhta. Nell hausla badhane ke liye buns baantti hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "1b097d20a35e",
+   "t": "Lantern walk ke saath garam ho jao"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "ee6309b1eec3",
+   "t": "Gaon waale group ko square ke ird-gird le jaate hain aur festival route ke posts dikhate hain."
+  },
+  "days.0.activities.0.title": {
+   "h": "0bb52a9bbc21",
+   "t": "Storehouse ke Dhaage"
+  },
+  "days.0.activities.0.story": {
+   "h": "ba5807e9458a",
+   "t": "Pehle paanch dhaage uljhan se bachakar square ke bhare-pade storehouse mein laaye gaye. Chhoti si khidki par paale ki parat hai, aur crate ke dhakkanon ke dher ke paas kettle se seeti nikal rahi hai."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "ff07a023bcf4",
+   "t": "Timer khatam hone se pehle shared board par diye gaye paanch objects ko festival ke samaan ke beech dhoondo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "33fa253f4f54",
+   "t": "Storehouse mein diye gaye paanch light-festival objects dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "abb6c46670b7",
+   "t": "Do players ke liye, ek baar mein ek item highlight karo aur search ke liye thoda extra time do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "fe43c5f42cc1",
+   "t": "Chhe players ke liye, do search teams banao, extra samaan bikhrao, aur timer chhota rakho."
+  },
+  "days.0.activities.0.why": {
+   "h": "8cf311a10098",
+   "t": "Bachaye gaye dhaage ek bhare-pade storehouse mein hain, aur festival ka samaan lights ko samajhne mein madad kar sakta hai."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "d7401cf56bee",
+   "t": "Lakdi ka storehouse, paale se dhaki khidkiyan, gun-gunati kettle, crate ke dher, kundli maari rassi, aur rafters par jhoolti lantern ki roshni."
+  },
+  "days.0.activities.1.title": {
+   "h": "2c4fe9990b4f",
+   "t": "Uljhan ki Chamkili Aankh"
+  },
+  "days.0.activities.1.story": {
+   "h": "80bfedf2bd79",
+   "t": "Uljhan mein se ek bulb chamak raha hai, jaise use koi secret pata ho. Mara kehti hai ki isse pata lagana sabse aasaan ho sakta hai ki uljhan kahan se shuru hoti hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "22bcb1852a22",
+   "t": "Paheli padho aur us object ka naam type karo jiska ismein description hai. Spelling ke alag roop aur simple synonyms bhi accepted hain."
+  },
+  "days.0.activities.1.winText": {
+   "h": "6bb8779affb5",
+   "t": "Paheli ka jawab us object se do jo andhere mein chamakta hai aur jise handle se uthaya ja sakta hai."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "cf2a4a93bf65",
+   "t": "Do players ke liye, thode pause ke baad pehli line phir se dikhao."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "71179d83af5e",
+   "t": "Chhe players ke liye, sabse answer submit karwao, phir group ka final jawab chuno."
+  },
+  "days.0.activities.1.why": {
+   "h": "c56af0d58e43",
+   "t": "Uljhan ke baahari loop mein ek akela bulb blink kar raha hai, jo doston ko pehli nazar daalne ke liye ek chamkili shuruaat deta hai."
+  },
+  "days.0.activities.1.data.riddle": {
+   "h": "b8f7547e1e64",
+   "t": "Mere andar qaid hai nanha sa sooraj,\nAndhera jeete jahan, main jaaun roz.\nHandle pakdo, sheesha jagmagaaye,\nGirtee barf mein pairon ko raah dikhaaye."
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "6ccbc65a738e",
+   "t": "Yeh portable light hai, khud chhota sa bulb nahi."
+  },
+  "days.0.activities.2.title": {
+   "h": "b361bd03cfeb",
+   "t": "Lanterns Abhi Bhi Jal Rahi Hain"
+  },
+  "days.0.activities.2.story": {
+   "h": "ed708c4d3a9a",
+   "t": "Nell ne square ki jalti lanterns storehouse ki seedhiyon par jama ki hain, festival ki chhoti-chhoti candles ke beech. Sirf lanterns gino; candles decoys hain jo barf ke neeche lagbhag utni hi bright chamakti hain."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "82e15c30f0be",
+   "t": "Decoys ke beech lanterns gino aur number enter karo. Candles ko ignore karo."
+  },
+  "days.0.activities.2.winText": {
+   "h": "9fbe277791dd",
+   "t": "Group ki ginti seedhiyon par rakhi lanterns se match karti hai."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "161b094b9f02",
+   "t": "Do players ke liye, seedhiyon ko dobara dekhne ka mauka do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "b6f8bce415ef",
+   "t": "Chhe players ke liye, zyada bikhre hue samaan wala scene dikhao aur teams ko apni ginti compare karne do."
+  },
+  "days.0.activities.2.why": {
+   "h": "07f846c94799",
+   "t": "Square ki jalti lanterns dikhati hain ki dhaage uljhe hone ke bawajood, gaon ki Christmas ki saari roshni nahi bujhi hai."
+  },
+  "days.0.activities.2.data.question": {
+   "h": "d6a020c6cdaa",
+   "t": "Seedhiyon par kitni lanterns hain?"
+  },
+  "days.1.title": {
+   "h": "8b6b1e5e8e76",
+   "t": "Loops Ke Beech Ka Raasta"
+  },
+  "days.1.locationName": {
+   "h": "a7a28339cb09",
+   "t": "Lantern Shed aur Pine Gate"
+  },
+  "days.1.event": {
+   "h": "8a78ede8fb1a",
+   "t": "Subah tak storehouse ki khidkiyon par fern jaisi paale ki naqsh ban gayi hai, aur bachaye gaye dhaage chamak rahe hain jahan unki barf pighal chuki hai. Tavi ek crate par route map bichhata hai aur cheer karke kehta hai, “Kya mast sa puzzle hai!” tabhi Pip naam ki magpie brass ke teen clips cocoa mug mein gira deti hai. Pehle dhaage ka raasta lantern shed se, gaon ke posts ke beech se hote hue, wapas square tak trace kiya ja sakta hai."
+  },
+  "days.1.recap": {
+   "h": "ca685ef8bcd7",
+   "t": "Bellweather Square par tumne uljhan ka chamkila baahari loop dhoonda aur pehle dhaage bachaye, jabki gire hue post ke hook mein atki copper spool ne ek pal ke liye Mara ko shaqi bana diya. Doston ne dhaagon par nishaan lagaye aur gaon ke raaste ki pehli jhalak dekhi."
+  },
+  "days.1.goal": {
+   "h": "adc0193400e3",
+   "t": "Gaon ke posts ke beech pehle dhaage ka raasta trace karo aur map karo ki dhaage beech ke pole par kaise cross hote hain."
+  },
+  "days.1.clue": {
+   "h": "c497f8eb6eec",
+   "t": "Dhaagon ka original raasta shed se square, phir bell fountain, ribbon stall, pine arch, star window, aur frozen pond gate tak hai. Pattern clips har dhaage ko pehchaan dete hain, isliye poore bundle ko zor se kheenche bina uljhan kholi ja sakti hai."
+  },
+  "days.1.twist": {
+   "h": "9c78c11677c7",
+   "t": "Purane pole ke andar chhupa spring ek loop ko natakiya *boing* ke saath chhod deta hai. Tavi ka lantern hook barf se ludhak kar bahar aata hai, par uska chamkila scratch galat taraf hai, isliye usse uljhan nahi hui hogi. Pip hook chura leti hai, phir pinecone ke badle wapas kar deti hai."
+  },
+  "days.1.vote.question": {
+   "h": "b0eb5397ff22",
+   "t": "Group ko pehle kaunsa raasta suljhana chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "841e27abe82b",
+   "t": "Bell fountain wale dhaage se shuru karo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "94d1fa29d811",
+   "t": "Pehla dhaaga baaki dhaagon ko chhede bina khul jaata hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "30b7a3dae051",
+   "t": "Saari uljhan ek saath kholo"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "145c9eafd028",
+   "t": "Group khushi-khushi thodi gadbad kar deta hai aur thoda time kho deta hai, par sabko pata chal jaata hai ki kaunse loops dheele hain."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "791a344a4fed",
+   "t": "Tavi se har post par nishaan lagwao"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "a9b40f4e914f",
+   "t": "Kaam jaari rakhne se pehle Tavi poore raaste ke liye saaf-suthre, rang-birange tags bana deta hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "fa22eeaa35f6",
+   "t": "Ghar Ka Raasta Roshan Karo"
+  },
+  "days.1.activities.0.story": {
+   "h": "4e90fb54cefd",
+   "t": "Strand ka route barf mein khisakne waali path tiles ke neeche chhupa hai. Lantern Shed ki garam roshni waali khidki ek chhor par chamak rahi hai; doosre chhor par Bellweather Square hai."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "6c5465bb985f",
+   "t": "Lantern Shed se Bellweather Square tak route jodne ke liye path tiles ko ghumao ya khisakao. Grid ke beech se ek lagataar path poora karo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "a5ade45afb2a",
+   "t": "Lantern Shed ko Bellweather Square se ek bina-toote path ke saath jodo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "5d7f2e85e33c",
+   "t": "Do players ke liye, chhota aur kam uljha hua layout use karo aur solve karne ke liye extra time do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "8d47ef0af24a",
+   "t": "Chhe players ke liye, tile sections teams ko do, extra branches jodo, aur timer chhota rakho."
+  },
+  "days.1.activities.0.why": {
+   "h": "1d49452ea499",
+   "t": "Agar dost uska route samajhna chahte hain, toh strand ko Lantern Shed se wapas Bellweather Square tak follow karna hoga."
+  },
+  "days.1.activities.0.data.from": {
+   "h": "c112ad347564",
+   "t": "Lantern Shed"
+  },
+  "days.1.activities.0.data.to": {
+   "h": "61e9bbc7d9d5",
+   "t": "Bellweather Square"
+  },
+  "days.1.activities.1.title": {
+   "h": "a00a715197f9",
+   "t": "Kaunse Post Par Kaunsa Strand?"
+  },
+  "days.1.activities.1.story": {
+   "h": "a2d9f1fb0f28",
+   "t": "Tavi ke field notes mein har strand ka khaas pattern bataya gaya hai, jabki gaon ke posts ko unke paas rakhi cheez se pehchana jaata hai. Notes kinaaron se geele hain, par bilkul saaf padhne laayak hain."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "ad5f547b00f0",
+   "t": "Har strand pattern ko festival ke us post par drag karo jo usse alag pehchaan se match karta ho. Har pattern aur post ka sirf ek sahi jod hai."
+  },
+  "days.1.activities.1.winText": {
+   "h": "9b4aed5a276d",
+   "t": "Paanch strand patterns ko unke posts se match karo."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "f8239c6953fe",
+   "t": "Do players ke liye, misaal ke taur par ek matched pair dikhao."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "9f246cda0e1c",
+   "t": "Chhe players ke liye, teams banao aur har team ko pairs ka ek hissa do."
+  },
+  "days.1.activities.1.why": {
+   "h": "b8c6625db94a",
+   "t": "Har strand pattern ko uske post se match karne par group ko route suljhane ka ek sambhal kar tareeka milta hai, bina sab kuch ek saath kheenche."
+  },
+  "days.1.activities.1.data.theme": {
+   "h": "c6e285a24376",
+   "t": "Festival strand patterns aur unke nishaan waale posts"
+  },
+  "days.1.activities.1.data.pairs.0.a": {
+   "h": "8ae0ebdc9011",
+   "t": "Ek line mein teen sunehri ghantiyan"
+  },
+  "days.1.activities.1.data.pairs.0.b": {
+   "h": "47306f44597d",
+   "t": "Ghanti ke shape waale fountain ke paas ka post"
+  },
+  "days.1.activities.1.data.pairs.1.a": {
+   "h": "70dd66628e7f",
+   "t": "Har chauthe bulb par bandhi laal ribbon"
+  },
+  "days.1.activities.1.data.pairs.1.b": {
+   "h": "dd496a98451b",
+   "t": "Ribbon bechne waale stall ke paas ka post"
+  },
+  "days.1.activities.1.data.pairs.2.a": {
+   "h": "20220ef4f19e",
+   "t": "Do hare bulbs, phir ek sunehra"
+  },
+  "days.1.activities.1.data.pairs.2.b": {
+   "h": "575ffde35b53",
+   "t": "Pine-garland arch ke paas ka post"
+  },
+  "days.1.activities.1.data.pairs.3.a": {
+   "h": "16e76a575e18",
+   "t": "Pehle clip par ek nanha paper star"
+  },
+  "days.1.activities.1.data.pairs.3.b": {
+   "h": "9a908dd59350",
+   "t": "Star-shaped khidki ke paas ka post"
+  },
+  "days.1.activities.1.data.pairs.4.a": {
+   "h": "9b05d8f8688f",
+   "t": "Strand ke aakhir mein ek neeli glass bead"
+  },
+  "days.1.activities.1.data.pairs.4.b": {
+   "h": "02d35498e358",
+   "t": "Jami hui talaab ke gate ke paas ka post"
+  },
+  "days.1.activities.2.title": {
+   "h": "464c347b4347",
+   "t": "Crossing ka Sketch Banao"
+  },
+  "days.1.activities.2.story": {
+   "h": "e1e3fcc70fab",
+   "t": "Tavi barf mein beech ke pole ka sketch banata hai, phir charcoal ka ek tukda deta hai. Strands ko sahi order mein pole ke chaaron taraf se guzarna hoga, warna knot bas ek nayi chaal seekh lega."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "15941ee9e932",
+   "t": "Strands ko pole ke chaaron taraf se teen anchors ke beech banao: upar ka lantern hook, beech ka brass clip aur neeche ka laal post."
+  },
+  "days.1.activities.2.winText": {
+   "h": "f166e5c26fd0",
+   "t": "Aisa drawing submit karo jismein teen alag anchor points hon aur strands pole ke chaaron taraf se guzarti hon, bina ek hi anchor ko do baar cross kiye."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "037762fdec5c",
+   "t": "Do players ke liye, teen anchors ke nishaan waala ek simple pole outline do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "42fa7c886118",
+   "t": "Chhe players ke liye, pairs mein drawing banao, aur har pair ek strand route ke liye zimmedar ho."
+  },
+  "days.1.activities.2.why": {
+   "h": "7d41bb63d4c8",
+   "t": "Pole ke anchor points ka saaf sketch doston ko dikhata hai ki alag-alag strands uske chaaron taraf se kaise guzarti hain."
+  },
+  "days.1.activities.2.data.subject": {
+   "h": "4cc3cebc8258",
+   "t": "Beech ke pole ke chaaron taraf se guzarti festival light strands"
+  },
+  "days.1.activities.2.data.features.0": {
+   "h": "703dc6503c98",
+   "t": "Ek lamba beech ka pole"
+  },
+  "days.1.activities.2.data.features.1": {
+   "h": "fa2252627fe0",
+   "t": "Upar ka ek lantern hook"
+  },
+  "days.1.activities.2.data.features.2": {
+   "h": "5e2b70eb5c81",
+   "t": "Beech ka ek brass clip"
+  },
+  "days.1.activities.2.data.features.3": {
+   "h": "7ebcfb440eae",
+   "t": "Neeche ka ek laal post anchor"
+  },
+  "days.1.activities.2.data.features.4": {
+   "h": "5125a8518de5",
+   "t": "Anchors ke beech se guzarti teen alag strands"
+  },
+  "days.2.title": {
+   "h": "cf9f103c3e18",
+   "t": "Woh Rang Jo Khamosh Ho Gaye"
+  },
+  "days.2.locationName": {
+   "h": "2bf55f8ba72e",
+   "t": "Clocktower Lantern Loft"
+  },
+  "days.2.event": {
+   "h": "3b67bdbb6589",
+   "t": "Clocktower loft mein pine sap aur garam dhool ki khushboo hai, aur uski paale se dhaki khidkiyon se dopahar ki dhoop halki shahad jaisi lagti hai. Tower ki khidki se Oren ko yaad hai ki usne teen rang ek ke baad ek bujhte dekhe the, lekin woh zor dekar kehta hai ki purani ghadi ki “meri yaad se zyada achhi memory hai.” Neeche Nell festival ki dhun gungunati hai, aur bachayi hui taaron ki ladiyan teen halki, galat kram mein timtimaati hain."
+  },
+  "days.2.recap": {
+   "h": "51a31918fd82",
+   "t": "Tumne lantern shed se gaon ke posts tak ka raasta trace kiya aur jaana ki taaron ki ladiyon ke patterns unki jagah kaise pehchaan batate hain. Spring-loaded loop se ek ladi aasani se nikal gayi, aur pata chala ki Tavi ka lantern hook bas extra chamak ka ek beqasoor sa tukda tha."
+  },
+  "days.2.goal": {
+   "h": "d2886f853f96",
+   "t": "Bulbs ke kharab hone ke pattern ko samajhne ke liye tower ke observations aur gaon ke records ka istemaal karo."
+  },
+  "days.2.clue": {
+   "h": "c0d16f160c93",
+   "t": "Toote hue bulbs clocktower loft mein rakhe hain. Bulbs is kram mein kharab hue: green timtimaya, blue ki roshni dheemi hui, red kharab hua, aur aakhir mein gold bujh gaya; pattern se lagta hai ki bulbs ghis chuke the, taar nahi kate the."
+  },
+  "days.2.twist": {
+   "h": "8cab6470117a",
+   "t": "Oren ko loft ki seedhi ke paas bell cord milti hai aur woh maanta hai ki usne apni khidki mein lantern latkane ke liye udhaar li thi. Yeh kabhi bhi lights se judi nahi thi. Woh sharminda sa jhukkar maafi maangta hai, aur ghadi manzoori mein ek baar tik karti hai—shayad kyunki use bhi shaamil kiya jaana pasand hai."
+  },
+  "days.2.vote.question": {
+   "h": "2e43608b3cd8",
+   "t": "Doston ko purane bulbs ke saath kya karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "15f21a6d4081",
+   "t": "Kharab bulbs ko saboot ke taur par sambhaal kar rakho"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "a2fb5fb1f997",
+   "t": "Mara har bulb par uska rang aur kharab hone ka kram likhkar shared board par laga deti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "b2f0a6b0f7eb",
+   "t": "Unhe turant badal do"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "a6c0204bd8c1",
+   "t": "Group ko pata chalta hai ki sahi replacements abhi bhi chahiye, lekin Mara sockets ko surakshit tareeke se chhaant leti hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "a07d844233bf",
+   "t": "Ghadi se salah maango"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "84530f34cc4e",
+   "t": "Ghadi ek baar tik karti hai. Oren iska matlab batata hai: “shayad loft check karo.”"
+  },
+  "days.2.activities.0.title": {
+   "h": "4fb94f8c6114",
+   "t": "Rangon ka pattern bajao"
+  },
+  "days.2.activities.0.story": {
+   "h": "941df534cf5f",
+   "t": "Mara ne bulbs ki nakal karne ke liye rang-birange chimes jode hain. Har round mein ek aur sur judta hai, aur doston ko badhte pattern ko dohrakar kharabi ka kram pehchanna hai."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "f16d2097fd87",
+   "t": "Toote hue bulbs ke rang jaanne ke liye badhte hue rang-birange chimes ke sequence ko kram mein dohrao."
+  },
+  "days.2.activities.0.winText": {
+   "h": "7716e8c8815c",
+   "t": "Chimes ke poore paanch-round sequence ko sahi tarah dohrao."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "a992dcef1290",
+   "t": "Do players ke liye, chhote pattern se shuru karo aur har round mein ek baar phir se khelne do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "b6d80394ebe4",
+   "t": "Chhe players ke liye, rounds dohrane ki baari lo aur jawab dene ka timer chhota rakho."
+  },
+  "days.2.activities.0.why": {
+   "h": "89da392ddd2a",
+   "t": "Rang-birange chimes doston ko bulbs mein aaye badlaav compare karne aur unka kram yaad rakhne ka tareeka dete hain."
+  },
+  "days.2.activities.1.title": {
+   "h": "48e63f5c56fa",
+   "t": "Bulbs kab bujhe"
+  },
+  "days.2.activities.1.story": {
+   "h": "53a27b5a028a",
+   "t": "Oren ne reports ko is hisaab se chhaanta hai ki gaon waalon ne kya dekha, na ki yeh ki ghatnayein kab hui. Clues ko diye gaye kram mein, sabse pehle blackout se lekar sabse aakhri tak rakho."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "469f23d915d1",
+   "t": "Prompt ke din ke waqt wale rule ka istemaal karke, bulb ke chaar clues ko sabse pehle se sabse aakhri tak kram mein rakho."
+  },
+  "days.2.activities.1.winText": {
+   "h": "233daf766ec2",
+   "t": "Clues ko subah se raat tak kram mein rakho."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "9392f0f2d168",
+   "t": "Do players ke liye, chhaantte waqt din ke waqt ke labels dikhte rehne do."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "d83e6abcb05a",
+   "t": "Chhe players ke liye, har team se do clues kram mein rakhwao, phir poora sequence jodkar check karo."
+  },
+  "days.2.activities.1.why": {
+   "h": "78f545225f75",
+   "t": "Reports ko waqt ke kram mein rakhne se group ko lights kaise bujhi, iski bharosemand tasveer banane mein madad milti hai."
+  },
+  "days.2.activities.1.data.prompt": {
+   "h": "4e2754d610e9",
+   "t": "Reports galat kram mein di gayi hain. Unhe diye gaye waqt ke hisaab se, sabse pehle se sabse aakhri tak lagao: subah, dopahar, shaam dhalna, raat."
+  },
+  "days.2.activities.2.title": {
+   "h": "04b8faf05b17",
+   "t": "Taar mein paighaam"
+  },
+  "days.2.activities.2.story": {
+   "h": "6df746aac80d",
+   "t": "Murda taar ke do coils ke beech kagaz ki ek patti phansi hui hai, barf se mehfooz. Mara pehchaan leti hai ki yeh purane repair tags par istemaal hone wala seedha-sa ulta cipher hai."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "52b900d16619",
+   "t": "Ulta karne wale clue ka istemaal karke uljha hua message decode karo. Server chune gaye cipher type ke mutabik message encode karta hai."
+  },
+  "days.2.activities.2.winText": {
+   "h": "6345a66681fd",
+   "t": "Yeh jaanne ke liye message decode karo ki toote hue bulbs kahan rakhe hain."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "b2a3490f5324",
+   "t": "Do players ke liye, ek chhote word ko ulta karne ka chhota sa example dikhao."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "151514af3076",
+   "t": "Chhe players ke liye, message ko hisson mein baanto aur decoded words compare karo."
+  },
+  "days.2.activities.2.why": {
+   "h": "32180d6d3fc1",
+   "t": "Purane repair-tag cipher se ek kaam ka clue milta hai ki replacement bulbs dhoondhne ke liye doston ko kahan dekhna chahiye."
+  },
+  "days.2.activities.2.data.hint": {
+   "h": "c5638cac33eb",
+   "t": "Har word ko ek-ek letter karke peeche se padho."
+  },
+  "days.3.title": {
+   "h": "32f62bcc735a",
+   "t": "Extra Bulb ki Uljhan"
+  },
+  "days.3.locationName": {
+   "h": "d1a210811203",
+   "t": "Mirrorfrost Rink"
+  },
+  "days.3.event": {
+   "h": "e89a646061fb",
+   "t": "Mirrorfrost Rink par jami hui jheel neele sheeshe ki chaadar jaisi chamakti hai, aur kinaare par lantern hilte-dulte hain. Juniper bulb-maker ki recipe ko muffler-lined dibbe mein laati hai, jabki Nell festival ke lubhaavne samaan ki table lagati hai aur kehti hai, “Hum light socket mein bilkul bhi cinnamon bun nahi daal rahe, pyaare sparks.” Aakhri baar switch on karne se pehle replacement bulbs banane, ikattha karne aur check karne honge."
+  },
+  "days.3.recap": {
+   "h": "59ae27a5d5c7",
+   "t": "Clocktower loft se tumne jaana ki bulbs ek sequence mein kharab hue the aur purane bulbs wahin rakhe mile; saboot se laga ki bulbs ghis chuke the, taar nahi kate the. Oren ka udhaar liya hua bell cord tower ka alag aur beqasoor maamla nikla."
+  },
+  "days.3.goal": {
+   "h": "6bca0cd5b023",
+   "t": "Sahi replacement bulbs taiyaar karo aur check karo ki dost festival ki light strings repair karne ke liye ready hain."
+  },
+  "days.3.clue": {
+   "h": "0a5dc6779802",
+   "t": "Replacement bulbs ready hain, aur purani strings kharab bulbs ki wajah se fail hui thi, kisi chhedchhaad ki wajah se nahi. Sirf ajeeb lagne wale saboot—ek spool, ek hook, ek cord, aur icing—har ek dost ya gaon waalon ke kisi harmless kaam se juda hai."
+  },
+  "days.3.twist": {
+   "h": "ba32027c288c",
+   "t": "Juniper maanta hai ki unhone surprise lantern arch ke liye hall ke cupboard mein kuch spare bulbs chhupa kar rakhe the. Chhupa hua stock safe hai aur kuch extra spares bhi mil jaate hain, lekin iska khulaasa hote hi sab ek saath bol padte hain, “Tumhare paas itni der se bulbs the?” Juniper arch ko festival ka grand finale banane ka offer karta hai."
+  },
+  "days.3.vote.question": {
+   "h": "ed55266e16f6",
+   "t": "Dost Juniper ke surprise lantern arch ka kya karein?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "32de9d594214",
+   "t": "Ise finale ka centre banao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "068abb1d28d2",
+   "t": "Arch ko square mein le jaaya jaata hai, jahan sab iske neeche ikattha ho sakte hain."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "7c82170975c2",
+   "t": "Ise repair station banao"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "afc238a7fd09",
+   "t": "Arch replacement bulbs lagane ke liye ek roshan, saaf-suthri workspace ban jaata hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "486cc02dac46",
+   "t": "Ise Pip ko de do"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "269827d94dda",
+   "t": "Pip ko lantern ke liye ek chhota sa perch milta hai aur woh turant ribbon mein ghosla banane ki koshish karta hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "bc4610ae9c7f",
+   "t": "Maker ke Teen Ingredients"
+  },
+  "days.3.activities.0.story": {
+   "h": "5312df84c16b",
+   "t": "Juniper ke note mein naye bulbs banane ki ek simple recipe hai, lekin worktable par chamakdaar decoys ka dher laga hai. Sirf wahi cheezein chuno jinka clue mein naam hai."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "0ba0252a9968",
+   "t": "Recipe clue se match karne wale ingredients chuno. Teen sahi choices hain; baaki materials lubhaane wale hain, par kaam ke nahi."
+  },
+  "days.3.activities.0.winText": {
+   "h": "7e2d46ce0523",
+   "t": "Sirf wahi materials chuno jinka maker ke note mein zikr hai."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "22b2e271af34",
+   "t": "Do players ke liye, ek baar mein ek ingredient category reveal karo: shell, conductor, phir heat source."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "33cfa5e10350",
+   "t": "Chhe players ke liye, teams banao aur har team ko recipe clue ka alag hissa do."
+  },
+  "days.3.activities.0.why": {
+   "h": "8258a34d5d5b",
+   "t": "Juniper ka maker’s note doston ko bulbs banane ke liye zaroori materials tak pahunchata hai, jinse strings phir se roshan ho sakti hain."
+  },
+  "days.3.activities.0.data.prompt": {
+   "h": "690d88444bae",
+   "t": "Maker’s note kehta hai: “Ek saaf shell, current ke liye copper ka raasta, aur glow test karne ke liye halki garam ember. Koi painted shell nahi, paper decoration nahi, aur thanda patthar nahi.”"
+  },
+  "days.3.activities.0.data.clue": {
+   "h": "518484294b70",
+   "t": "Saaf shell, copper conductor, aur halka garam test source chuno."
+  },
+  "days.3.activities.1.title": {
+   "h": "75175f1c5a54",
+   "t": "Rink Ke Upar Bulbs"
+  },
+  "days.3.activities.1.story": {
+   "h": "a6892165dc17",
+   "t": "Replacement bulbs ko padded chhote parcels mein pack karke testing gantry se neeche chhoda jaata hai. Badkismati se, bekaar wire ke loops bhi unke saath girte hain—bilkul aise jaise party streamers, bas zyada hi bekaar."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "4a146504db11",
+   "t": "Girne wale replacement bulbs pakadne ke liye idhar-udhar jao aur girti hui bekaar wire ki gaanthon se bacho. Time khatam hone se pehle target number mein bulbs pakdo."
+  },
+  "days.3.activities.1.winText": {
+   "h": "aaa6971bb7f9",
+   "t": "18 replacement bulbs pakdo aur bekaar wire ki gaanthon se bacho."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "86fb87f8252e",
+   "t": "Do players ke liye, target 12 kar do aur timer badha do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "bad61fd60a2d",
+   "t": "Chhe players ke liye, teen catching lanes mein baanto, target 24 kar do, aur timer kam kar do."
+  },
+  "days.3.activities.1.why": {
+   "h": "0937beac5d40",
+   "t": "Repairs jaari rakhne se pehle replacement bulbs ko testing gantry se group tak sambhal kar pahunchana hoga."
+  },
+  "days.3.activities.2.title": {
+   "h": "438c7b2d66ae",
+   "t": "Festival Ki Roshni Ka Check"
+  },
+  "days.3.activities.2.story": {
+   "h": "ad5c64e736c4",
+   "t": "Mara ne naye bulbs ke paas gaon ke notes rakh diye hain. Kuch sawaal pakka kar denge ki group central pole par wapas chadhne se pehle sabko repair samajh aa gaya hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "59cf8e68998c",
+   "t": "Ab tak ke clues aur lights kaise kaam karti hain, unke basis par sawaalon ke jawaab do."
+  },
+  "days.3.activities.2.winText": {
+   "h": "ea0f1e894bec",
+   "t": "Paanch mein se kam se kam chaar sawaalon ke sahi jawaab do."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "9273d0542c1d",
+   "t": "Do players ke liye, har jawaab se pehle teams ko ek baar discuss karne do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "3ed196a391c1",
+   "t": "Chhe players ke liye, baari-baari se jawaab do aur har player ko ek sawaal do."
+  },
+  "days.3.activities.2.why": {
+   "h": "ca530ef10fcf",
+   "t": "Gaon ke repair notes dobara dekhne se sabko agle steps surakshit tareeke se aur raasta dhyaan mein rakhkar karne mein madad milti hai."
+  },
+  "days.3.activities.2.data.questions.0.q": {
+   "h": "23d26ac2e2bf",
+   "t": "Toote hue bulbs kahan rakhe gaye the?"
+  },
+  "days.3.activities.2.data.questions.0.options.0": {
+   "h": "ab1af249f4b1",
+   "t": "Clocktower loft mein"
+  },
+  "days.3.activities.2.data.questions.0.options.1": {
+   "h": "61fc464a30f7",
+   "t": "Jami hui jheel ke neeche"
+  },
+  "days.3.activities.2.data.questions.0.options.2": {
+   "h": "b1084df04c39",
+   "t": "Nell ke oven ke andar"
+  },
+  "days.3.activities.2.data.questions.0.options.3": {
+   "h": "0a9519f522ed",
+   "t": "Jungle ke gate mein"
+  },
+  "days.3.activities.2.data.questions.0.explain": {
+   "h": "6709933d8122",
+   "t": "Ulte wire message mein “BULBS IN LOFT” likha tha, aur doston ko woh clocktower loft mein mile."
+  },
+  "days.3.activities.2.data.questions.1.q": {
+   "h": "e9b1970a2c9a",
+   "t": "Kaunse rang ka bulb sabse pehle flicker hua?"
+  },
+  "days.3.activities.2.data.questions.1.options.0": {
+   "h": "c57604db5869",
+   "t": "Golden"
+  },
+  "days.3.activities.2.data.questions.1.options.1": {
+   "h": "933bf21afdd5",
+   "t": "Hara"
+  },
+  "days.3.activities.2.data.questions.1.options.2": {
+   "h": "7d44bc449c2a",
+   "t": "Neela"
+  },
+  "days.3.activities.2.data.questions.1.options.3": {
+   "h": "cc9db3a79557",
+   "t": "Laal"
+  },
+  "days.3.activities.2.data.questions.1.explain": {
+   "h": "063dbfef4c06",
+   "t": "Subah sabse pehli report aayi ki hara bulb timtima raha tha."
+  },
+  "days.3.activities.2.data.questions.2.q": {
+   "h": "6745303f8352",
+   "t": "Replacement bulbs kin teen materials se bante hain?"
+  },
+  "days.3.activities.2.data.questions.2.options.0": {
+   "h": "91c4a3961be7",
+   "t": "Paper, barf, aur dalchini"
+  },
+  "days.3.activities.2.data.questions.2.options.1": {
+   "h": "f1dd6a527079",
+   "t": "Saaf glass, copper wire, aur ek halka garam angara"
+  },
+  "days.3.activities.2.data.questions.2.options.2": {
+   "h": "1c6ad782e469",
+   "t": "Rang kiya hua glass, ribbon, aur jheel ka paani"
+  },
+  "days.3.activities.2.data.questions.2.options.3": {
+   "h": "000f49d0457b",
+   "t": "Pinecone, ghanti, aur candle wax"
+  },
+  "days.3.activities.2.data.questions.2.explain": {
+   "h": "ef81e8cd9e1d",
+   "t": "Juniper ke maker note mein saaf shell, copper path, aur test ke liye halki garam source ki zaroorat likhi hai."
+  },
+  "days.3.activities.2.data.questions.3.q": {
+   "h": "9577cfc992d4",
+   "t": "Bulb badalne se pehle sabse safe pehla step kya hai?"
+  },
+  "days.3.activities.2.data.questions.3.options.0": {
+   "h": "67d84ef80790",
+   "t": "Wire ko zor se kheencho"
+  },
+  "days.3.activities.2.data.questions.3.options.1": {
+   "h": "ba9f87e1868d",
+   "t": "Socket mein cocoa daalo"
+  },
+  "days.3.activities.2.data.questions.3.options.2": {
+   "h": "f859af612185",
+   "t": "Pakka karo ki light strand switch off hai"
+  },
+  "days.3.activities.2.data.questions.3.options.3": {
+   "h": "71170710d16b",
+   "t": "Light strand ko geeli shaakh se latkao"
+  },
+  "days.3.activities.2.data.questions.3.explain": {
+   "h": "2d0e02419619",
+   "t": "Bulb badalne se pehle hamesha light strand switch off karo."
+  },
+  "days.3.activities.2.data.questions.4.q": {
+   "h": "f26819ac96b4",
+   "t": "Route par pine arch ke baad kaunsa post aata hai?"
+  },
+  "days.3.activities.2.data.questions.4.options.0": {
+   "h": "648bec0015b9",
+   "t": "Ghanti wala fountain"
+  },
+  "days.3.activities.2.data.questions.4.options.1": {
+   "h": "5b9e8cdd39e5",
+   "t": "Taare wali khidki"
+  },
+  "days.3.activities.2.data.questions.4.options.2": {
+   "h": "af9dd3567546",
+   "t": "Lantern shed"
+  },
+  "days.3.activities.2.data.questions.4.options.3": {
+   "h": "2beb9597fb11",
+   "t": "Ribbon stall"
+  },
+  "days.3.activities.2.data.questions.4.explain": {
+   "h": "585139d91b55",
+   "t": "Route pine arch se star window tak jaata hai, phir frozen pond gate tak."
+  },
+  "days.4.title": {
+   "h": "705a63123ebe",
+   "t": "Poora Gaon Jagmaga Utha"
+  },
+  "days.4.locationName": {
+   "h": "77558cb12e24",
+   "t": "Hearthhall aur Festival Square"
+  },
+  "days.4.event": {
+   "h": "e45c347b72aa",
+   "t": "Shaam tak har strand suljha kar apne sahi raaste par bichha diya jaata hai, aur naye bulbs apne sockets mein shahad ki boondon jaise chamakte hain. Hearthhall ki khidkiyan barf ke saamne jagmagaati hain, cocoa ki bhaap chhat ki lakdiyon ke neeche ghoomti hai, aur square ke upar hara aurora lehrata hai. Phir Nell apne muffler wale haath utha kar pukarti hai, “Pyaari sparks—beat par, sab saath!”"
+  },
+  "days.4.recap": {
+   "h": "d8bcd1b6d6ed",
+   "t": "Mirrorfrost Rink par, tumne replacement bulbs taiyaar kiye, testing gantry se unhe jama kiya, aur repair notes saath milkar check kiye. Juniper ne ek surprise lantern arch bhi dikhaya, jisse gaon ke celebration ke liye ek roshan milne ki jagah ban gayi."
+  },
+  "days.4.goal": {
+   "h": "1d4ed26f5073",
+   "t": "Gaon ko saath lao, restored festival lights jalao, aur unke neeche jashn manao."
+  },
+  "days.4.clue": {
+   "h": "8450c0b930d2",
+   "t": "Raaz sulajh gaya: lights ko repair aur route check ke liye jama kiya gaya tha, phir central pole ka spring-loaded loop khul gaya aur strands buri tarah ulajh gaye. Purane bulbs ek ke baad ek kharaab hue; kisi ne festival ko sabotage nahi kiya. Tavi ka jhootha daawa uljhi hui yaad thi, confession nahi."
+  },
+  "days.4.twist": {
+   "h": "2faec227c584",
+   "t": "Dost saath milkar lights switch on karte hain. Lantern shed se frozen pond gate tak har strand ek sunehri chamak ke saath jal uthti hai, aur square ke upar arch jagmagaata hai. Pip, Mara ka churaaya hua button uske cocoa mein gira deta hai, Nell buns ko “bijli jitne zabardast” kehti hai, aur sab hanste hain, jab aakhirkaar gaon mein festival shuru hota hai."
+  },
+  "days.4.vote.question": {
+   "h": "62e4da670065",
+   "t": "Hearthglow ko saalon baad pehle poori tarah roshan festival ka jashn kaise manana chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "a88c30e5e58d",
+   "t": "Lantern procession aage le jao"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "6a4f7e8b5cee",
+   "t": "Dost aur gaon waale restored route par parade karte hain, jagmagati strands ke neeche Nell ka chant gaate hue."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "db1e3aa1995f",
+   "t": "Cocoa aur bun ki daawat rakho"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "d53285f72db2",
+   "t": "Square mein dalchini ki khushboo, cocoa ki bhaap, aur dost ek doosre ko kahaaniyan sunaate hue goonj uthte hain."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "b72ebe7edcb2",
+   "t": "Pip ko pehla switch do"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "68fe36ab4f14",
+   "t": "Pip switch par chonch maarta hai, lights se chonk jaata hai, aur festival ka anichhuk mascot ban jaata hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "f5aad4cb4f93",
+   "t": "Switch-On Chant"
+  },
+  "days.4.activities.0.story": {
+   "h": "a0f6324b10ce",
+   "t": "Nell purana festival chant aage le jaati hai, jab har group strand ke switch ke paas khada hota hai. Timing pakki honi chahiye, taaki saari lights ek saath jalein—ek-ek strand karke nahi, jaise neend mein doobi fireflies."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "013447021d61",
+   "t": "Naam liye gaye chant ki beat ke saath tap karo. Festival lights ko synchronise karne ke liye beat par kaafi taps lagao."
+  },
+  "days.4.activities.0.winText": {
+   "h": "4b3bb535819c",
+   "t": "16 beats mein se kam se kam 12 beats sahi waqt par hit karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "8ef533a5bcc1",
+   "t": "Do players ke liye, 10 beats use karo aur tempo dheema rakho."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "b5521b7dd228",
+   "t": "Chhe players ke liye, do groups mein teen-teen players baanto, 16 beats rakho, aur timing window thodi chhoti rakho."
+  },
+  "days.4.activities.0.why": {
+   "h": "d20cfd28096e",
+   "t": "Nell ka purana festival chant, doston ko strands ko milkar roshan karne ke liye ek shared beat deta hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "3ef1717f92e6",
+   "t": "Nell ka Lantern-Roshni Wala Chant"
+  },
+  "days.4.activities.1.title": {
+   "h": "cc63a168f4b7",
+   "t": "Aakhri Sequence"
+  },
+  "days.4.activities.1.story": {
+   "h": "4c724016d45d",
+   "t": "Jab strands test ho rahe hain, har gaon waala final switch-on order ke baare mein ek daawa karta hai. Ek daawa clues se takraata hai: chimes mein record kiya gaya colour sequence aur bulbs ke fail hone ka order."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "7bfa5f070b5e",
+   "t": "Ek jhooth dhoondo. Bulb sequence green, blue, red, gold hai."
+  },
+  "days.4.activities.1.winText": {
+   "h": "4da9bee8f319",
+   "t": "Woh ek statement pehchaano jo record kiye gaye bulb sequence se match nahi karta."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "4232a01dc891",
+   "t": "Do players ke liye, statements ke saath hi pakka sequence dikhao."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "7230282ee31f",
+   "t": "Chhe players ke liye, har player ko ek statement do, phir contradiction par vote karo."
+  },
+  "days.4.activities.1.why": {
+   "h": "4a457c3ae1c9",
+   "t": "Gaon waalon ke statements ko record kiye gaye bulb sequence se compare karne se group ko final switch-on order yaad rakhne mein madad milti hai."
+  },
+  "days.4.activities.1.data.suspects.0.statement": {
+   "h": "3cd7c04bbb05",
+   "t": "Green bulb, blue bulb ke dheema padne se pehle flicker hua."
+  },
+  "days.4.activities.1.data.suspects.1.statement": {
+   "h": "aa801ac1a20e",
+   "t": "Blue bulb ke dheema padne ke baad red bulb bujh gaya."
+  },
+  "days.4.activities.1.data.suspects.2.statement": {
+   "h": "8fcb55b69041",
+   "t": "Gold bulb fail hone wala aakhri colour tha."
+  },
+  "days.4.activities.1.data.suspects.3.statement": {
+   "h": "18b0b737dbc5",
+   "t": "Green bulb ke flicker hone se pehle blue bulb fail hua."
+  },
+  "days.4.activities.1.data.reveal": {
+   "h": "7d0f6de8247f",
+   "t": "Record kiya gaya order green, blue, red, gold hai. Mara, Nell, aur Oren isse sehmat hain; Tavi pehle do colours ka order ulta karta hai. Tavi batata hai ki madad karne ki jaldi mein unse do notes mix up ho gaye, unhone tangle nahi kiya tha."
+  },
+  "days.4.activities.2.title": {
+   "h": "2e12bc9ce9eb",
+   "t": "Roshniyon ke Neeche Ek Toast"
+  },
+  "days.4.activities.2.story": {
+   "h": "dda784458a2b",
+   "t": "Naya lantern arch tayyar hai, aur gaon waale kandhe se kandha mila kar uske neeche jama hote hain. Switches chalu karne se pehle, Juniper doston ko raat ka pehla toast dene ke liye bulati hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "e109ad96816b",
+   "t": "Gaon ko lights chalu karne ke liye invite karta hua ek toast likho. Iska faisla festive welcome, dosti aur jashn manane ke saaf invitation par hoga."
+  },
+  "days.4.activities.2.winText": {
+   "h": "d4995f23300f",
+   "t": "Kam se kam 8 words ka toast bhejo, jo gaon ka swagat kare, doston ke teamwork ka jashn manaye, aur sabko lights ka maza lene ke liye invite kare."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "e9c1f3471769",
+   "t": "Do players ke liye, toast saath milkar likho aur extra time do."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "e8032be86737",
+   "t": "Chhe players ke liye, final toast bhejne se pehle har player ek phrase de."
+  },
+  "days.4.activities.2.why": {
+   "h": "8bff9485df83",
+   "t": "Juniper ke lantern arch ke neeche diya gaya toast, doston aur gaon waalon ko ek saath jashn manane ka garamjoshi bhara invitation deta hai."
+  },
+  "days.4.activities.2.data.prompt": {
+   "h": "2375d1da67f1",
+   "t": "Sabko milkar Hearthglow ki festival lights chalu karne ke liye invite karta hua ek chhota sa jashn wala toast do."
+  },
+  "days.4.activities.2.data.criteria": {
+   "h": "3f874448d117",
+   "t": "Toast gaon ka swagat karta hai, dosti ya teamwork ka jashn manata hai, aur sabko saath milkar lights ka maza lene ke liye saaf taur par invite karta hai."
+  },
+  "finale.winText": {
+   "h": "f436ba4b43e6",
+   "t": "Strands sahi jagah laga diye gaye, kharab bulbs badal diye gaye, aur gaon waale milkar chant kar rahe hain—Hearthglow ki festival lights rangon se jagmaga uthti hain. Dost Juniper ke arch ke neeche pehli lantern procession ki aguvai karte hain, aur square barfili raat mein der tak chamakta rehta hai."
+  },
+  "finale.softLoseText": {
+   "h": "832febce938e",
+   "t": "Lights phir se jal uthi hain, lekin final sequence thoda gadbad shuru hota hai: ek strand der se blink karta hai aur lantern arch aise flicker karta hai, jaise koi joke suna raha ho. Dost hanste hain, milkar timing theek karte hain, aur ek garam, thodi imperfect roshni ke neeche jashn manate hain."
+  },
+  "rewards.0": {
+   "h": "74bb1a677ba6",
+   "t": "Lantern Listener muffler cosmetic"
+  },
+  "rewards.1": {
+   "h": "9e3488955a4f",
+   "t": "Golden Chime badge"
+  },
+  "rewards.2": {
+   "h": "49b1fce1eac5",
+   "t": "Tangled Lights photo-frame border"
+  },
+  "rewards.3": {
+   "h": "f5f088381f6a",
+   "t": "Cinnamon Glow lantern trail"
+  }
+ }
+}

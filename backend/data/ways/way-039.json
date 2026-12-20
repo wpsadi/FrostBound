@@ -1,0 +1,759 @@
+{
+  "id": 39,
+  "title": "The Musical Box Melody",
+  "theme": "light",
+  "tagline": "Five days, one unfinished tune, and a gift that’s been waiting for the right friends.",
+  "setting": {
+    "name": "Hearthglass Village",
+    "description": "A snug mountain village where every windowsill wears a fringe of frost, lanterns sway over the market, and the old Snowglass Manor has more music boxes than coat hooks. Friends gather here each Christmas to share a candlelit carol supper and exchange small, thoughtful gifts."
+  },
+  "hook": "On the first evening of the Christmas gathering, the oldest music box in Snowglass Manor winds itself and plays a tune nobody recognises—then stops just before its final note. The box belonged to the village’s beloved toymaker, Marnie Bell, who left it in the manor with a note saying it would reveal its secret only when played by friends. Over five days, you’ll trace the scattered melody through market cards, clockwork gears, and familiar carols. The gathering begins in five days, and the box’s long-hidden gift is meant for everyone who helped finish the song.",
+  "premise": {
+    "who": "You and your friends have gathered in Hearthglass Village for Christmas, ready to share a candlelit carol supper and small, thoughtful gifts. On your first evening at Snowglass Manor, its oldest music box plays an unfamiliar tune—then stops just short of the end.",
+    "stakes": "If the melody stays unfinished, the gathering may begin without the music it was meant to bring. A long-awaited gift for everyone who helped finish the song is also waiting somewhere in the tune.",
+    "goal": "Over five days, follow the unfinished melody from the manor through market cards, clockwork gears and familiar carols. Bring your discoveries together so the friends can finish the song at the Christmas gathering."
+  },
+  "cast": [
+    {
+      "name": "Ludo",
+      "who": "One of the tower’s three clockkeepers, Ludo offers a memory of the tune for the friends to compare with the recovered cards."
+    },
+    {
+      "name": "Merrit",
+      "who": "A clockkeeper at the tower, Merrit shares a recollection of the melody’s opening notes with the friends."
+    }
+  ],
+  "palette": {
+    "sky": "#C5D9E8",
+    "accent": "#B94136",
+    "glow": "#F5C96B"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Tune Tokens",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "the-tune-reader",
+      "name": "The Tune-Reader",
+      "ability": "Once per day, ask the manor’s old music box for a free hint on any activity; its lid gives a helpful little click.",
+      "abilityKind": "reveal",
+      "emoji": "🎼",
+      "bestFor": "Friends who love a nudge towards the next note.",
+      "storyRole": "You’re the friend who listens for what a tune is trying to say, even when the music box goes quiet. Your knack for asking it for a nudge helps the group keep the melody in mind."
+    },
+    {
+      "id": "the-market-mixer",
+      "name": "The Market Mixer",
+      "ability": "Once per day, ask three extra NPC questions; people are especially chatty when you compliment their wares.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy interviewing the village.",
+      "storyRole": "You’re the group’s easygoing question-asker, quick with a kind word for a stallholder’s wares. That warmth helps conversations at the busy music market find their rhythm."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, take a cosy break together to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that a puzzle is easier after cocoa.",
+      "storyRole": "You’re the friend who notices when cold fingers and puzzle faces need a cocoa pause. Your care keeps the group comfortable through five days of listening and searching."
+    },
+    {
+      "id": "the-keepsake-maker",
+      "name": "The Keepsake Maker",
+      "ability": "Pin a private note or photo of any clue to the shared board, where the whole group can refer to it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting details and comparing evidence.",
+      "storyRole": "You’re the group’s collector of little details, saving the moments everyone might want to compare later. Your notes and snapshots help keep the shared trail of the melody in view."
+    },
+    {
+      "id": "the-rhythm-friend",
+      "name": "The Rhythm Friend",
+      "ability": "Once per day, double the Hearthwarmth reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Friends with quick ears and a steady tapping hand.",
+      "storyRole": "You’re the friend who can tap a steady beat on a mitten, mug or tabletop. That sure sense of rhythm matters as the group learns how the tune is meant to be played."
+    },
+    {
+      "id": "the-lantern-scout",
+      "name": "The Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "The player who spots the tiny thing tucked behind the teapot.",
+      "storyRole": "You’re the observant friend who spots a small thing tucked behind a teapot or half-hidden in clutter. Your sharp eyes are handy in rooms and stalls full of festive distractions."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marnie-bell",
+      "name": "Marnie Bell",
+      "title": "Retired village toymaker",
+      "personality": "Warm, practical, and delighted when something can be repaired instead of replaced.",
+      "speechStyle": "Calls everyone “dear note” and taps a little rhythm on whatever surface is nearest.",
+      "knowledge": "She made the music box and knows its tune was written for a group, not a soloist. She reveals that the box rewards patience and shared timing.",
+      "secret": "She tucked a small present inside the box years ago, but forgot the exact sequence that opens it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Retired village toymaker Marnie Bell calls everyone “dear note” and taps little rhythms on the nearest table. The friends know her through the old music box she left at Snowglass Manor.",
+      "wants": "This Christmas, Marnie hopes the friends will enjoy the music box and the gathering it was left for.",
+      "look": {
+        "kind": "human",
+        "primary": "#A85D42",
+        "secondary": "#E6C98F",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-wicks",
+      "name": "Pip Wicks",
+      "title": "Music-card seller",
+      "personality": "Bubbly, competitive about neat handwriting, and secretly sentimental.",
+      "speechStyle": "Speaks in quick little bursts: “Card? Chord? Same sort of thing!”",
+      "knowledge": "He found tune cards blown beneath his market stall and knows some notes were shuffled. By Day 2, he can point out the original playing order from his copied marks.",
+      "secret": "He borrowed one card to copy its unusual border, then returned it upside down.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the lantern-lit music stalls, music-card seller Pip Wicks chatters in quick bursts: “Card? Chord? Same sort of thing!” The friends meet him while looking through the village’s tune cards.",
+      "wants": "Pip wants his music cards neatly sorted and hopes the market display will stay put in the winter gusts.",
+      "look": {
+        "kind": "human",
+        "primary": "#B94136",
+        "secondary": "#E8C75C",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "tilda-tick",
+      "name": "Tilda Tick",
+      "title": "Clock tower keeper",
+      "personality": "Precise, soft-hearted, and unable to resist correcting a clock that is two seconds fast.",
+      "speechStyle": "Begins sentences with “Precisely,” even when she’s guessing.",
+      "knowledge": "She knows the tower gears carry sound from the market to the bell chamber. By Day 3, she can verify which clockkeeper’s melody claim contradicts the cards.",
+      "secret": "She once borrowed the music box’s winding key to oil a gear and forgot to mention it.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Clock tower keeper Tilda Tick begins with “Precisely,” even when she’s guessing, and can’t resist correcting a clock two seconds fast. The friends find her among the tower’s turning gears.",
+      "wants": "Tilda wants the tower’s clocks to keep good time through the Christmas festivities.",
+      "look": {
+        "kind": "human",
+        "primary": "#416C5A",
+        "secondary": "#C7D8E4",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "juniper-reed",
+      "name": "Juniper Reed",
+      "title": "Carol leader",
+      "personality": "Cheerful, theatrical, and convinced every room improves with a harmony part.",
+      "speechStyle": "Turns ordinary sentences into little refrains and hums between words.",
+      "knowledge": "She knows the familiar carol openings used to hide the missing pitches. By Day 4, she can help the friends match each pitch to its carol.",
+      "secret": "She has been rehearsing a surprise harmony for the party and is embarrassed that it sounds like a kettle.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Carol leader Juniper Reed hums between words and turns ordinary sentences into little refrains. The friends join her at the candlelit carol hall as they follow the melody.",
+      "wants": "Juniper wants the village’s Christmas carols to sound bright, welcoming and full of harmony.",
+      "look": {
+        "kind": "elf",
+        "primary": "#557A47",
+        "secondary": "#EACB9A",
+        "accessory": "crown"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Market-stall cat",
+      "personality": "Proud, sleepy, and very interested in warm places to sit.",
+      "speechStyle": "Answers questions with a purr, a blink, or a well-timed paw on the relevant object.",
+      "knowledge": "He naps wherever the music is warmest and once slept beside the box while it played. His pawprints help the group notice which cards were moved, not stolen.",
+      "secret": "He sat on a ribbon that was drying on the table, leaving a perfectly cat-shaped crease.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Bramble, the market-stall cat, answers questions with a purr, a blink or a well-timed paw. The friends spot him wherever the stalls offer a particularly warm place to nap.",
+      "wants": "Bramble wants a cosy spot to sit and a peaceful Christmas nap, preferably somewhere warm.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9A755C",
+        "secondary": "#F0E3C9",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "odo-fenn",
+      "name": "Odo Fenn",
+      "title": "Festival sound-tuner",
+      "personality": "Fussy about pitch but generous with spare mittens and biscuits.",
+      "speechStyle": "Whispers “just a semitone” as if the phrase might startle the notes.",
+      "knowledge": "He tuned the hall’s carillon and knows the last notes are hidden in familiar Christmas carols. By Day 4, he confirms the final melody must be played steadily, not quickly.",
+      "secret": "He replaced one cracked chime with a mug-shaped bell and hopes nobody notices its cheerful plunk.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Festival sound-tuner Odo Fenn whispers “just a semitone” and keeps spare mittens and biscuits close at hand. The friends meet him listening carefully in the carol hall.",
+      "wants": "Odo wants the festival music to sound just right, without anyone having cold hands or an empty biscuit tin.",
+      "look": {
+        "kind": "human",
+        "primary": "#54728B",
+        "secondary": "#E5C468",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Fiddler",
+    "pranks": [
+      "Moves one mitten to the music box’s bench, then leaves a note: “It wanted a seat too.”",
+      "Swaps two harmless market-card sleeves, but never changes the notes inside.",
+      "Adds a tiny paper moustache to the tower’s most serious clock face.",
+      "Leaves a cocoa mug with a cinnamon stick arranged like a conductor’s baton.",
+      "Hums the wrong final note dramatically, then bows as if the mistake were an encore."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Tune That Stopped",
+      "zone": "cottage",
+      "locationName": "The Frosted Music-Box Room",
+      "ambience": "night",
+      "event": "Snow whispers against the manor windows, tracing fern shapes through the frost, while the fire pops beneath a kettle that smells faintly of orange peel. On the writing desk, an old music box winds itself and plays a bright, lopsided little tune—then falls silent just before its last note. A brass label reads: “For friends who finish what they start.”",
+      "goal": "Explore the music-box room, listen closely to its first chimes and work out what the unfinished tune asks of its players.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "A Room Full of Little Things",
+          "kind": "hidden",
+          "story": "Marnie’s music-box room is cluttered with carved toys, soft scarves, and a dozen cups of pencils. Somewhere among them are the music box, its winding key, and the candle Marnie used to read its tiny label.",
+          "instructions": "Tap each listed object you find. The music box, winding key and candle are what Marnie needs. Find 3 of the 8.",
+          "winText": "Find at least three listed objects, ideally the music box, winding key, and candle.",
+          "scale2": "For 2 players, the room has fewer distracting objects and each player gets an extra search hint.",
+          "scale6": "For 6 players, split into teams across the room; there are more clutter objects but the timer is shorter.",
+          "meterReward": 8,
+          "why": "The room’s little objects hold the tools and details the friends need to get acquainted with Marnie’s music box.",
+          "data": {
+            "room": "The Frosted Music-Box Room",
+            "items": [
+              {
+                "name": "old music box",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "brass winding key",
+                "asset": "key"
+              },
+              {
+                "name": "still-glowing candle",
+                "asset": "candle"
+              },
+              {
+                "name": "red mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "ginger biscuit",
+                "asset": "cookie"
+              },
+              {
+                "name": "green ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "tiny bell",
+                "asset": "bell"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              }
+            ],
+            "required": 3
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "What Makes the Tune Stop?",
+          "kind": "riddle",
+          "story": "When the candlelight reaches the music box’s scratched lid, a little verse appears between the carved stars. It sounds like a riddle Marnie wrote for someone who knows how to listen.",
+          "instructions": "Read the rhyming riddle and type the answer. Several sensible spellings or phrases are accepted.",
+          "winText": "Name what the music box needs in order to finish its tune.",
+          "scale2": "For 2 players, the riddle’s final line is revealed after a little extra thinking time.",
+          "scale6": "For 6 players, each friend can offer one answer before the group locks in its guess.",
+          "meterReward": 7,
+          "why": "A verse on the box’s lid points the friends towards the kind of company the tune needs.",
+          "data": {
+            "riddle": "I grow when shared, though I’m not a pie; / I make one small voice lift and fly. / A tune can start with just one friend— / but what must join to make it end?",
+            "answer": "friends",
+            "accept": [
+              "friends",
+              "friendship",
+              "the friends",
+              "good friends",
+              "a friend",
+              "friend"
+            ],
+            "hint": "The answer is not a sound or an object. Think about who the music box was made for."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The First Three Chimes",
+          "kind": "sequence",
+          "story": "The box gives three clear chimes, each one shining in the candlelit air before the last fades into the manor’s creaking rafters. Bramble opens one eye, as though the group has interrupted a very important nap.",
+          "instructions": "Listen to the chime pattern, then repeat it in the same order. Each round adds a note; match the full pattern to win.",
+          "winText": "Repeat the growing three-round chime pattern without a mistake.",
+          "scale2": "For 2 players, start with two notes and allow one extra replay per round.",
+          "scale6": "For 6 players, take turns repeating successive rounds; the pattern has one extra round and a shorter replay pause.",
+          "meterReward": 8,
+          "why": "Learning the first chime pattern gives the group its first shared musical task.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The music box was made to be played by friends together, and the missing ending is a shared melody rather than a single lost object. A tiny pencil note under its lid says, “The first notes were copied onto cards at the square.” Gain 2 Tune Tokens.",
+      "twist": "The box’s lid clicks shut, and its key rolls under a chair. When you retrieve it, a narrow paper strip is caught in the key’s teeth: “Cards may wander; the sound remembers.”",
+      "vote": {
+        "question": "How should the friends begin tomorrow’s search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip to lay out every tune card.",
+            "outcome": "The group agrees to visit the music stalls at opening time and compare the cards together.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow Bramble’s pawprints through the room.",
+            "outcome": "Bramble is promoted to honorary investigator and immediately falls asleep on the evidence.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Make Marnie play the box one more time.",
+            "outcome": "Marnie obliges; the tune is lovely, though the group learns nothing new and the kettle boils dry.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Cards in the Lanternlight",
+      "zone": "market",
+      "locationName": "The Lantern-Lit Music Stalls",
+      "ambience": "afternoon",
+      "event": "The village square smells of cinnamon buns and damp wool as lanterns bob above the music stalls. Pip has spread the recovered tune cards across a striped tablecloth, but their tiny stamped notes are jumbled and a gust keeps trying to turn the whole display into a paper kite. He insists the cards were “absolutely, mostly in order” when he found them.",
+      "recap": "At Snowglass Manor, the friends heard the oldest music box play an unfamiliar tune before it stopped short of its last note. Its note pointed them towards music cards at the square, and the key left a message that cards may wander while the sound remembers.",
+      "goal": "Visit the music stalls, compare the tune cards and work out the melody’s opening order.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Count the Stamped Notes",
+          "kind": "count",
+          "story": "Each tune card has bell-shaped stamps in its corner, and Pip wants an exact count before he files them. A few red ornaments on the table are decorations, not stamps.",
+          "instructions": "Count the bell-shaped note stamps, ignoring the different-shaped decoy ornaments. Select the number of stamps to win.",
+          "winText": "Count every bell-shaped note stamp and leave the ornaments out.",
+          "scale2": "For 2 players, fewer cards are shown and the count is revealed for a little longer.",
+          "scale6": "For 6 players, the display has extra cards and more decoy ornaments; split the count by sections.",
+          "meterReward": 7,
+          "why": "Counting the bell-shaped stamps gives the friends a clearer picture of the cards in front of them.",
+          "data": {
+            "asset": "bell",
+            "decoy": "ornament",
+            "question": "How many bell-shaped note stamps are on the cards?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "A Message from the Maker",
+          "kind": "cipher",
+          "story": "Under the card tray is a message Marnie tucked away in her maker’s hand. Pip recognises the odd letter marks but admits he has never been good at secrets that require sitting still.",
+          "instructions": "Decode the scrambled maker’s message using the clue. Enter the recovered words to win.",
+          "winText": "Decode Marnie’s message about how the tune was kept.",
+          "scale2": "For 2 players, show one additional letter of the message as a guide.",
+          "scale6": "For 6 players, split the message into sections and decode them together with a shorter timer.",
+          "meterReward": 9,
+          "why": "Marnie’s maker’s message may help the group understand how the tune was recorded.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE NOTES WERE RECORDED",
+            "hint": "The maker wrote each word backwards. Read the letters in each group from right to left."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Put the Cards Back in Time",
+          "kind": "sort",
+          "story": "Pip remembers the first playing: a bell note, then a low note, then the bright high one, and finally the long ringing note. The cards have been shuffled, but their stamped labels still show those four sounds.",
+          "instructions": "Drag the cards into the order stated by the remembered first playing.",
+          "winText": "Arrange the four cards in the order Pip remembers.",
+          "scale2": "For 2 players, use three cards and allow extra rearranging time.",
+          "scale6": "For 6 players, add two decoy cards; the team can assign card checks to pairs.",
+          "meterReward": 8,
+          "why": "Putting the cards in playing order gives the friends a dependable start for tracing the melody onward.",
+          "data": {
+            "prompt": "Order the cards as the melody was first heard: first the bell note, second the low note, third the high note, fourth the long ringing note.",
+            "items": [
+              "Bell note",
+              "Low note",
+              "High note",
+              "Long ringing note"
+            ]
+          }
+        }
+      ],
+      "clue": "The card order confirms the tune begins with four notes: bell, low, high, long. The maker’s message says the notes were recorded, not composed at the stalls. Pip admits he turned one sleeve upside down while copying the border, but the notes themselves stayed unchanged. Gain 2 Tune Tokens.",
+      "twist": "A gust lifts one blank card and plants it on Tilda’s hat. On its back, in Marnie’s handwriting, is a tiny drawing of a gear beside the words “Ask the tower what time it heard.”",
+      "vote": {
+        "question": "What should the group do with Pip’s shuffled cards?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take the ordered cards to Tilda at the tower.",
+            "outcome": "Pip ties them in a neat bundle and adds a cinnamon bun for the road.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Pip keep copying them for the party.",
+            "outcome": "He makes an extra copy with one note wearing a tiny paper hat.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Make Bramble guard the cards.",
+            "outcome": "Bramble sits on the stack with great dignity; retrieval requires a treat and a polite request.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Tower Keeps Time",
+      "zone": "tower",
+      "locationName": "The Clock Tower’s Wind-Up Room",
+      "ambience": "morning",
+      "event": "At the tower’s heart, brass gears turn slowly beneath a ceiling painted with winter stars. Tilda’s scarf flutters in the warm draft from the mechanism, and every tick seems to arrive with a tiny metallic sigh. Three clockkeepers have each claimed to recognise the melody, but one is remembering a note that the cards prove was never played.",
+      "recap": "At the stalls, the friends counted the stamped notes, decoded Marnie’s message and put the opening cards in order. A gust carried a card to Tilda’s hat, with a drawing that sent them to ask the tower what time it heard.",
+      "goal": "Use the ordered cards to check the tower’s recollections and follow the melody’s path through the gears.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "One Clockkeeper’s Bad Note",
+          "kind": "fib",
+          "story": "Tilda gathers three clockkeepers to compare their memories of the tune’s first four notes. The ordered market cards are laid out clearly, so one claim can be checked against them.",
+          "instructions": "Read each statement and identify the single lie contradicted by the recovered card order. Exactly one statement is false.",
+          "winText": "Choose the one clockkeeper whose memory the cards contradict.",
+          "scale2": "For 2 players, reveal the four card labels side by side before the statements appear.",
+          "scale6": "For 6 players, split into three pairs to test one statement each, then agree on the contradiction.",
+          "meterReward": 10,
+          "why": "Comparing the clockkeepers’ memories with the cards helps the friends separate a mistaken note from the melody they know.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Tilda",
+                "statement": "The second note was low.",
+                "isLie": false
+              },
+              {
+                "name": "Ludo",
+                "statement": "The first note was high.",
+                "isLie": true
+              },
+              {
+                "name": "Merrit",
+                "statement": "The fourth note rang long.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Ludo confused the first and third notes. The cards show the first note was the bell note, followed by low, high, and long ringing. He was not hiding anything; he had been listening from the stairwell while carrying a tray of buns."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Gearway to the Bell Chamber",
+          "kind": "route",
+          "story": "A narrow path of turning gear-tiles runs from the music box’s signal socket to the bell chamber. Tilda’s drawing shows where the sound enters and where the tower can send it onward.",
+          "instructions": "Rotate or slide the tiles to link the music box socket to the bell chamber, connecting every required section.",
+          "winText": "Join the music box socket to the bell chamber with an unbroken path.",
+          "scale2": "For 2 players, use a 4-by-4 grid with fewer turns and extra time.",
+          "scale6": "For 6 players, use a 6-by-6 grid; teams can plan separate sections, with a shorter timer.",
+          "meterReward": 11,
+          "why": "Connecting the gearway shows how the tower can carry the tune towards its bell chamber.",
+          "data": {
+            "gridSize": 5,
+            "from": "Music Box Socket",
+            "to": "Bell Chamber"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Melody’s First Half",
+          "kind": "sequence",
+          "story": "When the gearway connects, the tower rings back the four known notes and adds a rising pattern. Tilda holds up one mitten for each sound, then drops them all when she realises the mittens are not numbered.",
+          "instructions": "Listen to the growing chime pattern and repeat it in the same order. Complete all five rounds to recover the melody’s first half.",
+          "winText": "Repeat the five-round growing pattern correctly.",
+          "scale2": "For 2 players, play four rounds and allow one extra replay per round.",
+          "scale6": "For 6 players, take turns repeating successive rounds; add one round and shorten the replay pause.",
+          "meterReward": 12,
+          "why": "Learning the tower’s chime pattern brings the friends closer to the melody’s first half.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 3
+          }
+        }
+      ],
+      "clue": "The tower confirms the first half of the tune and proves Ludo’s mistaken memory was only a mix-up. A chalk mark on the bell chamber reads, “The rest is already being sung.” Juniper’s candlelit carol festival is the next stop. Gain 2 Tune Tokens.",
+      "twist": "The tower bell rings one extra time after everyone stops. A note slips from its clapper: “When the village sings, listen between the familiar parts.” Tilda swears that is not how bells usually pass messages.",
+      "vote": {
+        "question": "How should the group prepare for Juniper’s carol festival?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the ordered cards and listen for their matching pitches.",
+            "outcome": "Tilda wraps the cards in a dry scarf and marks the first half with a careful pencil line.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Rehearse the tune with Tilda’s gears.",
+            "outcome": "The gears produce a surprisingly musical clunk, followed by a very non-musical clunk.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Ludo to carry the whole tower bell.",
+            "outcome": "Ludo tries; the group wisely settles for a sketch of the bell instead.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Songs Between the Notes",
+      "zone": "hall",
+      "locationName": "The Candlelit Carol Hall",
+      "ambience": "dusk",
+      "event": "Carolers gather beneath paper stars in the festival hall, where candlelight makes every window glow amber against the snow. Juniper leads the first verse with a flourish, while Odo listens so intensely that his spectacles fog over. The melody’s missing notes are tucked into familiar carol openings, and the final tokens may be buried beneath the courtyard’s fresh snow.",
+      "recap": "At the tower, the friends checked its clockkeepers’ memories against the cards and heard the melody carried through the gears. A note from the bell chamber pointed them to listen between familiar parts at Juniper’s carol festival.",
+      "goal": "Listen with the carolers, uncover the remaining notes and gather what the finished melody needs.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Match the Notes to the Carols",
+          "kind": "match",
+          "story": "Juniper hums her crib notes for four familiar carol openings: the sleigh-bell song sparkles up on a high G; the carol that wishes everyone merry climbs to a high C; the one about decking the hall starts down low on E; and the evergreen’s song sits right in the middle, on D. Each pitch has one clear match, and no carol is used twice.",
+          "instructions": "Drag each missing-note label to the carol whose familiar opening contains that pitch. Match all four unique pairs to win.",
+          "winText": "Match all four missing pitches to their carols.",
+          "scale2": "For 2 players, use three pairs and reveal one correct match after a short pause.",
+          "scale6": "For 6 players, use six pairs including two decoys; split into pairs to compare the openings.",
+          "meterReward": 10,
+          "why": "Matching the pitches to familiar carol openings helps the friends hear how the missing notes fit into the music.",
+          "data": {
+            "theme": "Missing pitch to familiar carol opening",
+            "pairs": [
+              {
+                "a": "High G",
+                "b": "Jingle Bells"
+              },
+              {
+                "a": "High C",
+                "b": "We Wish You a Merry Christmas"
+              },
+              {
+                "a": "Low E",
+                "b": "Deck the Halls"
+              },
+              {
+                "a": "Middle D",
+                "b": "O Christmas Tree"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Tap the Hidden Refrain",
+          "kind": "rhythm",
+          "story": "The carolers repeat a steady refrain, and the missing notes glow whenever the group taps with them. Odo tries to conduct with a biscuit; it works better than he expected.",
+          "instructions": "Tap along with the named carol’s beat, staying close to the pulse. Hit at least 10 of the 12 beats to reveal the hidden notes.",
+          "winText": "Tap accurately on at least 10 of 12 beats.",
+          "scale2": "For 2 players, use 8 beats at a slower tempo and allow a wider timing window.",
+          "scale6": "For 6 players, use 16 beats with a tighter timer; players can take turns leading the taps.",
+          "meterReward": 12,
+          "why": "Keeping the refrain’s beat lets the group listen for notes that emerge between the familiar parts.",
+          "data": {
+            "song": "Juniper’s Jingle-Bell Refrain",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Dig for the Last Tune Tokens",
+          "kind": "dig",
+          "story": "The carolers’ final notes point to the courtyard, where drifting snow has covered a trail of little note tokens. Beneath it lie harmless patches of slippery packed ice, marked by faint blue glimmers.",
+          "instructions": "Tap snow tiles on the grid to uncover the Final Tune Token; avoid the marked icy hazards. Find the token to win.",
+          "winText": "Find the Final Tune Token without uncovering too many icy hazards.",
+          "scale2": "For 2 players, use a 5-by-5 grid with three hazards.",
+          "scale6": "For 6 players, use a 7-by-7 grid with ten hazards; divide the grid into search zones.",
+          "meterReward": 12,
+          "why": "Searching the courtyard gives the friends a chance to collect the tune tokens tucked beneath the snow.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "note",
+            "treasureName": "Final Tune Token",
+            "hazards": 6
+          }
+        }
+      ],
+      "clue": "The matching carols and glowing refrain reveal the final notes: the tune rises through the four card notes, then settles into a warm, steady ending. Odo confirms the box must be played at an even pace. Together, the friends now have the complete melody. Gain 2 Tune Tokens.",
+      "twist": "A snow-covered paper lantern drifts through the courtyard and lands upright in a snowbank. Inside is a little sketch of the skating pavilion’s music-stand maze—and a pencilled note: “The gift waits where the melody can be heard by everyone.”",
+      "vote": {
+        "question": "How should the group carry the completed melody to the pavilion?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Have everyone carry one note and sing it together.",
+            "outcome": "The tune travels through the snowy streets in a cheerful jumble that somehow stays in order.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Juniper lead the song.",
+            "outcome": "Juniper adds a harmony; Odo’s spectacles fog over again, this time with emotion.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask Odo to conduct with the biscuit again.",
+            "outcome": "The biscuit snaps cleanly in half. Odo calls it “a crisp conducting baton” and pockets the other piece.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Gift in the Music Box",
+      "zone": "lake",
+      "locationName": "The Moonlit Skating Pavilion",
+      "ambience": "aurora",
+      "event": "Green and gold aurora ribbons ripple over the frozen lake, reflected in the pavilion’s glass roof and the smooth ice below. Music stands form a maze around the old box, while friends gather with steaming cocoa and scarves tucked up to their noses. The complete melody is ready; all that remains is to find the box, play together, and hear what Marnie saved for the gathering.",
+      "recap": "At the carol hall, the friends matched pitches to familiar songs and followed a steady refrain to the courtyard. Their work brought the melody together, and a little sketch pointed them towards the skating pavilion and a gift meant to be heard by everyone.",
+      "goal": "Find the music box at the pavilion, play the completed melody together and share a Christmas toast.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Through the Music-Stand Maze",
+          "kind": "maze",
+          "story": "The pavilion’s music stands have been arranged into a playful maze, with the locked music box waiting at its centre. The path is safe, though one stand has a habit of tipping over when someone says “encore.”",
+          "instructions": "Walk the grid maze from the entrance to the music box. Reach the goal to win.",
+          "winText": "Reach the music box at the centre of the pavilion maze.",
+          "scale2": "For 2 players, use a 7-by-7 maze with a clear route marker and extra time.",
+          "scale6": "For 6 players, use a 15-by-15 maze; split into scouts and path-callers, with a shorter timer.",
+          "meterReward": 12,
+          "why": "Making it through the music-stand maze brings the friends to the box at the heart of the pavilion.",
+          "data": {
+            "size": 9,
+            "goalName": "The Locked Music Box",
+            "goalAsset": "snowglobe"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Play It Together",
+          "kind": "rhythm",
+          "story": "The friends gather around the box as its little brass key catches the aurora light. The first notes are familiar now, but the final refrain only blooms when everyone keeps the same steady beat.",
+          "instructions": "Tap along to the complete melody at the named tempo. Hit at least 12 of the 16 beats to open the secret compartment.",
+          "winText": "Tap accurately on at least 12 of 16 beats.",
+          "scale2": "For 2 players, use 10 beats at a slower tempo and a wider timing window.",
+          "scale6": "For 6 players, use 16 beats with a shorter lead-in; players may share the rhythm by taking turns.",
+          "meterReward": 15,
+          "why": "Playing the melody with one steady beat gives the friends a chance to bring their shared work to life.",
+          "data": {
+            "song": "The Friends’ Finished Melody",
+            "beats": 16,
+            "required": 12,
+            "bpm": 104
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Friends",
+          "kind": "pitch",
+          "story": "Inside the compartment is a small, beautifully wrapped present and a card in Marnie’s handwriting. Before opening it, the friends are invited to add a toast to the card—one that sounds like their own celebration.",
+          "instructions": "Celebrate teamwork, friendship and the finished melody, with a warm, festive detail.",
+          "winText": "Write a toast of 10 or more words that celebrates friendship and the group’s shared accomplishment.",
+          "scale2": "For 2 players, write one shared toast together and allow extra composing time.",
+          "scale6": "For 6 players, each friend contributes one short line to a group toast, with a shorter writing timer.",
+          "meterReward": 10,
+          "why": "A toast lets the friends celebrate their finished tune and the Christmas gathering they made together.",
+          "data": {
+            "prompt": "Write a Christmas toast from these friends, celebrating the melody they finished together and the gift they found.",
+            "criteria": "At least 10 words; warmly celebrates friendship or teamwork; mentions the finished tune, music, or shared gift; includes one vivid festive detail such as cocoa, candlelight, snow, or bells.",
+            "minWords": 10
+          }
+        }
+      ],
+      "clue": "The full melody opens the compartment. Inside is a hand-painted wooden music stand for the village hall, with a small plaque: “For the friends who made the song—and the gathering—complete.” Marnie remembers at last: she had made the gift for everyone who helped her keep music in the village.",
+      "twist": "The present is set beside the hall’s candlelit carol books, ready for the evening gathering. Marnie joins the friends for cocoa, Juniper sings her new harmony (which sounds rather like a kettle, but in a charming way), and Bramble claims the empty wrapping as his throne.",
+      "vote": {
+        "question": "How should the friends celebrate the finished melody?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Play it together at the Christmas gathering.",
+            "outcome": "The music box rings clearly, the new music stand takes pride of place, and the whole room joins the final refrain.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Invite the whole village to add a harmony.",
+            "outcome": "The hall fills with voices, laughter, and one enthusiastic mug-shaped chime.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Give Bramble the first bow on the new stand.",
+            "outcome": "Bramble accepts the honour, yawns, and sits on the ribbon instead of the stand.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthwarmth, the friends play the complete melody at the Christmas gathering. The secret compartment opens, revealing Marnie’s shared gift: a hand-painted music stand for the village hall, made for every carol and every friend. The whole group joins the final refrain beneath the aurora-bright windows.",
+    "softLoseText": "If Hearthwarmth is below 70, the box still opens after a few gentle tries, but the gathering begins before the melody is quite polished. Marnie laughs, the friends finish the tune together over cocoa, and the present finds its place in the hall all the same. The evening ends with a warm, slightly wobbly chorus—and Bramble asleep on the wrapping."
+  },
+  "rewards": [
+    "Aurora-tinted Music Box Glow",
+    "Lantern-Lit Music Stall nameplate",
+    "The Friends’ Finished Melody emote",
+    "Bramble’s Paper-Wrapping Throne for the cottage",
+    "A keepsake Tune Token badge"
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "id": 71,
+  "title": "The Frostbitten Carousel",
+  "theme": "dark",
+  "tagline": "Old friends, one moonlit merry-go-round, and a tune that has forgotten how to stop.",
+  "setting": {
+    "name": "Bellweather Square",
+    "description": "A snowbound village gathers for its Christmas lantern feast. At the square’s edge, an abandoned carousel turns beneath a crust of blue ice; its painted animals wear tiny frost moustaches, and its brass music box smells faintly of cloves and cold pennies."
+  },
+  "hook": "On the first night of the Christmas gathering, the carousel in Bellweather Square creaks awake and spins with nobody aboard. By morning, its keeper has vanished, and a ribbon of frost leads towards the woods. The next evening, a curious villager climbs onto a painted deer—and freezes into a smiling wooden-looking figure, perfectly safe but unable to move. The friends have five days to learn the carousel’s stopping song, recover its control key, and persuade its lonely enchantment to let everyone go before the lantern feast.",
+  "premise": {
+    "who": "You and your friends gather in snowbound Bellweather Square for a Christmas lantern feast, where an abandoned carousel creaks awake beneath blue ice and spins beneath the village lights with nobody aboard.",
+    "stakes": "A missing keeper and a frozen rider turn a festive gathering into a chilly worry. If the enchantment isn’t eased, the riders may remain trapped and the lantern feast will be missing some very important guests.",
+    "goal": "Over five days, learn the carousel’s stopping song, recover its control key, and find a way to invite its lonely enchantment to let everyone go. Then make room for the carousel in your friends’ Christmas celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10172F",
+    "accent": "#496BAA",
+    "glow": "#8EFFE6"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frost Marks",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, hear a free hint on any activity: a soft voice from the lantern glass points towards one useful detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy solving riddles and spotting patterns.",
+      "storyRole": "You’re the friend who notices when the lantern glass seems to murmur back. Your knack for listening closely may help the group catch the useful detail hiding beneath the carousel’s eerie tune."
+    },
+    {
+      "id": "friendly-questioner",
+      "name": "Friendly Questioner",
+      "ability": "Ask three extra NPC questions per day; even the shyest villager has a story to share over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who like interviewing characters and comparing accounts.",
+      "storyRole": "You’re the friend who can turn a nervous pause into a conversation over cocoa. Your warmth helps the group hear different villagers’ stories and make everyone feel welcome."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want a reliable team boost.",
+      "storyRole": "You’re the friend who remembers that brave plans work better with a warm cup in hand. When the fog and whispers get to the group, your cosy pauses help everyone rally."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board, where the whole group can inspect it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like organising evidence and keeping everyone on the same page.",
+      "storyRole": "You’re the friend who keeps the group’s notes, sketches, and snapshots in good order. With strange details scattered across the village, your tidy board helps everyone compare what they’ve found."
+    },
+    {
+      "id": "beat-keeper",
+      "name": "Beat Keeper",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities by keeping the team’s timing together.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy music, rhythm, and quick reactions.",
+      "storyRole": "You’re the friend who taps a steady rhythm on the nearest mitten, mug, or tabletop. Your sense of timing helps the group stay together when chimes and carousel music start to overlap."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and reveal one extra hidden item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching and exploring every corner.",
+      "storyRole": "You’re the friend who checks the drifted paths and peers into every snowy corner. Your careful eye helps the group search thoroughly when the storm tries to hide the way forward."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellwether",
+      "name": "Mara Bellwether",
+      "title": "Carousel Keeper, currently missing",
+      "personality": "Tender-hearted, meticulously tidy, and prone to apologising to inanimate objects.",
+      "speechStyle": "Short, careful sentences. Calls people “dear heart.”",
+      "knowledge": "Mara built the carousel’s stop mechanism with her old mentor, the village clockmaker. She knows the music box needs a four-note stopping cadence and that its control lever is in the festival hall.",
+      "secret": "She has been secretly oiling the carousel at night so it would not be dismantled; she never meant to wake its enchantment. Her note is hidden in the clock tower.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "The meticulous Carousel Keeper is missing, leaving the square’s usual caretaker conspicuously absent. Mara Bellwether is known to the friends through the carousel she tends, and even her apologies to objects are carefully phrased.",
+      "wants": "Mara wants the carousel treated with care as the village prepares to celebrate Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#416A84",
+        "secondary": "#D3E6E6",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tovin-reed",
+      "name": "Tovin Reed",
+      "title": "Stablehand",
+      "personality": "Nervous, helpful, and convinced every creak is an animal asking for a snack.",
+      "speechStyle": "Fast, breathless clauses; says “well, probably” often.",
+      "knowledge": "The riders freeze when they board during the carousel’s midnight refrain; the frost is enchantment, not injury. A warming salve can loosen the frost, though only the stopping song will release them.",
+      "secret": "He hid the salve ingredients in a recipe tin after accidentally spilling a whole jar of warming balm on his boots.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "At the Bluepine Stable Trail, the breathless Stablehand Tovin Reed worries aloud that every creak is an animal asking for a snack. He is eager to be useful and usually carries three carrots, just in case.",
+      "wants": "Tovin wants the stable and its riders to feel safe and settled for the Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#8B5D48",
+        "secondary": "#A8C9A4",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "edda-quill",
+      "name": "Edda Quill",
+      "title": "Clock-Tower Caretaker",
+      "personality": "Sardonic, sharp-eyed, secretly sentimental about old mechanisms.",
+      "speechStyle": "Dry remarks followed by unexpectedly poetic observations.",
+      "knowledge": "The carousel’s song is a slowed-down version of the tower’s old chime pattern. The stopping cadence is marked in Mara’s note; the four cues are low bell, high bell, pause, and two quick chimes.",
+      "secret": "She took the tower’s small brass chime to repair a loose bracket and is embarrassed to admit it.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Clock-Tower Caretaker Edda Quill greets the friends with a dry remark, then finds something unexpectedly lovely in the tower’s dusty old mechanisms. She keeps the village clock tower and its chimes in order.",
+      "wants": "Edda wants the tower’s old workings to behave themselves through the Christmas festivities—an ambitious wish for machinery.",
+      "look": {
+        "kind": "human",
+        "primary": "#65517B",
+        "secondary": "#D8C7E8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Square’s Magpie",
+      "personality": "Nosy, clever, and extremely pleased with any shiny object.",
+      "speechStyle": "Repeats the last word someone says, then adds “mine?”",
+      "knowledge": "Pip saw Mara carry a note to the tower and saw a brass key fall into a snowbank near the festival hall. The key bears a tiny bell engraving.",
+      "secret": "Pip has collected an entire nest of buttons and shiny tags beneath the square’s clock post.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Pip, the square’s nosy magpie, is delighted by anything shiny and tends to repeat the last word anyone says, then add “mine?” The friends know Pip from the busy square.",
+      "wants": "Pip wants the Christmas gathering to produce something suitably shiny to admire—or possibly claim.",
+      "look": {
+        "kind": "animal",
+        "primary": "#303747",
+        "secondary": "#AEB9C5",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "lio-venn",
+      "name": "Lio Venn",
+      "title": "Festival-Hall Stagehand",
+      "personality": "Bubbly, dramatic, and incapable of entering a room quietly.",
+      "speechStyle": "Big declarations, many exclamation marks, then a whisper: “Did that land?”",
+      "knowledge": "The hall’s floor tiles form a safe route to the old carousel control stand. The lever order is printed on a mechanical diagram inside it.",
+      "secret": "He borrowed the hall’s decorative lanterns for a rehearsal and put them back in a different order.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Festival-Hall Stagehand Lio Venn makes a grand entrance, then whispers, “Did that land?” The friends know him from the hall, where he helps prepare the space for village celebrations.",
+      "wants": "Lio wants the festival hall ready for Christmas and its lanterns arranged with proper theatrical flair.",
+      "look": {
+        "kind": "human",
+        "primary": "#B5545B",
+        "secondary": "#F1C66D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "sella-snowcap",
+      "name": "Sella Snowcap",
+      "title": "Market Cocoa Seller",
+      "personality": "Warm, observant, and quietly competitive about whose cocoa is best.",
+      "speechStyle": "Gentle questions; calls everyone “my lovely.”",
+      "knowledge": "The frozen riders are still conscious in a dreamlike enchantment; they can hear the carousel tune. She knows the feast should go ahead, and the riders must be invited back, not ordered.",
+      "secret": "She has been practising a surprise chorus with the friends for the lantern feast.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Sella Snowcap serves cocoa at the market and calls everyone “my lovely,” usually with a gentle question and an observant look. Her warming cups come with a marshmallow and a little too much insight.",
+      "wants": "Sella wants everyone to enjoy the Christmas feast—and would quite like her cocoa to win the village’s unofficial taste contest.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B4057",
+        "secondary": "#F1D8C0",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jinglejack",
+    "pranks": [
+      "Quietly swap two friends’ cocoa mugs for matching mugs with different silly labels: “Extremely Brave” and “Mildly Toasty.”",
+      "Tie a tiny bell to a friend’s bootlace so it jingles whenever they take a dramatic step.",
+      "Leave a note in the shared clue board saying, “THE CAROUSEL PREFERS COMPLIMENTS,” then add a doodle of a very pleased horse.",
+      "Turn one lantern so its shadow looks like a dancing snowman, then insist it has always had excellent posture."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The First Turn",
+      "zone": "market",
+      "locationName": "Moonwhirl Square",
+      "ambience": "night",
+      "event": "The market stalls are shuttered, their striped awnings sagging under fresh snow, when a single carousel bell rings from the square. The painted animals begin to circle, slow as a sleepy waltz, while the frost on the windows across the street glows turquoise. A little brass tune plays from nowhere—and a mitten on a nearby bench starts keeping time by itself.",
+      "goal": "Explore Moonwhirl Square, learn what woke the carousel, and prepare to approach the woods safely.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Keeper’s Scattered Trail",
+          "kind": "hidden",
+          "story": "The carousel platform is cluttered with fallen decorations, snow-packed grooves, and odd little things left behind by its missing keeper. Find five objects that seem connected to the carousel’s awakening.",
+          "instructions": "Search the scene for the named objects hidden in the clutter.",
+          "winText": "Find at least five of the seven listed objects.",
+          "scale2": "For two players, highlight one object after 30 seconds and allow extra search time.",
+          "scale6": "For six players, split into two search teams; add two extra decoy props and shorten the timer slightly.",
+          "meterReward": 8,
+          "why": "The keeper’s things are strewn across the carousel: a first look at what the square left behind.",
+          "data": {
+            "room": "The carousel platform, with snow-filled hoofprints, frozen ticket stubs, and a lantern swaying over the music box.",
+            "items": [
+              {
+                "name": "Mara’s folded note",
+                "asset": "note"
+              },
+              {
+                "name": "Small brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Engraved key",
+                "asset": "key"
+              },
+              {
+                "name": "Blue wool scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "Pocket clock",
+                "asset": "clock"
+              },
+              {
+                "name": "Square lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "Frosted cookie tin",
+                "asset": "cookie"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Keeper’s Rhyme",
+          "kind": "riddle",
+          "story": "A rhyme is scratched into the carousel’s icy ticket booth in Mara’s neat handwriting. The last line is smudged, but the answer may explain what wakes the turning music.",
+          "instructions": "Read the rhyme and type the answer. Try a short phrase; the carousel responds to a sound, not a person or a tool.",
+          "winText": "Name the thing that wakes the carousel’s turning music.",
+          "scale2": "For two players, reveal the first letter of the answer after one minute.",
+          "scale6": "For six players, let each player suggest one answer before the group submits a final choice.",
+          "meterReward": 7,
+          "why": "Mara’s neat rhyme on the icy ticket booth may explain what started the carousel’s unexpected turn.",
+          "data": {
+            "riddle": "I have a tongue but never taste; I wake the square with silver sound. One little shake begins the dance, and quiet brings the horses round.",
+            "answer": "bell",
+            "accept": [
+              "bell",
+              "a bell",
+              "the bell",
+              "bells",
+              "brass bell",
+              "silver bell",
+              "hand bell",
+              "handbell",
+              "sleigh bell",
+              "carousel bell"
+            ],
+            "hint": "It hangs from a ribbon and rings when shaken."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Brass in the Snow",
+          "kind": "catch",
+          "story": "The carousel gives a shudder, and little brass tokens rain from its canopy like metallic snow. Dark iron bolts tumble among them; do not let those clatter into your basket.",
+          "instructions": "Catch the falling brass button-tokens and avoid the black iron gears and bolts. Reach the target number of tokens before time runs out.",
+          "winText": "Catch at least 12 brass tokens in 45 seconds and avoid the iron gears.",
+          "scale2": "For two players, lower the target to 8 and add 15 seconds.",
+          "scale6": "For six players, split into catch-and-dodge teams, increase the target to 18, and shorten the timer to 40 seconds.",
+          "meterReward": 8,
+          "why": "Brass tokens and iron bolts tumble from the canopy, and catching the right pieces may reveal what the carousel is shedding.",
+          "data": {
+            "catchItem": "button",
+            "avoidItem": "gear",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "Mara’s note says, “The bell woke it, but the song keeps it moving. Four marks to stop it. Find the tower record.” Add one Frost Mark.",
+      "twist": "Across the square, a stablehand’s lantern swings in the wind. A frost-covered figure stands astride the carousel’s painted deer, still smiling beneath a shell of ice.",
+      "vote": {
+        "question": "What should the friends do before the next night’s ride?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask the stablehand for a safe approach",
+            "outcome": "The group learns the wooded trail is watched and earns a little confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the square until dawn",
+            "outcome": "They find more scuffed tracks, but the late night leaves everyone yawning into cocoa.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Challenge the carousel to a staring contest",
+            "outcome": "Everyone loses to the painted owl. The group laughs, though the owl looks smug.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Riders of Rime",
+      "zone": "forest",
+      "locationName": "The Bluepine Stable Trail",
+      "ambience": "fog",
+      "event": "Fog curls around the pine trunks, and the snow-covered trail shines like a ribbon leading from the square to an old stable. Inside, cocoa steam fogs the windowpanes while five abandoned saddles creak on their hooks. At the far end, a frozen rider’s scarf stirs gently, though there is no wind.",
+      "recap": "The carousel woke to a bell, and a rider was found frozen but safe on a painted deer. A ribbon of frost and a stablehand’s swinging lantern pointed the friends from the square towards the woods and the old stable trail.",
+      "goal": "Visit the Bluepine Stable Trail, understand the riders’ enchantment, and gather what’s needed to ease the frost.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Witnesses in the Woods",
+          "kind": "quiz",
+          "story": "The friends compare notes from the square with the stable’s witnesses. Tovin says the riders froze the moment they boarded during the carousel’s midnight refrain, and that his warming salve can loosen the frost for a while; Sella insists the riders are unhurt, caught in a dreamlike enchantment, and can still hear the tune.",
+          "instructions": "Answer using the story and the villagers’ accounts.",
+          "winText": "Answer at least two of the four questions correctly.",
+          "scale2": "For two players, remove one wrong option from each question and allow discussion time.",
+          "scale6": "For six players, split into two groups that answer in parallel; add one question and shorten discussion time.",
+          "meterReward": 10,
+          "why": "Comparing what the friends have seen with the stable’s accounts can help them understand how the riders became frozen figures.",
+          "data": {
+            "questions": [
+              {
+                "q": "What woke the carousel on the first night?",
+                "options": [
+                  "A brass bell rang",
+                  "A lantern fell",
+                  "The tower clock struck twelve",
+                  "Pip shouted"
+                ],
+                "answer": 0,
+                "explain": "The rhyme and the note both identify the bell as the thing that woke it."
+              },
+              {
+                "q": "When do riders become frozen figures?",
+                "options": [
+                  "When they touch a pinecone",
+                  "When they board during the midnight refrain",
+                  "When the tower clock stops",
+                  "When the snow begins"
+                ],
+                "answer": 1,
+                "explain": "Tovin witnessed the enchantment begin during the midnight refrain."
+              },
+              {
+                "q": "Are the frozen riders hurt?",
+                "options": [
+                  "Yes, but only their boots",
+                  "No; they are caught in a dreamlike enchantment",
+                  "They are asleep for the winter",
+                  "They have turned into ordinary wood"
+                ],
+                "answer": 1,
+                "explain": "Sella says the riders are safe and can hear the carousel tune."
+              },
+              {
+                "q": "What can loosen the frost temporarily?",
+                "options": [
+                  "A warming salve",
+                  "A loud drum",
+                  "A silver coin",
+                  "A cold bath"
+                ],
+                "answer": 0,
+                "explain": "Tovin remembers the stablehand’s warming salve recipe."
+              }
+            ],
+            "passRatio": 0.5
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Keepsakes and Painted Mounts",
+          "kind": "match",
+          "story": "The frozen riders’ keepsakes are gathered in the stable, each beside a small painted emblem from the carousel. Match each object to the animal it belonged to, using the witness notes on the stable wall.",
+          "instructions": "Drag each keepsake to its uniquely described carousel animal. Each match is determined by the clue, not by guessing.",
+          "winText": "Match all five keepsakes to the animals they identify.",
+          "scale2": "For two players, show the first match as an example.",
+          "scale6": "For six players, split into pairs and assign each pair a section of the keepsake board.",
+          "meterReward": 9,
+          "why": "The riders’ keepsakes and the stable’s painted-mount records may help the friends keep each person’s story straight.",
+          "data": {
+            "theme": "A stablehand’s record of riders and their favorite painted mounts.",
+            "pairs": [
+              {
+                "a": "Blue ribbon; its rider said the mount had a moon on its brow",
+                "b": "Silver-moon deer"
+              },
+              {
+                "a": "Tiny brass bell; its rider loved the loudest animal",
+                "b": "Drum-playing bear"
+              },
+              {
+                "a": "Round snowglobe; its rider picked the animal with wings",
+                "b": "Painted owl"
+              },
+              {
+                "a": "Red mitten; its rider chose the animal with a curled tail",
+                "b": "Fox"
+              },
+              {
+                "a": "Green button; its rider wanted the tallest animal",
+                "b": "Painted horse"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Tovin’s Warming Salve",
+          "kind": "mix",
+          "story": "Tovin finally finds his recipe tin under a pile of stable blankets. A note inside says the salve needs three ingredients, and he remembers the rhyme but not which jars he packed.",
+          "instructions": "Choose the ingredients named in the clue from the available options. Select exactly the three useful ingredients to mix the warming salve.",
+          "winText": "Choose pine resin, ember ash, and berry oil.",
+          "scale2": "For two players, the clue highlights the three ingredient categories after 45 seconds.",
+          "scale6": "For six players, give each player one ingredient to defend or dismiss before the group chooses.",
+          "meterReward": 10,
+          "why": "Tovin’s recipe tin holds a chance to ease the frost temporarily while the group learns what to do next.",
+          "data": {
+            "prompt": "The salve must warm without burning: the recipe calls for sticky pine resin to bind it, a pinch of ember ash for gentle heat, and berry oil to smooth it onto wool. It needs no sugar, metal, or frozen water.",
+            "clue": "Use the three ingredients named in the recipe: pine resin, ember ash, and berry oil.",
+            "ingredients": [
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Ember ash",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Berry oil",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Brass shavings",
+                "asset": "gear",
+                "correct": false
+              },
+              {
+                "name": "Snowmelt",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Cocoa sugar",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Glass dust",
+                "asset": "snowglobe",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The salve eases the frost for a moment, and the riders’ hands twitch in time to the carousel tune. Tovin confirms the freezing happens only during the midnight refrain; Sella says the riders can hear them. Add two Frost Marks.",
+      "twist": "A painted fox turns its glass eyes towards the friends. In the stable mirror, the reflection mouths four silent beats: low, high, pause, quick-quick.",
+      "vote": {
+        "question": "How should the friends prepare for the next night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the sound to the clock tower",
+            "outcome": "Edda agrees to show the group the old chime recordings.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Sella host a calm cocoa check-in for the riders",
+            "outcome": "The friends share warm cups and the enchanted figures look less frightened.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask Pip to “interview” the painted fox",
+            "outcome": "Pip repeats every question back, then steals a button. Useful? Not exactly.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Song Above the Square",
+      "zone": "tower",
+      "locationName": "Edda’s Lantern Tower",
+      "ambience": "dusk",
+      "event": "From the tower windows, the carousel looks like a dark coin turning beneath the village lights. Edda unrolls a music sheet on the dusty table; its corners are weighted with frozen berries, and the ink shines faintly teal. Somewhere below, the carousel plays a melody that sounds like a lullaby humming through a keyhole.",
+      "recap": "At the stable, the friends learned that the frost was an enchantment, not an injury, and found ingredients for a warming salve. A reflection mouthed four silent beats, pointing the group towards the old chimes above the square.",
+      "goal": "Study the tower’s chimes and uncover the musical pattern that can help the carousel come to rest.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Tower Chimes",
+          "kind": "sequence",
+          "story": "Edda plays a pattern on the tower’s old chimes, copied from the carousel’s recorded tune. Repeat each growing sequence to learn how the music marks its turning points.",
+          "instructions": "Listen to the chime pattern and repeat it as it grows. Complete all rounds without losing the order.",
+          "winText": "Repeat the growing pattern for four rounds, starting with two chimes.",
+          "scale2": "For two players, start with a one-note pattern and allow one replay per round.",
+          "scale6": "For six players, divide the chime tones among two teams and shorten the decision time each round.",
+          "meterReward": 12,
+          "why": "The tower’s old chime pattern may offer a musical way to understand the carousel’s turning tune.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Mara’s Tower Note",
+          "kind": "cipher",
+          "story": "Behind a loose clock face, the friends find a second folded note from Mara—the tower record her first note promised. Its words have been shifted in a simple letter code, but Edda recognises the writing immediately.",
+          "instructions": "Decode the scrambled message using the hint. Submit the plaintext in uppercase letters and spaces.",
+          "winText": "Decode Mara’s six-word tower note.",
+          "scale2": "For two players, reveal that each letter is shifted by the same number after 60 seconds.",
+          "scale6": "For six players, let teams test separate lines of the decoded message, then combine them.",
+          "meterReward": 12,
+          "why": "Mara’s folded note has reached the tower, where its careful message may help the group make sense of the music.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "LOW BELL HIGH BELL PAUSE TWICE",
+            "hint": "Each letter has been moved three places forward in the alphabet; shift it back three."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Four Marks to Stillness",
+          "kind": "sort",
+          "story": "The tower’s recording needle hops across a wax cylinder as Edda listens again. The first three cues are easy to recognise; sort them into the order the music gives before its final stop.",
+          "instructions": "Arrange the observed musical cues from first to last. The prompt states the recording’s order, so use that rule rather than guessing.",
+          "winText": "Place all four cues in the order the tower recording plays them.",
+          "scale2": "For two players, leave the first cue fixed in place.",
+          "scale6": "For six players, let each player hold one cue and physically arrange themselves in order.",
+          "meterReward": 10,
+          "why": "Putting the recording’s musical cues in order gives the friends a clearer picture of the tower’s tune.",
+          "data": {
+            "prompt": "The tower recording begins with the low bell, then the high bell. Next comes a pause; the final cue is two quick chimes. Put the cues in the order heard.",
+            "items": [
+              "Low bell",
+              "High bell",
+              "Pause",
+              "Two quick chimes"
+            ]
+          }
+        }
+      ],
+      "clue": "Mara’s note confirms the stopping cadence: low bell, high bell, pause, two quick chimes. The carousel’s song is a slowed echo of the tower chimes. Add two Frost Marks.",
+      "twist": "Edda admits she borrowed one small brass chime to repair a bracket. It is still in the tower, tucked inside a mitten—and it rings by itself when the carousel reaches the pause.",
+      "vote": {
+        "question": "What should the friends do with the stopping pattern?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share it with the whole group and rehearse together",
+            "outcome": "The pattern becomes a shared memory instead of a secret.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Keep it quiet until the control lever is found",
+            "outcome": "The group avoids stirring the carousel, but the riders wait longer for news.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Perform it as a dramatic tower concert",
+            "outcome": "The villagers applaud; Pip joins in on a stolen spoon and is asked to stop.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Lever Under the Snow",
+      "zone": "hall",
+      "locationName": "The Shuttered Lantern Hall",
+      "ambience": "blizzard",
+      "event": "The festival hall’s doors groan open, revealing paper stars trembling above a floor of snow tracked in from the storm. A control stand sits beneath a faded banner, its brass levers missing their key and its diagram curled like a sleeping fern. Outside, the carousel’s distant music speeds up whenever the wind rattles the shutters.",
+      "recap": "In the tower, the friends found Mara’s note and matched its musical cues to the old chimes. Edda admitted borrowing a small chime, and the group left with a stopping pattern to rehearse together.",
+      "goal": "Search the Shuttered Lantern Hall for the control stand and prepare it for the final attempt.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Safe Tiles to the Control Stand",
+          "kind": "route",
+          "story": "Lio remembers the hall’s floor can be rearranged into a safe route; the wrong tiles lead to a harmless but very embarrassing tumble into a cushion pile. Connect the entrance to the control stand.",
+          "instructions": "Rotate or slide the floor tiles to link the entrance to the control lever. Avoid broken, blocked tiles.",
+          "winText": "Connect the entrance to the control stand without crossing a blocked tile.",
+          "scale2": "For two players, use a 4-by-4 grid and pre-lock one correct path tile.",
+          "scale6": "For six players, use a 6-by-6 grid and divide the room into tile-solving teams.",
+          "meterReward": 12,
+          "why": "The snow-tracked hall hides a route to its old control stand, where the friends can prepare to work with the carousel’s mechanism.",
+          "data": {
+            "gridSize": 5,
+            "from": "Entrance arch",
+            "to": "Control stand"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Key Beneath the Drift",
+          "kind": "dig",
+          "story": "The stand’s keyhole is shaped like a small bell, and the key is somewhere beneath the drifted snow outside the hall. The snowfall has buried the courtyard’s usual landmarks.",
+          "instructions": "Tap snow tiles on the grid to find the missing brass key. Avoid the buried hazards; the key is the only treasure.",
+          "winText": "Uncover Mara’s bell-engraved brass key.",
+          "scale2": "For two players, reveal one safe tile and reduce hazards to six.",
+          "scale6": "For six players, use a 7-by-7 grid with 12 hazards and let teams search separate quadrants.",
+          "meterReward": 12,
+          "why": "The control stand’s keyhole needs a key, and the drifted courtyard may be hiding what the friends need.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Mara’s bell-engraved control key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Lever Sequence Rehearsal",
+          "kind": "sequence",
+          "story": "The diagram inside the stand shows four levers marked with the musical cues. A little sketch of Mara’s hand says, “Slow, don’t stop—yet.”",
+          "instructions": "Repeat the lever pattern as it grows, following the order on the mechanical diagram. Each successful round slows the carousel a little more.",
+          "winText": "Complete four rounds of the growing lever sequence, starting with two levers.",
+          "scale2": "For two players, start with a one-lever sequence and allow one replay per round.",
+          "scale6": "For six players, split the lever tones between two teams and shorten each round’s response window.",
+          "meterReward": 14,
+          "why": "Mara’s sketch invites the group to practise with the stand’s levers before the carousel’s tune reaches its final turn.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The key opens the control stand. Its diagram repeats the same four cues—low bell, high bell, pause, two quick chimes—and the lever sequence slows the carousel without harming the riders. Add two Frost Marks.",
+      "twist": "The carousel’s tune falters for the first time. From the frozen riders comes a chorus of muffled giggles; one figure’s frozen hat has slid down over both eyes.",
+      "vote": {
+        "question": "How should the friends handle the final night’s stop?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite the riders to listen for the cadence and join the chorus",
+            "outcome": "The riders seem calmer; the friends will stop the carousel together rather than alone.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Practice the song quietly once more",
+            "outcome": "The group feels prepared, though the hall’s echo makes every pause sound suspicious.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let Lio give the control stand a pep talk",
+            "outcome": "The stand receives a rousing speech and does not appear impressed.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Lullaby",
+      "zone": "lake",
+      "locationName": "Mirrorfrost Lakeshore",
+      "ambience": "aurora",
+      "event": "Aurora light spills across the frozen lake, where the carousel’s reflection turns beneath a sky full of green ribbons. The friends gather with the riders’ keepsakes, the control key, and the stopping song; cocoa steam curls from their cups as if even the cold has come to listen. The carousel’s music rises to its midnight refrain, and every frozen figure turns its face towards the shore.",
+      "recap": "The friends found the control stand in the hall and recovered its key beneath the snow. They rehearsed the lever pattern, and the carousel’s tune faltered as its frozen riders answered with muffled giggles.",
+      "goal": "Reach the lakeshore, complete the stopping song, and welcome the carousel into the Christmas celebration.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Tap the Stopping Song",
+          "kind": "rhythm",
+          "story": "The carousel’s song carries across the lake, and the riders’ enchanted frost trembles with every beat. Tap the known stopping cadence together to weaken the binding.",
+          "instructions": "Tap along with the named song’s beat, matching as many beats as possible. Succeed by hitting the required number of beats.",
+          "winText": "Hit at least 11 of the 14 beats in the four-cue stopping cadence.",
+          "scale2": "For two players, require 9 hits and give a slower practice count-in.",
+          "scale6": "For six players, divide the beats among three pairs, require 12 hits, and shorten the response window.",
+          "meterReward": 15,
+          "why": "The familiar cadence must carry across the lake so the enchanted riders can hear the friends’ shared song.",
+          "data": {
+            "song": "Low Bell, High Bell, Pause, Quick-Quick",
+            "beats": 14,
+            "required": 11,
+            "bpm": 84
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Path to the Frozen Master Key",
+          "kind": "maze",
+          "story": "The master key glitters inside a snow maze grown across the lakeshore, its walls shaped like little carousel horses. The friends must reach it together before the song begins its final turn.",
+          "instructions": "Walk the maze to reach the master key. Follow the open path and avoid dead ends; the goal is the key at the centre lantern.",
+          "winText": "Reach the master key at the centre lantern.",
+          "scale2": "For two players, use a 7-by-7 maze and show one safe route segment.",
+          "scale6": "For six players, use a 15-by-15 maze and have teams guide one runner at a time.",
+          "meterReward": 12,
+          "why": "The snowy lakeshore maze guards the master key needed for the group’s last steps.",
+          "data": {
+            "size": 11,
+            "goalName": "Frozen master key",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Song for the Lonely Carousel",
+          "kind": "pitch",
+          "story": "The carousel’s spirit is not a monster, only an old enchantment that has been turning long after its friends stopped visiting. The riders can hear the group; offer it a heartfelt invitation to stop and celebrate with everyone.",
+          "instructions": "Kindly invite the carousel, acknowledge its loneliness, and promise it a place at the Christmas celebration.",
+          "winText": "Give a warm appeal that acknowledges the carousel, asks it to release the riders, and invites it to the lantern feast.",
+          "scale2": "For two players, accept a five-word toast and provide the three criteria as sentence starters.",
+          "scale6": "For six players, each player contributes one line to a shared appeal, with a shorter writing timer.",
+          "meterReward": 18,
+          "why": "A mechanism alone won’t break the spell. A heartfelt invitation might.",
+          "data": {
+            "prompt": "Write a heartfelt appeal to the carousel’s lonely spirit, asking it to release the riders and stop turning. Invite it to join the friends’ Christmas lantern feast.",
+            "criteria": "Score positively for: acknowledging the carousel’s loneliness without blame; clearly asking it to release the frozen riders and stop; offering a specific welcome at the friends’ Christmas celebration. Warmth, teamwork, and a touch of humour are welcome.",
+            "minWords": 20
+          }
+        }
+      ],
+      "clue": "The last clue is not another mechanism: the enchantment began as a song meant to gather friends, and it continued because nobody answered. The stopping cadence and the group’s invitation give the carousel permission to rest. Add the final Frost Mark.",
+      "twist": "The carousel’s bell rings once, then the stopping song falls quiet. Frost unthreads from the riders like silver ribbons; the curious villager on the painted deer and the other riders blink, stretch, and immediately ask why their hats are on backward, while Tovin and Edda hurry over with blankets.",
+      "vote": {
+        "question": "How will the friends welcome the newly freed riders and their old carousel?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open the lantern feast and save a place beside the carousel",
+            "outcome": "Everyone shares cocoa and music; the carousel stays still, surrounded by friends and softly glowing lanterns.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let the riders choose the first song",
+            "outcome": "They pick the stopping tune, then immediately demand something faster for dancing.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Give the carousel a participation ribbon",
+            "outcome": "It gets a ribbon tied to its rail. Pip steals the ribbon knot, and everyone laughs.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The stopping song and the friends’ invitation release every rider safely. The carousel rests beneath lanterns instead of turning alone, and the whole village celebrates Christmas together with cocoa, music, and a new tradition: one quiet song for the carousel before the dancing begins.",
+    "softLoseText": "The carousel slows, but the group runs out of Hearthlight before it can fully settle. Everyone is safely released by the villagers’ warming salve and patient care; the lantern feast begins a little late, with extra blankets, slightly lopsided hats, and a promise to finish the stopping song together next year."
+  },
+  "rewards": [
+    "Frostbitten Carousel lantern trail cosmetic",
+    "Moonwhirl painted-deer mount decoration",
+    "Jinglejack’s Extremely Brave cocoa mug",
+    "Aurora-ribbon scarf for every player"
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+ "id": 100,
+ "lang": "hinglish",
+ "at": 1797783092735,
+ "fields": {
+  "title": {
+   "h": "6eeeed189b6c",
+   "t": "Frostfall par gaayab hua host"
+  },
+  "tagline": {
+   "h": "107125bde5c4",
+   "t": "Feast mein paanch raatein baaki hain. Ek dost gaayab hai. Poora gaon milkar rescue kar raha hai."
+  },
+  "setting.description": {
+   "h": "5eb27e70600e",
+   "t": "Pahaadon ke beech ek cozy sa gaon, jahan dost Christmas par blue-glass lanterns ke neeche milte hain. Cottage ki khidkiyon par paale ke pankh jamte hain, har khidki ki sill par cocoa ki bhaap uthti hai, aur purana clock tower har saal hone waali doston ki feast ka time rakhta hai—jab uska mann ho."
+  },
+  "hook": {
+   "h": "3404d336d6e1",
+   "t": "Christmas feast se paanch raatein pehle, sabka pyaara toymaker aur host Orin Bellweather apni andheri si workshop se gaayab ho jaata hai. Uski ooni topi thandi angeethi ke paas padi hai, aur chamakti paale ki ek lakeer gaon ke square ki taraf jaati hai—par har pair ka nishaan barf ke usi khaali tukde par aakar ruk jaata hai. Orin ke dost jaan lete hain ki ek ajeeb jaadu ne kai gaon waalon ko wahin jama diya hai, jabki baaki log reflections aur tairti dhundh mein gaayab ho gaye hain. Clues follow karo, barf mein band chhupne ki jagah dhoondo, aur feast ki ghanti bajne se pehle sabko ghar le aao."
+  },
+  "premise.who": {
+   "h": "a5c30678c038",
+   "t": "Tum aur tumhare dost Gloamglass Village mein Christmas manane, blue-glass lanterns ke neeche, saalana feast ke liye jama hote ho. Jab host aur toymaker Orin Bellweather usse paanch raatein pehle gaayab ho jaata hai, toh celebration ek dosti bhari rescue adventure ban jaati hai."
+  },
+  "premise.stakes": {
+   "h": "4ed0d835bb19",
+   "t": "Agar tum nakaam hue, toh Orin aur doosre gaon waale ek narm se jaadu mein fase reh sakte hain, aur feast ki ghanti ek zyada khaali hall ke upar baj sakti hai. Gaon ki garma-garam Christmas gathering sabke ghar lautne ka intezaar kar rahi hai."
+  },
+  "premise.goal": {
+   "h": "2b0fbbb30585",
+   "t": "Paanch din tak, Orin ki workshop se dhundh bhare market aur clock tower hote hue jami hui kinaare tak trail follow karo. Un logon tak pahunchne ka raasta dhoondo jinhe madad chahiye, aur Christmas feast ke liye gaon ko ek saath le aao."
+  },
+  "meter.name": {
+   "h": "bd925dd2c8a6",
+   "t": "Angithi ki chamak"
+  },
+  "tokenName": {
+   "h": "c7c041901e4b",
+   "t": "Paale ke nishaan"
+  },
+  "roles.0.name": {
+   "h": "d0b31a55a69b",
+   "t": "Lantern ki aawaaz sunne waala"
+  },
+  "roles.0.ability": {
+   "h": "ca8cff7890c2",
+   "t": "Har din ek baar, tumhari lantern kisi bhi puzzle ke baare mein ek free hint fusfusati hai."
+  },
+  "roles.0.bestFor": {
+   "h": "c4ecf87100de",
+   "t": "Aise dost jinhe kaam ki chhoti si detail dhoondhna pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "ecb9ed609fbf",
+   "t": "Tum woh dost ho jo lantern ki lau mein ek ajeeb si halki si thartharahat dekhkar ruk jaata hai, aur details par apne kaan par bharosa karta hai—woh bhi jo baaki logon se chhoot jaayein. Yeh hunar tumhari toli ko andhere kamron aur fusfusaati paheliyon ka matlab samajhne mein madad karta hai."
+  },
+  "roles.1.name": {
+   "h": "2835969c9f1e",
+   "t": "Market ki raunak"
+  },
+  "roles.1.ability": {
+   "h": "b398d9726860",
+   "t": "Har din ek baar, gaon ke NPCs se teen extra sawaal poochho."
+  },
+  "roles.1.bestFor": {
+   "h": "e46180ed92e7",
+   "t": "Jigyasu investigators jo har kisi ka alibi jaana chahte hain."
+  },
+  "roles.1.storyRole": {
+   "h": "d39daed3729a",
+   "t": "Tum apni toli ke khushmizaaj sawaal poochhne waale dost ho, jo stall ke paas ki halki-phulki baat ko ek achhi conversation bana dete ho. Tumhari jigyaasa tab kaam aati hai jab gaon mein apni kahaaniyaan sunane ke liye bahut se log hon."
+  },
+  "roles.2.name": {
+   "h": "4991633da55d",
+   "t": "Angithi ka khayaal rakhne waala"
+  },
+  "roles.2.ability": {
+   "h": "52a4c89ceaad",
+   "t": "Har din ek baar, cozy cocoa break share karke 10 Angithi ki chamak restore karo."
+  },
+  "roles.2.bestFor": {
+   "h": "818a9ed8db87",
+   "t": "Aise dost jo toli ka hausla banaaye rakhte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "f2de05c6fb2a",
+   "t": "Tum woh dost ho jo jaanta hai ki garam drink aur pyaar se kahi baat se kamra sambhal jaata hai. Jab andhere kone kuch zyada hi udaas lagen, tumhari cozy si rooh sabko saath milkar aage badhne mein madad karti hai."
+  },
+  "roles.3.name": {
+   "h": "f02ae6f5d8ce",
+   "t": "Clue sambhaalne waala"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "f9841b48603c",
+   "t": "Aise players jinhe saboot tarteeb se rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "7e022c61e964",
+   "t": "Tum apni toli ke saaf-suthre dimaag waale observer ho, jo koi detail haath se nikalne se pehle use likhne ko taiyaar rehta hai. Tumhare dhyaan se likhe notes doston ko ghumavdaar trail par apni dekhi hui baatein compare karne mein madad karte hain."
+  },
+  "roles.4.name": {
+   "h": "91d2d51000fa",
+   "t": "Ghanti bajaane waala"
+  },
+  "roles.4.ability": {
+   "h": "3f0ea1e369b9",
+   "t": "Kisi sequence ya rhythm puzzle par apna Angithi ki chamak reward ek baar double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "cd107d397e1d",
+   "t": "Aise dost jinka kaan tez ho aur ungliyaan phurtili."
+  },
+  "roles.4.storyRole": {
+   "h": "bad4b695c42a",
+   "t": "Tum woh dost ho jiska kaan dhun turant pakad leta hai aur jo beat banaaye rakhne mein maahir hai. Purani ghantiyon, clockwork ki lay aur Christmas rescue ki aawaazon ke beech yeh timing bahut kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "1056177933af",
+   "t": "Barfili raah ka scout"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed puzzles mein 20% zyada waqt aur ek extra hidden-item highlight paao."
+  },
+  "roles.5.bestFor": {
+   "h": "e619b96088aa",
+   "t": "Aise players jinhe dhoondhna aur raasta banana pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "2d942523c761",
+   "t": "Tum apni toli ke tez nazar rakhne waale ghumakkad ho, jise dhundh ya barf mein mudti raah sabse zyada pasand hai. Dhoondhne aur raasta nikaalne ki tumhari soojh-boojh doston ko anjaani jagahon mein ghoomne mein madad karti hai."
+  },
+  "npcs.0.title": {
+   "h": "7ee660f7bfe0",
+   "t": "Gaayab toymaker aur feast host"
+  },
+  "npcs.0.personality": {
+   "h": "a867b06ebed6",
+   "t": "Dil ka garam, waqt ke maamle mein bahut pakka, aur har cheez par label lagane ka shaukeen."
+  },
+  "npcs.0.speechStyle": {
+   "h": "58c4de8e36a4",
+   "t": "Narmdil aur sateek; har dost ko “dear clockwork” kehta hai."
+  },
+  "npcs.0.bio": {
+   "h": "d54e23b39f5a",
+   "t": "Orin Bellweather, gaon ka toymaker aur feast host, har cheez par chhote-chhote dhyaan se likhe tags lagata hai aur har dost ko “dear clockwork” kehta hai. Tum use Gloamglass ki Christmas gathering ke dil se garamjoshi se bhare host ke roop mein jaante ho."
+  },
+  "npcs.0.wants": {
+   "h": "d554fb91f124",
+   "t": "Woh chahta hai ki doston ki saalana feast waqt par shuru ho, har jagah saji ho aur har mehmaan ka swaagat ho."
+  },
+  "npcs.1.title": {
+   "h": "eefbab5630fd",
+   "t": "Clock tower ka rakhwaala"
+  },
+  "npcs.1.personality": {
+   "h": "bb4f2271ef9c",
+   "t": "Naatakiya, pyaar se bhara, aur pakka maanta hai ki har charmarahat “tower ka gala saaf karna” hai."
+  },
+  "npcs.1.speechStyle": {
+   "h": "e554f7994fd0",
+   "t": "Dramatic andaaz mein phusphusati hai, phir apne hi suspense par hans padti hai."
+  },
+  "npcs.1.bio": {
+   "h": "cb95fd3aaccd",
+   "t": "Clock-tower ki dekhbhaal karne wali Marnie Sootwhistle phusphusati hai, jaise tower khud sun raha ho, phir apne hi suspense par hans padti hai. Tum usse purane tower ke baare mein pooch sakte ho, jahan upar gears charmarate hain."
+  },
+  "npcs.1.wants": {
+   "h": "4d594e96ad46",
+   "t": "Woh chahti hai ki clock tower ki ghantiyan sahi waqt par bajein, aur use fikr hai ki tower ki itni saari charmarahat se sab log tension mein aa rahe hain."
+  },
+  "npcs.2.title": {
+   "h": "ce4e3956058b",
+   "t": "Market ki stall sambhalne wala"
+  },
+  "npcs.2.personality": {
+   "h": "25add76630dc",
+   "t": "Khushi-khushi sabki khabar leta hai, snacks dil kholkar baantta hai, aur apne inventory system par kuch zyada hi proud hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "f70ea8d5ce91",
+   "t": "Tez raftaar baat-cheet, har zaroori point se pehle “record ke liye” kehta hai."
+  },
+  "npcs.2.bio": {
+   "h": "304d891af11a",
+   "t": "Market stall sambhalne wala Pip Pockets tez raftaar baatein aur ginger cookies parosta hai, aur aksar koi point “record ke liye” kehkar shuru karta hai. Uski stall Christmas ke samaan ka ek khushnuma bikhra hua dher hai, jismein kam se kam ek cheez abhi bhi tik-tik kar rahi hai."
+  },
+  "npcs.2.wants": {
+   "h": "5304f9310f0c",
+   "t": "Woh chahta hai ki uska market raunak bhara aur sabka swagat karne wala lage, aur umeed karta hai ki uske snacks Christmas ki bheed ka mood mast rakhenge."
+  },
+  "npcs.3.title": {
+   "h": "b64efb11a988",
+   "t": "Gaon ke hiranon ke jhund ki guide"
+  },
+  "npcs.3.personality": {
+   "h": "26787509b6f7",
+   "t": "Shaant rehkar sab kuch notice karti hai, sabr se kaam leti hai, aur crunchy seb use bahut pasand hain."
+  },
+  "npcs.3.speechStyle": {
+   "h": "640e6227300a",
+   "t": "Chhote, soch-samajhkar bole gaye jumle, jo halki si “hm” se shuru hote hain."
+  },
+  "npcs.3.bio": {
+   "h": "066ac87fde52",
+   "t": "Juniper, gaon ke hiranon ke jhund ki guide, chhote, soch-samajhkar bole gaye jumlon mein baat karti hai, jo aam taur par halki si “hm” se shuru hote hain. Jahan gaon ke raaste milte hain, wahan sabr wale hiran bina kahe uske peeche chalte hain."
+  },
+  "npcs.3.wants": {
+   "h": "966f2b18bde3",
+   "t": "Woh chahti hai ki sardiyon ki bhaag-daud mein jhund shaant rahe, aur umeed karti hai ki baantne ke liye crunchy seb honge."
+  },
+  "npcs.4.title": {
+   "h": "e1059270526f",
+   "t": "Jami hui kinaar ki rakhwaali"
+  },
+  "npcs.4.personality": {
+   "h": "2cf4cbcf7199",
+   "t": "Pehli mulaqat mein thodi rookhi, andar se narm-dil, aur apni jaadui barf ki moortiyon se bahut sharminda."
+  },
+  "npcs.4.speechStyle": {
+   "h": "a094705d6b3d",
+   "t": "Saaf, formal jumle jo music ka zikr hote hi narm pad jaate hain."
+  },
+  "npcs.4.bio": {
+   "h": "86a110f9b34e",
+   "t": "Vesper Vale jami hui kinaar par nazar rakhti hai; music ki baat aate hi uske saaf, formal lafz narm pad jaate hain. Tum usse purane ice fortress ke paas milte ho, jahan dhund mein neeli roshni jhilmilati hai."
+  },
+  "npcs.4.wants": {
+   "h": "7b4f1e612920",
+   "t": "Woh chahti hai ki is Christmas jami hui kinaar surakshit aur tarteeb mein rahe, bhale hi gaon uski daawat ke liye kareeb aa raha ho."
+  },
+  "npcs.5.title": {
+   "h": "e120eee29bf1",
+   "t": "Clockwork khilona-sipahi"
+  },
+  "npcs.5.personality": {
+   "h": "fd39679db5d0",
+   "t": "Dil se sachcha, tameezdaar, aur soup ko salute kar baithta hai."
+  },
+  "npcs.5.speechStyle": {
+   "h": "d724bdc65653",
+   "t": "March karne wali lay; sabko “captain” kehta hai aur aakhir mein halki si click karta hai."
+  },
+  "npcs.5.bio": {
+   "h": "f5d00594eb1f",
+   "t": "Tock ek dil se sachcha clockwork khilona-sipahi hai, jo har jumle mein march karta hai, sabko “captain” kehta hai, aur aakhir mein halki si click karta hai. Woh gaon ki Christmas gathering ka purana dost hai, jahan woh kamaal ki sanjeedgi se salute karta hai."
+  },
+  "npcs.5.wants": {
+   "h": "e8f7b5537195",
+   "t": "Woh dost ki madad karna aur daawat ko khaas banana chahta hai, behtar hoga ki is baar soup ko salute na karna pade."
+  },
+  "trickster.name": {
+   "h": "b66b042b4938",
+   "t": "Pocket Jester"
+  },
+  "trickster.pranks.0": {
+   "h": "1f4587fcfcde",
+   "t": "Cocoa ke do mugs aapas mein badal deta hai, taaki dono dost dekhen ki unke mugs par ek jaisa silly snowman bana hai."
+  },
+  "trickster.pranks.1": {
+   "h": "0f9bba06471b",
+   "t": "Ek kursi par mitten chhodta hai, jiske saath note hota hai, “Yeh seat maine apne anguthe ke liye rakh li hai.”"
+  },
+  "trickster.pranks.2": {
+   "h": "41962db5a477",
+   "t": "Lantern ke handle par ribbon baandhta hai, taaki us par ek chhota sa festive bow ho."
+  },
+  "days.0.title": {
+   "h": "98082b4ca77f",
+   "t": "Khaali Workshop"
+  },
+  "days.0.locationName": {
+   "h": "dc98a9ccaf4e",
+   "t": "Orin’s Candlewick Workshop"
+  },
+  "days.0.event": {
+   "h": "7414a0d23444",
+   "t": "Workshop ka darwaaza karahte hue khulta hai, aur lakdi ki chhoti chidiyaon ki ek line ekdum ek saath apna sir ghumati hai. Orin ki topi thandi pad chuki aag ke paas rakhi hai, aur khidkiyon ke andar ki taraf paala fern jaise ghumavdaar naqsh bana chuka hai. Kahin upar, khilone ki ghanti ek baar chhoti si, udaas ding karti hai."
+  },
+  "days.0.goal": {
+   "h": "a5652ed11c53",
+   "t": "Orin ki shaant workshop talasho aur gaon ke chauk tak jaane ka surakshit raasta dhoondo."
+  },
+  "days.0.clue": {
+   "h": "67fcc5a519d0",
+   "t": "Paale ke nishaan: Orin jaldi mein nikla, par saamne wale raaste se nahi. Crystal ka tukda wahi feeka neela-hara rang ka hai jo clock-tower ki seedhiyon par dikha tha."
+  },
+  "days.0.twist": {
+   "h": "7bbf7dab36c1",
+   "t": "Workbench par rakhi khilone ki chidiya khidki ki taraf ghoomkar chirp karti hai, “Host kahin aur hai!” Phir woh lakdi ki halki si thak ke saath gir padti hai."
+  },
+  "days.0.vote.question": {
+   "h": "c8dc2af9c281",
+   "t": "Dost ko sabse pehle kahan jaakar jaanch karni chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "3878b23165f1",
+   "t": "Market mein roz aane walon se sawaal karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "01739734bb10",
+   "t": "Group ka garamjoshi se swagat hota hai aur alibis ka ek naya daur shuru hota hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "1f5c67d0a600",
+   "t": "Crystal paale ke nishaanon ka peecha tower tak karo"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "c7a4377de72b",
+   "t": "Group ko ek saaf raasta milta hai, haalaanki raasta khada aur spooky hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "ec5eade779d0",
+   "t": "Khilona chidiyaon se gawahi maango"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "491fc793b5d4",
+   "t": "Chidiyaen ek-doosre ko chirp karti rehti hain, jab tak sab hans nahi padte."
+  },
+  "days.0.activities.0.title": {
+   "h": "eb8254f89f02",
+   "t": "Khamosh Workshop ki Talaashi Lo"
+  },
+  "days.0.activities.0.story": {
+   "h": "9e3e046a04c8",
+   "t": "Dhool bhare gears, aadhe paint kiye toys, aur cocoa ke daag Orin’s workbench par bhare pade hain. Yahan ke chhe objects tumhe bata sakte hain ki uske gaayab hone se pehle kya hua; trail pakadne ke liye paanch kaafi honge."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "f4c8abbaf2eb",
+   "t": "Workshop ki talaashi lo aur har naam wale object ko tap karo jo tumhe mile."
+  },
+  "days.0.activities.0.winText": {
+   "h": "2c408dde9cc9",
+   "t": "Workshop ke chhe clues mein se kam se kam paanch dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "07167b98c75d",
+   "t": "Do players ke saath, ek extra object highlight dikhao aur talaashi ke liye zyada waqt do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "7fd72fcb99e0",
+   "t": "Chhe players ke saath, teen search pairs banao; room mein teen extra clutter objects jodo."
+  },
+  "days.0.activities.0.why": {
+   "h": "ba532f8e2e6b",
+   "t": "Orin’s workbench toys aur tools se bhara hai, aur room mein host ke jaane ki jagah ke baare mein kaam ke hints ho sakte hain."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "30d6445345e9",
+   "t": "Orin’s candlelit workshop, jahan barf jami khidkiyon ke sheeshe, gira hua cocoa cup, aur toys ki parchhaiyan hain jo tab hilti hain jab koi dekh nahi raha hota."
+  },
+  "days.0.activities.1.title": {
+   "h": "27b51fc93be6",
+   "t": "Hat ki Paheli"
+  },
+  "days.0.activities.1.story": {
+   "h": "b55ee9a11ad6",
+   "t": "Hat ke brim ke neeche chhote-chhote letters ki ek line khurachi gayi hai. Syaahi phail gayi hai, par tukbandi abhi bhi padhne layak hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "aad6932b1341",
+   "t": "Paheli milkar padho aur us object ka naam type karo jiska ismein zikr hai. Jawaab ek aisi jagah hai jo tumhe workshop se bahar nikalne ka raasta dikha sakti hai."
+  },
+  "days.0.activities.1.winText": {
+   "h": "d0ce7b48b4db",
+   "t": "Us jagah ka naam batao jiska zikr hat ki paheli mein hai."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "2268843c50ab",
+   "t": "Do players ke saath, hint turant dikhao aur doosra guess karne do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "8b34435316ea",
+   "t": "Chhe players ke saath, do teams banao aur har team ko ek jawaab dene do."
+  },
+  "days.0.activities.1.why": {
+   "h": "0dec350056e1",
+   "t": "Orin’s hat ke neeche ki halki si tukbandi ek aisi jagah ki taraf ishara karti hai jo tumhare pehle kadam sahi disha mein le ja sakti hai."
+  },
+  "days.0.activities.1.data.riddle": {
+   "h": "864e626589a3",
+   "t": "Meri chhat nahi, phir bhi lanterns chamakte hain; / Gaon ke saare raaste barf mein mujhse milte hain. / Jahan band stalls ke paas dost milte hain, / Evergreen ke neeche woh kaunsa chowk hai?"
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "dba7e531eda2",
+   "t": "Us khuli jagah ke baare mein socho jahan market ke stalls lage hote hain."
+  },
+  "days.0.activities.2.title": {
+   "h": "384ca1b5be89",
+   "t": "Barf Mein Ek Raasta"
+  },
+  "days.0.activities.2.story": {
+   "h": "f43c9a5ad71b",
+   "t": "Workshop ke floor par pada map thartharata hai, jab us par barf jamne lagti hai. Workshop ke darwaaze aur gaon ke chowk ke beech uske path tiles apni jagah se khisak gaye hain."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "6b4ed7e23f22",
+   "t": "Tiles ko ghumao ya slide karke workshop ke darwaaze ko gaon ke chowk se jodo."
+  },
+  "days.0.activities.2.winText": {
+   "h": "5776c2bcd459",
+   "t": "Bina toote raaste se workshop ke darwaaze ko gaon ke chowk tak jodo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "8db140cf4dc4",
+   "t": "Do players ke saath, 4-by-4 board use karo aur extra waqt do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "cd059eff8109",
+   "t": "Chhe players ke saath, 5-by-5 board use karo aur tiles teen pairs mein baanto."
+  },
+  "days.0.activities.2.why": {
+   "h": "ed9076efca57",
+   "t": "Bikhre map tiles barf mein raasta bhatke bina workshop ko chowk se jodne ka tareeqa dete hain."
+  },
+  "days.0.activities.2.data.from": {
+   "h": "4adb6a3d6a06",
+   "t": "Workshop ka Darwaaza"
+  },
+  "days.0.activities.2.data.to": {
+   "h": "e2650879273d",
+   "t": "Gaon ka Chowk"
+  },
+  "days.1.title": {
+   "h": "963238fe6e0d",
+   "t": "Lantern ki Roshni Mein Bahane"
+  },
+  "days.1.locationName": {
+   "h": "d6d307617fca",
+   "t": "The Shuttered Hollyglass Market"
+  },
+  "days.1.event": {
+   "h": "0b049f2bc5f4",
+   "t": "Market ke stalls ke beech dhund ghoom rahi hai, jahan ghanti ke shape wala lantern bina hawa ke jhoolta hai. Pip ne ginger cookies ki plate sajayi hai “sirf jaanch karne waalon ke liye,” halanki woh khud hi saboot kha raha hai. Ikattha hue dost ghabrahat bhare bahane ek-doosre ko batate hain, aur khaali cocoa cups ke kinaaron par chupchaap barf jam rahi hai."
+  },
+  "days.1.recap": {
+   "h": "df11f3eeb3ce",
+   "t": "Orin’s workshop mein tumne uske toys ke beech talaashi li, aur ek paheli aur barf se dhake map ke sahare gaon ke chowk tak pahunche. Ek toy bird ne chahak kar kaha ki host kahin aur tha, aur tumhara dhyaan workshop se aage gaya."
+  },
+  "days.1.goal": {
+   "h": "62b232f37828",
+   "t": "Market ki baaton ka muqabla karo aur samjho ki kaunsi details tumhare agle kadmon mein madad kar sakti hain."
+  },
+  "days.1.clue": {
+   "h": "90b9a3f217bf",
+   "t": "Frostmarks: Pip ke par dhyaan bhatkane ke liye hain, aur Juniper ke boot tracks lake ki taraf jaate hain. Vesper ko purane ice fortress ke baare mein pata hai, lekin uski decorations se yeh saabit nahi hota ki usne Orin ko liya."
+  },
+  "days.1.twist": {
+   "h": "9855ee82f38b",
+   "t": "Ek stall ka shutter dhadaam se khulta hai, aur cocoa mugs ki ek line dikhayi deti hai jo chhote se audience jaisi saji hai. Ek mug ludhak kar girta hai, jaise investigators ke liye taali baja raha ho."
+  },
+  "days.1.vote.question": {
+   "h": "1ffad649452d",
+   "t": "Group ko market ke shak waale clues ka kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "11d24d890d80",
+   "t": "Saboot sabke saath share karo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "bae8e4ff8937",
+   "t": "Suspects apni baaton ka milaan karte hain, aur kuch bahane zyada saaf ho jaate hain."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "bed11b1a9f02",
+   "t": "Boot tracks ka chupchaap peecha karo"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "b855cab64fbd",
+   "t": "Dhund ghani hone se pehle group lake ki taraf badhta hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "78bd5443d089",
+   "t": "Paron ki dramatic lineup lagao"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "74de300501cc",
+   "t": "Pip apni hat pehenkar pose deta hai; par har taraf udte hain, par sabka mood achha ho jaata hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "d525b447a97f",
+   "t": "Market Alibi Quiz"
+  },
+  "days.1.activities.0.story": {
+   "h": "03e6682f2973",
+   "t": "Suspects batate hain ki unhone kya dekha. Pip sharmate hue maanta hai ki usne Orin se ek peetal ki chaabi udhaar li thi, jam hua cookie tin kholne ke liye, aur map ke tukdon ke paas ke kaale pankh uski apni sajawati topi se gire the. Juniper batati hai ki uske reindeer ke jhund ko jami hui jheel ke kinaare patle boot ke nishaan mile; Marnie apni tower ki seedhiyon par neele-hare paale ka zikr karti hai; Vesper maan leti hai ki usne kaale pankhon wali sajawat ka ek bundle chhoda tha. Chhoti baatein, dramatic speeches se zyada maayne rakhti hain."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "93bf99d5a257",
+   "t": "Clues aur market mein suni gawahiyon ka use karke har sawaal ka jawab do."
+  },
+  "days.1.activities.0.winText": {
+   "h": "0372b37c9115",
+   "t": "Chaar mein se kam se kam teen sawaalon ka sahi jawab do."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "6843af618293",
+   "t": "Do players ke saath, teen sawaal use karo aur pass ratio do sahi par set karo."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "6b30af06cc1b",
+   "t": "Chhe players ke saath, teen jode banao, do sawaal jodo, aur har sawaal ka timer chhota rakho."
+  },
+  "days.1.activities.0.why": {
+   "h": "0cc5aa66632e",
+   "t": "Market mein jama hui awaazein aur workshop ke clues milkar, dost kai alibis ko parakhne mein madad kar sakte hain."
+  },
+  "days.1.activities.0.data.questions.0.q": {
+   "h": "154731dd1479",
+   "t": "Orin’s workshop ka kaunsa clue clock tower ki taraf ishara karta hai?"
+  },
+  "days.1.activities.0.data.questions.0.options.0": {
+   "h": "b18f7ad4f7e3",
+   "t": "Neela-hara crystal ka tukda"
+  },
+  "days.1.activities.0.data.questions.0.options.1": {
+   "h": "913bffd2c130",
+   "t": "Dhaariyon wala mitten"
+  },
+  "days.1.activities.0.data.questions.0.options.2": {
+   "h": "ab5489ab0496",
+   "t": "Cocoa ka daag"
+  },
+  "days.1.activities.0.data.questions.0.options.3": {
+   "h": "41e89503afb6",
+   "t": "Lakdi ka panchhi"
+  },
+  "days.1.activities.0.data.questions.0.explain": {
+   "h": "08ba61efc011",
+   "t": "Wahi halka neela-hara paala tower ki seedhiyon par dekha gaya tha."
+  },
+  "days.1.activities.0.data.questions.1.q": {
+   "h": "0007dea46b96",
+   "t": "Pip ne Orin se kya udhaar lene ki baat maani?"
+  },
+  "days.1.activities.0.data.questions.1.options.0": {
+   "h": "bb7566187a66",
+   "t": "Khilauna dhol"
+  },
+  "days.1.activities.0.data.questions.1.options.1": {
+   "h": "47d4ae8a62cc",
+   "t": "Peetal ki chaabi"
+  },
+  "days.1.activities.0.data.questions.1.options.2": {
+   "h": "7d6dbfa39820",
+   "t": "Oon ki topi"
+  },
+  "days.1.activities.0.data.questions.1.options.3": {
+   "h": "7d4298b994b1",
+   "t": "Raaste ka map"
+  },
+  "days.1.activities.0.data.questions.1.explain": {
+   "h": "5370ba14a9a2",
+   "t": "Pip ne apna jam hua cookie tin kholne ke liye peetal ki chaabi udhaar li thi."
+  },
+  "days.1.activities.0.data.questions.2.q": {
+   "h": "9686352097f3",
+   "t": "Juniper ke jhund ko gaon se door jaate nishaan kahan mile?"
+  },
+  "days.1.activities.0.data.questions.2.options.0": {
+   "h": "996a8d6a7984",
+   "t": "Market ki chhat"
+  },
+  "days.1.activities.0.data.questions.2.options.1": {
+   "h": "8eab59b5d271",
+   "t": "Jungle ka ghanti wala khamba"
+  },
+  "days.1.activities.0.data.questions.2.options.2": {
+   "h": "2eb3b7164a8d",
+   "t": "Jami hui jheel ka kinaara"
+  },
+  "days.1.activities.0.data.questions.2.options.3": {
+   "h": "9231ff6a63c4",
+   "t": "Workshop ki chimney"
+  },
+  "days.1.activities.0.data.questions.2.explain": {
+   "h": "fe3c223e04da",
+   "t": "Juniper kehti hai ki nishaan jheel ke kinaare se fortress ki taraf jaate the."
+  },
+  "days.1.activities.0.data.questions.3.q": {
+   "h": "0fc8173cf8b7",
+   "t": "Map ke tukdon ke paas kaale pankhon ki kya wajah thi?"
+  },
+  "days.1.activities.0.data.questions.3.options.0": {
+   "h": "431bbb344a34",
+   "t": "Kauwe ka ghosla"
+  },
+  "days.1.activities.0.data.questions.3.options.1": {
+   "h": "79e0de086844",
+   "t": "Pip ki sajawati topi"
+  },
+  "days.1.activities.0.data.questions.3.options.2": {
+   "h": "83604c9599e3",
+   "t": "Orin ke khilauna panchhi"
+  },
+  "days.1.activities.0.data.questions.3.options.3": {
+   "h": "c494c69b0412",
+   "t": "Jungle se aati pankhon ki lakeer"
+  },
+  "days.1.activities.0.data.questions.3.explain": {
+   "h": "15c8f4953334",
+   "t": "Pankh Pip ki market wali topi se aaye the, ek be-nuksaan galat suraag."
+  },
+  "days.1.activities.1.title": {
+   "h": "a7a40bd0a50b",
+   "t": "Market Ki Kahaaniyon Ke Jode Banao"
+  },
+  "days.1.activities.1.story": {
+   "h": "d7497a3ea081",
+   "t": "Hawa ka ek jhonka suspects ki niji cheezein stall ki mezon par bikher deta hai. Har shakhs ko uski kahaani se milti cheez ya nishaan ke paas rakho."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "8f948a8ecb56",
+   "t": "Har shakhs ko usse khaas taur par mel khaane wale clue tak drag karo. Aaj suni gawahi ka use karo; har clue ek hi shakhs ka hai."
+  },
+  "days.1.activities.1.winText": {
+   "h": "b6c97214edf9",
+   "t": "Chaaron logon ko unke sahi clues se milao."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "b27216a591ff",
+   "t": "Do players ke saath, teen jode use karo aur pehli koshish ke baad ek sahi joda dikhao."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "ad9dc41fa2d8",
+   "t": "Chhe players ke saath, teen jode banao aur do aur shakhs-clue ke jode jodo."
+  },
+  "days.1.activities.1.why": {
+   "h": "3000017c3eb7",
+   "t": "Logon ko unki batayi baaton se milane par market ki uljhi kahaaniyon ko seedha rakhna aasaan hoga."
+  },
+  "days.1.activities.1.data.theme": {
+   "h": "7e204a8f4fff",
+   "t": "Market ki mehfil ke log aur saboot"
+  },
+  "days.1.activities.1.data.pairs.0.a": {
+   "h": "fb5fae453560",
+   "t": "Pip Pockets"
+  },
+  "days.1.activities.1.data.pairs.0.b": {
+   "h": "4b8b30b8be42",
+   "t": "Uski sajawati hat ke kaale pankh"
+  },
+  "days.1.activities.1.data.pairs.1.a": {
+   "h": "8226d44c1a1f",
+   "t": "Juniper"
+  },
+  "days.1.activities.1.data.pairs.1.b": {
+   "h": "cbaec1fdd60a",
+   "t": "Jheel ke kinaare chhote boot ke nishaan"
+  },
+  "days.1.activities.1.data.pairs.2.a": {
+   "h": "905e64c56b99",
+   "t": "Marnie Sootwhistle"
+  },
+  "days.1.activities.1.data.pairs.2.b": {
+   "h": "96f9889ef352",
+   "t": "Clock-tower ki seedhiyon par neeli-hari paala"
+  },
+  "days.1.activities.1.data.pairs.3.a": {
+   "h": "6ff2311d9f74",
+   "t": "Vesper Vale"
+  },
+  "days.1.activities.1.data.pairs.3.b": {
+   "h": "d512a3bfea1e",
+   "t": "Kaale pankhon wali sajawaton ka ek guchha"
+  },
+  "days.1.activities.2.title": {
+   "h": "e87534f3991f",
+   "t": "Kohre mein Map ke Tukde"
+  },
+  "days.1.activities.2.story": {
+   "h": "6f694acb9d19",
+   "t": "Ek phata hua flight map market ke upar hawa mein udte tukdon mein bikhar gaya hai. Kaale pankh unke beech ghoom rahe hain, lekin tumhare haathon mein sirf kaagaz ke tukde aane chahiye."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "d3275e1caddc",
+   "t": "Girtee hui map ki parchiyan pakdo aur kaale pankhon se bacho. Saath mein move karo, ya har player ko screen ka ek hissa cover karne ke liye assign karo."
+  },
+  "days.1.activities.2.winText": {
+   "h": "d48e435173c0",
+   "t": "Bahut zyada pankh jama kiye bina 12 map ke tukde pakdo."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "1c19940f2ac8",
+   "t": "Do players ke saath, target 8 kar do aur timer 75 seconds tak badha do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "ed1534f4f457",
+   "t": "Chhe players ke saath, target 18 kar do aur timer 45 seconds tak ghata do."
+  },
+  "days.1.activities.2.why": {
+   "h": "7a91aad58423",
+   "t": "Hawa mein udte tukde market ke bikhre hue map ka hissa hain, aur unhe dhoondhne se group ko apni jagah samajhne mein madad mil sakti hai."
+  },
+  "days.2.title": {
+   "h": "97151ea0c5e2",
+   "t": "Jama Hua Log"
+  },
+  "days.2.locationName": {
+   "h": "8d9f48e49a9e",
+   "t": "The Dustveil Clock-Tower Attic"
+  },
+  "days.2.event": {
+   "h": "284f5481cd6b",
+   "t": "Attic mein cedar ki dhool, lamp oil aur ek bhoola hua cinnamon bun ki khushboo hai. Clock ke bade peetal ke haathon ke peeche, dost Orin ka jama hua route log dhoondh nikaalte hain; tower ki ghanti hilte hi uske panne daanton ki tarah khadkhadate hain. Ek nanhi toy bird gears mein phans gayi hai aur aisi dhun gunguna rahi hai jo use khud bhi nahi aati."
+  },
+  "days.2.recap": {
+   "h": "26667b4e15bd",
+   "t": "Shuttered market par, doston ne apne alibi bataye, kahaaniyon ka milaan kiya aur kohre mein map ke tukde jama kiye. Clues ne jheel ki taraf aage badhne ka ishara diya, jabki cocoa mugs liye baithe darshakon ne jaanch ke liye halki si taali bajayi."
+  },
+  "days.2.goal": {
+   "h": "3b3f9bf77916",
+   "t": "Clock tower ke records dekho aur unmein bataye gaye route ko jodkar samjho."
+  },
+  "days.2.clue": {
+   "h": "081ddf4e2a63",
+   "t": "Frostmarks: Log se pakka hota hai ki Orin ka aakhri stop jami hui jheel thi. Route ke notes mein kinaare ke neeche ek raasta dikhaya gaya hai, jo Vesper ke purane barf ke fortress tak jaata hai."
+  },
+  "days.2.twist": {
+   "h": "25a293b91384",
+   "t": "Clock ek chamakdar chime deti hai, phir dhool ka ek puff khanskar nikaalti hai. Gears se ek toy bird girti hai, jisne nanha sa kaagaz ka crown pehna hua hai."
+  },
+  "days.2.vote.question": {
+   "h": "9b1eb3954908",
+   "t": "Doston ko route log ke saath kya karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "7c5db65c31ff",
+   "t": "Use Vesper ke paas le jao aur madad maango"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "fc39ffa00923",
+   "t": "Group saboot lekar fortress ke paas jaata hai, jahan baat-cheet se samjhauta karne ka mauka hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "5580b6354437",
+   "t": "Chhupe hue raaste par turant chalo"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "cc8ed235b41c",
+   "t": "Dost tezi se aage badhte hain, haalaanki raasta phislan bhara hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "ae512b27d654",
+   "t": "Tock se log ko marching song ki tarah perform karwao"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "ecd460ec4beb",
+   "t": "Dhun buri hai, dimaag mein atak jaati hai, aur kisi tarah waqt ka taal banaye rakhne mein madad karti hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "9fa3ca2fbade",
+   "t": "Sleigh Log ka Secret Code Suljhao"
+  },
+  "days.2.activities.0.story": {
+   "h": "169783eb17d9",
+   "t": "Log ka message barfili secret code ki wajah se ulat-pulat ho gaya hai. Dhoondha hua phrase us jagah ka naam batata hai jahan Orin aakhri baar gaya tha."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "7a936f04669f",
+   "t": "Bataye gaye secret code type ka istemaal karke uljha hua message decode karo, phir saaf message type karo. Lafzon ke beech ki spaces jaisi hain waisi hi rakho."
+  },
+  "days.2.activities.0.winText": {
+   "h": "8d6500c1d224",
+   "t": "Jame hue log ka message decode karo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "a25066a9bb8e",
+   "t": "Do players ke saath, pehla decoded word dikhao aur extra time do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "55a880854e0e",
+   "t": "Chhe players ke saath, teen jodiyan banao; har jodi alag word decode kare."
+  },
+  "days.2.activities.0.why": {
+   "h": "f8d931c920d2",
+   "t": "Jama hua route log doston ko samajhne mein madad kar sakta hai ki jheel tak pahunchne se pehle Orin kahan-kahan gaya."
+  },
+  "days.2.activities.0.data.hint": {
+   "h": "edd30ac2a6a9",
+   "t": "Har lafz ko ek-ek karke ulte aksharon mein padho."
+  },
+  "days.2.activities.1.title": {
+   "h": "9fc5aedbe753",
+   "t": "Cabinet ki Ghanti ka Pattern"
+  },
+  "days.2.activities.1.story": {
+   "h": "b6ad3c0b16f7",
+   "t": "Clock ke dhool bhare gears ke neeche ek band cabinet rakha hai. Uski chhoti ghantiyan baar-baar wahi chhota pattern bajati hain, jaise doston se keh rahi hon ki kisi cheez ko chhoone se pehle dhyaan se suno."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "476abdb30fcb",
+   "t": "Ghantiyon ka sequence dekho aur suno, phir use usi order mein dohrao. Har round mein yaad rakhne ke liye ek aur note judta hai."
+  },
+  "days.2.activities.1.winText": {
+   "h": "a8f2a3c9d8fe",
+   "t": "Ghanti ke badhte pattern ke chaaron rounds poore karo."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "239a107d0d55",
+   "t": "Do players ke saath, teen rounds rakho aur do-bell pattern se shuru karo."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "7eef7135d4e7",
+   "t": "Chhe players ke saath, paanch rounds rakho aur har player ko pattern dohrane ki ek turn do."
+  },
+  "days.2.activities.1.why": {
+   "h": "a0d92ff31b93",
+   "t": "Cabinet ki baar-baar bajti bells dost se kehti hain ki tower ke records mein aur andar jaane se pehle dhyaan se suno."
+  },
+  "days.2.activities.2.title": {
+   "h": "506513252d04",
+   "t": "Recorded Stops ko order mein lagao"
+  },
+  "days.2.activities.2.story": {
+   "h": "a645a39d0855",
+   "t": "Cabinet se route notes nikalte hain, jin par har ek par ek time stamped hai. Stops ko time ke order mein lagao, taaki pata chale lake tak pahunchne se pehle Orin kahan gaya tha."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "9c177eaa5a0d",
+   "t": "Chhape hue times ka use karke stops ko chronological order mein drag karo. Sabse pehle wala pehle aur sabse aakhri wala aakhir mein aayega."
+  },
+  "days.2.activities.2.winText": {
+   "h": "26ea75646350",
+   "t": "Chaaron stops ko sabse pehle se sabse aakhri tak lagao."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "99026cd7882f",
+   "t": "Do players ke saath, teen stops rakho aur sorting ke liye extra time do."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "6a27b1fa4d45",
+   "t": "Chhe players ke saath, chhe stops rakho aur sorting ke liye do teams banao."
+  },
+  "days.2.activities.2.why": {
+   "h": "7c8db276e8c4",
+   "t": "Recorded stops ko order mein lagane se group ko route ke unfold hone ka tareeka samajhne mein madad mil sakti hai."
+  },
+  "days.2.activities.2.data.prompt": {
+   "h": "40d5a4d63a11",
+   "t": "Har naam mein chhape hour ke hisaab se recorded stops ko sabse pehle se sabse aakhri tak sort karo."
+  },
+  "days.3.title": {
+   "h": "0e28fdf7b570",
+   "t": "Neeli Barf ka Kinara"
+  },
+  "days.3.locationName": {
+   "h": "9eb667995ae5",
+   "t": "Vesper’s Frostglass Fortress Shore"
+  },
+  "days.3.event": {
+   "h": "1156460537c0",
+   "t": "Lake ki hawa barf ko lehron jaisi lakeeron mein sanvaar rahi hai, aur kohre ke parde ke paar fortress neeli-hari roshni mein chamak raha hai. Barf ke neeche ek lantern lagataar jal raha hai—andar kisi ke hone ka saaf signal. Vesper kinare par baahen baandhe khadi hai, sakht chehre ke saath, jab tak ek chhota sa snowflake uski naak par nahi aa girta."
+  },
+  "days.3.recap": {
+   "h": "195cd4c25ebe",
+   "t": "Clock-tower attic mein, tumne Orin ka route log, bell pattern aur times wale stops ka dher dekha. Records ek raaste ki taraf le gaye jo jami hui shore ke neeche tha, jahan tower se dhool-bhari ghanti ki awaaz aayi."
+  },
+  "days.3.goal": {
+   "h": "6ed00a298b2d",
+   "t": "Fortress shore tak pahuncho, ek safe entrance dhoondo, aur aane par ghabraye hue kisi bhi insaan ko madad ke liye mana lo."
+  },
+  "days.3.clue": {
+   "h": "c6ae6ee6010b",
+   "t": "Frostmarks: Vesper maanti hai ki blizzard ke dauraan passage ko stable rakhne ke liye usne fortress ka purana ice enchantment istemaal kiya tha. Orin aur laapata gaon waale andar safe hain, jagah par jam gaye hain ya enchanted mirrors ke peeche chhupe hue hain."
+  },
+  "days.3.twist": {
+   "h": "53ea365a095b",
+   "t": "Lake ke reflection mein ek chehra dikhta hai, lehrata hai aur gaayab ho jaata hai. Vesper use Orin ka reflection pehchaan leti hai aur aakhirkaar apni roki hui saans chhodti hai."
+  },
+  "days.3.vote.question": {
+   "h": "ef6e1a9fe981",
+   "t": "Doston ko fortress mein kaise jaana chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "50c8f912617d",
+   "t": "Passage key ka use karo aur saath jao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "666597f99e8b",
+   "t": "Group ek saath aage badhta hai aur dare hue guard ko paas rakhta hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "fed5fb5218fc",
+   "t": "Vesper se raasta dikhane ko kaho"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "4fbb752f45cd",
+   "t": "Vesper apni hichkichahat chhodkar doston ko barf ke andar se raasta dikhati hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "b2d9ef8fb042",
+   "t": "Tock se marching rhythm mein knock karwao"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "d2bd1f7481a8",
+   "t": "Guard darwaaza sirf Tock se rukne ko kehne ke liye kholta hai. Ice door ab khula hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "699cd1d0df52",
+   "t": "Passage Key ke liye khodo"
+  },
+  "days.3.activities.0.story": {
+   "h": "d641a4e65220",
+   "t": "Kinare ki barf ke neeche ek supply pouch daba hua hai, lekin patli barf ke tukdon ki wajah se laparwahi se khodna khatarnak hai. Andar ki key fortress ka sabse safe entrance kholegi."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "bd761f92b2d6",
+   "t": "Key dhoondhne ke liye grid par snow tiles tap karo. Nishaan lage thin-ice hazards se bacho; saath mein search karo aur key dikhte hi ruk jao."
+  },
+  "days.3.activities.0.winText": {
+   "h": "6749e274afc9",
+   "t": "Thin-ice hazard par tap kiye bina key dhoondo."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "3e8a7a59b23a",
+   "t": "Do players ke saath, teen hazards wala 5-by-5 grid use karo."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "abb65bf30b46",
+   "t": "Chhe players ke saath, aath hazards wala 7-by-7 grid use karo aur grid ko sections mein baant do."
+  },
+  "days.3.activities.0.why": {
+   "h": "079ba536e90b",
+   "t": "Dabi hui passage key se doston ko shore ki barf ke raaste fortress tak zyada safe tareeke se pahunchne mein madad mil sakti hai."
+  },
+  "days.3.activities.0.data.treasureName": {
+   "h": "533b6589d6fc",
+   "t": "Passage Key"
+  },
+  "days.3.activities.1.title": {
+   "h": "f5008cbf2dd1",
+   "t": "Ek Guard ki Lambi Kahaani"
+  },
+  "days.3.activities.1.story": {
+   "h": "cd4c4cd934de",
+   "t": "Teen gaon waale batate hain ki Orin ke gaayab hone wali raat unhe kya pata hai. Unki baatein mumkin lagti hain—jab tak clock-tower log ki baat nahi nikalti."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "3a34f8d5d445",
+   "t": "Teeno bayaan padho aur woh bayaan pehchaano jo pehle se mile evidence se takraata hai. Sirf ek bayaan jhootha hai."
+  },
+  "days.3.activities.1.winText": {
+   "h": "33795616a2fd",
+   "t": "Woh bayaan chuno jo route log se match nahi karta."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "eed60553a295",
+   "t": "Do players ke saath, bayaanon ke paas route-log ke times dikhao."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "41716f3343e7",
+   "t": "Chhe players ke saath, teen jodiyan banao aur har jodi ko ek bayaan ke haq mein daleel dene do."
+  },
+  "days.3.activities.1.why": {
+   "h": "4bd39ed2d2cf",
+   "t": "Har baat ko tower par doston ke jama kiye records se milakar jaanchna hoga."
+  },
+  "days.3.activities.1.data.suspects.0.statement": {
+   "h": "27fb817ef856",
+   "t": "Nauvi ghanti ke baad main jheel ke kinaare hi ruka raha."
+  },
+  "days.3.activities.1.data.suspects.1.statement": {
+   "h": "4859bdabc082",
+   "t": "Route log kehta hai ki Orin’s aakhri stop aath baje market tha."
+  },
+  "days.3.activities.1.data.suspects.2.statement": {
+   "h": "ddd51fad0051",
+   "t": "Tower log mein frozen lake ko nau baje ka aakhri stop darj kiya gaya hai."
+  },
+  "days.3.activities.1.data.reveal": {
+   "h": "4546ce15499c",
+   "t": "Pip ka daawa jhooth hai: log mein clock tower aath baje aur frozen lake nau baje listed hai. Pip ne order ulta samajh liya, Orin ko kidnap nahi kiya; woh maanta hai ki apna favourite cookie tin khone ke baad woh ghabra gaya tha."
+  },
+  "days.3.activities.2.title": {
+   "h": "d99e10abc2eb",
+   "t": "Gate Ke Paar Se Ek Guzarish"
+  },
+  "days.3.activities.2.story": {
+   "h": "7f19c9310599",
+   "t": "Ek dara hua fortress guard, barf ke sheeshe ki tang khidki se jhaankta hai. Woh beraham nahi hai—bas use darr hai ki agar kisi ne andar wala darwaza khola toh Vesper ka jaadu phail jayega."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "7a34736a20b2",
+   "t": "Pyaar se guard ko batao ki madad karna safe kyun hai. Dosti, safety ka vaada aur ek clue zaroor do jisse pata chale ki tumhe maloom hai Orin kahan hai."
+  },
+  "days.3.activities.2.winText": {
+   "h": "6ae42baa895f",
+   "t": "Kam se kam 25 words ki ek dil se ki gayi guzarish likho, jo safety ka vaada kare aur lake passage ya Orin ke rescue ka zikr kare."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "f06cf4c6a5fe",
+   "t": "Do players ke saath, milkar kam se kam 15 words likho."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "4ded76a6bd3e",
+   "t": "Chhe players ke saath, har pair ek sentence likhe; phir teeno sentences ko mila kar ek hi guzarish banao."
+  },
+  "days.3.activities.2.why": {
+   "h": "a6e8fac2873d",
+   "t": "Ek pyaara, tasalli dene wala message dara hua guard ko itna safe mehsoos kara sakta hai ki woh madad ke liye haath badhaye."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "3e9f6c5b2fe4",
+   "t": "Dare hue guard ko Orin aur jaadu mein fase gaon waalon ko safely lautane mein madad ke liye manao."
+  },
+  "days.3.activities.2.data.criteria": {
+   "h": "5f484783891f",
+   "t": "Garmahat, yeh tasalli ki kisi ko nuksaan nahi hoga, aur route-log clue ya lake passage ka saaf zikr."
+  },
+  "days.4.title": {
+   "h": "61f0f8cbbbe7",
+   "t": "Feast Ki Ghanti Bajti Hai"
+  },
+  "days.4.locationName": {
+   "h": "bb047de9d767",
+   "t": "Gloamglass Grand Festival Hall"
+  },
+  "days.4.event": {
+   "h": "e40cb5e70df6",
+   "t": "Dost fortress ke andar aate hain toh corridors chamak uthte hain; unke lanterns neeli barf par sunehri roshni bikherte hain. Orin aur gaayab gaon waale safe milte hain, ek narm jaadu mein fase hue jisne unhe sula kar tarashe hue khilaunon jaisa sthir rakha tha. Jab dost milkar jaadu todte hain, barf pighal kar be-nuksaan chamakti dhund ban jaati hai—andar nahi, baahar gaon ke upar northern lights ek badi hari ribbon ki tarah khul jaati hain."
+  },
+  "days.4.recap": {
+   "h": "abdfa3a9a7c9",
+   "t": "Jami hui jheel ke kinaare, tumne passage ki chaabi dhoondi, ek guard ki baat ko route log se milaya, aur gate par tasalli di. Jheel ke aks se ek jaana-pehchaana chehra haath hilaata dikha, jab Vesper ke sakht chehre par narmi aa gayi."
+  },
+  "days.4.goal": {
+   "h": "53fb41cb601b",
+   "t": "Fortress ke paar jaane ka raasta dhoondo, uske jaadu mein fase logon ko azaad karo, aur sabko feast tak le aao."
+  },
+  "days.4.clue": {
+   "h": "f3cec4a18580",
+   "t": "Frostmarks: Aakhri sach bilkul saaf hai: Vesper ka jaadu blizzard ke dauraan fortress passage ko bachane ke liye tha, lekin usne Orin aur baaki gaon waalon ko apne narm jaadu mein phansa liya. Doston ki madad se woh sabko azaad kar deti hai; kisi ko chot nahi lagti, aur har gaayab gaon waala laut aata hai."
+  },
+  "days.4.twist": {
+   "h": "8eb935582c69",
+   "t": "Feast ki ghanti bajti hai, aur Tock ka surprise dance aakhir sahi ho jaata hai. Orin apni planned lantern procession dikhata hai, phir pehle cocoa mug par likhta hai “JO SABSE PEHLE ISE DHOONDHE, USKE LIYE”—aur chhe dost ek saath uski taraf haath badhaate hain."
+  },
+  "days.4.vote.question": {
+   "h": "084ad8f44139",
+   "t": "Feast mein dost sabse pehle kya karein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "a686232a62af",
+   "t": "Sabke safely lautne ki khushi mein toast uthao"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "5bc8814c1174",
+   "t": "Poora hall saath jashn manata hai, aur cheer ke saath Hearthglow aur roshan ho uthta hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "d3ff4a270de7",
+   "t": "Vesper ki lantern procession ki aguvaai karo"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "c7e75f80b5e5",
+   "t": "Vesper muskuraati hai, jab gaon waale uske chamakte raaste par chalte hue square tak pahunchte hain."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "6e56201ac1a6",
+   "t": "Khilauna birds se dinner announce karwao"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "38178749649b",
+   "t": "Woh paanch alag suron mein “soup!” chahakte hain; sab hanste hain aur table ki taraf chal padte hain."
+  },
+  "days.4.activities.0.title": {
+   "h": "8d8a6d489763",
+   "t": "Frostglass Maze Se Guzarte Hue"
+  },
+  "days.4.activities.0.story": {
+   "h": "c2b26e435a9c",
+   "t": "Barf ke badalte hue corridors ka maze rescue party aur Orin ke band kamre ke beech hai. Har mod par lanterns chamakte hain, aur ek chhoti lakdi ki bird galat raasta dikhati hai jab bhi use lagta hai ki koi nahi dekh raha."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "3d3ca75e51e9",
+   "t": "Maze ke entrance se Orin ke cell tak raasta banao. Agar raaste mein chaabi mile toh utha lo; loop mein mat phansna."
+  },
+  "days.4.activities.0.winText": {
+   "h": "f6dbd267f00a",
+   "t": "Corridors se raasta nikaalo aur Orin ke cell tak pahucho."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "800ba79f8638",
+   "t": "Do players ke saath, 7-by-7 maze lo, jisme dead ends kam aur extra time ho."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "3945c66c6278",
+   "t": "Chhe players ke saath, 13-by-13 maze lo aur raaste compare karne ke liye teen teams mein bant jao."
+  },
+  "days.4.activities.0.why": {
+   "h": "09158ae73d1e",
+   "t": "Barf ke badalte corridors doston aur Orin ke kamre ke beech hain, isliye reunion ke liye ek saaf raasta zaroori hai."
+  },
+  "days.4.activities.0.data.goalName": {
+   "h": "275531f70320",
+   "t": "Orin’s Cell"
+  },
+  "days.4.activities.1.title": {
+   "h": "b405db6ee9dd",
+   "t": "Rescue Ka Geet"
+  },
+  "days.4.activities.1.story": {
+   "h": "7cb5d4a6d126",
+   "t": "Dost us lay mein geet shuru karte hain jo Vesper ko fortress banane waalon se yaad hai. Uski taal barf ki deewaron se guzarti hai, aur ek bhi sheesha tode bina jaadu ko garmahat deti hai."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "efbbb4db169b",
+   "t": "Naam liye gaye geet ki beat ke saath tap karo. Sab milkar taal pakdo; kaafi beats sahi tap hone par rescue kaamyaab hota hai."
+  },
+  "days.4.activities.1.winText": {
+   "h": "fce84912946f",
+   "t": "12 mein se kam se kam 10 beats sahi tap karo."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "94cc1c003a10",
+   "t": "Do players ke saath, 8 sahi taps zaroori rakho aur dheemi beat ki ijaazat do."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "34a5f30accfe",
+   "t": "Chhe players ke saath, 10 sahi taps zaroori rakho aur response window chhoti karo, taaki group ko saath rehna pade."
+  },
+  "days.4.activities.1.why": {
+   "h": "d6821a9428b9",
+   "t": "Ek sur mein gaaya gaya chant fortress ki deewaron ke paar bhi garmahat pahucha sakta hai aur doston ko jaadu ke bandhan mein fase logon tak pahunchne mein madad kar sakta hai."
+  },
+  "days.4.activities.1.data.song": {
+   "h": "5d836f0b9a91",
+   "t": "Dost Subah Lautate Hain"
+  },
+  "days.4.activities.2.title": {
+   "h": "5069fe37eaec",
+   "t": "Ghar Wapsi Banao"
+  },
+  "days.4.activities.2.story": {
+   "h": "b1f087bf06cf",
+   "t": "Hall mein wapas, dost ek lambi table ke aas-paas ikattha hote hain, aur rafters ke neeche cocoa ki bhaap ghoomti hai. Khushi bhari ghar wapsi banao: bachaya gaya host, uske dost, aur gaon ke aam deer jo daawat mein shamil hone ka intezaar kar rahe hain."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "1f43fcad9e00",
+   "t": "Milkar scene banao; image judge listed features dhoondhega. Zaroori elements jagah par aa jaane ke baad apni festive details jodo."
+  },
+  "days.4.activities.2.winText": {
+   "h": "f5b1731bf835",
+   "t": "Maangi gayi paanch features mein se kam se kam teen banao."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "bfb738d8abed",
+   "t": "Do players ke saath, teen features zaroori rakho aur har player ko drawing ke liye zyada waqt do."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "a413c5a20341",
+   "t": "Chhe players ke saath, baari-baari se har ek ek feature jode, phir sabko final picture sajane do."
+  },
+  "days.4.activities.2.why": {
+   "h": "9d4dbd5fca18",
+   "t": "Ghar wapsi ki milkar banayi picture doston ko un logon aur gaon ka jashn manane deti hai jinhe unhone saath laaya hai."
+  },
+  "days.4.activities.2.data.subject": {
+   "h": "2f5e495321ef",
+   "t": "Christmas feast mein Orin apne doston se phir mila"
+  },
+  "days.4.activities.2.data.features.0": {
+   "h": "3f6f84d96501",
+   "t": "Muskurata hua khilona banane wala"
+  },
+  "days.4.activities.2.data.features.1": {
+   "h": "d260431ec002",
+   "t": "Do ya usse zyada dost saath ikattha hue"
+  },
+  "days.4.activities.2.data.features.2": {
+   "h": "5f5023d56e62",
+   "t": "Sajaya hua Christmas tree"
+  },
+  "days.4.activities.2.data.features.3": {
+   "h": "0ea4714b01d5",
+   "t": "Garam roshni deta lantern ya candle"
+  },
+  "days.4.activities.2.data.features.4": {
+   "h": "10852028226d",
+   "t": "Aam muffler pehne hua deer"
+  },
+  "finale.winText": {
+   "h": "fe821120ac82",
+   "t": "70 ya usse zyada Hearthglow par, doston ka mil-jula hausla jaadu ko poori tarah tod deta hai. Orin aur har laapata gaon waala surakshit laut aata hai, Vesper feast mein shamil hota hai, aur Gloamglass chamakte aurora aur jhoolte lanterns ki ladi ke neeche Christmas manata hai."
+  },
+  "finale.softLoseText": {
+   "h": "daa1c3c41b5c",
+   "t": "Agar Hearthglow 70 se kam ho, toh dost phir bhi sabko dhoondh lete hain aur jaadu tod dete hain—but rescue mein sochi hui baat se zyada waqt lagta hai. Feast der se aaye cocoa, tedhe-medhe decor, aur ek ziddi toy bird ke saath shuru hota hai jo dinner se pehle dessert ka elaan karta rehta hai; phir bhi poora gaon saath milkar jashn manata hai."
+  },
+  "rewards.0": {
+   "h": "aca2fd26108b",
+   "t": "Frostglass Lantern: dheemi roshni wala haath mein pakadne ka lantern, jisme neeli chingariyan tairti rehti hain."
+  },
+  "rewards.1": {
+   "h": "6e32abbc6b4d",
+   "t": "Orin’s Wool Hat: garam cosmetic topi, jiske andar ek chhoti ghanti sili hui hai."
+  },
+  "rewards.2": {
+   "h": "f25225cd8eef",
+   "t": "Aurora Ribbon Trail: chalne aur daudne ke liye teal aur violet rang ka trail effect."
+  },
+  "rewards.3": {
+   "h": "e8ed1ffc57b2",
+   "t": "Tock’s Marching Emote: khushmizaaj toy-soldier salute, jiske baad ek chhoti si click hoti hai."
+  }
+ }
+}

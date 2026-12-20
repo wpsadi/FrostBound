@@ -1,0 +1,824 @@
+{
+  "id": 94,
+  "title": "The Labyrinth Beneath the Tree",
+  "theme": "dark",
+  "tagline": "Old friends, one very old tree, and roots that have opinions.",
+  "setting": {
+    "name": "Gloamwick Manor",
+    "description": "A friendly gathering place tucked among blue-black pines, where the old manor’s enormous Christmas tree nearly brushes the painted ceiling. Frost feathers the windowpanes; candlelight makes the brass fittings wink, and the tree smells of sap, oranges, and a little bit of chimney soot."
+  },
+  "hook": "During your friends’ Christmas gathering, the floor beneath the manor tree gives a polite little cough—and a trapdoor appears under the tree skirt. Below it, roots shift like sleeping fingers, while five familiar guests have vanished from their places around the sitting room. They are not hurt: one is frozen in a clear amber bubble, another snores inside a snowglobe, and the rest are somewhere below, caught in an enchantment. The tree’s trapped spirit is the only one who can explain how to bring everyone back before the candles burn down.",
+  "premise": {
+    "who": "You and your friends gather at Gloamwick Manor for Christmas beneath its towering, sap-and-orange-scented tree. When a trapdoor appears and five familiar guests vanish into an enchantment below, your cosy party becomes a candlelit rescue.",
+    "stakes": "If you cannot help the tree’s spirit and find your vanished guests, the manor’s Christmas celebration may dwindle to candle stubs and a modest handful of gifts. Everyone is safe for now, but the tree’s magic is waiting on you.",
+    "goal": "Over five days, explore the shifting roots beneath the manor, piece together a safe way forward, and bring the missing guests home. Then give the old tree a welcome worthy of Christmas among friends."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11182E",
+    "accent": "#4D5B9E",
+    "glow": "#82F1D3"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Rootmarks",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "keeper-of-the-candle",
+      "name": "Keeper of the Candle",
+      "ability": "Once per day, ask the manor’s candlelight to reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Players who like spotting the useful detail in a spooky room.",
+      "storyRole": "You’re the friend who notices what candlelight catches in a room: a glint on brass, a shadow out of place, a detail everyone else nearly missed. In a manor full of flickering clues, that eye can keep the group moving."
+    },
+    {
+      "id": "parlour-sleuth",
+      "name": "Parlour Sleuth",
+      "ability": "Once per day, ask three extra questions of the NPCs and get their answers.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who love talking to everyone and catching contradictions.",
+      "storyRole": "You’re the friend who can coax a story from anyone, then remember exactly how they told it. Around the manor and its root-bound guests, your curiosity helps the group hear every useful voice."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to keep the group’s spirits warm.",
+      "storyRole": "You’re the friend who knows when everyone needs a breath, a warm drink, and a reminder that this is still Christmas together. Your steady cheer matters when the fog and whispers make the way feel long."
+    },
+    {
+      "id": "root-archivist",
+      "name": "Root Archivist",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who enjoy collecting evidence and connecting details.",
+      "storyRole": "You’re the group’s careful keeper of scraps, sketches, and half-formed theories, saving the details that might make sense later. In a labyrinth that rearranges itself, a good record can be a welcome anchor."
+    },
+    {
+      "id": "echo-keeper",
+      "name": "Echo Keeper",
+      "ability": "Once per day, double the meter reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and a feel for patterns.",
+      "storyRole": "You’re the friend with a sharp ear for a beat, a repeated knock, or a tune everyone else hums differently. The roots have plenty to say in rhythms, and you’re ready to listen closely."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who like exploring every corner.",
+      "storyRole": "You’re the friend who takes the lantern and checks the corners, even when the corners seem to have grown overnight. Your patience for exploring helps the group find its footing in the shifting dark."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vale",
+      "name": "Mara Vale",
+      "title": "Manor Host and Keeper of the Tree",
+      "personality": "Warm, practical, and determined to serve cocoa even during supernatural emergencies.",
+      "speechStyle": "Gentle instructions, followed by a cheerful 'Well, then!'",
+      "knowledge": "She knows the tree was planted over an old spring and that its roots once guided guests home through fog.",
+      "secret": "She recently moved the tree stand to make room for the gift swap, covering an old brass keyhole without realising it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At Gloamwick Manor, Mara Vale is your warm, practical host and Keeper of the Tree, determined to keep cocoa flowing even when the floor starts acting peculiar. Her gentle directions often end with a cheerful “Well, then!”",
+      "wants": "Mara wants everyone to feel welcome and Christmas to stay cosy, even with an unexpected adventure underfoot.",
+      "look": {
+        "kind": "human",
+        "primary": "#7A344A",
+        "secondary": "#E8C99C",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tallow",
+      "name": "Tallow",
+      "title": "The Manor’s Nutcracker Butler",
+      "personality": "Formal, melodramatic, and secretly delighted when anyone compliments his moustache.",
+      "speechStyle": "Speaks in grand declarations, then adds a tiny wooden 'ahem.'",
+      "knowledge": "He remembers the trapdoor’s brass key and can identify the old knocks used to open root passages.",
+      "secret": "He polished the black candles until they shone and will deny this because he thinks candle polishing is classified work.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Tallow, the Manor’s Nutcracker Butler, greets you with grand declarations, a polished moustache, and the occasional tiny wooden “ahem.” He is one of the familiar faces at the manor’s Christmas gathering.",
+      "wants": "Tallow hopes to uphold the manor’s traditions and make sure the guests receive suitably dignified service.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#8B3D35",
+        "secondary": "#D2AA68",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Frost Fox",
+      "personality": "Curious, nimble, and unable to resist investigating a crumb.",
+      "speechStyle": "Quick little sentences; often ends with 'Probably a biscuit.'",
+      "knowledge": "Pip has walked parts of the root labyrinth and knows the lantern marks the deeper passage.",
+      "secret": "Pip stole one ginger biscuit from Mara’s tray and hid it under a root. The biscuit has left suspicious crumbs.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip is a nimble Frost Fox whose quick little sentences tend to end with “Probably a biscuit.” You know Pip from the manor gathering, where a curious nose is rarely far from the snacks.",
+      "wants": "Pip wants to explore whatever is interesting—and would be glad if the Christmas snacks remain plentiful.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C87943",
+        "secondary": "#F1E3CB",
+        "accessory": "scarf",
+        "species": "fox"
+      }
+    },
+    {
+      "id": "ivo-quill",
+      "name": "Ivo Quill",
+      "title": "The Retired Observatory Keeper",
+      "personality": "Absent-minded, kind, and always looking for the moon even indoors.",
+      "speechStyle": "Long thoughtful pauses, then an excited 'There it is!'",
+      "knowledge": "His dated root sketches show the safe route: the oldest growth points towards the observatory stairs, while newer roots avoid the spring chamber’s iron thorn.",
+      "secret": "He has been sleeping in the observatory and hiding the fact that he accidentally labelled one sketch upside down.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Retired Observatory Keeper Ivo Quill is kind, a little absent-minded, and forever looking for the moon, even indoors. You first got to know him from the manor’s familiar Christmas circle and may hear a thoughtful pause before “There it is!”",
+      "wants": "Ivo hopes to enjoy a peaceful Christmas and keep his attention on the stars, wherever they happen to be.",
+      "look": {
+        "kind": "human",
+        "primary": "#455C82",
+        "secondary": "#D5D8E4",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "A Little Root-Spirit",
+      "personality": "Earnest, shy, and so literal that a joke can take several minutes to arrive.",
+      "speechStyle": "Whispers in short rhymes and apologises to furniture.",
+      "knowledge": "Nim knows the trapped tree spirit asked for three offerings: a pinecone, a candle, and a bell.",
+      "secret": "Nim has been practising a dramatic entrance and keeps accidentally appearing behind people holding a teacup.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Nim is a shy little root-spirit who whispers in short rhymes and apologises to furniture. You meet Nim among the roots beneath the manor, teacup held carefully in both hands.",
+      "wants": "Nim wants the roots and their visitors to be safe, and worries about getting things muddled.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#74BDAF",
+        "secondary": "#C5F5E9",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "The Old Tree’s Spirit",
+      "personality": "Patient, wry, and fond of the friends who decorate its branches every year.",
+      "speechStyle": "Soft rustling words with the occasional dry joke.",
+      "knowledge": "Bramble knows the iron thorn was driven into the spring-heart by a misguided protective charm; the thorn can be loosened by the three offerings and a welcoming song.",
+      "secret": "Bramble once grew a pinecone in Mara’s hat as a joke and has been waiting years to confess.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Bramble is the patient, wry spirit of the old tree, whose soft rustling voice has accompanied your friends’ Christmas decorating for years. You hear that dry humour in the branches as you draw near.",
+      "wants": "Bramble wants the old tree and its friends to share a warm, welcoming Christmas together.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#477E78",
+        "secondary": "#B8F2D9",
+        "accessory": "antlers"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Secretly replaces one cocoa mug with a mug wearing a tiny knitted moustache.",
+      "Turns a row of ornaments to face the wall, then leaves a note: 'They needed privacy.'",
+      "Hides a harmless jingle bell in a friend’s scarf so it rings whenever they nod.",
+      "Arranges three pinecones in a very stern-looking audience around the snack tray."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Floor Gives a Cough",
+      "zone": "cottage",
+      "locationName": "The Candlelit Tree Room",
+      "ambience": "night",
+      "event": "Snow presses its feathery hands to the manor windows while the tree’s glass ornaments sway without a breeze. The floor gives a hollow cough beneath the tree skirt, and a brass-edged trapdoor rises between the presents. Around the room, five guests have vanished from their chairs, leaving only warm cocoa, a dropped mitten, and one very puzzled nutcracker.",
+      "goal": "Find a way beneath the Christmas tree and learn how to begin the descent.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Key in the Christmas Clutter",
+          "kind": "hidden",
+          "story": "Ornaments, pine needles, soot, and ribbon cover the tree room floor. Somewhere among them is the small brass key that opens the trapdoor.",
+          "instructions": "Search the room for the named objects, including the brass key, by selecting each found item. Find at least 6 of the 8 objects to win.",
+          "winText": "You find the brass key tucked inside a hollow ornament, beside a pine needle that is suspiciously wearing a bow.",
+          "scale2": "With 2 players, show 5 objects instead of 8 and provide two extra search highlights.",
+          "scale6": "With 6 players, split into two search teams, add 3 clutter objects, and shorten the search timer slightly.",
+          "meterReward": 8,
+          "why": "The trapdoor has appeared beneath the tree skirt, and the room’s Christmas clutter may conceal what opens it.",
+          "data": {
+            "room": "Candlelit Tree Room",
+            "items": [
+              {
+                "name": "brass trapdoor key",
+                "asset": "key"
+              },
+              {
+                "name": "green glass ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "fallen candle",
+                "asset": "candle"
+              },
+              {
+                "name": "ginger cookie",
+                "asset": "cookie"
+              },
+              {
+                "name": "old root book",
+                "asset": "book"
+              },
+              {
+                "name": "silver bell",
+                "asset": "bell"
+              },
+              {
+                "name": "blue ribbon",
+                "asset": "ribbon"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Message Under the Tree Skirt",
+          "kind": "cipher",
+          "story": "Scratched into the wood beneath the tree skirt is a message in the tree’s old frost-script. The letters glimmer whenever someone says the word 'cocoa.'",
+          "instructions": "Decode the scrambled message using the clue and submit the phrase. The message has three short words.",
+          "winText": "The letters settle into a three-word message.",
+          "scale2": "With 2 players, show the cipher hint immediately and allow one extra attempt.",
+          "scale6": "With 6 players, have two teams decode separate copies and compare answers before submitting.",
+          "meterReward": 9,
+          "why": "The tree has left a frost-script message under its skirt, offering a first glimpse of what waits below.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE ROOTS REMEMBER",
+            "hint": "Read each word from its last letter to its first."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Candles Around the Hatch",
+          "kind": "count",
+          "story": "The trapdoor opens with a sigh, revealing a spiral stair and a ring of candles. Snowflakes drift down the shaft around them, while black candles burn with a teal flame and seem to lean towards the stairs.",
+          "instructions": "Count only the black candles around the open trapdoor; ignore the drifting snowflakes. Enter the number you see.",
+          "winText": "You count every black candle, though one appears to be trying to count you back.",
+          "scale2": "With 2 players, use a clear close-up view and remove two snowflake decoys.",
+          "scale6": "With 6 players, split into counters on opposite sides and add three extra snowflake decoys.",
+          "meterReward": 6,
+          "why": "The candlelit ring around the hatch marks the stair below and gives the group a careful count before descending.",
+          "data": {
+            "asset": "candle",
+            "decoy": "snowflake",
+            "question": "How many black candles surround the trapdoor?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "The trapdoor key bears a tiny pinecone stamp. The message says the roots remember, and the seven black candles burn towards the underground stair. Add the Rootmark token: Brass Key.",
+      "twist": "A laugh ripples up from below. The trapdoor shuts gently, then opens again by itself. From the darkness comes a muffled voice: 'Please tell the fox I did not eat the biscuit.'",
+      "vote": {
+        "question": "Who should guide the first descent?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Tallow to lead with his lantern",
+            "outcome": "Tallow salutes so hard his hat spins once. His careful light makes the first steps easier.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Pip scout ahead for crumbs",
+            "outcome": "Pip trots down three steps, returns with a biscuit crumb, and insists it is a map.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Send the nutcracker’s moustache first",
+            "outcome": "The moustache is not detachable. Tallow is offended for exactly four seconds.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Roots That Rearrange",
+      "zone": "forest",
+      "locationName": "The Whispering Root Labyrinth",
+      "ambience": "fog",
+      "event": "The stair opens beneath the manor grounds, where roots arch overhead like the ribs of a wooden whale. Fog curls around your boots, carrying the smell of wet earth and cinnamon, while lanterns swing from branches that were not there a moment ago. Somewhere ahead, hollow knocks answer one another through the maze.",
+      "recap": "At Gloamwick Manor, you found the brass key, read the tree’s message, and opened the way below. A voice rose from the darkness, asking after a fox and a biscuit.",
+      "goal": "Follow the labyrinth’s lanterns and learn how to open the passage ahead.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Follow the Lantern Root",
+          "kind": "maze",
+          "story": "A teal lantern marks a route through the twisting roots. Every wrong turn brings you back to a root shaped exactly like a frowning moustache.",
+          "instructions": "Walk the maze from the entrance to the lantern at the far end. Reach the lantern without leaving the root paths to win.",
+          "winText": "You reach the lantern, which brightens and reveals a narrow passage deeper into the labyrinth.",
+          "scale2": "With 2 players, use a smaller 7-by-7 maze and allow a longer route timer.",
+          "scale6": "With 6 players, split into three pairs, use a larger 9-by-9 maze, and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "A teal lantern marks the way through the roots, where each wrong turn seems to have a wooden sense of humour.",
+          "data": {
+            "size": 7,
+            "goalName": "teal way-lantern",
+            "goalAsset": "lantern"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Knocks in the Hollow Roots",
+          "kind": "sequence",
+          "story": "A sealed root door answers every touch with a hollow wooden note. The knocks repeat a pattern, as if the roots are trying to remember a tune.",
+          "instructions": "Listen to the growing knock pattern and repeat it in the same order. Complete 4 rounds to open the passage.",
+          "winText": "The last knock lands true; the roots uncurl with a creak that sounds almost like applause.",
+          "scale2": "With 2 players, use 3 rounds and start with a two-knock pattern.",
+          "scale6": "With 6 players, play 5 rounds and let players take turns repeating one round each.",
+          "meterReward": 10,
+          "why": "The sealed root door answers with hollow notes, as though it is waiting for someone to remember its pattern.",
+          "data": {
+            "instrument": "drums",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Root-Keeper’s Riddle",
+          "kind": "riddle",
+          "story": "A knot in the wood forms a face with leafy eyebrows. It speaks in a whisper that sounds like wind in a pantry.",
+          "instructions": "Read the riddle and type the answer. Several common versions of the correct answer are accepted.",
+          "winText": "Name the thing the knot describes; its answer points the way through the maze.",
+          "scale2": "With 2 players, reveal the gentle hint after one incorrect guess.",
+          "scale6": "With 6 players, let each player submit one guess before revealing the hint.",
+          "meterReward": 7,
+          "why": "A leafy-faced knot guards the way with a riddle, and its answer points towards what the maze needs.",
+          "data": {
+            "riddle": "I have a bright head but no hair, I hang yet never sleep; I show a path through tangled dark and make the shadows peep. What am I?",
+            "answer": "lantern",
+            "accept": [
+              "lantern",
+              "a lantern",
+              "the lantern",
+              "lanterns",
+              "lamp",
+              "a lamp",
+              "the lamp"
+            ],
+            "hint": "You carry it to see where your feet are going."
+          }
+        }
+      ],
+      "clue": "The lantern’s etched glass shows the same three-pronged root shape as a mark in Ivo’s old observatory notes. The knock pattern opens the forward passage, not the way back. Add the Rootmark token: Hollow Knock.",
+      "twist": "A root swings down and offers everyone a pine needle like a tiny green moustache. Pip denies involvement while wearing three of them.",
+      "vote": {
+        "question": "How should the group cross the next root bridge?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Go slowly, following the lantern marks",
+            "outcome": "The bridge creaks but holds. The lanterns steady as if pleased with your manners.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Cross in a careful conga line",
+            "outcome": "The line sways, one person hums, and everyone reaches the other side with an unexpected rhythm.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask the bridge to carry the snacks first",
+            "outcome": "The bridge accepts one cookie and becomes much more cooperative.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Observatory Underfoot",
+      "zone": "tower",
+      "locationName": "The Root-Crowned Observatory",
+      "ambience": "aurora",
+      "event": "The safe passage rises into an abandoned observatory, where the brass telescope points through a ceiling of roots towards a green aurora. Frost coats the star charts, and the floorboards hum whenever a root curls beneath them. Ivo’s dated sketches are scattered across a desk beside a mug that has frozen its own little moustache.",
+      "recap": "You followed the lantern into the shifting labyrinth, repeated the hollow knocks, and passed the root-keeper’s riddle. The forward passage opened, and the roots offered Pip a tiny pine-needle moustache.",
+      "goal": "Use the observatory’s old records and map to chart a safe passage onward.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Dated Root Sketches",
+          "kind": "sort",
+          "story": "Ivo’s sketches show roots growing across the observatory floor over several winters. Put them in age order to expose the path that remained open.",
+          "instructions": "Drag the sketches into order from oldest to newest. None of them is dated, so use Ivo’s margin note.",
+          "winText": "All five sketches line up in time, revealing the route towards the marked tunnel.",
+          "scale2": "With 2 players, show four sketches and keep Ivo’s margin note large and clear.",
+          "scale6": "With 6 players, add two decoy sketches and have two teams order separate sets.",
+          "meterReward": 8,
+          "why": "Ivo’s root sketches record how the underground growth changed over the years, offering a way to compare possible paths.",
+          "data": {
+            "prompt": "Ivo’s margin note: “The great frost came a few winters after I started drawing, and the roof was only mended after that. The spring flood was the winter before this one.” Order the sketches oldest to newest.",
+            "items": [
+              "Sketch from the winter Ivo started drawing: roots curl towards the west stair",
+              "Sketch from the winter of the great frost: roots cross the cracked star tile",
+              "Sketch from the winter the roof was mended: roots bend away from the iron spring mark",
+              "Sketch from the winter of the spring flood: roots point towards the observatory tunnel",
+              "Sketch from this winter: the safe passage glows teal"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Patterns on the Tunnel Map",
+          "kind": "match",
+          "story": "The old map has four root-pattern rubbings and four tunnel marks. Each rubbing matches only one mark, if you notice the shapes carefully.",
+          "instructions": "Drag each root pattern to the tunnel mark of the same shape: fork, spiral, arch or three-pronged branch.",
+          "winText": "All four rubbings fit their marks, and the safe tunnel glows beneath the map.",
+          "scale2": "With 2 players, show three pairs and highlight the distinct shape outlines.",
+          "scale6": "With 6 players, add two extra decoy rubbings and split into matching teams.",
+          "meterReward": 8,
+          "why": "The observatory map’s rubbings and tunnel marks need to be read together to make its route legible.",
+          "data": {
+            "theme": "Root rubbings and the tunnel marks they uniquely match",
+            "pairs": [
+              {
+                "a": "Forked root rubbing",
+                "b": "Fork-marked tunnel"
+              },
+              {
+                "a": "Spiral root rubbing",
+                "b": "Coiled-marked tunnel"
+              },
+              {
+                "a": "Arch-shaped root rubbing",
+                "b": "Arch-marked tunnel"
+              },
+              {
+                "a": "Three-pronged root rubbing",
+                "b": "Three-prong-marked tunnel"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Connect the Safe Passage",
+          "kind": "route",
+          "story": "The observatory map is a grid of brass path tiles. Turning them makes the little root-lines shift, and a safe route must connect the stairs to the three-pronged passage.",
+          "instructions": "Rotate or slide the tiles to link the Observatory Stairs to the Safe Root Passage.",
+          "winText": "The connected route shines teal from the stairs to the safe passage.",
+          "scale2": "With 2 players, use a 4-by-4 grid with fewer movable tiles.",
+          "scale6": "With 6 players, use a 6-by-6 grid and let teammates take turns moving tiles.",
+          "meterReward": 10,
+          "why": "Brass path tiles connect the stairs to a passage through the roots, making the map’s route something you can follow.",
+          "data": {
+            "gridSize": 5,
+            "from": "Observatory Stairs",
+            "to": "Safe Root Passage"
+          }
+        }
+      ],
+      "clue": "The dated sketches prove the safe passage bends away from the iron spring mark. The map’s three-pronged route matches the lantern etched in the labyrinth. Add the Rootmark token: Safe-Route Sketch.",
+      "twist": "The telescope slowly turns towards the manor and magnifies a single ornament: a tiny wooden fox wearing a moustache. Ivo peers through the eyepiece. 'There it is!' he says. 'A very small crime.'",
+      "vote": {
+        "question": "What should the group take into the central chamber?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The dated sketches and a steady lantern",
+            "outcome": "The clues stay dry and legible, and the lantern steadies the fog.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "The telescope, pointed ahead",
+            "outcome": "It is too large for the tunnel, but everyone gets a lovely close-up of a root knot.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "A stack of Ivo’s frozen mugs",
+            "outcome": "They clink ominously and keep the snacks cold. Ivo is not sure why you took them.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Spring at the Centre",
+      "zone": "lake",
+      "locationName": "The Stillwater Root Chamber",
+      "ambience": "fog",
+      "event": "The safe passage opens onto a frozen underground spring, its surface reflecting a sky that cannot possibly be above you. At the centre, a tree spirit rests inside a cage of roots, held by an iron thorn that glows dull red beneath the ice. Around the chamber, a small spirit watches you with worried eyes and a teacup held in both hands.",
+      "recap": "In the root-crowned observatory, you sorted Ivo’s sketches, matched the map’s markings, and traced a route onward. The telescope then turned towards the manor and showed a tiny wooden fox in a moustache.",
+      "goal": "Reach the heart of the underground spring and learn how to help the tree spirit safely.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Does Not Fit",
+          "kind": "fib",
+          "story": "Three voices in the chamber—Nim, Tallow, and Mara—offer claims about the way here. One claim contradicts what the observatory sketches showed about the safe route.",
+          "instructions": "Read each statement and identify the single lie. Use the earlier clue that the safe route bends away from the iron spring mark.",
+          "winText": "Find the one speaker whose route claim the dated sketches disprove.",
+          "scale2": "With 2 players, repeat the safe-route clue above the statements.",
+          "scale6": "With 6 players, split into three pairs and have each pair defend one statement before choosing.",
+          "meterReward": 8,
+          "why": "Three companions tell stories about the route, and comparing their claims with the observatory records helps the group stay oriented.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Nim",
+                "statement": "The safe route crosses the iron spring mark.",
+                "isLie": true
+              },
+              {
+                "name": "Tallow",
+                "statement": "The lantern’s three-pronged mark matches the tunnel map.",
+                "isLie": false
+              },
+              {
+                "name": "Mara",
+                "statement": "The old sketches show the safe route bending away from the iron spring mark.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Nim’s claim contradicts the dated observatory sketches, which show the safe route bending away from the iron spring mark. Nim was not trying to trick anyone; the shy spirit mixed up 'crosses' and 'avoids' while nervously holding a teacup."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Thorn Beneath the Snow",
+          "kind": "dig",
+          "story": "Snow has drifted across the spring’s stone rim, hiding the iron pin that holds Bramble’s roots in place. Teal sparks peek through the drifts whenever the trapped spirit stirs.",
+          "instructions": "Tap snow tiles on the grid to search for the iron thorn. Avoid the brittle ice hazards; uncover the iron thorn to win.",
+          "winText": "You uncover the iron thorn, wedged beside a warm pinecone-shaped groove in the stone.",
+          "scale2": "With 2 players, use a 5-by-5 grid and only 5 hazards.",
+          "scale6": "With 6 players, use a 7-by-7 grid and 10 hazards, assigning each player a section.",
+          "meterReward": 11,
+          "why": "Snow covers the spring’s stone rim, and the hidden iron thorn is part of what holds the tree spirit there.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "shard",
+            "treasureName": "iron thorn",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Bramble’s Safe-Release Questions",
+          "kind": "quiz",
+          "story": "Bramble’s voice drifts from the root cage, gentle as a branch brushing snow from a window. The spirit offers a few questions to make sure the thorn is loosened safely.",
+          "instructions": "Answer the multiple-choice questions using the clues gathered so far. Get at least 3 of 4 correct to learn the safe release.",
+          "winText": "Bramble confirms the thorn must be eased out only after the route, the pattern, and the offerings are understood.",
+          "scale2": "With 2 players, pass with 2 of 4 correct and show one hint after an incorrect answer.",
+          "scale6": "With 6 players, keep the 3-of-4 pass mark and let the group discuss before each answer.",
+          "meterReward": 10,
+          "why": "Bramble’s questions help the group check what it has learned before attempting a careful release.",
+          "data": {
+            "questions": [
+              {
+                "q": "What marks the safe passage through the labyrinth?",
+                "options": [
+                  "A three-pronged root mark",
+                  "A red iron thorn",
+                  "A white candle",
+                  "A frozen mug"
+                ],
+                "answer": 0,
+                "explain": "The lantern and map both show the three-pronged mark."
+              },
+              {
+                "q": "What do the dated sketches say about the safe route?",
+                "options": [
+                  "It crosses the spring mark",
+                  "It bends away from the iron spring mark",
+                  "It ends at the west window",
+                  "It loops back to the trapdoor"
+                ],
+                "answer": 1,
+                "explain": "The sketches show the route bending away from the iron spring mark."
+              },
+              {
+                "q": "What opened the sealed root passage on the way here?",
+                "options": [
+                  "A spoken riddle",
+                  "A silver key",
+                  "The repeated hollow knocks",
+                  "A candle flame"
+                ],
+                "answer": 2,
+                "explain": "Repeating the hollow-knock pattern opened the sealed passage."
+              },
+              {
+                "q": "Which tree spirit is trapped at the spring?",
+                "options": [
+                  "Tallow",
+                  "Pip",
+                  "Nim",
+                  "Bramble"
+                ],
+                "answer": 3,
+                "explain": "Bramble is the old tree’s spirit, held by the iron thorn."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Nim apologises: the three offerings are a pinecone, a candle, and a bell. The iron thorn is an accidental protective charm, not a weapon; Bramble can be freed safely by loosening it after the offerings and a welcoming song. Add the Rootmark token: Bramble’s Offering Clue.",
+      "twist": "A bubble rises through the ice and pops with a tiny 'plip.' Inside it is a miniature version of Mara’s apron. Mara looks down at her real apron, now inexplicably wearing a pinecone. 'Well, then!'",
+      "vote": {
+        "question": "How should the friends prepare to free Bramble?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gather the pinecone, candle, and bell",
+            "outcome": "The three offerings glow softly, and the iron thorn’s red light dims.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Practice a welcoming song together",
+            "outcome": "The chamber answers with a warm echo and one surprisingly good harmony.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Tallow to give the thorn a stern speech",
+            "outcome": "Tallow delivers a majestic lecture. The thorn remains unmoved but looks embarrassed.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Tree Opens Its Eyes",
+      "zone": "hall",
+      "locationName": "The Grand Hall Beneath the Tree",
+      "ambience": "aurora",
+      "event": "Back in the manor’s grand hall, the tree’s roots curl through the floor like a careful welcome. The five vanished guests reappear in a burst of teal light: one steps out of a snowglobe, one floats free of an amber bubble, and another wakes from a nap with a pine needle stuck to their nose. Bramble’s voice rustles through the branches, and every ornament turns towards the friends as if the tree is waiting for the party to begin.",
+      "recap": "At the stillwater spring, you compared the root-spirits’ stories, uncovered an iron thorn, and heard Bramble explain what a safe release requires. Nim shared the three offerings, while a pinecone appeared on Mara’s apron.",
+      "goal": "Welcome Bramble and the vanished guests back to a Christmas celebration beneath the tree.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Remembered Christmas Hymn",
+          "kind": "rhythm",
+          "story": "Bramble remembers the friends’ old Christmas hymn, the one everyone sings slightly differently. Its steady beat will wake the tree’s dormant magic.",
+          "instructions": "Tap along with the named chant’s beat. Hit at least 10 of the 12 beats to awaken the tree.",
+          "winText": "Your rhythm gathers into one shared pulse; the tree answers with a deep, delighted rustle.",
+          "scale2": "With 2 players, require 8 of 12 beats and allow a slower practice count.",
+          "scale6": "With 6 players, split into two tapping teams, require 10 of 12 beats, and shorten the practice window.",
+          "meterReward": 12,
+          "why": "Bramble’s remembered Christmas hymn carries a familiar beat that can bring the tree’s dormant magic to life.",
+          "data": {
+            "song": "Roots Remember, Friends Return",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Three Offerings for Bramble",
+          "kind": "mix",
+          "story": "Bramble’s clue comes in a riddling rustle, and Nim’s apology at the spring still echoes. The hall offers a tempting collection of other familiar Christmas things.",
+          "instructions": "Select exactly the three offerings Bramble’s clue describes. Choose all three and no decoys to win.",
+          "winText": "The three true offerings glow together. The iron thorn loosens without a snap, and Bramble’s roots lift free.",
+          "scale2": "With 2 players, show five ingredients and highlight the clue text.",
+          "scale6": "With 6 players, show seven ingredients and have players take turns selecting one; the clue remains visible.",
+          "meterReward": 12,
+          "why": "Bramble’s three offerings are needed to help the old tree welcome its spirit home.",
+          "data": {
+            "prompt": "Bramble’s clue: 'Bring the seed of the pine, a small flame held in wax, and the sound that rings when friends arrive.'",
+            "clue": "Nim whispers: “Bramble’s roots cannot bear anything made of glass, and an old tree has no use for food.”",
+            "ingredients": [
+              {
+                "name": "pinecone",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "candle",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "snowglobe",
+                "asset": "snowglobe",
+                "correct": false
+              },
+              {
+                "name": "ornament",
+                "asset": "ornament",
+                "correct": false
+              },
+              {
+                "name": "cookie",
+                "asset": "cookie",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Welcome for the Whole Tree",
+          "kind": "pitch",
+          "story": "The iron thorn lies harmlessly on the stone, and Bramble’s branches are free. The tree waits for a welcome—not a spell, just something true and kind from the friends gathered around it.",
+          "instructions": "Write a toast of 12+ words inviting Bramble to celebrate. Mention friendship, Christmas, and a light or gift.",
+          "winText": "Your toast makes Bramble laugh in a warm rustle. The tree blooms with gifts and light, and every vanished friend is safely restored.",
+          "scale2": "With 2 players, require at least 8 words and accept a shared toast written together.",
+          "scale6": "With 6 players, require at least 12 words and invite each player to contribute one phrase before submission.",
+          "meterReward": 15,
+          "why": "With the tree waiting, a true welcome from the friends can turn the rescue into a Christmas celebration.",
+          "data": {
+            "prompt": "Welcome Bramble to the friends’ Christmas celebration.",
+            "criteria": "A welcoming tone; an explicit mention of friendship or friends; an explicit mention of Christmas or the celebration; a mention of light or gifts; at least 12 words in the standard mode.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Bramble is free, the vanished guests are restored, and the tree remembers every kind voice. The Rootmarks form a complete map of the way home.",
+      "twist": "The tree blooms with luminous ornaments, small wrapped gifts, and a fresh spray of pinecones. One pinecone lands neatly in Mara’s hat. Bramble rustles, 'I have been saving that joke for years.'",
+      "vote": {
+        "question": "What should the friends do first at the restored Christmas party?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share gifts and cocoa with Bramble",
+            "outcome": "The tree’s lights warm to gold, and Bramble gives everyone a small, thoughtful gift.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Sing the remembered hymn again",
+            "outcome": "The whole hall joins in; even Tallow’s wooden moustache seems to keep time.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a pinecone-counting contest",
+            "outcome": "Pip wins by counting the same pinecone twice and calling it 'a bonus round.'",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight and at least 9 Rootmarks, the friends free Bramble, restore every vanished guest, and celebrate together beneath a tree bright with gifts. The labyrinth settles into a gentle root-lit path, ready to guide anyone who needs a way home.",
+    "softLoseText": "The friends still free Bramble and restore everyone, but the last of the Hearthlight fades before the tree can bloom at full brightness. The party goes on with cocoa, candle stubs, and a modest handful of gifts; Bramble promises the grand display can wait until next Christmas."
+  },
+  "rewards": [
+    "Cosmetic: Teal Rootlight Trail",
+    "Cosmetic: Frosted Observatory Cloak",
+    "Cosmetic: Bramble’s Pinecone Crown",
+    "Shared keepsake: The Rootmarks map, glowing on the manor’s hall wall"
+  ]
+}

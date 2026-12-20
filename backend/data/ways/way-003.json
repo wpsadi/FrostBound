@@ -1,0 +1,843 @@
+{
+  "id": 3,
+  "title": "The Frozen Cookie Factory",
+  "theme": "light",
+  "tagline": "Five days, one frozen mill, a missing ginger-star recipe—and enough sprinkles to disguise almost anything.",
+  "setting": {
+    "name": "Nana Rosa’s Cookie Factory, Maple Bend",
+    "description": "A beloved old riverside mill turned enormous bakery: copper pots hang from soot-dark beams, flour softens every windowsill, and a waterwheel powers the ovens. At Christmas, Nana Rosa and her friends bake 500 cookies for the town’s Cookie Parade."
+  },
+  "hook": "Every year, Nana Rosa’s friends turn the old mill into a cookie factory, where the radio plays carols on a loop and the cocoa always has a cinnamon moustache. Then a sudden cold snap freezes the waterwheel, bricks the butter, and leaves the ovens colder than the snow outside. Worse, the brass recipe tin is empty: Nana’s famous spiced ginger-star card has vanished. With five days until the parade, the friends must warm the mill, follow a trail of suspicious boot prints, and find out why their neighbour Mr. Fennimore has gone quiet.",
+  "premise": {
+    "who": "You and your friends gather at Nana Rosa’s old riverside mill each Christmas to bake 500 cookies for Maple Bend’s Cookie Parade. When a cold snap freezes the waterwheel and the ginger-star recipe disappears, cocoa duty becomes an unexpectedly frosty expedition.",
+    "stakes": "If the ovens stay cold or the recipe remains missing, the parade may be short on cookies and the mill’s cosy Christmas tradition could lose its sparkle. The friends also need to understand the suspicious boot prints without unfairly blaming anyone.",
+    "goal": "Over five days, warm the mill, gather ingredients, get the waterwheel turning and piece together what happened to Nana’s recipe. Then finish the parade bake and share the cookies with Maple Bend."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#BDD9E5",
+    "accent": "#B94A3B",
+    "glow": "#F6C95B"
+  },
+  "meter": {
+    "name": "Warmth Meter",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Clue Jar token",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-taster",
+      "name": "The Taster",
+      "ability": "Once each day, get a free hint on any activity by taking one thoughtful nibble of a test batch.",
+      "abilityKind": "reveal",
+      "emoji": "👅",
+      "bestFor": "Curious players who notice a pinch of cinnamon where nobody else does.",
+      "storyRole": "You’re the crew’s curious palate, willing to pause over a test batch and notice the little details hiding in a bite. That thoughtful nibble can help your friends decide what to try next."
+    },
+    {
+      "id": "the-charmer",
+      "name": "The Charmer",
+      "ability": "Ask three extra NPC questions each day; the townsfolk are particularly fond of your cookie compliments.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Social players who can coax a story out of even a very busy stallholder.",
+      "storyRole": "You’re the group’s friendly question-asker, armed with warm manners and cookie compliments. Townsfolk may happily share a little more when you make them feel appreciated."
+    },
+    {
+      "id": "the-fixer",
+      "name": "The Fixer",
+      "ability": "Once each day, take a cosy machine-break to restore 10 Warmth without playing an activity.",
+      "abilityKind": "restore",
+      "emoji": "🔧",
+      "bestFor": "Tinkerers who think every stubborn mill part just needs a patient nudge.",
+      "storyRole": "You’re the patient tinkerer who believes even a stubborn mill part deserves a gentle nudge and a warm break. Your knack matters when the frozen machinery threatens the ovens’ cosy glow."
+    },
+    {
+      "id": "the-decorator",
+      "name": "The Decorator",
+      "ability": "Pin a private note or photo of any clue to the shared board, so your friends can admire it, too.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Artistic players who want the evidence—and the icing swirls—saved for later.",
+      "storyRole": "You’re the friend who saves the lovely details, from a telling clue to an icing swirl worth admiring. Keeping notes and pictures together helps the whole crew compare what they’ve noticed."
+    },
+    {
+      "id": "the-head-baker",
+      "name": "The Head Baker",
+      "ability": "Once each day, double the Warmth reward from a sequence or rhythm activity by calling the crew’s timing.",
+      "abilityKind": "double",
+      "emoji": "🧑‍🍳",
+      "bestFor": "Precise players with a steady hand and an excellent oven-bell ear.",
+      "storyRole": "You’re the steady kitchen conductor, listening for the oven bells and keeping everyone’s hands in time. That calm rhythm matters when trays and decorating patterns start moving fast."
+    },
+    {
+      "id": "the-runner",
+      "name": "The Runner",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🏃",
+      "bestFor": "Fast tappers who can fetch a butter crock before anyone finishes saying ‘butter.’",
+      "storyRole": "You’re the quick-footed fetcher, always ready to grab a butter crock before anyone finishes saying “butter.” Your sharp eyes and speedy hands help the crew keep up with busy searches and timed tasks."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "rosa-bellini",
+      "name": "Rosa Bellini",
+      "title": "Nana Rosa, mill baker",
+      "personality": "Warm, formidable, and unable to resist correcting a crooked cookie.",
+      "speechStyle": "Calls everyone ‘my dear’; gives advice in crisp kitchen proverbs.",
+      "knowledge": "She knows the old mill’s temperature quirks and the exact pantry rule: butter softens near the stove, but anything left by the river door freezes.",
+      "secret": "She has been quietly planning a thank-you supper for Fennimore after the parade, with no idea that he is hiding a surprise of his own for her.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Rosa Bellini—Nana Rosa to the friends—is the mill’s formidable baker, ready with a crisp kitchen proverb and a correction for any crooked cookie. She keeps the old bakery humming around the friends.",
+      "wants": "This Christmas, she wants the mill warm and the friends’ parade cookies baked just right.",
+      "look": {
+        "kind": "human",
+        "primary": "#B94A3B",
+        "secondary": "#F2D4A5",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "mr-fennimore",
+      "name": "Mr. Fennimore",
+      "title": "The neighbour with the careful handwriting",
+      "personality": "Gentle, absent-minded, and prone to measuring ribbon with his own arm.",
+      "speechStyle": "Speaks in polished little sentences; often says, ‘A frame is only a promise.’",
+      "knowledge": "He can explain why he was near the mill and where he went after the market.",
+      "secret": "He borrowed Nana’s recipe card to have it beautifully framed as a surprise for her eightieth Christmas; he meant to return it before the parade.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Mr. Fennimore is the friends’ gentle neighbour, known for polished little sentences and handwriting neat enough to make a shopping list look framed. He is often seen pottering between Maple Bend and the mill.",
+      "wants": "He hopes for a peaceful Christmas and worries that the friends may mistake his quiet ways for unfriendliness.",
+      "look": {
+        "kind": "human",
+        "primary": "#446A83",
+        "secondary": "#D8C8A8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tilda-crumb",
+      "name": "Tilda Crumb",
+      "title": "Market baker and brisk negotiator",
+      "personality": "Competitive, generous, and convinced every problem improves with a biscuit.",
+      "speechStyle": "Finishes other people’s sentences with, ‘…and a pinch of nutmeg!’",
+      "knowledge": "She saw Fennimore buy a small picture frame and calligraphy ink at the winter market.",
+      "secret": "She hides slightly misshapen gingerbread people in her apron pocket so nobody throws them away.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the winter market, Tilda Crumb is a brisk baker and negotiator who can finish nearly any thought with “…and a pinch of nutmeg!” She knows the friends through the market and its many biscuit-worthy bargains.",
+      "wants": "She wants her market stall to thrive and hopes nobody leaves a good biscuit—or a useful bargain—unappreciated.",
+      "look": {
+        "kind": "human",
+        "primary": "#D49A45",
+        "secondary": "#6B3F35",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-sprocket",
+      "name": "Pip Sprocket",
+      "title": "Mill mechanic and gear-namer",
+      "personality": "Enthusiastic, practical, and always one bolt short of a complete sentence.",
+      "speechStyle": "Says ‘whirr-whirr’ when excited and names every gear.",
+      "knowledge": "The wheel’s frozen ice concealed a soggy note. The ovens lost power because the wheel stopped—not because anyone tampered with them.",
+      "secret": "He has been practising a yodel in the flour cupboard because the acoustics are ‘magnificent.’",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip Sprocket is the mill mechanic, one bolt short of a sentence and likely to say “whirr-whirr” when excited. He has named every gear in the mill and will introduce them, whether or not anyone asked.",
+      "wants": "He wants the mill’s machinery running smoothly and hopes to share his love of gears without anyone losing track of the cocoa.",
+      "look": {
+        "kind": "human",
+        "primary": "#567C59",
+        "secondary": "#E2A64E",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mallow",
+      "name": "Mallow",
+      "title": "The mill’s elderly sled dog",
+      "personality": "Affectionate, stubborn, and extremely interested in butter.",
+      "speechStyle": "Communicates in enthusiastic huffs, paw taps, and very pointed looks at snack pockets.",
+      "knowledge": "Mallow saw Fennimore leave through the back door and head away from the mill. The snow blew the door open afterward.",
+      "secret": "She stole a mitten once and has been sleeping on it ever since.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Mallow is the mill’s elderly sled dog, greeting the friends with eager huffs, paw taps and pointed looks at snack pockets. Butter has a way of catching her attention.",
+      "wants": "She wants a cosy Christmas near the mill and would be delighted if a snack happened to come her way.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C8A77D",
+        "secondary": "#F1E4CE",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "elsie-bell",
+      "name": "Elsie Bell",
+      "title": "Parade organiser and brass-band drummer",
+      "personality": "Cheerful, punctual, and capable of hearing a late float from three streets away.",
+      "speechStyle": "Speaks in marching rhythms: ‘Step, scoop, stir!’",
+      "knowledge": "The parade has been moved two hours earlier; the friends need 200 more cookies for the full crowd.",
+      "secret": "She keeps a private notebook of everyone’s favourite parade snack, including Mallow’s preference for the paper bag.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Elsie Bell organises the parade and drums with cheerful punctuality; even her speech marches along—“Step, scoop, stir!” The friends know her from Maple Bend’s Christmas festivities.",
+      "wants": "She wants the parade to run on time and the town’s crowd to have plenty to cheer for.",
+      "look": {
+        "kind": "human",
+        "primary": "#8B536E",
+        "secondary": "#E7C75D",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Sugar Gremlin",
+    "pranks": [
+      "Once a day, secretly swap the labels on the salt and sugar jars; leave both ingredients safely sealed and let the group spot the mix-up before baking.",
+      "Add one extra sprinkle colour to a decoration tray and claim it is ‘a bold new local tradition.’",
+      "Place a tiny paper moustache on a flour sack, then deny everything while visibly trying not to laugh."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Big Freeze",
+      "zone": "cottage",
+      "locationName": "The Frosted Mill Kitchen",
+      "ambience": "morning",
+      "event": "The friends push through the mill door into a room full of glittering icicles: one hangs from the mixer handle like a very pointy party streamer. Nana Rosa wears three cardigans, the cocoa has stopped steaming, and the brass recipe tin is empty. Snowy boot prints cross the flour by the back door, while the wind makes the door clap like an impatient baker.",
+      "goal": "Warm the frozen mill kitchen, make sense of Nana’s pantry notes and examine the boot prints before deciding where to look next.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Thaw the Kitchen",
+          "kind": "count",
+          "story": "Frost has coated every appliance, and the cold has made the mixer look like a snow sculpture with a whisk.",
+          "instructions": "Count the turning gears of the thawed appliances among the frosted clutter before the timer ends. Ignore the drifting snowflakes.",
+          "winText": "Count every thawed appliance gear correctly.",
+          "scale2": "Allow extra time and let the pair count together, calling out each turning gear.",
+          "scale6": "Assign each player a corner of the kitchen, then add up everyone’s gear counts.",
+          "meterReward": 12,
+          "why": "The iced-over appliances are holding up the baking, so finding what has thawed shows what the friends can safely use first.",
+          "data": {
+            "asset": "gear",
+            "decoy": "snowflake",
+            "question": "How many gears from thawed appliances are turning again?",
+            "answer": 9
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Pantry Temperature Ledger",
+          "kind": "sort",
+          "story": "Nana’s pantry ledger is smudged with flour, but her temperature notes are still legible—if the ingredients are put in order.",
+          "instructions": "Sort the ingredients from warmest storage spot to coldest using Nana’s rule. Ties go in alphabetical order.",
+          "winText": "Put all six ingredients in the correct order.",
+          "scale2": "Use four ingredients and allow a longer sorting timer.",
+          "scale6": "Use eight ingredients; split into two teams, then compare the orders.",
+          "meterReward": 10,
+          "why": "Nana’s pantry notes explain how the mill’s different storage spots affect ingredients, a useful guide while the kitchen warms.",
+          "data": {
+            "prompt": "Sort from warmest place to coldest: beside the stove, pantry shelf, then the drafty river-door crate. Ingredients in the same spot go in alphabetical order.",
+            "items": [
+              "Soft butter — beside the stove",
+              "Warm honey — beside the stove",
+              "Cinnamon — pantry shelf",
+              "Flour — pantry shelf",
+              "Butter brick — river-door crate",
+              "Frozen berries — river-door crate"
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Boot Print Lineup",
+          "kind": "match",
+          "story": "Five sets of boots have left their signature in the flour. One trail looks familiar, but its toes point towards the open door rather than into the kitchen.",
+          "instructions": "Match each person’s boot-print description to the boot they wear, then compare the matches with the trail by the back door.",
+          "winText": "Match all five descriptions to the right boots.",
+          "scale2": "Use three townsfolk’s boots and give a clear close-up of each print.",
+          "scale6": "Keep all five matches, then have everyone secretly vote on the two likely print-makers.",
+          "meterReward": 11,
+          "why": "The flour holds a lineup of boot prints, and comparing them gives the friends a careful starting point without jumping to conclusions.",
+          "data": {
+            "theme": "Match the villager to their distinctive boot",
+            "pairs": [
+              {
+                "a": "Fennimore: narrow, square toes",
+                "b": "Polished black lace-up boots"
+              },
+              {
+                "a": "Tilda: flour on the left sole",
+                "b": "Broad red bakery clogs"
+              },
+              {
+                "a": "Pip: a crescent notch on the heel",
+                "b": "Heavy green work boots"
+              },
+              {
+                "a": "Elsie: tiny brass studs",
+                "b": "Purple marching boots"
+              },
+              {
+                "a": "Mallow: four rounded pads",
+                "b": "Paw-shaped snow tracks"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Clue Jar: The prints most closely match Mr. Fennimore’s boots—but the trail leads out of the mill, not in. The wind could have blown the back door open after he left.",
+      "twist": "Fennimore has gone to the winter market and is not answering his phone. Mallow sits on a stolen mitten with the expression of someone who has nothing to declare.",
+      "vote": {
+        "question": "What should the friends do first about the boot prints?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow them towards the market",
+            "outcome": "The group finds a clear direction in the fresh snow and gains confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Accuse Fennimore at once",
+            "outcome": "Nana insists on evidence before anyone gets a floury finger pointed at them.",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Ask Mallow to track the scent",
+            "outcome": "Mallow tracks a butter wrapper instead, but the detour makes everyone laugh.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Ingredient Run",
+      "zone": "market",
+      "locationName": "Maple Bend Winter Market",
+      "ambience": "afternoon",
+      "event": "At the winter market, strings of lanterns sway above the stalls and every breath arrives with a little cloud of steam. Half the factory butter is a brick, the sprinkles are frozen into one heroic lump, and Tilda has a hammer ready for it. The friends need ingredients—and someone who has seen Fennimore.",
+      "recap": "The friends found boot prints that most closely match Mr. Fennimore’s, though the trail leads out of the mill and the wind may have opened the door afterward. Mallow sat on a stolen mitten, and the friends set off towards the winter market as Fennimore remained out of reach.",
+      "goal": "Gather the ingredients the mill needs and ask around the winter market about where Fennimore has gone.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Market Stall Route",
+          "kind": "route",
+          "story": "Ten bright stalls make a cheerful maze of jam jars, mittens, and vendors who all claim their honey is the best in town.",
+          "instructions": "Rotate or slide tiles to link the gate to the butter, sprinkle, flour, cinnamon, sugar, berry, honey and ginger stalls. Mind the timer.",
+          "winText": "Connect the route and collect all eight ingredient stalls.",
+          "scale2": "Collect six ingredients on a smaller market grid with extra time.",
+          "scale6": "Split into pairs; each pair routes through a third of the market, then join the paths.",
+          "meterReward": 14,
+          "why": "The ovens need a full basket of ingredients, so the friends must find their way between Maple Bend’s busy market stalls.",
+          "data": {
+            "gridSize": 5,
+            "from": "Market Gate",
+            "to": "Ginger Stall"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Twenty-Coin Basket",
+          "kind": "quiz",
+          "story": "Tilda offers a market basket deal, then raises one eyebrow at the friends as if daring them to do the arithmetic out loud.",
+          "instructions": "Answer the deal questions using the posted stall prices, then pick a basket within budget.",
+          "winText": "Get at least four of five deal questions right and choose a basket costing no more than 20 coins.",
+          "scale2": "Use three questions and a 25-coin budget.",
+          "scale6": "Split into two teams with separate 20-coin wallets; compare baskets afterward.",
+          "meterReward": 12,
+          "why": "Tilda’s bargain tests help the friends stretch their coins while stocking up for the Christmas bake.",
+          "data": {
+            "questions": [
+              {
+                "q": "Butter costs 6 coins and sugar costs 4. What is their total?",
+                "options": [
+                  "8",
+                  "9",
+                  "10",
+                  "12"
+                ],
+                "answer": 2,
+                "explain": "Six plus four is ten."
+              },
+              {
+                "q": "A jar of sprinkles costs 5 coins. A stall offers two for 8. How many coins do you save?",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "4"
+                ],
+                "answer": 1,
+                "explain": "Two single jars cost 10; the deal costs 8, saving 2."
+              },
+              {
+                "q": "Flour costs 3 coins, cinnamon 2, and ginger 4. What is the total?",
+                "options": [
+                  "7",
+                  "8",
+                  "9",
+                  "10"
+                ],
+                "answer": 2,
+                "explain": "Three plus two plus four is nine."
+              },
+              {
+                "q": "Which basket costs exactly 15 coins?",
+                "options": [
+                  "Butter, sugar, sprinkles",
+                  "Flour, ginger, cinnamon",
+                  "Butter, flour, cinnamon",
+                  "Sugar, ginger, two sprinkles"
+                ],
+                "answer": 0,
+                "explain": "Butter 6 + sugar 4 + sprinkles 5 = 15."
+              },
+              {
+                "q": "You have 20 coins and spend 15. How many remain?",
+                "options": [
+                  "3",
+                  "4",
+                  "5",
+                  "6"
+                ],
+                "answer": 2,
+                "explain": "Twenty minus fifteen leaves five."
+              }
+            ],
+            "passRatio": 0.6
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Where Did Fennimore Go?",
+          "kind": "riddle",
+          "story": "The stallholders have seen Fennimore, but each remembers a different detail: a ribbon, a frame, and one very conspicuous ink stain.",
+          "instructions": "Solve the rhyming clue with a short answer. Then ask stallholders up to six yes-or-no questions.",
+          "winText": "Name the shop the rhyme describes, then confirm what Fennimore bought there.",
+          "scale2": "Allow eight questions and give one extra hint.",
+          "scale6": "Each player gets one question; discuss and choose the best six as a group.",
+          "meterReward": 13,
+          "why": "Each stallholder remembers something different about Fennimore. Together, the details point the way.",
+          "data": {
+            "riddle": "Where letters sleep in rows of light,\\nWhere ink and frames are sold just right;\\nHe left the flour, not the town—\\nFind the shop with books stacked brown.",
+            "answer": "bookshop",
+            "accept": [
+              "bookshop",
+              "the bookshop",
+              "book shop",
+              "frame shop"
+            ],
+            "hint": "Look for the stall that sells books and writing supplies, not food."
+          }
+        }
+      ],
+      "clue": "Clue Jar: Tilda confirms Fennimore bought a picture frame and calligraphy ink. He left the mill before the door swung open, and his purchases sound more like a present than a getaway.",
+      "twist": "On the walk home, a grinding sound rises from the river. The waterwheel shudders under its shell of ice; without it, the ovens will stay cold.",
+      "vote": {
+        "question": "How should the friends prepare for tomorrow’s waterwheel work?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring tools, scarves, and warm drinks",
+            "outcome": "Pip lays out safe tools while Nana packs cocoa in a thermos with a knitted sleeve.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Tilda for her mysterious hammer",
+            "outcome": "The hammer is for the sprinkle lump; Tilda lends it anyway, with a very stern label.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Try to thaw the wheel with oven heat",
+            "outcome": "The ovens have no power yet, and Nana gently points out the problem with that plan.",
+            "meterDelta": -4
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Wheel of Fortune",
+      "zone": "forest",
+      "locationName": "The Icebound Millrace",
+      "ambience": "dusk",
+      "event": "Bundled in scarves, the friends stand beside the frozen millrace as flakes settle on the wheel’s spokes. Pip names each gear—‘Gerald, Geraldine, and Little Gerald’—while Nana passes around cocoa that is hot enough to make everyone blink. Somewhere beneath the ice, the old wheel gives a promising, grumpy groan.",
+      "recap": "At the market, the friends collected ingredients and learned that Fennimore had bought a picture frame and calligraphy ink. On the walk back, the waterwheel groaned beneath its ice, threatening to keep the ovens cold.",
+      "goal": "Clear a safe path through the ice, get the waterwheel turning and restore power to the ovens.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Ice Chipper",
+          "kind": "catch",
+          "story": "Small ice chips tumble from the wheel’s rim as the friends clear a safe channel for it to turn.",
+          "instructions": "Catch falling ice chips, dodge the pinecones tumbling from the bank.",
+          "winText": "Catch 10 ice chips in 60 seconds without catching pinecones.",
+          "scale2": "Set the target to 7 and give extra time.",
+          "scale6": "Run two wheel lanes at once; the team target is 14 chips.",
+          "meterReward": 15,
+          "why": "Clearing ice from the wheel’s rim gives the friends room to help the old millrace turn again.",
+          "data": {
+            "catchItem": "shard",
+            "avoidItem": "pinecone",
+            "target": 10,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Power Through the Gears",
+          "kind": "maze",
+          "story": "The wheel can turn, but its power must travel through a tangled maintenance passage to the generator. Pip has drawn arrows on the map and accidentally included a picture of a sandwich.",
+          "instructions": "Walk the maze from the waterwheel entrance to the generator exit. Follow the connected passageways and avoid blocked maintenance alcoves.",
+          "winText": "Reach the generator from the waterwheel without entering a blocked passage.",
+          "scale2": "Use a 7-by-7 maze with a wide path.",
+          "scale6": "Use an 11-by-11 maze and let players take turns steering.",
+          "meterReward": 15,
+          "why": "The wheel’s power needs a clear route through the maintenance passage before it can reach the generator.",
+          "data": {
+            "size": 9,
+            "goalName": "Generator",
+            "goalAsset": "gear"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Mill’s Old Carol",
+          "kind": "rhythm",
+          "story": "The wheel responds to a steady rhythm, so Nana starts the old mill carol and the friends clap along. Mallow howls exactly one note behind, which Nana calls ‘a very traditional harmony.’",
+          "instructions": "Tap along with the beat of the named mill carol. Stay steady through the whole pattern; the crew’s warmth rises with each accurate clap.",
+          "winText": "Hit at least 10 of the 14 beats on time.",
+          "scale2": "Use a slower tempo and 8 beats; 6 accurate taps wins.",
+          "scale6": "Split the group into two harmony parts; keep at least 11 of 14 beats together.",
+          "meterReward": 16,
+          "why": "The old mill carol gives the friends a steady rhythm to follow while coaxing the wheel back into motion.",
+          "data": {
+            "song": "Wheel Goes Round",
+            "beats": 14,
+            "required": 10,
+            "bpm": 96
+          }
+        }
+      ],
+      "clue": "Clue Jar: A soggy note frozen to the wheel reads, ‘Borrowed R’s card. Back by parade! —F.’ The initial and the borrowed card point to Fennimore, but the note does not explain the surprise.",
+      "twist": "The wheel turns with a great wooden groan, and the ovens roar back to life. Then the icing comes out neon green—bright enough to make Pip’s work boots look subtle.",
+      "vote": {
+        "question": "What should the friends do about the neon-green icing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it separate and test a tiny batch",
+            "outcome": "The friends avoid ruining the main icing and discover the green colour is harmless, if alarming.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Mix it into every bowl immediately",
+            "outcome": "Nana catches the spoon in midair and assigns everyone a careful test portion instead.",
+            "meterDelta": -4
+          },
+          {
+            "id": "c",
+            "label": "Call it the official colour of the parade",
+            "outcome": "Elsie likes the confidence, but asks the group to prove the other colours first.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Decorating Disaster",
+      "zone": "cottage",
+      "locationName": "The Mill’s Warm Kitchen",
+      "ambience": "morning",
+      "event": "The oven windows glow amber again, and frost retreats from the kitchen panes in slow, wobbly rivers. Flour footprints cross the tiles, the recipe is still missing, and a bowl of neon-green icing stares back like a tiny pond on another planet. Nana sets out the clues and asks the friends to rebuild the ginger-star recipe from what they know.",
+      "recap": "The friends chipped ice from the wheel, guided its power to the generator and brought the ovens back to life. A soggy note referred to a borrowed card, while the icing turned an alarming neon green.",
+      "goal": "Search the warm kitchen for recipe details, rescue the icing colours and prepare the cookie-making line.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Recipe Clues in the Kitchen",
+          "kind": "hidden",
+          "story": "Nana has searched every drawer, but the kitchen is so crowded with cooling racks that clues may be hiding beneath the cookie tins.",
+          "instructions": "Search the cluttered kitchen scene for the named recipe clues. Tap each requested item; use the Runner’s extra highlight if you have one.",
+          "winText": "Find at least seven of the eight recipe clues.",
+          "scale2": "Show six clues and require five finds, with extra time.",
+          "scale6": "Hide ten items and require eight finds; split the search area between teams.",
+          "meterReward": 15,
+          "why": "With the recipe still missing, the crowded kitchen may hold useful details among the tins, racks and baking tools.",
+          "data": {
+            "room": "Kitchen with flour-dusted counters, frost-rimmed windows, swaying copper ladles, and cooling racks",
+            "items": [
+              {
+                "name": "Ginger root",
+                "asset": "gingerbread"
+              },
+              {
+                "name": "Cinnamon tin",
+                "asset": "candle"
+              },
+              {
+                "name": "Brown sugar note",
+                "asset": "note"
+              },
+              {
+                "name": "Flour scoop",
+                "asset": "mug"
+              },
+              {
+                "name": "Star-shaped cutter",
+                "asset": "star"
+              },
+              {
+                "name": "Butter crock",
+                "asset": "cookie"
+              },
+              {
+                "name": "Fennimore’s ink mark",
+                "asset": "letter"
+              },
+              {
+                "name": "A strip of recipe-card ribbon",
+                "asset": "ribbon"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Icing Colour Rescue",
+          "kind": "mix",
+          "story": "Nana sets out three base icings: white, red, and yellow. The neon-green bowl is placed at the far end of the table with a sign that says, ‘I am absolutely not suspicious.’",
+          "instructions": "Pick the base icings that make the three target colours. Green is a decoy.",
+          "winText": "Choose exactly the base icings that make the three described colours, leaving every decoy aside.",
+          "scale2": "Match three target colours instead of five.",
+          "scale6": "Match seven targets in two teams, then compare colour recipes.",
+          "meterReward": 13,
+          "why": "The friends need dependable icing colours for parade cookies, not a bowl that looks like it came from another planet.",
+          "data": {
+            "prompt": "Make the requested parade colours from the three base icings. White is the base; red plus yellow makes orange; white plus red makes pink. Do not use the neon-green decoy.",
+            "clue": "The recipe clues describe plain icing, a warm sunset colour, and a pale rosy colour. Select the base icings that make those colours.",
+            "ingredients": [
+              {
+                "name": "White icing",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Red icing",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Yellow icing",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Neon-green icing",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "Blue icing",
+                "asset": "crystal",
+                "correct": false
+              },
+              {
+                "name": "Black icing",
+                "asset": "mask",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Cookie Conveyor",
+          "kind": "sequence",
+          "story": "Stars glide past on the conveyor while the icing bags wobble in the friends’ hands. The neon-green bowl has been moved to a safe distance, though it still seems to be watching.",
+          "instructions": "Repeat the decorating pattern as the stars roll past. Each round adds one step.",
+          "winText": "Complete four rounds of the decorating pattern without mixing up the order.",
+          "scale2": "Play three rounds with a shorter starting pattern.",
+          "scale6": "Play five rounds; each player takes one turn repeating the next part of the pattern.",
+          "meterReward": 16,
+          "why": "Keeping the decorating steps in order helps the crew prepare a steady stream of ginger-star cookies.",
+          "data": {
+            "instrument": "ornaments",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "Clue Jar: The recipe clues agree on ginger, cinnamon, brown sugar, flour, and butter. The card was borrowed rather than stolen; Fennimore’s ink mark matches the calligraphy ink he bought.",
+      "twist": "Fennimore arrives holding the ginger-star recipe, beautifully framed. He meant to surprise Nana for her eightieth Christmas; the back door was simply blown open by the wind. The parade has moved up two hours, and the friends still need 200 cookies.",
+      "vote": {
+        "question": "How should the friends thank Fennimore and prepare for the earlier parade?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hang the frame safely and start a final bake",
+            "outcome": "Nana hugs Fennimore, then ties on her apron with the speed of someone who has heard an oven timer.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Make Fennimore decorate every cookie",
+            "outcome": "He agrees, but Nana insists he gets the first tasting job too.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Pause for a long framing ceremony",
+            "outcome": "The frame gets a lovely speech, but the friends lose precious baking time.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Cookie Parade",
+      "zone": "hall",
+      "locationName": "Maple Bend Parade Hall and Main Street",
+      "ambience": "aurora",
+      "event": "Maple Bend’s streets shimmer beneath lanterns, and brass-band notes bounce off the snowbanks. The cookie float waits outside the parade hall, its trays still warm, while the friends face one last bake and a crowd holding out bright paper bags. Above the oven, Fennimore’s framed recipe catches the light like a very floury medal.",
+      "recap": "The friends pieced together the recipe’s ingredients and learned that the card had been borrowed rather than stolen. Fennimore arrived with the framed recipe, and the friends discovered the parade had moved earlier, leaving 200 cookies still to bake.",
+      "goal": "Finish the parade bake, compare the label stories with the clues and get warm cookies to the waiting crowd.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Oven Bell Ballet",
+          "kind": "sequence",
+          "story": "Four ovens are working at once, and their bells play a different little pattern when each tray is ready. Nana says the trick is to listen, not to panic in a very decorative way.",
+          "instructions": "Repeat the oven bells’ sequence as each round adds another bell. Each correct pattern represents a batch safely pulled at golden brown.",
+          "winText": "Complete four rounds to finish the final 200-cookie bake.",
+          "scale2": "Use three ovens and three rounds; this completes the 150-cookie small-group batch.",
+          "scale6": "Use six ovens and five rounds; split players across oven stations.",
+          "meterReward": 18,
+          "why": "The oven bells help the friends keep four ovens in step as they finish the final parade bake.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Who Switched the Labels?",
+          "kind": "fib",
+          "story": "A sugar jar and a salt jar sit side by side, both wearing labels that look suspiciously straight. Before the float leaves, the friends compare everyone’s account of the week against the clues to see whose story doesn’t fit.",
+          "instructions": "Find the one lie. Evidence: Fennimore borrowed the card, Mallow saw him leave by the back door, the wind opened the door.",
+          "winText": "Pick the one person whose statement contradicts the evidence.",
+          "scale2": "Use three statements and provide the Day 3 note as a reminder.",
+          "scale6": "Have every player vote privately before revealing the group’s choice.",
+          "meterReward": 17,
+          "why": "Comparing everyone’s account with the clues lets the friends sort out the harmless jar-label confusion fairly.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Fennimore",
+                "statement": "I borrowed Nana’s card to have it framed, and I never changed any ingredient labels.",
+                "isLie": false
+              },
+              {
+                "name": "Tilda",
+                "statement": "I saw Fennimore buy a frame and calligraphy ink at the winter market.",
+                "isLie": false
+              },
+              {
+                "name": "Pip",
+                "statement": "The wheel’s note said Fennimore borrowed the card; I saw no one switch sugar and salt labels.",
+                "isLie": false
+              },
+              {
+                "name": "Elsie",
+                "statement": "A stranger forced the back door and ran off with Nana’s recipe card—I’m certain of it.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Elsie’s story is the one that doesn’t fit: nobody forced the door—Fennimore borrowed the card for framing, as the frozen-wheel note says, and the wind blew the door open after he left. Elsie admits she repeated a bit of parade-queue gossip without checking it. Tilda witnessed his purchases, and Pip confirms the note."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Parade Cookie Toss",
+          "kind": "catch",
+          "story": "From the moving float, the friends toss warm cookies towards townspeople’s waiting bags. Elsie beats a marching rhythm on her drum, and Mallow patrols the curb for anything that smells like butter.",
+          "instructions": "Catch falling cookies in the paper bags, dodge the swirling snowflakes.",
+          "winText": "Catch 30 cookies in 75 seconds without catching snowflakes.",
+          "scale2": "Set the target to 20 cookies and give extra time.",
+          "scale6": "Use two lanes of waiting bags and set a team target of 36 cookies.",
+          "meterReward": 18,
+          "why": "The waiting crowd needs cookies in its paper bags, and the float gives the friends one last chance to share the warmth.",
+          "data": {
+            "catchItem": "cookie",
+            "avoidItem": "snowflake",
+            "target": 30,
+            "seconds": 75
+          }
+        }
+      ],
+      "clue": "Clue Jar: The recipe is back, framed and safe. Fennimore borrowed it as a surprise for Nana; the cold snap froze the wheel, and the wind—not a culprit—opened the back door. The label-switching prank was harmless and separate from the mystery.",
+      "twist": "Nana hangs the framed recipe above the oven and gives Fennimore the first ginger star. The friends finish the parade bake, load the float, and hand cookies to the whole town; Mallow gets one in a paper bag, as Elsie’s notebook predicted. Inside the old tin, beneath a floury ribbon, is a sealed envelope marked: ‘Nana’s Secret Second Recipe—save for next Christmas.’",
+      "vote": {
+        "question": "Who deserves the first cookie from the parade float?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Fennimore, for returning the framed recipe",
+            "outcome": "Nana hands him a ginger star, and he pretends not to get icing on the frame.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Mallow, for guarding the mitten",
+            "outcome": "Mallow accepts the cookie in its paper bag and guards the bag with great seriousness.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "The whole crew, one bite each",
+            "outcome": "The friends share a warm first taste and march out together.",
+            "meterDelta": 7
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the Warmth Meter at 80 or higher and 500 cookies baked, the friends fill Maple Bend’s parade bags, hang Nana’s framed recipe above the ovens, and dance behind the float with flour on their sleeves. At 600 or more cookies, the parade marshal awards the Golden Rolling Pin ornament.",
+    "softLoseText": "If the crew finishes with at least 300 cookies but misses the full goal or Warmth target, the town shares them ‘one each’ and dances anyway. Nana calls the slightly late batch a triumph, and everyone earns the Crumbs of Kindness badge."
+  },
+  "rewards": [
+    "Ginger Star ornament",
+    "Flour-Dusted Apron cosmetic",
+    "Factory Fixer badge",
+    "Mini waterwheel decoration",
+    "Golden Rolling Pin ornament for 600 or more cookies"
+  ]
+}

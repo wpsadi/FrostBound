@@ -1,0 +1,806 @@
+{
+  "id": 47,
+  "title": "The Jingle Radio Static",
+  "theme": "light",
+  "tagline": "Five snowy days, one stubborn signal, and a whole town ready to sing along.",
+  "setting": {
+    "name": "Bellweather Village",
+    "description": "A snug mountain village where friends gather for Christmas, string lanterns between market stalls, and host a nightly request show from their beloved little radio station. The broadcast room smells of pine resin, warm dust, and cocoa; its windows wear ferny frost, and every loose wire seems to hum when the wind turns."
+  },
+  "hook": "On the first evening of Bellweather’s Christmas week, the village radio clicks on—and gives everyone twelve seconds of perfect music before dissolving into a blizzard of static. The station’s beloved host, Marnie Bell, insists the transmitter was fine yesterday, but someone has left a trail of curious sounds: a tiny jingle, a breathy whistle, and one unmistakable clunk. With the Christmas market broadcast only five days away, your friend group must follow the signal into the snowy woods and coax the music back. The static may be hiding a message, and the person who knows the most about it keeps asking everyone to turn the volume down.",
+  "premise": {
+    "who": "You and your friends gather in Bellweather Village for Christmas, stringing lanterns between the market stalls and helping host the village’s nightly request show. When the beloved little radio station gives twelve seconds of music, then dissolves into static, you follow the signal together.",
+    "stakes": "If the signal stays lost, the village’s Christmas market broadcast may be reduced to shouted requests and hopeful humming. The celebration can still go on, but the friends want to bring its music back to everyone.",
+    "goal": "Over five snowy days, trace the strange signal from the listening hall through the pines and up to the tower. Then help the friends bring Bellweather’s Christmas broadcast back to the lanternlit market."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#BFD8E8",
+    "accent": "#B83C35",
+    "glow": "#F5C85B"
+  },
+  "meter": {
+    "name": "Signal Warmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Jingle Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "static-whisperer",
+      "name": "Static Whisperer",
+      "ability": "Once per day, tune in for one free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "📻",
+      "bestFor": "Friends who love spotting the useful detail in a noisy room.",
+      "storyRole": "You’re the friend who can pick a useful detail out of a room full of hiss, chatter, and clattering cocoa mugs. That knack matters when the signal seems to be saying something between the noise."
+    },
+    {
+      "id": "market-mic",
+      "name": "Market Mic",
+      "ability": "Once per day, ask three extra questions of the village’s NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "🎙️",
+      "bestFor": "Curious interviewers who can get a story out of anyone.",
+      "storyRole": "You’re the group’s curious interviewer, quick to turn a neighbour’s passing remark into a proper conversation. With the village’s characters and Christmas bustle all around, your questions help the friends hear more than the loudest story."
+    },
+    {
+      "id": "cocoa-break-captain",
+      "name": "Cocoa Break Captain",
+      "ability": "Once per day, share a cosy or brave break to restore 10 Signal Warmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who keep the team steady when the static gets loud.",
+      "storyRole": "You’re the friend who remembers that cold fingers and worried faces both improve near a warm mug. Your cosy or brave breaks help the group stay together when the signal gets frustrating."
+    },
+    {
+      "id": "clue-collector",
+      "name": "Clue Collector",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Organisers who want every odd detail kept somewhere safe.",
+      "storyRole": "You’re the careful keeper of the group’s odd scraps, sketches, and “wait, was that important?” moments. Your notes help the friends compare details as they follow the signal through Bellweather."
+    },
+    {
+      "id": "beat-keeper",
+      "name": "Beat Keeper",
+      "ability": "Once per day, double the meter reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Friends with quick hands and a good sense of timing.",
+      "storyRole": "You’re the friend whose hands find a rhythm even when the radio doesn’t. Your timing matters around chimes, sequences, and the welcome jingle the village hopes to hear again."
+    },
+    {
+      "id": "signal-scout",
+      "name": "Signal Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔦",
+      "bestFor": "Searchers who notice the thing tucked behind the thing.",
+      "storyRole": "You’re the observant searcher who checks behind the obvious thing—and then behind the thing behind it. That sharp eye matters in cluttered rooms and snowy places where small details are easy to miss."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marnie-bell",
+      "name": "Marnie Bell",
+      "title": "Radio Host and Station Keeper",
+      "personality": "Warm, energetic, and a little too fond of dramatic introductions.",
+      "speechStyle": "Calls everyone 'dear listeners' and punctuates announcements with a bright 'Stay tuned!'",
+      "knowledge": "The signal began to fail after a strange burst of chimes. She knows the tower’s antenna has been unreliable in heavy wind.",
+      "secret": "She recorded a practice jingle and is embarrassed that she accidentally broadcast her humming warm-up.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "At the little radio station, Marnie Bell greets the friends as “dear listeners” and gives even a weather update a dramatic opening. She’s the village’s beloved radio host and station keeper.",
+      "wants": "This Christmas, Marnie wants the nightly request show to feel like a celebration the whole village can share.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83C35",
+        "secondary": "#F5C85B",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-wren",
+      "name": "Pip Wren",
+      "title": "Apprentice Signal Tinkerer",
+      "personality": "Inventive, excitable, and perpetually carrying one more tool than their pockets can hold.",
+      "speechStyle": "Speaks in quick bursts, with frequent 'technically!' and tiny sound effects.",
+      "knowledge": "The antenna’s connector was loose before the storm. A metal part could have rattled down the tower path.",
+      "secret": "They borrowed a copper coil to build a novelty kettle that whistles the first three notes of the village jingle.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip Wren, the apprentice signal tinkerer, is easy to spot on the snowy trail by the beanie and the extra tool that somehow didn’t fit in a pocket. Expect quick bursts of “technically!” and tiny sound effects.",
+      "wants": "Pip wants to help the friends get the Christmas broadcast back on track—and would like at least one tool to remain where it was put.",
+      "look": {
+        "kind": "human",
+        "primary": "#4D8B63",
+        "secondary": "#D99A59",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "tamsin-frost",
+      "name": "Tamsin Frost",
+      "title": "Keeper of the Lakeshore Listening Post",
+      "personality": "Patient, observant, and delighted by small mysteries.",
+      "speechStyle": "Talks in thoughtful pauses and often says, 'Let the echo finish.'",
+      "knowledge": "The hidden signal repeats a three-note pattern; the clearest reception is on the middle band, not the highest one.",
+      "secret": "She has been recording ice-pop sounds for a very serious—and very silly—winter percussion project.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "At the lakeshore listening post, Tamsin Frost lets each pause settle before she speaks: “Let the echo finish.” She’s a patient keeper of the post, delighted by small mysteries and quiet sounds.",
+      "wants": "This Christmas, Tamsin hopes the listening post can help the village enjoy a clear, comforting broadcast.",
+      "look": {
+        "kind": "human",
+        "primary": "#567A9B",
+        "secondary": "#E8E2D5",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "odo-knurl",
+      "name": "Odo Knurl",
+      "title": "Tower Caretaker",
+      "personality": "Practical, fussy about ladders, secretly soft-hearted.",
+      "speechStyle": "Uses clipped sentences and says, 'One rung at a time,' even while sitting down.",
+      "knowledge": "The antenna did not snap; its connector slipped free, and the mast can be fixed with the proper brace and a clean contact.",
+      "secret": "He borrowed the signal tower’s brass bell to keep time while repairing his cuckoo clock, then returned it before anyone noticed.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Odo Knurl looks after the signal tower and regards every ladder with the seriousness of a family heirloom. He speaks in clipped sentences, often adding, “One rung at a time,” even while seated.",
+      "wants": "Odo wants the tower safe and orderly through the Christmas rush, with no one taking a step—or a rung—too hastily.",
+      "look": {
+        "kind": "human",
+        "primary": "#6F5142",
+        "secondary": "#D8B875",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "Market Square Sled Dog",
+      "personality": "Cheerful, nosy, and convinced every parcel contains a biscuit.",
+      "speechStyle": "Communicates with enthusiastic yips, paw taps, and a very expressive sneeze.",
+      "knowledge": "She heard a clunk followed by a jingle on the tower trail, then found a little loop of red thread near the fallen antenna.",
+      "secret": "She has been hiding mittens in a snowbank because she likes the way they smell of wool and oranges.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Juniper, the cheerful market-square sled dog, greets the friends with paw taps and an expressive sneeze. She’s nosy about every parcel, apparently on the grounds that any one of them might contain a biscuit.",
+      "wants": "This Christmas, Juniper hopes for a lively market, friendly company, and the occasional parcel that lives up to its biscuit-shaped promise.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C59A72",
+        "secondary": "#F2E2C8",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Jester",
+    "pranks": [
+      "Switches the labels on two cocoa tins, then leaves a note admitting the cinnamon cocoa is still cinnamon cocoa.",
+      "Tucks a tiny bell into the station host’s scarf so it jingles whenever she says 'Stay tuned!'",
+      "Arranges three snowballs in the shape of a question mark beside the trail.",
+      "Leaves a paper moustache on the portrait of the station’s very serious founder."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Song Swallowed by Static",
+      "zone": "hall",
+      "locationName": "The Lamplit Listening Hall",
+      "ambience": "night",
+      "event": "The radio booth glows like a little orange lantern against the blue evening, its frosted windows scribbled with fern patterns. Marnie leans towards the microphone, announces the Christmas request show, and gets twelve glorious seconds of music before the speakers erupt in static. From somewhere inside the wall comes a tiny, cheerful jingle—then a clunk, as if the building just dropped a spoon.",
+      "goal": "Investigate the listening hall and work out what the radio’s first burst of static might be telling you.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Studio Sweep",
+          "kind": "hidden",
+          "story": "The listening hall is a cosy jumble of cushions, tangled headphones, cocoa mugs, and last year’s paper snowflakes. Marnie asks the friends to find the studio essentials before the static eats another announcement.",
+          "instructions": "Tap every listed object: microphone, headphones, spare bulbs and the rest.",
+          "winText": "Find every listed studio object and uncover a scribbled note tucked beneath the microphone stand.",
+          "scale2": "With 2 players, fewer objects clutter the room and the search timer is longer.",
+          "scale6": "With 6 players, more decorative clutter appears; split into teams to search opposite sides of the hall.",
+          "meterReward": 10,
+          "why": "A tidy studio gives Marnie what she needs to keep the Christmas request show going while the friends investigate.",
+          "data": {
+            "room": "A radio booth with red curtains, pine garlands, a crackling radiator, and a table where cocoa steam fogs the glass.",
+            "items": [
+              {
+                "name": "microphone",
+                "asset": "horn"
+              },
+              {
+                "name": "headphones",
+                "asset": "mug"
+              },
+              {
+                "name": "spare bulbs",
+                "asset": "lantern"
+              },
+              {
+                "name": "station key",
+                "asset": "key"
+              },
+              {
+                "name": "tuning note",
+                "asset": "note"
+              },
+              {
+                "name": "red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "signal crystal",
+                "asset": "crystal"
+              },
+              {
+                "name": "cocoa cookie",
+                "asset": "cookie"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Lights Out, Counted",
+          "kind": "count",
+          "story": "A little board of signal lamps sits beside the transmitter, but its glow is mixed up with shiny snowflake ornaments. Marnie swears the count will tell the group how many relay lamps are still glowing.",
+          "instructions": "Count the glowing signal lamps among the decoy ornaments. Select the number of lamps you see before confirming your answer.",
+          "winText": "Count the glowing signal lamps correctly to learn how many relays still work.",
+          "scale2": "With 2 players, fewer ornaments appear and the lamps glow more brightly.",
+          "scale6": "With 6 players, extra ornaments are added; divide the display into sections and compare counts.",
+          "meterReward": 8,
+          "why": "The signal lamps offer a quick check on whether the trouble reaches beyond the radio booth.",
+          "data": {
+            "asset": "lantern",
+            "decoy": "snowflake",
+            "question": "How many signal lamps are glowing?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Message in the Hiss",
+          "kind": "cipher",
+          "story": "Between two bursts of static, Marnie hears a sequence of crisp letter-shaped tones. She writes down the message the radio is trying to push through.",
+          "instructions": "Caesar shift: move each letter three places back from the code. Enter the plaintext.",
+          "winText": "Decode the full hidden message.",
+          "scale2": "With 2 players, the hint is more direct and the entry timer is longer.",
+          "scale6": "With 6 players, each player can decode a word and the team assembles the full message.",
+          "meterReward": 12,
+          "why": "Decoding the tones may give the friends a useful direction to follow beyond the listening hall.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "THE ANTENNA LOST ITS LIGHT",
+            "hint": "Each coded letter is three places later in the alphabet than the letter you want."
+          }
+        }
+      ],
+      "clue": "The first clue token is a soot-smudged note: THE ANTENNA LOST ITS LIGHT. Seven relay lamps are still glowing, so the failure is not a village-wide blackout.",
+      "twist": "A gust rattles the window. The static briefly resolves into a perfect three-note jingle, then the radio spits out a soft voice saying, 'Not the highest band.' Marnie insists nobody is inside the booth.",
+      "vote": {
+        "question": "What should the friends investigate first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the snowy trail towards the tower",
+            "outcome": "The group marks a safe route through the pines and earns a little confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Marnie to replay the recording",
+            "outcome": "The replay reveals the same tiny jingle, though it costs the crew a few minutes of cocoa time.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Blame the haunted headphones",
+            "outcome": "Everyone interrogates a pair of headphones. They remain extremely unhelpful.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Woods Keep the Beat",
+      "zone": "forest",
+      "locationName": "The Pineglass Antenna Trail",
+      "ambience": "morning",
+      "event": "At dawn, the snow along the forest trail is blue as powdered glass, and the pine boughs sag under soft white caps. Juniper trots ahead with a red thread caught in her collar, while a fallen antenna lies beside the path like an enormous metal wishbone. Its mast is unbroken; one connector is missing, and the snow around it is stippled with small, neat footprints.",
+      "recap": "The radio gave the village twelve seconds of music before static swallowed the show, and the friends found a note saying the antenna had lost its light. A gust brought a three-note jingle and the voice “Not the highest band,” so the group set out towards the tower trail.",
+      "goal": "Trace the signal’s path through the pines and sort out how the trouble unfolded.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Route Through the Pines",
+          "kind": "route",
+          "story": "The radio station’s signal marker still blinks faintly through the trees, pointing towards the fallen antenna. The friends must trace a clear path through the winding trail without losing the marker in the snow.",
+          "instructions": "Rotate or slide the tiles to link the station signal marker to the fallen antenna.",
+          "winText": "Join the station marker to the antenna with one unbroken trail.",
+          "scale2": "With 2 players, use a smaller, less tangled path board and allow extra moves.",
+          "scale6": "With 6 players, split into route-planning teams and use a more complex board with a shorter move limit.",
+          "meterReward": 12,
+          "why": "A clear route through the trees brings the friends to the fallen antenna without losing sight of the station’s signal marker.",
+          "data": {
+            "gridSize": 4,
+            "from": "Station Signal Marker",
+            "to": "Fallen Antenna"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Parts That Belong Together",
+          "kind": "match",
+          "story": "Pip spreads the antenna’s scattered fittings on a wool blanket. Each part has a socket, brace, or job it fits exactly—provided nobody mistakes the tea strainer for a precision tool again.",
+          "instructions": "Drag each antenna part to the uniquely matching socket or support. Match every part correctly to complete the repair layout.",
+          "winText": "Match all six fittings to their proper antenna positions.",
+          "scale2": "With 2 players, show four pairs at a time and leave the matches visible.",
+          "scale6": "With 6 players, give each team a set of parts to match, then compare the completed layouts.",
+          "meterReward": 10,
+          "why": "Matching the antenna fittings shows the friends what belongs in the repair layout before they continue.",
+          "data": {
+            "theme": "Antenna repair parts and their unique places",
+            "pairs": [
+              {
+                "a": "Copper connector",
+                "b": "Mast tip socket"
+              },
+              {
+                "a": "Long brace",
+                "b": "Tall north support"
+              },
+              {
+                "a": "Short brace",
+                "b": "Low south support"
+              },
+              {
+                "a": "Insulated wire",
+                "b": "Signal coil"
+              },
+              {
+                "a": "Glass bead",
+                "b": "Indicator lamp"
+              },
+              {
+                "a": "Grounding clip",
+                "b": "Base plate"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Timeline of Tinkles",
+          "kind": "sort",
+          "story": "Juniper’s paw marks lead past three spots where the radio made a strange sound. Marnie’s log is smudged, but its notes still settle the order: “Before anything sounded at all, the relay lamp flickered. The clunk came just after the chime. The static was the very last thing.”",
+          "instructions": "Drag the four signal clues into the order Marnie’s station log describes, from first to last.",
+          "winText": "Place the four clues in the log’s timeline order.",
+          "scale2": "With 2 players, use three clues instead of four and allow extra time.",
+          "scale6": "With 6 players, each pair orders a copy of the timeline, then the group checks its sequence together.",
+          "meterReward": 8,
+          "why": "Putting the sounds and flickers in order helps the group follow the station log’s account of the signal trouble.",
+          "data": {
+            "prompt": "Order the clues from first to last, exactly as Marnie’s station log describes.",
+            "items": [
+              "The relay lamp flickered",
+              "A three-note chime sounded",
+              "A metal clunk came from the tower trail",
+              "The broadcast dissolved into static"
+            ]
+          }
+        }
+      ],
+      "clue": "The timeline points to the tower: lamp flicker, three-note chime, metal clunk, static. Juniper’s red thread is caught on the antenna brace, but the missing connector is not here.",
+      "twist": "Pip’s pockets jingle every time they take a step. They empty them onto the blanket: three bells, a spoon, and one very confused pinecone. The missing connector is still nowhere to be seen.",
+      "vote": {
+        "question": "Where should the team look next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take the parts to the lakeshore listening post",
+            "outcome": "Tamsin can compare the three-note pattern with her recordings.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to inventory every pocket",
+            "outcome": "Pip finds a peppermint, a screw, and a receipt for copper wire.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let Juniper lead the investigation",
+            "outcome": "Juniper chooses the snack stall first. The team follows, because she looks so pleased.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Lake Sings Back",
+      "zone": "lake",
+      "locationName": "The Frostglass Listening Post",
+      "ambience": "aurora",
+      "event": "The frozen lake reflects a green ribbon of aurora, and every bootstep makes a soft, hollow drum sound beneath the ice. At the listening post, Tamsin sets a row of glass chimes beside a battered receiver; the radio answers with three notes, pauses, and repeats them. On one of the three frequency bands the message turns clear enough to hear one word: 'friends.'",
+      "recap": "On the Pineglass Antenna Trail, the friends found the mast unbroken but its connector missing, and Marnie’s log placed a chime before a clunk and the static. Pip emptied a comically jingly collection of pocket contents, but the connector still wasn’t there.",
+      "goal": "Listen closely at the lakeshore post and prepare what the friends will need to understand the signal.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Echo the Hidden Chime",
+          "kind": "sequence",
+          "story": "Tamsin has captured the message hiding beneath the static as a growing chime pattern. The friends must repeat each sequence carefully while the aurora paints the ice green.",
+          "instructions": "Repeat the growing chime pattern in order to reveal the station’s secret frequency.",
+          "winText": "Repeat the growing chime sequence correctly for all five rounds.",
+          "scale2": "With 2 players, play three rounds and begin with a two-chime pattern.",
+          "scale6": "With 6 players, take turns leading each round; the team gets one shared retry.",
+          "meterReward": 15,
+          "why": "Repeating the chime pattern helps the friends listen carefully to the message beneath the static.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Tamsin’s Band Riddle",
+          "kind": "riddle",
+          "story": "Tamsin folds her hands over the receiver and offers a riddle about the three bands. Her smile says she has heard this one before—and that the answer is not the loudest option.",
+          "instructions": "Read the riddle and type the answer. Keep the earlier message about the three bands in mind.",
+          "winText": "Name the band that carries the true signal.",
+          "scale2": "With 2 players, Tamsin gives an extra nudge and the answer accepts 'middle' or 'middle band'.",
+          "scale6": "With 6 players, each pair can discuss an answer before the group submits one.",
+          "meterReward": 8,
+          "why": "Tamsin’s riddle gives the friends a way to make sense of the receiver’s three-band signal.",
+          "data": {
+            "riddle": "The lowest whispers, the highest can shout; I sit between them and let the words out. Which band am I?",
+            "answer": "middle band",
+            "accept": [
+              "middle band",
+              "middle",
+              "the middle band",
+              "centre band",
+              "center band",
+              "the middle",
+              "middle frequency",
+              "centre"
+            ],
+            "hint": "The first clue said it was not the highest band."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Build a Clear-Signal Filter",
+          "kind": "mix",
+          "story": "The listening post has a little filter box, but its parts are scattered among tempting odds and ends. Tamsin’s note names exactly what the signal needs.",
+          "instructions": "Choose only the components Tamsin’s note asks for. Leave every decoy on the shelf.",
+          "winText": "Select exactly the components the note names—no more, no less.",
+          "scale2": "With 2 players, remove two decoys and keep the clue visible while selecting.",
+          "scale6": "With 6 players, each pair chooses a component and the team checks all three against the note.",
+          "meterReward": 10,
+          "why": "Building the filter from the post’s supplies prepares the friends to make the signal clearer.",
+          "data": {
+            "prompt": "Build the filter using only the three ingredients specified in Tamsin’s note.",
+            "clue": "The note says: 'A clear signal needs a crystal to catch it, copper wire to carry it, and a grounding clip to steady it.'",
+            "ingredients": [
+              {
+                "name": "Signal crystal",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Copper wire",
+                "asset": "gear",
+                "correct": true
+              },
+              {
+                "name": "Grounding clip",
+                "asset": "button",
+                "correct": true
+              },
+              {
+                "name": "Brass bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Red ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "Candle stub",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Tamsin confirms the secret message is carried on the middle band. The filter requires a crystal, copper wire, and grounding clip; its components are useless until the tower antenna is repaired.",
+      "twist": "The receiver suddenly plays Marnie’s practice jingle—complete with a very enthusiastic hum and a sneeze. Marnie turns bright red over the radio, then laughs so hard the aurora seems to wobble.",
+      "vote": {
+        "question": "How should the friends prepare for the tower climb?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pack the filter kit and a coil of spare wire",
+            "outcome": "The team is ready to fix the signal instead of merely admiring it.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Bring a thermos and take the climb slowly",
+            "outcome": "Warm cocoa and careful steps make everyone feel more prepared.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Challenge the tower to a singing contest",
+            "outcome": "The tower does not sing, but the echo is surprisingly encouraging.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Up Where the Wind Jingles",
+      "zone": "tower",
+      "locationName": "The Bellglass Signal Tower",
+      "ambience": "blizzard",
+      "event": "Snow sweeps around the tower in curling white ribbons, though the lanterns on its outer stairs keep glowing steadily. Odo opens the service door with a key that is much too large for the lock, then explains that the antenna connector must be fitted before the weather worsens. On the platform, a little brass bell swings in the wind without making a sound.",
+      "recap": "At the Frostglass Listening Post, the friends heard the message repeat and learned that it was clearest on the middle band. Tamsin helped them identify the filter ingredients, and a replay of Marnie’s practice jingle—with its sneeze—left the host laughing.",
+      "goal": "Reach the antenna platform and get the parts ready for the friends’ repair work.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Service-Stair Maze",
+          "kind": "maze",
+          "story": "The tower’s narrow service passages twist around old gears, tucked-away shelves, and one landing that smells strongly of cinnamon. Follow the route upward to the antenna platform.",
+          "instructions": "Climb the tower maze to the antenna platform. Stay on the open path; avoid locked maintenance doors.",
+          "winText": "Reach the antenna platform through the tower’s open service route.",
+          "scale2": "With 2 players, use a smaller maze and mark one safe turn with a lantern glow.",
+          "scale6": "With 6 players, use the full maze; split into route teams and compare the paths before moving.",
+          "meterReward": 12,
+          "why": "Finding the open service route gets the friends up to the platform where the antenna needs their attention.",
+          "data": {
+            "size": 7,
+            "goalName": "Antenna Platform Beacon",
+            "goalAsset": "lantern"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Snow-Off the Connector",
+          "kind": "dig",
+          "story": "Drifts have covered the metal platform, hiding the connector beneath clean, sparkling snow. Clear the safe tiles carefully; the tower’s old roof vents are marked as hazards.",
+          "instructions": "Tap snow tiles to find the antenna connector. Avoid marked vents before you run out of safe searches.",
+          "winText": "Uncover the missing connector without opening too many vent tiles.",
+          "scale2": "With 2 players, use fewer hazards and reveal one safe tile at the start.",
+          "scale6": "With 6 players, use the full board and assign search zones so no tile is checked twice.",
+          "meterReward": 10,
+          "why": "Clearing the platform carefully lets the friends search for the fitting needed to work on the antenna.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "gear",
+            "treasureName": "Antenna Connector",
+            "hazards": 5
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Draw the Signal Back",
+          "kind": "sketch",
+          "story": "Pip steadies a sheet of paper against the wind and asks the team to sketch the repaired antenna before they fit the pieces together. The blueprint needs a mast, two crossbars, and a glowing beacon at the top.",
+          "instructions": "Draw an upright antenna: a central mast, two crossbars across it, and a glowing beacon on top.",
+          "winText": "Show the mast, two crossbars, and top beacon in one clear antenna drawing.",
+          "scale2": "With 2 players, allow a longer drawing time and accept simple shapes for each feature.",
+          "scale6": "With 6 players, each player adds one feature to a shared drawing, with a shorter turn timer.",
+          "meterReward": 12,
+          "why": "Sketching the antenna gives Pip and the friends a shared picture of how its pieces should sit.",
+          "data": {
+            "subject": "A repaired Christmas radio antenna",
+            "features": [
+              "upright central mast",
+              "two crossbars",
+              "crossbars intersect the mast",
+              "glowing beacon at the top"
+            ]
+          }
+        }
+      ],
+      "clue": "The connector is found beneath the snow, intact. The antenna can be repaired with the crystal filter, copper wire, and grounding clip; the clues point to the storm and a loose fitting, not sabotage.",
+      "twist": "As the connector clicks into place, the radio gives one clean note. A tiny paper tag flutters from the mast: 'For the friends who keep listening.' The handwriting belongs to Marnie, who admits she left the message as a reminder to herself, not a clue to a culprit.",
+      "vote": {
+        "question": "What should the team do before the live broadcast?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Test the signal together from the market square",
+            "outcome": "A clear test lets the whole village know the show is back.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Pip do one careful final inspection",
+            "outcome": "Pip checks every fitting twice and only drops one mitten.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Give the antenna a ceremonial name",
+            "outcome": "The team names it Sir Jingles-a-Lot; the antenna remains professionally silent.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Airwaves Are Ours",
+      "zone": "market",
+      "locationName": "The Lanternlit Christmas Market",
+      "ambience": "night",
+      "event": "Snowflakes drift between the market lanterns as friends crowd around the restored radio booth, carrying mugs, song requests, and plates of cardamom cookies. The repaired antenna shines above the rooftops, its beacon blinking in time with the first clean notes from the speakers. Marnie opens the live show by thanking every listener who searched, tinkered, listened, and laughed their way through the static.",
+      "recap": "The friends reached the Bellglass Signal Tower and found the connector intact beneath the snow. After fitting it into place, they heard one clean note; a small tag from Marnie reminded them the message was meant for friends who keep listening.",
+      "goal": "Welcome the village back to the airwaves with a Christmas broadcast the friends can share.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Tap the Welcome Jingle",
+          "kind": "rhythm",
+          "story": "The live Christmas jingle rings out over the market, bright and steady at last. The friends keep the beat so the whole square can join in.",
+          "instructions": "Tap along with the named song’s beat as it plays. Hit at least 12 of the 16 beats to keep the broadcast’s rhythm steady.",
+          "winText": "Land at least 12 accurate taps during the jingle.",
+          "scale2": "With 2 players, use 10 beats and a gentler tempo.",
+          "scale6": "With 6 players, divide the beat into alternating teams and use a quicker tempo.",
+          "meterReward": 15,
+          "why": "Keeping the welcome jingle steady gives the market an easy beat to join as the broadcast returns.",
+          "data": {
+            "song": "Bellweather Friends' Christmas Jingle",
+            "beats": 16,
+            "required": 12,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Broadcast Recall Quiz",
+          "kind": "quiz",
+          "story": "Marnie asks the listeners to remember how the group brought the signal home. A chorus of friends answers from the square, with Juniper occasionally barking at the word 'cookie.'",
+          "instructions": "Answer the four multiple-choice questions about the investigation. Choose one option for each; pass by getting at least three correct.",
+          "winText": "Answer at least three of four questions correctly.",
+          "scale2": "With 2 players, use three questions and pass with two correct.",
+          "scale6": "With 6 players, answer in two teams and compare explanations before locking in.",
+          "meterReward": 10,
+          "why": "Remembering the friends’ journey lets Marnie bring the whole investigation into the live show.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which message came through the static on Day 1?",
+                "options": [
+                  "THE ANTENNA LOST ITS LIGHT",
+                  "THE MARKET LOST ITS BELL",
+                  "THE COCOA NEEDS SALT",
+                  "THE PINECONE KNOWS"
+                ],
+                "answer": 0,
+                "explain": "The coded note said the antenna had lost its light."
+              },
+              {
+                "q": "Which frequency band carried the hidden message?",
+                "options": [
+                  "The highest band",
+                  "The middle band",
+                  "The lowest band",
+                  "No band at all"
+                ],
+                "answer": 1,
+                "explain": "Tamsin’s riddle and the first message both pointed to the middle band."
+              },
+              {
+                "q": "What three things did the filter need?",
+                "options": [
+                  "A bell, a ribbon, and a candle",
+                  "A crystal, copper wire, and grounding clip",
+                  "A mitten, a key, and a mug",
+                  "A pinecone, a cookie, and a lantern"
+                ],
+                "answer": 1,
+                "explain": "Tamsin’s note named the crystal, copper wire, and grounding clip."
+              },
+              {
+                "q": "What was the main cause of the silent broadcast?",
+                "options": [
+                  "A loose antenna connector during a storm",
+                  "A stolen radio microphone",
+                  "A mischievous pinecone",
+                  "A market lantern turned off"
+                ],
+                "answer": 0,
+                "explain": "The connector had slipped free in the storm; the antenna itself was not broken."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to the Listeners",
+          "kind": "pitch",
+          "story": "Marnie hands the friends the microphone and asks them to welcome the village back to the airwaves. The market grows quiet except for the hiss of kettle steam and Juniper’s hopeful sniffing.",
+          "instructions": "In 12+ words: welcome, a Christmas or winter celebration, thanks to friends or listeners, an upbeat sign-off.",
+          "winText": "Deliver a warm greeting that welcomes listeners, celebrates together, thanks the friends, and ends on an upbeat note.",
+          "scale2": "With 2 players, allow a shorter greeting and let each friend contribute one sentence.",
+          "scale6": "With 6 players, make it a relay toast with one short line from each player and a shorter individual timer.",
+          "meterReward": 12,
+          "why": "A warm greeting from the friends gives Bellweather listeners a cheerful welcome back to the Christmas broadcast.",
+          "data": {
+            "prompt": "Welcome Bellweather listeners back to the Christmas broadcast and celebrate the friends who restored it.",
+            "criteria": "Include a friendly welcome, a Christmas or winter celebration, gratitude for the friends or listeners, and an upbeat sign-off.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The final clue is the repaired signal itself: the hidden message was never an accusation. The antenna lost its light when its connector came loose in the storm, and the friends restored the broadcast together.",
+      "twist": "The first live request is for Marnie’s practice jingle, sneeze and all. She plays it without hesitation, and the crowd sings the sneeze like it was always part of the chorus.",
+      "vote": {
+        "question": "How should the friends close the first restored broadcast?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite everyone to sing the jingle together",
+            "outcome": "The market joins in, and Signal Warmth glows bright enough to light the booth windows.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Read one request from every friend",
+            "outcome": "The show runs long, but nobody minds; even Juniper gets a request for more biscuits.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Give the antenna a tiny knitted scarf",
+            "outcome": "It is impractical, adorable, and approved by the entire square.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The antenna beacon shines steadily above Bellweather, the radio plays cleanly across the snow-covered rooftops, and the friends host a lively Christmas request show in the lanternlit market. The last song ends with Marnie’s famous sneeze, Juniper’s enthusiastic howl, and every listener singing the chorus back.",
+    "softLoseText": "The broadcast is a little late and the signal still crackles at the edges, but the friends make it work: they gather close around the booth, pass the requests by hand, and sing the Christmas show together. The antenna gets its final polish tomorrow; tonight, the market is warm, bright, and full of friends."
+  },
+  "rewards": [
+    "Lanternlit Listener scarf cosmetic",
+    "Jingle Jester paper-moustache portrait frame",
+    "Signal Beacon backpack charm",
+    "Bellweather Friends radio booth photo pose"
+  ]
+}

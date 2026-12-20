@@ -1,0 +1,830 @@
+{
+  "id": 88,
+  "title": "The Gloamvault Gift Heist",
+  "theme": "dark",
+  "tagline": "Five nights, one enchanted vault, and a gift swap that refuses to stay lost.",
+  "setting": {
+    "name": "Bellwether Underhill",
+    "description": "A snug mountain village where friends gather for Christmas beneath blue dusk skies. Beneath its candlelit toy-makers’ cottage lies an old gift vault, its corridors cut into the mountain and its underground reservoir lit by ghostly teal ice."
+  },
+  "hook": "On the first night of the friends’ Christmas gathering, every wrapped gift disappears from the cottage shelves—without a bootprint, a broken lock, or even a missing bow. A scrap of ledger paper points towards an underground vault, and soon the friends discover that its eerie defences have trapped several villagers in enchanted stillness. The clues lead to a familiar caretaker with a startlingly good reason for moving the gifts, but a very poor plan for telling anyone. By the fifth day, the friends must open the vault, free everyone, and get the gift swap ready before the cocoa goes cold.",
+  "premise": {
+    "who": "You and your friends gather in Bellwether Underhill for a candlelit Christmas, where the toy-makers’ cottage smells of pine resin, orange peel, and cocoa. When the wrapped gifts vanish from its shelves, a scrap of ledger points beneath the mountain.",
+    "stakes": "The missing gifts threaten to leave your Christmas swap empty, while eerie vault defences hold villagers in enchanted stillness. Fail to set things right, and the celebration may begin very late—with reheated cocoa.",
+    "goal": "Across five days, follow the trail through the mountain’s strange defences, recover the gifts, and restore everyone caught in the enchantment. Then bring the haul home for a Christmas party among friends."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A3B",
+    "accent": "#526C99",
+    "glow": "#57F0D2"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Vault Clue",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once each day, ask for a free hint on any activity; your lantern catches what the shadows hide.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like nudges and noticing details.",
+      "storyRole": "You’re the friend who notices what the candlelight leaves out. Your lantern-minded knack matters in a vault full of shadows, old mechanisms, and details that are easy to overlook."
+    },
+    {
+      "id": "fireside-friend",
+      "name": "Fireside Friend",
+      "ability": "Ask three extra NPC questions each day; even the quietest villager warms to your company.",
+      "abilityKind": "chatter",
+      "emoji": "🫖",
+      "bestFor": "Players who enjoy chatting and collecting testimony.",
+      "storyRole": "You’re the group’s welcoming voice, the one who can make a nervous villager feel at home. That warmth matters when whispers and questions travel through the village."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Groups who want a comforting safety net.",
+      "storyRole": "You’re the friend who remembers that bravery works better with a pause and something warm. Your cosy steadiness matters when the mountain’s dark corridors start to feel long."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping evidence organised.",
+      "storyRole": "You’re the group’s keeper of notes and snapshots, making sure small details don’t vanish into the fog. That care matters as clues accumulate across five days."
+    },
+    {
+      "id": "beat-bright-bard",
+      "name": "Beat-Bright Bard",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🎶",
+      "bestFor": "Players who love timing and patterns.",
+      "storyRole": "You’re the friend who finds a tune in a bell, a pattern in a rhythm, and a bit of cheer in both. Your musical eye matters in a tale full of chimes and old signals."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching and moving fast.",
+      "storyRole": "You’re the group’s quick-eyed pathfinder, happiest searching the edges and choosing a way through. Your knack matters on snowy trails and in winding vault passages."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-quill",
+      "name": "Mara Quill",
+      "title": "Cottage Keeper",
+      "personality": "Practical, protective, and secretly sentimental about every handmade gift.",
+      "speechStyle": "Clipped sentences, then a sudden heartfelt aside: “Inventory first. Feelings after. Usually.”",
+      "knowledge": "Saw a lantern bob towards the old hill trail shortly before the gifts vanished. From Day 3, she recalls the lantern had a cracked blue pane.",
+      "secret": "She hid a lopsided knitted scarf in the pantry to surprise her friend Ivo; she is embarrassed by the crooked tassels.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Quill keeps the toy-makers’ cottage in shipshape, with a scarf tucked close and a brisk “Inventory first. Feelings after. Usually.” You’ll find her among the wrapping-room shelves.",
+      "wants": "She wants the Christmas gathering to run smoothly and every gift to be accounted for.",
+      "look": {
+        "kind": "human",
+        "primary": "#31466D",
+        "secondary": "#E8C98A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "ivo-tallow",
+      "name": "Ivo Tallow",
+      "title": "Toy-Maker’s Apprentice",
+      "personality": "Fidgety, inventive, and prone to naming every tool.",
+      "speechStyle": "Fast, excited clauses: “The hinge has a name! It’s Gerald! Gerald is innocent!”",
+      "knowledge": "Knows the vault’s mirror controls were built to redirect a harmless warning beam. From Day 2, he remembers the signal tower’s chimes count upward in pairs.",
+      "secret": "He tested a spring-loaded toy-soldier in the pantry; it now pops out whenever someone opens the flour tin.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Ivo Tallow is the toy-maker’s apprentice, forever naming tools with the urgency of introducing royalty: “The hinge has a name! It’s Gerald!” He works around the cottage and its busy toy benches.",
+      "wants": "He wants his clever workshop ideas to help make this Christmas memorable.",
+      "look": {
+        "kind": "human",
+        "primary": "#875046",
+        "secondary": "#E4B976",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "sable-fen",
+      "name": "Sable Fen",
+      "title": "Trail Warden",
+      "personality": "Calm, dryly funny, and more comfortable with snow than small talk.",
+      "speechStyle": "Long pauses, then one very precise sentence: “That is not a fox track.”",
+      "knowledge": "Found fresh sled grooves ending at the hillside vault entrance. From Day 3, she noticed the grooves were made by a small, two-runner hand sled.",
+      "secret": "She has been leaving pinecones on Ivo’s windowsill to see how long it takes him to notice.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Sable Fen is the trail warden, happiest where snow muffles small talk. After a long pause, she’ll offer one precise observation; you can find her among the forest paths near the village.",
+      "wants": "She wants everyone to enjoy the winter trails without turning a festive stroll into a muddle.",
+      "look": {
+        "kind": "elf",
+        "primary": "#3D695D",
+        "secondary": "#C6D9E8",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "orra-bellweather",
+      "name": "Orra Bellweather",
+      "title": "Vault Caretaker",
+      "personality": "Meticulous, theatrical, and ashamed that an old safety enchantment has gone awry.",
+      "speechStyle": "Formal flourishes and tiny corrections: “A catastrophe—well, a preventable inconvenience.”",
+      "knowledge": "Maintains the old vault’s controls and knows the final chain opens to a steady watch-chant. From Day 4, she admits she moved the gifts into the vault to protect them from a leak, then accidentally triggered its defences.",
+      "secret": "She is the mastermind behind the move, but meant no harm; she became trapped behind the inner door and could not warn anyone.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orra Bellweather cares for the old vault and gives even a minor inconvenience a formal flourish: “A catastrophe—well, a preventable inconvenience.” Her work connects her to the village’s Christmas preparations.",
+      "wants": "She wants the vault’s old workings and the season’s plans to be properly in order.",
+      "look": {
+        "kind": "human",
+        "primary": "#493C74",
+        "secondary": "#A8F0E0",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Bellwether’s Courtyard Magpie",
+      "personality": "Nosy, bright-eyed, and extremely pleased with shiny things.",
+      "speechStyle": "Repeats a word twice, then caws as if delivering a verdict: “Blue pane! Blue pane!”",
+      "knowledge": "Saw Orra’s blue-pane lantern on the hill trail and heard her humming a four-beat watch-chant. From Day 3, Pip can point to the lantern’s cracked pane.",
+      "secret": "Pip has collected three buttons and one spoon in a nest above the market awning.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Pip, Bellwether’s courtyard magpie, has bright eyes and a habit of repeating a word twice before cawing like a judge. Look for this shiny-minded bird around the village courtyard.",
+      "wants": "Pip wants interesting company, bright trinkets, and perhaps something shiny to inspect.",
+      "look": {
+        "kind": "animal",
+        "primary": "#273249",
+        "secondary": "#C9D7E8",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "fenwick-brume",
+      "name": "Fenwick Brume",
+      "title": "Reservoir Bell Tender",
+      "personality": "Gentle, anxious about slippery floors, and delighted by orderly stacks.",
+      "speechStyle": "Soft, careful warnings: “Mind that step, if you please.”",
+      "knowledge": "Knows the reservoir passage connects to the gift cache and the escape maze. From Day 5, he can confirm Orra’s boots were the only fresh prints by the inner door.",
+      "secret": "He sleeps in a chair beside the reservoir bell because its echo comforts him.",
+      "knowsFromDay": 5,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Fenwick Brume tends the reservoir bell, keeping orderly stacks and offering careful warnings: “Mind that step, if you please.” The chilly reaches beneath the village are as tidy as a pantry under his care.",
+      "wants": "He wants everyone to stay steady on the slippery reservoir floors and the bell to keep its comforting order.",
+      "look": {
+        "kind": "snowman",
+        "primary": "#D9F3F3",
+        "secondary": "#46617A",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jolly Jinx",
+    "pranks": [
+      "Moves one mitten from a pair to the top of a nearby snowman, then leaves a tiny note: “Promotion.”",
+      "Adds a squeaky toy-soldier sound to an empty cupboard; it says “Pardon me!” when opened.",
+      "Turns a few lanterns towards the nearest cocoa mug as if they are admiring it."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Shelves That Went Quiet",
+      "zone": "cottage",
+      "locationName": "Mara’s Frostglass Wrapping Room",
+      "ambience": "night",
+      "event": "Frost feathers the cottage windows from the corners inward, and the wrapping room smells of pine resin, orange peel, and cocoa left steaming on a sill. Every gift shelf is empty; in the middle of the floor, a single black wax seal sits beside a sled groove that stops at the rug. From somewhere in the walls comes a slow, polite knock—and Ivo’s spring-loaded toy-soldier answers, “Not now!”",
+      "goal": "Search Mara’s Frostglass Wrapping Room and follow the first signs of where the gifts went.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Wrapping Room Search",
+          "kind": "hidden",
+          "story": "Ribbons hang from rafters like sleepy streamers, and the lantern light makes every paper scrap look suspicious. Search the clutter for the five objects that tell how the gifts were moved.",
+          "instructions": "Find five of the seven named objects hidden in the room.",
+          "winText": "Reveal any five of the hidden objects to recover the first trail evidence.",
+          "scale2": "Two players get one extra highlight and more time.",
+          "scale6": "Six players split into three pairs, each assigned a room section; there are extra decoy glints.",
+          "meterReward": 8,
+          "why": "The shelves are bare, and the cluttered wrapping room may hold the first signs of how the gifts left.",
+          "data": {
+            "room": "Frostglass Wrapping Room",
+            "items": [
+              {
+                "name": "wax seal",
+                "asset": "ornament"
+              },
+              {
+                "name": "torn ledger note",
+                "asset": "note"
+              },
+              {
+                "name": "blue-pane lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "sled compass",
+                "asset": "compass"
+              },
+              {
+                "name": "cracked mirror chip",
+                "asset": "mirror"
+              },
+              {
+                "name": "peppermint wrapper",
+                "asset": "candycane"
+              },
+              {
+                "name": "loose button",
+                "asset": "button"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Torn Ledger Cipher",
+          "kind": "cipher",
+          "story": "A torn ledger page is tucked inside a hollow book, with letters scratched across it in a neat, hurried hand. The paper smells faintly of smoke and clove.",
+          "instructions": "Decode the scrambled message with the cipher hint. Enter the plaintext exactly, as words.",
+          "winText": "Decode the message to learn where the gift trail begins.",
+          "scale2": "Two players receive the first letter as an extra nudge.",
+          "scale6": "Six players split the message into three chunks, then assemble the phrase.",
+          "meterReward": 9,
+          "why": "A hurried ledger scrap could point your friends towards the next part of the gift trail.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "FOLLOW BLUE LANTERN",
+            "hint": "Each letter has been shifted three places forward in the alphabet; shift it back."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Black Seals in the Buttons",
+          "kind": "count",
+          "story": "A tray of buttons was spilled across the rug, but among them lie the round black wax seals, fat as baubles, that were stamped onto the missing crates. The kettle whistles at the exact wrong moment, as if it knows the answer.",
+          "instructions": "Count the round, bauble-shaped black wax seals. Ignore the buttons.",
+          "winText": "Count all the black wax seals correctly to discover how many gift crates vanished.",
+          "scale2": "Two players get a longer, still image.",
+          "scale6": "Six players each inspect a different section; the scene has additional decoy buttons.",
+          "meterReward": 6,
+          "why": "The dark seals among the scattered buttons may show how many crates the missing gifts filled.",
+          "data": {
+            "asset": "ornament",
+            "decoy": "button",
+            "question": "How many round black wax seals (the bauble-shaped ones) are there?",
+            "answer": 9
+          }
+        }
+      ],
+      "clue": "A blue-pane lantern and a small hand sled led the crates towards the hill. The ledger cipher says: FOLLOW BLUE LANTERN. Nine black seals match the nine missing crates.",
+      "twist": "At midnight, three frost-pale villagers appear on the cottage’s painted window glass like reflections—awake, smiling, and unable to move. Their breath fogs the inside of the panes in slow, friendly hearts.",
+      "vote": {
+        "question": "How should the friends follow the trail at first light?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take Sable’s marked forest path",
+            "outcome": "Sable lays out a safe route and shares her trail notes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Ivo to test a springy sled",
+            "outcome": "The sled works, though it launches a mitten into the cocoa.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Follow every shiny thing Pip points at",
+            "outcome": "The group finds a button nest and loses a little time laughing.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Hill That Hummed",
+      "zone": "forest",
+      "locationName": "Blue Lantern Pines",
+      "ambience": "fog",
+      "event": "Fog curls between the pines, turning the snow-laden branches into a row of bowed, whispering guests. A hand sled’s runners score the trail, and at the hill’s foot a stone face is frosted over except for its grin. Far below, the frozen villagers’ window-reflections blink in unison; they are safe, but the enchantment is spreading.",
+      "recap": "The cottage shelves stood empty, and a torn ledger pointed the friends towards a blue lantern. Frost-pale villagers appeared in the window glass, awake but unable to move.",
+      "goal": "Follow the hill trail, make sense of its old guardian, and find a safe way towards the vault entrance.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Frozen Path Tiles",
+          "kind": "route",
+          "story": "Old stone path tiles are buried in the trail, and their pale lines only glow when they make a continuous route. The hidden vault door waits where the mountain’s shadow meets the pines.",
+          "instructions": "Rotate or slide the tiles to link Forest Marker to Hidden Vault Door.",
+          "winText": "Connect the Forest Marker to the Hidden Vault Door without breaking the path.",
+          "scale2": "Two players get fewer shuffled tiles and extra time.",
+          "scale6": "Six players each manage one grid section; the path has a slightly larger challenge.",
+          "meterReward": 10,
+          "why": "The buried stone path is the friends’ way through the pines towards the hidden entrance.",
+          "data": {
+            "gridSize": 4,
+            "from": "Forest Marker",
+            "to": "Hidden Vault Door"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Guardian’s Quiet Rhyme",
+          "kind": "riddle",
+          "story": "A stone guardian’s grin widens as its voice rumbles through the snow: “I have no hands, yet turn a lock; I have no feet, yet pass each block.” Its breath smells remarkably like cold pennies.",
+          "instructions": "Type the riddle’s answer. The hint gives a gentle nudge.",
+          "winText": "Name the silent mechanism that opens the entrance.",
+          "scale2": "Two players hear the last line repeated once.",
+          "scale6": "Six players can each submit a suggestion before locking in the group answer.",
+          "meterReward": 7,
+          "why": "The guardian’s riddle stands between the group and understanding how the old entrance works.",
+          "data": {
+            "riddle": "I have no hands, yet turn a lock; I have no feet, yet pass each block. I travel unseen through tooth and groove—what silent thing makes old doors move?",
+            "answer": "key",
+            "accept": [
+              "key",
+              "the key",
+              "iron key",
+              "old key"
+            ],
+            "hint": "It fits a lock and has teeth, but it is not alive."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Smoke to Show the Keyhole",
+          "kind": "mix",
+          "story": "A carved clue is almost invisible on the vault stones: “Wake the hidden eye with winter’s breath.” Ivo insists this is a recipe, then admits he has never made smoke on purpose.",
+          "instructions": "Pick only the two the clue names: pine resin and candle ember.",
+          "winText": "Pick pine resin and an ember to make a harmless revealing smoke that shows the keyhole.",
+          "scale2": "Two players see one tempting decoy removed.",
+          "scale6": "Six players split into ingredient-checkers and make one final joint selection.",
+          "meterReward": 8,
+          "why": "A carved clue promises that a harmless curl of smoke can make a hidden feature visible.",
+          "data": {
+            "prompt": "Choose exactly two ingredients that make the clue’s winter-breath smoke.",
+            "clue": "The guardian’s old inscription says: “Sticky sap from the pine, and a tiny sleeping fire; stir them together to show the hidden eye.”",
+            "ingredients": [
+              {
+                "name": "pine resin",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "ember",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "snow",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "orange peel",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "candle wax",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "cocoa powder",
+                "asset": "cookie",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The vault door opens with a key, and pine resin stirred with a tiny ember reveals its keyhole. The first defence is controlled from the old signal tower above the vault.",
+      "twist": "Inside the entrance, a harmless warning beam paints a red line across the snow. A toy-soldier marches through it, becomes perfectly still, and starts snoring so loudly the stone guardian blushes.",
+      "vote": {
+        "question": "What should the friends do before entering the tower?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Mara mark the safe route",
+            "outcome": "Mara labels the steps with ribbon and everyone reaches the tower safely.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Ivo to inspect the toy-soldier",
+            "outcome": "Ivo confirms it is only enchanted asleep and gives it a tiny blanket.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Have Pip scout the beam",
+            "outcome": "Pip flies through the light and returns with a button, not an answer.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Tower of Borrowed Light",
+      "zone": "tower",
+      "locationName": "The Vault’s Old Signal Tower",
+      "ambience": "aurora",
+      "event": "An aurora ripples through the tower’s narrow windows, painting the old mirrors turquoise and violet. A warning beam sweeps across the floor, but it is warm as a sunbeam on a windowsill; every few passes, the trapped villagers’ reflections shimmer in its glass. Orra’s caretaker notes are pinned beneath a bell, in handwriting so tidy it looks ironed.",
+      "recap": "At Blue Lantern Pines, the friends found a grinning stone guardian and opened the way towards the vault. Inside, a harmless warning beam left a toy-soldier perfectly still and snoring.",
+      "goal": "Study the signal tower’s chimes and mirrors so the group can approach its old defences safely.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Warning Chime Sequence",
+          "kind": "sequence",
+          "story": "Five little chimes hang from the mirror controls, each giving a different note when touched. The tower’s warning pattern grows longer each time, like a very stern musical invitation.",
+          "instructions": "Listen to the growing chime pattern and repeat it in the same order.",
+          "winText": "Repeat all five growing warning patterns correctly to synchronise the mirror controls.",
+          "scale2": "Two players start with a shorter pattern and get an extra replay.",
+          "scale6": "Six players divide listening and tapping roles; the sequence has one additional round.",
+          "meterReward": 10,
+          "why": "The tower’s hanging chimes carry a warning pattern woven into its mirror controls.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Safe Alignment Quiz",
+          "kind": "quiz",
+          "story": "Orra’s notes describe a safe line for the warning beam, but the pages are tangled with diagrams and cocoa rings. Two lines are underlined twice: “The chimes count upward in pairs” and “Turn the marked silver mirror so the beam strikes it, never the floor trigger.” The friends sort the facts from the dramatic underlining.",
+          "instructions": "Answer four questions using the clues and NPC notes.",
+          "winText": "Get at least three of four answers correct to identify the safe alignment.",
+          "scale2": "Two players receive a brief hint on each question.",
+          "scale6": "Six players split into pairs, each pair answering a different question before comparing.",
+          "meterReward": 9,
+          "why": "The caretaker’s notes mix useful details with dramatic underlining, and the beam’s safe operation matters here.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did Sable say left the trail grooves?",
+                "options": [
+                  "A full-sized wagon",
+                  "A small two-runner hand sled",
+                  "A herd of deer",
+                  "A rolling barrel"
+                ],
+                "answer": 1,
+                "explain": "Sable identified the narrow grooves as belonging to a small hand sled."
+              },
+              {
+                "q": "What do the tower chimes count in?",
+                "options": [
+                  "Pairs, moving upward",
+                  "Threes, moving downward",
+                  "A random pattern",
+                  "The letters of a name"
+                ],
+                "answer": 0,
+                "explain": "Ivo remembered that the chimes count upward in pairs."
+              },
+              {
+                "q": "What should the warning beam strike to be safe?",
+                "options": [
+                  "The door latch",
+                  "The floor trigger",
+                  "The silver mirror at the marked angle",
+                  "The nearest toy"
+                ],
+                "answer": 2,
+                "explain": "The notes show the marked silver mirror redirects the beam away from the trigger."
+              },
+              {
+                "q": "What is the beam designed to do?",
+                "options": [
+                  "Cut through the vault",
+                  "Warn and guide, without harming anyone",
+                  "Freeze whoever sees it",
+                  "Unlock the reservoir"
+                ],
+                "answer": 1,
+                "explain": "It is a harmless warning beam; the enchantments only hold people still or asleep."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Sketch the Mirror Turn",
+          "kind": "sketch",
+          "story": "A diagram is missing from the caretaker’s notes, leaving a blank square and a smudge shaped like a startled owl. The beam needs one clean reflection away from the floor trigger.",
+          "instructions": "Draw it: beam enters from the left, hits the diagonal silver mirror, exits upward to the safe receiver. Show the trigger area clear.",
+          "winText": "Draw a mirror redirecting the beam to the safe receiver while keeping it off the floor trigger.",
+          "scale2": "Two players receive a faint placement guide.",
+          "scale6": "Six players form teams and submit one joint arrangement; the judge allows a little less drawing time.",
+          "meterReward": 9,
+          "why": "A missing diagram leaves the group to work out how the tower’s mirror should turn the beam.",
+          "data": {
+            "subject": "A safe mirror arrangement redirecting the warning beam",
+            "features": [
+              "one silver mirror angled to reflect the beam",
+              "incoming beam visibly reaches the mirror",
+              "reflected beam points towards the safe receiver above",
+              "floor trigger is not touched",
+              "vault tower setting"
+            ]
+          }
+        }
+      ],
+      "clue": "The tower chimes count upward in pairs. The safe silver mirror turns the warning beam towards the marked receiver, away from the floor trigger. Orra’s notes confirm the beam is a warning, not a weapon.",
+      "twist": "When the mirror settles, the trapped villagers’ reflections step out of the glass—not their real selves, just shimmering echoes—and give the friends an enthusiastic, slightly out-of-sync round of applause.",
+      "vote": {
+        "question": "How should the friends use the tower’s newly safe beam?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark the safe path for everyone",
+            "outcome": "A bright route guides the group onward and steadies the enchantment.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Use the beam to read Orra’s notes",
+            "outcome": "The notes reveal a useful pressure-plate diagram, though Ivo reads one upside down.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Make shadow puppets before moving on",
+            "outcome": "A wolf-shaped shadow gets a laugh and a small loss of focus.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Hall of Numbered Footsteps",
+      "zone": "hall",
+      "locationName": "The Underground Sorting Hall",
+      "ambience": "night",
+      "event": "The sorting hall stretches beneath a ceiling of blue ice, its old conveyor belts powdered with snow and its brass lanterns swaying in a draft. An inner door stands sealed behind pressure plates stamped with crate numbers; somewhere beyond it, gifts rustle as though the wrapping paper is whispering. Orra’s voice comes through a speaking tube: “Do not step on the plates in—well, I suppose I should have written that down.”",
+      "recap": "In the old signal tower, the friends studied the warning beam, its chimes, and a safe mirror arrangement. When the mirror settled, shimmering echoes of the trapped villagers applauded from the glass.",
+      "goal": "Put the sorting hall’s old pressure-plate system in order and reach the inner door safely.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Crate-Label Pressure Order",
+          "kind": "sort",
+          "story": "The pressure plates are numbered, and a set of crate labels describes the sequence in which the old conveyor handled them. The door’s mechanism clicks whenever the group puts the order right.",
+          "instructions": "Drag the numbered labels into ascending order, smallest crate number first.",
+          "winText": "Put the labels in ascending number order to set the pressure plates safely.",
+          "scale2": "Two players sort fewer labels with extra time.",
+          "scale6": "Six players each manage a portion of the labels, with a shorter timer.",
+          "meterReward": 9,
+          "why": "The numbered plates and crate labels are tied to the sorting hall’s way through the sealed door.",
+          "data": {
+            "prompt": "Put the crate labels in ascending numerical order, from the smallest number to the largest.",
+            "items": [
+              "Crate 1",
+              "Crate 2",
+              "Crate 3",
+              "Crate 4",
+              "Crate 5"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Counterweights from the Ceiling",
+          "kind": "catch",
+          "story": "Brass weights tumble from overhead chutes while red-hot-looking coal—actually enchanted and harmless—bounces beside them. Catch the weights, not the coal, to balance the plates.",
+          "instructions": "Catch falling brass weights and avoid falling coal before the timer ends.",
+          "winText": "Catch 12 brass weights without grabbing coal to collect enough counterweights.",
+          "scale2": "Two players get extra seconds and a lower target.",
+          "scale6": "Six players split into teams, face more falling objects, and get a shorter timer.",
+          "meterReward": 11,
+          "why": "Brass counterweights are needed to balance the hall’s plates without grabbing the harmless enchanted coal.",
+          "data": {
+            "catchItem": "gear",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Symbols on the Plates",
+          "kind": "match",
+          "story": "Every plate bears a carved symbol; the crate marks on the wall show which symbols belong together. Mara notices that the tiny crescent scratch appears only on the matching marks.",
+          "instructions": "Drag each pressure plate symbol to its matching crate mark.",
+          "winText": "Match all five symbols to their crate marks to reveal the safe stepping pattern.",
+          "scale2": "Two players start with one pair revealed.",
+          "scale6": "Six players split into pairs and match sections simultaneously.",
+          "meterReward": 8,
+          "why": "Matching the carved plate symbols with the crate marks helps reveal a safe way across the hall.",
+          "data": {
+            "theme": "Vault pressure plates and matching crate marks",
+            "pairs": [
+              {
+                "a": "crescent moon plate",
+                "b": "crescent moon crate mark"
+              },
+              {
+                "a": "pine bough plate",
+                "b": "pine bough crate mark"
+              },
+              {
+                "a": "open eye plate",
+                "b": "open eye crate mark"
+              },
+              {
+                "a": "three stars plate",
+                "b": "three stars crate mark"
+              },
+              {
+                "a": "little bell plate",
+                "b": "little bell crate mark"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The crate labels must be followed in ascending order, and each plate symbol has one matching crate mark. Once the counterweights are in place, the inner door can be crossed safely.",
+      "twist": "The inner door opens a finger-width, then sneezes out a snowflake. On the other side, nine gift crates are stacked in tidy rows—and a small hand sled is parked beside them with a note: “Please do not let the cocoa freeze.”",
+      "vote": {
+        "question": "What should the friends prioritise before the final descent?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Stabilise every pressure plate",
+            "outcome": "A careful check makes the reservoir route safer for everyone.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Bring a blanket for the enchanted villagers",
+            "outcome": "The group prepares warm blankets for the friends awaiting rescue.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Race the toy-soldier to the stairs",
+            "outcome": "The toy-soldier wins by staying perfectly still; the group loses a little time laughing.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Gift Cache Beneath the Ice",
+      "zone": "lake",
+      "locationName": "The Gloamglass Reservoir",
+      "ambience": "aurora",
+      "event": "Under the vault, the reservoir glows like a slice of night sky, its frozen surface webbed with teal light and lantern reflections. Orra stands beside the gift crates, sheepish and safe, while the enchanted villagers wait as still, smiling silhouettes behind a pane of ice. She admits she moved the gifts to protect them from a roof leak, then tripped the old defences; a harmless spell held everyone until the vault could be opened properly.",
+      "recap": "The friends crossed the sorting hall by working with its numbered plates, crate marks, and counterweights. Beyond the inner door, they saw nine gift crates and a small hand sled waiting nearby.",
+      "goal": "Reach the gift cache, compare the group’s clues, and bring the vault’s enchantments to a safe end.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Maze to the Gift Cache",
+          "kind": "maze",
+          "story": "Icy passages wind through the reservoir’s old service maze, where every turn reflects a different lantern. The gift cache is close, but the paths loop like ribbon on a badly wrapped parcel.",
+          "instructions": "Walk the maze to reach the Gift Cache.",
+          "winText": "Reach the Gift Cache through the maze before the lantern timer runs out.",
+          "scale2": "Two players get extra time and a brighter goal marker.",
+          "scale6": "Six players split navigation and movement roles and face a shorter timer.",
+          "meterReward": 12,
+          "why": "The reservoir’s looping service passages separate the group from the gift cache.",
+          "data": {
+            "size": 7,
+            "goalName": "Gift Cache",
+            "goalAsset": "present"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Impossible Alibi",
+          "kind": "fib",
+          "story": "The friends compare the suspects’ stories beside the silent gift crates. One statement cannot fit the footprints, the lantern, and the clues gathered along the way.",
+          "instructions": "Find the single lie using the earlier clues.",
+          "winText": "Identify the one statement that the lantern, the sled grooves, and the crates prove impossible.",
+          "scale2": "Two players get one clue-card reminder.",
+          "scale6": "Six players split statements and compare evidence before choosing.",
+          "meterReward": 10,
+          "why": "Comparing the gathered accounts lets the friends test which statement fits the trail they have followed.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Quill",
+                "statement": "I saw a blue-pane lantern heading up the hill before the gifts vanished.",
+                "isLie": false
+              },
+              {
+                "name": "Ivo Tallow",
+                "statement": "The tower chimes count upward in pairs, and the warning beam is harmless.",
+                "isLie": false
+              },
+              {
+                "name": "Sable Fen",
+                "statement": "The trail grooves came from a small two-runner hand sled.",
+                "isLie": false
+              },
+              {
+                "name": "Orra Bellweather",
+                "statement": "I never went to the vault or moved a single gift crate.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Orra’s statement is the lie. The blue-pane lantern, hand-sled grooves, her own caretaker knowledge, and the gifts stacked beside her prove she moved them. She meant to protect them from a leak, but the old defences trapped the villagers and her behind the inner door."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Watch-Chant Release",
+          "kind": "rhythm",
+          "story": "A brass chain wraps the last gift crate, and its lock carries five little bell marks. Orra remembers the old watch-chant, while Pip taps the beat on the reservoir rail with a spoon he absolutely should not have.",
+          "instructions": "Tap along to the chant’s steady beat. Hit 12 of its 16 beats.",
+          "winText": "Hit at least 12 beats to open the final chain and release the gifts and enchantments.",
+          "scale2": "Two players get a slower tempo and a lower hit requirement.",
+          "scale6": "Six players tap in teams at a slightly faster tempo.",
+          "meterReward": 12,
+          "why": "The final chain bears bell marks, and its old watch-chant offers a way to release what it holds.",
+          "data": {
+            "song": "The Lantern Watch-Chant",
+            "beats": 16,
+            "required": 12,
+            "bpm": 96
+          }
+        }
+      ],
+      "clue": "Orra moved the gifts to keep them safe from a leak, then accidentally triggered the vault’s old enchantment. The friends open the chain with the watch-chant and bring every trapped villager back to themselves.",
+      "twist": "The ice pane melts into harmless glittering mist, and every enchanted friend steps free with a sleepy blink. Orra apologises with a tray of cocoa; Pip steals the spoon; Ivo’s toy-soldier pops out of a gift crate and says, “I have been promoted!” The friends carry the gifts home for their Christmas party and a very well-supervised gift swap.",
+      "vote": {
+        "question": "How should the friends celebrate after saving the gifts and everyone in the vault?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Host a warm gift swap in the hall",
+            "outcome": "Everyone chooses a gift, tells the story behind it, and raises a mug to the rescue.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Give Orra the first mug of cocoa",
+            "outcome": "Orra is forgiven, and the group makes a cheerful plan to repair the vault together.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Let Pip lead a victory parade",
+            "outcome": "Pip leads the way with the stolen spoon as a baton; it is glorious, if rather noisy.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight, the friends open the cache, restore every enchanted villager, and carry the gifts home for a candlelit Christmas party. Orra joins the gift swap after promising to label every safety lever—and never again to solve a roof leak with a secret vault.",
+    "softLoseText": "Below 70 Hearthlight, the friends still free everyone and recover every gift, but the enchantment takes longer to unwind. The party begins late, the cocoa needs reheating, and the friends spend the evening telling the story of the vault by lantern light."
+  },
+  "rewards": [
+    "Gloamglass Lantern aura",
+    "Vault-Keeper’s Frosted Scarf",
+    "Teal Mirror-Step emote",
+    "Pip’s Spoon-Baton prop"
+  ]
+}

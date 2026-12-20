@@ -1,0 +1,835 @@
+{
+  "id": 62,
+  "title": "The Silent Night Spell",
+  "theme": "dark",
+  "tagline": "When every voice disappears, friendship becomes the loudest clue.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug mountain village built around a frost-blue clock tower, where Christmas is a five-day gathering of friends, lanterns, spiced cocoa, and a very competitive gift swap. Tonight, fog pools between the market stalls, every candle burns with a teal edge, and nobody can make a sound—not even the town crier’s famously squeaky bell."
+  },
+  "hook": "On the first night of Gloamwick’s Christmas gathering, a hush sweeps through the village so completely that even the bell tower’s echo vanishes. The villagers remain awake and safe, but their voices are sealed away; their words appear only as pale silver breath that fades before anyone can read it. A trail of curious little clues points towards an old spell and someone hiding in the abandoned tower. If the friends can discover the right bell pattern before the fifth night’s feast, every voice will return in time for the celebration.",
+  "premise": {
+    "who": "You and your friends have come to Gloamwick for its five-day Christmas gathering: lantern-lit stalls, spiced cocoa, and a gift swap competitive enough to need a referee. Then a hush seals every voice, leaving pale silver breath where words should be.",
+    "stakes": "If the silence holds, the village’s Christmas gathering will be missing its greetings, stories, and songs. Everyone remains awake and safe, but the longer the hush lasts, the harder it is to share the celebration.",
+    "goal": "Across five days, follow the clues from the foggy market to the old tower and learn how to bring the voices back. Then help Gloamwick ring in a warm, noisy Christmas together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#101A3A",
+    "accent": "#45B9B0",
+    "glow": "#B9F7EE"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Whisper Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, let your lantern reveal a free hint on any activity; its flame briefly sketches the answer’s shape.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who love solving clues and keeping the group moving.",
+      "storyRole": "You're the friend who trusts a small glow to make a muddled clue clearer. In Gloamwick’s candlelit fog, your knack for noticing what the lantern shows can keep the group moving."
+    },
+    {
+      "id": "gesture-keeper",
+      "name": "Gesture Keeper",
+      "ability": "Once per day, ask three extra questions of an NPC; they answer with an especially clear gesture, drawing, or written note.",
+      "abilityKind": "chatter",
+      "emoji": "🤟",
+      "bestFor": "Players who enjoy meeting the villagers and comparing their stories.",
+      "storyRole": "You're the friend who makes sure nobody’s story gets lost just because voices have vanished. Your patience with gestures, sketches, and notes helps the group listen in a new way."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once per day, take a cosy or brave break together to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🔥",
+      "bestFor": "Players who want to steady the group after a spooky turn.",
+      "storyRole": "You're the friend who remembers that courage can need cocoa and a quiet minute. When the tower’s shadows feel theatrical, you help the group find its warmth again."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so the group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting details and spotting connections.",
+      "storyRole": "You're the friend who saves the detail everyone else might forget: a mark, a sketch, or a useful little note. Your careful eye gives the group something solid to revisit amid the fog."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the Hearthlight reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy music, memory, and keeping a beat.",
+      "storyRole": "You're the friend who can keep a beat even when the bells are silent. Your sense of rhythm will matter as the group follows a trail that asks everyone to listen closely."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Once per day, gain 20% more time on a timed activity and highlight one extra hidden item.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching carefully and guiding the team through pressure.",
+      "storyRole": "You're the friend who checks the misty corners while everyone else is busy arguing over directions. Your steady eye helps the group search carefully when time and visibility are both in short supply."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marnie-bellweather",
+      "name": "Marnie Bellweather",
+      "title": "Market Bell-Ringer",
+      "personality": "A meticulous keeper of the town’s bells who is secretly thrilled to have an audience for her dramatic silent pantomimes.",
+      "speechStyle": "Normally brisk; now communicates with emphatic gestures, eyebrow semaphore, and written notes ending in three underlines.",
+      "knowledge": "She found a black candle guttering beneath the town crier’s bell just after the silence fell. The bell’s clapper was missing before the spell began.",
+      "secret": "She borrowed a clapper to polish it and forgot to return it; she is mortified that this makes her look suspicious.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Marnie Bellweather keeps the market bells and communicates with brisk eyebrow semaphore and notes underlined three times. She remembers you from Christmases past among the fog-softened stalls.",
+      "wants": "She wants the market’s Christmas traditions to carry on smoothly, even if this year calls for unusually expressive eyebrows.",
+      "look": {
+        "kind": "human",
+        "primary": "#315A8C",
+        "secondary": "#E9C66D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-tallow",
+      "name": "Pip Tallow",
+      "title": "Candle-Maker’s Apprentice",
+      "personality": "Cheerfully nervous, and always trying to turn a bad omen into a product idea.",
+      "speechStyle": "Writes tiny sales pitches on scraps of wax paper; punctuates them with a hopeful thumbs-up.",
+      "knowledge": "The strange candles were made with mirror-ink, not ordinary soot. Their smoke curled towards the old tower.",
+      "secret": "He has been testing scented candles that smell like “haunted plum pudding.” They are dreadful, and he fears being blamed for the spell.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Tallow is a candle-maker’s apprentice who turns worries into hopeful little product pitches on scraps of wax paper. You know him from the market’s candle stall, where his thumbs-up is nearly as bright as the flames.",
+      "wants": "He hopes to make candles the village will love and worries about getting his work right for Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#8D4B73",
+        "secondary": "#F0B86B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nimble",
+      "name": "Nimble",
+      "title": "The Archive Magpie",
+      "personality": "A clever magpie with a fondness for bright buttons and borrowed spectacles.",
+      "speechStyle": "Communicates by arranging objects into pointed little pictures, then cackling silently at the result.",
+      "knowledge": "It saw a cloaked figure enter the forest carrying a silver-bound book. The figure left a trail of frost that glittered like tiny commas.",
+      "secret": "It stole Marnie’s polished clapper to admire its shine, then hid it in the archive’s clock-shaped nest.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Nimble is an archive magpie with a fondness for bright buttons and borrowed spectacles. Among Gloamwick’s old records, the clever bird arranges objects into pictures that have a knack for getting a point across.",
+      "wants": "Nimble wants to admire more shiny things and keep the archive’s interesting bits within beak’s reach.",
+      "look": {
+        "kind": "animal",
+        "primary": "#27324F",
+        "secondary": "#E7EEF7",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "edda-rime",
+      "name": "Edda Rime",
+      "title": "Retired Sign-Language Teacher",
+      "personality": "Patient, warm, and delighted whenever someone remembers to look at the person they are speaking to.",
+      "speechStyle": "Precise graceful signs, with a small smile whenever a clue clicks into place.",
+      "knowledge": "She witnessed the spell-caster practising a sequence of five bell signs: small, low, high, low, small. The account points to a hideout in the tower.",
+      "secret": "She once taught the tower keeper a silly sign for “over-steeped cocoa,” which the keeper still uses during serious conversations.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Edda Rime, a retired sign-language teacher, signs with patient grace and smiles when someone remembers to look at the person speaking. You meet her in Frostwood, where she helps the friends communicate without voices.",
+      "wants": "She wants people to take the time to understand one another, especially during a Christmas when signs matter more than ever.",
+      "look": {
+        "kind": "elf",
+        "primary": "#4B7D70",
+        "secondary": "#D8C9F0",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "orlo-venn",
+      "name": "Orlo Venn",
+      "title": "Keeper of the Old Tower",
+      "personality": "A theatrical recluse who likes the tower’s acoustics more than people, though he secretly misses company.",
+      "speechStyle": "When he can speak, he uses grand, antique phrases; while silenced, he writes in neat block capitals and adds dramatic flourishes.",
+      "knowledge": "The tower’s hidden room has an old bell-order chart and a key tucked beneath a snow-dusted floor tile. A spell can be reversed by ringing the village bells in the order shown by the witness.",
+      "secret": "He was trying to enchant a wind-up toy choir to sing without missing notes, and his experiments made a suspicious blue glow.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orlo Venn keeps the old tower and writes in neat block capitals with a flourish dramatic enough for the rafters. His notes, pinned all over the tower, are full of grand, antique phrasing that echoes off the stone.",
+      "wants": "He wants the old tower to be treated with care and hopes Christmas will bring a little company to its quiet rooms.",
+      "look": {
+        "kind": "human",
+        "primary": "#435171",
+        "secondary": "#A5D7D2",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Festival Hall Cook",
+      "personality": "A commanding, kind-hearted cook who treats every problem as fixable with soup and a sharper spoon.",
+      "speechStyle": "Uses expressive signs and writes practical instructions in big, floury letters.",
+      "knowledge": "The wordless Christmas chant has four steady beats per line; it was written to accompany the village bells, not replace them.",
+      "secret": "She has hidden an experimental batch of peppermint-and-pickle biscuits. She insists they are “interesting,” not bad.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Juniper Vale is the Festival Hall cook, a kind-hearted commander who writes practical instructions in big, floury letters. Her kitchen is where cocoa steams and a sharper spoon is always ready to make a problem manageable.",
+      "wants": "She wants everyone well fed and gathered around a welcoming Christmas table.",
+      "look": {
+        "kind": "human",
+        "primary": "#A9473D",
+        "secondary": "#F1D6A2",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Poltergeist",
+    "pranks": [
+      "Rearranges everyone’s cocoa mugs into a smiley face, then leaves one tiny marshmallow as its nose.",
+      "Ties a soft ribbon around the town crier’s silent bell and leaves a note reading: “It wanted a scarf.”",
+      "Swaps two harmless sign cards so “cocoa” briefly means “left mitten”; leaves the correction right beside them.",
+      "Puts a paper crown on the magpie and a paper beak on the most serious-looking clue board."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Hush at Market Square",
+      "zone": "market",
+      "locationName": "The Lanternless Market",
+      "ambience": "fog",
+      "event": "The market’s lanterns sway though there is no wind, their light turning the fog the colour of blue glass. One by one, every stallholder opens their mouth—and releases only a wisp of silver frost. A gingerbread stall sign tips over with a soft, soundless bounce, and the town crier points furiously at the bell above it.",
+      "goal": "Search the Lanternless Market and gather clues about the hush that swept through Gloamwick.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Stalls After the Silence",
+          "kind": "hidden",
+          "story": "The market has been left mid-celebration: ribbons trail from stalls, cocoa steams unattended, and the little details may tell you what happened when the voices vanished.",
+          "instructions": "Search the cluttered market scene and collect the named objects. Work together to find at least five before the lantern glow fades.",
+          "winText": "Find at least five of the listed objects hidden among the stalls.",
+          "scale2": "For 2 players, show one extra item highlight and allow more search time.",
+          "scale6": "For 6 players, split into stall teams, add two clutter objects, and use a shorter shared timer.",
+          "meterReward": 8,
+          "why": "The stalls were left mid-celebration, and their scattered details may show what happened when the voices vanished.",
+          "data": {
+            "room": "Foggy market stalls with frost-rimmed awnings, spilled cinnamon, bobbing lanterns, and a cocoa cart steaming into the silence.",
+            "items": [
+              {
+                "name": "black candle",
+                "asset": "candle"
+              },
+              {
+                "name": "town crier’s bell",
+                "asset": "bell"
+              },
+              {
+                "name": "silver button",
+                "asset": "button"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "blue ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "pinecone charm",
+                "asset": "pinecone"
+              },
+              {
+                "name": "small mirror",
+                "asset": "mirror"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Candle Count",
+          "kind": "count",
+          "story": "Black candles dot the market decorations, their flames leaning towards the silent bell as if listening. Count them carefully; one is tucked behind a gingerbread sign.",
+          "instructions": "Count only the black candles among the decorations, not the lanterns or candle-shaped ornaments. Enter the number you see.",
+          "winText": "Enter the exact number of black candles.",
+          "scale2": "For 2 players, the scene pauses longer and the candles are slightly farther apart.",
+          "scale6": "For 6 players, split the scene into left and right halves, then combine counts; the timer is shorter.",
+          "meterReward": 6,
+          "why": "The market’s black candles and wavering flames may reveal what drew the silence towards the bell.",
+          "data": {
+            "asset": "candle",
+            "decoy": "lantern",
+            "question": "How many black candles are burning among the market decorations?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Bell’s Riddle",
+          "kind": "riddle",
+          "story": "A riddle is scratched into the town crier’s bell, though the bell itself refuses to ring. The lettering glimmers whenever a friend makes a clear gesture instead of shouting.",
+          "instructions": "Read the riddle and type the answer. The answer is something that can steal a voice without taking a person away.",
+          "winText": "Name what has stolen the square’s voices.",
+          "scale2": "For 2 players, reveal the gentle hint after one attempt.",
+          "scale6": "For 6 players, let each pair propose an answer before the group locks one in.",
+          "meterReward": 8,
+          "why": "A riddle scratched on the silent bell offers the friends a first way to name what has happened.",
+          "data": {
+            "riddle": "I have no hands, yet close every mouth; I cross the square without a sound. I am not a song, but I can unmake one. What am I?",
+            "answer": "spell",
+            "accept": [
+              "spell",
+              "a spell",
+              "the spell",
+              "silence spell",
+              "enchantment",
+              "an enchantment",
+              "curse",
+              "a curse",
+              "hush spell",
+              "silence",
+              "the silence"
+            ],
+            "hint": "Think of an enchantment, not an ordinary quiet room."
+          }
+        }
+      ],
+      "clue": "The black candles were lit in a ring beneath the town crier’s bell. Their mirror-ink smoke curled towards the old tower, and the bell had already lost its clapper before the hush fell. Gain 2 Whisper Shards.",
+      "twist": "A window above the square fogs from the inside. In the frost, someone traces a silver spiral—then the whole pane clears at once.",
+      "vote": {
+        "question": "How should the friends investigate tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the candle-smoke trail",
+            "outcome": "The group marks a safe route through the fog towards the cottages and gains confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question every stallholder by gesture",
+            "outcome": "The market folk feel heard, though the questioning produces several extremely confident wrong answers.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Stage a silent bell parade",
+            "outcome": "The parade is charming and confusing; three toy ducks join and refuse to leave.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Cottage Without Words",
+      "zone": "cottage",
+      "locationName": "The Cottage of Crooked Candles",
+      "ambience": "night",
+      "event": "Inside a snug cottage, candlelight trembles across frost-laced windowpanes and cocoa steam curls into question marks. The friends discover that gestures still work, though everyone’s first attempt at “tower” looks alarmingly like “turnip.” A recipe card glows faintly beneath a blanket of flour.",
+      "recap": "At the market, you searched the abandoned stalls, counted the black candles, and found a riddle on the town crier’s silent bell. The candle smoke pointed towards the old tower; a silver spiral briefly appeared on a fogged window.",
+      "goal": "Use signs and careful observation at the cottage to reveal where the witness is waiting.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Gesture-to-Object Match",
+          "kind": "match",
+          "story": "The friends invent a set of signs for the objects and warnings they need; the result is sensible, except for the mitten sign, which looks like a very small fish.",
+          "instructions": "Drag each gesture to its uniquely matching object or warning using the descriptions shown. Match every pair to finish.",
+          "winText": "Match all six gestures to their intended meanings.",
+          "scale2": "For 2 players, begin with two pairs already matched and allow more time.",
+          "scale6": "For 6 players, split into two matching teams; add two extra pairs and shorten the timer.",
+          "meterReward": 8,
+          "why": "The friends need shared gestures to communicate clearly while the village remains without voices.",
+          "data": {
+            "theme": "The friends’ emergency cottage gestures",
+            "pairs": [
+              {
+                "a": "Two fingers tap an invisible flame",
+                "b": "Black candle"
+              },
+              {
+                "a": "Hands form a tall, narrow point",
+                "b": "Old tower"
+              },
+              {
+                "a": "One palm rings against the other",
+                "b": "Silent bell"
+              },
+              {
+                "a": "Finger draws a curling line in the air",
+                "b": "Mirror-ink smoke"
+              },
+              {
+                "a": "Hands cross over the throat, then open",
+                "b": "Voice spell"
+              },
+              {
+                "a": "Two hands cup an imaginary warm bowl",
+                "b": "Cocoa break"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Draw the Meeting Sign",
+          "kind": "sketch",
+          "story": "With no voices to coordinate, the friends sketch a symbol for “meet at the old tower.” Their pencils scratch across paper while the kettle gives an offended little rattle.",
+          "instructions": "Draw a clear symbol that includes a meeting point and a recognizable tower. The judge looks for the agreed features, not artistic polish.",
+          "winText": "Draw a tower, a meeting marker such as people or a circle, and a clear path or arrow connecting them.",
+          "scale2": "For 2 players, accept any two of the three visual features.",
+          "scale6": "For 6 players, combine sketches from small teams and require all three features in the shared final drawing.",
+          "meterReward": 7,
+          "why": "A clear sign for meeting at the old tower gives the friends a way to share their destination without speaking.",
+          "data": {
+            "subject": "A sign meaning “meet at the old tower”",
+            "features": [
+              "A recognizable tall tower",
+              "A meeting mark such as two people, a gathering circle, or a meeting point",
+              "A path or arrow leading towards the tower"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Ink That Shows the Hidden Line",
+          "kind": "mix",
+          "story": "The recipe card is blank except for faint floury gestures drawn in its margins. Juniper taps two ingredients with her spoon, then gives a look that says she will not be responsible if anyone drinks the ink.",
+          "instructions": "Pick the two ingredients that make sense for reveal-ink. The rest are decoys.",
+          "winText": "Choose the two reveal-ink ingredients and no decoys.",
+          "scale2": "For 2 players, reveal the clue text again after each selection.",
+          "scale6": "For 6 players, assign small teams separate ingredient choices and require agreement before selecting.",
+          "meterReward": 9,
+          "why": "The flour-dusted recipe card may hold a hidden message that points the friends towards their next stop.",
+          "data": {
+            "prompt": "Juniper signs: “Use what makes a dark mark, and what throws a true reflection. Do not add anything meant for a pudding.”",
+            "clue": "Juniper mimes snuffing a candle and smudging her thumb black, then holds up something small, sharp and perfectly still. When someone points at the snow-water, she wobbles her hand and shakes her head.",
+            "ingredients": [
+              {
+                "name": "soot",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "mirror-shard",
+                "asset": "shard",
+                "correct": true
+              },
+              {
+                "name": "cinnamon",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "snow-water",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "peppermint",
+                "asset": "potion",
+                "correct": false
+              },
+              {
+                "name": "flour",
+                "asset": "cookie",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The revealed writing says: “THE WITNESS WAITS IN FROSTWOOD.” A second line shows a hand signing five bell tones: small, low, high, low, small. Gain 2 Whisper Shards.",
+      "twist": "Pip’s test candle puffs a harmless cloud shaped like a moustache. Every friend in the cottage now appears to have one, including the kettle.",
+      "vote": {
+        "question": "What should the friends do with the revealed message?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Go quietly to Frostwood",
+            "outcome": "The friends follow the ink’s trail together and preserve the delicate witness marks.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Leave a warm note for the witness",
+            "outcome": "The note is kind and useful; it also contains a surprisingly good drawing of a mug.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Invite the witness to the cottage feast",
+            "outcome": "A generous gesture, though the witness’s reply arrives as a drawing of a very busy squirrel.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Witness in Frostwood",
+      "zone": "forest",
+      "locationName": "Frostwood Signpost Clearing",
+      "ambience": "aurora",
+      "event": "Green aurora ribbons ripple above the frost-choked trees, and every branch seems to point towards the clearing. Edda waits beside a snow-dusted signpost, communicating in graceful signs while Nimble arranges three stolen buttons into a tiny audience. The witness’s account is clear, but someone’s story will not fit it.",
+      "recap": "At the cottage, the friends made signs, sketched a meeting place, and revealed a message directing them to Frostwood. Its second line showed five bell signs, while a harmless candle puff gave everyone—kettle included—a moustache.",
+      "goal": "Compare the witness’s account with the clues so far and decide what the group can trust.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Witness’s Message",
+          "kind": "cipher",
+          "story": "Edda’s signs have been transcribed into a short message, but the letters have been scrambled by mirror-ink. A trail, a book, and a destination are hidden in plain sight.",
+          "instructions": "Decode the message using the named cipher and enter the plaintext. The hint explains the cipher’s method.",
+          "winText": "Decode the full message.",
+          "scale2": "For 2 players, reveal the hint immediately and allow a longer solve timer.",
+          "scale6": "For 6 players, split into decoding pairs and use a shorter team timer.",
+          "meterReward": 10,
+          "why": "Edda’s transcribed message may help the friends connect the witness’s account with their search.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "BOOK HIDES IN TOWER",
+            "hint": "Read each word from its last letter to its first."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Witness Account Check",
+          "kind": "quiz",
+          "story": "Edda’s account is pinned to a pine trunk with a mitten: the spell-caster carried a silver-bound book, headed for the tower, and practised five bell signs. Check what the friends already know before they climb.",
+          "instructions": "Answer the four questions from the clues and witness account so far. Choose the best answer for each.",
+          "winText": "Answer at least three of four questions correctly.",
+          "scale2": "For 2 players, allow discussion without a timer and pass with two correct answers.",
+          "scale6": "For 6 players, answer in two teams and require four correct answers to pass.",
+          "meterReward": 8,
+          "why": "Checking the witness’s account against earlier clues helps the friends keep the important details straight.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the mirror-ink smoke point towards?",
+                "options": [
+                  "The old tower",
+                  "The frozen lake",
+                  "The market bakery",
+                  "The forest bridge"
+                ],
+                "answer": 0,
+                "explain": "The black candles’ smoke curled towards the old tower."
+              },
+              {
+                "q": "What did the cottage recipe need to reveal hidden writing?",
+                "options": [
+                  "Cinnamon and snow-water",
+                  "Soot and a mirror-shard",
+                  "Flour and peppermint",
+                  "Cocoa and a button"
+                ],
+                "answer": 1,
+                "explain": "The clue called for a dark mark and a true reflection."
+              },
+              {
+                "q": "What object did the witness see the cloaked figure carrying?",
+                "options": [
+                  "A silver-bound book",
+                  "A brass horn",
+                  "A lantern full of berries",
+                  "A glass snowglobe"
+                ],
+                "answer": 0,
+                "explain": "Edda’s account says the figure carried a silver-bound book."
+              },
+              {
+                "q": "Which five-tone pattern did the witness sign?",
+                "options": [
+                  "High, high, low, small, low",
+                  "Small, low, high, low, small",
+                  "Low, small, small, high, high",
+                  "Small, high, low, high, small"
+                ],
+                "answer": 1,
+                "explain": "The witness signed small, low, high, low, small."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Three Silent Statements",
+          "kind": "fib",
+          "story": "Three suspects write their accounts on scraps of bark. One statement clashes with Edda’s witness account, and the forest’s frost marks have preserved the contradiction rather neatly.",
+          "instructions": "Exactly one claim clashes with the witness: the figure carried a silver-bound book towards the tower.",
+          "winText": "Identify the one statement that conflicts with the witness’s account.",
+          "scale2": "For 2 players, show Edda’s witness account beside the statements.",
+          "scale6": "For 6 players, divide into three pairs; each pair checks one statement before the group decides.",
+          "meterReward": 10,
+          "why": "The three written statements must be weighed against the witness’s account before the group heads onward.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marnie Bellweather",
+                "statement": "“The cloaked figure carried a silver-bound book.”",
+                "isLie": false
+              },
+              {
+                "name": "Pip Tallow",
+                "statement": "“The figure headed towards the old tower.”",
+                "isLie": false
+              },
+              {
+                "name": "Orlo Venn",
+                "statement": "“There was no book; the figure carried only a lantern.”",
+                "isLie": true
+              }
+            ],
+            "reveal": "Edda clearly witnessed a silver-bound book in the figure’s hands. Orlo’s claim that there was no book contradicts the account. Marnie and Pip agree with the known clues; Orlo’s suspicious statement makes him a suspect, but it does not yet prove he cast the spell."
+          }
+        }
+      ],
+      "clue": "The witness confirms the spell-caster went to the tower with a silver-bound book. The five bell signs are small, low, high, low, small; the bell-order chart is likely in the tower hideout. Gain 2 Whisper Shards.",
+      "twist": "Nimble drops a polished clapper from a branch. Marnie’s missing clapper has been in the magpie’s nest all along; it is returned with a tiny feather bow.",
+      "vote": {
+        "question": "How should the friends approach the tower?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the witness’s bell pattern",
+            "outcome": "The friends keep the crucial sequence together and mark it on a shared board.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Orlo to meet them openly",
+            "outcome": "The fair request earns trust, though Orlo replies with a very long bow and no explanation yet.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Sneak in wearing mismatched disguises",
+            "outcome": "The disguises are warm and extremely unconvincing; one hat is worn upside down.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Tower Above the Fog",
+      "zone": "tower",
+      "locationName": "The Bell Tower’s Hidden Loft",
+      "ambience": "blizzard",
+      "event": "The abandoned tower’s icy stairs coil upward past shuttered windows, each step giving a theatrical creak. In the attic, frost has crept over old toys and the rafters glitter with dangling bell clappers; beyond a narrow passage, a blue-lit hideout waits behind a shutter. Orlo’s neat block-letter note rests on the door: “PLEASE KNOCK. IT IS A VERY LOUD SECRET.”",
+      "recap": "In Frostwood, Edda’s account and the friends’ clue-checking pointed towards a silver-bound book in the tower. After comparing three statements, Nimble dropped a polished clapper from its branch, and Marnie’s missing bell part was returned.",
+      "goal": "Explore the tower loft and find what the friends need for the final evening.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Passage to the Shuttered Room",
+          "kind": "maze",
+          "story": "The tower’s old maintenance passages twist around its hollow bell shaft. Find a route from the stair landing to Orlo’s shuttered hideout without getting turned around in the echoing dark.",
+          "instructions": "Rotate or slide the tiles to link Stair Landing to Shuttered Hideout across the tower grid.",
+          "winText": "Connect Stair Landing to Shuttered Hideout with a continuous passage.",
+          "scale2": "For 2 players, use a smaller, simpler layout and allow unlimited tile adjustments.",
+          "scale6": "For 6 players, give each pair a section to solve and use a shorter shared timer.",
+          "meterReward": 10,
+          "why": "The tower’s winding maintenance passages are the way through to the shuttered room beyond.",
+          "data": {
+            "size": 7,
+            "goalName": "Shuttered Hideout",
+            "goalAsset": "gear"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Snow-Dusted Attic Search",
+          "kind": "dig",
+          "story": "A brass key is buried beneath the attic’s light snow-drift, while creaky boards are marked with little black Xs. Search gently: the tower is old, not dangerous, and one floorboard complains even when nobody touches it.",
+          "instructions": "Tap snow tiles on the grid to uncover the brass key. Avoid the marked unstable tiles and find the treasure before your searches run out.",
+          "winText": "Find the brass key while avoiding the unstable tiles.",
+          "scale2": "For 2 players, reduce the number of unstable tiles and show one safe tile.",
+          "scale6": "For 6 players, let teams search separate sections of the grid; add hazards and shorten the search timer.",
+          "meterReward": 9,
+          "why": "The snow-dusted attic may conceal a key that opens a way deeper into the tower.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Brass Hideout Key",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Clappers and Decoys",
+          "kind": "catch",
+          "story": "The rafters release a shower of harmless brass clappers and shimmering decoy charms. Catch the real clappers for the tower’s bell rack; the decoys are enchanted paper stars that stick to hats.",
+          "instructions": "Catch falling bell clappers and avoid the paper-star charms. Collect at least 12 clappers before the timer ends.",
+          "winText": "Catch 12 bell clappers without collecting the decoy charms.",
+          "scale2": "For 2 players, lower the target to 8 and extend the timer.",
+          "scale6": "For 6 players, split into catch and call-out teams, raise the target to 16, and shorten the timer.",
+          "meterReward": 10,
+          "why": "The tower’s bell rack needs real clappers, while the enchanted decoys are best left on the hats.",
+          "data": {
+            "catchItem": "bell",
+            "avoidItem": "star",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "The key opens Orlo’s hideout. Inside, he admits the truth: he cast the silence spell while testing a wind-up choir, hoping to make a wordless carol anyone could join. It grew beyond the toy choir and sealed every village voice. The silver-bound book shows the cure: ring the five bells small, low, high, low, small. Gain 2 Whisper Shards.",
+      "twist": "Orlo is not a villainous sorcerer so much as an embarrassed tower keeper with a very overconfident toy choir. Its wind-up conductor bows whenever anyone looks at it.",
+      "vote": {
+        "question": "How should the friends handle Orlo’s confession?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite him to help reverse the spell",
+            "outcome": "Orlo joins the group and shares the chart, relieved to be useful instead of merely dramatic.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask him to explain the spell to the whole group",
+            "outcome": "His written explanation is thorough, legible, and includes an unnecessary diagram of a choir hat.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give the toy choir a stern silent lecture",
+            "outcome": "The conductor bows repeatedly; the choir is completely unrepentant and somehow more charming.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Bells Find Their Voices",
+      "zone": "hall",
+      "locationName": "The Grand Hall of Returning Echoes",
+      "ambience": "aurora",
+      "event": "The grand festival hall is dressed in pine garlands and lanterns, with frost melting from the windows as friends gather around the village bells. Orlo sets the wind-up choir aside; its conductor immediately conducts the cocoa steam instead. The friends take their places, ready to ring the witness’s pattern and give every stolen voice a way home.",
+      "recap": "The friends navigated the tower passages, searched the attic, and gathered clappers from the rafters. In the hidden loft, Orlo explained how the silence began and shared the bell pattern needed to reverse it.",
+      "goal": "Bring the group together in the hall and give Gloamwick’s voices a way home.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Witness’s Five Bells",
+          "kind": "sequence",
+          "story": "The old bell-order chart matches Edda’s signs: small, low, high, low, small. A glowing pattern plays across the bells, growing one tone at a time until the friends can repeat it together.",
+          "instructions": "Watch and repeat the growing sequence on the bell tones. The pattern begins with two tones and builds for five rounds.",
+          "winText": "Repeat all five rounds of the sequence in the correct order.",
+          "scale2": "For 2 players, start with a shorter sequence and allow extra replay time.",
+          "scale6": "For 6 players, assign each player a bell role, add one round, and shorten the pattern replay time.",
+          "meterReward": 15,
+          "why": "The old bell chart and the witness’s signs give the friends a pattern to follow together.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Wordless Christmas Chant",
+          "kind": "rhythm",
+          "story": "Juniper taps a steady rhythm on the hall’s wooden table while the villagers join with hands, feet, and hopeful smiles. The chant has no words; its beat is a place for every returned voice to land.",
+          "instructions": "Tap along with the chant at its steady beat.",
+          "winText": "Hit at least 10 of 12 beats.",
+          "scale2": "For 2 players, slow the chant and require 8 successful beats.",
+          "scale6": "For 6 players, split into two rhythm teams, require 11 successful beats, and shorten the count-in.",
+          "meterReward": 12,
+          "why": "Juniper’s wordless chant gives the returning voices a steady, welcoming place in the celebration.",
+          "data": {
+            "song": "Gloamwick’s Wordless Welcome",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for Every Voice",
+          "kind": "pitch",
+          "story": "The hall fills with warm breath, clinking cups, and the first nervous giggle from someone who has forgotten what their own laugh sounds like. The friends offer a short welcome as the bells begin to glow.",
+          "instructions": "Invite the villagers to use their voices again. Judged on warmth, friendship, Christmas and welcome.",
+          "winText": "Give a warm, inclusive toast of at least five words that welcomes the villagers back to the celebration.",
+          "scale2": "For 2 players, allow a shared toast and accept three strong criteria.",
+          "scale6": "For 6 players, build one group toast from several short contributions and require all four criteria.",
+          "meterReward": 12,
+          "why": "A warm toast can invite the villagers back into the Christmas gathering as the bells begin to glow.",
+          "data": {
+            "prompt": "Welcome the villagers’ voices back and invite everyone to celebrate Christmas together.",
+            "criteria": "A successful toast is warm and welcoming, celebrates friendship or community, references the Christmas gathering, and clearly invites the villagers to join in. Minimum 5 words.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The bells ring small, low, high, low, small. The spell unthreads into silver ribbons of breath, and every voice returns—first as a whisper, then as laughter, then as the glorious racket of a whole village greeting old friends.",
+      "twist": "The wind-up choir’s conductor, released from its spell, gives one final bow and falls gently into a bowl of marshmallows. Orlo writes, “It has chosen a career in dessert.”",
+      "vote": {
+        "question": "What should the friends do first now that the voices are back?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Begin the shared Christmas feast",
+            "outcome": "Juniper serves steaming cocoa and surprisingly good biscuits; the village fills the hall with stories and song.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let every villager offer a welcome",
+            "outcome": "The hall becomes a chorus of greetings, jokes, and one very sincere apology to the bell.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a ceremonial toast to the bells",
+            "outcome": "Everyone raises a mug; Nimble raises a shiny button and is applauded anyway.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends restore every voice, and Gloamwick’s Christmas gathering spills from the festival hall into the lantern-lit square. Orlo’s toy choir joins the wordless chant—mostly on the right notes—and the restored villagers trade stories, cocoa, and gifts among friends.",
+    "softLoseText": "The spell loosens enough for every voice to return, though a few echoes still turn into harmless squeaks whenever someone says “tower.” The feast goes on warmly, and the friends promise to tune the bells together next year."
+  },
+  "rewards": [
+    "The Whisper-Weave Scarf: a teal scarf embroidered with five tiny bell symbols.",
+    "Pocket Poltergeist Pin: a smiling silver pin that occasionally appears on the wrong lapel.",
+    "Gloamwick Aurora Lantern: a hand-held lantern whose glow shifts from indigo to mint-green.",
+    "Silent Choir Emote: friends conduct an invisible choir, then bow together."
+  ]
+}

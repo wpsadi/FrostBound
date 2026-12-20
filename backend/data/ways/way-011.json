@@ -1,0 +1,814 @@
+{
+  "id": 11,
+  "title": "The Gingerbread Village Blackout",
+  "theme": "light",
+  "tagline": "When the lights go out, the whole village shines brighter together.",
+  "setting": {
+    "name": "Gingerbread Village",
+    "description": "A tiny, walkable Christmas village of icing-trimmed cottages, sugar-glass windows, peppermint signposts and gumdrop lamps. Fresh snow gathers on every roof; cocoa steam curls from the bakery chimney, and lanterns sway gently over the market square."
+  },
+  "hook": "Every light in Gingerbread Village goes dark just as the friends gather to test the decorations for their Christmas festival. A trail of crumbs, a nibbled cable and a family of hungry mice point towards a problem nobody meant to cause. To relight the village, the friends must mend its little circuit—and make room for its smallest neighbours. By the final night, the brightest thing in the square may not be a lamp at all.",
+  "premise": {
+    "who": "You and your friends have gathered in Gingerbread Village to test the decorations for its Christmas festival, where sugar-glass windows glow and cocoa steam curls above the roofs. Just as you arrive, every light goes dark.",
+    "stakes": "If the village stays dark, its Christmas celebration will lose its golden glow, and the cold little neighbours nearby will have nowhere cosy to turn. The fix needs care as much as cleverness.",
+    "goal": "Over five days, follow the clues, work out how to mend the village circuit safely, and make room for its smallest neighbours. Then help everyone celebrate together beneath the lanterns."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B8D5E8",
+    "accent": "#C64A3D",
+    "glow": "#FFD66B"
+  },
+  "meter": {
+    "name": "Village Glow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Gumdrop Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-crumb-reader",
+      "name": "The Crumb Reader",
+      "ability": "Once per day, ask for a free hint on any activity; you spot the story hiding in the smallest details.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy puzzles and notice tiny clues.",
+      "storyRole": "You're the Crumb Reader, the friend who spots a story hiding in tiny details others might brush from the table. Your sharp eye matters when the village’s clues are small and easily missed."
+    },
+    {
+      "id": "the-cocoa-conversationalist",
+      "name": "The Cocoa Conversationalist",
+      "ability": "Ask three extra NPC questions per day; your second mug of cocoa always comes with a story.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who like talking to everyone and piecing together accounts.",
+      "storyRole": "You're the Cocoa Conversationalist, the friend who can turn a warm mug into a reason for someone to open up. Your easy conversation helps the group hear the village’s many perspectives."
+    },
+    {
+      "id": "the-hearth-keeper",
+      "name": "The Hearth Keeper",
+      "ability": "Once per day, take a cosy break to restore 10 Village Glow.",
+      "abilityKind": "restore",
+      "emoji": "🧣",
+      "bestFor": "Players who want a reassuring way to help the group recover.",
+      "storyRole": "You're the Hearth Keeper, the reassuring friend who remembers that cold fingers and tired spirits need a pause. Your knack for keeping everyone cosy helps the group stay bright through a long search."
+    },
+    {
+      "id": "the-icing-archivist",
+      "name": "The Icing Archivist",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping track of evidence and details.",
+      "storyRole": "You're the Icing Archivist, the friend who saves the details everyone else might forget once the cocoa arrives. Your careful notes help the group keep its clues in order."
+    },
+    {
+      "id": "the-peppermint-percussionist",
+      "name": "The Peppermint Percussionist",
+      "ability": "Double the meter reward on sequence or rhythm activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy patterns, timing and musical challenges.",
+      "storyRole": "You're the Peppermint Percussionist, the friend who hears a pattern in chimes, taps, and the clatter of a busy kitchen. That sense of rhythm is just the thing when the village needs its music back."
+    },
+    {
+      "id": "the-lantern-scout",
+      "name": "The Lantern Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who like searching quickly and guiding the group.",
+      "storyRole": "You're the Lantern Scout, the quick-eyed friend who checks dim corners and leads the way through snowy lanes. Your knack for searching is useful wherever the village hides something in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-crust",
+      "name": "Mara Crust",
+      "title": "Bakery Keeper",
+      "personality": "Practical, kindly and quietly competitive about pastry.",
+      "speechStyle": "Short, flour-dusted observations; calls everyone 'sweet pea.'",
+      "knowledge": "The blackout came just as she heard a tiny squeak near the bakery’s outside cable run. She remembers a faint cinnamon-and-wire smell.",
+      "secret": "She keeps a private stash of slightly overbaked gingerbread behind the flour tin and is embarrassed by it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Crust keeps the village bakery warm and bustling, with cooling trays never far from her flour-dusted apron. She greets the friends with a practical observation and a fond “sweet pea.”",
+      "wants": "She wants the Christmas festival to feel welcoming and hopes everyone gets a proper treat, even if her pastries have to compete for attention.",
+      "look": {
+        "kind": "human",
+        "primary": "#A84A3D",
+        "secondary": "#F1D8AA",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-pinch",
+      "name": "Pip Pinch",
+      "title": "Lantern Mender",
+      "personality": "Fussy about knots, generous with spare parts and secretly sentimental.",
+      "speechStyle": "Speaks in neat lists and ends with, 'There. Tidy as a bow.'",
+      "knowledge": "The lanterns did not fail first; the village circuit went dark upstream. On Day 2, Pip can point out a cable sheath with small tooth marks.",
+      "secret": "Pip borrowed a piece of insulated wire to fix a market lantern and forgot to log it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Pinch mends the village lanterns and is happiest with spare parts neatly sorted. When the friends visit, Pip speaks in tidy lists and signs off, “There. Tidy as a bow.”",
+      "wants": "Pip wants the festival lanterns to shine reliably and worries that a loose knot or untidy connection could spoil the evening.",
+      "look": {
+        "kind": "human",
+        "primary": "#367A68",
+        "secondary": "#F1C65A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nell-nettle",
+      "name": "Nell Nettle",
+      "title": "Village Gardener",
+      "personality": "Bright-eyed, patient and fond of feeding absolutely everyone.",
+      "speechStyle": "Gentle questions, plant metaphors and delighted little gasps.",
+      "knowledge": "She saw small pawprints leading from the cable trench towards a dry nook by the old sugar-maple roots.",
+      "secret": "She has been growing mint in a teapot because it makes the market smell festive.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Nell Nettle tends the village gardens and has a patient question for everyone she meets. She knows the friends from around the village and is often tending something green, even in the snow.",
+      "wants": "She wants everyone to feel cared for this Christmas, and is keen to make the winter village a little more hospitable.",
+      "look": {
+        "kind": "elf",
+        "primary": "#6F8E57",
+        "secondary": "#E5B7A0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Mouse Family’s Lookout",
+      "personality": "Shy, alert and extremely proud of a button-sized collection.",
+      "speechStyle": "Quick squeaks translated by a little bell; repeats important words twice.",
+      "knowledge": "The mouse family nibbled the cable’s soft outer covering while searching for warmth, not to cause trouble. They were hungry and cold, and tucked the loose end aside in their nook.",
+      "secret": "Bramble has a collection of shiny buttons and will trade one for a crumb of gingerbread.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Bramble is the Mouse Family’s Lookout: shy, quick to squeak, and very proud of a button-sized collection. The friends can find Bramble around the family’s snug woodland nook.",
+      "wants": "Bramble wants the mouse family to feel safe and warm, and would be glad if a few gingerbread crumbs came their way.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9A7357",
+        "secondary": "#E7D3B9",
+        "accessory": "scarf",
+        "species": "rodent"
+      }
+    },
+    {
+      "id": "tilda-tinsel",
+      "name": "Tilda Tinsel",
+      "title": "Festival Bell-Ringer",
+      "personality": "Dramatic, generous and easily distracted by anything that jingles.",
+      "speechStyle": "Big announcements, sudden whispers and frequent 'ta-da!'",
+      "knowledge": "She remembers the circuit map: the square lamp can be powered from the tower junction once the damaged branch is safely bypassed.",
+      "secret": "She practices festival speeches to her reflection in a spoon.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Tilda Tinsel rings the festival bells and can turn an ordinary greeting into a grand announcement. The friends know her from village celebrations, where a sudden “ta-da!” is never far off.",
+      "wants": "She wants the Christmas celebration to feel unforgettable and hopes the village will be ready for a suitably splendid festival.",
+      "look": {
+        "kind": "human",
+        "primary": "#73518C",
+        "secondary": "#D8B84D",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jolly Jumper",
+    "pranks": [
+      "Leaves tiny gingerbread footprints leading to a very serious-looking button.",
+      "Swaps the labels on two cocoa mugs, then reveals both are marshmallow-heavy.",
+      "Adds a paper crown to the lantern the group just repaired."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "When the Gumdrops Went Dark",
+      "zone": "market",
+      "locationName": "Peppermint Square",
+      "ambience": "dusk",
+      "event": "The village lights blink once, twice, then vanish together, leaving the square as dark as a cocoa tin. Frost feathers the gingerbread windows, and the lamps overhead swing gently in the sudden quiet. Mara’s bakery is the only warm glow, a thin ribbon of ovenlight and cinnamon-scented steam.",
+      "goal": "Investigate the blackout in Peppermint Square and gather the first clues.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Scrambled Warning",
+          "kind": "cipher",
+          "story": "A note pinned to the square’s dead lamp has letters jumbled as if someone wrote it in mittens. The ink smells faintly of ginger.",
+          "instructions": "Decode the scrambled message using the hint; the server displays its cipher. Work together to uncover the warning.",
+          "winText": "Decode the scrambled warning pinned to the lamp.",
+          "scale2": "For two players, reveal a letter after each incorrect attempt.",
+          "scale6": "Split the letters between two teams and compare your decoded phrases.",
+          "meterReward": 10,
+          "why": "The jumbled note on the dead square lamp may help the friends understand the scale of the sudden darkness.",
+          "data": {
+            "cipherType": "anagram",
+            "plaintext": "EVERY LAMP IS DARK",
+            "hint": "Read the words as a plain statement about what happened to the village lights."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Light Without a Flame",
+          "kind": "riddle",
+          "story": "A small riddle is scratched into the icing beneath the square’s dark central post. A single gumdrop glimmers beside it.",
+          "instructions": "Read the riddle and type the object that fits. Use the hint if the glow of the blackout makes the wording tricky.",
+          "winText": "Answer the riddle to identify the clue.",
+          "scale2": "For two players, the hint names the sky as the riddle’s setting.",
+          "scale6": "Everyone suggests one answer, then the group chooses a final response together.",
+          "meterReward": 8,
+          "why": "A riddle scratched into the icing offers a small, glimmering lead amid the blackout.",
+          "data": {
+            "riddle": "I shine without a wick or flame, I guide your eyes though I stay the same. What am I?",
+            "answer": "star",
+            "accept": [
+              "star",
+              "a star",
+              "the star",
+              "stars"
+            ],
+            "hint": "Look up, not down; the answer twinkles far above the rooftops."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Mara’s Shadowy Bakery",
+          "kind": "hidden",
+          "story": "Mara opens the bakery door, and warm air rolls over the frost on the threshold. Among cooling cookie trays, paper parcels and floury footprints, useful objects are easy to miss.",
+          "instructions": "Search the bakery and find the named objects in the cluttered room. The Scout can highlight one additional hidden item.",
+          "winText": "Find the candle, lantern, key, note, bell, cookie and scarf.",
+          "scale2": "For two players, highlight one object at the start and add more search time.",
+          "scale6": "Divide the room into two search teams; use a shorter shared timer.",
+          "meterReward": 12,
+          "why": "Mara’s warm bakery is the first place to search for useful supplies and details while the square is dark.",
+          "data": {
+            "room": "A dark, warm bakery with frosted windows, flour sacks, cooling racks and a gently steaming cocoa pot.",
+            "items": [
+              {
+                "name": "stubby candle",
+                "asset": "candle"
+              },
+              {
+                "name": "fallen lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "little bell",
+                "asset": "bell"
+              },
+              {
+                "name": "icing cookie",
+                "asset": "cookie"
+              },
+              {
+                "name": "wool scarf",
+                "asset": "scarf"
+              }
+            ],
+            "required": 7
+          }
+        }
+      ],
+      "clue": "The warning confirms this is a village-wide outage, not a row of broken lamps. Mara heard a small squeak by the cable run; the friends collect a stubby candle, a fallen lantern and her note about the bakery’s outside wiring. Gumdrop Clues earned today: the warning, the star riddle, the candle, lantern, key, note, bell and scarf.",
+      "twist": "A little squeak sounds beneath the bakery steps. When the friends investigate, they find a crumb trail leading towards the market—and a single tiny tooth mark in the cable’s soft outer sleeve.",
+      "vote": {
+        "question": "Where should the friends begin tomorrow’s careful search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the cable route through the market",
+            "outcome": "Pip prepares lanterns and a chalk map for a safer search.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask the villagers for sightings",
+            "outcome": "The square fills with whispered clues and a very confident rumour about a dancing cookie.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Search every gingerbread roof",
+            "outcome": "The friends find several decorative gumdrops and one extremely offended chimney sweep.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Lanterns in the Lanes",
+      "zone": "forest",
+      "locationName": "Crumbtrail Lane",
+      "ambience": "morning",
+      "event": "Pip hands out lanterns whose glass glows amber against the pale morning snow. Their light slides over icing gutters and peppermint posts, catching a trail of pawprints that turns from the bakery lane towards the forest edge. Every few steps, the snow is dotted with crumbs.",
+      "recap": "The lights vanished across Peppermint Square, and a note, a riddle, and a search of Mara’s bakery gave the friends their first clues. A tiny squeak and a crumb trail near the bakery steps pointed towards the market.",
+      "goal": "Follow the lantern-lit lanes and learn where the trail leads.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Lantern Route",
+          "kind": "route",
+          "story": "Three small pools of lanternlight mark the bakery, Pip’s shed and the village edge. The streets between them have vanished under a fresh dusting of snow.",
+          "instructions": "Rotate or slide the route tiles to connect the bakery to the village edge through the lantern shed. Build a continuous path on the grid.",
+          "winText": "Make a complete route from Bakery to Village Edge through Lantern Shed.",
+          "scale2": "For two players, use a four-by-four grid and allow extra tile moves.",
+          "scale6": "Split into two teams, each solving part of the route on a five-by-five grid with a shorter move limit.",
+          "meterReward": 12,
+          "why": "A clear route from the bakery through Pip’s lantern shed can guide the friends towards the edge of the village.",
+          "data": {
+            "gridSize": 4,
+            "from": "Bakery",
+            "to": "Village Edge"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Sparks in the Snow",
+          "kind": "catch",
+          "story": "A gust shakes loose bright flecks from the lantern wicks. They tumble past the players like golden snowflakes, mixed with dark chunks of stale gingerbread.",
+          "instructions": "Catch glowing lantern sparks and avoid the dark gingerbread chunks. Reach the target before the timer ends.",
+          "winText": "Catch 12 lantern sparks without collecting the dark gingerbread.",
+          "scale2": "For two players, use a longer timer and a target of eight sparks.",
+          "scale6": "Use a shorter timer and raise the target to 16 sparks; players can trade off catching.",
+          "meterReward": 12,
+          "why": "The falling sparks and dark gingerbread make it harder to see what is happening along the lantern route.",
+          "data": {
+            "catchItem": "ember",
+            "avoidItem": "gingerbread",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Where the Cable Hid",
+          "kind": "quiz",
+          "story": "Pip has laid out the clues beside the lantern shed: a tooth-marked cable sleeve, tiny tracks, and a sketch of the old circuit. The lamps are dark, but the evidence is clear enough to test.",
+          "instructions": "Answer the questions using the villagers’ accounts and the clues found so far. Choose the best answer for each.",
+          "winText": "Pass the quiz by answering at least three of four questions correctly.",
+          "scale2": "For two players, remove one incorrect option from each question.",
+          "scale6": "Split into teams of three and compare answers before each group choice.",
+          "meterReward": 14,
+          "why": "Comparing the villagers’ accounts with the cable and pawprint clues helps the friends make sense of the outage.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did Mara hear near the bakery’s outside cable run?",
+                "options": [
+                  "A tiny squeak",
+                  "A bell chorus",
+                  "A rushing stream",
+                  "A rooster"
+                ],
+                "answer": 0,
+                "explain": "Mara heard a small squeak near the cable."
+              },
+              {
+                "q": "What marks were found on the cable sleeve?",
+                "options": [
+                  "Boot prints",
+                  "Small tooth marks",
+                  "A burn",
+                  "A painted star"
+                ],
+                "answer": 1,
+                "explain": "The sleeve had little tooth marks, not signs of a deliberate cut."
+              },
+              {
+                "q": "Which direction did the small pawprints lead?",
+                "options": [
+                  "Towards the frozen lake",
+                  "Up the clock tower",
+                  "Towards the forest edge",
+                  "Into the market fountain"
+                ],
+                "answer": 2,
+                "explain": "Nell saw pawprints heading towards the forest and old sugar-maple roots."
+              },
+              {
+                "q": "What does the evidence suggest happened?",
+                "options": [
+                  "The lamps were stolen",
+                  "Someone switched off each lamp by hand",
+                  "A small animal nibbled the cable covering",
+                  "The snow froze the bulbs solid"
+                ],
+                "answer": 2,
+                "explain": "The tooth marks, squeak and pawprints point to a small animal at the cable."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The route reaches the old sugar-maple roots, and the quiz confirms the outage began at a nibbled cable sleeve. Nell’s tiny pawprints lead to a warm, dry nook nearby. Pip admits borrowing a bit of wire—but says it was for a market lantern, not the main line.",
+      "twist": "A tiny mouse wearing a button as a hat peeks out from the roots, squeaks once, and disappears with a crumb. The friends hear a second squeak from deeper in the nook.",
+      "vote": {
+        "question": "How should the friends approach the nook?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leave crumbs and wait quietly",
+            "outcome": "The mice feel safer, and a little pawprint appears beside the treat.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Nell to invite them out gently",
+            "outcome": "Nell speaks softly about sharing a warm home; the nook goes quiet, but not frightened.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Call out a grand welcome",
+            "outcome": "The greeting echoes impressively; every mouse retreats until the echo stops.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "A Circuit for the Square",
+      "zone": "tower",
+      "locationName": "Tinsel Bell Tower",
+      "ambience": "afternoon",
+      "event": "Tilda leads the friends up the tower’s wooden stairs, where frost rims the high windows and a paper circuit map flutters every time the bells sway. The village below is a patchwork of dim roofs and lanterns. A small damaged branch feeds the square; the old junction can route around it if its switches are set in the right order.",
+      "recap": "The friends followed the route towards the forest edge, where tiny pawprints and a tooth-marked cable sleeve sharpened the picture. A small mouse appeared by the roots, then vanished into its nook.",
+      "goal": "Work out a safe circuit route through the tower junction.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Chimes of the Junction",
+          "kind": "sequence",
+          "story": "The tower’s maintenance chimes sound whenever a switch is tested. Tilda says the sequence is the same one used to open the safe circuit path.",
+          "instructions": "Listen to the growing chime pattern, then repeat each round in order. Keep the pattern steady as one chime is added each round.",
+          "winText": "Repeat all five rounds of the growing chime pattern.",
+          "scale2": "For two players, use three rounds and start with two chimes.",
+          "scale6": "Divide the sequence into two short team turns, with four rounds total.",
+          "meterReward": 14,
+          "why": "The tower’s chimes help the friends learn the switch sequence needed to test the safe path.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Match the Circuit Pieces",
+          "kind": "match",
+          "story": "On a felt workbench, Tilda has set out salvaged circuit components and the places they connect. Every part has a distinctive shape—and there is one sensible match for each.",
+          "instructions": "Drag each component to the place it connects, using the cable clues and circuit map. Match all pairs to complete the reroute plan.",
+          "winText": "Match all six circuit components to their correct connections.",
+          "scale2": "For two players, start with two pairs already matched.",
+          "scale6": "Split the six pairs between two teams and compare each team’s connections.",
+          "meterReward": 12,
+          "why": "Matching each circuit piece to its connection gives the friends a practical plan for the square’s lights.",
+          "data": {
+            "theme": "The square-lamp bypass",
+            "pairs": [
+              {
+                "a": "Battery",
+                "b": "Stores the circuit’s charge"
+              },
+              {
+                "a": "Switch",
+                "b": "Opens or closes the path"
+              },
+              {
+                "a": "Insulated cable",
+                "b": "Carries power safely past the damaged sleeve"
+              },
+              {
+                "a": "Junction box",
+                "b": "Joins the bypass to the old circuit"
+              },
+              {
+                "a": "Fuse",
+                "b": "Protects the circuit if too much current flows"
+              },
+              {
+                "a": "Square lamp",
+                "b": "Receives power at the end of the route"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Pulse Through the Gingerbread Grid",
+          "kind": "maze",
+          "story": "The finished plan is projected onto a gingerbread board, with icing lines standing in for wires. A golden pulse needs to travel through the safe bypass and reach the square lamp.",
+          "instructions": "Guide the pulse through the maze to the square lamp without leaving the connected path. Follow the junctions carefully.",
+          "winText": "Reach the square lamp with the pulse of light.",
+          "scale2": "For two players, use a seven-by-seven maze with fewer turns.",
+          "scale6": "For six players, use a larger maze and let teammates call out the next turn.",
+          "meterReward": 15,
+          "why": "Guiding a pulse along the icing-lined grid lets the friends check the planned path to the square lamp.",
+          "data": {
+            "size": 9,
+            "goalName": "Square Lamp",
+            "goalAsset": "lantern"
+          }
+        }
+      ],
+      "clue": "Tilda’s map shows the safe route: a bypass from the tower junction, through a fuse, to the square lamp. The damage is localised to the old cable branch. With a properly insulated replacement and a cosy home for the mice, the village can be relit safely.",
+      "twist": "A loose page flutters from beneath the map. On it is a tiny drawing of a mouse family beside a cable and a note in cramped pencil: 'We were so cold. The wire tasted terrible.'",
+      "vote": {
+        "question": "What should the village prepare alongside the circuit repair?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A safe candy home near the warm bakery",
+            "outcome": "Mara offers a sunny corner and begins saving candy pieces for a tiny window.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "A little shelter beside the sugar-maple roots",
+            "outcome": "Nell finds dry leaves and soft moss, and the mice peek out to watch.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "A magnificent mouse-sized tower",
+            "outcome": "Tilda draws a dramatic blueprint; it has three balconies and absolutely no practical stairs.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Home Made of Sweetness",
+      "zone": "cottage",
+      "locationName": "Mara’s Warm Kitchen",
+      "ambience": "afternoon",
+      "event": "The kitchen windows are clouded with frost while cocoa steam curls above a crowded wooden table. Bramble and two shy family members watch from a folded scarf, their whiskers twitching at every rustle. Mara sets out candy, soft moss and a little ribbon, then promises the new home will sit safely away from the village wiring.",
+      "recap": "At the tower, Tilda showed the friends a possible route around the damaged branch, with a fuse protecting the square lamp. A note revealed that the little neighbours had been cold, and the village began planning a snug home for them.",
+      "goal": "Build a cosy, safe home for the mouse family and invite the village to help.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "A Safe, Sweet Shelter",
+          "kind": "mix",
+          "story": "The mice need a small, dry home with a gentle light and no tempting wires. Mara has gathered building treats and a few sugary distractions.",
+          "instructions": "Choose the ingredients that make a safe candy home. Use the clue to separate useful materials from the tempting decoys.",
+          "winText": "Select every safe building material and leave out the tempting decoys.",
+          "scale2": "For two players, show the clue beside each ingredient as you choose.",
+          "scale6": "Split into teams to select the safe building ingredients, then agree on one final set.",
+          "meterReward": 15,
+          "why": "Choosing suitable shelter materials helps the friends make a home that feels cosy without putting the mice near anything unsafe.",
+          "data": {
+            "prompt": "Choose what the mice need for a dry, safe candy home with a glowing window. Do not use real heat or anything that could lead them back to the village wiring.",
+            "clue": "Gingerbread makes sturdy walls, a candycane frames the doorway, moss makes a soft dry bed, and one gumdrop makes a cool glowing window. Leave out anything that is a wire, a flame, or only a snack.",
+            "ingredients": [
+              {
+                "name": "Gingerbread walls",
+                "asset": "gingerbread",
+                "correct": true
+              },
+              {
+                "name": "Candycane doorway",
+                "asset": "candycane",
+                "correct": true
+              },
+              {
+                "name": "Soft moss bed",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Glowing gumdrop window",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Loose copper wire",
+                "asset": "gear",
+                "correct": false
+              },
+              {
+                "name": "Candle flame",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Chocolate coins",
+                "asset": "button",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "An Invitation for Everyone",
+          "kind": "pitch",
+          "story": "The mice are still cautious, and the villagers are unsure whether to help or keep their distance. The friends can bridge the gap with a kind invitation.",
+          "instructions": "Write a short invitation asking villagers to help build a safe home for the mice. Mention kindness, teamwork and one shelter detail.",
+          "winText": "Write at least 12 words and invite the villagers to help the mice with warmth and care.",
+          "scale2": "For two players, use a minimum of eight words and one clear invitation.",
+          "scale6": "For six players, each player contributes one line before the group submits the invitation.",
+          "meterReward": 12,
+          "why": "A kind invitation can bring the villagers together to help the mouse family feel at home.",
+          "data": {
+            "prompt": "Invite the village to help the mouse family build a safe, sweet home.",
+            "criteria": "Score well if the writing clearly invites villagers to help, treats the mice kindly, mentions teamwork, and includes a detail such as gingerbread walls, moss bedding or a gumdrop window.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Build the Mouse House",
+          "kind": "sort",
+          "story": "The plan is pinned beside Mara’s flour tin, with the materials laid out in a neat row. Bramble rings a tiny bell whenever a step is finished correctly.",
+          "instructions": "Order the shelter-building steps, from preparing the spot to finishing the glowing window.",
+          "winText": "Put all five building steps in the agreed order.",
+          "scale2": "For two players, show the first step and allow extra time.",
+          "scale6": "Split into two teams to order the steps; the teams must agree on one sequence.",
+          "meterReward": 14,
+          "why": "Putting the building steps in order helps the friends turn the kitchen-table plan into a sturdy little shelter.",
+          "data": {
+            "prompt": "Put these shelter steps in the order the village agreed on: prepare the place first (clear the spot, then lay the moss so it stays dry beneath the walls), build the structure next (walls first, then the doorway fitted into them), and add the decoration only once it is sturdy.",
+            "items": [
+              "Clear a dry, safe spot away from the wiring",
+              "Lay down soft moss bedding",
+              "Build gingerbread walls",
+              "Fit the candycane doorway",
+              "Add the glowing gumdrop window"
+            ]
+          }
+        }
+      ],
+      "clue": "The mouse family explains that they nibbled the outer cable sleeve while looking for warmth and food. They never reached the live inner wire. Their new home—gingerbread walls, a candycane doorway, moss bedding and a gumdrop window—will sit far from the circuit.",
+      "twist": "Bramble places a shiny button on the workbench as a thank-you. Pip admits the borrowed wire made them look suspicious, but the friends now know the missing piece was a separate lantern repair—not the cause of the blackout.",
+      "vote": {
+        "question": "How should the friends thank the mice before tomorrow’s festival?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite them to the front row of the lighting",
+            "outcome": "Bramble accepts with a proud squeak and practises waving from a thimble-sized seat.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Make a tiny ribbon-cutting ceremony",
+            "outcome": "Tilda rehearses the speech; it is seven minutes long and mostly about scissors.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Give them the whole tray of gingerbread",
+            "outcome": "The mice are delighted, and Mara quickly negotiates a reasonable crumb allowance.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Village Glows Again",
+      "zone": "hall",
+      "locationName": "Gumdrops-and-Garlands Festival Hall",
+      "ambience": "aurora",
+      "event": "At dusk, the friends connect the insulated bypass through the tower junction and test its fuse. The square’s lamps bloom one by one, their golden reflections trembling in the snow, while the mouse family watches from its gumdrop-windowed home. Then the hall doors open: lanterns sway overhead, cocoa steams on every table, and the whole village begins its Christmas celebration.",
+      "recap": "The mouse family told the friends how they had sought warmth, and the village made them a sweet little home away from the wiring. Bramble thanked the group with a shiny button, and Pip explained that the borrowed wire was for a separate lantern repair.",
+      "goal": "Celebrate together and help bring the village’s Christmas lights back.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Lantern-Lighting Chant",
+          "kind": "rhythm",
+          "story": "Tilda leads a cheerful chant that the village uses to light each row of lamps together. The beat bounces off the frosted hall windows while the lanterns sway overhead.",
+          "instructions": "Tap along to the beat of the chant, keeping time with the music. Meet the required number of accurate beats to light the festival lamps.",
+          "winText": "Hit at least 10 of the 12 beats.",
+          "scale2": "For two players, use eight beats and a gentler tempo.",
+          "scale6": "For six players, divide the beats into two team rounds at a faster pace.",
+          "meterReward": 18,
+          "why": "Tilda’s lantern-lighting chant brings the villagers into one cheerful rhythm for the festival.",
+          "data": {
+            "song": "Gumdrops Glow, Lanterns Sway",
+            "beats": 12,
+            "required": 10,
+            "bpm": 104
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Buried Festival Gumdrops",
+          "kind": "dig",
+          "story": "A fresh fall of snow has covered the spare glowing gumdrops set aside for the final decorations. The friends search a marked patch by the hall steps, where the drifts glitter like powdered sugar.",
+          "instructions": "Tap snow tiles to find the glowing gumdrops. Dodge the icy patches before your turns run out.",
+          "winText": "Find the glowing gumdrops buried in the snow.",
+          "scale2": "For two players, reveal one safe tile and reduce the number of icy hazards.",
+          "scale6": "For six players, use the full grid and let teammates call out tiles together.",
+          "meterReward": 15,
+          "why": "The spare glowing gumdrops are part of the festival decorations, waiting beneath the snow by the hall.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "berry",
+            "treasureName": "glowing gumdrops",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Claim Doesn’t Add Up",
+          "kind": "fib",
+          "story": "As the lamps glow, Tilda invites three guests to share what they remember about the blackout. One claim does not fit the pawprints, cable marks or the mice’s own explanation.",
+          "instructions": "Read each guest’s statement and identify the single lie using the clues gathered during the week. Exactly one statement is false.",
+          "winText": "Identify the one claim contradicted by the evidence.",
+          "scale2": "For two players, display the cable and pawprint clues beside the statements.",
+          "scale6": "Each player votes privately, then the group discusses the evidence before choosing.",
+          "meterReward": 18,
+          "why": "Comparing each guest’s claim with the clues gathered over the week helps the friends set the record straight.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Crust",
+                "statement": "I heard a small squeak by the bakery cable before the lamps went out.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Pinch",
+                "statement": "The cable sleeve had no tooth marks; I found it clean and neatly cut.",
+                "isLie": true
+              },
+              {
+                "name": "Nell Nettle",
+                "statement": "Small pawprints led towards the sugar-maple roots, where the mouse family was sheltering.",
+                "isLie": false
+              },
+              {
+                "name": "Bramble",
+                "statement": "We nibbled the soft outer covering because we were cold and hungry; we did not mean to darken the village.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip’s statement is contradicted by the tooth marks found on the sleeve and by Bramble’s explanation. The cable was nibbled, not neatly cut. Pip’s borrowed wire was for a separate lantern repair and made Pip look suspicious, but did not cause the blackout."
+          }
+        }
+      ],
+      "clue": "The blackout was an accident: the hungry mouse family nibbled the cable’s soft outer covering while seeking warmth. The friends safely bypassed the damaged branch, gave the mice a warm candy home, and invited them to celebrate. Pip’s separate lantern-wire borrowing was an innocent red herring.",
+      "twist": "The square lamps glow brighter as the village joins hands for the final chorus. Bramble’s family emerges from its gumdrop-windowed house, and the smallest mouse rings the festival bell with both paws. Tilda’s toast ends with a flourish—and one perfectly timed squeak.",
+      "vote": {
+        "question": "How should the village celebrate its newly glowing square?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold a lantern parade with the mice at the front",
+            "outcome": "The parade loops through the square as every lantern reflects in the fresh snow.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Share cocoa, cookies and a group song",
+            "outcome": "Mugs steam, cookies disappear, and the chorus grows louder with every verse.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Let Tilda give her full festival speech",
+            "outcome": "It is magnificently heartfelt, slightly rhyming, and ends with a standing ovation from three mice.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends restore power through the safe bypass and the village’s gumdrop lamps shine again. The mice celebrate from their new candy home, and everyone joins the Christmas festival beneath the swaying lanterns.",
+    "softLoseText": "The repairs take longer than hoped, so the friends keep the village cosy with lanterns and candlelit cocoa while they finish the safe bypass together. The mice are warm, the festival is joyful, and the square’s lights return as the last song ends."
+  },
+  "rewards": [
+    "Gumdrop Glow lantern trail",
+    "Mouse-sized button brooch",
+    "Peppermint Circuit badge",
+    "Frosted Gingerbread Village photo frame"
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "id": 54,
+  "title": "The Krampus Bargain",
+  "theme": "dark",
+  "tagline": "A chain-bound promise, a vanished friend, and five nights to learn that the strongest magic is what friends remember about one another.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug mountain village where blue dusk lingers in the pines, candlelight pools in every window, and Christmas is celebrated with a communal feast and a chaotic gift swap. This year, iron chains keep rattling across the square, though nobody can find what they are fastened to."
+  },
+  "hook": "On the first night of Gloamwick’s Christmas gathering, chains rattle across the shuttered market square and a black hoofprint appears in the frost. Someone made a bargain with Krampus, the old horned keeper of winter promises—and by dawn, your friend Rowan has vanished, leaving only a mitten frozen upright in the snow. The clues point to a bargain written in forged ink, but the village’s good deeds may be powerful enough to challenge it. Find the truth, outwit Krampus, and bring Rowan home in time for the feast.",
+  "premise": {
+    "who": "You and your friends are gathered for Gloamwick’s Christmas feast and chaotic gift swap, where candlelit windows glow against blue mountain dusk. When chains begin rattling across the shuttered market, your friend Rowan vanishes.",
+    "stakes": "If you cannot set things right, Rowan may remain enchanted and the village’s Christmas gathering will be overshadowed by a bargain nobody understands. The chains are unsettling, but Gloamwick’s cocoa is still very much in danger of getting cold.",
+    "goal": "Over five days, follow the trail, learn what Gloamwick’s promises mean, and bring Rowan home. Gather the friends’ memories and kindnesses so the village can face the bargain together."
+  },
+  "cast": [
+    {
+      "name": "Krampus",
+      "who": "The old horned keeper of winter promises—grumpy, rule-bound, and secretly rather lonely. Krampus has never harmed a soul, but a written bargain is law to him, which makes him the imposing presence behind Gloamwick’s Christmas trouble."
+    }
+  ],
+  "palette": {
+    "sky": "#101A3D",
+    "accent": "#4F557E",
+    "glow": "#71F2D2"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Promise Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once each day, ask for a free gentle hint on any activity; your lantern briefly illuminates the detail everyone missed.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy spotting patterns and nudging the group forward.",
+      "storyRole": "You’re the Lantern Reader, the friend who notices the small detail everyone else has walked past. In Gloamwick’s wavering candlelight and blue dusk, your steady glow helps the group see a path through puzzling moments."
+    },
+    {
+      "id": "village-listener",
+      "name": "Village Listener",
+      "ability": "Ask three extra NPC questions each day; you know how to get a story out of even a very quiet witness.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Players who like roleplay and gathering testimony.",
+      "storyRole": "You’re the Village Listener, the friend who can make room for a quiet voice in a crowded Christmas gathering. That knack matters when the village’s memories and worries need to be heard, not hurried."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once each day, take a cosy cocoa-and-breathing break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want a friendly recovery button.",
+      "storyRole": "You’re the Hearth Tender, the friend who knows a warm mug and a proper pause can bring a team back together. When the fog and strange goings-on wear everyone down, you keep the group’s spirits from cooling."
+    },
+    {
+      "id": "keepsake-keeper",
+      "name": "Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, preserving details for the whole group.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like tracking evidence and making connections.",
+      "storyRole": "You’re the Keepsake Keeper, the friend who saves the small details others might forget. In a tale built around promises and shared memories, your careful notes help the group hold on to what matters."
+    },
+    {
+      "id": "chant-captain",
+      "name": "Chant Captain",
+      "ability": "Double the Hearthwarmth reward from sequence, rhythm, or catch activities once per day.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy timing, memory, and team coordination.",
+      "storyRole": "You’re the Chant Captain, the friend who can turn a scattered group into a team with a beat and a bit of cheer. Your knack for keeping everyone in time will matter when voices and rhythms need to come together."
+    },
+    {
+      "id": "pinepath-scout",
+      "name": "Pinepath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who love exploration and quick reactions.",
+      "storyRole": "You’re the Pinepath Scout, the friend with a sharp eye for trail turns and things half-hidden in snow. Beyond Gloamwick’s last lanterns, that alertness keeps the group moving through the blue-pine dark."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-flint",
+      "name": "Mara Flint",
+      "title": "Blacksmith of the Square",
+      "personality": "Blunt, kind, and quietly proud of the little iron bells she makes for the village feast.",
+      "speechStyle": "Short sentences. Calls everyone “spark.”",
+      "knowledge": "She can identify the chain links as old promise-iron, which tightens only around a spoken bargain. She knows the bargain was sealed at the old charcoal kiln beyond the square.",
+      "secret": "She made a tiny bell for Rowan and hid it in the market forge because she was embarrassed by its crooked clapper.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Mara Flint, Blacksmith of the Square, meets the friends among the market stalls with a tray of cocoa and a practical eye for any job needing iron. Her blunt kindness comes with one rule: “Nobody panics, spark”—marshmallows are hard enough to manage.",
+      "wants": "Mara wants the Christmas gathering to go smoothly and the village’s little feast bells to ring properly.",
+      "look": {
+        "kind": "human",
+        "primary": "#A83A2F",
+        "secondary": "#D7B58A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tavi-bellweather",
+      "name": "Tavi Bellweather",
+      "title": "Festival Record-Keeper",
+      "personality": "Effusive and sentimental; keeps a ribbon for every festival and can recall who brought which pie in any year.",
+      "speechStyle": "Speaks in enthusiastic lists, often ending “and that’s the lovely bit!”",
+      "knowledge": "The records show the village’s old winter promise: no friend should be treated as payment or property. The bargain’s wording about a “guest kept until paid” contradicts the village’s tradition.",
+      "secret": "Tavi once swapped the labels on two festival ledgers to hide that she forgot to record her own contribution.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "At the Winter Records Hall, Tavi Bellweather, Festival Record-Keeper, welcomes the friends with ribbons, ledgers, and an enthusiastic list of seasonal details. Ask about any past celebration and she may recall the pie as readily as the guest list.",
+      "wants": "Tavi wants this year’s festival to be remembered for its kindness, not for a missing page or a cold pie.",
+      "look": {
+        "kind": "human",
+        "primary": "#596AAB",
+        "secondary": "#E6C68E",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-cinderwink",
+      "name": "Pip Cinderwink",
+      "title": "Krampus’s Goblin Clerk",
+      "personality": "Theatrical, fussy, and easily distracted by shiny buttons; secretly loves word games.",
+      "speechStyle": "Rhymes when nervous and calls every puzzle “a legal procedure.”",
+      "knowledge": "The contract was altered after it was signed. Its original ink shows through when mixed with pine resin, berry juice, and candle soot; the alteration uses three repeated chain-link marks.",
+      "secret": "Pip forged the altered line to impress his grumbling employer, who complains endlessly about villagers breaking promises—but he slipped a clue into the soot marks so the friends could catch it.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Pip Cinderwink, Krampus’s Goblin Clerk, brings theatrical flair and a top hat to the friends’ path through the winter’s odd official business. He calls each puzzle “a legal procedure,” then seems to hope nobody notices him eyeing their buttons.",
+      "wants": "Pip wants his winter paperwork and puzzles to be taken seriously, even when his rhymes get away from him.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#654879",
+        "secondary": "#A4F1D6",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "nell-voss",
+      "name": "Nell Voss",
+      "title": "Keeper of the Pine Trail",
+      "personality": "Practical, observant, and tender towards every creature that lives near her trail hut.",
+      "speechStyle": "Low, measured sentences; says “There now” when a theory fits.",
+      "knowledge": "She saw fresh hoofprints leading from the square to the charcoal kiln, then onward towards the cave. The print pattern is Krampus’s, but she saw a second, smaller set of bootprints beside it.",
+      "secret": "She leaves warm oatcakes for the village deer herd and denies it because she thinks they’ll become spoiled.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nell Voss, Keeper of the Pine Trail, knows the blue-shadowed paths beyond Gloamwick and helps the friends find their way through the trees. Her measured “There now” makes a steadying sound in fog, and she always seems to have provisions for the road.",
+      "wants": "Nell wants travellers and the creatures near her trail hut to have a safe, warm Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#346B58",
+        "secondary": "#C8D9D2",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "orrin-sootwhistle",
+      "name": "Orrin Sootwhistle",
+      "title": "Clock-Tower Caretaker",
+      "personality": "A gentle worrier who polishes every bell and apologises to furniture when he bumps it.",
+      "speechStyle": "Whispers, then adds a surprising practical detail.",
+      "knowledge": "He heard the bargain’s freeing chant from the tower: four steady beats, then four quicker ones. He also noticed the contract’s alteration appeared after the village bell was struck at midnight.",
+      "secret": "He has been secretly learning the flute and practises into a pillow to avoid waking anyone.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orrin Sootwhistle, Clock-Tower Caretaker, is the friends’ soft-spoken guide to the tower’s gears and bells. He apologises to furniture after bumping it, then quietly supplies the practical detail everyone else missed.",
+      "wants": "Orrin wants the tower bells to keep their gentle rhythm and the village to enjoy a peaceful Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#52627A",
+        "secondary": "#D8D9E3",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "title": "The Bell Loft Crow",
+      "personality": "A bright-eyed, theatrical crow who collects buttons and thinks every meeting is about him.",
+      "speechStyle": "Repeats the last important word, then adds “excellent!”",
+      "knowledge": "Moss watched someone with a silver cuff press a chain-link seal into the contract at the charcoal kiln. Tavi wears a silver cuff; Mara wears iron; Orrin wears brass.",
+      "secret": "He stole one of Pip’s buttons to decorate his nest and is willing to return it for a shiny ribbon.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Moss, the Bell Loft Crow, watches the friends from the clock tower with bright eyes and a fondness for making any meeting about himself. He repeats the last important word, then adds “excellent!” as though the matter is settled.",
+      "wants": "Moss wants his button collection admired and a shiny ribbon to add to his nest’s festive decor.",
+      "look": {
+        "kind": "animal",
+        "primary": "#24283F",
+        "secondary": "#B8C6D8",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "rowan-vale",
+      "name": "Rowan Vale",
+      "title": "Your Missing Friend",
+      "personality": "Cheerful, brave, and the first to offer help; currently enchanted and held safely in a warm-looking cavern of blue ice.",
+      "speechStyle": "Usually makes a pun, especially when nobody asks for one.",
+      "knowledge": "Rowan discovered that the promise-iron responds to the village’s shared freeing chant and that the contract’s final line was added later.",
+      "secret": "Before vanishing, Rowan tucked a small note into the frozen mitten: “Promises should be made together.”",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Rowan Vale is your cheerful, brave friend—the first to offer help and the first to reach for a pun nobody requested. When Rowan disappears during Gloamwick’s Christmas gathering, the friends set out to bring them back.",
+      "wants": "Rowan wants to help their friends and make it back in time for the feast.",
+      "look": {
+        "kind": "human",
+        "primary": "#B65E47",
+        "secondary": "#F2D79B",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Secretly swaps one player’s mitten for an absurdly tiny one, then leaves a note reading “fits like a glove.”",
+      "Adds a paper crown to a snowman and insists it has been promoted to mayor.",
+      "Puts a harmless jingle bell in a friend’s pocket so they sound like a very polite sleigh.",
+      "Leaves cocoa moustaches on the group’s portrait and blames the portrait."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Rattling Square",
+      "zone": "market",
+      "locationName": "Gloamwick’s Shuttered Market",
+      "ambience": "dusk",
+      "event": "Christmas lanterns sway above the empty stalls, their teal glass throwing long, wavering shadows over the snow. A chain rattles across the square with no hand on it; beside it, Rowan’s mitten stands frozen upright, and a hoofprint smokes gently in the frost. Mara Flint sets down a tray of cocoa and says, “Nobody panics, spark. Panicking spills the marshmallows.”",
+      "goal": "Search the shuttered market and learn what the rattling chains are telling you.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Stall-Side Evidence",
+          "kind": "hidden",
+          "story": "The shuttered stalls are buried in windblown snow, but scraps of a midnight meeting remain wedged beneath their boards. Find the objects that connect a villager to the bargain and its destination.",
+          "instructions": "Search the market for the named objects. Each one found goes on the evidence board.",
+          "winText": "The group finds five or more evidence objects and pins them to the board.",
+          "scale2": "With two players, highlight two objects and provide extra search time.",
+          "scale6": "With six players, split into three pairs and search separate stalls; add two decoy clutter objects.",
+          "meterReward": 8,
+          "why": "The wind has buried traces beneath the stalls, and finding what remains may connect the square’s strange night to a place beyond it.",
+          "data": {
+            "room": "Shuttered Market Square",
+            "items": [
+              {
+                "name": "A black hoofprint pressed into frost",
+                "asset": "pawprint"
+              },
+              {
+                "name": "A length of promise-iron chain",
+                "asset": "key"
+              },
+              {
+                "name": "Rowan’s mitten frozen upright",
+                "asset": "mitten"
+              },
+              {
+                "name": "A torn note marked CHARCOAL KILN",
+                "asset": "note"
+              },
+              {
+                "name": "A silver cuff button caught on a stall nail",
+                "asset": "button"
+              },
+              {
+                "name": "A candle stub with blue wax",
+                "asset": "candle"
+              },
+              {
+                "name": "A small bell with a crooked clapper",
+                "asset": "bell"
+              },
+              {
+                "name": "A pinecone dusted in soot",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Chain’s Scratched Message",
+          "kind": "cipher",
+          "story": "A message has been scratched into one broad chain link, beneath a skin of blue frost. The letters seem to run backward, as if the chain itself is trying to take its words back.",
+          "instructions": "Each word is spelled backward but stays in place. Reverse each word and enter the message.",
+          "winText": "Players decode the chain’s scratched message.",
+          "scale2": "With two players, reveal the first decoded word after a short pause.",
+          "scale6": "With six players, divide the ciphertext into two halves and have each team decode one before combining them.",
+          "meterReward": 7,
+          "why": "A message scratched into the chain may point the friends towards the next step in their search.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CHARCOAL KILN AT MIDNIGHT",
+            "hint": "Each word is written backward, letter by letter; the word order itself is unchanged."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Mara’s Iron Riddle",
+          "kind": "riddle",
+          "story": "Mara taps the chain with her hammer; every link answers with a different note. “A bargain has a price,” she says, “and Krampus named his. Solve this, spark.”",
+          "instructions": "Read the riddle and type the answer. A correct answer reveals what Krampus demanded in exchange for his promise.",
+          "winText": "Name what Krampus demanded as the bargain’s price.",
+          "scale2": "With two players, Mara gives the hint after the first guess.",
+          "scale6": "With six players, each player suggests one answer, then the group chooses together.",
+          "meterReward": 6,
+          "why": "Mara’s riddle makes the bargain’s price a question the friends can no longer ignore.",
+          "data": {
+            "riddle": "I’m not a coin, nor silver, nor gold;\\nI’m laughter beside you when evenings turn cold.\\nA bargain can name me, but cannot make me stay—\\nWhat did the horned keeper demand to take away?",
+            "answer": "friend",
+            "accept": [
+              "friend",
+              "a friend",
+              "rowan",
+              "companion"
+            ],
+            "hint": "Krampus asked for someone the group loves, not an object."
+          }
+        }
+      ],
+      "clue": "Promise Shard 1: The bargain was sealed at the charcoal kiln at midnight, and its demanded payment was a friend. A silver cuff button was left at the square.",
+      "twist": "That night, five people hear chains drag across their bedroom ceilings. By morning, Rowan is gone; a ribbon of blue light winds from the village gate into the pine woods. In Rowan’s place lies a note: “I’ll be back before the cocoa gets cold. Probably.”",
+      "vote": {
+        "question": "How should the friends prepare before following Rowan’s trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to forge a safe chain-hook",
+            "outcome": "Mara makes a sturdy hook and admits the chain is promise-iron, not ordinary iron.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Nell to lead the pine trail",
+            "outcome": "Nell agrees, after packing oatcakes for “the road, and possibly the deer.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic square-wide chain-pulling contest",
+            "outcome": "Everyone pulls together, the chain does not budge, and one player’s scarf becomes a very festive tug-rope.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Missing Friend’s Trail",
+      "zone": "forest",
+      "locationName": "The Blue-Pine Way to Echo-Cleft Cave",
+      "ambience": "fog",
+      "event": "Hoofprints lead beneath pines so tall their branches comb the fog, and every snowbank carries a faint blue shimmer. From somewhere ahead, a voice calls Rowan’s name, followed by a goblin’s embarrassed “Wrong echo!” Nell points to a cave mouth where chains hang like frozen vines, and promises that Rowan is enchanted, not hurt.",
+      "recap": "At the shuttered market, the friends found traces of a midnight meeting and decoded the chain’s destination. By morning Rowan was gone, and a ribbon of blue light led into the pines.",
+      "goal": "Follow the blue-lit trail towards Rowan and make sense of the cave’s warning.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Turn the Trail",
+          "kind": "route",
+          "story": "Krampus’s cave lies beyond a maze of frozen trail tiles whose paths have twisted in the night. Rotate and slide the paths to make a continuous route from the village gate to Echo-Cleft Cave.",
+          "instructions": "Rotate or slide the tiles to link the village gate to the cave entrance.",
+          "winText": "A connected path reaches Echo-Cleft Cave from the village gate.",
+          "scale2": "With two players, use a smaller 4×4 board and allow extra turns.",
+          "scale6": "With six players, split into two teams to solve alternate sections of a larger 6×6 board.",
+          "meterReward": 10,
+          "why": "The twisting trail is the friends’ way through the pines to the cave where Rowan was last seen.",
+          "data": {
+            "gridSize": 5,
+            "from": "Village Gate",
+            "to": "Echo-Cleft Cave"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Keys in the Fogfall",
+          "kind": "catch",
+          "story": "The cave’s iron keys tumble from a ledge, caught in a playful spell that makes them fall like dark, clinking snow. Glowing embers fall too—catch the keys, but dodge the embers.",
+          "instructions": "Catch falling iron keys and avoid the glowing embers. Reach the target number of keys before time runs out to win.",
+          "winText": "Catch at least 12 iron keys within 60 seconds without collecting embers.",
+          "scale2": "With two players, set the target to 8 keys and give 75 seconds.",
+          "scale6": "With six players, divide into three catching lanes; set the target to 18 keys and shorten the timer to 50 seconds.",
+          "meterReward": 9,
+          "why": "The cave’s tumbling keys offer a chance to find what the friends need to keep moving.",
+          "data": {
+            "catchItem": "key",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Goblin’s Warning Chimes",
+          "kind": "sequence",
+          "story": "Pip Cinderwink appears upside down from a cave arch, wearing a top hat full of snow. “A test! A legal procedure! A tune!” he announces, and taps a warning pattern on the cave chimes.",
+          "instructions": "Listen to the growing pattern played on the chimes, then repeat it in the same order. Complete four rounds to win.",
+          "winText": "Repeat the chime pattern correctly through four growing rounds.",
+          "scale2": "With two players, use three rounds and replay each pattern once on request.",
+          "scale6": "With six players, players take turns entering one note apiece; use five rounds.",
+          "meterReward": 8,
+          "why": "Pip’s chime pattern is a warning the friends must learn before trusting their way deeper into the cave.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "Promise Shard 2: Rowan is held safely in Echo-Cleft Cave. The chain can be opened with an iron key, and the cave’s chime pattern is a warning rather than a lock.",
+      "twist": "Pip lets the friends glimpse Rowan through a window of ice: Rowan is awake, warm, and making terrible puns at a very patient teddy bear, with a mug of cocoa Krampus grudgingly poured. Krampus appears behind the glass and says, “Bring proof that your village keeps its promises, or the bargain stands.” The cave door closes with a polite click.",
+      "vote": {
+        "question": "What should the friends offer as proof to Krampus?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gather records of the village’s good deeds",
+            "outcome": "Tavi opens the old records hall and says, “I have binders, ribbons, and one extremely moving pie receipt!”",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask every neighbour to tell one true story of kindness",
+            "outcome": "The neighbours begin sharing stories; the evidence is warm, though the conversation lasts long enough for three kettles to boil dry.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Send Krampus a very sternly worded snowball",
+            "outcome": "The snowball lands nowhere near the cave, but Pip writes “excellent delivery” on a tiny clipboard.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Village Remembers",
+      "zone": "hall",
+      "locationName": "Gloamwick Winter Records Hall",
+      "ambience": "morning",
+      "event": "In the records hall, frost feathers the tall windows while paper garlands rustle in the draft. Tavi lays out festival ledgers, each tucked beside a keepsake from a neighbour’s quiet good deed. Rowan’s note is found between the pages: “A promise made for friends should be proved by friends.”",
+      "recap": "The friends reached Echo-Cleft Cave and learned Rowan was awake and safe, though still held there by enchantment. Krampus demanded proof that Gloamwick keeps its promises, sending the group to seek the village’s good deeds.",
+      "goal": "Gather the village’s memories of kindness and decide what its promises truly mean.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Names and Kindnesses",
+          "kind": "match",
+          "story": "The records are jumbled, and the deeds must be matched to the villagers who performed them. Pair each name with the uniquely described act recorded beside it.",
+          "instructions": "Drag each villager’s name to the matching good deed. The descriptions are unique; match all six pairs to win.",
+          "winText": "All six villagers are paired with their recorded deeds.",
+          "scale2": "With two players, show four pairs at a time and reveal one incorrect match after each attempt.",
+          "scale6": "With six players, split into three pairs; each team solves two name-deed matches, then check them together.",
+          "meterReward": 10,
+          "why": "Matching villagers to their good deeds shows the friends what Gloamwick remembers about caring for one another.",
+          "data": {
+            "theme": "Gloamwick’s Good Deeds",
+            "pairs": [
+              {
+                "a": "Mara Flint",
+                "b": "Repaired the public lanterns without charging anyone"
+              },
+              {
+                "a": "Tavi Bellweather",
+                "b": "Delivered festival invitations to the snowbound hillside homes"
+              },
+              {
+                "a": "Nell Voss",
+                "b": "Cleared the pine trail so the village deer could reach shelter"
+              },
+              {
+                "a": "Orrin Sootwhistle",
+                "b": "Kept the winter bell ringing softly for lonely neighbours"
+              },
+              {
+                "a": "Pip Cinderwink",
+                "b": "Returned a lost child’s toy with a grand theatrical bow"
+              },
+              {
+                "a": "Rowan Vale",
+                "b": "Shared the last warm loaf with a neighbour who arrived late"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Promise, in Order",
+          "kind": "sort",
+          "story": "A ribbon of dates has come loose from the records, and the deeds must be set back in their proper sequence. The ledger’s prompt gives the rule: order these moments from earliest to latest in the village’s Christmas week.",
+          "instructions": "Drag the deeds into chronological order using the day number written at the start of each item.",
+          "winText": "Arrange the six deeds from Day 1 through Day 6.",
+          "scale2": "With two players, use four deeds—Days 1, 3, 4, and 6—and allow one reorder.",
+          "scale6": "With six players, each player takes one deed and the team lines up the full six in the stated order.",
+          "meterReward": 8,
+          "why": "Putting the recorded deeds in order helps the group see how kindness has carried through the Christmas week.",
+          "data": {
+            "prompt": "Put these recorded deeds in order from earliest to latest, using the day numbers written in each item.",
+            "items": [
+              "Day 1 — Mara repaired the square lanterns",
+              "Day 2 — Tavi delivered hillside invitations",
+              "Day 3 — Nell cleared the pine trail",
+              "Day 4 — Orrin rang the gentle evening bell",
+              "Day 5 — Pip returned a lost toy",
+              "Day 6 — Rowan shared the last warm loaf"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Which Promise Matters Most?",
+          "kind": "quiz",
+          "story": "Tavi has prepared a little quiz to help the group choose what evidence Krampus must respect. “No trick questions,” she says, then immediately adds, “unless the question is about the trick questions.”",
+          "instructions": "Answer the four multiple-choice questions using the records and clues gathered so far. Get at least three correct to win.",
+          "winText": "Answer at least three of four questions correctly.",
+          "scale2": "With two players, use three questions and pass with two correct.",
+          "scale6": "With six players, answer one question per pair, then have the full group decide the last one together.",
+          "meterReward": 9,
+          "why": "Tavi’s questions ask the friends to connect the village’s records with the promises they have uncovered.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where was the bargain sealed?",
+                "options": [
+                  "At the charcoal kiln",
+                  "In the records hall",
+                  "At the frozen lake",
+                  "In Mara’s forge"
+                ],
+                "answer": 0,
+                "explain": "The chain message decoded on Day 1 named the charcoal kiln."
+              },
+              {
+                "q": "What was the bargain’s demanded payment?",
+                "options": [
+                  "A silver bell",
+                  "A friend",
+                  "A warm loaf",
+                  "A village lantern"
+                ],
+                "answer": 1,
+                "explain": "Mara’s riddle revealed that Krampus demanded a friend."
+              },
+              {
+                "q": "Which deed did Rowan perform?",
+                "options": [
+                  "Repaired the public lanterns",
+                  "Delivered the invitations",
+                  "Shared the last warm loaf",
+                  "Cleared the pine trail"
+                ],
+                "answer": 2,
+                "explain": "The records pair Rowan with sharing the last loaf."
+              },
+              {
+                "q": "What does Rowan’s note say about promises?",
+                "options": [
+                  "They should be proved by friends",
+                  "They should be written in soot",
+                  "They should never be kept",
+                  "They belong to Krampus"
+                ],
+                "answer": 0,
+                "explain": "Rowan’s note says a promise made for friends should be proved by friends."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Promise Shard 3: Gloamwick’s true promise is that no friend can be payment. Six good deeds prove the village keeps faith together; Rowan shared the last warm loaf.",
+      "twist": "A new line appears on the oldest ledger in cold blue ink: “Bring kindness to the bell loft; the clerk will test your words.” Tavi’s silver cuff catches the light. She stares at it, flustered, and says she has “absolutely nothing to do with any contract, except the filing.”",
+      "vote": {
+        "question": "How should the group treat Tavi’s suspicious silver cuff?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask her gently about it while checking the records",
+            "outcome": "Tavi admits she handled the contract ledger but insists she did not write the altered line. She offers to help prove it.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Compare everyone’s cuffs and buttons without accusing anyone",
+            "outcome": "The group notes the silver cuff, Mara’s iron, and Orrin’s brass, while keeping the conversation calm.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Declare the cuff guilty and put it on trial",
+            "outcome": "The cuff is sentenced to one hour in a mitten. Tavi laughs, but the real evidence remains unresolved.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Clerk’s Riddle Duel",
+      "zone": "tower",
+      "locationName": "The Bell Loft of Gloamwick Clock Tower",
+      "ambience": "night",
+      "event": "The tower’s bell loft is crowded with candle stubs, turning gears, and one chair that creaks whenever anyone says “contract.” Pip waits beside a scroll, looking guilty enough to be mistaken for a very nervous hat. “Three trials,” he says. “One word, one ink, one alteration. And then—well, then I tell the truth.”",
+      "recap": "In the records hall, the friends pieced together Gloamwick’s good deeds and its belief that no friend should be payment. A cold blue line appeared in the oldest ledger, directing them to the bell loft for a test.",
+      "goal": "Face Pip’s three trials and examine the contract’s words with care.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Pip’s Winter Riddle",
+          "kind": "riddle",
+          "story": "Pip promises the first word of the original contract to whoever solves his riddle. He swears the riddle is fair, then asks the nearest candle for a second opinion.",
+          "instructions": "Read the rhyming riddle and type the answer. The correct answer reveals the first word of the original bargain’s freeing clause.",
+          "winText": "Solve Pip’s riddle to learn the first word of the freeing clause.",
+          "scale2": "With two players, Pip gives one extra clue after the first attempt.",
+          "scale6": "With six players, each player may offer one guess before the group submits a final answer.",
+          "meterReward": 8,
+          "why": "Pip’s riddle holds a word the friends need to understand what the contract asks of them.",
+          "data": {
+            "riddle": "One hand can pull, but cannot make a home;\\nOne voice can call, but cannot make a song.\\nWhen friends stand near and share the sound,\\nWhat word makes broken promises unbound?",
+            "answer": "together",
+            "accept": [
+              "together",
+              "all together",
+              "as friends",
+              "united"
+            ],
+            "hint": "It describes what the friends must do, not what they must find."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Ink Beneath the Ink",
+          "kind": "mix",
+          "story": "The contract looks like a smudge of candle soot until Pip reveals a hidden recipe. “Three things,” he says, “and no, one is not my hat. I checked.”",
+          "instructions": "Choose the ingredients named by the clue to brew revealing ink. Select exactly the three correct ingredients from the tray to win.",
+          "winText": "Choose exactly the three ingredients the clerk’s recipe names.",
+          "scale2": "With two players, show five ingredients and give an extra clue after one wrong selection.",
+          "scale6": "With six players, split into three pairs; each pair chooses one ingredient, then confirm the set together.",
+          "meterReward": 10,
+          "why": "The right ingredients can reveal details hidden beneath the contract’s visible ink.",
+          "data": {
+            "prompt": "The clerk’s recipe reads: take sap from a pine, juice from a winter berry, and the black powder left by a burned candle. Nothing else belongs in the revealing ink.",
+            "clue": "The three ingredients are the pine’s sticky sap, a winter berry’s juice, and candle soot.",
+            "ingredients": [
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Berry juice",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Candle soot",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Snowmelt",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Mint leaf",
+                "asset": "scarf",
+                "correct": false
+              },
+              {
+                "name": "Lantern oil",
+                "asset": "lantern",
+                "correct": false
+              },
+              {
+                "name": "Cocoa powder",
+                "asset": "mug",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Count the Alteration",
+          "kind": "count",
+          "story": "The revealed contract shows a field of soot marks, most shaped like stars or little loops. Find the repeated chain-link marks: they are the signature of the line added after the bargain was sealed.",
+          "instructions": "Count the tag-shaped chain-link marks among the misleading star-shaped soot marks and enter the number.",
+          "winText": "Enter the exact number of chain-link marks.",
+          "scale2": "With two players, highlight the first chain-link symbol and give extra counting time.",
+          "scale6": "With six players, divide the contract into three sections and combine each team’s count; shorten the timer slightly.",
+          "meterReward": 9,
+          "why": "Counting the repeated marks helps the friends distinguish the contract’s added details from its other symbols.",
+          "data": {
+            "asset": "tag",
+            "decoy": "star",
+            "question": "How many tag-shaped chain-link marks are on the contract?",
+            "answer": 11
+          }
+        }
+      ],
+      "clue": "Promise Shard 4: The original clause begins TOGETHER, and the altered line was added after the deal. Pip confesses that he forged the line to impress his grumbling employer, but the silver cuff mark points to Tavi as the person who pressed the seal.",
+      "twist": "Pip finally tells the truth: Tavi made the bargain in a moment of frightened panic, trying to trade away “one friend” to keep Gloamwick safe from a winter storm. She never meant Rowan to be taken; Krampus, a stickler for the letter of any bargain, took the vague wording literally, and Pip altered the contract to make the payment seem permanent. Tavi’s remorse is real, and the original promise can still be restored if the friends speak it together.",
+      "vote": {
+        "question": "How should the friends prepare for the final reckoning?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Tavi to help confess and correct the bargain",
+            "outcome": "Tavi agrees, trembling but determined. “I’ll say it clearly, in front of everyone, and I’ll bring the ledger.”",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to bring the original contract to the lake",
+            "outcome": "Pip packs it carefully in a scarf and practises saying “I am sorry” without rhyming it.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Challenge Krampus to a staring contest",
+            "outcome": "Krampus accepts. Everyone blinks at once, and Pip awards the friends one “participation glare.”",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Promise Unbound",
+      "zone": "lake",
+      "locationName": "Mirror-Smooth Lake",
+      "ambience": "aurora",
+      "event": "Beneath a green aurora, the frozen lake reflects the village lights and a shadow moving under the ice; it is Rowan, awake and waving from a warm blue chamber. Tavi steps forward with the original ledger while Krampus waits beside a bell whose clapper glows like an ember. He grumbles that a bargain is a bargain—but the forged words, the village’s deeds, and the friends’ shared promise are all here now.",
+      "recap": "In the bell loft, the friends learned the contract’s original wording had been changed and heard Pip’s confession. Tavi also told the truth about the bargain, leaving the group to prepare for a final reckoning together.",
+      "goal": "Reach the Promise Bell, weigh the witnesses’ words, and speak with one voice.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Maze to the Promise Bell",
+          "kind": "maze",
+          "story": "The lake ice has shifted into a maze of translucent blue walls. Reach the bell at its centre; when it rings, everyone who made the promise can speak together.",
+          "instructions": "Walk through the maze from the entrance to the promise bell. Avoid the dead ends and reach the bell to win.",
+          "winText": "Reach the promise bell at the centre of the shifting ice maze.",
+          "scale2": "With two players, use a 7×7 maze and reveal the next safe turn after a short pause.",
+          "scale6": "With six players, use a 9×9 maze; divide into two teams to guide alternate sections, with a shorter overall timer.",
+          "meterReward": 10,
+          "why": "The Promise Bell stands at the heart of the shifting ice, where the friends can gather to speak together.",
+          "data": {
+            "size": 9,
+            "goalName": "Promise Bell",
+            "goalAsset": "bell"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One False Witness",
+          "kind": "fib",
+          "story": "At the bell, four witnesses share what they saw. One statement is false, and the earlier clues make it possible to identify which one without guessing.",
+          "instructions": "Exactly one statement is false. Use the chain message, the deeds and the silver-cuff evidence.",
+          "winText": "Identify the one witness whose statement contradicts the evidence.",
+          "scale2": "With two players, reveal one earlier clue card beside the witness statements.",
+          "scale6": "With six players, assign one statement to each pair; compare the evidence and vote on the answer.",
+          "meterReward": 10,
+          "why": "Comparing each witness’s words with the friends’ earlier findings gives them a chance to sort truth from denial.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Flint",
+                "statement": "The chain links are old promise-iron, which tightens only around a spoken bargain.",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Bellweather",
+                "statement": "I never handled the contract or its ledger.",
+                "isLie": true
+              },
+              {
+                "name": "Pip Cinderwink",
+                "statement": "I added the altered line after the original bargain was sealed.",
+                "isLie": false
+              },
+              {
+                "name": "Orrin Sootwhistle",
+                "statement": "The contract’s altered line appeared after the village bell struck midnight.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tavi’s denial is the lie. She made the bargain and handled its ledger, and the silver-cuff seal points to her. Pip admits to forging the added line, while the other statements agree with the clues."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Freeing Chant",
+          "kind": "rhythm",
+          "story": "Rowan taps the ice from inside the blue chamber, setting a steady rhythm. The friends answer with the village’s freeing chant, and even Krampus’s chains begin to sway in time.",
+          "instructions": "Tap along to the chant’s beat as it plays. Hit at least 10 of its 12 beats to break the altered bargain and bring Rowan home.",
+          "winText": "Tap accurately on at least 10 of 12 beats.",
+          "scale2": "With two players, require 8 accurate taps out of 12 and lower the tempo slightly.",
+          "scale6": "With six players, assign two beats to each player in rotation; keep the full 12-beat pattern and raise the tempo slightly.",
+          "meterReward": 15,
+          "why": "Rowan’s rhythm gives the friends a way to bring their voices into the shared chant that can challenge the bargain.",
+          "data": {
+            "song": "Friends Keep Promises",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        }
+      ],
+      "clue": "Final Promise Shard: The forged line is void. Tavi confesses, Pip owns the alteration, and the village renews the original promise together: no friend is ever payment. The promise-iron opens, and Rowan steps out of the blue chamber, still carrying the mitten.",
+      "twist": "Krampus reads the corrected contract aloud, then tears the false line into neat little strips—one for each friend to keep as a reminder that promises need honest words. Rowan is restored, the chains turn into harmless silver streamers, and Pip’s top hat is briefly crowned with a snowflake. The village feast begins beneath the aurora, with cocoa, warm bread, and a gift swap in which every present comes with a story.",
+      "vote": {
+        "question": "How should Gloamwick celebrate the restored promise?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Raise a toast to honest words and shared kindness",
+            "outcome": "The friends share the deeds aloud, and the whole village joins the feast with Rowan at the centre of the table.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Rowan choose the first song",
+            "outcome": "Rowan chooses a cheerful chant, then adds one terrible pun to every verse. The village sings anyway.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Give Krampus the crooked-clapper bell",
+            "outcome": "Krampus accepts the bell, which makes a tiny “plink” whenever he tries to look imposing.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthwarmth, the friends expose and cancel the forged bargain, restore Rowan, and celebrate together beneath Gloamwick’s aurora. The promise-iron becomes harmless festival streamers, and the village keeps the good deeds on display in the records hall.",
+    "softLoseText": "Below 70 Hearthwarmth, Rowan is still restored and the bargain is still cancelled, but the village feast begins late while everyone repairs the last bits of the contract together. Pip serves cocoa in mismatched mugs, Krampus helps untangle the streamers, and the friends promise to keep asking for help sooner next time."
+  },
+  "rewards": [
+    "Promise-Iron Lantern: a teal-glowing lantern with harmless silver chain tassels.",
+    "Echo-Cleft Bell Charm: a tiny bell that gives a pleased little chime near friends.",
+    "Gloamwick Aurora Cape: a deep-blue cape embroidered with the group’s favourite good deed."
+  ]
+}

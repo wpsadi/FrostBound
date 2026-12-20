@@ -1,0 +1,809 @@
+{
+  "id": 83,
+  "title": "The Hall of Frozen Statues",
+  "theme": "dark",
+  "tagline": "Five verses, four statues, and one very chilly gift swap.",
+  "setting": {
+    "name": "Gloamglass Manor",
+    "description": "A candlelit manor above a frozen lake, where the ballroom’s frost-clouded chandeliers shed tiny flakes and the clock tower has been stopped at 11:47. Every evening, friends gather for Christmas; every morning, another guest stands enchanted as a silent ice statue, smiling as if they have just heard a very good joke."
+  },
+  "hook": "On the first Christmas morning at Gloamglass Manor, the friends find Ferdy Bellweather—the host’s twin brother and the manor’s faithful clock-winder—frozen into a glassy statue beside the gift-swap tree, the brass clock key still in his hand. He is perfectly safe, though a snowflake has landed on his nose and refuses to melt. A frost-rune glimmers at his feet, the tower clock has stopped at 11:47, and Ivo, the host, is beside himself. The statues cannot speak or stir, but their eyes follow you warmly—and unless the friends uncover who is casting the spell, the whole party may end up as a row of extremely well-dressed sculptures.",
+  "premise": {
+    "who": "You and your friends gather at Gloamglass Manor for a Christmas gift swap, where candlelit halls, frosted chandeliers, and a clock stopped at 11:47 make even cocoa feel a little mysterious.",
+    "stakes": "Guests are being enchanted, one each night, into perfectly still ice statues—safe and aware inside, but unable to say a single word. If the spell runs its course, your Christmas gathering becomes a very chilly portrait session.",
+    "goal": "Over five days, explore the manor and its wintry surroundings, talk to the guests who are still thawed, compare what you uncover, and work out how to lift the enchantment before the last statue is chosen. Keep your friends close—and the cocoa warm."
+  },
+  "cast": [
+    {
+      "name": "Ferdy Bellweather",
+      "who": "Ivo’s twin brother, who winds the manor clock every Christmas Eve; the first statue."
+    },
+    {
+      "name": "Hester Lark",
+      "who": "A retired schoolteacher who reads the old carol aloud every year; the second statue."
+    },
+    {
+      "name": "Wendel Rook",
+      "who": "The village lamplighter, never without his long brass lighting pole; the third statue."
+    },
+    {
+      "name": "Bram Pennywhistle",
+      "who": "A cheerful market drummer who plays the gift-swap fanfare, badly and with enormous feeling."
+    }
+  ],
+  "palette": {
+    "sky": "#11182E",
+    "accent": "#4F6C9B",
+    "glow": "#91F6E6"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frost Runes",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "rune-listener",
+      "name": "Rune Listener",
+      "ability": "Once per day, hear a free hint on any activity: a rune whispers, ‘Try the obvious thing, but more thoughtfully.’",
+      "abilityKind": "reveal",
+      "emoji": "🔮",
+      "bestFor": "Players who love a nudge when a puzzle gets foggy.",
+      "storyRole": "You’re the friend who pauses when a strange rune glimmers, listening for the small, useful thought hiding beneath the spooky hush. Your knack matters when the manor’s puzzles feel foggier than the windows."
+    },
+    {
+      "id": "parlor-sleuth",
+      "name": "Parlour Sleuth",
+      "ability": "Ask three extra NPC questions each day; people are surprisingly chatty when offered cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "🕵️",
+      "bestFor": "Players who enjoy interviews, gossip, and connecting clues.",
+      "storyRole": "You’re the group’s cocoa-fuelled conversationalist, good at making a question sound like friendly parlour chat. That knack matters when the manor’s guests may have a detail worth sharing."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who want to keep the group’s spirits warm.",
+      "storyRole": "You’re the friend who knows a warm pause can be its own kind of courage, and who remembers to gather everyone by the hearth. Your steady presence matters when the manor grows chilly and strange."
+    },
+    {
+      "id": "memory-keeper",
+      "name": "Memory Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like collecting evidence and comparing details.",
+      "storyRole": "You’re the group’s careful collector, saving the little details everyone else might lose in a flurry of clues. Your notes and snapshots matter when the friends need to compare what they’ve seen."
+    },
+    {
+      "id": "chime-captain",
+      "name": "Chime Captain",
+      "ability": "Double the Hearthglow reward on sequence and rhythm activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and a fondness for musical puzzles.",
+      "storyRole": "You’re the friend who hears a beat in a quiet room and can persuade the others to follow it. Your musical instinct matters wherever the manor’s bells and old rhythms enter the picture."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who spot small details in clutter and confusion.",
+      "storyRole": "You’re the detail-spotter who carries a steady beam into cluttered corners and watches for a glint in the gloom. Your sharp eyes matter when useful things are easy to miss."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ivo-bellweather",
+      "name": "Ivo Bellweather",
+      "title": "Manor host and retired toymaker",
+      "personality": "Generous, theatrical, and terrible at hiding his delight in a dramatic entrance.",
+      "speechStyle": "Grand declarations followed by a sheepish ‘Well, perhaps not that grand.’",
+      "knowledge": "Knows the manor’s old customs: Ferdy winds the tower clock at a quarter to midnight every Christmas Eve, and the old Gloamglass carol has five verses—the keeper of the clock, the reader, the lamplighter, the drummer and the bell-ringer. He knows the statues stay safe and aware inside the ice, because Ferdy’s eyes still roll at his jokes.",
+      "secret": "He secretly rehearsed a clockwork snowbird’s party entrance, but it only chirps at soup.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Ivo Bellweather, your generous Manor host and retired toymaker, greets the Christmas gathering with a grand declaration—then a sheepish, “Well, perhaps not that grand.”",
+      "wants": "He wants his twin brother thawed in time to argue about the gift swap rules, as tradition demands.",
+      "look": {
+        "kind": "human",
+        "primary": "#7D91B7",
+        "secondary": "#D9E7F4",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mara-quill",
+      "name": "Mara Quill",
+      "title": "Manor archivist",
+      "personality": "Brilliant, precise, and secretly delighted by a good mystery.",
+      "speechStyle": "Clipped observations, then a dry little ‘Not that I’m keeping score.’",
+      "knowledge": "Recognises the frost-runes as lines from the Stillness Carol, an old keeping-spell in the archive, and can translate them from Day 3. She can say that the spell follows the carol’s verses in order.",
+      "secret": "On Christmas Eve, worried that this was the last year the friends would all gather here, Mara read the Stillness Carol aloud at the tower window at 11:47, wishing this Christmas could be kept just as it was. The carol took her literally and began “keeping” its five verses, one person each night. She has crept out every night since to undo it, lost the silver tassel from her page-marker on the way, and is too mortified to confess. The undoing needs a bell, which is why she raided the decoy stall.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Mara Quill keeps Gloamglass Manor’s archive and speaks in crisp observations, usually followed by a dry little “Not that I’m keeping score.”",
+      "wants": "She wants the manor’s old books treated with care, and—though she would never say it—she wants this group of friends to keep coming back every Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#3F587D",
+        "secondary": "#D2C7E8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-sorrell",
+      "name": "Pip Sorrell",
+      "title": "Market lantern-mender",
+      "personality": "Restless, inventive, and cheerfully incapable of standing still.",
+      "speechStyle": "Fast patter with frequent sound effects: ‘Whizz, click, done!’",
+      "knowledge": "Saw fresh bootprints near the garden path late on Christmas Eve, heading for the tower, and knows the market’s old escape passage.",
+      "secret": "A pocket full of jingly screws makes Pip sound like a tiny marching band.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Sorrell mends market lanterns and seems to move at the speed of their own sound effects: “Whizz, click, done!”",
+      "wants": "Pip wants the market lights looking their brightest for Christmas, without anyone mistaking a repair job for a fireworks display.",
+      "look": {
+        "kind": "human",
+        "primary": "#A85B52",
+        "secondary": "#F0C96D",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "orla-venn",
+      "name": "Orla Venn",
+      "title": "Keeper of the winter garden",
+      "personality": "Kind, stubborn, and protective of every plant, including the ones that are mostly sticks.",
+      "speechStyle": "Gentle advice with occasional stern botanical warnings.",
+      "knowledge": "The runes appeared after the first statue; the garden roots are harmless but easy to disturb. She noticed someone with a lantern crossing the garden towards the tower just before the clock stopped, but could not see who.",
+      "secret": "She talks to her dormant rosebushes and insists they answer with ‘excellent listening.’",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Orla Venn tends the winter garden with gentle advice and stern warnings for anything near a plant—even one that is mostly sticks.",
+      "wants": "She wants the garden’s sleeping greenery left undisturbed and hopes its lantern-lit paths can still feel welcoming for Christmas.",
+      "look": {
+        "kind": "elf",
+        "primary": "#587B62",
+        "secondary": "#C7D9AE",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "A white village fox",
+      "personality": "Curious, bold, and convinced every mitten is a snack.",
+      "speechStyle": "Squeaks, head tilts, and dramatic paw gestures.",
+      "knowledge": "Found a silver tassel thread caught on the garden fence and followed it towards the tower—and, later, the archive.",
+      "secret": "Has an impressive collection of stolen mittens, none of which fit.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nim, a white village fox, greets you with a curious head tilt and dramatic paw gestures; mittens seem to hold a special fascination.",
+      "wants": "Nim wants to explore the snowy village and would probably like Christmas even more if every mitten came with a biscuit.",
+      "look": {
+        "kind": "animal",
+        "primary": "#F0E9DF",
+        "secondary": "#65718A",
+        "accessory": "scarf",
+        "species": "fox"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "Lake bell-ringer",
+      "personality": "Calm under pressure and fond of old songs with questionable rhymes.",
+      "speechStyle": "Measured, musical phrases; often taps a beat while speaking.",
+      "knowledge": "Knows the thawing bell chant and remembers who slipped out of the ballroom shortly before the first freezing: Mara, with a book under her arm.",
+      "secret": "Has been practising a dramatic skating bow and keeps landing in a snowbank.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Tamsin Reed rings the lake bell and speaks in measured, musical phrases, often tapping out a beat as your friends catch up with her.",
+      "wants": "She wants the lake’s old songs remembered this Christmas and hopes everyone will keep time together, even if the rhymes are questionable.",
+      "look": {
+        "kind": "human",
+        "primary": "#496A78",
+        "secondary": "#BDE9E1",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jinglecap",
+    "pranks": [
+      "Moves one guest’s cocoa mug a handspan to the left and leaves a tiny paper crown on it.",
+      "Ties two mitten cuffs together with a loose ribbon that comes free at a tug.",
+      "Turns a toy-soldier to face the wall beside Ferdy’s statue, with a note reading ‘I need a moment.’",
+      "Makes a lantern cast a shadow shaped like a very polite goose."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Ballroom Full of Quiet",
+      "zone": "hall",
+      "locationName": "The Frostglass Ballroom",
+      "ambience": "night",
+      "event": "The ballroom smells of cinnamon, candle wax, and cocoa gone slightly skin-cold. Beneath the frost-clouded chandeliers, Ferdy stands frozen beside the gift-swap tree, clock key raised as if mid-wind, one eyebrow up in what would have been a splendid complaint. Ivo paces around his twin with a blanket he cannot bring himself to drape over the ice. At Ferdy’s feet a pale rune glows; somewhere upstairs, the stopped clock gives one lonely, impossible tick.",
+      "goal": "Search the ballroom around Ferdy’s statue, consider its odd details, and take stock of who is still thawed.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Ballroom’s Small Evidence",
+          "kind": "hidden",
+          "story": "The friends search around Ferdy’s statue while candlelight makes every silver bauble look suspicious. Five objects have been left where the enchantment began.",
+          "instructions": "Find the five named objects hidden among the ballroom decorations. Each object is a clue; tap them to collect them.",
+          "winText": "Find all five objects hidden around the gift-swap tree.",
+          "scale2": "For 2 players, highlight one object after a short search and give extra time.",
+          "scale6": "For 6 players, split into two search teams and add extra decorative clutter.",
+          "meterReward": 10,
+          "why": "The decorations around the gift-swap tree may hold details that help explain why the ballroom feels so unusually still.",
+          "data": {
+            "room": "Frostglass Ballroom",
+            "items": [
+              {
+                "name": "Stopped clock",
+                "asset": "clock"
+              },
+              {
+                "name": "Blue book",
+                "asset": "book"
+              },
+              {
+                "name": "Lone mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Folded note",
+                "asset": "note"
+              },
+              {
+                "name": "Cracked bell",
+                "asset": "bell"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Caretaker’s Riddle",
+          "kind": "riddle",
+          "story": "A rhyme has been tucked under the cocoa tray in neat archive handwriting, as if someone wanted the friends to start looking in the right place.",
+          "instructions": "Read the riddle and type the answer. Think of something in the manor that has fallen silent since the enchantment began.",
+          "winText": "Name what the riddle describes to identify the first clear sign of the enchantment.",
+          "scale2": "For 2 players, the caretaker supplies the hint immediately and allows extra guesses.",
+          "scale6": "For 6 players, have two teams solve separately, then compare answers.",
+          "meterReward": 8,
+          "why": "A rhyme left on the cocoa tray gives the friends a way to think about the manor’s strange silence.",
+          "data": {
+            "riddle": "I have two hands but cannot clap, / I lose my voice when frost takes nap. / I count the hours, round and round— / What sleeps above without a sound?",
+            "answer": "clock",
+            "accept": [
+              "clock",
+              "the clock",
+              "clocks",
+              "timepiece"
+            ],
+            "hint": "Look at what stopped in the tower when the first statue appeared."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Statues in Silver",
+          "kind": "count",
+          "story": "The ballroom is crowded with silver ornaments and little snow globes, each globe holding a tiny frozen figure with Ferdy’s raised eyebrow. Count only the snow globes; the shiny ornaments are pretending to help.",
+          "instructions": "Count the snow globes among the silver ornaments, then enter the number.",
+          "winText": "Enter the exact number of snow globes in the ballroom.",
+          "scale2": "For 2 players, remove some silver decorations and leave the count visible longer.",
+          "scale6": "For 6 players, split the ballroom into sections and report each section’s count.",
+          "meterReward": 6,
+          "why": "Among the silver shine and gathered guests, the friends need to tell decorations from the truly uncanny.",
+          "data": {
+            "asset": "snowglobe",
+            "decoy": "ornament",
+            "question": "How many snow globes are in the ballroom?",
+            "answer": 10
+          }
+        }
+      ],
+      "clue": "Ferdy is the first statue, frozen while winding the clock—so the spell struck at 11:47. A frost-rune shaped like a turning hand glows at his feet, and the lone mitten by the tree is snagged with a fine silver thread, the kind used for book tassels.",
+      "twist": "At midnight, a hush travels through the manor. In the morning, Hester Lark, who reads the old carol aloud every year, is found frozen in the archive doorway, one hand extended towards a page of blank frost. Mara, the archivist, says she heard nothing at all, and says it rather quickly.",
+      "vote": {
+        "question": "How should the friends spend the last warm hour tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep a gentle watch in pairs",
+            "outcome": "The friends trade watch shifts and leave cocoa at every doorway.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question everyone over cocoa",
+            "outcome": "The manor fills with clinking mugs and a surprisingly useful round of gossip.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Put Ferdy in the gift-swap portrait",
+            "outcome": "A harmless, extremely awkward portrait is arranged around Ferdy. Ivo insists on standing on his brother’s good side.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Marks Beneath the Snow",
+      "zone": "forest",
+      "locationName": "The Lanternroot Garden Path",
+      "ambience": "fog",
+      "event": "Fog beads on the garden’s bare branches, and every lantern sways as if someone invisible has just brushed past. Hester’s ice statue gleams in the archive window, still holding a page of frost that curls like a fern. Nim noses a silver thread in the snow, then sneezes so hard a small drift falls off a holly bush.",
+      "recap": "Ferdy was found enchanted beside the gift-swap tree, clock key in hand, and the tower clock had stopped at 11:47. By morning, Hester the carol-reader stood frozen in the archive doorway, holding a page of frost.",
+      "goal": "Explore the Lanternroot Garden Path and compare its snowy details with the signs already found at the manor.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Keepsake Under the Drift",
+          "kind": "dig",
+          "story": "Orla points out the garden’s frozen roots, which are harmless but very easy to annoy. Nim keeps pawing at one patch of clean snow where something silver glinted.",
+          "instructions": "Tap snow tiles to find the buried tassel. Avoid the marked frozen roots; you can do it without hitting one.",
+          "winText": "Find the buried keepsake before you strike too many frozen roots.",
+          "scale2": "For 2 players, reduce hazards to three and give more safe taps.",
+          "scale6": "For 6 players, divide the grid into search sectors and add one hazard.",
+          "meterReward": 12,
+          "why": "Orla’s garden path is full of frozen roots and fresh snow, a place where a small keepsake could matter.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "ribbon",
+            "treasureName": "A silver-thread book tassel",
+            "hazards": 5
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Rune and Keepsake Pairs",
+          "kind": "match",
+          "story": "Six runes are carved around the frozen garden sundial, and Orla swears they were not there last week. Each mark seems to echo an object the friends have already seen; the carvings are fussy, but they do have a sense of order.",
+          "instructions": "Drag each rune to the uniquely matching object. Match by the clue in each pair’s names and symbols.",
+          "winText": "Pair all six rune marks with their keepsakes.",
+          "scale2": "For 2 players, show four pairs first, then reveal the remaining two.",
+          "scale6": "For 6 players, split the pairs among three teams and combine the matches.",
+          "meterReward": 10,
+          "why": "Lining up the runes and keepsakes may help the friends notice what connects the manor’s odd little signs.",
+          "data": {
+            "theme": "Frost-runes and keepsakes",
+            "pairs": [
+              {
+                "a": "Turning-hand rune",
+                "b": "Stopped clock"
+              },
+              {
+                "a": "Open-page rune",
+                "b": "Blue book"
+              },
+              {
+                "a": "Little-flame rune",
+                "b": "Lamplighter’s wick"
+              },
+              {
+                "a": "Crossed-sticks rune",
+                "b": "Drum with a holly strap"
+              },
+              {
+                "a": "Round-bell rune",
+                "b": "Cracked bell"
+              },
+              {
+                "a": "Thread-loop rune",
+                "b": "Silver tassel"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Shards in the Fog",
+          "kind": "catch",
+          "story": "Bright rune shards drift down through the fog like cold confetti. Catch the glowing carvings and let the harmless snowflakes fall wherever they please.",
+          "instructions": "Catch falling rune shards and avoid snowflakes. Collect 12 shards within 45 seconds.",
+          "winText": "Catch 12 rune shards without mistaking snowflakes for clues.",
+          "scale2": "For 2 players, extend the timer and reduce the target to 8 shards.",
+          "scale6": "For 6 players, split into catchers and callers, shorten the timer, and raise the target to 18.",
+          "meterReward": 12,
+          "why": "The glowing shapes drifting through the fog offer another chance to study the marks appearing around the village.",
+          "data": {
+            "catchItem": "shard",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The runes around the sundial match a clock, a book, a flame, a drum and a bell—one for each verse of the old Gloamglass carol—plus a thread-loop that matches the silver tassel. Tassels like that are used as page-markers in the manor archive.",
+      "twist": "A new statue appears in the forest’s lantern clearing: Wendel Rook, the lamplighter, his brass pole still raised to a wick he never got to light. Beside him, the snow holds three crisp bootprints—then no prints at all, as if someone stepped carefully onto the stone wall.",
+      "vote": {
+        "question": "Who should help examine the runes tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara’s archive to lend its rune books",
+            "outcome": "Mara lends the books with unusual eagerness and then hovers, as if she hopes the friends will read one page in particular.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to inspect the silver thread",
+            "outcome": "Pip produces a magnifier, a lantern, and one unnecessary kazoo.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Nim choose the investigator",
+            "outcome": "Nim selects the person holding the largest biscuit.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Clock’s Cold Language",
+      "zone": "tower",
+      "locationName": "The Abandoned Clocktower",
+      "ambience": "night",
+      "event": "The clocktower smells of old cedar, cold iron, and the last forgotten cinnamon bun in the county. Its frozen face glows from within, each rune pulsing like a patient blue heartbeat. Mara has come along to translate, and her copy of the carol has a fine silver tassel—or rather, a fine silver stub where a tassel used to be.",
+      "recap": "On the garden path, the friends dug up a silver book tassel and matched the sundial runes to the objects of the old carol. That night Wendel the lamplighter was found enchanted in the lantern clearing, where three bootprints ended abruptly in the snow.",
+      "goal": "Study the clocktower’s frozen face and gather the friends’ observations into a clearer picture.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Words in the Ice",
+          "kind": "cipher",
+          "story": "Mara copies the runes that ring the clock face into letters. They come out backwards, as if the spell expects you to read them from the other side of a mirror.",
+          "instructions": "Decode the reversed message using the rune key. Enter the plaintext exactly as words; spaces are shown by the gaps between runes.",
+          "winText": "Decode the five-word message hidden around the clock face.",
+          "scale2": "For 2 players, show one decoded letter and give extra time.",
+          "scale6": "For 6 players, divide the message into sections and combine the decoded words.",
+          "meterReward": 14,
+          "why": "The clock face’s strange writing could help the friends make sense of the runes they have been gathering.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "KEEPER READER LAMP DRUM BELL",
+            "hint": "Read each word backwards, letter by letter. Think of the objects on the sundial, and who each one belongs to."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Chimes of the Choosing",
+          "kind": "sequence",
+          "story": "Five tower chimes ring in a strange order, one for each verse of the old carol. The final note always sounds like someone politely tapping a frozen window.",
+          "instructions": "Listen to the growing pattern of chimes and repeat it. Complete five rounds, beginning with two notes.",
+          "winText": "Repeat all five growing chime patterns.",
+          "scale2": "For 2 players, begin with a two-note pattern and allow an extra replay.",
+          "scale6": "For 6 players, divide into callers and repeaters, shorten pauses between rounds.",
+          "meterReward": 15,
+          "why": "The tower’s chimes echo the spell’s unsettling atmosphere and may reward careful listening together.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Targeting Pattern",
+          "kind": "quiz",
+          "story": "Mara’s notes and the runes fit together like a puzzle with very cold edges. Answer what the friends have learned so far to identify the spell’s pattern.",
+          "instructions": "Answer the multiple-choice questions using the clues and conversations gathered on Days 1–3. You need at least three correct answers.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "For 2 players, remove one incorrect option from each question.",
+          "scale6": "For 6 players, let each pair answer one question, then compare the evidence.",
+          "meterReward": 12,
+          "why": "Looking back over the first three days helps the friends test whether their observations fit a pattern.",
+          "data": {
+            "questions": [
+              {
+                "q": "What time was the clock stopped when Ferdy became a statue?",
+                "options": [
+                  "11:47",
+                  "10:15",
+                  "12:00",
+                  "9:30"
+                ],
+                "answer": 0,
+                "explain": "Ferdy was winding the clock when the spell struck, and its hands stopped at 11:47."
+              },
+              {
+                "q": "Who was found frozen in the lantern clearing?",
+                "options": [
+                  "Hester, the carol-reader",
+                  "Wendel, the lamplighter",
+                  "Bram, the drummer",
+                  "Tamsin, the bell-ringer"
+                ],
+                "answer": 1,
+                "explain": "Wendel was found with his brass pole still raised to an unlit wick."
+              },
+              {
+                "q": "What did the friends dig up in the garden?",
+                "options": [
+                  "A pinecone",
+                  "A silver-thread book tassel",
+                  "A cracked lantern",
+                  "A frozen rose"
+                ],
+                "answer": 1,
+                "explain": "Nim led the friends to a silver tassel—the same thread snagged on the mitten by the tree."
+              },
+              {
+                "q": "What does Orla know about the garden roots?",
+                "options": [
+                  "They sing at midnight",
+                  "They are harmless but easy to disturb",
+                  "They hide the clock key",
+                  "They turn silver in sunlight"
+                ],
+                "answer": 1,
+                "explain": "Orla warned the friends that the frozen roots are harmless but easy to annoy."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The clock face reads KEEPER READER LAMP DRUM BELL: the five verses of the carol, in order. The spell is “keeping” one verse each night—Ferdy the clock-keeper, Hester the reader, Wendel the lamplighter. Bram the drummer is next, and after him, Tamsin the bell-ringer. Whoever cast it must know the carol well.",
+      "twist": "A blue glow glides behind the clock face and vanishes. By the time the friends race down to the ballroom to warn Bram, he is already frozen mid-drumroll beside a lantern, sticks in the air and a look of tremendous concentration on his face. Mara turns very pale and says nothing at all.",
+      "vote": {
+        "question": "How should the friends prepare for the next choosing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Warn Tamsin and keep her surrounded by friends",
+            "outcome": "Tamsin agrees to stay in the warmest room and teaches everyone a bell-ringer’s breathing trick, just in case it is needed later.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Set a watch at every manor entrance",
+            "outcome": "The friends discover the manor has more entrances than expected, including one behind the coat rack.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask the clock to stop being mysterious",
+            "outcome": "The clock gives one dry tick and refuses further comment.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Decoy Beneath the Lanterns",
+      "zone": "market",
+      "locationName": "The Shuttered Winter Market",
+      "ambience": "fog",
+      "event": "The market’s painted shutters are furred with frost, and lanterns swing above empty stalls like sleepy moons. Tamsin is the last verse of the carol, so the friends build a decoy stall beneath a sign reading ‘Absolutely Ordinary Bells.’ Pip inspects the sign, calls it “a crime against lettering,” and repaints it in three minutes flat—whizz, click, done.",
+      "recap": "At the clocktower, the friends decoded the carol’s five verses and realised the spell was choosing people in order. They were too late to warn Bram the drummer, who was found frozen mid-drumroll in the ballroom.",
+      "goal": "Work out who could have been at the tower at 11:47, set the decoy stall, and make a safe route through the foggy market.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Alibis in Order",
+          "kind": "sort",
+          "story": "Over cocoa at the market, everyone who is still thawed gives an account of Christmas Eve. Put their moments in time order and see who could have reached the tower when the clock stopped.",
+          "instructions": "Drag the five alibi moments into chronological order, from earliest to latest, using the times stated in each item.",
+          "winText": "Put all five Christmas Eve moments in the right order.",
+          "scale2": "For 2 players, display the times clearly and allow unlimited rearranging.",
+          "scale6": "For 6 players, split into two teams to order separate halves, then join the lists.",
+          "meterReward": 12,
+          "why": "The suspects’ overlapping accounts need careful sorting before the friends can decide what questions to ask next.",
+          "data": {
+            "prompt": "Put these Christmas Eve moments in time order, earliest first. Each item gives the time it happened.",
+            "items": [
+              "11:05 — Orla checked the garden lanterns",
+              "11:20 — Pip fixed the ballroom fairy lights",
+              "11:35 — Mara left the ballroom with a book",
+              "11:55 — Ivo raised his toast and found Ferdy frozen",
+              "12:05 — Mara came back, out of breath"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Hidden Passage Route",
+          "kind": "route",
+          "story": "A snow-covered tile path links the decoy stall to the market’s old escape passage. The passage can bring the friends behind the spellcaster without crossing the open square.",
+          "instructions": "Rotate or slide the path tiles to connect the Decoy Stall to the Hidden Passage. The route must form one continuous path.",
+          "winText": "Connect the stall entrance to the hidden passage exit.",
+          "scale2": "For 2 players, use a 4-by-4 board and reveal one correctly oriented tile.",
+          "scale6": "For 6 players, split into tile teams and use a 5-by-5 board with a shorter timer.",
+          "meterReward": 14,
+          "why": "The old market passage offers a way to move through the shuttered square without losing one another in the fog.",
+          "data": {
+            "gridSize": 4,
+            "from": "Decoy Stall",
+            "to": "Hidden Passage"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Very Convincing Invitation",
+          "kind": "pitch",
+          "story": "The decoy stall needs an invitation so ordinary and tempting that whoever is casting the spell cannot resist investigating it. Tamsin suggests mentioning bells; she is, after all, a professional.",
+          "instructions": "Write a friendly, unsuspicious invitation luring the spellcaster to the decoy stall.",
+          "winText": "Write at least eight words, mention the decoy stall and the gathering, and make the invitation sound welcoming.",
+          "scale2": "For 2 players, provide the opening phrase ‘Come join us…’ and allow a shorter draft.",
+          "scale6": "For 6 players, have each player contribute one phrase, then combine them into one invitation.",
+          "meterReward": 12,
+          "why": "A welcoming invitation gives the friends a reason to draw someone towards the decoy stall without spoiling the Christmas spirit.",
+          "data": {
+            "prompt": "Invite someone to the decoy stall for a friendly Christmas gathering.",
+            "criteria": "At least eight words; mentions the decoy stall and a gathering; sounds warm and casual; does not mention the trap.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "Mara left the ballroom at 11:35 and did not return until 12:05—the only person missing when the clock stopped at 11:47. Tamsin confirms it: Mara slipped out with a book under her arm. Mara insists she was in the archive “reading, obviously.”",
+      "twist": "The invitation works too well: a frost-blue silhouette in a hooded cloak creeps to the decoy stall, lifts the biggest bell very gently, and slips away towards the lake, leaving a single silver thread snagged on the latch. When the friends look round, Mara is nowhere to be found.",
+      "vote": {
+        "question": "What should the friends do when the silhouette reaches the lake?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the silver thread together",
+            "outcome": "The friends take the hidden route as a group, keeping lanterns linked hand to hand.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Nim to scout ahead",
+            "outcome": "Nim returns with the thread, a mitten, and no explanation for the mitten.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Prepare a dramatic welcome speech",
+            "outcome": "Ivo drafts three versions; one includes a very long paragraph about hospitality.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Frost-Rune",
+      "zone": "lake",
+      "locationName": "The Moonbell Frozen Lake",
+      "ambience": "aurora",
+      "event": "Under a green-and-violet aurora, the lake shines like a great glass mirror, and every crack glows softly instead of breaking. Overnight, all four statues have slid gently down to the shore like guests arriving early for a party, eyes bright beneath their icy lashes. At the centre of the lake, the hooded figure kneels beside the stolen bell, ringing it again and again—and nothing happens.",
+      "recap": "At the shuttered market, the friends put Christmas Eve in order and found one guest missing at 11:47. A hooded figure took a bell from the decoy stall and slipped towards the lake, leaving a silver thread on the latch.",
+      "goal": "Cross the shifting ice, work out who is lying, and join Tamsin’s chant at the Moonbell Frozen Lake.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Across the Shifting Ice",
+          "kind": "maze",
+          "story": "The hooded figure looks up, startled, as the lake’s safe ice paths rearrange themselves. Reach the frost crystal at the centre before the carol’s last verse can be kept.",
+          "instructions": "Walk the ice maze to reach the frost crystal. Follow open paths; the glowing ice is safe, but dead ends send you back to the start.",
+          "winText": "Reach the frost crystal at the end of the maze.",
+          "scale2": "For 2 players, reduce the maze to 7 by 7 and reveal a safe opening route.",
+          "scale6": "For 6 players, use a 9-by-9 maze and split into scouts and route-callers.",
+          "meterReward": 15,
+          "why": "The safe paths across the glowing lake lead towards the place where the friends can finally face the spell together.",
+          "data": {
+            "size": 9,
+            "goalName": "Frost Crystal",
+            "goalAsset": "crystal"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One Lie in the Frost",
+          "kind": "fib",
+          "story": "On the shore, beside the four silent statues, the thawed guests each offer one statement about Christmas Eve. Only one fails to fit the clues the friends have uncovered.",
+          "instructions": "Choose the single lie among the four statements. Use the decoded rune message, the clock time, and the silver thread to decide.",
+          "winText": "Identify the one statement that the decoded rune message and earlier clues prove false.",
+          "scale2": "For 2 players, underline the time and object clues before choosing.",
+          "scale6": "For 6 players, have each pair examine one clue thread, then vote on the lie.",
+          "meterReward": 15,
+          "why": "Each suspect’s statement can be compared with details the friends have already gathered on their journey.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Ivo Bellweather",
+                "statement": "Ferdy always winds the clock at a quarter to midnight, so the spell struck at 11:47.",
+                "isLie": false
+              },
+              {
+                "name": "Orla Venn",
+                "statement": "Someone with a lantern crossed my garden towards the tower just before the clock stopped.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Sorrell",
+                "statement": "The silver thread on the decoy latch comes from a book tassel, not a mitten.",
+                "isLie": false
+              },
+              {
+                "name": "Mara Quill",
+                "statement": "I was in the archive at 11:47, reading, and never went near the tower.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Mara was missing from 11:35 to 12:05, her carol has lost its silver tassel, and the tassel turned up on the garden path to the tower. She read the Stillness Carol at the tower window at 11:47 on Christmas Eve, wishing this Christmas could be kept just as it was—and the carol took her literally. She never meant harm, and she has been trying to undo it every night since."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Thawing Bell Chant",
+          "kind": "rhythm",
+          "story": "The undoing needs a true bell-ringer, not a frantic one. Tamsin takes the stolen bell, begins the old thawing chant backwards, and the statues answer with tiny notes from inside the ice. The friends must keep the beat until the frost lets go.",
+          "instructions": "Tap with the beat of Tamsin’s chant. Keep time for 12 beats; hit at least 9 beats to break the spell.",
+          "winText": "Tap accurately on at least nine of the twelve beats.",
+          "scale2": "For 2 players, slow the chant and accept eight accurate taps.",
+          "scale6": "For 6 players, split the beats between players and keep a slightly faster tempo.",
+          "meterReward": 18,
+          "why": "Tamsin’s steady chant gives the friends a shared rhythm as they try to bring warmth back to the lake.",
+          "data": {
+            "song": "Tamsin’s Thawing Bell Chant",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        }
+      ],
+      "clue": "Mara confesses: she feared this was the last Christmas the friends would all gather at Gloamglass, so she read the Stillness Carol to keep it. The carol kept its verses instead—clock, reader, lamp, drum—and she has crept out every night trying to reverse it, which only ever made her more suspicious. With Tamsin’s bell and everyone’s beat, the keeping breaks and the statues begin to thaw.",
+      "twist": "Ferdy’s eyebrow thaws first, followed by a shower of tiny snowflakes and a very dignified sneeze. “Eleven forty-seven,” he says. “I was nearly finished.” Hester, Wendel and Bram thaw next; Bram’s drumstick lands neatly in a mug of cocoa. Mara apologises to everyone in turn, and the friends forgive her on one condition: she has to come back next Christmas, and the one after that.",
+      "vote": {
+        "question": "How should the friends celebrate after the spell is lifted?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold the gift swap and read the song together",
+            "outcome": "Everyone shares a small gift and takes turns reading, with generous snack breaks.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Give Mara the first cocoa and a fresh start",
+            "outcome": "Mara receives cocoa, forgiveness, and a new rule: no unsupervised rune-books.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Give the four thawed guests honorary scarves",
+            "outcome": "The friends wrap Ferdy, Hester, Wendel and Bram in the softest scarves in the manor. Ferdy says it is the least he deserves.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 Hearthglow or more, the friends break the Stillness Carol, thaw all four statues, and hold the gift swap beneath the dripping chandeliers. Hester reads the old carol aloud—just once, and with plenty of cocoa breaks—while Ferdy winds the clock to the right time and Nim sleeps on a pile of spare mittens. Mara’s gift to the group is a brand-new guest book with next year’s date already written in.",
+    "softLoseText": "Below 70 Hearthglow, the spell still breaks—but the friends reach the shore late, damp, and wearing several mismatched scarves. Every statue thaws, the cocoa is reheated, and Ferdy agrees the next gift swap should include a clock that does not need anyone standing next to it."
+  },
+  "rewards": [
+    "Frostglass Lantern: a teal-glowing lantern with swaying snowflake charms.",
+    "Chime of the Unfrozen: a small bell that plays the thawing chant when inspected.",
+    "Gloamglass Party Scarf: a soft blue-purple scarf patterned with tiny rune stitches.",
+    "Nim’s Mitten Collection: a comical backpack cosmetic with one mitten peeking out."
+  ]
+}

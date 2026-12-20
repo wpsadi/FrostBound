@@ -1,0 +1,862 @@
+{
+  "id": 93,
+  "title": "The Black-Ribbon Gift",
+  "theme": "dark",
+  "tagline": "Old friends, five uncanny parcels—and one very long night before Christmas.",
+  "setting": {
+    "name": "Gloamglass Manor",
+    "description": "A warm old manor above a snowbound village, where candlelight trembles on blue window-frost, floorboards mutter after midnight, and the annual friends’ gift swap has acquired five extra parcels tied with black ribbon."
+  },
+  "hook": "You and your friends have gathered at Gloamglass Manor for Christmas, cocoa, and the annual gift swap. Then five black-ribbon parcels appear—though nobody admits to bringing them—and the brass bell inside the first rings without being touched. By dawn, one friend is sleeping inside a vivid Christmas dream, perfectly safe but impossible to wake. Follow the paper trail, find who is sending the enchanted gifts, and bring everyone back before the manor’s midnight celebration.",
+  "premise": {
+    "who": "You and your friends have gathered at Gloamglass Manor for Christmas, cocoa, and your annual gift swap. Snow quilts the village below while candlelight trembles on the windows—and five extra parcels tied with black ribbon wait beneath the tree.",
+    "stakes": "A bell rings by itself, and one friend is soon asleep inside a vivid Christmas dream, safe but impossible to wake. If you fail, the dreamers may miss the midnight celebration and your gift swap will be short several very important people.",
+    "goal": "Across five days, follow the strange parcels’ trail through the manor, market, and snowy woods. Piece together the mystery, bring the dreamers home, and make room for everyone at Christmas."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A3A",
+    "accent": "#7754A6",
+    "glow": "#70F2D2"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frostmarked Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once per day, ask the manor’s old lantern for a free hint on any activity; its glow points towards one useful detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like a gentle nudge when a puzzle gets foggy.",
+      "storyRole": "You’re the friend who looks for the helpful glimmer when everyone else is squinting at a puzzle. In a manor full of murmuring floorboards, you know a little light can make a clue feel less gloomy."
+    },
+    {
+      "id": "parlor-host",
+      "name": "Parlour Host",
+      "ability": "Once per day, ask three extra questions of the day’s NPCs; they’ll share what they know without charging cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "🫖",
+      "bestFor": "Players who enjoy interviews, gossip, and character details.",
+      "storyRole": "You’re the group’s gracious question-asker, able to make a chat feel like a warm parlour rather than an interrogation. Your knack matters when each visitor has a story and the cocoa is worth sharing."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want a reliable boost for the whole group.",
+      "storyRole": "You’re the friend who remembers that even brave investigators need cocoa and a moment by the fire. When the night stretches long, your steady care helps the whole group keep its warmth."
+    },
+    {
+      "id": "clue-keeper",
+      "name": "Clue Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board so the group can compare details later.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting and organising evidence.",
+      "storyRole": "You’re the group’s collector of careful notes, snapshots, and details that might otherwise vanish into the fog. Your knack gives everyone a shared place to compare what they’ve noticed."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the Hearthwarmth reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who relish patterns and musical timing.",
+      "storyRole": "You’re the friend who hears patterns in a jumble of taps, chimes, and creaks. With a bell and a mystery in the air, your sense of rhythm could help the group find its way."
+    },
+    {
+      "id": "window-watcher",
+      "name": "Window Watcher",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🦉",
+      "bestFor": "Players who like searching quickly and spotting small details.",
+      "storyRole": "You’re the sharp-eyed friend who spots a flicker at the window or a detail tucked behind the Christmas clutter. In a manor of shadows and frosted glass, looking twice is a useful habit."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "merrit-vale",
+      "name": "Merrit Vale",
+      "title": "Manor caretaker",
+      "personality": "Fussy, kind, and secretly sentimental about every chipped teacup.",
+      "speechStyle": "Begins sentences with “Now, then,” and corrects his own exaggerations.",
+      "knowledge": "He found the five black-ribbon gifts outside the parlour after the swap began. The ribbon smelled faintly of cloves, and the tags were written with silver ink.",
+      "secret": "He has been sneaking the manor’s creaky nutcracker into different rooms to frighten himself less while making rounds.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Now, then, Merrit Vale tends Gloamglass Manor and fusses over its chipped teacups as carefully as its guests. You know him as the caretaker who keeps the old house ready for your Christmas gatherings.",
+      "wants": "He wants the manor and its Christmas traditions to feel welcoming, though he worries the old place may be getting too creaky for a proper celebration.",
+      "look": {
+        "kind": "human",
+        "primary": "#49617B",
+        "secondary": "#C8B6A0",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tamsin-quill",
+      "name": "Tamsin Quill",
+      "title": "Village paper seller",
+      "personality": "Curious, theatrical, and never happier than when explaining paper grain.",
+      "speechStyle": "Speaks in delighted whispers, then loudly says “Aha!”",
+      "knowledge": "The black paper is old stock from her market stall, but the distinctive silver snowflake watermark was made with a hand-carved block. She sold that block years ago to a manor apprentice.",
+      "secret": "She has been writing anonymous compliments to the village’s shopkeepers and leaving them in their mailboxes.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the village market, Tamsin Quill can turn a scrap of paper into a theatrical whisper, then punctuate it with a booming “Aha!” Her stall sells the paper and the news that travel through the village, often in the same parcel.",
+      "wants": "She wants the village’s Christmas market to feel lively and full of good stories, not just snow and shuttered stalls.",
+      "look": {
+        "kind": "human",
+        "primary": "#3A6F78",
+        "secondary": "#E8C3D0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "orin-pike",
+      "name": "Orin Pike",
+      "title": "Night watchman",
+      "personality": "Brave in theory, jumpy around puppets, and generous with biscuits.",
+      "speechStyle": "Adds “probably” to confident statements and makes tiny drumrolls with his fingers.",
+      "knowledge": "The dreamer’s pocket watch chimed three short notes, then two long ones. He saw a silver thread caught on the attic latch and a shadow with branching antlers, though there are no deer in the manor.",
+      "secret": "He has been practising a dramatic ghost story for the party and is embarrassed that his lantern keeps giving him away.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Night watchman Orin Pike makes tiny drumrolls with his fingers and adds “probably” to even his boldest claims. He is an old friend from his rounds around the manor, where he keeps an eye on the lamps and late-night visitors.",
+      "wants": "He wants everyone to feel safe through the long Christmas night, and hopes his watch will stay quieter than his imagination.",
+      "look": {
+        "kind": "human",
+        "primary": "#39506E",
+        "secondary": "#D6A64F",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The manor’s magpie",
+      "personality": "Bright-eyed collector of buttons, shiny crumbs, and other people’s unfinished sentences.",
+      "speechStyle": "Repeats the last interesting word, then cackles: “Shiny!”",
+      "knowledge": "Pip saw someone carry black paper towards the woods, and heard them mutter, “Not the bell again.” A silver thread was snagged on a pine branch.",
+      "secret": "Pip has been stealing buttons from coats and arranging them in a perfect little moon on the windowsill.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip, the manor’s bright-eyed magpie, collects buttons and shiny crumbs—and repeats the last interesting word with a cackle. Around the manor, Pip treats unfinished sentences as a sort of snack.",
+      "wants": "Pip wants the best little treasures for the windowsill collection, preferably without anyone noticing what has gone missing.",
+      "look": {
+        "kind": "animal",
+        "primary": "#242936",
+        "secondary": "#67C7BB",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "edda-wren",
+      "name": "Edda Wren",
+      "title": "Apprentice toymaker",
+      "personality": "Inventive, apologetic, and unable to leave a clockwork object alone.",
+      "speechStyle": "Uses careful, short sentences; when nervous, says “That’s not ideal.”",
+      "knowledge": "She carved a snowflake printing block for a friend years ago. The silver thread used in the enchanted gifts is from a spool kept in the manor’s old toy workshop. A waking chant can call dreamers home if its beat is steady.",
+      "secret": "She has been repairing the ballroom’s old toy train as a surprise for the party, and hid its missing gear in a cookie tin.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Edda Wren, an apprentice toymaker, speaks in careful short sentences and says “That’s not ideal” whenever a clockwork contraption gets ideas of its own. You first got to know her through the manor’s toys and the village’s Christmas preparations.",
+      "wants": "She wants the toys to behave beautifully for Christmas and worries that one small fault can spoil a whole afternoon.",
+      "look": {
+        "kind": "human",
+        "primary": "#744B69",
+        "secondary": "#A9D8D0",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "The frostbound house spirit",
+      "personality": "A harmless, ancient spirit who loves dramatic entrances and warm socks.",
+      "speechStyle": "Whispers grandly, then ruins the mood with a practical question.",
+      "knowledge": "The gifts carry a dream-spell, not a harmful one. The spell loosens when the giver willingly rings the old bell and joins the waking chant.",
+      "secret": "Nim has been leaving warm socks on the radiator because the manor’s draughts keep complaining about cold toes.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Nim, the frostbound house spirit, whispers grandly before asking something wonderfully practical, often while wearing a warm sock. You know Nim as the harmless, ancient presence who drifts through Gloamglass Manor.",
+      "wants": "Nim wants a cosy Christmas for everyone in the house, especially anyone whose toes might be getting cold.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#A2F4E9",
+        "secondary": "#7F79B8",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Mistletoe Menace",
+    "pranks": [
+      "Replace one cocoa spoon with a tiny wooden spoon and insist it is “for delicate sipping.”",
+      "Turn every portrait slightly towards the nearest plate of biscuits.",
+      "Leave a trail of paper snowflakes that ends at a mirror with a moustache drawn in steam.",
+      "Put a knitted hat on the creaky nutcracker and announce it has been promoted to doorman."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Five Parcels Too Many",
+      "zone": "cottage",
+      "locationName": "The Candlelit Parlour",
+      "ambience": "night",
+      "event": "Snow presses its face to the parlour windows, turning the frost into lace while cocoa steam curls above six mismatched mugs. You draw names for the friends’ gift swap—then five black-ribbon parcels appear beneath the tree, and the little brass bell inside one rings all by itself. Somewhere upstairs, a floorboard answers with a slow, deliberate creak.",
+      "goal": "Inspect the gift-swap tags, search the parlour for the black-ribbon parcels, and discover what the bell’s warning means.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Tags Beneath the Wax",
+          "kind": "match",
+          "story": "Each ordinary gift tag has a wax seal hiding its recipient’s name. Match the friend’s distinctive tag to the person it was made for before the black parcels get mixed in.",
+          "instructions": "Drag each tag description to the recipient it describes. Every pair has one clear link.",
+          "winText": "Match every distinctive tag to its intended friend.",
+          "scale2": "For 2 players, show four pairs at a time and allow extra time to discuss them.",
+          "scale6": "For 6 players, split into tag teams and solve all pairs at once.",
+          "meterReward": 8,
+          "why": "The ordinary gift tags may help you sort the familiar celebration from the parcels nobody remembers bringing.",
+          "data": {
+            "theme": "Gift-swap tags and their recipients",
+            "pairs": [
+              {
+                "a": "A tag with a tiny painted moon",
+                "b": "The friend who stays up to watch the stars"
+              },
+              {
+                "a": "A tag with a stitched pawprint",
+                "b": "The friend who carries biscuits for Pip"
+              },
+              {
+                "a": "A tag with a crooked little clock",
+                "b": "The friend who is always five minutes late"
+              },
+              {
+                "a": "A tag with a painted cocoa mug",
+                "b": "The friend who insists cinnamon fixes everything"
+              },
+              {
+                "a": "A tag with a silver pinecone",
+                "b": "The friend who collects forest keepsakes"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Parlour Search: Five Black Parcels",
+          "kind": "hidden",
+          "story": "The parlour is crowded with quilted cushions, brass candlesticks, stacked books, and a toy train that keeps making one hopeful click. Find the five enchanted parcels hidden among the Christmas clutter.",
+          "instructions": "Search the room and highlight the named objects. Find all five black-ribbon gifts; ordinary decorations are decoys.",
+          "winText": "Find all five black-ribbon presents.",
+          "scale2": "For 2 players, reveal one extra highlight and reduce the number of distracting clutter objects.",
+          "scale6": "For 6 players, search separate sides of the room at once; add more clutter and keep the same five targets.",
+          "meterReward": 8,
+          "why": "Finding all five parcels will show the group just how far the strange gifts have slipped into the cosy parlour clutter.",
+          "data": {
+            "room": "A candlelit parlour with a frosted bay window, sagging armchair, cocoa tray, and a toy train circling the rug.",
+            "items": [
+              {
+                "name": "Black-ribbon parcel by the piano bench",
+                "asset": "present"
+              },
+              {
+                "name": "Black-ribbon parcel tucked behind the curtain",
+                "asset": "present"
+              },
+              {
+                "name": "Black-ribbon parcel beneath the quilt",
+                "asset": "present"
+              },
+              {
+                "name": "Black-ribbon parcel beside the cold fireplace",
+                "asset": "present"
+              },
+              {
+                "name": "Black-ribbon parcel inside the toy chest",
+                "asset": "present"
+              },
+              {
+                "name": "Brass handbell on the mantle",
+                "asset": "bell"
+              },
+              {
+                "name": "Red mitten on the settee",
+                "asset": "mitten"
+              },
+              {
+                "name": "Silver ornament on the tree",
+                "asset": "ornament"
+              },
+              {
+                "name": "Blue mug on the cocoa tray",
+                "asset": "mug"
+              },
+              {
+                "name": "Pinecone in the flowerpot",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Bell’s Warning",
+          "kind": "riddle",
+          "story": "A rhyme has been tucked beneath the black gift’s wax seal; its ink smells like cloves and its last line is underlined twice. Read it aloud, then type the answer that explains the bell’s warning.",
+          "instructions": "Solve the short riddle and type your answer. The rhyme points to what the bell is trying to wake, not to a person.",
+          "winText": "Name what the bell is warning the friends about.",
+          "scale2": "For 2 players, the rhyme’s key phrase glows after a longer pause.",
+          "scale6": "For 6 players, each player can suggest one answer before the group locks in its guess.",
+          "meterReward": 7,
+          "why": "The rhyme beneath the wax seal may explain why the untouched bell rang in the first place.",
+          "data": {
+            "riddle": "I close no door, yet hold you fast; I paint a world that cannot last. Shut eyes behold my glowing scene; a bell may call you through my seam. What am I?",
+            "answer": "dream",
+            "accept": [
+              "dream",
+              "a dream",
+              "the dream",
+              "dreams",
+              "dreaming",
+              "sleeping dream",
+              "dream spell",
+              "a dream spell",
+              "sleeping spell",
+              "a sleeping spell"
+            ],
+            "hint": "It is a place your mind visits while your body rests."
+          }
+        }
+      ],
+      "clue": "The black paper bears a repeating silver snowflake, and the first bell-note makes the nearest flame lean towards the attic stairs. Merrit confirms the parcels appeared after the gift swap began.",
+      "twist": "Upstairs, a pocket watch starts chiming through the floorboards: three quick notes, then two long ones. When the friends rush to the attic, one of them is asleep beneath the observatory’s glass dome, smiling at a snow that falls only in their dream.",
+      "vote": {
+        "question": "Where should the group investigate first at dawn?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The frost-rimed attic observatory",
+            "outcome": "Follow the chiming watch and check the dreamer’s room before the trail goes cold.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "The old manor toy workshop",
+            "outcome": "Search for silver thread and the hands that know how to make a bell ring.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "The parlour’s creaky nutcracker",
+            "outcome": "Interrogate the nutcracker. It says nothing, but its new hat is very dashing.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Dream Behind the Glass",
+      "zone": "tower",
+      "locationName": "The Frost-Rimed Attic Observatory",
+      "ambience": "fog",
+      "event": "Fog presses against the observatory panes, and the brass telescope wears a furry rim of ice. One friend sleeps safely beneath the star chart, smiling as if a snowman just told an excellent joke; their pocket watch repeats three quick chimes and two long ones. Orin keeps watch with a lantern and whispers that the dream has a visitor wearing a cracked bell. He found a silver thread snagged on the attic latch, and glimpsed a shadow with branching antlers—though no deer live in the manor.",
+      "recap": "Five black-ribbon parcels appeared beneath the tree, and the bell rang without a touch. A rhyme pointed towards a dream; then a pocket watch chimed three quick notes and two long ones as one friend fell asleep beneath the observatory dome.",
+      "goal": "Study the pocket watch, compare the clues about the sleeper, and sketch what the dreamer has seen.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Pocket-Watch Echo",
+          "kind": "sequence",
+          "story": "The sleeper’s watch repeats a chiming pattern whenever the dreamer turns beneath the quilt. Listen closely; the exact sequence may be the first thread leading home.",
+          "instructions": "Watch and listen to the growing pattern, then repeat it in order without missing a note.",
+          "winText": "Repeat the chiming pattern through all rounds.",
+          "scale2": "For 2 players, begin with a shorter pattern and give extra replay time.",
+          "scale6": "For 6 players, divide the pattern into shared turns; add one extra round and shorten the response timer slightly.",
+          "meterReward": 10,
+          "why": "The watch’s recurring chime may offer a pattern the friends can remember as they search for a way home.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "What Wakes a Dreamer?",
+          "kind": "quiz",
+          "story": "Orin lays out his watch notes beside the frost-fogged window. Answer questions about the clues and the friends’ accounts to work out what may wake the sleeper.",
+          "instructions": "Choose one answer for each question. Use the clues already found: the bell’s rhyme, the watch’s pattern, and what Orin saw.",
+          "winText": "Answer at least four of the five questions correctly.",
+          "scale2": "For 2 players, allow unlimited discussion and reveal one question’s clue before answering.",
+          "scale6": "For 6 players, split into small teams to answer separate questions, then compare before submitting.",
+          "meterReward": 8,
+          "why": "Putting Orin’s account beside the earlier clues can help the group make sense of the sleeping friend’s strange situation.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the rhyme say the bell could call someone through?",
+                "options": [
+                  "A dream’s seam",
+                  "A locked cellar",
+                  "A snowdrift",
+                  "A mirror’s frame"
+                ],
+                "answer": 0,
+                "explain": "The rhyme says the bell may call you through a dream’s seam."
+              },
+              {
+                "q": "How many quick chimes came before the two long notes?",
+                "options": [
+                  "One",
+                  "Two",
+                  "Three",
+                  "Four"
+                ],
+                "answer": 2,
+                "explain": "The watch chimed three quick notes, then two long ones."
+              },
+              {
+                "q": "What was caught on the attic latch?",
+                "options": [
+                  "A red ribbon",
+                  "Silver thread",
+                  "A feather",
+                  "A pine needle"
+                ],
+                "answer": 1,
+                "explain": "Orin saw silver thread on the latch."
+              },
+              {
+                "q": "What unusual shape did Orin glimpse in the dream visitor’s shadow?",
+                "options": [
+                  "A crown",
+                  "An anchor",
+                  "Branching antlers",
+                  "A pair of wings"
+                ],
+                "answer": 2,
+                "explain": "The shadow had branching antlers, though there are no deer in the manor."
+              },
+              {
+                "q": "What did the black parcels have in common?",
+                "options": [
+                  "They were tied with black ribbon",
+                  "They contained candles",
+                  "They had blue seals",
+                  "They were all addressed to Merrit"
+                ],
+                "answer": 0,
+                "explain": "Every strange parcel had black ribbon."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Sketch the Dream Visitor",
+          "kind": "sketch",
+          "story": "The dreamer murmurs about a masked figure stepping between snow-laden fir trees. Use the description from the dream and Orin’s account to draw what the friends saw.",
+          "instructions": "Draw the masked visitor: eerie and theatrical, not a creature threatening anyone.",
+          "winText": "Include a mask, a cracked bell, silver thread, and an antlered shadow.",
+          "scale2": "For 2 players, the judge accepts simpler shapes and gives a longer drawing window.",
+          "scale6": "For 6 players, let everyone add a feature to one shared sketch; the judge checks the combined drawing.",
+          "meterReward": 8,
+          "why": "A shared sketch gives the friends a clearer picture of the figure appearing in the dream.",
+          "data": {
+            "subject": "A masked figure in a snowy dream",
+            "features": [
+              "A clearly visible mask",
+              "A cracked bell",
+              "Silver thread",
+              "A branching antler-shaped shadow"
+            ]
+          }
+        }
+      ],
+      "clue": "The mask in the dream is stitched with silver thread. Tamsin’s silver snowflake watermark was made from a hand-carved block, and she remembers selling that block to a manor apprentice.",
+      "twist": "The dreamer’s watch stops chiming when someone hums the three-short, two-long pattern. A thin trail of black paper slips under the attic door and drifts towards the shuttered market.",
+      "vote": {
+        "question": "How should the friends follow the new paper trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Go to Tamsin’s market stall",
+            "outcome": "Ask about the snowflake watermark and the block she sold.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Take the watch to Edda’s workshop",
+            "outcome": "Let the toymaker inspect the silver thread and the stubborn chime mechanism.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask the sleeping friend to dream louder",
+            "outcome": "The friend snores once, with admirable projection, but offers no new clue.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Paper in the Empty Stalls",
+      "zone": "market",
+      "locationName": "The Shuttered Christmas Market",
+      "ambience": "dusk",
+      "event": "The market’s striped awnings sag under snow, and the stalls creak like a choir warming up badly. Silver snowflakes wink on scraps of black paper that flutter between empty baskets, while Pip the magpie hops along a sign and repeats, “Not the bell again!” At the far end, one stall’s shutter bears a fresh scratch shaped like half a snowflake.",
+      "recap": "In the observatory, the dreamer’s watch repeated its curious chime, and Orin described a visitor glimpsed in the dream. Tamsin remembered the history of a snowflake printing block; now black paper has drifted towards the shuttered market.",
+      "goal": "Sort the market scraps, read the snowflake message, and find a connected way through the shuttered stalls.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "A Trail in Four Colours",
+          "kind": "sort",
+          "story": "The friends recall four scraps on the market trail, each marked with one colour. Put the scraps in the order they were seen: white appeared first, then blue, then red, then silver.",
+          "instructions": "Drag the scraps into the stated order of discovery, from first to last. The colour sequence is given by the friends’ eyewitness notes.",
+          "winText": "Place every scrap in the order the friends saw it.",
+          "scale2": "For 2 players, leave the first scrap already placed and give extra sorting time.",
+          "scale6": "For 6 players, assign one or two scraps to each player, then assemble the full order together.",
+          "meterReward": 7,
+          "why": "Ordering the four coloured scraps will give the friends a shared account of how the paper trail unfolded.",
+          "data": {
+            "prompt": "Order the scraps by the trail’s discovery sequence: white first, blue second, red third, silver fourth.",
+            "items": [
+              "White snowflake scrap",
+              "Blue snowflake scrap",
+              "Red snowflake scrap",
+              "Silver snowflake scrap"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Snowflake Message",
+          "kind": "cipher",
+          "story": "Under the market’s frost, the repeating snowflake pattern forms a message. Tamsin says the carved block printed a phrase that pointed to the next place on the trail.",
+          "instructions": "Decode the message: it’s reversed, so read the letters backwards.",
+          "winText": "Decode the snowflake message and find the next place on the trail.",
+          "scale2": "For 2 players, reveal whether the message is a place or an instruction after one attempt.",
+          "scale6": "For 6 players, let teams decode separately, then compare answers before submitting.",
+          "meterReward": 10,
+          "why": "The repeating snowflake print carries a message that may point beyond the empty market.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CHECK THE MILL",
+            "hint": "The printed letters run backward, one by one."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Stallway Switchback",
+          "kind": "route",
+          "story": "The market stalls have shifted in the thickening fog, leaving only movable panels of path between the shutters. Turn the path tiles until the trail joins the starting stall to the shuttered paper mill.",
+          "instructions": "Rotate or slide the tiles to link the Starting Stall to the Paper Mill.",
+          "winText": "Connect the Starting Stall to the Paper Mill with an unbroken path.",
+          "scale2": "For 2 players, use a smaller, simpler board and allow more moves.",
+          "scale6": "For 6 players, divide the board into zones and give the group a slightly larger grid.",
+          "meterReward": 10,
+          "why": "With the market stalls shifted in the fog, a continuous route is needed to follow the trail without losing it.",
+          "data": {
+            "gridSize": 4,
+            "from": "Starting Stall",
+            "to": "Paper Mill"
+          }
+        }
+      ],
+      "clue": "Tamsin recognises the silver snowflake as a print from her old block, sold to a manor apprentice. The black paper came from her stall; the silver thread did not. Pip saw the paper carried towards the woods.",
+      "twist": "At the market’s edge, the friends find a scrap that reads “NOT THE BELL AGAIN,” in Edda’s neat, square lettering. It is not proof of guilt—but the phrase matches what Pip heard, and the woods now glow faintly between the pines.",
+      "vote": {
+        "question": "Which lead deserves the group’s attention?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Pip’s trail into the pine woods",
+            "outcome": "The silver thread on the branches may lead to whoever is carrying the next gift.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question Edda about the handwriting",
+            "outcome": "Ask the apprentice why her note was beside the paper trail, without deciding she is guilty yet.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Accuse the market’s loudest shutter",
+            "outcome": "It creaks in protest. The shutter has an airtight alibi: it is a shutter.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Gift in the Pines",
+      "zone": "forest",
+      "locationName": "The Pine Woods Beyond the Village",
+      "ambience": "blizzard",
+      "event": "Snow hushes the woods until every footstep sounds like a secret being told. A second friend has vanished from the trail—not harmed, but tucked into an enchanted sleep somewhere ahead—and a black-ribbon parcel bobs along between the trees, carried by an unseen courier. Nim appears beside a pine with a warm sock on one hand and warns that clove, pine resin, and a pinch of salt can soften the spell.",
+      "recap": "At the market, a printed message and a trail of coloured scraps led the group through the empty stalls. Pip’s account pointed towards the woods, where black paper and the silver-thread trail continued among the pines.",
+      "goal": "Reach the courier’s cabin, prepare Nim’s warding sachet, and keep the harmless red parcels safe in the flurry.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Through the Snow-Choked Maze",
+          "kind": "maze",
+          "story": "The parcel courier is heading for a hidden cabin, and the woods’ familiar paths have been scrambled by fog and enchantment. Reach the courier before the black parcel disappears from view.",
+          "instructions": "Walk the maze from the forest entrance to the courier’s cabin before time runs out.",
+          "winText": "Reach the courier’s cabin at the far end of the maze.",
+          "scale2": "For 2 players, use a smaller maze with extra time and clearer path markers.",
+          "scale6": "For 6 players, assign path-finding turns to teams; add a few detours and shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The scrambled woodland paths stand between the friends and the courier’s cabin, where the trail may come into focus.",
+          "data": {
+            "size": 7,
+            "goalName": "Courier’s Cabin",
+            "goalAsset": "candle"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Nim’s Warding Sachet",
+          "kind": "mix",
+          "story": "Nim’s warning is precise, despite the sock puppet: clove, pine resin, and salt will soften the parcel’s enchantment. Gather just those ingredients from the keeper’s basket; the lookalikes are clever, but not that clever.",
+          "instructions": "Choose the ingredients named in Nim’s warning. Select exactly clove, pine resin, and salt; the other items are tempting decoys.",
+          "winText": "Choose clove, pine resin, and salt—and nothing else.",
+          "scale2": "For 2 players, show fewer decoys and allow a second look at the warning.",
+          "scale6": "For 6 players, each teammate can inspect one ingredient; add extra decoys to the basket.",
+          "meterReward": 10,
+          "why": "Nim’s precisely chosen ingredients may soften the parcel’s enchantment and make the forest route safer.",
+          "data": {
+            "prompt": "Make Nim’s warding sachet using only the ingredients from the warning.",
+            "clue": "Nim said: “Clove for the nose, pine resin for the trees, salt for the old spell. Three things; no more.”",
+            "ingredients": [
+              {
+                "name": "Clove",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Salt",
+                "asset": "shard",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Sugar crystals",
+                "asset": "crystal",
+                "correct": false
+              },
+              {
+                "name": "Blue ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "Rosemary",
+                "asset": "feather",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Parcels in the Flurry",
+          "kind": "catch",
+          "story": "The courier’s basket has tipped, sending wrapped parcels tumbling through the blizzard. Catch the harmless red parcels before they land, but dodge every black-ribbon parcel—the warding sachet is not ready for another spell.",
+          "instructions": "Catch the red presents as they fall and avoid the black-ribbon parcels. Reach the target number of catches before time expires.",
+          "winText": "Catch at least 12 red presents without catching black-ribbon parcels.",
+          "scale2": "For 2 players, slow the fall and give extra time to reach the target.",
+          "scale6": "For 6 players, split into catching lanes and use a shorter timer with more falling items.",
+          "meterReward": 10,
+          "why": "The tumbling parcels make it important to protect the ordinary gifts while keeping clear of the black-ribbon ones.",
+          "data": {
+            "catchItem": "present",
+            "avoidItem": "ribbon",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "The intercepted parcel contains silver thread from the manor toy workshop. Edda admits she made the snowflake block years ago and gave it to a friend, but says someone has taken thread from her workshop spool.",
+      "twist": "The two dreamers’ voices echo together from somewhere beyond the trees, humming three short notes and two long ones. The intercepted parcel’s tag bears no name, but beneath its seal is one tiny letter: E.",
+      "vote": {
+        "question": "What should the friends do with the intercepted parcel?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it sealed and bring it to the ballroom",
+            "outcome": "Preserve the evidence and give the group a chance to confront the giver together.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Use Nim’s sachet to neutralise it now",
+            "outcome": "Soften its enchantment, then carry the harmless parcel back for evidence.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give it to Pip to inspect",
+            "outcome": "Pip pecks the ribbon once, declares “Shiny!” and tries to fly away with the tag.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Waking-Word Christmas",
+      "zone": "hall",
+      "locationName": "Gloamglass Manor’s Grand Ballroom",
+      "ambience": "aurora",
+      "event": "The ballroom glows beneath ribbons of teal aurora, and candles make every mask on the wall look as if it is about to tell a joke. The dreamers’ reflections shimmer in the old mirror while the friends lay out the evidence: silver thread from Edda’s workshop, the apprentice-made snowflake block, and a note in her square handwriting. Tonight, the truth must be spoken kindly, the waking chant kept steady, and the gift swap finished with everyone back at the table.",
+      "recap": "In the pine woods, Nim offered a way to soften the spell, and the friends intercepted a parcel carrying silver thread. The dreamers’ voices echoed the watch’s rhythm, while a tiny letter on the parcel’s tag pointed the group back to the manor.",
+      "goal": "Compare the suspects’ accounts, keep the waking chant steady, and appeal to Edda to help the dreamers return.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "One Story Cannot Fit",
+          "kind": "fib",
+          "story": "Each suspect explains what they know about the paper trail. Compare their claims with the clues gathered over the last four days; exactly one account contradicts the evidence.",
+          "instructions": "Read each statement and identify the single lie. Use the snowflake block’s history, the silver thread, and Pip’s report to check the claims.",
+          "winText": "Identify the one account the evidence proves false.",
+          "scale2": "For 2 players, show the earlier clues beside each statement and allow extra comparison time.",
+          "scale6": "For 6 players, have teams check different clues, then agree on the one contradicted statement.",
+          "meterReward": 12,
+          "why": "Comparing each account with the clues gathered so far will help the group decide which story does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Merrit Vale",
+                "statement": "I found the black parcels after the gift swap began; I did not print their paper.",
+                "isLie": false
+              },
+              {
+                "name": "Tamsin Quill",
+                "statement": "I sold the snowflake block to a manor apprentice years ago.",
+                "isLie": false
+              },
+              {
+                "name": "Orin Pike",
+                "statement": "I saw silver thread at the attic latch and heard the watch chime three quick notes, then two long ones.",
+                "isLie": false
+              },
+              {
+                "name": "Edda Wren",
+                "statement": "I never made a snowflake printing block, and I have no idea why silver thread is missing.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Edda is the giver. She made the snowflake block, as Tamsin’s account and the market print prove, and she took silver thread from her own workshop spool. She meant to force a dramatic reunion after a lonely winter, but the dream-spell trapped two friends longer than she intended. The spell can be undone only if she joins the waking chant and rings the old bell."
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Three-Short, Two-Long Chant",
+          "kind": "rhythm",
+          "story": "The friends arrange the old brass bell beside the ballroom mirror. The waking chant must keep the pocket watch’s pattern: three short beats, then two long ones, repeated until the dreamers hear their way home.",
+          "instructions": "Tap along to the steady, gentle beat. Follow the pulse; don’t tap as fast as you can.",
+          "winText": "Tap accurately on at least 12 of the 16 beats.",
+          "scale2": "For 2 players, slow the chant and allow a few extra beats to practise.",
+          "scale6": "For 6 players, let players take turns across the pattern; use a slightly faster beat.",
+          "meterReward": 15,
+          "why": "The watch’s three-short, two-long pattern is the beat the dreamers need to hear across the mirror.",
+          "data": {
+            "song": "Three short, two long, wake and come along",
+            "beats": 16,
+            "required": 12,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "An Appeal Across the Mirror",
+          "kind": "pitch",
+          "story": "Edda stands before the mirror, shoulders hunched, while the dreamers’ reflections wait on its far side. Speak to her as a friend: name the harm, offer a way to repair it, and make room for her to choose to help.",
+          "instructions": "Write an appeal to Edda: name the friends’ harm or fear, offer forgiveness or support, ask her to ring the bell and join the chant.",
+          "winText": "Write at least 20 words that name the harm, offer support, and ask Edda to help undo the spell.",
+          "scale2": "For 2 players, accept a shorter 12-word appeal and give more drafting time.",
+          "scale6": "For 6 players, build one shared appeal with each player contributing a phrase; keep the same criteria.",
+          "meterReward": 12,
+          "why": "A kind, honest appeal gives Edda room to help bring the dreamers home and return everyone to the celebration.",
+          "data": {
+            "prompt": "Appeal to Edda as a friend, asking her to help bring the dreamers home.",
+            "criteria": "The appeal acknowledges that the friends were frightened or harmed, offers a path to make things right, and asks Edda to ring the bell and join the waking chant. Keep the tone warm and non-threatening.",
+            "minWords": 20
+          }
+        }
+      ],
+      "clue": "Edda confesses: she sent the enchanted gifts because she wanted the friends to experience one perfect, shared dream after a year of everyone being busy. She did not mean to trap anyone; she will ring the bell and help wake them.",
+      "twist": "Edda rings the cracked bell and joins the chant—three short notes, then two long—while the friends tap the rhythm against the ballroom floor. The mirror’s frost melts into clear glass, and both dreamers step out blinking, wearing the same ridiculous snowman grin. The toy train begins circling the party table, carrying a tray of cocoa as if it has always had that job.",
+      "vote": {
+        "question": "How should the friends welcome everyone back into the celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Edda to help finish the gift swap",
+            "outcome": "Edda makes a sincere apology, the group accepts her help, and each friend chooses a parcel only after checking its tag together.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let the dreamers pick the first song",
+            "outcome": "They choose the waking chant again, because apparently it is catchy, and the ballroom becomes a chorus of delighted groans.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a solemn ceremony for the cracked bell",
+            "outcome": "The bell receives a tiny knitted scarf and an honorary seat at the table. It remains very quiet, but looks pleased.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthwarmth, the friends wake everyone, mend the cracked bell with Edda’s help, and finish the gift swap beneath the aurora-lit windows. Edda apologises, the group accepts her back into the circle, and the party lasts until the toy train runs out of biscuits.",
+    "softLoseText": "Below 70 Hearthwarmth, the friends still break the dream-spell and bring everyone home; it simply takes extra cocoa, several wrong notes, and a very patient bell. The celebration begins late, the dreamers wake laughing, and the friends promise to solve the next mystery before the kettle boils over."
+  },
+  "rewards": [
+    "Black-Ribbon Bell ornament for the shared manor board",
+    "Aurora-thread scarf cosmetic",
+    "Gloamglass ballroom lantern trail",
+    "Sleepy Snowman grin portrait frame"
+  ]
+}

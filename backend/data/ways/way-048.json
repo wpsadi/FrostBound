@@ -1,0 +1,790 @@
+{
+  "id": 48,
+  "title": "The Cookie Jar Footprints",
+  "theme": "light",
+  "tagline": "A vanished cookie jar, a trail of tiny prints, and one very puzzled baker—can your crew solve it before the Christmas cookie party?",
+  "setting": {
+    "name": "Pinewhistle Village",
+    "description": "A snug mountain village where friends gather for Christmas beneath lantern-strung eaves. At the heart of the mystery is Juniper House, home of beloved baker and party host Bellamy Bramble; its kitchen smells of orange peel, browned butter, and cocoa, and its old clock tower makes a lopsided tick whenever it snows."
+  },
+  "hook": "On the morning of the village cookie party, Bellamy Bramble’s famous blue cookie jar is found empty, with tiny bootprints circling the flour-dusted kitchen floor. The jar itself has vanished, and a note in crooked icing points towards the woods. Four friends have plausible explanations, one has a secret, and the prints seem to change size whenever anyone looks away. Find the jar, discover who ate the midnight cookies, and get the party ready before the last kettle boils dry.",
+  "premise": {
+    "who": "You and your friends are gathered in Pinewhistle Village for Christmas, where lanterns warm the snowy eaves and Bellamy Bramble is hosting the village cookie party at Juniper House.",
+    "stakes": "If you fall short, the party may start late and the cookie jar may stay missing a little longer. The friends still have cocoa, garlands, and one very flustered baker to look after.",
+    "goal": "Across five days, follow the mystery through kitchen, woods, market, and attic, then bring your friends together for a kind reveal and a Christmas cookie party."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B7D5E1",
+    "accent": "#B83B36",
+    "glow": "#F3C96A"
+  },
+  "meter": {
+    "name": "Hearthspark",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Crumb Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "candlelight-reader",
+      "name": "Candlelight Reader",
+      "ability": "Once per day, ask for one free hint on any activity; the hint arrives as a little glow in the frost.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Players who like spotting the meaning behind clues.",
+      "storyRole": "You’re the friend who likes to pause over a clue until its meaning catches the light. Your patient eye helps the group make sense of this kitchen-sized puzzle."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Ask three extra NPC questions each day; even the most talkative stallholder has a limit.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy meeting the village regulars.",
+      "storyRole": "You’re the group’s cheerful conversationalist, good at getting village regulars chatting over tea and ribbon. That knack helps your friends gather perspectives along the way."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthspark.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Groups who want a gentle boost after a tricky puzzle.",
+      "storyRole": "You’re the friend who notices when everyone needs a warm mug and a breather. Your cosy timing keeps the group cheerful through a few baffling moments."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board for everyone to revisit.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping the team’s evidence tidy.",
+      "storyRole": "You’re the group’s keeper of notes and snapshots, making sure good observations don’t vanish beneath crumbs and mittens. Your tidy board helps everyone compare what they’ve found."
+    },
+    {
+      "id": "rhythm-baker",
+      "name": "Rhythm Baker",
+      "ability": "Double the Hearthspark reward on sequence and rhythm activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players with a good ear and a fondness for patterns.",
+      "storyRole": "You’re the friend who hears a pattern in a clatter of bells or a cookie-party chant. Your sense of rhythm helps the group find its footing in musical puzzles."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who love searching and moving quickly.",
+      "storyRole": "You’re the friend who spots tucked-away details and keeps the group moving through snowy searches. Your sharp eye is handy when clues hide in cosy clutter."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "bellamy-bramble",
+      "name": "Bellamy Bramble",
+      "title": "Baker and party host",
+      "personality": "Generous, distractible, and determined that every guest gets the cookie with the most icing.",
+      "speechStyle": "Warm, apologetic, and prone to saying, “Well, butter my boots!”",
+      "knowledge": "Knows the kitchen layout and the party schedule; from Day 3, remembers waking with flour on one sleeve.",
+      "secret": "He has been sleepwalking to the pantry and nibbling cookies without remembering. He hid the jar in the old flour cupboard while trying to put it somewhere safe, and piped the crooked icing note in his sleep, too.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Bellamy Bramble is Juniper House’s generous baker and party host, forever apologising with “Well, butter my boots!” as he welcomes you into his cinnamon-scented kitchen.",
+      "wants": "He wants every guest to get a cookie with enough icing to make the napkin nervous.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83B36",
+        "secondary": "#E8C991",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tilda-twine",
+      "name": "Tilda Twine",
+      "title": "Ribbon seller and keen organiser",
+      "personality": "Efficient, affectionate, and secretly delighted by a mystery that can be solved with a measuring tape.",
+      "speechStyle": "Clipped little lists: “First, facts. Then, frosting.”",
+      "knowledge": "She measured the bootprints beside a ruler on Day 2; their stride is short and uneven, like someone shuffling while drowsy.",
+      "secret": "She snipped a length from Bellamy’s spool of blue ribbon to repair a market lantern and forgot to tell him; the offcuts she left in his kitchen drawer keep wandering off, mostly on Nettle. It has nothing to do with the jar.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market ribbon stall, Tilda Twine keeps her glasses straight and her plans straighter; she knows your friend group through the village’s Christmas preparations.",
+      "wants": "She wants the market decorations and party schedule to run neatly, preferably in that order.",
+      "look": {
+        "kind": "human",
+        "primary": "#437C58",
+        "secondary": "#D7B56D",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-puddlewick",
+      "name": "Pip Puddlewick",
+      "title": "Pinecone collector",
+      "personality": "Excitable, kind, and convinced every clue is “the most clue-shaped clue yet.”",
+      "speechStyle": "Fast, breathless, and full of sound effects: “Piff! Evidence!”",
+      "knowledge": "From Day 2, knows a trail of orange-zest crumbs turns towards the old woods path, not the market.",
+      "secret": "Pip has been leaving pinecones on windowsills to “invite winter indoors.” One pinecone did roll into the kitchen, but Pip never touched the jar.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip Puddlewick collects pinecones around the village and narrates discoveries with a breathless “Piff! Evidence!” whenever your friends cross their path.",
+      "wants": "Pip hopes to find a pinecone worthy of a place in the Christmas decorations.",
+      "look": {
+        "kind": "human",
+        "primary": "#D17B45",
+        "secondary": "#5A7448",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "marta-mugs",
+      "name": "Marta Mugs",
+      "title": "Tea-stall keeper",
+      "personality": "Dryly funny, observant, and generous with refills but not gossip.",
+      "speechStyle": "Slow, matter-of-fact sentences, usually ending with “There you are.”",
+      "knowledge": "From Day 3, recalls that Bellamy asked whether the kitchen clock had struck midnight, though it had not.",
+      "secret": "She hid a chipped mug from the gift swap because she plans to mend it before the party. She did not take any cookies.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Marta Mugs serves tea at her market stall, speaking slowly and sending each refill off with “There you are”; she’s one of the village regulars your friends know.",
+      "wants": "She wants everyone to enjoy a warm cup and hopes the Christmas bustle won’t empty her teapot too soon.",
+      "look": {
+        "kind": "human",
+        "primary": "#6C7FA3",
+        "secondary": "#F0DAB2",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "Juniper House’s old cat",
+      "personality": "Serene, unhelpful-looking, and always positioned exactly where a person needs to walk.",
+      "speechStyle": "A decisive “mrrp,” followed by a tail flick towards something important.",
+      "knowledge": "From Day 4, Nettle’s pawprints show the cat watched the flour cupboard, then sat on the mat until morning.",
+      "secret": "Nettle pushed a wooden spoon under the pantry door to play with it. The spoon made the odd scraping sound heard at night.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Nettle is Juniper House’s old cat, a serene fixture of Bellamy’s home who answers the friends’ greetings with a decisive “mrrp” and a well-timed tail flick.",
+      "wants": "Nettle wants a comfortable patch of warmth and a clear path to absolutely nowhere in particular.",
+      "look": {
+        "kind": "animal",
+        "primary": "#80736B",
+        "secondary": "#E3C99C",
+        "accessory": "none",
+        "species": "cat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Pal",
+    "pranks": [
+      "Swap two harmless labels on the cocoa tins, then leave a tiny note: “The cocoa has changed careers.”",
+      "Put a knitted mitten on the clock tower’s minute hand and insist it looks warmer there.",
+      "Leave one oversized floury bootprint beside a trail of tiny prints, with a note saying “I have grown.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Jar That Wasn’t There",
+      "zone": "cottage",
+      "locationName": "Juniper House’s Butter-and-Cinnamon Kitchen",
+      "ambience": "morning",
+      "event": "Frost feathers the kitchen windows, and cocoa steam curls around the rafters like a very polite ghost. Bellamy opens the blue cookie jar to offer the first party biscuit—and finds only crumbs, a note in icing, and tiny prints circling the table. “Well, butter my boots,” he says. “That jar was full enough to need its own chair.”",
+      "goal": "Search Juniper House’s kitchen and work out where the first crumb trail leads.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Icing-Script Cipher",
+          "kind": "cipher",
+          "story": "A folded note beside the empty jar is piped in wobbly icing—then smeared by one suspiciously buttery thumb. Its message should reveal where the first crumb trail leads.",
+          "instructions": "Decode the scrambled message using the clue and enter the words. Work together: compare letter patterns and try the hinted cipher.",
+          "winText": "Win by decoding the whole note.",
+          "scale2": "With two players, reveal the first letter after one minute and allow extra time for discussion.",
+          "scale6": "With six players, split into three pairs: each pair tests a different decoding approach, then combine findings.",
+          "meterReward": 10,
+          "why": "The icing-written note beside the empty jar may point your friends towards the next place to search.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "ORANGE TRAIL WOODS",
+            "hint": "Every letter has been nudged three places forward in the alphabet; shift it back three."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Kitchen Clue Sweep",
+          "kind": "hidden",
+          "story": "The kitchen is cluttered with cooling racks, a leaning stack of mugs, and a tea towel that has become a cape on a chair. Search the cosy mess for the small objects that might explain the trail.",
+          "instructions": "Find the objects in the 3D kitchen. Check shelves, table legs and the window ledge, behind the baking clutter.",
+          "winText": "Find all eight objects: the cookie, note, mug, key, mitten, pinecone, ribbon, and pawprint.",
+          "scale2": "With two players, highlight one extra object and allow more search time.",
+          "scale6": "With six players, divide the kitchen into three search zones and use a shorter timer.",
+          "meterReward": 10,
+          "why": "A careful sweep of the busy kitchen could reveal small details that help explain the trail.",
+          "data": {
+            "room": "Bellamy’s floury kitchen, with frosted panes, copper pans, cooling racks, and a cocoa-stained recipe book.",
+            "items": [
+              {
+                "name": "A bitten cookie beside the jar",
+                "asset": "cookie"
+              },
+              {
+                "name": "The icing-written note",
+                "asset": "note"
+              },
+              {
+                "name": "A cocoa mug with a lipstick-shaped jam smudge",
+                "asset": "mug"
+              },
+              {
+                "name": "A small pantry key",
+                "asset": "key"
+              },
+              {
+                "name": "A striped mitten under the bench",
+                "asset": "mitten"
+              },
+              {
+                "name": "A pinecone on the windowsill",
+                "asset": "pinecone"
+              },
+              {
+                "name": "A blue ribbon snagged on a drawer",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A cat pawprint in flour",
+                "asset": "pawprint"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Prints in the Flour",
+          "kind": "count",
+          "story": "The floor has become a floury map: Nettle’s little pawprints weave between the table and the pantry, while boot marks cross them in a hurry. Count the cat’s pawprints before Bellamy sweeps up the evidence by accident.",
+          "instructions": "Count only the pawprints; ignore the boot-shaped marks and flour smudges. Tap or enter the number you see.",
+          "winText": "Win by counting every pawprint exactly.",
+          "scale2": "With two players, show fewer distracting flour smudges and give extra time.",
+          "scale6": "With six players, split the floor into sections; the scene includes more visible prints and a shorter timer.",
+          "meterReward": 8,
+          "why": "Counting the tiny marks before the flour gets swept away gives the group a clearer picture of the tracks.",
+          "data": {
+            "asset": "pawprint",
+            "decoy": "boot",
+            "question": "How many cat pawprints (not boot marks) are on the floor?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The icing note decodes to “ORANGE TRAIL WOODS.” The trail’s crumbs smell of orange zest, and the tiny prints are boot-shaped rather than animal tracks. Add 3 Crumb Clues: the trail points towards the woods, the pantry key is nearby, and the prints were left by someone in boots, despite their short stride.",
+      "twist": "A bell jingles from somewhere in the house. Nettle strolls out wearing the blue ribbon like a sash; Bellamy insists the cat has “excellent party manners,” then quietly checks whether the pantry door is still shut.",
+      "vote": {
+        "question": "Where should the friends search first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the orange crumbs into the woods",
+            "outcome": "The crew marks the trail with lanterns and agrees to measure prints there.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask the market friends about their boots",
+            "outcome": "Tilda prepares a measuring tape and Marta promises fresh tea for the interview.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Question Nettle until the cat confesses",
+            "outcome": "Nettle yawns, sits on the clue board, and somehow receives a tiny biscuit.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Crumb Trail",
+      "zone": "forest",
+      "locationName": "The Lantern-Sewn Pinepath",
+      "ambience": "afternoon",
+      "event": "Snow hushes the forest, except for the soft squeak of boots and the occasional pinecone tumbling off a branch. The orange-scented crumbs lead past a hollow stump to a tin half buried in powder; Tilda measures the tracks while Pip narrates every shovelful as if it were an opera.",
+      "recap": "At Juniper House, you found an icing note pointing towards the woods and tiny boot-shaped marks among the flour. A trail of orange-scented crumbs now leads your friends onto the Lantern-Sewn Pinepath.",
+      "goal": "Follow the forest trail and compare its marks to learn what kind of walk left them.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Snowdrift Dig",
+          "kind": "dig",
+          "story": "The crumb tin is buried beneath a patch of untouched snow, but wind has covered the exact spot. Tap through the safe drifts and uncover the tin before the trail disappears.",
+          "instructions": "Tap tiles on the snow grid to search for the treasure. Avoid the marked icy hazards and use the clue to focus on likely tiles.",
+          "winText": "Find the crumb tin marked with the blue ribbon.",
+          "scale2": "With two players, use fewer hazards and allow more taps.",
+          "scale6": "With six players, divide the grid into zones and use a slightly larger search grid with a shorter turn timer.",
+          "meterReward": 12,
+          "why": "Finding the buried crumb tin lets the group inspect what the trail left behind.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "cookie",
+            "treasureName": "the orange-zest crumb tin",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Crumb-to-Print Match",
+          "kind": "match",
+          "story": "Inside the tin are six odd crumbs, each with a different shape pressed into it. Match each one to the mark beside the trail; Tilda says the pattern is “small, tidy, and absolutely not a recipe.”",
+          "instructions": "Drag each crumb clue to the one footprint mark it uniquely matches. Use the shape descriptions; every connection has one clear partner.",
+          "winText": "Match all six crumb descriptions to the footprint marks.",
+          "scale2": "With two players, remove two pairs and allow extra time to compare shapes.",
+          "scale6": "With six players, split into three pairs and match two pairs each; include two extra pairs and shorten the timer.",
+          "meterReward": 10,
+          "why": "Matching crumbs to nearby marks helps your friends connect the forest trail’s scattered details.",
+          "data": {
+            "theme": "Crumb shapes and their matching trail marks",
+            "pairs": [
+              {
+                "a": "Round orange-peel crumb",
+                "b": "Circular print beside the stump"
+              },
+              {
+                "a": "Star-shaped sugar crumb",
+                "b": "Five-point mark at the fork"
+              },
+              {
+                "a": "Long ginger crumb",
+                "b": "Narrow scuff near the lantern"
+              },
+              {
+                "a": "Heart-shaped icing chip",
+                "b": "Heart mark by the bent pine"
+              },
+              {
+                "a": "Square oat crumb",
+                "b": "Box-shaped mark beside the tin"
+              },
+              {
+                "a": "Half-moon chocolate chip",
+                "b": "Curved mark at the trail’s end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Stride Order",
+          "kind": "sort",
+          "story": "Tilda has measured four stretches between prints with a ribbon ruler. Put the tracks in order from shortest stride to longest; the shortest spacing looks more like a sleepy shuffle than a purposeful walk.",
+          "instructions": "Drag the four stride measurements into ascending order, using the stated lengths. The items must be ordered from shortest to longest.",
+          "winText": "Put all four stride measurements in order from shortest to longest.",
+          "scale2": "With two players, show the measurements on a ruler and allow extra time.",
+          "scale6": "With six players, split into two teams, add two measurements, and use a shorter timer.",
+          "meterReward": 8,
+          "why": "Ordering the measured gaps gives the group a concrete sense of how the walker moved.",
+          "data": {
+            "prompt": "Order these measured gaps between consecutive prints from shortest stride to longest. The number in each item is its length in centimetres.",
+            "items": [
+              "8 cm: pantry-side shuffle",
+              "11 cm: turn by the stump",
+              "14 cm: step past the lantern",
+              "19 cm: long step at the trail fork"
+            ]
+          }
+        }
+      ],
+      "clue": "The crumb tin confirms that the trail was made by someone who had been eating orange-zest cookies. The print spacing is uneven: 8, 11, 14, then 19 centimetres. Tilda says the short, irregular stride could belong to someone distracted—or half asleep. Add 2 Crumb Clues.",
+      "twist": "Pip finds one enormous bootprint beside the tiny trail. It is plainly a prank: it has a mitten pressed into the heel and a small note that reads, “I have grown.” Everyone laughs; the real prints continue past it towards the village.",
+      "vote": {
+        "question": "Which clue should guide tomorrow’s questioning?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The short, uneven stride",
+            "outcome": "The group asks each suspect how they walk when tired or carrying a tray.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "The orange-zest crumbs",
+            "outcome": "Marta agrees to compare the party recipes and the market’s orange-peel sweets.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "The gigantic mitten-heel print",
+            "outcome": "Pip gives a dramatic lecture on the “giant boot” and gets a round of applause.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Market Square Line-Up",
+      "zone": "market",
+      "locationName": "Tinsel-and-Tea Market Square",
+      "ambience": "dusk",
+      "event": "Lanterns sway above the market stalls, painting the snow in gold and cranberry red. Tilda lays out the measurements, Marta pours tea, and Bellamy offers everyone a biscuit—then looks startled to find flour on his cuff. “I must have hugged a bread sack,” he says, which is not a thing anyone has seen him do before.",
+      "recap": "The forest search uncovered a crumb tin and an uneven set of short strides; a comically oversized mitten-heel print proved to be a prank. The trail now leads your friends back towards the village.",
+      "goal": "Compare the village stories with the clues and decide what deserves a closer look.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "One Shaky Story",
+          "kind": "fib",
+          "story": "Four villagers describe where they were during the late-night cookie disappearance. Three statements fit the trail and their known habits; one contradicts the measured prints and earlier clues.",
+          "instructions": "Find the one lie using the short uneven stride, the orange-zest crumbs and what you know of the pantry.",
+          "winText": "Spot the one statement the stride and crumb clues disprove.",
+          "scale2": "With two players, highlight the earlier clue that disproves the lie and allow extra discussion time.",
+          "scale6": "With six players, split into two evidence teams; add one extra harmless detail to each statement and shorten the timer.",
+          "meterReward": 15,
+          "why": "Comparing each account with the trail’s details helps the friends notice where a story doesn’t fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Bellamy Bramble",
+                "statement": "I was asleep in my room all night, and I haven’t touched a speck of flour since yesterday’s baking.",
+                "isLie": true
+              },
+              {
+                "name": "Tilda Twine",
+                "statement": "I was at the market lantern stall, tying a loose ribbon before closing.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Puddlewick",
+                "statement": "I followed orange crumbs as far as the bent pine, but I never entered Juniper House.",
+                "isLie": false
+              },
+              {
+                "name": "Marta Mugs",
+                "statement": "I served tea at my stall until the market bell rang, then went straight home.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Bellamy’s statement is the lie: he turned up at the market this morning with fresh flour on his cuff, and the short, shuffling trail circles his own pantry. The others’ accounts fit the known locations and timeline; none of their harmless secrets puts them by the jar."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Alibi and Evidence Quiz",
+          "kind": "quiz",
+          "story": "Marta sets down a saucer of ginger biscuits and asks the crew to prove they have been listening. Every answer can be found in the clues, the suspects’ statements, or the forest measurements.",
+          "instructions": "Answer from the evidence, not from guessing a suspect’s personality.",
+          "winText": "Pass by answering at least three of the four questions correctly.",
+          "scale2": "With two players, show one gentle hint on each question and allow a longer answer timer.",
+          "scale6": "With six players, assign one question to each pair and give the team a shorter discussion timer.",
+          "meterReward": 10,
+          "why": "Reviewing the evidence together keeps the group’s questions grounded in what it has actually learned.",
+          "data": {
+            "questions": [
+              {
+                "q": "What scent was on the trail crumbs?",
+                "options": [
+                  "Orange zest",
+                  "Mint tea",
+                  "Pine smoke",
+                  "Apple peel"
+                ],
+                "answer": 0,
+                "explain": "The trail and the crumb tin both carried orange-zest scent."
+              },
+              {
+                "q": "What was the shortest measured gap between prints?",
+                "options": [
+                  "19 cm",
+                  "8 cm",
+                  "14 cm",
+                  "11 cm"
+                ],
+                "answer": 1,
+                "explain": "The first and shortest measurement was 8 cm."
+              },
+              {
+                "q": "What gave away the enormous bootprint Pip found as a prank?",
+                "options": [
+                  "It glowed in the dark",
+                  "A mitten was pressed into its heel",
+                  "It was made of icing",
+                  "It had a cat’s paw inside"
+                ],
+                "answer": 1,
+                "explain": "The giant print had a mitten pressed into the heel and a note reading “I have grown.”"
+              },
+              {
+                "q": "Which clue suggests the walker may have been sleepy?",
+                "options": [
+                  "A perfectly even stride",
+                  "A trail of pinecones",
+                  "Short, uneven steps",
+                  "A missing lantern"
+                ],
+                "answer": 2,
+                "explain": "The stride lengths change unevenly and are unusually short."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Riddle at the Lantern Fork",
+          "kind": "riddle",
+          "story": "Pip found a rhyme tucked beneath a market lantern, where the trail turns towards the old house. It sounds like a place someone might visit by habit, even with their eyes half shut.",
+          "instructions": "Type the place or object the rhyme describes. Answer with one to three words; a gentle hint is available if the rhyme leaves you stumped.",
+          "winText": "Name the place the rhyme describes.",
+          "scale2": "With two players, reveal the hint after one guess and allow more answer time.",
+          "scale6": "With six players, have each pair propose an answer, then vote before submitting.",
+          "meterReward": 8,
+          "why": "Pip’s lantern-side rhyme points your friends towards a place linked to the missing cookies.",
+          "data": {
+            "riddle": "I keep the flour, jars, and spice; I’m visited at a sleepy price. A swinging door guards what you seek—where crumbs go missing week by week.",
+            "answer": "pantry",
+            "accept": [
+              "pantry",
+              "the pantry",
+              "larder",
+              "the larder",
+              "kitchen pantry",
+              "food cupboard",
+              "cupboard"
+            ],
+            "hint": "Look for the room behind the kitchen’s swinging door."
+          }
+        }
+      ],
+      "clue": "The line-up makes Bellamy’s alibi the only contradiction: he says he never approached the pantry, though the clue trail ends there. That is suspicious, but not proof of intent—the uneven stride and late-night clock question point to a possible sleepy mistake. Add 2 Crumb Clues.",
+      "twist": "Bellamy insists he would remember eating a whole jar of cookies. At that exact moment, he discovers a crumb in his moustache and quietly eats it before anyone can ask questions.",
+      "vote": {
+        "question": "How should the friends prepare for tonight’s test?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set a gentle kitchen stakeout",
+            "outcome": "The crew watches from the clock-tower attic and agrees not to startle whoever appears.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Leave a trail of harmless flour marks",
+            "outcome": "Tilda lays a clean flour line to reveal who crosses the kitchen threshold.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Put the whole jar on trial in the square",
+            "outcome": "Pip questions an empty jar for several minutes; it says nothing but looks guilty.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Midnight Stakeout",
+      "zone": "tower",
+      "locationName": "The Clocktower Attic Lookout",
+      "ambience": "night",
+      "event": "The attic smells of cedar boards and old cinnamon, and the clock’s gears make a sleepy clunk above the rafters. From the moonlit window, the friends can see the kitchen door and a ribbon of warm light beneath it. They take their places with blankets, quiet cocoa, and a strict rule: no startling anyone who might be sleepwalking.",
+      "recap": "At the market, your friends compared accounts with the forest measurements and followed a rhyme towards the pantry. A gentle stakeout is planned, with everyone agreed not to startle anyone who might be sleepy.",
+      "goal": "Watch quietly from the attic and gather enough detail to understand the late-night kitchen visits.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Cookie Watch",
+          "kind": "catch",
+          "story": "The stakeout begins, and a surprising number of cookies tumble from the attic’s old delivery chute. Snowflakes also drift down from a roof ledge, so keep the sweets and the snowy distractions straight.",
+          "instructions": "Catch the falling cookies and avoid the drifting snowflakes before time runs out. Move together or split attention across the screen.",
+          "winText": "Catch 12 cookies without catching the snowflakes.",
+          "scale2": "With two players, extend the timer and reduce the falling snowballs.",
+          "scale6": "With six players, split into catch and avoid teams; add more falling items and shorten the timer.",
+          "meterReward": 15,
+          "why": "Keeping the watch lively helps the friends stay alert through a long, cookie-distracting night.",
+          "data": {
+            "catchItem": "cookie",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Attic-to-Kitchen Route",
+          "kind": "route",
+          "story": "A loose floorboard reveals a small route diagram drawn in flour. It connects the lookout to the kitchen without crossing the creaky stair, which the team very much does not want to wake.",
+          "instructions": "Rotate or slide the path tiles to connect the clocktower attic entrance to the kitchen door. Keep the route continuous and avoid dead ends.",
+          "winText": "Connect the attic lookout to the kitchen door.",
+          "scale2": "With two players, use a smaller board and allow more tile moves.",
+          "scale6": "With six players, split the board into two sections, add more tiles, and use a shorter timer.",
+          "meterReward": 10,
+          "why": "Working out a quiet route between lookout and kitchen helps the group observe without waking the house.",
+          "data": {
+            "gridSize": 5,
+            "from": "Clocktower attic hatch",
+            "to": "Kitchen door"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Moonlit Figure Sketch",
+          "kind": "sketch",
+          "story": "A soft shadow crosses the kitchen doorway: apron ties, one crooked slipper, and a familiar round silhouette. Draw what the watchers glimpse so the group can compare it with the friends they know.",
+          "instructions": "Draw the shadowy figure: a person in an apron, with a crooked slipper and a cookie.",
+          "winText": "Win when the sketch includes at least three of the five features.",
+          "scale2": "With two players, give extra drawing time and score generously for partial features.",
+          "scale6": "With six players, draw in pairs, add one extra feature to find, and use a shorter sketch timer.",
+          "meterReward": 10,
+          "why": "Recording the shadow’s visible features gives your friends something concrete to compare afterward.",
+          "data": {
+            "subject": "A sleepy cookie snacker crossing a moonlit kitchen",
+            "features": [
+              "apron",
+              "crooked slipper",
+              "cookie",
+              "round silhouette",
+              "sleepy closed eyes"
+            ]
+          }
+        }
+      ],
+      "clue": "The sketch resembles Bellamy, and the stakeout reveals no sneaky guest: the figure shuffles, pauses at the pantry, and carries a cookie like a treasured hand warmer. Nettle follows, then sits beside the flour cupboard. Add 1 Crumb Clue; the friends now have 8 and need one final confirmation.",
+      "twist": "The figure vanishes behind the pantry door. A muffled “mmm, excellent” floats out, followed by a cupboard thunk. The crew chooses not to barge in; they leave a lantern glowing and agree to ask Bellamy kindly in the morning.",
+      "vote": {
+        "question": "What should the friends do before the final reveal?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leave a gentle note and fresh cocoa",
+            "outcome": "A kind note waits by the cupboard: “We found the trail. You’re safe; join us when you’re ready.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Set a bell beside the pantry door",
+            "outcome": "The bell will announce a visitor, though it rings once when Nettle sneezes.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Build a flour fort around the door",
+            "outcome": "The fort is adorable, lopsided, and immediately claimed by Nettle as a nap spot.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Sleepy Cookie Party",
+      "zone": "hall",
+      "locationName": "Pinewhistle’s Lantern-Lit Festival Hall",
+      "ambience": "morning",
+      "event": "At breakfast, Bellamy emerges from the flour cupboard wearing one slipper, an apron, and the expression of a person who has just learned a surprising fact about himself. He remembers none of the midnight visits, but the crumbs, short shuffling stride, and pantry trail make the answer plain: he has been sleepwalking and nibbling his own cookies. The jar is safe behind the flour sacks; the friends fill it again, string garlands, and turn the mystery into the party’s funniest story.",
+      "recap": "From the attic, the friends glimpsed a sleepy figure near the pantry, with Nettle close by. Rather than barge in, they left a lantern glowing and agreed to speak kindly in the morning.",
+      "goal": "Bring your friends together, settle the mystery gently, and get the Christmas cookie party ready.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Bells of the Big Reveal",
+          "kind": "sequence",
+          "story": "To open the old festival hall’s cookie cupboard, the friends repeat a pattern of bell chimes that grows one note at a time. Bellamy claims he can do it in his sleep; everyone politely asks him not to.",
+          "instructions": "Listen to the growing bell pattern and repeat it in the same order. Each round adds a chime; complete the sequence to open the cupboard.",
+          "winText": "Complete five rounds, beginning with a two-chime pattern.",
+          "scale2": "With two players, use four rounds and replay each pattern once before input.",
+          "scale6": "With six players, let each pair take a round; add one round and shorten the replay interval.",
+          "meterReward": 15,
+          "why": "Repeating the hall’s bell pattern brings everyone together to open the cookie cupboard for the celebration.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Cookie-Party Chant",
+          "kind": "rhythm",
+          "story": "The hall’s lanterns sway above the tables as friends warm up a cheerful chant for the cookie parade. A tray of ginger cookies keeps wobbling in time, as if it knows the beat.",
+          "instructions": "Tap along with the named chant at the beat. Hit at least 10 of the 12 beats to keep the party rhythm together.",
+          "winText": "Land 10 or more taps on the beat.",
+          "scale2": "With two players, lower the required hits to 8 and slow the tempo slightly.",
+          "scale6": "With six players, split into two tapping teams, require 11 hits, and shorten the countdown.",
+          "meterReward": 12,
+          "why": "A shared chant gives the cookie party a cheerful beat while friends gather around the tables.",
+          "data": {
+            "song": "The Cookie Jar Stomp",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to Bellamy",
+          "kind": "pitch",
+          "story": "The jar is back on the table, polished and filled with fresh cookies; cocoa steam fogs the nearest window until someone draws a smiley face in it. Write a short toast welcoming Bellamy to the party—and gently celebrating the case of the disappearing midnight biscuits.",
+          "instructions": "In 12+ words: warmth, friendship, Christmas cheer, and a kind joke about sleepy cookie-snacking.",
+          "winText": "Win with a warm, friendly toast that includes at least two of the judging criteria.",
+          "scale2": "With two players, lower the minimum to 8 words and accept a shorter toast.",
+          "scale6": "With six players, write one shared toast of at least 16 words, with each pair contributing a phrase.",
+          "meterReward": 10,
+          "why": "A warm toast lets the friends welcome Bellamy and celebrate the mystery-solving without making anyone feel small.",
+          "data": {
+            "prompt": "Welcome Bellamy back to the cookie party and toast the friends who solved the mystery.",
+            "criteria": "Reward a warm welcome, friendship, Christmas-party cheer, and a gentle humorous reference to sleepy cookie-snacking; avoid shaming Bellamy.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Final reveal: Bellamy was sleepwalking to the pantry, eating cookies, and hiding the jar in the flour cupboard without remembering. The short, uneven strides, orange-zest crumbs, pantry trail, and his broken alibi all fit—and the wobbly icing note matches the piping on his own party biscuits, written in his sleep. The mystery is solved, the jar is recovered, and the friends have gathered 9 Crumb Clues.",
+      "twist": "Bellamy insists the whole thing is “a perfectly normal baking habit,” then ties a bell to the pantry handle so he can hear himself sneaking. Nettle bats it once, and the party erupts in laughter as the bell rings for the first of many cookie refills.",
+      "vote": {
+        "question": "How should the group celebrate the solved mystery?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold a cookie-and-cocoa toast for everyone",
+            "outcome": "The hall fills with clinking mugs, orange-zest biscuits, and a very gentle toast to Bellamy’s midnight appetite.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Give Bellamy the first cookie from the recovered jar",
+            "outcome": "Bellamy accepts it while awake, under close and affectionate supervision.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Award Nettle the honorary pantry-guard ribbon",
+            "outcome": "Nettle accepts the ribbon by sitting on it. The friends agree this counts.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthspark and at least 9 Crumb Clues, the friends solve the mystery, return the cookie jar to the table, and celebrate together in the festival hall. Bellamy stays awake for the first cookie, and the pantry bell rings only when Nettle bats it.",
+    "softLoseText": "If Hearthspark ends below 70 or the group has fewer than 9 Crumb Clues, the friends still find the jar and understand what happened, but the party starts a little late. They warm up with cocoa, decorate the recovered jar, and promise to leave Bellamy a fresh cookie for the next sleepy night."
+  },
+  "rewards": [
+    "Crumb-Tracker scarf cosmetic",
+    "Lantern-Sewn Pinepath bootprint trail effect",
+    "Blue Cookie Jar kitchen decoration",
+    "Sleepy Snacker emote"
+  ]
+}

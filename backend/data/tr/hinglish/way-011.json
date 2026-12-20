@@ -1,0 +1,1199 @@
+{
+ "id": 11,
+ "lang": "hinglish",
+ "at": 1797769448738,
+ "fields": {
+  "title": {
+   "h": "69d9f23c4bc2",
+   "t": "The Gingerbread Village Blackout"
+  },
+  "tagline": {
+   "h": "9f8241927de3",
+   "t": "Jab lights bujh jaati hain, toh poora gaon saath milkar aur bhi chamak uthta hai."
+  },
+  "setting.description": {
+   "h": "79dab933c13c",
+   "t": "Icing se saje cottages, sugar-glass ki khidkiyon, peppermint signposts aur gumdrop lamps wala ek nanha sa Christmas gaon, jahan aaraam se ghoom sakte ho. Har chhat par taazi barf jama hai; bakery ki chimney se cocoa ki bhaap ghoomti nikalti hai, aur market square ke upar lanterns dheere-dheere jhoolte hain."
+  },
+  "hook": {
+   "h": "44acb2f3de39",
+   "t": "Christmas festival ki decorations test karne ke liye dost jama hote hain, tabhi Gingerbread Village ki saari lights bujh jaati hain. Crumbs ki ek lakeer, kutri hui cable aur bhookhe mice ka ek parivaar ek aisi problem ki taraf ishara karte hain jo koi jaan-boojhkar nahi laaya. Gaon ki lights phir se jalane ke liye, doston ko iska chhota sa circuit theek karna hoga—and uske sabse nanhe padosiyon ke liye jagah bhi banani hogi. Aakhri raat tak, square ki sabse chamakdaar cheez shayad lamp na ho."
+  },
+  "premise.who": {
+   "h": "d632c5e0227c",
+   "t": "Tum aur tumhare dost Gingerbread Village mein Christmas festival ki decorations test karne jama hue ho, jahan sugar-glass ki khidkiyan chamakti hain aur chhaton ke upar cocoa ki bhaap ghoomti hai. Tumhare pahunchte hi, saari lights bujh jaati hain."
+  },
+  "premise.stakes": {
+   "h": "fb2787926b5f",
+   "t": "Agar gaon andhere mein raha, toh uski Christmas celebration ki sunehri chamak kho jaayegi, aur paas rehne wale nanhe, thithurte padosiyon ke paas aaraam se jaane ke liye koi jagah nahi hogi. Is problem ko suljhane ke liye samajhdaari ke saath dekhbhaal bhi chahiye."
+  },
+  "premise.goal": {
+   "h": "aa996ff90932",
+   "t": "Paanch din tak clues follow karo, samjho ki gaon ka circuit surakshit tareeke se kaise theek karna hai, aur uske sabse nanhe padosiyon ke liye jagah banao. Phir lanterns ke neeche sabki saath mein celebration karne mein madad karo."
+  },
+  "meter.name": {
+   "h": "e8bf794dc5e3",
+   "t": "Gaon ki Chamak"
+  },
+  "tokenName": {
+   "h": "a25c4898ca0b",
+   "t": "Gumdrop Clues"
+  },
+  "roles.0.name": {
+   "h": "eba643bb542c",
+   "t": "Crumb Reader"
+  },
+  "roles.0.ability": {
+   "h": "3e5ef8327869",
+   "t": "Roz ek baar, kisi bhi puzzle ke liye free hint maango; tum chhoti se chhoti detail mein chhupi kahaani dekh lete ho."
+  },
+  "roles.0.bestFor": {
+   "h": "d3173eeac50b",
+   "t": "Aise players jinhe puzzles pasand hain aur jo nanhe clues notice karte hain."
+  },
+  "roles.0.storyRole": {
+   "h": "aeb997e94ae9",
+   "t": "Tum Crumb Reader ho, woh dost jo un chhoti details mein chhupi kahaani dekh leta hai jinhe baaki log shayad table se jhaad dein. Tumhari tez nazar tab kaam aati hai jab gaon ke clues chhote hon aur aasaani se nazar se chook jaayen."
+  },
+  "roles.1.name": {
+   "h": "ad1796ccce45",
+   "t": "Cocoa Conversationalist"
+  },
+  "roles.1.ability": {
+   "h": "0371bcf61987",
+   "t": "Roz teen extra NPC sawaal poochho; tumhare cocoa ka doosra mug hamesha ek kahaani ke saath aata hai."
+  },
+  "roles.1.bestFor": {
+   "h": "469e85da0bce",
+   "t": "Aise players jinhe sabse baat karna aur alag-alag bayaan jodna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "0a9d727e9dc9",
+   "t": "Tum Cocoa Conversationalist ho, woh dost jo garam mug ko kisi ke dil ki baat khulkar kehne ki wajah bana sakta hai. Tumhari aasan baatcheet group ko gaon ke kai nazariye sunne mein madad karti hai."
+  },
+  "roles.2.name": {
+   "h": "65b9d188d17e",
+   "t": "Aag ke Choolhe ka Rakhwala"
+  },
+  "roles.2.ability": {
+   "h": "2fc8461864ea",
+   "t": "Roz ek baar, Village Glow ko 10 badhane ke liye cozy break lo."
+  },
+  "roles.2.bestFor": {
+   "h": "7c42ed8f673a",
+   "t": "Aise players jo group ko sambhalne mein bharosemand tareeke se madad karna chahte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "88f06bcb9ee6",
+   "t": "Tum Hearth Keeper ho, woh bharosemand dost jo yaad rakhta hai ki thandi ungliyon aur thaki hui himmat ko thoda aaraam chahiye. Sabko cozy rakhne ki tumhari khoobi group ko lambi talaash ke dauraan chamakta rehne mein madad karti hai."
+  },
+  "roles.3.name": {
+   "h": "a8766863dd9a",
+   "t": "Icing Archivist"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "d73deae07fcd",
+   "t": "Aise players jinhe saboot aur details ka record rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "10c9cc79715f",
+   "t": "Tum Icing Archivist ho, woh dost jo un details ko sambhaal kar rakhta hai jinhe baaki log cocoa aate hi bhool sakte hain. Tumhare dhyaan se likhe notes group ko apne clues sahi kram mein rakhne mein madad karte hain."
+  },
+  "roles.4.name": {
+   "h": "bdc4ed62c0f6",
+   "t": "Peppermint Percussionist"
+  },
+  "roles.4.ability": {
+   "h": "3c6ae117c12e",
+   "t": "Sequence ya rhythm puzzles par meter reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "37cbee795200",
+   "t": "Aise players jinhe patterns, timing aur musical challenges pasand hain."
+  },
+  "roles.4.storyRole": {
+   "h": "87c0cd56c8dd",
+   "t": "Tum Peppermint Percussionist ho, woh dost jo ghantiyon, thap-thap aur busy kitchen ki khatpat mein bhi pattern sun leta hai. Jab gaon ko apna music wapas chahiye, toh tumhari rhythm ki samajh bilkul kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "a9a2679c91b7",
+   "t": "Lantern Scout"
+  },
+  "roles.5.ability": {
+   "h": "440fad7b3b67",
+   "t": "Timed puzzles mein 20% zyada waqt aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "c2e9ce956491",
+   "t": "Aise players jinhe tezi se talaash karna aur group ko raasta dikhana pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "17d70f10f716",
+   "t": "Tum Lantern Scout ho, woh tez nazar wala dost jo andhere konon ko dekhta hai aur barfili galiyon mein raasta dikhata hai. Talaash karne ki tumhari khoobi har us jagah kaam aati hai jahan gaon koi cheez saamne hote hue bhi chhupa deta hai."
+  },
+  "npcs.0.title": {
+   "h": "349642d4345d",
+   "t": "Bakery ki Rakhwali"
+  },
+  "npcs.0.personality": {
+   "h": "8da33cd802ee",
+   "t": "Kaam ki, dayalu aur pastry ko lekar chupchaap muqabla karne wali."
+  },
+  "npcs.0.speechStyle": {
+   "h": "b300798c1287",
+   "t": "Chhoti, aate se dhooli observations; sabko 'sweet pea' kehti hai."
+  },
+  "npcs.0.bio": {
+   "h": "018739fb1dc9",
+   "t": "Mara Crust gaon ki bakery ko garam aur gulzaar rakhti hai, aur uske aate se dhule apron ke paas cooling trays hamesha hoti hain. Woh doston ka swagat ek kaam ki baat aur pyaar bhare “sweet pea” se karti hai."
+  },
+  "npcs.0.wants": {
+   "h": "47f5f6b44e67",
+   "t": "Woh chahti hai ki Christmas festival mein sabka swagat ho aur har kisi ko ek achha sa treat mile, chahe uski pastries ko logon ka dhyaan kheenchne ke liye muqabla hi kyun na karna pade."
+  },
+  "npcs.1.title": {
+   "h": "690ad25dcfe9",
+   "t": "Lantern Mender"
+  },
+  "npcs.1.personality": {
+   "h": "6df6f1212c5f",
+   "t": "Gaanthon ko lekar badi chaukanni, extra parts dene mein udaar aur andar hi andar jazbaati."
+  },
+  "npcs.1.speechStyle": {
+   "h": "ce288b974893",
+   "t": "Saaf-suthri lists mein baat karti hai aur aakhir mein kehti hai, 'Lo. Bow jaisa ekdum neat.'"
+  },
+  "npcs.1.bio": {
+   "h": "539a3c7e6713",
+   "t": "Pip Pinch gaon ke lanterns ki marammat karti hai aur spare parts ko saaf-suthra sort karke sabse zyada khush hoti hai. Jab dost milne aate hain, Pip neat lists mein baat karti hai aur aakhir mein kehti hai, “Lo. Bow jaisa ekdum neat.”"
+  },
+  "npcs.1.wants": {
+   "h": "f57732c77459",
+   "t": "Pip chahti hai ki festival ke lanterns bharosemand tareeke se chamkein, aur use fikr hai ki koi dheeli gaanth ya uljha hua connection shaam ka maza kharab kar sakta hai."
+  },
+  "npcs.2.title": {
+   "h": "bc824ed767a1",
+   "t": "Gaon ki Maali"
+  },
+  "npcs.2.personality": {
+   "h": "949d94420bbf",
+   "t": "Chamakte aankhon wali, sabr se bhari aur har kisi ko khilane ki shaukeen."
+  },
+  "npcs.2.speechStyle": {
+   "h": "8ee74dd478ac",
+   "t": "Pyaar bhare sawaal, paudhon wali misaalein aur khushi se nikli chhoti-chhoti aahen."
+  },
+  "npcs.2.bio": {
+   "h": "1d5d0a60ee01",
+   "t": "Nell Nettle gaon ke gardens ki dekhbhaal karti hai aur har milne wale ke liye uske paas sabr se poochha hua ek sawaal hota hai. Woh gaon bhar ke doston ko jaanti hai aur aksar kisi hari cheez ki dekhbhaal karti milti hai, barf mein bhi."
+  },
+  "npcs.2.wants": {
+   "h": "d6384e5ca560",
+   "t": "Woh chahti hai ki is Christmas sabko lage unka khayal rakha ja raha hai, aur winter gaon ko thoda aur mehmaan-nawaaz banane ke liye utsuk hai."
+  },
+  "npcs.3.title": {
+   "h": "6e2d60b9b7dd",
+   "t": "Mouse Family ki Nigrani Karne Wali"
+  },
+  "npcs.3.personality": {
+   "h": "46de2d7cb2f6",
+   "t": "Sharmili, satark aur button jitne chhote collection par bahut garv."
+  },
+  "npcs.3.speechStyle": {
+   "h": "ee63be138616",
+   "t": "Tez squeaks ko chhoti si bell se samjhaya jaata hai; zaroori words do baar dohrati hai."
+  },
+  "npcs.3.bio": {
+   "h": "81bf61c6dcf4",
+   "t": "Bramble Mouse Family ki Nigrani Karne Wali hai: sharmili, jaldi squeak karne wali aur button jitne chhote collection par bahut garv karne wali. Dost Bramble ko family ke aaraamdeh woodland nook ke aas-paas dhoondh sakte hain."
+  },
+  "npcs.3.wants": {
+   "h": "d40e62a4550c",
+   "t": "Bramble chahti hai ki mouse family safe aur garam mehsoos kare, aur agar kuch gingerbread ke tukde un tak pahunch jaayein toh use bahut khushi hogi."
+  },
+  "npcs.4.title": {
+   "h": "a8b3e05b146a",
+   "t": "Festival ki Bell Bajane Wali"
+  },
+  "npcs.4.personality": {
+   "h": "7bc1ebf23fe5",
+   "t": "Naatakiya, dildaar aur jhankaar wali kisi bhi cheez se aasani se distract ho jaati hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "a868a2d7ef72",
+   "t": "Badi announcements, achanak fusfusahat aur baar-baar 'ta-da!'"
+  },
+  "npcs.4.bio": {
+   "h": "51c879fbae84",
+   "t": "Tilda Tinsel festival ki bells bajati hai aur ek aam greeting ko bhi grand announcement bana sakti hai. Dost use gaon ke celebrations se jaante hain, jahan achanak “ta-da!” kabhi door nahi hota."
+  },
+  "npcs.4.wants": {
+   "h": "7a6fa2d7e4c5",
+   "t": "Woh chahti hai ki Christmas ka jashn bhoolne layak na ho aur use umeed hai ki gaon ek waqai shaandaar festival ke liye taiyaar hoga."
+  },
+  "trickster.name": {
+   "h": "14a76a00a83b",
+   "t": "The Jolly Jumper"
+  },
+  "trickster.pranks.0": {
+   "h": "0b85b8c8e2b8",
+   "t": "Chhote gingerbread footprints chhodta hai, jo ek bahut hi serious dikhne wale button tak le jaate hain."
+  },
+  "trickster.pranks.1": {
+   "h": "3401edd20f70",
+   "t": "Do cocoa mugs ke labels aapas mein badal deta hai, phir batata hai ki dono mein marshmallow bharpoor hain."
+  },
+  "trickster.pranks.2": {
+   "h": "c609f1938a54",
+   "t": "Group ne abhi jo lantern repair kiya, us par paper ka crown laga deta hai."
+  },
+  "days.0.title": {
+   "h": "871f37738e42",
+   "t": "Jab Gumdrops ki Roshni Bujh Gayi"
+  },
+  "days.0.locationName": {
+   "h": "6b44f1e7e54a",
+   "t": "Peppermint Square"
+  },
+  "days.0.event": {
+   "h": "a1af0832adb5",
+   "t": "Gaon ki lights ek baar, do baar blink karti hain, phir ek saath gayab ho jaati hain, aur square cocoa ke dabbe jitna andhera ho jaata hai. Gingerbread ki khidkiyon par paale ke pankh jam jaate hain, aur upar ke lamps achanak chhaayi khamoshi mein dheere se jhoolte hain. Mara’s bakery hi eklauti garam roshni hai—oven ki roshni ki patli si lakeer aur daalchini ki khushboo wali bhaap."
+  },
+  "days.0.goal": {
+   "h": "c6a77ac01fbe",
+   "t": "Peppermint Square mein blackout ki jaanch karo aur pehle clues ikattha karo."
+  },
+  "days.0.clue": {
+   "h": "cabf07bb9df0",
+   "t": "Warning se pakka hota hai ki poore gaon ki bijli gayi hai, sirf kuch lamps kharab nahi hue. Mara ne cable ke paas halki si squeak suni; dost ek chhoti si candle, gira hua lantern aur bakery ki baahar wali wiring ke baare mein uska note jama karte hain. Aaj haasil hue Gumdrop Clues: warning, star wali paheli, candle, lantern, key, note, bell aur muffler."
+  },
+  "days.0.twist": {
+   "h": "81fb0f9665c9",
+   "t": "Bakery ki seedhiyon ke neeche se halki si squeak aati hai. Jab dost jaanch karte hain, toh unhe market ki taraf jaata crumb trail milta hai—aur cable ki naram baahari covering par ek akela, nanha daant ka nishaan."
+  },
+  "days.0.vote.question": {
+   "h": "dd5def4558b4",
+   "t": "Doston ko kal ki ehtiyaat bhari talaash kahan se shuru karni chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "1a13a73b0713",
+   "t": "Market se guzarte hue cable ka raasta follow karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "e81c460d1fd5",
+   "t": "Pip zyada safe talaash ke liye lanterns aur chalk ka map taiyaar karti hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "e3bde959adeb",
+   "t": "Gaon waalon se poochho ki unhone kya dekha"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "065c882c9df8",
+   "t": "Square fusfusaaye hue clues aur dancing cookie ke baare mein ek bahut hi pakki afwaah se bhar jaata hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "072f57d5b0e3",
+   "t": "Har gingerbread ki chhat talaasho"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "6cb3f9757a9b",
+   "t": "Doston ko kuch sajawati gumdrops aur ek bahut naraaz chimney sweep milta hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "baec6e8c735f",
+   "t": "Uljhi Hui Warning"
+  },
+  "days.0.activities.0.story": {
+   "h": "e888bcd86605",
+   "t": "Square ke bujhe hue lamp par laga ek note aise uljhe hue letters se bhara hai, jaise kisi ne mittens pehenkar likha ho. Syaahi se halki si adrak ki khushboo aati hai."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "de4c3ab982f5",
+   "t": "Hint ka istemaal karke uljhe hue message ko decode karo; server uska secret code dikhata hai. Warning samajhne ke liye milkar kaam karo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "8a55050901c2",
+   "t": "Lamp par lagi uljhi hui warning decode karo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "1717b9d09087",
+   "t": "Do players ke liye, har galat koshish ke baad ek letter dikhao."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "75027f3eb263",
+   "t": "Do teams ke beech letters baanto aur decoded phrases compare karo."
+  },
+  "days.0.activities.0.why": {
+   "h": "eb432d29e662",
+   "t": "Band square lamp par bikhra hua note dost ko achanak chhaye andhere ka andaaza lagane mein help kar sakta hai."
+  },
+  "days.0.activities.0.data.hint": {
+   "h": "e37eb6fdf476",
+   "t": "Words ko ek seedhe statement ki tarah padho, jo gaon ki lights ke saath hua."
+  },
+  "days.0.activities.1.title": {
+   "h": "ab9fb74eba45",
+   "t": "Bina Lau Ke Roshni"
+  },
+  "days.0.activities.1.story": {
+   "h": "9231c01f0fee",
+   "t": "Square ke beech wale andhere post ke neeche icing par ek chhoti paheli khurachi hui hai. Uske paas ek gumdrop chamak raha hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "c5bf58970ef9",
+   "t": "Paheli padho aur jo cheez fit baithti hai, woh type karo. Agar blackout ki halki roshni mein wording samajhna tricky lage, toh hint use karo."
+  },
+  "days.0.activities.1.winText": {
+   "h": "645a81001b4a",
+   "t": "Clue pehchanne ke liye paheli ka jawab do."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "3df2d9e220f0",
+   "t": "Do players ke liye, hint batata hai ki paheli ka setting aasman hai."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "a0a5e2b1ef6e",
+   "t": "Har koi ek jawab suggest kare, phir group milkar final response chunta hai."
+  },
+  "days.0.activities.1.why": {
+   "h": "1c4b9a3e7e40",
+   "t": "Icing par khurachi hui paheli blackout ke beech ek chhota, chamakta hua suraag deti hai."
+  },
+  "days.0.activities.1.data.riddle": {
+   "h": "433151c4bfb7",
+   "t": "Na baati hai na lau, phir bhi chamakti hoon; tumhari nazar ko raasta dikhaun, par apni jagah hi rehti hoon. Main kya hoon?"
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "981dd8373312",
+   "t": "Neeche nahi, upar dekho; jawab chhaton se bahut upar timtima raha hai."
+  },
+  "days.0.activities.2.title": {
+   "h": "088ab33f6fbc",
+   "t": "Mara ki Andheri Bakery"
+  },
+  "days.0.activities.2.story": {
+   "h": "7101bde29c9f",
+   "t": "Mara bakery ka darwaza kholti hai, aur garam hawa dehleez par jami barf ko chhoo jaati hai. Thande hote cookie trays, paper parcels aur aate wale footprints ke beech kaam ki cheezein aasani se nazar se chhoot sakti hain."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "262c88281360",
+   "t": "Bakery mein dhoondo aur bikhre hue room mein batayi gayi cheezein find karo. Scout ek extra chhupi hui cheez highlight kar sakta hai."
+  },
+  "days.0.activities.2.winText": {
+   "h": "17a445ae05c8",
+   "t": "Candle, lantern, key, note, bell, cookie aur muffler dhoondo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "937a571d29d1",
+   "t": "Do players ke liye, shuru mein ek cheez highlight karo aur search ka time badhao."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "e7c45d5b85e4",
+   "t": "Room ko do search teams mein baanto; ek chhota shared timer use karo."
+  },
+  "days.0.activities.2.why": {
+   "h": "3a65bf56eb1a",
+   "t": "Jab square andhere mein ho, toh kaam ki supplies aur details dhoondhne ki pehli jagah Mara ki garam bakery hai."
+  },
+  "days.0.activities.2.data.room": {
+   "h": "cce74a9e313d",
+   "t": "Ek andheri, garam bakery, jismein barfili khidkiyan, aate ki boriyan, thande hote racks aur halki bhaap chhodta cocoa pot hai."
+  },
+  "days.1.title": {
+   "h": "7fd49e8b4f0b",
+   "t": "Galiyon Mein Lanterns"
+  },
+  "days.1.locationName": {
+   "h": "9621640b24e8",
+   "t": "Crumbtrail Lane"
+  },
+  "days.1.event": {
+   "h": "21751f654656",
+   "t": "Pip aise lanterns baantta hai jinka glass halki subah ki barf par amber roshni bikher raha hai. Unki roshni icing ki naaliyon aur peppermint posts par sarakti hai, aur pawprints ke ek trail ko roshan karti hai jo bakery wali lane se mudkar jungle ke kinaare ki taraf jaata hai. Har kuch kadam par barf par crumbs bikhre hain."
+  },
+  "days.1.recap": {
+   "h": "68b63a42d401",
+   "t": "Peppermint Square ki lights gayab ho gayin, aur ek note, ek paheli, aur Mara ki bakery ki talaashi se dost ko apne pehle clues mile. Bakery ki seedhiyon ke paas ek chhoti si squeak aur crumbs ka trail market ki taraf ishara kar raha tha."
+  },
+  "days.1.goal": {
+   "h": "17f4494dfc72",
+   "t": "Lantern se roshan galiyon ke raaste chalo aur pata lagao ki trail kahan jaata hai."
+  },
+  "days.1.clue": {
+   "h": "de79dcc221a5",
+   "t": "Raasta purane sugar-maple ki jadon tak pahunchta hai, aur quiz se confirm hota hai ki bijli band hona ek kutri hui cable sleeve se shuru hua. Nell ke nanhe pawprints paas ke ek garam, sukhe kone tak le jaate hain. Pip maanta hai ki usne thoda wire udhaar liya tha—but kehta hai woh market lantern ke liye tha, main line ke liye nahi."
+  },
+  "days.1.twist": {
+   "h": "5c7f7027dd2e",
+   "t": "Button ko topi banaye ek nanha mouse jadon ke paas se jhaankta hai, ek baar squeak karta hai, aur crumb lekar gayab ho jaata hai. Dost kone ke andar se ek aur squeak sunte hain."
+  },
+  "days.1.vote.question": {
+   "h": "4ab6b0f2d290",
+   "t": "Dost ko us kone ke paas kaise jaana chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "14db0aa96668",
+   "t": "Crumbs chhodkar chup-chaap intezaar karo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "ba7ae1cf000b",
+   "t": "Mice ko zyada safe feel hota hai, aur treat ke paas ek chhota pawprint nazar aata hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "0f20784e558f",
+   "t": "Nell se kaho ki woh pyaar se unhe bahar bulaye"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "015fa2701aff",
+   "t": "Nell garam ghar share karne ke baare mein dheere se baat karti hai; kona shaant ho jaata hai, par dara hua nahi."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "530975f38f8f",
+   "t": "Zor se grand welcome kaho"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "ba2a71be8024",
+   "t": "Welcome ki awaaz shandaar tareeke se goonjti hai; goonj rukne tak har mouse peeche hat jaata hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "10cb7505979a",
+   "t": "Lantern Ka Raasta"
+  },
+  "days.1.activities.0.story": {
+   "h": "7a5385380637",
+   "t": "Lantern ki roshni ke teen chhote pool bakery, Pip ke shed aur gaon ke kinaare ko dikhate hain. Inke beech ki sadkein taazi barf ke neeche gayab ho gayi hain."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "cba01e7b4cdd",
+   "t": "Lantern shed ke raaste bakery ko gaon ke kinaare se jodne ke liye route tiles ko ghumao ya slide karo. Grid par ek lagataar raasta banao."
+  },
+  "days.1.activities.0.winText": {
+   "h": "a8a97930c5c2",
+   "t": "Bakery se Village Edge tak Lantern Shed ke raaste poora route banao."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "cf7fce81ea52",
+   "t": "Do players ke liye, four-by-four grid use karo aur extra tile moves do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "e198c19f6bae",
+   "t": "Do teams mein baanto; har team five-by-five grid par route ka ek hissa solve kare, aur move limit kam rakho."
+  },
+  "days.1.activities.0.why": {
+   "h": "08f85b2681c8",
+   "t": "Bakery se Pip’s lantern shed hote hue ek saaf raasta doston ko gaon ke kinaare tak le ja sakta hai."
+  },
+  "days.1.activities.0.data.from": {
+   "h": "a3c300f16b0c",
+   "t": "Bakery"
+  },
+  "days.1.activities.0.data.to": {
+   "h": "a39a3b2a47f4",
+   "t": "Gaon ka kinaara"
+  },
+  "days.1.activities.1.title": {
+   "h": "6fc28e105d2c",
+   "t": "Barf mein chingariyan"
+  },
+  "days.1.activities.1.story": {
+   "h": "cfe31cd8675c",
+   "t": "Hawa ka ek jhonka lantern ki battiyon se chamakdar tukde uda deta hai. Woh players ke paas se sunehri barf ke tukdon ki tarah girte hain, saath mein purane, basi gingerbread ke kaale tukde bhi hote hain."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "4604774ea41f",
+   "t": "Chamakte lantern sparks pakdo aur kaale gingerbread ke tukdon se bacho. Timer khatam hone se pehle target tak pahucho."
+  },
+  "days.1.activities.1.winText": {
+   "h": "2c7573d7b0f8",
+   "t": "Kaala gingerbread collect kiye bina 12 lantern sparks pakdo."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "16c446e05494",
+   "t": "Do players ke liye, lamba timer rakho aur target aath sparks ka rakho."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "84de5f67c4af",
+   "t": "Timer chhota rakho aur target 16 sparks tak badhao; players baari-baari se pakad sakte hain."
+  },
+  "days.1.activities.1.why": {
+   "h": "c47070a715b6",
+   "t": "Gir rahe sparks aur kaale gingerbread ki wajah se lantern route par kya ho raha hai, yeh dekhna mushkil ho jata hai."
+  },
+  "days.1.activities.2.title": {
+   "h": "c520f25aca83",
+   "t": "Cable kahan chhupi thi"
+  },
+  "days.1.activities.2.story": {
+   "h": "20e5a74b2ee6",
+   "t": "Pip ne lantern shed ke paas clues saja diye hain: daanton ke nishaan wala cable sleeve, nanhe tracks, aur purane circuit ka sketch. Lamps bujhe hue hain, lekin jaanch karne ke liye saboot kaafi saaf hain."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "1af4b96570d5",
+   "t": "Gaon waalon ki baaton aur ab tak mile clues se sawaalon ke jawab do. Har sawaal ke liye sabse sahi jawab chuno."
+  },
+  "days.1.activities.2.winText": {
+   "h": "e69c7b2161ea",
+   "t": "Chaar mein se kam se kam teen sawaalon ke sahi jawab dekar quiz pass karo."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "8a1a489a4e81",
+   "t": "Do players ke liye, har sawaal se ek galat option hata do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "b4fc4a65566c",
+   "t": "Teen-teen ki teams banao aur har group ke choice se pehle answers compare karo."
+  },
+  "days.1.activities.2.why": {
+   "h": "f907c1430ca1",
+   "t": "Gaon waalon ki baaton ko cable aur pawprint clues se compare karne par doston ko blackout samajhne mein madad milti hai."
+  },
+  "days.1.activities.2.data.questions.0.q": {
+   "h": "f33590b90c23",
+   "t": "Bakery ke bahar cable ke paas Mara ne kya suna?"
+  },
+  "days.1.activities.2.data.questions.0.options.0": {
+   "h": "c3db3fff6c0e",
+   "t": "Ek nanhi si cheen-cheen"
+  },
+  "days.1.activities.2.data.questions.0.options.1": {
+   "h": "7ce5d8a2bca2",
+   "t": "Ghantiyon ki dhun"
+  },
+  "days.1.activities.2.data.questions.0.options.2": {
+   "h": "4bd74ab19e29",
+   "t": "Tez behta hua nala"
+  },
+  "days.1.activities.2.data.questions.0.options.3": {
+   "h": "0de5c3eb52ae",
+   "t": "Ek murga"
+  },
+  "days.1.activities.2.data.questions.0.explain": {
+   "h": "ad0279cdda15",
+   "t": "Mara ne cable ke paas ek halki si cheen-cheen suni."
+  },
+  "days.1.activities.2.data.questions.1.q": {
+   "h": "e9744197b8f6",
+   "t": "Cable sleeve par kaunse nishaan mile?"
+  },
+  "days.1.activities.2.data.questions.1.options.0": {
+   "h": "91765fe376df",
+   "t": "Boots ke nishaan"
+  },
+  "days.1.activities.2.data.questions.1.options.1": {
+   "h": "cc8dc429f39f",
+   "t": "Daanton ke chhote nishaan"
+  },
+  "days.1.activities.2.data.questions.1.options.2": {
+   "h": "224f567d6aed",
+   "t": "Jalne ka nishaan"
+  },
+  "days.1.activities.2.data.questions.1.options.3": {
+   "h": "9c302061c0b0",
+   "t": "Paint kiya hua sitara"
+  },
+  "days.1.activities.2.data.questions.1.explain": {
+   "h": "29f831689b00",
+   "t": "Sleeve par daanton ke chhote nishaan the, jaanboojhkar kaatne ke nishaan nahi."
+  },
+  "days.1.activities.2.data.questions.2.q": {
+   "h": "2b949374ee32",
+   "t": "Nanhe pawprints kis taraf ja rahe the?"
+  },
+  "days.1.activities.2.data.questions.2.options.0": {
+   "h": "78fed80a3f20",
+   "t": "Jami hui jheel ki taraf"
+  },
+  "days.1.activities.2.data.questions.2.options.1": {
+   "h": "d4d7bd290fe4",
+   "t": "Clock tower ke upar"
+  },
+  "days.1.activities.2.data.questions.2.options.2": {
+   "h": "d481eab2f261",
+   "t": "Jungle ke kinaare ki taraf"
+  },
+  "days.1.activities.2.data.questions.2.options.3": {
+   "h": "01c423e366ed",
+   "t": "Market ke fountain ke andar"
+  },
+  "days.1.activities.2.data.questions.2.explain": {
+   "h": "2718732f2cd9",
+   "t": "Nell ne pawprints ko jungle aur purani sugar-maple ki jadon ki taraf jaate dekha."
+  },
+  "days.1.activities.2.data.questions.3.q": {
+   "h": "95ef959c535b",
+   "t": "Saboot se kya lagta hai ki hua?"
+  },
+  "days.1.activities.2.data.questions.3.options.0": {
+   "h": "2ed0bf536fff",
+   "t": "Lamps chura liye gaye"
+  },
+  "days.1.activities.2.data.questions.3.options.1": {
+   "h": "e0e17407202a",
+   "t": "Kisi ne har lamp haath se band kiya"
+  },
+  "days.1.activities.2.data.questions.3.options.2": {
+   "h": "938e58ef4342",
+   "t": "Ek chhote jaanwar ne cable ki covering kutar di"
+  },
+  "days.1.activities.2.data.questions.3.options.3": {
+   "h": "024ed3506c7c",
+   "t": "Barf ne bulbs ko poori tarah jama diya"
+  },
+  "days.1.activities.2.data.questions.3.explain": {
+   "h": "955816ce178c",
+   "t": "Daanton ke nishaan, cheekh aur panjon ke prints se lagta hai ki cable ke paas koi chhota jaanwar hai."
+  },
+  "days.2.title": {
+   "h": "f0d922c78457",
+   "t": "Square ke liye Circuit"
+  },
+  "days.2.locationName": {
+   "h": "18548c127ab7",
+   "t": "Tinsel Bell Tower"
+  },
+  "days.2.event": {
+   "h": "9d944ed4489a",
+   "t": "Tilda doston ko tower ki lakdi ki seedhiyon se upar le jaati hai. Unchi khidkiyon ke kinaaron par pala jama hai, aur kagaz ka circuit map har baar ghantiyan hilne par phadphadata hai. Neeche gaon dhundhli chhaton aur lanterns ke tukdon jaisa dikhta hai. Ek chhoti damaged branch square tak power pahunchati hai; purana junction uske chaaron taraf se raasta de sakta hai, agar uske switches sahi order mein set hon."
+  },
+  "days.2.recap": {
+   "h": "97cba5942a40",
+   "t": "Dost raaste par chalte hue jungle ke kinaare tak pahunche, jahan chhote panjon ke prints aur daanton ke nishaan waali cable sleeve se baat aur saaf ho gayi. Jadon ke paas ek chhota chuha dikha, phir apni chhoti si jagah mein gayab ho gaya."
+  },
+  "days.2.goal": {
+   "h": "ec55bb7923ce",
+   "t": "Tower junction ke through ek safe circuit route dhoondo."
+  },
+  "days.2.clue": {
+   "h": "9a62e087ea04",
+   "t": "Tilda ke map mein safe route dikh raha hai: tower junction se fuse ke through square lamp tak ek bypass. Damage sirf purani cable branch tak seemit hai. Sahi insulation waali replacement cable aur chuho ke liye cozy ghar ke saath, gaon ki lights safely phir se jal sakti hain."
+  },
+  "days.2.twist": {
+   "h": "662853915322",
+   "t": "Map ke neeche se ek dheela panna phadphadata hua nikalta hai. Us par cable ke paas chuho ke parivaar ki chhoti si drawing hai aur pencil se chhote-chhote aksharon mein likha hai: 'Humein bahut thand lag rahi thi. Wire ka taste bahut kharaab tha.'"
+  },
+  "days.2.vote.question": {
+   "h": "257f0a72492f",
+   "t": "Circuit repair ke saath gaon ko aur kya taiyaar karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "5c5de46165b0",
+   "t": "Garam bakery ke paas candy ka safe ghar"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "19f357c43f81",
+   "t": "Mara ek dhoop waala kona deti hai aur chhoti si khidki ke liye candy ke tukde jama karne lagti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "a6fbeca1b2f9",
+   "t": "Sugar-maple ki jadon ke paas ek chhota shelter"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "6e8fd3bc81d4",
+   "t": "Nell sookhe patte aur narm moss dhoondh laati hai, aur chuhe jhaank kar dekhte hain."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "c3fee4a85822",
+   "t": "Chuho ke size ka ek shandaar tower"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "a7628b6731fe",
+   "t": "Tilda ek dramatic blueprint banati hai; usmein teen balconies hain aur bilkul bhi kaam ki seedhiyaan nahi."
+  },
+  "days.2.activities.0.title": {
+   "h": "ad229f242e0b",
+   "t": "Junction ki Ghantiyan"
+  },
+  "days.2.activities.0.story": {
+   "h": "69b927956933",
+   "t": "Jab bhi kisi switch ko test kiya jaata hai, tower ki maintenance ghantiyan bajti hain. Tilda kehti hai ki safe circuit path kholne ke liye bhi yahi sequence use hota hai."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "3d4e28346dc8",
+   "t": "Badhte hue ghanti pattern ko suno, phir har round mein use usi order mein dohrao. Har round mein ek ghanti judne par pattern ko sahi tarah yaad rakho."
+  },
+  "days.2.activities.0.winText": {
+   "h": "499d477e1f57",
+   "t": "Badhte ghanti pattern ke paanchon rounds dohrao."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "839694f75963",
+   "t": "Do players ke liye, teen rounds khelo aur do ghantiyon se shuru karo."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "72bc2db603ed",
+   "t": "Sequence ko chhoti team turns mein baanto, kul chaar rounds ke saath."
+  },
+  "days.2.activities.0.why": {
+   "h": "a48bf1d4c60f",
+   "t": "Tower ki ghantiyan doston ko safe path test karne ke liye zaroori switch sequence seekhne mein madad karti hain."
+  },
+  "days.2.activities.1.title": {
+   "h": "558f3a822d98",
+   "t": "Circuit ke Parts Jodo"
+  },
+  "days.2.activities.1.story": {
+   "h": "666550a3d958",
+   "t": "Felt ke workbench par, Tilda ne bachaaye gaye circuit components aur un jagahon ko sajaaya hai jinse woh judte hain. Har part ka apna alag shape hai—aur har ek ke liye ek sahi jodi hai."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "df49b5f4045a",
+   "t": "Cable clues aur circuit map ka use karke har component ko kheenchkar us jagah par le jao jahan woh judta hai. Reroute plan poora karne ke liye sabhi jodiyan milao."
+  },
+  "days.2.activities.1.winText": {
+   "h": "0bc0cb7b5b0f",
+   "t": "Circuit ke sabhi chhe components ko unke sahi connections se milao."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "69c6b2d7a056",
+   "t": "Do players ke liye, do jodiyan pehle se mila kar shuru karo."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "b293b422233e",
+   "t": "Chhe jodiyan do teams mein baanto aur har team ke connections compare karo."
+  },
+  "days.2.activities.1.why": {
+   "h": "04405ef5445e",
+   "t": "Har circuit piece ko uske connection se milaane par doston ko square ki lights ke liye ek kaam ka plan milta hai."
+  },
+  "days.2.activities.1.data.theme": {
+   "h": "8353db81db57",
+   "t": "Square-lamp bypass"
+  },
+  "days.2.activities.1.data.pairs.0.a": {
+   "h": "4a9be042afe6",
+   "t": "Battery"
+  },
+  "days.2.activities.1.data.pairs.0.b": {
+   "h": "4c7a1232de34",
+   "t": "Circuit ka charge jama rakhti hai"
+  },
+  "days.2.activities.1.data.pairs.1.a": {
+   "h": "3e44c920427e",
+   "t": "Switch"
+  },
+  "days.2.activities.1.data.pairs.1.b": {
+   "h": "a995e66bbc97",
+   "t": "Raasta kholta ya band karta hai"
+  },
+  "days.2.activities.1.data.pairs.2.a": {
+   "h": "bf2dee4834b5",
+   "t": "Insulated cable"
+  },
+  "days.2.activities.1.data.pairs.2.b": {
+   "h": "6590f6f5f3e4",
+   "t": "Damaged sleeve ke paas se power safely le jaati hai"
+  },
+  "days.2.activities.1.data.pairs.3.a": {
+   "h": "c58d14421bf8",
+   "t": "Junction box"
+  },
+  "days.2.activities.1.data.pairs.3.b": {
+   "h": "bb5501c35e95",
+   "t": "Bypass ko purane circuit se jodta hai"
+  },
+  "days.2.activities.1.data.pairs.4.a": {
+   "h": "cdc25e51f3bd",
+   "t": "Fuse"
+  },
+  "days.2.activities.1.data.pairs.4.b": {
+   "h": "3cd43552ea04",
+   "t": "Zyada current behne par circuit ko bachata hai"
+  },
+  "days.2.activities.1.data.pairs.5.a": {
+   "h": "fd1cd01fe660",
+   "t": "Chaukoni lamp"
+  },
+  "days.2.activities.1.data.pairs.5.b": {
+   "h": "faa074b478b5",
+   "t": "Route ke aakhir mein power milti hai"
+  },
+  "days.2.activities.2.title": {
+   "h": "9f3af34195e3",
+   "t": "Gingerbread Grid se pulse guzaro"
+  },
+  "days.2.activities.2.story": {
+   "h": "9fa8509143a4",
+   "t": "Tayyar plan gingerbread board par project hota hai, jahan icing ki lines wires ki jagah leti hain. Golden pulse ko safe bypass se guzarna hai aur chaukoni lamp tak pahunchna hai."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "678b1ff8c48b",
+   "t": "Pulse ko maze se chaukoni lamp tak le jao, bina connected raaste se bahar nikle. Junctions ko dhyaan se follow karo."
+  },
+  "days.2.activities.2.winText": {
+   "h": "ea50fd707e7b",
+   "t": "Roshni ke pulse ko chaukoni lamp tak pahunchao."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "e4cda1ff5e43",
+   "t": "Do players ke liye, kam turns wala seven-by-seven maze use karo."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "707c6264529d",
+   "t": "Chhe players ke liye, bada maze use karo aur teammates se agla turn bolne ko kaho."
+  },
+  "days.2.activities.2.why": {
+   "h": "2de223eef11e",
+   "t": "Icing-lined grid par pulse ko guide karne se dost chaukoni lamp tak ka planned raasta check kar sakte hain."
+  },
+  "days.2.activities.2.data.goalName": {
+   "h": "ea01b347a01a",
+   "t": "Chaukoni Lamp"
+  },
+  "days.3.title": {
+   "h": "d771d2dffacb",
+   "t": "Mithaas se Bana Ghar"
+  },
+  "days.3.locationName": {
+   "h": "858f5af30385",
+   "t": "Mara’s Warm Kitchen"
+  },
+  "days.3.event": {
+   "h": "8bdf044c940c",
+   "t": "Kitchen ki khidkiyon par paale ki parat hai, aur bheed-bhari lakdi ki mez ke upar cocoa ki bhaap ghoom rahi hai. Bramble aur do sharmile family members mude hue muffler se dekhte hain, har aahat par unki moonchhein phadakti hain. Mara candy, naram moss aur ek chhota ribbon nikaalti hai, phir vaada karti hai ki naya ghar gaon ki wiring se door, safe jagah par hoga."
+  },
+  "days.3.recap": {
+   "h": "94f1d6125589",
+   "t": "Tower par, Tilda ne doston ko damaged branch ke chaaron taraf ek mumkin raasta dikhaya, jismein fuse chaukoni lamp ko protect kar raha tha. Ek note se pata chala ki chhote padosi thand se pareshaan the, aur gaon ne unke liye cozy ghar banane ka plan shuru kar diya."
+  },
+  "days.3.goal": {
+   "h": "9de8694b7577",
+   "t": "Chuho ke family ke liye ek cozy, safe ghar banao aur gaon waalon ko madad ke liye bulao."
+  },
+  "days.3.clue": {
+   "h": "41e2843fb5c8",
+   "t": "Chuho ka family batata hai ki garmi aur khaane ki talaash mein unhone cable ki baahari sleeve ko kutar diya tha. Woh kabhi live inner wire tak nahi pahunche. Unka naya ghar—gingerbread ki deewarein, candycane ka darwaaza, moss ka bistar aur gumdrop ki khidki—circuit se bahut door hoga."
+  },
+  "days.3.twist": {
+   "h": "2943e9fc9721",
+   "t": "Bramble thank-you ke taur par workbench par ek chamakdaar button rakhta hai. Pip maanta hai ki udhaar li hui wire ki wajah se woh suspicious lag rahe the, lekin ab doston ko pata hai ki missing piece ek alag lantern repair ka tha—blackout ki wajah nahi."
+  },
+  "days.3.vote.question": {
+   "h": "07595af2d233",
+   "t": "Kal ke festival se pehle doston ko chuho ka shukriya kaise ada karna chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "0a27c7204b50",
+   "t": "Unhe lighting ki front row mein bulao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "9fb4d14c09f8",
+   "t": "Bramble garv se squeak karke haan kehta hai aur thimble jitni seat se haath hilaane ki practice karta hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "c22d15d29087",
+   "t": "Ek chhoti ribbon-cutting ceremony rakho"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "f9163895eda5",
+   "t": "Tilda speech ki rehearsal karti hai; woh saat minute lambi hai aur zyaadatar scissors ke baare mein hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "20696883f40e",
+   "t": "Unhe poori gingerbread ki tray de do"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "1e067f5d073b",
+   "t": "Chuhe bahut khush hote hain, aur Mara jaldi se crumbs ka ek theek-thaak allowance tay kar leti hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "5779965d28ed",
+   "t": "Safe, Meetha Aashiyana"
+  },
+  "days.3.activities.0.story": {
+   "h": "bbed9a674398",
+   "t": "Chuho ko ek chhota, sookha ghar chahiye jismein halki roshni ho aur lalchaane wali wires na hon. Mara ne building ke treats aur kuch meethi distractions jama ki hain."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "eefad890164d",
+   "t": "Safe candy home banane wali cheezein chuno. Kaam ki cheezon ko lalchaane wale decoys se alag karne ke liye clue use karo."
+  },
+  "days.3.activities.0.winText": {
+   "h": "2a1040726572",
+   "t": "Har safe building material chuno aur lalchaane wale decoys chhod do."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "37ed993c651f",
+   "t": "Do players ke liye, har ingredient ke paas clue dikhao aur phir chuno."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "c897e6310b06",
+   "t": "Safe building ingredients chunne ke liye teams mein banto, phir milkar ek final set tay karo."
+  },
+  "days.3.activities.0.why": {
+   "h": "65418883d86b",
+   "t": "Sahi aashiyane ke materials chunne se dost aisa ghar bana sakte hain jo cozy lage, aur chuhe kisi unsafe cheez ke paas na jaayein."
+  },
+  "days.3.activities.0.data.prompt": {
+   "h": "18665197e526",
+   "t": "Chuho ke sookhe, safe candy home ke liye glowing window ke saath zaroori cheezein chuno. Asli garmi ya aisi kisi cheez ka use mat karo jo unhe gaon ki wiring ke paas wapas le ja sake."
+  },
+  "days.3.activities.0.data.clue": {
+   "h": "bd5059f26622",
+   "t": "Gingerbread mazboot deewarein banata hai, candycane darwaaze ka frame banati hai, moss ek naram sookha bistar banata hai, aur ek gumdrop thandi glowing window banata hai. Wire, aag ya sirf snack wali cheez chhod do."
+  },
+  "days.3.activities.1.title": {
+   "h": "1cb81168093b",
+   "t": "Sabke Liye Ek Nimantran"
+  },
+  "days.3.activities.1.story": {
+   "h": "b7c4ab5d1298",
+   "t": "Chuhe abhi bhi thode dare hue hain, aur gaon waalon ko samajh nahi aa raha ki madad karein ya door rahein. Dost pyaar bhare nimantran se faasla kam kar sakte hain."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "4ae9df00c184",
+   "t": "Gaon waalon ko chuho ke liye safe ghar banane mein madad ke liye bulaate hue ek chhota nimantran likho. Usmein kindness, teamwork aur aashiyane ki ek detail ka zikr karo."
+  },
+  "days.3.activities.1.winText": {
+   "h": "2799ceadbdf7",
+   "t": "Kam se kam 12 words likho aur gaon waalon ko pyaar aur care ke saath chuho ki madad ke liye bulao."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "f8beb9b18fa3",
+   "t": "Do players ke liye, kam se kam aath words aur ek saaf nimantran likho."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "2086f287d3af",
+   "t": "Chhe players ke liye, group ke nimantran ko submit karne se pehle har player ek line likhe."
+  },
+  "days.3.activities.1.why": {
+   "h": "85cb03ec2ff9",
+   "t": "Ek pyaara nimantran gaon waalon ko saath laakar chuho ke family ko apne ghar jaisa mehsoos karne mein madad kar sakta hai."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "923f65fe5612",
+   "t": "Gaon waalon ko bulao, taaki woh mouse family ki safe, meethi home banane mein help karein."
+  },
+  "days.3.activities.1.data.criteria": {
+   "h": "8eca6482e518",
+   "t": "Achha score milega agar likha hua saaf taur par gaon waalon ko help ke liye bulaye, mice ke saath pyaar se pesh aaye, teamwork ka zikr kare, aur gingerbread ki deewaron, moss ki bedding ya gumdrop ki khidki jaisi koi detail de."
+  },
+  "days.3.activities.2.title": {
+   "h": "1b0f7a44b71d",
+   "t": "Mouse House Banao"
+  },
+  "days.3.activities.2.story": {
+   "h": "2df6be1d1e01",
+   "t": "Plan Mara’s flour tin ke paas pin kiya hua hai, aur saari cheezein ek saaf-suthri line mein rakhi hain. Jab bhi koi step sahi tarah poora hota hai, Bramble ek chhoti si bell bajata hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "3f381b15f1ea",
+   "t": "Shelter banane ke steps ko order mein lagao, jagah taiyaar karne se lekar chamakti khidki poori karne tak."
+  },
+  "days.3.activities.2.winText": {
+   "h": "a45018c68232",
+   "t": "Building ke saare paanch steps ko tay kiye gaye order mein lagao."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "5ffc41434784",
+   "t": "Do players ke liye, pehla step dikhao aur extra time do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "151dbb70f55a",
+   "t": "Steps ko order mein lagane ke liye do teams banao; teams ko ek hi sequence par agree karna hoga."
+  },
+  "days.3.activities.2.why": {
+   "h": "0f2a6e1c9352",
+   "t": "Building ke steps ko order mein lagane se dost kitchen-table plan ko ek mazboot se chhote shelter mein badal paate hain."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "392f1c8f515b",
+   "t": "Shelter ke in steps ko gaon ke tay kiye gaye order mein lagao: pehle jagah taiyaar karo (spot saaf karo, phir moss bichhao taaki deewaron ke neeche woh sukhi rahe), phir structure banao (pehle deewarein, phir unmein doorway fit karo), aur decoration tabhi lagao jab woh mazboot ho jaaye."
+  },
+  "days.4.title": {
+   "h": "5ba8e212bbf5",
+   "t": "Gaon Phir Se Jagmaga Utha"
+  },
+  "days.4.locationName": {
+   "h": "d3988be1ddfb",
+   "t": "Gumdrops-and-Garlands Festival Hall"
+  },
+  "days.4.event": {
+   "h": "e932a469d1ae",
+   "t": "Shaam hote hi, dost tower junction se insulated bypass jodte hain aur uska fuse test karte hain. Square ke lamps ek-ek karke jagmagane lagte hain, unki sunehri roshni snow mein kaanpati hui dikhai deti hai, jabki mouse family apne gumdrop-window wale ghar se dekhti hai. Phir hall ke darwaaze khul jaate hain: upar lanterns jhoolte hain, har table par cocoa ki bhaap uthti hai, aur poora gaon Christmas celebration shuru kar deta hai."
+  },
+  "days.4.recap": {
+   "h": "44bc6b3b1332",
+   "t": "Mouse family ne doston ko bataya ki woh garmi dhoondh rahe the, aur gaon ne unke liye wiring se door ek meetha sa ghar bana diya. Bramble ne group ko ek chamakdar button dekar thank you kaha, aur Pip ne samjhaya ki udhaar li hui wire ek alag lantern repair ke liye thi."
+  },
+  "days.4.goal": {
+   "h": "9ed9490e0cec",
+   "t": "Saath milkar jashn manao aur gaon ki Christmas lights wapas jalane mein help karo."
+  },
+  "days.4.clue": {
+   "h": "2bd65a46d623",
+   "t": "Blackout ek accident tha: garmi dhoondhte hue bhookhi mouse family ne cable ki naram baahari covering kutar di. Doston ne damaged branch ko safely bypass kiya, mice ko ek garam candy home diya aur unhe celebration mein bulaya. Pip ka alag se lantern wire udhaar lena ek masoom red herring tha."
+  },
+  "days.4.twist": {
+   "h": "befeb9a919e2",
+   "t": "Final chorus ke liye gaon haath milata hai aur square ke lamps aur bhi tez chamakne lagte hain. Bramble ki family apne gumdrop-window wale ghar se bahar aati hai, aur sabse chhota mouse dono panjon se festival bell bajata hai. Tilda ka toast ek shandaar andaaz mein khatam hota hai—and ekdum sahi waqt par aati ek squeak ke saath."
+  },
+  "days.4.vote.question": {
+   "h": "4102a3a48278",
+   "t": "Naye sire se jagmagate square ka gaon kaise jashn manaye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "ad93f845ecaa",
+   "t": "Mice ko aage rakhkar lantern parade nikalo"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "0895e4c79095",
+   "t": "Parade square mein ghoomti hai, aur har lantern ki roshni taazi snow mein jhalakti hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "bbeb94dd8920",
+   "t": "Cocoa, cookies aur group song share karo"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "b45660bf003b",
+   "t": "Mugs se bhaap uthti hai, cookies gayab hoti jaati hain, aur har verse ke saath chorus aur zor se gaata hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "35a748be9df1",
+   "t": "Tilda ko uski poori festival speech dene do"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "694fd1a7545d",
+   "t": "Woh kamaal ki dil se kahi hui, thodi rhyming wali speech hai, aur aakhir mein teen mice standing ovation dete hain."
+  },
+  "days.4.activities.0.title": {
+   "h": "669fd7aa47bf",
+   "t": "Lantern Jalaane Ka Geet"
+  },
+  "days.4.activities.0.story": {
+   "h": "a453345cd96b",
+   "t": "Tilda ek khushmizaaj geet lead karti hai, jiske saath gaon waale milkar lamps ki har row jalate hain. Beat par jami hui barf wale hall ki khidkiyan goonj uthti hain, jabki lanterns upar jhoolte hain."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "52343db5517c",
+   "t": "Music ke saath taal milate hue geet ki beat par tap karo. Festival lamps jalane ke liye zaroori tadaad mein sahi beats bajao."
+  },
+  "days.4.activities.0.winText": {
+   "h": "b12dba427ba1",
+   "t": "12 beats mein se kam se kam 10 sahi bajao."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "63b310b26605",
+   "t": "Do players ke liye, aath beats aur dheemi tempo use karo."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "526679eda1a0",
+   "t": "Chhe players ke liye, beats ko tez pace par do team rounds mein baanto."
+  },
+  "days.4.activities.0.why": {
+   "h": "ad33ea1749c7",
+   "t": "Tilda ka lantern-jalaane wala geet gaon waalon ko festival ke liye ek khushmizaaj rhythm mein jodta hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "39ac55d60d87",
+   "t": "Gumdrops Jagmagaye, Lanterns Jhoolen"
+  },
+  "days.4.activities.1.title": {
+   "h": "19c4e3b17f16",
+   "t": "Dabe Hue Festival Gumdrops"
+  },
+  "days.4.activities.1.story": {
+   "h": "d169e2d728fb",
+   "t": "Taazi giri snow ne final decorations ke liye alag rakhe chamakte gumdrops ko dhak diya hai. Dost hall ki seedhiyon ke paas nishaan lage hisse mein dhoondhte hain, jahan snow ke dher powdered sugar ki tarah chamakte hain."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "aa9dde3b2481",
+   "t": "Chamakne wale gumdrops dhoondhne ke liye snow tiles par tap karo. Apni turns khatam hone se pehle barfili jagahon se bacho."
+  },
+  "days.4.activities.1.winText": {
+   "h": "611a64f26ef3",
+   "t": "Snow mein dabe chamakte gumdrops dhoondho."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "3c3ade56c07d",
+   "t": "Do players ke liye, ek safe tile dikhao aur barfili rukawaton ki tadaad kam karo."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "e72bc0b5eaa7",
+   "t": "Chhe players ke liye, poora grid use karo aur teammates ko milkar tiles ke naam batane do."
+  },
+  "days.4.activities.1.why": {
+   "h": "c83a0a8563d6",
+   "t": "Alag rakhe chamakte gumdrops festival decorations ka hissa hain, jo hall ke paas snow ke neeche pade hain."
+  },
+  "days.4.activities.1.data.treasureName": {
+   "h": "0e3e5ad0149c",
+   "t": "chamakte gumdrops"
+  },
+  "days.4.activities.2.title": {
+   "h": "d8a7c57f8e4b",
+   "t": "Ek daava match nahi karta"
+  },
+  "days.4.activities.2.story": {
+   "h": "6b02ff13c475",
+   "t": "Jab lamps chamakne lagte hain, Tilda teen guests ko blackout ke baare mein jo yaad hai woh share karne bulati hai. Ek daava panjon ke nishaan, cable ke marks ya mice ki apni explanation se match nahi karta."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "47131f85d97e",
+   "t": "Har guest ka statement padho aur poore hafte mein jama kiye clues se ek jhooth pehchaano. Sirf ek statement galat hai."
+  },
+  "days.4.activities.2.winText": {
+   "h": "a6df683657ac",
+   "t": "Woh ek daava pehchaano jo evidence se contradict hota hai."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "3777c4d838f7",
+   "t": "Do players ke liye, statements ke paas cable aur panjon ke nishaan wale clues dikhao."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "77e059b3f04e",
+   "t": "Har player privately vote karta hai, phir group faisla karne se pehle evidence par discussion karta hai."
+  },
+  "days.4.activities.2.why": {
+   "h": "80d07a177fe6",
+   "t": "Har guest ke daave ko poore hafte mein jama clues se compare karne se dost sachchai saamne laa paate hain."
+  },
+  "days.4.activities.2.data.suspects.0.statement": {
+   "h": "797c2eef987f",
+   "t": "Lamps bujhne se pehle maine bakery ke cable ke paas ek halki si squeak suni."
+  },
+  "days.4.activities.2.data.suspects.1.statement": {
+   "h": "0c6613e9159e",
+   "t": "Cable sleeve par daanton ke koi nishaan nahi the; mujhe woh saaf aur bade neat tareeke se kata hua mila."
+  },
+  "days.4.activities.2.data.suspects.2.statement": {
+   "h": "d4fea7a950b6",
+   "t": "Chhote panjon ke nishaan sugar-maple ki jaron ki taraf ja rahe the, jahan mouse family panah le rahi thi."
+  },
+  "days.4.activities.2.data.suspects.3.statement": {
+   "h": "c60cf50c85e4",
+   "t": "Humne thand aur bhookh ki wajah se narm baahari covering ko kutar liya; hamara gaon ki lights bujhane ka iraada nahi tha."
+  },
+  "days.4.activities.2.data.reveal": {
+   "h": "bd6f3717d9ae",
+   "t": "Pip ka statement sleeve par mile daanton ke nishaan aur Bramble ki explanation se contradict hota hai. Cable ko kutra gaya tha, bade neat tareeke se kaata nahi gaya tha. Pip ka udhaar liya hua wire alag lantern repair ke liye tha aur usse Pip shak ke ghere mein lagta tha, lekin blackout uski wajah se nahi hua."
+  },
+  "finale.winText": {
+   "h": "3ef907e62fdf",
+   "t": "Dost safe bypass se power wapas laate hain aur gaon ke gumdrop lamps phir se chamak uthte hain. Mice apne naye candy ghar se jashn manate hain, aur sab jhoolte lanterns ke neeche Christmas festival mein shaamil hote hain."
+  },
+  "finale.softLoseText": {
+   "h": "8ff51df37ced",
+   "t": "Repairs mein umeed se zyada waqt lagta hai, isliye dost safe bypass saath milkar poora karte hue lanterns aur candle ki roshni mein cocoa ke saath gaon ko cozy rakhte hain. Mice warm hain, festival khushiyon se bhara hai, aur aakhri gaana khatam hote hi square ki lights wapas aa jaati hain."
+  },
+  "rewards.0": {
+   "h": "ef0a48485675",
+   "t": "Gumdrop Glow lantern trail"
+  },
+  "rewards.1": {
+   "h": "4311dd5fd94b",
+   "t": "Mouse-size button brooch"
+  },
+  "rewards.2": {
+   "h": "35ca743eff91",
+   "t": "Peppermint Circuit badge"
+  },
+  "rewards.3": {
+   "h": "3b6fae92b695",
+   "t": "Frosted Gingerbread Village photo frame"
+  }
+ }
+}

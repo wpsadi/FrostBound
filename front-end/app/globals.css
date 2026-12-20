@@ -1,0 +1,1522 @@
+@import "tailwindcss";
+
+/* ───────────────────────── Frostbound design tokens ─────────────────────────
+   Art direction: "hand-made winter village". UI surfaces are made of the world's own
+   materials — snow-capped walnut frames, deckled parchment, glossy ornament buttons,
+   iced gingerbread, wax seals, satin ribbon — never grey/navy web chrome. Spooky tales
+   swap walnut for wrought iron + moon-mist, parchment for aged paper, holly for
+   ghost-lantern teal and red wax for violet night-wax.
+   Theme is chosen by the tale: <html data-theme="cosy|spooky"> (set by the room).
+
+   Cheat sheet (all theme-aware):
+     .frame / .glass-dark   HUD container (walnut + snow crust | iron + mist)   .frame-flat = no cap
+     .paper                 reading surface        .paper-bordered = printed inner rule
+     .chip / .glass         secondary button (iced gingerbread | carved slate)
+     .btn-primary/.btn-ember glossy ornament CTA   .btn-ghost = quiet text button
+     .wax-seal              round confirm seal     .ornament-btn = tiny glass bauble button
+     .ribbon-tab            satin tab              .field = inset input (candle-glow focus)
+     .well                  recessed dark area inside a frame (lists, game canvas)
+     .note / .pin-note      paper toasts, pinned clues    .ballot = vote slip
+     .illuminated           drop-cap paragraph     .keycap = wooden/bone key
+     .tip / .pop-card       tooltip / popover      .range-ribbon = themed slider
+     .gilded                title text             .burst-bit = click particles (ui/burst.ts)
+*/
+
+@theme {
+  --font-display: var(--font-fell), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-nunito), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), ui-rounded, system-ui, sans-serif;
+  --color-frost: #e9f4f7;
+  --color-ember: #ffc96b;
+  --color-holly: #b8323f;
+  --color-pine: #2f5d46;
+  --color-night: #0c1416;
+  --color-parchment: #f2e3c2;
+  --color-ink: #3a2415;
+  --color-walnut: #5a3420;
+  /* candle + gold leaf follow the tale's theme (cosy values unchanged; spooky = ghost-candle + moon silver) */
+  --color-gold: var(--gold-leaf);
+  --color-candle: var(--candle);
+  /* theme-aware colour utilities: text-frame-text/70, text-paper-ink, bg-rim, text-glow … */
+  --color-frame-text: var(--frame-text);
+  --color-paper-ink: var(--paper-ink);
+  --color-rim: var(--rim);
+  --color-glow: var(--glow);
+  --color-act: var(--act);
+  --color-leaf: var(--leaf);
+  --color-berry: var(--berry);
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-shimmer: shimmer 3s linear infinite;
+  --animate-pop: pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+  --animate-rise: rise 0.6s cubic-bezier(0.2, 0.9, 0.2, 1) both;
+  --animate-swing: swing 3.2s ease-in-out infinite;
+  --animate-bob: bob 2.4s ease-in-out infinite;
+  --animate-flicker: flicker 2.6s steps(1, end) infinite;
+  --animate-note-in: note-in 0.5s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+  --animate-ring: bell-ring 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+  --animate-glow-pulse: glow-pulse 1.8s ease-in-out infinite;
+}
+
+:root {
+  color-scheme: dark;
+  /* material: frame */
+  --frame-top: #74462b;
+  --frame-bot: #4a2a18;
+  --frame-edge: #2c170c;
+  --frame-text: #fbefd9;
+  --frame-hi: rgba(255, 221, 170, 0.28);
+  --nail: #d9a75a;
+  /* material: paper */
+  --paper: #f2e3c2;
+  --paper-2: #e6d0a1;
+  --paper-ink: #3a2415;
+  --paper-edge: #b98f55;
+  /* actions */
+  --act: #c2343f;
+  --act-2: #8f1f2c;
+  --act-text: #fff7ec;
+  --rim: #e5b454;
+  --glow: #ffd68a;
+  /* cap on frames: snow (cosy) / mist (spooky) */
+  --cap: #fbfdff;
+  --cap-shadow: rgba(120, 150, 180, 0.45);
+  /* accents */
+  --ribbon: #c0303d;
+  --ribbon-2: #7e1b26;
+  --wax: #b5222f;
+  --wax-2: #6c0f19;
+  --wax-text: #ffe2d6;
+  --leaf: #3f8a52;
+  --berry: #d23a46;
+  --well: rgba(28, 12, 4, 0.46);
+  --well-edge: rgba(0, 0, 0, 0.45);
+  --bell-1: #ffe7a3;
+  --bell-2: #d49a2c;
+  --bell-3: #8a5a12;
+  --note-good: #3f8a52;
+  --note-bad: #c0303d;
+  --note-magic: #8a5cd6;
+  --note-info: #b98f55;
+  --cork: #a8774a;
+  --cork-2: #8a5d36;
+  /* theme tokens that used to be hard-coded cosy hex in components (walnut rods, brass caps, twine, cream sheets…) */
+  --candle: #ffd68a;
+  --gold-leaf: #e5b454;
+  --on-glow: #3a2208;            /* ink on candle/gold-lit surfaces (ready pill, today's door, keycap) */
+  --focus: var(--rim);           /* focus ring on frames */
+  --focus-ink: var(--act-2);     /* focus ring on paper (rim gold on parchment was only 1.5:1) */
+  --chip-top: #c98a4e;
+  --chip-bot: #9c6232;
+  --chip-edge: #5e3516;
+  --chip-text: #fff6ea;
+  --chip-hi: rgba(255, 230, 200, 0.45);
+  --chip-stitch: rgba(255, 255, 255, 0.55);
+  --sheet: #fffaf0;              /* bright writing paper: inputs, your own letter */
+  --sheet-2: #f6ead2;
+  --paper-hi: #fff6dd;           /* your own gift tag */
+  --paper-stain: rgba(120, 80, 30, 0.18);
+  --cap-letter: #fff3cf;         /* illuminated drop-cap letter */
+  --frame-warmth: rgba(255, 220, 160, 0.1);
+  --rod-1: #a06a3c;              /* hanging-scroll rods */
+  --rod-2: #5a3420;
+  --rod-3: #3d2214;
+  --brass-hi: #ffe9a8;           /* bauble caps, rod knobs */
+  --brass: #b9822a;
+  --brass-lo: #6e4710;
+  --twine: #c9a46a;
+  --velvet-1: #1a0f14;           /* cutscene letterbox */
+  --velvet-2: #07040a;
+  --gold-ribbon: #e9bf5c;
+  --gold-ribbon-2: #a8761f;
+  --rope-1: #2f6b3e;             /* the friends' garland */
+  --rope-2: #4f9a5e;
+  --bulb-3: #bfe9ff;
+  --slip-1: #fff8e3;             /* clue-board slips */
+  --slip-2: #fdf0c8;
+  --slip-3: #f6ecd9;
+  --slip-friend: #e3f1fb;
+  --slip-fake: #f3e1f5;
+  --slip-ink: #2a1c10;
+  --slip-date: #7a6248;
+  --pin-friend: #3d7fc0;
+  --plum-ink: #a2387f;
+  --ink-good: #2a6338;           /* "done" on paper (emerald-700 was 4.3:1 cosy / 3.2:1 spooky) */
+  --log-success: #6ee7b7;        /* happenings log, on the dark well */
+  --log-fail: #fda4af;
+  --log-ai: #e9d5ff;
+  --log-vote: #fde68a;
+  --log-prank: #f0abfc;
+  --log-ability: #7dd3fc;
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+:root[data-theme="spooky"] {
+  --frame-top: #322e3f;
+  --frame-bot: #1c1a25;
+  --frame-edge: #0d0c12;
+  --frame-text: #ece6ff;
+  --frame-hi: rgba(200, 185, 255, 0.22);
+  --nail: #8c86a6;
+  --paper: #e7e3ec;              /* moonlit, not sunlit: cool silvered paper (was #e2dac6 / #cfc4aa) */
+  --paper-2: #d2ccdb;
+  --paper-ink: #261d2e;
+  --paper-edge: #8d7f9e;
+  --act: #1f8070;                /* was #2f9f8d: #f1fffc on it was 3.2:1, now 4.7:1 */
+  --act-2: #1b6458;
+  --act-text: #f1fffc;
+  --rim: #b9a7ff;
+  --glow: #9df5e2;
+  --cap: rgba(214, 206, 255, 0.85);
+  --cap-shadow: rgba(140, 120, 220, 0.5);
+  --ribbon: #5d3f94;
+  --ribbon-2: #2f1f52;
+  --wax: #3d2b5c;
+  --wax-2: #170f26;
+  --wax-text: #c9fff3;
+  --leaf: #4fb7a2;
+  --berry: #a98cff;
+  --well: rgba(4, 3, 12, 0.55);
+  --well-edge: rgba(0, 0, 0, 0.6);
+  --bell-1: #e9e6f5;
+  --bell-2: #8d88a8;
+  --bell-3: #3c3854;
+  --note-good: #2f9f8d;
+  --note-bad: #b04a6a;
+  --note-magic: #8f7bff;
+  --note-info: #8d7f9e;
+  --cork: #4d4536;
+  --cork-2: #332d24;
+  /* ghost-candle + moon silver; ghost-teal focus */
+  --candle: #b4f7e8;
+  --gold-leaf: #cfc6ff;
+  --on-glow: #1a1230;
+  --focus: var(--glow);
+  --chip-top: #4a4560;
+  --chip-bot: #2c2939;
+  --chip-edge: #15131c;
+  --chip-text: #fff6ea;
+  --chip-hi: rgba(210, 195, 255, 0.35);
+  --chip-stitch: rgba(200, 185, 255, 0.4);
+  --sheet: #f3eefc;
+  --sheet-2: #e0d8ea;
+  --paper-hi: #f4f1fb;
+  --paper-stain: rgba(60, 40, 90, 0.22);
+  --cap-letter: #f1ecff;
+  --frame-warmth: rgba(200, 190, 255, 0.09);
+  --rod-1: #5b566e;
+  --rod-2: #24212e;
+  --rod-3: #121018;
+  --brass-hi: #ffffff;
+  --brass: #8d88a8;
+  --brass-lo: #3c3854;
+  --twine: #9a93b4;              /* silver cobweb thread */
+  --velvet-1: #1b1730;
+  --velvet-2: #05040b;
+  --gold-ribbon: #cfc6ff;
+  --gold-ribbon-2: #7d6fc9;
+  --rope-1: #2a3b45;             /* a moonlit ivy rope */
+  --rope-2: #5f8f8a;
+  --bulb-3: #e9e6f5;
+  --slip-1: #efebf5;
+  --slip-2: #e8e3ef;
+  --slip-3: #ece7de;
+  --slip-friend: #dfecef;
+  --slip-fake: #ece0f0;
+  --slip-ink: #221a2b;
+  --slip-date: #5f5670;
+  --pin-friend: #4fb7a2;
+  --plum-ink: #8a2e70;
+  --ink-good: #17574c;
+  --log-success: #8ff5dc;
+  --log-fail: #ffb3c8;
+  --log-ai: #ddd2ff;
+  --log-vote: #ffd9a0;           /* the bonfire stays warm on a cold night */
+  --log-prank: #f5b8ff;
+  --log-ability: #a8dcff;
+}
+
+@keyframes float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+@keyframes shimmer { from { background-position: -200% 0 } to { background-position: 200% 0 } }
+@keyframes pop { from { transform: scale(0.6); opacity: 0 } to { transform: scale(1); opacity: 1 } }
+@keyframes rise { from { transform: translateY(16px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+@keyframes swing { 0%, 100% { rotate: -1.2deg } 50% { rotate: 1.2deg } }
+@keyframes flicker { 0%, 100% { opacity: 1 } 45% { opacity: .82 } 50% { opacity: .95 } 72% { opacity: .78 } }
+@keyframes bob { 0%, 100% { translate: 0 0 } 50% { translate: 0 -4px } }
+@keyframes note-in { 0% { transform: translateY(-18px) scale(0.85) rotate(-7deg); opacity: 0 } 70% { opacity: 1 } 100% { transform: none; opacity: 1 } }
+@keyframes bell-ring { 0% { rotate: 0deg } 15% { rotate: 22deg } 35% { rotate: -18deg } 55% { rotate: 11deg } 75% { rotate: -6deg } 100% { rotate: 0deg } }
+@keyframes bell-idle { 0%, 100% { rotate: -6deg } 50% { rotate: 6deg } }
+@keyframes clapper { 0%, 100% { translate: -1.2px 0 } 50% { translate: 1.2px 0 } }
+@keyframes glow-pulse { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--glow) 0%, transparent) } 50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--glow) 35%, transparent), 0 0 22px 2px color-mix(in srgb, var(--glow) 45%, transparent) } }
+@keyframes burst-fly {
+  0% { transform: translate(-50%, -50%) scale(0.4) rotate(0deg); opacity: 0 }
+  15% { opacity: 1 }
+  100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1) rotate(var(--r)); opacity: 0 }
+}
+@keyframes note-float { 0% { translate: 0 0; opacity: 0; scale: .6 } 20% { opacity: 1 } 100% { translate: var(--nx, 6px) -26px; opacity: 0; scale: 1 } }
+@keyframes snow-drip { 0%, 100% { scale: 1 1 } 50% { scale: 1 1.15 } }
+@keyframes liquid { from { background-position: 0 0 } to { background-position: 40px 0 } }
+
+@layer base {
+  html, body { overscroll-behavior: none; }
+  /* Hindi (Devanagari): self-hosted Noto Sans Devanagari / Tiro Devanagari Hindi (app/layout.tsx) lead the stacks.
+     Their unicode-range is Devanagari-only, so Latin letters and digits still fall through to Nunito / IM Fell.
+     Hinglish is lang="hi-Latn" and keeps the Latin stacks untouched. */
+  html[lang="hi"] {
+    --font-sans: var(--font-deva), var(--font-nunito), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), ui-rounded, system-ui, sans-serif;
+    --font-display: var(--font-deva-display), var(--font-fell), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), "Iowan Old Style", Georgia, serif;
+    line-height: 1.6; /* matras above/below need air */
+  }
+  /* Devanagari anywhere else (the picker's "हिन्दी" while the page is English) */
+  .font-deva { font-family: var(--font-deva), var(--font-sans); }
+  ::selection { background: color-mix(in srgb, var(--glow) 40%, transparent); }
+  /* IM Fell has a single weight — never let the browser smear a fake bold */
+  .font-display { font-synthesis: none; letter-spacing: 0.005em; }
+  /* tactile press everywhere (individual `translate`/`scale`/`rotate` compose with this transform) */
+  button, [role="button"], a { transition: transform 0.12s cubic-bezier(0.3, 1.6, 0.5, 1), translate 0.2s cubic-bezier(0.3, 1.6, 0.5, 1), scale 0.2s cubic-bezier(0.3, 1.6, 0.5, 1), rotate 0.25s cubic-bezier(0.3, 1.6, 0.5, 1), filter 0.15s, background-color 0.15s, box-shadow 0.15s, color 0.15s; }
+  button:active:not(:disabled), [role="button"]:active { transform: translateY(1.5px) scale(0.975); }
+  /* candle-glow keyboard focus */
+  :focus-visible { outline: 2.5px solid var(--focus); outline-offset: 2px; border-radius: 10px; box-shadow: 0 0 0 6px color-mix(in srgb, var(--glow) 28%, transparent); }
+  input, textarea { caret-color: var(--rim); }
+  kbd { font-family: var(--font-sans); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+}
+
+@layer components {
+  /* ─────────── FRAME — snow-capped walnut (cosy) / misted wrought iron (spooky) ───────────
+     (Kept under the historical class name so every panel in the app picks it up.) */
+  .glass-dark, .frame {
+    position: relative;
+    color: var(--frame-text);
+    background:
+      radial-gradient(circle at 11px 11px, var(--nail) 0 1.6px, color-mix(in srgb, var(--nail) 30%, black) 2.2px, transparent 2.8px),
+      radial-gradient(circle at calc(100% - 11px) 11px, var(--nail) 0 1.6px, color-mix(in srgb, var(--nail) 30%, black) 2.2px, transparent 2.8px),
+      radial-gradient(circle at 11px calc(100% - 11px), var(--nail) 0 1.6px, color-mix(in srgb, var(--nail) 30%, black) 2.2px, transparent 2.8px),
+      radial-gradient(circle at calc(100% - 11px) calc(100% - 11px), var(--nail) 0 1.6px, color-mix(in srgb, var(--nail) 30%, black) 2.2px, transparent 2.8px),
+      var(--grain),
+      repeating-linear-gradient(177deg, rgba(255, 255, 255, 0.035) 0 2px, transparent 2px 9px),
+      radial-gradient(140% 90% at 50% -10%, var(--frame-warmth), transparent 60%),
+      linear-gradient(180deg, var(--frame-top), var(--frame-bot));
+    border: 2px solid var(--frame-edge);
+    border-radius: 20px 22px 19px 23px / 22px 19px 23px 20px;
+    box-shadow:
+      inset 0 1.5px 0 var(--frame-hi),
+      inset 0 -3px 0 rgba(0, 0, 0, 0.3),
+      inset 0 0 0 1px rgba(255, 230, 190, 0.06),
+      inset 0 0 0 4px rgba(0, 0, 0, 0.08),
+      0 14px 30px -10px rgba(0, 0, 0, 0.65),
+      0 3px 0 rgba(0, 0, 0, 0.25);
+  }
+  :root[data-theme="spooky"] .glass-dark, :root[data-theme="spooky"] .frame {
+    box-shadow:
+      inset 0 1.5px 0 var(--frame-hi),
+      inset 0 -3px 0 rgba(0, 0, 0, 0.4),
+      inset 0 0 0 1px rgba(200, 185, 255, 0.1),
+      inset 0 0 24px rgba(120, 100, 200, 0.12),
+      0 14px 34px -10px rgba(0, 0, 0, 0.8),
+      0 0 30px -8px rgba(157, 245, 226, 0.12),
+      0 3px 0 rgba(0, 0, 0, 0.35);
+  }
+  /* snow crust sitting on the top edge (cosy) — soft mist band (spooky) */
+  .glass-dark::before, .frame::before {
+    content: "";
+    position: absolute;
+    left: 10px; right: 12px; top: -7px; height: 13px;
+    pointer-events: none;
+    background:
+      radial-gradient(9px 7px at 12px 9px, var(--cap) 98%, transparent) 0 0 / 26px 13px repeat-x,
+      radial-gradient(14px 8px at 30px 8px, var(--cap) 98%, transparent) 7px 0 / 41px 13px repeat-x,
+      linear-gradient(var(--cap), var(--cap)) 0 8px / 100% 5px no-repeat;
+    border-radius: 8px;
+    filter: drop-shadow(0 2px 1.5px var(--cap-shadow));
+  }
+  :root[data-theme="spooky"] .glass-dark::before, :root[data-theme="spooky"] .frame::before {
+    background: linear-gradient(90deg, transparent, var(--cap) 18%, var(--cap) 82%, transparent);
+    filter: blur(5px); opacity: 0.55; top: -5px; height: 10px;
+  }
+  .frame-flat::before { display: none; }
+
+  /* WELL — a recessed area inside a frame (message lists, the mini-game stage) */
+  .well {
+    background: var(--grain), var(--well);
+    border-radius: 14px 16px 13px 17px / 15px 13px 17px 14px;
+    box-shadow: inset 0 2px 6px var(--well-edge), inset 0 -1px 0 rgba(255, 230, 190, 0.08);
+  }
+
+  /* ─────────── PAPER — reading surfaces: deckled parchment / aged paper ─────────── */
+  .paper {
+    position: relative;
+    color: var(--paper-ink);
+    background: var(--grain), radial-gradient(120% 90% at 30% 0%, var(--paper), var(--paper-2));
+    border-radius: 6px 9px 7px 10px / 9px 6px 10px 7px;
+    box-shadow:
+      inset 0 0 0 1px rgba(255, 255, 255, 0.35),
+      inset 0 0 30px var(--paper-stain),
+      0 1px 0 var(--paper-edge),
+      0 18px 36px -14px rgba(0, 0, 0, 0.6);
+  }
+  :root[data-theme="spooky"] .paper { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3), inset 0 0 40px rgba(60, 40, 90, 0.25), 0 1px 0 var(--paper-edge), 0 18px 36px -14px rgba(0, 0, 0, 0.75); }
+  .paper-bordered::after {
+    content: ""; position: absolute; inset: 7px; pointer-events: none;
+    border: 1px solid color-mix(in srgb, var(--paper-edge) 55%, transparent);
+    outline: 1px solid color-mix(in srgb, var(--paper-edge) 30%, transparent); outline-offset: 2px;
+    border-radius: 4px 7px 5px 8px;
+  }
+  /* ruled letter paper for NPC replies */
+  .letter {
+    background:
+      var(--grain),
+      repeating-linear-gradient(180deg, transparent 0 25px, color-mix(in srgb, var(--paper-edge) 30%, transparent) 25px 26px),
+      linear-gradient(90deg, transparent 22px, color-mix(in srgb, var(--berry) 30%, transparent) 22px 23px, transparent 23px),
+      radial-gradient(120% 90% at 30% 0%, var(--paper), var(--paper-2));
+    background-position: 0 0, 0 6px, 0 0, 0 0;
+    line-height: 26px;
+  }
+  /* reading paper scrollbars */
+  .paper .scroll-thin, .scroll-ink { scrollbar-color: color-mix(in srgb, var(--paper-ink) 35%, transparent) transparent; }
+
+  /* the illuminated drop cap: first letter on a gilded, ribbon-red tile */
+  .illuminated::first-letter {
+    float: left;
+    font-family: var(--font-display);
+    font-size: 3.4em; line-height: 0.82;
+    padding: 0.12em 0.13em 0.04em;
+    margin: 0.04em 0.14em 0 0;
+    color: var(--cap-letter);
+    background:
+      radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.25), transparent 45%),
+      linear-gradient(135deg, var(--ribbon), var(--ribbon-2));
+    border: 2px solid var(--rim);
+    border-radius: 6px 8px 6px 8px;
+    box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.2), 0 3px 8px rgba(0, 0, 0, 0.35);
+    text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35), 0 0 12px color-mix(in srgb, var(--glow) 60%, transparent);
+  }
+  .flourish { display: flex; align-items: center; gap: 0.6rem; color: color-mix(in srgb, var(--paper-edge) 90%, black); }
+  .flourish::before, .flourish::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, currentColor, transparent); }
+
+  /* ─────────── CHIP / SECONDARY — iced gingerbread (cosy) / carved slate (spooky) ─────────── */
+  .glass, .chip {
+    color: var(--chip-text);
+    background: var(--grain), linear-gradient(180deg, var(--chip-top), var(--chip-bot));
+    border: 1.5px solid var(--chip-edge);
+    border-radius: 14px 16px 14px 17px / 16px 14px 17px 14px;
+    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0), inset 0 1px 0 var(--chip-hi), 0 3px 0 var(--chip-edge), 0 8px 16px -8px rgba(0, 0, 0, 0.6);
+    outline: 1.5px dashed var(--chip-stitch);
+    outline-offset: -5px;
+    text-shadow: 0 1px 0 rgba(60, 25, 5, 0.45);
+  }
+  .glass:hover, .chip:hover { filter: brightness(1.08); }
+  button.chip:hover:not(:disabled), a.chip:hover { translate: 0 -1.5px; }
+  .chip:disabled, .glass:disabled { filter: grayscale(0.5) brightness(0.8); cursor: not-allowed; }
+  .chip:focus-visible, .glass:focus-visible { outline: 2.5px solid var(--focus); outline-offset: 2px; }
+  :root[data-theme="spooky"] .glass, :root[data-theme="spooky"] .chip { box-shadow: inset 0 1px 0 var(--chip-hi), 0 3px 0 var(--chip-edge), 0 8px 16px -8px rgba(0, 0, 0, 0.7); }
+  /* small "lit" state for a chip (ability ready, active filter) */
+  .chip-lit { animation: glow-pulse 1.8s ease-in-out infinite; }
+
+  /* ─────────── PRIMARY — glossy glass ornament with a gold rim (cosy) / ghost lantern (spooky) ─────────── */
+  .btn-ember, .btn-primary {
+    color: var(--act-text);
+    font-weight: 800;
+    background:
+      radial-gradient(120% 70% at 50% 0%, rgba(255, 255, 255, 0.45), transparent 55%),
+      linear-gradient(180deg, var(--act), var(--act-2));
+    border-radius: 999px;
+    box-shadow:
+      0 0 0 2px var(--rim),
+      inset 0 2px 0 rgba(255, 255, 255, 0.35),
+      inset 0 -4px 0 rgba(0, 0, 0, 0.22),
+      0 4px 0 color-mix(in srgb, var(--act-2) 70%, black),
+      0 10px 24px -6px color-mix(in srgb, var(--act) 60%, transparent);
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+  }
+  .btn-ember:hover:not(:disabled), .btn-primary:hover:not(:disabled) {
+    filter: brightness(1.08) saturate(1.08);
+    translate: 0 -1.5px;
+    box-shadow: 0 0 0 2px var(--rim), inset 0 2px 0 rgba(255, 255, 255, 0.4), inset 0 -4px 0 rgba(0, 0, 0, 0.22), 0 5.5px 0 color-mix(in srgb, var(--act-2) 70%, black), 0 0 28px -2px var(--glow);
+  }
+  .btn-ember:disabled, .btn-primary:disabled { filter: grayscale(0.6) brightness(0.8); cursor: not-allowed; }
+  .btn-primary:focus-visible, .btn-ember:focus-visible { outline-offset: 4px; border-radius: 999px; }
+  /* a holly-green variant of the ornament (e.g. "Gather for the vote") */
+  .btn-pine { --act: #3d8a55; --act-2: #22573a; }
+  :root[data-theme="spooky"] .btn-pine { --act: #6b56b8; --act-2: #3c2d78; }
+  /* a mischievous plum variant (Trickster) */
+  .btn-plum { --act: #a2387f; --act-2: #5d1a4a; }
+
+  /* GHOST — quiet text action on a frame (Leave, Close vote…) */
+  .btn-ghost {
+    color: color-mix(in srgb, var(--frame-text) 85%, transparent);
+    border-radius: 12px 14px 12px 15px;
+    background: transparent;
+    box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--frame-text) 22%, transparent);
+  }
+  .btn-ghost:hover:not(:disabled) { color: var(--frame-text); background: color-mix(in srgb, var(--frame-text) 10%, transparent); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--rim) 60%, transparent); }
+  .btn-ghost:disabled { opacity: 0.45; cursor: not-allowed; }
+
+  /* WAX SEAL — round confirm button with an embossed glyph */
+  .wax-seal {
+    --seal: 44px;
+    position: relative; display: inline-grid; place-items: center; flex: none;
+    width: var(--seal); height: var(--seal);
+    color: var(--wax-text);
+    font-weight: 800;
+    background:
+      radial-gradient(circle at 34% 28%, rgba(255, 255, 255, 0.38), transparent 32%),
+      radial-gradient(circle at 50% 50%, var(--wax) 54%, var(--wax-2) 66%, var(--wax) 76%, color-mix(in srgb, var(--wax) 80%, black) 100%);
+    border-radius: 47% 53% 50% 50% / 52% 46% 54% 48%;
+    box-shadow:
+      inset 0 -3px 5px rgba(0, 0, 0, 0.38),
+      inset 0 2px 3px rgba(255, 255, 255, 0.22),
+      0 3px 0 color-mix(in srgb, var(--wax-2) 70%, black),
+      0 8px 16px -6px rgba(0, 0, 0, 0.65);
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.45), 0 1px 0 rgba(255, 255, 255, 0.2);
+  }
+  .wax-seal::before { /* stamped inner ring */
+    content: ""; position: absolute; inset: 17%; border-radius: 50%; pointer-events: none;
+    border: 1.5px solid rgba(0, 0, 0, 0.28);
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+  .wax-seal::after { /* a wax drip */
+    content: ""; position: absolute; width: 22%; height: 26%; right: 6%; bottom: -4%; pointer-events: none;
+    background: radial-gradient(circle at 40% 30%, color-mix(in srgb, var(--wax) 85%, white), var(--wax) 60%);
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    box-shadow: 0 2px 0 color-mix(in srgb, var(--wax-2) 70%, black);
+  }
+  :root[data-theme="spooky"] .wax-seal { box-shadow: inset 0 -3px 5px rgba(0, 0, 0, 0.5), inset 0 2px 3px rgba(200, 185, 255, 0.2), 0 3px 0 #08050f, 0 0 18px -4px color-mix(in srgb, var(--glow) 55%, transparent); }
+  button.wax-seal:hover:not(:disabled) { rotate: -9deg; scale: 1.07; filter: brightness(1.1); }
+  button.wax-seal:disabled { filter: grayscale(0.7) brightness(0.75); cursor: not-allowed; }
+  .wax-seal:focus-visible { border-radius: 50%; }
+
+  /* ORNAMENT BUTTON — a tiny glass bauble on a ribbon (quick reactions) */
+  .ornament-btn {
+    position: relative; display: inline-grid; place-items: center;
+    width: 34px; height: 34px; border-radius: 50%; font-size: 17px; line-height: 1;
+    background:
+      radial-gradient(circle at 32% 26%, rgba(255, 255, 255, 0.7), transparent 30%),
+      radial-gradient(circle at 50% 60%, color-mix(in srgb, var(--orn, var(--berry)) 55%, white) 0%, var(--orn, var(--berry)) 55%, color-mix(in srgb, var(--orn, var(--berry)) 55%, black) 100%);
+    box-shadow: inset 0 -3px 4px rgba(0, 0, 0, 0.3), 0 3px 8px -2px rgba(0, 0, 0, 0.55), 0 0 0 1.5px color-mix(in srgb, var(--rim) 70%, transparent);
+    transform-origin: 50% -6px;
+  }
+  .ornament-btn::before { /* the little gold cap */
+    content: ""; position: absolute; top: -4px; left: 50%; width: 10px; height: 6px; translate: -50% 0;
+    background: linear-gradient(180deg, var(--brass-hi), var(--brass)); border-radius: 2px 2px 1px 1px;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+  }
+  .ornament-btn:hover:not(:disabled) { animation: bell-ring 0.8s ease-out; scale: 1.12; }
+  .ornament-btn:disabled { filter: grayscale(0.6); opacity: 0.6; }
+  .ornament-btn:focus-visible { border-radius: 50%; }
+
+  /* ICON BUTTON — round carved knob / iron boss */
+  .icon-btn {
+    position: relative; display: inline-grid; place-items: center; flex: none;
+    width: var(--ib, 36px); height: var(--ib, 36px);
+    color: var(--frame-text);
+    border-radius: 46% 54% 50% 50% / 52% 48% 52% 48%;
+    background: radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.22), transparent 45%), linear-gradient(180deg, color-mix(in srgb, var(--frame-top) 80%, white 8%), var(--frame-bot));
+    box-shadow: inset 0 1px 0 var(--frame-hi), inset 0 -2px 0 rgba(0, 0, 0, 0.3), 0 0 0 1.5px var(--frame-edge), 0 3px 0 rgba(0, 0, 0, 0.3), 0 6px 12px -6px rgba(0, 0, 0, 0.6);
+  }
+  .icon-btn:hover:not(:disabled) { translate: 0 -1.5px; color: var(--glow); box-shadow: inset 0 1px 0 var(--frame-hi), inset 0 -2px 0 rgba(0, 0, 0, 0.3), 0 0 0 1.5px var(--rim), 0 4.5px 0 rgba(0, 0, 0, 0.3), 0 0 18px -4px var(--glow); }
+  .icon-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .icon-btn:focus-visible { border-radius: 50%; }
+  .icon-btn-paper { /* on parchment surfaces */
+    color: var(--paper-ink);
+    background: radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.6), transparent 50%), linear-gradient(180deg, var(--paper), var(--paper-2));
+    box-shadow: 0 0 0 1.5px var(--paper-edge), 0 3px 0 color-mix(in srgb, var(--paper-edge) 70%, black), 0 6px 12px -6px rgba(0, 0, 0, 0.5);
+  }
+  .icon-btn-paper:hover:not(:disabled) { color: var(--ribbon); box-shadow: 0 0 0 1.5px var(--rim), 0 4.5px 0 color-mix(in srgb, var(--paper-edge) 70%, black), 0 0 16px -4px var(--glow); }
+  /* a little count badge pinned to an icon button */
+  .badge {
+    position: absolute; top: -5px; right: -6px; min-width: 18px; height: 18px; padding: 0 4px;
+    display: grid; place-items: center; font-size: 10px; font-weight: 800; line-height: 1;
+    color: #fff; border-radius: 999px;
+    background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.45), transparent 45%), var(--berry);
+    box-shadow: 0 0 0 1.5px var(--frame-edge), 0 2px 4px rgba(0, 0, 0, 0.4);
+  }
+
+  /* RIBBON TAB — satin ribbon with notched tails and stitching; ribbon shape lives on ::before
+     so the focus ring is never clipped */
+  .ribbon-tab {
+    position: relative; isolation: isolate;
+    display: inline-flex; align-items: center; gap: 0.35rem;
+    padding: 0.3rem 0.9rem 0.32rem;
+    font-size: 0.75rem; font-weight: 800; letter-spacing: 0.02em;
+    color: color-mix(in srgb, var(--frame-text) 70%, transparent);
+  }
+  .ribbon-tab::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: color-mix(in srgb, var(--frame-text) 8%, transparent);
+    clip-path: polygon(0 0, 100% 0, calc(100% - 7px) 50%, 100% 100%, 0 100%, 7px 50%);
+    transition: background 0.2s, filter 0.2s;
+  }
+  .ribbon-tab:hover { color: var(--frame-text); }
+  .ribbon-tab:hover::before { background: color-mix(in srgb, var(--frame-text) 16%, transparent); }
+  .ribbon-tab[aria-selected="true"] { color: #fff7ec; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35); }
+  .ribbon-tab[aria-selected="true"]::before {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.28), transparent 45%, rgba(0, 0, 0, 0.18)),
+      linear-gradient(180deg, var(--ribbon), var(--ribbon-2));
+    filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.3));
+  }
+  .ribbon-tab[aria-selected="true"]::after { /* stitching */
+    content: ""; position: absolute; inset: 3px 10px; z-index: -1; pointer-events: none;
+    border-top: 1px dashed rgba(255, 240, 220, 0.55); border-bottom: 1px dashed rgba(255, 240, 220, 0.55);
+  }
+  .ribbon-tab:focus-visible { border-radius: 6px; }
+
+  /* BANNER — a ribbon title strip with folded tails (panel titles, "Your role") */
+  .banner {
+    position: relative; isolation: isolate; display: inline-flex; align-items: center; gap: 0.4rem;
+    padding: 0.2rem 1.1rem; color: #fff7ec; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+  }
+  .banner::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.25), transparent 45%, rgba(0, 0, 0, 0.18)), linear-gradient(180deg, var(--ribbon), var(--ribbon-2));
+    clip-path: polygon(0 0, 100% 0, calc(100% - 9px) 50%, 100% 100%, 0 100%, 9px 50%);
+    filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.3));
+  }
+  .banner-gold::before { background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), transparent 50%, rgba(0, 0, 0, 0.15)), linear-gradient(180deg, var(--gold-ribbon), var(--gold-ribbon-2)); }
+  .banner-gold { color: var(--on-glow); text-shadow: 0 1px 0 color-mix(in srgb, var(--gold-ribbon) 50%, white); }
+
+  /* FIELD — cosy inset well with a candle-glow focus ring */
+  .field {
+    color: var(--paper-ink);
+    background: var(--grain), linear-gradient(180deg, var(--sheet), var(--sheet-2));
+    border: 2px solid color-mix(in srgb, var(--paper-edge) 80%, black);
+    border-radius: 14px 16px 14px 16px;
+    box-shadow: inset 0 2px 5px rgba(80, 50, 20, 0.25), 0 1px 0 rgba(255, 235, 200, 0.15);
+    transition: box-shadow 0.15s, border-color 0.15s;
+  }
+  :root[data-theme="spooky"] .field { box-shadow: inset 0 2px 6px rgba(40, 20, 70, 0.3), 0 1px 0 rgba(200, 185, 255, 0.15); }
+  .field::placeholder { color: color-mix(in srgb, var(--paper-ink) 68%, transparent); } /* 45% was 2.6:1 → 4.8:1 */
+  .field:focus, .field:focus-visible { outline: none; border-color: var(--rim); box-shadow: inset 0 2px 5px rgba(80, 50, 20, 0.2), 0 0 0 4px color-mix(in srgb, var(--glow) 55%, transparent), 0 0 22px -2px var(--glow); }
+  select.field { appearance: none; padding-right: 2rem; background-image: var(--grain), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24'><path d='M12 21c-2-3-7-5-7-10a3.5 3.5 0 0 1 7-1 3.5 3.5 0 0 1 7 1c0 5-5 7-7 10z' fill='%23b8323f'/></svg>"), linear-gradient(180deg, var(--sheet), var(--sheet-2)); background-repeat: repeat, no-repeat, no-repeat; background-position: 0 0, right 0.6rem center, 0 0; }
+  select.field option { color: #1c120a; }
+
+  /* KEYCAP — a little carved wooden key (cosy) / bone key (spooky) */
+  .keycap {
+    display: inline-grid; place-items: center; min-width: 1.6em; padding: 0.05em 0.4em; margin: 0 1px;
+    font-family: var(--font-sans); font-size: 0.85em; font-weight: 800; line-height: 1.35;
+    color: var(--on-glow);
+    background: var(--grain), linear-gradient(180deg, #fff4dc, #e4c48d);
+    border-radius: 6px 7px 6px 7px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 2px 0 #9b6b2f, 0 3px 5px rgba(0, 0, 0, 0.35);
+  }
+  :root[data-theme="spooky"] .keycap { color: #1a1230; background: linear-gradient(180deg, #f3efff, #c9c0e4); box-shadow: inset 0 1px 0 #fff, 0 2px 0 #6c628e, 0 3px 5px rgba(0, 0, 0, 0.45); }
+
+  /* the title treatment: candlelit gold leaf (cosy) / moonlit silver (spooky) — static, no shimmer loop */
+  .text-shimmer, .gilded {
+    background: linear-gradient(180deg, #fff3cf 0%, #ffd27a 45%, #e59a3c 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 2px 0 rgba(60, 25, 5, 0.55)) drop-shadow(0 0 18px rgba(255, 190, 90, 0.35));
+  }
+  :root[data-theme="spooky"] .text-shimmer, :root[data-theme="spooky"] .gilded {
+    background: linear-gradient(180deg, #ffffff 0%, #d9d2ff 50%, #8f84d8 100%);
+    -webkit-background-clip: text; background-clip: text;
+    filter: drop-shadow(0 2px 0 rgba(10, 5, 30, 0.6)) drop-shadow(0 0 18px rgba(160, 140, 255, 0.35));
+  }
+  /* gilded title on a frame that must stay readable (the top bar's tale title). The plain .gilded gradient
+     ends in deep amber / dusk violet, which was ≈3.4:1 (cosy) / ≈4:1 (spooky, and lower mid-flicker) against
+     the frame. This keeps the gilt but runs it frame-text → gold-leaf only: cosy ≥5.5:1 at its darkest stop on
+     the walnut frame, spooky ≥8:1 on the iron. No candle flicker here (opacity would eat the margin). */
+  :root .gilded.hud-title, :root[data-theme] .gilded.hud-title {
+    background: linear-gradient(180deg, var(--frame-text) 0%, var(--frame-text) 30%, color-mix(in srgb, var(--gold-leaf) 45%, var(--frame-text)) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 1.5px 0 rgba(0, 0, 0, 0.6)) drop-shadow(0 0 12px color-mix(in srgb, var(--gold-leaf) 30%, transparent));
+    animation: none;
+  }
+  @media (forced-colors: active) { .gilded.hud-title { color: CanvasText; background: none; } }
+  /* ink title on paper (pressed letterpress) */
+  .inked { color: var(--paper-ink); text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45); }
+
+  .scroll-thin { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--frame-text) 35%, transparent) transparent; }
+  .scroll-thin::-webkit-scrollbar { width: 6px; }
+  .scroll-thin::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--frame-text) 35%, transparent); border-radius: 3px; }
+
+  /* ─────────── HUD pieces ─────────── */
+
+  /* ADVENT STRIP — five little doors */
+  .advent-door {
+    position: relative; display: grid; place-items: center;
+    width: 20px; height: 24px; font-size: 10px; font-weight: 800; line-height: 1;
+    border-radius: 9px 9px 3px 3px;
+    color: color-mix(in srgb, var(--frame-text) 75%, transparent);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--frame-top) 75%, white 10%), var(--frame-bot));
+    box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--rim) 45%, transparent), inset 0 -2px 0 rgba(0, 0, 0, 0.3), 0 1px 0 rgba(0, 0, 0, 0.4);
+  }
+  .advent-door[data-state="open"] { color: var(--rim); background: radial-gradient(circle at 50% 60%, color-mix(in srgb, var(--glow) 35%, transparent), rgba(0, 0, 0, 0.55) 70%); box-shadow: inset 0 0 0 1.5px var(--rim), inset 0 2px 5px rgba(0, 0, 0, 0.6); }
+  .advent-door[data-state="today"] {
+    color: var(--on-glow);
+    background: radial-gradient(circle at 50% 40%, #fff6d8, var(--glow) 55%, color-mix(in srgb, var(--glow) 60%, var(--act)) 100%);
+    box-shadow: inset 0 0 0 1.5px var(--rim), 0 0 14px 1px color-mix(in srgb, var(--glow) 70%, transparent);
+    animation: flicker 2.6s steps(1, end) infinite;
+  }
+
+  /* BAUBLE METER — a glass ornament that fills with the tale's colours */
+  .bauble {
+    position: relative; flex: none; width: var(--bsize, 46px); height: var(--bsize, 46px); border-radius: 50%;
+    overflow: hidden; isolation: isolate;
+    background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.35));
+    box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--rim) 80%, transparent), inset 0 -4px 8px rgba(0, 0, 0, 0.45), 0 4px 10px -2px rgba(0, 0, 0, 0.6);
+  }
+  .bauble-fill {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: -1;
+    background:
+      radial-gradient(14px 6px at 30% 0, rgba(255, 255, 255, 0.55), transparent 70%) 0 0 / 40px 8px repeat-x,
+      linear-gradient(180deg, var(--b2, var(--glow)), var(--b1, var(--act)));
+    transition: height 0.9s cubic-bezier(0.3, 1.3, 0.5, 1);
+    animation: liquid 2.5s linear infinite;
+  }
+  .bauble::after { /* glass highlight */
+    content: ""; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle at 32% 24%, rgba(255, 255, 255, 0.75) 0 7%, transparent 22%), radial-gradient(circle at 70% 78%, rgba(255, 255, 255, 0.18), transparent 30%);
+  }
+  .bauble-cap { /* sits above the bauble (sibling) */
+    position: absolute; top: -5px; left: 50%; width: 14px; height: 8px; translate: -50% 0; z-index: 1;
+    background: linear-gradient(180deg, var(--brass-hi), var(--brass)); border-radius: 3px 3px 1px 1px;
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.3), 0 1px 0 rgba(0, 0, 0, 0.35);
+  }
+  .bauble-cap::before { content: ""; position: absolute; left: 50%; top: -5px; width: 6px; height: 6px; translate: -50% 0; border: 1.5px solid var(--brass); border-radius: 50%; }
+
+  /* GARLAND — a twisted-rope track the meter runs along */
+  .garland {
+    position: relative; height: 12px; border-radius: 999px;
+    background: repeating-linear-gradient(115deg, color-mix(in srgb, var(--leaf) 55%, black) 0 5px, color-mix(in srgb, var(--leaf) 75%, black) 5px 10px);
+    box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.5), 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+  .garland-fill {
+    position: absolute; inset: 0 auto 0 0; border-radius: 999px;
+    transition: width 0.9s cubic-bezier(0.3, 1.2, 0.5, 1);
+  }
+  .garland-fill::after { /* bead of light at the tip */
+    content: ""; position: absolute; right: -3px; top: 50%; width: 12px; height: 12px; translate: 0 -50%; border-radius: 50%;
+    background: radial-gradient(circle, #fff 0 25%, var(--glow) 55%, transparent 72%);
+  }
+
+  /* MINI ORNAMENT — clue tokens */
+  .mini-orn {
+    position: relative; display: inline-block; width: 13px; height: 13px; border-radius: 50%; flex: none;
+    background: radial-gradient(circle at 50% 50%, transparent 55%, color-mix(in srgb, var(--frame-text) 30%, transparent) 60%);
+    box-shadow: inset 0 0 0 1.2px color-mix(in srgb, var(--frame-text) 35%, transparent);
+  }
+  .mini-orn::before { content: ""; position: absolute; top: -3px; left: 50%; width: 5px; height: 3px; translate: -50% 0; background: color-mix(in srgb, var(--rim) 70%, transparent); border-radius: 1px; }
+  .mini-orn[data-lit="true"] {
+    background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.85) 0 12%, transparent 30%), radial-gradient(circle, var(--orn, var(--berry)) 50%, color-mix(in srgb, var(--orn, var(--berry)) 50%, black));
+    box-shadow: 0 0 9px 1px color-mix(in srgb, var(--orn, var(--berry)) 70%, transparent);
+    animation: pop 0.5s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+  }
+
+  /* LANTERN TAG — member list entry: a paper gift tag on a string */
+  .tag {
+    position: relative; color: var(--paper-ink);
+    background: var(--grain), linear-gradient(180deg, var(--paper), var(--paper-2));
+    border-radius: 16px 8px 7px 16px / 50% 8px 7px 50%;
+    box-shadow: inset 0 0 12px var(--paper-stain), 0 2px 0 color-mix(in srgb, var(--paper-edge) 70%, black), 0 4px 8px -4px rgba(0, 0, 0, 0.5);
+  }
+  .tag::before { /* punched hole */
+    content: ""; position: absolute; left: 7px; top: 50%; width: 5px; height: 5px; translate: 0 -50%; border-radius: 50%;
+    background: var(--frame-bot); box-shadow: 0 0 0 1px color-mix(in srgb, var(--paper-edge) 80%, black);
+  }
+  .tag[data-me="true"] { background: var(--grain), linear-gradient(180deg, var(--paper-hi), var(--paper)); box-shadow: inset 0 0 0 1.5px var(--rim), inset 0 0 14px color-mix(in srgb, var(--glow) 40%, transparent), 0 2px 0 color-mix(in srgb, var(--paper-edge) 70%, black), 0 0 16px -4px var(--glow); }
+  .portrait {
+    position: relative; display: grid; place-items: center; flex: none; border-radius: 50%;
+    font-weight: 800; color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 0 2px var(--rim), inset 0 -3px 4px rgba(0, 0, 0, 0.3), inset 0 2px 2px rgba(255, 255, 255, 0.35);
+  }
+
+  /* HANGING SCROLL — quest tracker */
+  .scroll-rod {
+    position: relative; height: 11px; margin: 0 -8px; border-radius: 999px;
+    background: linear-gradient(180deg, var(--rod-1), var(--rod-2) 60%, var(--rod-3));
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.45);
+  }
+  .scroll-rod::before, .scroll-rod::after { /* knobs */
+    content: ""; position: absolute; top: 50%; width: 14px; height: 14px; translate: 0 -50%; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, var(--brass-hi), var(--brass) 60%, var(--brass-lo));
+  }
+  .scroll-rod::before { left: -6px; } .scroll-rod::after { right: -6px; }
+  .scroll-strings { position: relative; height: 18px; }
+  .scroll-strings::before { /* the twine triangle to the nail */
+    content: ""; position: absolute; inset: 0 14%;
+    background: linear-gradient(to top right, transparent calc(50% - 1px), var(--twine) 50%, transparent calc(50% + 1px)) left / 50% 100% no-repeat,
+                linear-gradient(to top left, transparent calc(50% - 1px), var(--twine) 50%, transparent calc(50% + 1px)) right / 50% 100% no-repeat;
+  }
+  .scroll-strings::after { content: ""; position: absolute; left: 50%; top: -3px; width: 8px; height: 8px; translate: -50% 0; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, var(--nail) 50%, #3a2a1a); }
+  .quest-item { position: relative; border-bottom: 1px dashed color-mix(in srgb, var(--paper-edge) 60%, transparent); }
+  .quest-item:last-child { border-bottom: 0; }
+  .quest-item[data-status="done"] .quest-title { text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--leaf) 80%, transparent); text-decoration-thickness: 2px; }
+  .quest-item[data-status="failed"] { opacity: 0.75; } /* 0.6 left the ink at 3.5:1 */
+  .stamp { /* a round ink stamp: done check / kind mark */
+    display: grid; place-items: center; flex: none; width: 24px; height: 24px; border-radius: 50%; font-size: 13px; line-height: 1;
+    box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--paper-ink) 30%, transparent);
+  }
+  .stamp[data-done="true"] { color: #fff; background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--leaf) 60%, white), var(--leaf) 60%, color-mix(in srgb, var(--leaf) 60%, black)); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25); rotate: -8deg; }
+
+  /* NOTE — toasts: paper notes taped up, with a tone stripe */
+  .note {
+    position: relative; color: var(--paper-ink);
+    background: var(--grain), linear-gradient(180deg, var(--paper), var(--paper-2));
+    border-radius: 4px 8px 5px 9px / 8px 4px 9px 5px;
+    box-shadow: inset 4px 0 0 var(--tone, var(--note-info)), inset 0 0 18px var(--paper-stain), 0 10px 22px -10px rgba(0, 0, 0, 0.7);
+    rotate: var(--tilt, 0deg);
+  }
+  .note::before { /* washi tape */
+    content: ""; position: absolute; top: -7px; left: 50%; width: 46px; height: 14px; translate: -50% 0; rotate: -3deg;
+    background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--tone, var(--note-info)) 55%, white) 0 5px, color-mix(in srgb, var(--tone, var(--note-info)) 35%, white) 5px 10px);
+    opacity: 0.85; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  }
+  .note[data-tone="good"] { --tone: var(--note-good); }
+  .note[data-tone="bad"] { --tone: var(--note-bad); }
+  .note[data-tone="magic"] { --tone: var(--note-magic); box-shadow: inset 4px 0 0 var(--tone), inset 0 0 18px rgba(120, 80, 200, 0.2), 0 0 24px -4px color-mix(in srgb, var(--note-magic) 70%, transparent), 0 10px 22px -10px rgba(0, 0, 0, 0.7); }
+
+  /* CORKBOARD + PINNED NOTE (clue board) */
+  .corkboard {
+    background:
+      var(--grain),
+      radial-gradient(circle at 20% 30%, rgba(0, 0, 0, 0.18) 0 1px, transparent 1.5px) 0 0 / 7px 7px,
+      radial-gradient(circle at 70% 60%, rgba(255, 230, 190, 0.18) 0 1px, transparent 1.5px) 0 0 / 9px 9px,
+      linear-gradient(180deg, var(--cork), var(--cork-2));
+    --cork-frame: #6b4226;
+    border-radius: 14px 16px 13px 17px / 16px 13px 17px 14px;
+    box-shadow: inset 0 0 0 9px var(--cork-frame), inset 0 0 0 10.5px rgba(255, 220, 170, 0.25), inset 0 0 0 12px rgba(0, 0, 0, 0.45), inset 0 0 30px rgba(0, 0, 0, 0.5), 0 0 0 2px var(--frame-edge), 0 3px 0 rgba(0, 0, 0, 0.3);
+  }
+  :root[data-theme="spooky"] .corkboard { --cork-frame: #2c2939; }
+  .pin-note {
+    position: relative; color: var(--slip-ink);
+    background: var(--grain), linear-gradient(180deg, var(--slip, var(--slip-1)), color-mix(in srgb, var(--slip, var(--slip-1)) 88%, var(--twine)));
+    border-radius: 2px 3px 2px 4px;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.15), 0 10px 18px -8px rgba(0, 0, 0, 0.6);
+    transition: rotate 0.3s cubic-bezier(0.3, 1.6, 0.5, 1), scale 0.3s cubic-bezier(0.3, 1.6, 0.5, 1);
+  }
+  .pin-note:hover { rotate: 0deg !important; scale: 1.03; z-index: 2; }
+  .pin { /* an ornament-headed push pin */
+    position: absolute; top: -7px; left: 50%; width: 16px; height: 16px; translate: -50% 0; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff 0 12%, var(--pin, var(--berry)) 40%, color-mix(in srgb, var(--pin, var(--berry)) 50%, black));
+    box-shadow: 0 3px 3px rgba(0, 0, 0, 0.45);
+  }
+
+  /* BALLOT — vote slip with a perforated stub */
+  .ballot {
+    position: relative; color: var(--paper-ink); text-align: left;
+    background: var(--grain), linear-gradient(180deg, var(--paper), var(--paper-2));
+    border-left: 2px dashed color-mix(in srgb, var(--paper-edge) 85%, black);
+    border-radius: 3px 10px 10px 3px;
+    box-shadow: 0 2px 0 color-mix(in srgb, var(--paper-edge) 70%, black), 0 10px 20px -12px rgba(0, 0, 0, 0.7);
+  }
+  button.ballot:hover:not(:disabled) { translate: 4px 0; rotate: -0.4deg; box-shadow: 0 2px 0 color-mix(in srgb, var(--paper-edge) 70%, black), 0 0 0 2px color-mix(in srgb, var(--rim) 70%, transparent), 0 12px 22px -12px rgba(0, 0, 0, 0.7); }
+  .ballot[data-mine="true"] { box-shadow: 0 2px 0 color-mix(in srgb, var(--paper-edge) 70%, black), 0 0 0 2.5px var(--rim), 0 0 22px -6px var(--glow); }
+  .ballot[data-chosen="true"] { background: var(--grain), linear-gradient(180deg, #fff3cf, #f1d28a); box-shadow: 0 0 0 2.5px var(--rim), 0 0 30px -6px var(--glow); }
+  :root[data-theme="spooky"] .ballot[data-chosen="true"] { background: var(--grain), linear-gradient(180deg, #f3efff, #d6ccf7); }
+  .ballot:disabled { cursor: default; }
+
+  /* TOOLTIP + POPOVER */
+  .tip-wrap { position: relative; display: inline-flex; }
+  .tip {
+    position: absolute; z-index: 60; pointer-events: none; white-space: nowrap;
+    padding: 0.25rem 0.55rem; font-size: 0.72rem; font-weight: 700; line-height: 1.2;
+    color: var(--paper-ink); background: var(--grain), linear-gradient(180deg, var(--paper), var(--paper-2));
+    border-radius: 6px 8px 6px 9px; box-shadow: 0 0 0 1px var(--paper-edge), 0 6px 14px -4px rgba(0, 0, 0, 0.6);
+    opacity: 0; scale: 0.9; transition: opacity 0.15s 0.25s, scale 0.2s 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+  }
+  .tip[data-side="top"] { bottom: calc(100% + 8px); left: 50%; translate: -50% 0; transform-origin: bottom center; }
+  .tip[data-side="bottom"] { top: calc(100% + 8px); left: 50%; translate: -50% 0; transform-origin: top center; }
+  .tip[data-side="left"] { right: calc(100% + 8px); top: 50%; translate: 0 -50%; }
+  .tip[data-side="right"] { left: calc(100% + 8px); top: 50%; translate: 0 -50%; }
+  .tip-wrap:hover > .tip, .tip-wrap:focus-within > .tip { opacity: 1; scale: 1; }
+  @media (hover: none) { .tip { display: none; } }
+  .pop-card {
+    position: absolute; z-index: 60;
+    color: var(--paper-ink); background: var(--grain), radial-gradient(120% 90% at 30% 0%, var(--paper), var(--paper-2));
+    border-radius: 10px 14px 11px 15px / 14px 10px 15px 11px;
+    box-shadow: 0 0 0 1.5px var(--paper-edge), inset 0 0 26px var(--paper-stain), 0 18px 36px -12px rgba(0, 0, 0, 0.7);
+    animation: pop 0.3s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+  }
+
+  /* RANGE RIBBON — themed slider: ribbon track, bauble thumb */
+  .range-ribbon { appearance: none; -webkit-appearance: none; width: 100%; height: 22px; background: transparent; cursor: pointer; --pct: 50%; }
+  .range-ribbon::-webkit-slider-runnable-track {
+    height: 8px; border-radius: 999px;
+    background: linear-gradient(90deg, var(--ribbon) 0 var(--pct), color-mix(in srgb, var(--paper-edge) 45%, transparent) var(--pct));
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
+  }
+  .range-ribbon::-moz-range-track { height: 8px; border-radius: 999px; background: color-mix(in srgb, var(--paper-edge) 45%, transparent); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35); }
+  .range-ribbon::-moz-range-progress { height: 8px; border-radius: 999px; background: var(--ribbon); }
+  .range-ribbon::-webkit-slider-thumb {
+    -webkit-appearance: none; width: 20px; height: 20px; margin-top: -6px; border-radius: 50%; border: 0;
+    background: radial-gradient(circle at 35% 30%, #fff 0 14%, var(--berry) 45%, color-mix(in srgb, var(--berry) 50%, black));
+    box-shadow: 0 0 0 2px var(--rim), 0 2px 4px rgba(0, 0, 0, 0.45);
+    transition: scale 0.2s cubic-bezier(0.3, 1.6, 0.5, 1);
+  }
+  .range-ribbon::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; border: 0; background: radial-gradient(circle at 35% 30%, #fff 0 14%, var(--berry) 45%, color-mix(in srgb, var(--berry) 50%, black)); box-shadow: 0 0 0 2px var(--rim), 0 2px 4px rgba(0, 0, 0, 0.45); }
+  .range-ribbon:hover::-webkit-slider-thumb, .range-ribbon:focus-visible::-webkit-slider-thumb { scale: 1.15; }
+  .range-ribbon:focus-visible { outline: none; box-shadow: none; }
+  .range-ribbon:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 2px var(--rim), 0 0 0 6px color-mix(in srgb, var(--glow) 45%, transparent); }
+  .range-ribbon:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 2px var(--rim), 0 0 0 6px color-mix(in srgb, var(--glow) 45%, transparent); }
+
+  /* SOUND BELL */
+  .bell-btn { position: relative; display: grid; place-items: center; width: 52px; height: 56px; border-radius: 50%; }
+  .bell-btn:focus-visible { border-radius: 50%; }
+  .bell-btn .bell-body, .bell-btn .bell-clapper, .bell-btn .bell-snow { transform-box: view-box; }
+  .bell-btn .bell-body { transform-origin: 24px 8px; }
+  .bell-btn[data-on="true"] .bell-body { animation: bell-idle 2.8s ease-in-out infinite; }
+  .bell-btn[data-on="true"]:hover .bell-body, .bell-btn[data-ringing="true"] .bell-body { animation: bell-ring 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+  .bell-btn[data-on="true"] .bell-clapper { animation: clapper 1.4s ease-in-out infinite; }
+  .bell-btn:hover { scale: 1.06; }
+  .bell-btn .bell-snow { transition: opacity 0.35s, translate 0.45s cubic-bezier(0.3, 1.6, 0.5, 1); }
+  .bell-btn[data-on="true"] .bell-snow { opacity: 0; translate: 0 -10px; }
+  .bell-btn[data-on="false"] .bell-snow { opacity: 1; translate: 0 0; }
+  .bell-btn[data-on="false"] .bell-body { filter: saturate(0.4) brightness(0.85); }
+  .bell-note { position: absolute; top: 2px; pointer-events: none; font-size: 12px; color: var(--glow); text-shadow: 0 0 6px var(--glow); opacity: 0; animation: note-float 2.8s ease-out infinite; }
+  .bell-note:nth-of-type(2) { --nx: -10px; animation-delay: 1.4s; }
+
+  /* CLICK PARTICLES (spawned by components/ui/burst.ts) */
+  .burst-bit {
+    position: fixed; z-index: 9999; pointer-events: none; line-height: 1;
+    animation: burst-fly var(--dur, 0.8s) cubic-bezier(0.15, 0.7, 0.3, 1) forwards;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+  }
+  /* soft vignette behind modals: warm hearth (cosy) / cold moon (spooky) */
+  .modal-veil { background: radial-gradient(ellipse at 50% 40%, rgba(60, 25, 5, 0.45), rgba(8, 4, 2, 0.8)); } /* no backdrop-filter: blurring a live canvas is costly and showed edge-mirroring artifacts */
+  :root[data-theme="spooky"] .modal-veil { background: radial-gradient(ellipse at 50% 40%, rgba(40, 30, 80, 0.4), rgba(3, 2, 10, 0.8)); }
+  /* the finale: let the village celebration (fireworks, lanterns) read around the keepsakes */
+  .modal-veil.finale-veil { background: radial-gradient(ellipse at 50% 40%, rgba(60, 25, 5, 0.42), rgba(8, 4, 2, 0.6)); }
+  :root[data-theme="spooky"] .modal-veil.finale-veil { background: radial-gradient(ellipse at 50% 40%, rgba(40, 30, 80, 0.38), rgba(3, 2, 10, 0.6)); }
+}
+
+@layer components {
+  /* holly garland rule: a divider of leaves and berries */
+  .garland-rule {
+    height: 8px; opacity: 0.9; pointer-events: none;
+    background:
+      radial-gradient(circle, var(--berry) 0 2px, transparent 2.6px) 0 50% / 26px 8px repeat-x,
+      radial-gradient(ellipse 5px 2.4px at 50% 50%, var(--leaf) 90%, transparent) 13px 50% / 26px 8px repeat-x,
+      linear-gradient(color-mix(in srgb, var(--leaf) 60%, black), color-mix(in srgb, var(--leaf) 60%, black)) 0 50% / 100% 1.5px no-repeat;
+  }
+  .paper .garland-rule, .garland-rule-ink { opacity: 0.7; }
+  /* a round medallion holding a panel's emoji */
+  .medallion {
+    display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 50%; font-size: 24px; line-height: 1;
+    background: radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.35), transparent 45%), radial-gradient(circle, color-mix(in srgb, var(--frame-top) 70%, var(--glow) 18%), var(--frame-bot));
+    box-shadow: 0 0 0 2px var(--rim), 0 0 0 4px var(--frame-edge), inset 0 -3px 5px rgba(0, 0, 0, 0.4), 0 0 20px -4px color-mix(in srgb, var(--glow) 60%, transparent);
+  }
+}
+
+/* ===== spooky material ===== */
+/* Moonlit, candle-and-cobweb, wobbly-ghost-story HUD for the dark tales (<html data-theme="spooky">).
+   Never scary: soft mist, silver cobwebs with a dewdrop, a candle that breathes. Everything here animates
+   transform/opacity only (compositor), no backdrop-filter, and all motion stops for prefers-reduced-motion
+   and <html data-motion="reduce">. Token values for both themes live in the :root blocks at the top. */
+@layer components {
+  /* focus on paper (both themes): the frame ring (gold rim / ghost teal) is ≈1.5:1 on parchment, so rings drawn
+     over paper switch to the deep action ink (cosy berry-wine #8f1f2c 6.9:1, spooky deep ghost-teal #1b6458 5:1) */
+  .paper :focus-visible, .tag :focus-visible, .pop-card :focus-visible, .pin-note :focus-visible, .icon-btn-paper:focus-visible { outline-color: var(--focus-ink); }
+
+  :root[data-theme="spooky"] {
+    /* a silver cobweb with one dewdrop, for the paper's corners */
+    --web-tl: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48' fill='none' stroke='%23261d2e' stroke-opacity='.3' stroke-width='.8' stroke-linecap='round'><path d='M0 0L48 6M0 0L40 26M0 0L26 40M0 0L6 48'/><path d='M11.9 1.5Q9.35 3.4 10.1 6.5Q7.06 7.06 6.5 10.1Q3.4 9.35 1.5 11.9'/><path d='M21.8 2.7Q17.1 6.2 18.5 12Q13 13 12 18.5Q6.2 17.1 2.7 21.8'/><path d='M32.7 4.1Q25.7 9.4 27.7 18Q19.4 19.4 18 27.7Q9.4 25.7 4.1 32.7' stroke-opacity='.22'/><circle cx='18.5' cy='12' r='1.3' fill='%237fd8c6' fill-opacity='.7' stroke='none'/></svg>");
+    --web-br: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48' fill='none' stroke='%23261d2e' stroke-opacity='.26' stroke-width='.9' stroke-linecap='round'><g transform='rotate(180 24 24)'><path d='M0 0L48 6M0 0L40 26M0 0L26 40M0 0L6 48'/><path d='M11.9 1.5Q9.35 3.4 10.1 6.5Q7.06 7.06 6.5 10.1Q3.4 9.35 1.5 11.9'/><path d='M21.8 2.7Q17.1 6.2 18.5 12Q13 13 12 18.5Q6.2 17.1 2.7 21.8'/></g></svg>");
+  }
+
+  /* PARCHMENT — moonlit, not sunlit: a cool silver wash falling from the top-right, like a window at night */
+  :root[data-theme="spooky"] .paper:not(.letter) {
+    background:
+      var(--grain),
+      radial-gradient(85% 65% at 92% -12%, rgba(240, 244, 255, 0.75), transparent 62%),
+      radial-gradient(120% 90% at 30% 0%, var(--paper), var(--paper-2));
+  }
+  :root[data-theme="spooky"] .paper.letter {
+    background:
+      var(--grain),
+      repeating-linear-gradient(180deg, transparent 0 25px, color-mix(in srgb, var(--paper-edge) 30%, transparent) 25px 26px),
+      linear-gradient(90deg, transparent 22px, color-mix(in srgb, var(--berry) 30%, transparent) 22px 23px, transparent 23px),
+      radial-gradient(85% 65% at 92% -12%, rgba(240, 244, 255, 0.7), transparent 62%),
+      radial-gradient(120% 90% at 30% 0%, var(--paper), var(--paper-2));
+    background-position: 0 0, 0 6px, 0 0, 0 0, 0 0;
+  }
+  /* cobweb corners (top-left big, bottom-right small) */
+  :root[data-theme="spooky"] .paper::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+    background: var(--web-tl) left top / 46px 46px no-repeat, var(--web-br) right bottom / 30px 30px no-repeat;
+  }
+  /* toasts and gift tags get one small web too */
+  :root[data-theme="spooky"] .note { background: var(--grain), var(--web-br) right bottom / 22px 22px no-repeat, linear-gradient(180deg, var(--paper), var(--paper-2)); }
+
+  /* FRAME — a faint moon-mist curling along the bottom edge, drifting slowly side to side */
+  :root[data-theme="spooky"] .frame:not(.fb-chip)::after, :root[data-theme="spooky"] .glass-dark::after { /* (not on the tiny in-game chips) */
+    content: ""; position: absolute; left: -10px; right: -10px; bottom: -14px; height: 30px; pointer-events: none;
+    border-radius: 50%;
+    background:
+      radial-gradient(38% 60% at 18% 55%, rgba(200, 190, 255, 0.24), transparent 72%),
+      radial-gradient(34% 55% at 78% 45%, rgba(157, 245, 226, 0.16), transparent 72%),
+      radial-gradient(60% 50% at 50% 60%, rgba(190, 180, 240, 0.1), transparent 75%);
+    opacity: 0.7;
+    animation: fb-mist-drift 17s ease-in-out infinite alternate;
+  }
+  /* neighbours drift out of step, so the mist never marches in unison */
+  :root[data-theme="spooky"] .frame:nth-of-type(2n)::after { animation-duration: 21s; animation-delay: -6s; }
+  :root[data-theme="spooky"] .frame:nth-of-type(3n)::after { animation-duration: 13s; animation-delay: -3s; animation-direction: alternate-reverse; }
+  /* the iron rivets catch a little moonlight */
+  :root[data-theme="spooky"] .glass-dark, :root[data-theme="spooky"] .frame { --nail: #b7b0d6; }
+
+  /* HEADINGS — the gilded (moon-silver) titles breathe like a candle in a draught; opacity only */
+  :root[data-theme="spooky"] .gilded, :root[data-theme="spooky"] .text-shimmer { animation: fb-candle 6.5s ease-in-out infinite; }
+  :root[data-theme="spooky"] .frame h2.gilded { animation-duration: 7.3s; }
+
+  /* little touches */
+  :root[data-theme="spooky"] .note::before { /* washi tape becomes a strip of gauzy ghost-ribbon */
+    background: repeating-linear-gradient(45deg, rgba(240, 236, 255, 0.75) 0 5px, color-mix(in srgb, var(--tone, var(--note-info)) 30%, white) 5px 10px);
+  }
+  :root[data-theme="spooky"] select.field { background-image: var(--grain), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24'><path d='M12 21c-2-3-7-5-7-10a3.5 3.5 0 0 1 7-1 3.5 3.5 0 0 1 7 1c0 5-5 7-7 10z' fill='%231b6458'/></svg>"), linear-gradient(180deg, var(--sheet), var(--sheet-2)); }
+  :root[data-theme="spooky"] .advent-door[data-state="today"] { animation-name: fb-candle; animation-timing-function: ease-in-out; }
+}
+@keyframes fb-mist-drift {
+  0% { transform: translateX(-12px) scaleX(1); opacity: 0.55; }
+  50% { opacity: 0.85; }
+  100% { transform: translateX(12px) scaleX(1.06); opacity: 0.6; }
+}
+@keyframes fb-candle { 0%, 100% { opacity: 1 } 18% { opacity: 0.9 } 22% { opacity: 0.97 } 47% { opacity: 0.86 } 52% { opacity: 1 } 78% { opacity: 0.92 } }
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="spooky"] .frame::after, :root[data-theme="spooky"] .glass-dark::after,
+  :root[data-theme="spooky"] .gilded, :root[data-theme="spooky"] .text-shimmer { animation: none; }
+}
+:root[data-motion="reduce"][data-theme="spooky"] .frame::after, :root[data-motion="reduce"][data-theme="spooky"] .glass-dark::after,
+:root[data-motion="reduce"][data-theme="spooky"] .gilded, :root[data-motion="reduce"][data-theme="spooky"] .text-shimmer { animation: none; }
+/* ===== /spooky material ===== */
+
+/* ===== mobile landscape ===== */
+/* Phones play the game sideways. Everything in this section is scoped to the game route (.fb-game, the
+   RotateGate, the touch controls) and/or to touch phones held sideways (≤500px tall), so desktop is untouched.
+   `phone-l:` is the Tailwind variant for the same media query as PHONE_LANDSCAPE in components/game/mobile/media.ts. */
+@custom-variant phone-l {
+  @media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) { @slot; }
+}
+
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  :root {
+    /* safe-area aware gutters (notch / home indicator) for the compact HUD */
+    --fb-sl: max(env(safe-area-inset-left), 0.5rem);
+    --fb-sr: max(env(safe-area-inset-right), 0.5rem);
+    --fb-st: max(env(safe-area-inset-top), 0.375rem);
+    --fb-sb: max(env(safe-area-inset-bottom), 0.375rem);
+  }
+  .fb-game { height: 100dvh; }
+  /* the sound control keeps the bottom-left corner on phones too: see the "controls" block */
+  /* crafted modals (ui/Panel Modal + station overlay) use the whole 390px height */
+  .fb-game .modal-veil { padding: var(--fb-st) var(--fb-sr) var(--fb-sb) var(--fb-sl); }
+  .fb-game .modal-veil > .frame[role="dialog"] { max-height: 100%; }
+  .fb-game .modal-veil > .frame[role="dialog"].max-w-xl { max-width: 44rem; }
+  .fb-game .modal-veil > .frame[role="dialog"] > header { padding-top: 0.5rem; padding-bottom: 0.25rem; gap: 0.5rem; }
+  .fb-game .modal-veil > .frame[role="dialog"] > header .medallion { width: 32px; height: 32px; font-size: 17px; }
+  .fb-game .modal-veil > .frame[role="dialog"] > header h2 { font-size: 1.3rem; }
+  .fb-game .modal-veil > .frame[role="dialog"] > .scroll-thin { padding: 0.625rem 0.875rem 0.75rem; }
+  .fb-game .note { font-size: 0.75rem; }
+}
+
+/* ---- touch joystick: carved compass rose ---- */
+.fb-stick {
+  background:
+    radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--paper) 50%, transparent) 0 44%, transparent 45%),
+    radial-gradient(circle, color-mix(in srgb, var(--frame-top, #5a3420) 75%, transparent) 0 70%, color-mix(in srgb, var(--frame-bot, #2a160c) 80%, transparent) 100%);
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--rim) 70%, transparent), inset 0 6px 14px rgba(0, 0, 0, 0.35), 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: box-shadow 0.25s;
+}
+.fb-stick[data-run="true"] { box-shadow: inset 0 0 0 3px var(--glow), inset 0 6px 14px rgba(0, 0, 0, 0.35), 0 0 26px -2px var(--glow); }
+.fb-stick-tick { fill: color-mix(in srgb, var(--rim) 55%, transparent); transition: fill 0.15s; }
+.fb-stick-tick[data-on="true"] { fill: var(--glow); filter: drop-shadow(0 0 4px var(--glow)); }
+.fb-stick-idle { animation: fb-stick-breathe 2.4s ease-in-out infinite; }
+.fb-stick-hint { animation: fb-hint-bob 2.4s ease-in-out infinite; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); }
+@keyframes fb-stick-breathe { 50% { box-shadow: inset 0 0 0 3px var(--glow), inset 0 6px 14px rgba(0, 0, 0, 0.35), 0 0 22px -4px var(--glow); } }
+@keyframes fb-hint-bob { 50% { translate: 0 -3px; } }
+
+/* ---- thumb cluster ---- */
+.fb-act-e { transition: filter 0.2s, scale 0.15s; }
+.fb-act-e[data-near="false"] { filter: saturate(0.55) brightness(0.8); }
+.fb-act-e[data-near="true"] { animation: fb-act-glow 1.4s ease-in-out infinite; }
+.fb-act-e:active { scale: 0.92; }
+@keyframes fb-act-glow { 50% { box-shadow: inset 0 -3px 5px rgba(0, 0, 0, 0.4), 0 3px 0 rgba(0, 0, 0, 0.35), 0 0 0 3px var(--glow), 0 0 28px 4px var(--glow); } }
+.fb-cool { /* frost drains off the snowball while it re-packs */
+  background: linear-gradient(180deg, rgba(210, 235, 255, 0.85), rgba(150, 200, 240, 0.7));
+  animation: fb-cool 0.55s linear forwards;
+}
+@keyframes fb-cool { from { clip-path: inset(0 0 0 0); } to { clip-path: inset(100% 0 0 0); } }
+.fb-fan-orn { translate: calc(-50% + var(--fx)) calc(-50% + var(--fy)); animation: fb-fan-in 0.32s cubic-bezier(0.3, 1.6, 0.5, 1) both; z-index: 2; }
+@keyframes fb-fan-in { from { translate: -50% -50%; scale: 0.3; opacity: 0; } }
+
+/* ---- chat drawer pull-tab ---- */
+.fb-chat-tab { border-radius: 14px 0 0 14px; }
+.fb-chat-peek { animation: fb-peek 4.2s ease-in-out both; }
+@keyframes fb-peek { 0% { opacity: 0; translate: 10px 0; } 8%, 85% { opacity: 1; translate: 0 0; } 100% { opacity: 0; translate: 6px 0; } }
+
+/* ---- portrait "turn your phone" snow globe ---- */
+.fb-rotate {
+  padding: max(env(safe-area-inset-top), 1.5rem) 1.5rem max(env(safe-area-inset-bottom), 1.5rem);
+  background: radial-gradient(ellipse at 50% 30%, #1d2f5e 0%, #0b1530 45%, #050914 100%);
+  color: #fff;
+}
+:root[data-theme="spooky"] .fb-rotate { background: radial-gradient(ellipse at 50% 30%, #2a2148 0%, #120d24 45%, #04030a 100%); }
+.fb-rotate-sky { /* far-away snowfall + a warm hearth glow from below */
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 30% at 50% 105%, color-mix(in srgb, var(--glow) 35%, transparent), transparent 70%),
+    radial-gradient(1.5px 1.5px at 20% 30%, #fff8, transparent), radial-gradient(1.5px 1.5px at 70% 18%, #fff8, transparent),
+    radial-gradient(1px 1px at 85% 60%, #fff6, transparent), radial-gradient(1px 1px at 12% 70%, #fff6, transparent),
+    radial-gradient(2px 2px at 40% 12%, #fff9, transparent), radial-gradient(1px 1px at 60% 82%, #fff5, transparent);
+  animation: fb-sky-drift 14s linear infinite;
+}
+@keyframes fb-sky-drift { to { background-position: 0 0, 0 40px, 0 40px, 0 40px, 0 40px, 0 40px, 0 40px; } }
+.fb-globe-wrap { display: flex; flex-direction: column; align-items: center; -webkit-tap-highlight-color: transparent; }
+.fb-globe {
+  position: relative; width: min(15rem, 62vw); aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, color-mix(in srgb, #3a5a9a 60%, var(--glow) 8%), #14244a 70%, #0a1430 100%);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.28), inset 0 -18px 40px rgba(0, 0, 0, 0.35), inset 10px 14px 40px rgba(255, 255, 255, 0.12), 0 0 60px -10px color-mix(in srgb, var(--glow) 55%, transparent);
+  animation: fb-globe-idle 5s ease-in-out infinite;
+}
+.fb-globe-shake { animation: fb-globe-shake 0.7s cubic-bezier(0.3, 1.6, 0.5, 1), fb-globe-idle 5s ease-in-out 0.7s infinite; }
+@keyframes fb-globe-idle { 50% { translate: 0 -4px; } }
+@keyframes fb-globe-shake { 20% { rotate: -9deg; } 45% { rotate: 7deg; } 70% { rotate: -4deg; } 100% { rotate: 0deg; } }
+.fb-globe-shine { position: absolute; inset: 6% 10% auto auto; width: 34%; height: 22%; border-radius: 50%; background: radial-gradient(ellipse, rgba(255, 255, 255, 0.45), transparent 70%); rotate: 35deg; pointer-events: none; }
+.fb-globe-scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fb-globe-snowfield { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.fb-flake { position: absolute; top: -6px; border-radius: 50%; background: #fff; opacity: 0.9; box-shadow: 0 0 4px #fff; animation: fb-flake linear infinite; }
+@keyframes fb-flake { to { transform: translate(var(--drift, 0), 15.5rem); opacity: 0.2; } }
+.fb-globe-base {
+  position: relative; margin-top: -0.9rem; width: min(11.5rem, 48vw); height: 2.6rem; display: grid; place-items: center;
+  clip-path: polygon(9% 0, 91% 0, 100% 100%, 0 100%);
+  background: linear-gradient(180deg, #8a5a34, #5a3420 55%, #3a1f10);
+  box-shadow: inset 0 3px 0 rgba(255, 220, 170, 0.25);
+}
+.fb-globe-plate { font-family: var(--font-display); font-size: 0.8rem; letter-spacing: 0.12em; color: #3a2208; padding: 0.05rem 0.7rem; border-radius: 3px; background: linear-gradient(180deg, #f3d48a, #b8862e); box-shadow: inset 0 1px 0 #fff6, 0 1px 2px #0008; }
+/* the little phone turns sideways on a 4.2s loop; its screen wakes up with the village */
+.fb-phone, .fb-phone-scene { transform-box: view-box; transform-origin: 60px 57px; }
+.fb-phone { animation: fb-turn 4.2s cubic-bezier(0.5, 0, 0.3, 1) infinite; }
+.fb-phone-arrow { transform-box: view-box; transform-origin: 60px 57px; animation: fb-arrow 4.2s ease-in-out infinite; }
+.fb-phone-scene { opacity: 0; animation: fb-scene 4.2s ease-in-out infinite; }
+.fb-window { animation: fb-window 1.4s steps(2, end) infinite; }
+.fb-window-2 { animation-delay: 0.7s; }
+@keyframes fb-turn { 0%, 22% { rotate: 0deg; } 38% { rotate: -96deg; } 44%, 80% { rotate: -90deg; } 94%, 100% { rotate: 0deg; } }
+@keyframes fb-arrow { 0%, 20% { opacity: 1; rotate: 0deg; } 10% { rotate: -30deg; } 34%, 90% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes fb-scene { 0%, 40% { opacity: 0; } 48%, 78% { opacity: 1; } 86%, 100% { opacity: 0; } }
+@keyframes fb-window { 50% { fill: #fff3c4; } }
+
+/* ===== a11y comfort ===== */
+/* Owned by the a11y pass. The music box's Comfort switches (components/audio/AudioToggle.tsx) set
+   <html data-motion="reduce"> and <html data-text="lg">, persisted in localStorage. JS-driven motion checks
+   prefersReducedMotion() from components/ui/a11y.ts, which honours both the OS setting and data-motion. */
+
+/* Reduce motion (player choice): mirrors the @media (prefers-reduced-motion) block in @layer base */
+:root[data-motion="reduce"] *, :root[data-motion="reduce"] *::before, :root[data-motion="reduce"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+/* both paths: particle pops stay put, and the chat-drawer peek stays readable (its keyframes end at opacity 0,
+   so a near-zero duration would hide it instantly) */
+:root[data-motion="reduce"] .burst-bit { display: none; }
+:root[data-motion="reduce"] .fb-chat-peek { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  .burst-bit { display: none; }
+  .fb-chat-peek { animation: none; }
+}
+
+/* Larger text: text grows 1.15×, Tailwind spacing stays put so the tuned HUD layout doesn't balloon */
+:root[data-text="lg"] { font-size: 115%; --spacing: calc(0.25rem / 1.15); }
+/* fixed-pixel HUD captions scale too (phone-l: variants are left alone — that layout is tuned to the pixel) */
+:root[data-text="lg"] .text-\[9px\] { font-size: calc(9px * 1.15); }
+:root[data-text="lg"] .text-\[10px\] { font-size: calc(10px * 1.15); }
+:root[data-text="lg"] .text-\[11px\] { font-size: calc(11px * 1.15); }
+:root[data-text="lg"] .text-\[13px\] { font-size: calc(13px * 1.15); }
+:root[data-text="lg"] .text-\[14px\] { font-size: calc(14px * 1.15); }
+:root[data-text="lg"] .text-\[15px\] { font-size: calc(15px * 1.15); }
+:root[data-text="lg"] .text-\[16px\] { font-size: calc(16px * 1.15); }
+:root[data-text="lg"] .text-\[17px\] { font-size: calc(17px * 1.15); }
+
+/* Contrast (WCAG AA body text), kept in the components layer so hover/selected/utility rules still win */
+@layer components {
+  /* unselected ribbon tab: 70% → 82% frame-text (cosy walnut top was 4.3:1, now ≈5.4:1) */
+  .ribbon-tab { color: color-mix(in srgb, var(--frame-text) 82%, transparent); }
+  /* iced-gingerbread chip: the light top of the gradient is only ≈2.7:1 against #fff6ea — a soft caramel
+     halo under the letters lifts legibility without recolouring the chip */
+  .glass, .chip { text-shadow: 0 1px 0 rgba(60, 25, 5, 0.55), 0 0 2px rgba(60, 25, 5, 0.55), 0 0 6px rgba(60, 25, 5, 0.25); }
+}
+/* ===== /a11y comfort ===== */
+
+/* ===== photo mode ===== */
+/* <html data-photo="1"> (hud/PhotoMode.tsx): everything over the world steps aside except the camera UI.
+   The first child of the game's wrapper is the World2D host; HudLayer is display:contents, so its
+   children are targeted directly (and .fb-hud if the layer carries that class). */
+:root[data-photo] .fb-game > .contents > :not(:first-child):not(.fb-photo),
+:root[data-photo] .fb-game > .contents > .contents > :not(.fb-photo),
+:root[data-photo] .fb-hud > :not(.fb-photo) {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.35s ease;
+}
+/* the sound control hides itself in photo mode: see the "controls" block */
+/* film looks preview live on the world canvas (a CSS filter, composited by the browser — no Pixi filter) */
+:root[data-photo][data-photo-film="cocoa"] .fb-game canvas { filter: sepia(0.38) saturate(1.15) contrast(1.04) brightness(1.03); }
+:root[data-photo][data-photo-film="frost"] .fb-game canvas { filter: saturate(0.78) hue-rotate(-12deg) brightness(1.07) contrast(1.05); }
+:root[data-photo][data-photo-film="ink"] .fb-game canvas { filter: grayscale(1) contrast(1.18) brightness(1.04); }
+.fb-game canvas { transition: filter 0.4s ease; }
+
+.fb-photo-btn { color: var(--frame-text, #3b2610); }
+.fb-photo-btn { transition: rotate 0.2s cubic-bezier(.3,1.6,.5,1), scale 0.2s cubic-bezier(.3,1.6,.5,1); }
+.fb-photo-btn:hover { rotate: -6deg; scale: 1.06; }
+
+/* the polaroid's chin: controls sit on the parchment the engine draws */
+.fb-photo-chin { animation: fb-photo-rise 0.4s cubic-bezier(.2,1.2,.4,1) both; color: #3b2610; }
+@keyframes fb-photo-rise { from { transform: translateY(100%); opacity: 0; } to { transform: none; opacity: 1; } }
+.fb-photo-pill {
+  display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap;
+  padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.8rem; font-weight: 800; line-height: 1.2;
+  color: #3b2610; background: rgba(255, 250, 238, 0.75);
+  border: 1.5px solid rgba(110, 72, 30, 0.35);
+  box-shadow: 0 1px 0 #fff8 inset, 0 1px 2px rgba(60, 30, 5, 0.2);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.fb-photo-pill:hover { background: #fffaf0; transform: translateY(-1px); }
+.fb-photo-pill[aria-checked="true"], .fb-photo-pill[aria-pressed="true"] { background: #3b2610; color: #fbf1dc; border-color: #3b2610; }
+.fb-photo-pill:focus-visible, .fb-shutter:focus-visible { outline: 3px solid #e8a33a; outline-offset: 2px; }
+.fb-photo-hint { font-family: var(--font-display); font-style: italic; font-size: 0.85rem; color: rgba(59, 38, 16, 0.65); }
+
+/* big round shutter: brass ring, red button that squishes when pressed */
+.fb-shutter {
+  display: grid; place-items: center; border-radius: 999px; padding: 5px;
+  background: radial-gradient(circle at 35% 30%, #fff4cf, #d9a441 45%, #8a5a1c);
+  box-shadow: 0 3px 0 #5c3a10, 0 6px 14px rgba(60, 30, 5, 0.35), inset 0 1px 0 #fff8;
+  transition: scale 0.12s ease, box-shadow 0.12s ease;
+}
+.fb-shutter:active { scale: 0.94; box-shadow: 0 1px 0 #5c3a10, 0 3px 8px rgba(60, 30, 5, 0.35), inset 0 1px 0 #fff8; }
+.fb-shutter:disabled { filter: saturate(0.5); cursor: progress; }
+.fb-shutter-core {
+  width: 100%; height: 100%; border-radius: 999px;
+  background: radial-gradient(circle at 38% 32%, #ff9b8a, #d9372e 55%, #8f1d18);
+  box-shadow: inset 0 -3px 6px rgba(0, 0, 0, 0.35), inset 0 2px 3px rgba(255, 255, 255, 0.5);
+}
+:root[data-theme="spooky"] .fb-shutter-core { background: radial-gradient(circle at 38% 32%, #c8b3ff, #7b4fe0 55%, #3d1f8a); }
+
+/* the flash */
+.fb-photo-flash { position: absolute; inset: 0; background: #fffdf5; pointer-events: none; animation: fb-photo-flash 0.55s ease-out forwards; }
+@keyframes fb-photo-flash { 0% { opacity: 0.95; } 100% { opacity: 0; } }
+
+/* the print slides out of the camera and settles at a jaunty angle */
+.fb-photo-print-veil { background: radial-gradient(ellipse at 50% 45%, rgba(20, 10, 4, 0.35), rgba(5, 3, 2, 0.72)); animation: fb-photo-veil 0.3s ease both; }
+@keyframes fb-photo-veil { from { opacity: 0; } }
+.fb-photo-print {
+  rotate: -2.2deg; border-radius: 3px;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15), 0 18px 40px rgba(0, 0, 0, 0.5);
+  animation: fb-photo-print 0.9s cubic-bezier(.2, 1.1, .3, 1) both;
+}
+@keyframes fb-photo-print {
+  0% { transform: translateY(40vh) scale(0.7); rotate: 8deg; filter: brightness(2.2) saturate(0); }
+  55% { filter: brightness(1.3) saturate(0.6); }
+  100% { transform: none; rotate: -2.2deg; filter: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fb-photo-chin, .fb-photo-print, .fb-photo-print-veil { animation: none; }
+  .fb-photo-flash { animation-duration: 0.25s; background: rgba(255, 253, 245, 0.5); }
+}
+:root[data-motion="reduce"] .fb-photo-chin, :root[data-motion="reduce"] .fb-photo-print, :root[data-motion="reduce"] .fb-photo-print-veil { animation: none; }
+:root[data-motion="reduce"] .fb-photo-flash { animation-duration: 0.25s; background: rgba(255, 253, 245, 0.5); }
+/* self-timer countdown */
+.fb-photo-count { font-family: var(--font-display); font-style: italic; font-weight: 700; font-size: min(34vmin, 14rem); line-height: 1; color: #fffaf0; text-shadow: 0 4px 0 rgba(59, 38, 16, 0.55), 0 0 40px rgba(255, 220, 140, 0.6); animation: fb-photo-count 1s ease-out both; }
+@keyframes fb-photo-count { 0% { transform: scale(1.7); opacity: 0; } 25% { transform: scale(1); opacity: 1; } 100% { transform: scale(0.85); opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .fb-photo-count { animation: none; } }
+:root[data-motion="reduce"] .fb-photo-count { animation: none; }
+/* ===== /photo mode ===== */
+
+/* ===== hud zones ===== */
+/* One zone map for the playing HUD (mounted in components/game/GameClient.tsx). Each zone owns one element;
+   every piece positions itself with a .hud-z-* class below, so no two pieces fight for a corner.
+
+     ┌ PARTY (friends·roles·invite) ──── STORY (tale·day·meter·goal) ──── TODAY (stations | map) ┐
+     │                                   MOMENTS (toasts, garland)                                │
+     │ GUIDE (Wick, left edge, mid-height)                                                        │
+     │                                   CHEER (friend-solve ribbon)                              │
+     └ SOUND · CHAT (button → panel) ──── ACTIONS (primary · extras slot · chat on phones · Menu) ──── (thumbs) ┘
+
+   Phones held sideways keep the same zones, compact: the joystick owns the bottom-left corner and the thumb
+   cluster the bottom-right, so ACTIONS sits between them and chat opens as a drawer from the Actions bar. */
+:root {
+  --hud-l: max(env(safe-area-inset-left), 0.75rem);
+  --hud-r: max(env(safe-area-inset-right), 0.75rem);
+  --hud-t: max(env(safe-area-inset-top), 0.75rem);
+  --hud-b: max(env(safe-area-inset-bottom), 0.75rem);
+  --hud-gap: 0.75rem;
+  --hud-party-w: 13.5rem;  /* top-left column */
+  --hud-today-w: 15.5rem;  /* top-right column */
+  --hud-side-w: max(var(--hud-party-w), var(--hud-today-w));
+  --hud-story-w: min(34rem, calc(100vw - 2 * (var(--hud-side-w) + var(--hud-gap)) - var(--hud-l) - var(--hud-r)));
+  --hud-story-h: 4.5rem;   /* the story strip's band; moments hang just below it */
+  --hud-act-h: 3.75rem;    /* the actions bar's band */
+  --hud-sound-w: 6.25rem;  /* bottom-left corner reserved for the sound control (owned by the controls block) */
+  --hud-chat-w: min(20rem, calc(50vw - 12rem - var(--hud-sound-w)));
+  --hud-stick-w: 0rem;     /* bottom-left joystick (phones) */
+  --hud-thumbs-w: 0rem;    /* bottom-right thumb cluster (phones) */
+  --hud-guide-top: 50%;
+}
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  :root {
+    --hud-l: var(--fb-sl); --hud-r: var(--fb-sr); --hud-t: var(--fb-st); --hud-b: var(--fb-sb);
+    --hud-gap: 0.5rem;
+    --hud-party-w: 8.5rem;
+    --hud-today-w: 8.5rem;
+    --hud-story-h: 2.6rem;
+    --hud-act-h: 2.6rem;
+    --hud-stick-w: 7.75rem;
+    --hud-thumbs-w: 11.25rem;
+    --hud-guide-top: calc(var(--fb-st) + 5.25rem);
+  }
+}
+.hud-z-party { position: absolute; z-index: 20; top: var(--hud-t); left: var(--hud-l); width: var(--hud-party-w); }
+.hud-z-story { position: absolute; z-index: 20; top: var(--hud-t); left: 50%; translate: -50% 0; width: var(--hud-story-w); }
+.hud-z-today { position: absolute; z-index: 20; top: var(--hud-t); right: var(--hud-r); width: var(--hud-today-w);
+  max-height: calc(100% - var(--hud-t) - var(--hud-b) - var(--hud-act-h) - 2 * var(--hud-gap)); display: flex; flex-direction: column; align-items: flex-end; }
+.hud-z-moments { position: absolute; z-index: 40; top: calc(var(--hud-t) + var(--hud-story-h) + var(--hud-gap)); left: 50%; translate: -50% 0;
+  width: min(26rem, var(--hud-story-w)); pointer-events: none; }
+.hud-z-cheer { position: absolute; z-index: 30; bottom: calc(var(--hud-b) + var(--hud-act-h) + var(--hud-gap)); left: 50%; translate: -50% 0;
+  width: max-content; max-width: min(34rem, calc(100% - 2 * var(--hud-side-w))); pointer-events: none; }
+.hud-z-chat { position: absolute; z-index: 25; bottom: var(--hud-b); left: calc(var(--hud-l) + var(--hud-sound-w)); width: var(--hud-chat-w); display: flex; flex-direction: column; align-items: flex-start; }
+.hud-z-actions { position: absolute; z-index: 25; bottom: var(--hud-b); left: 50%; translate: -50% 0; width: max-content;
+  max-width: calc(100% - 2 * (var(--hud-chat-w) + var(--hud-sound-w) + var(--hud-l) + var(--hud-gap))); display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.hud-z-guide { top: var(--hud-guide-top); left: var(--hud-l); }
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  .hud-z-actions { left: calc(var(--hud-l) + var(--hud-stick-w)); right: calc(var(--hud-r) + var(--hud-thumbs-w)); translate: none; width: auto; max-width: none; }
+  .hud-z-cheer { max-width: calc(100% - var(--hud-stick-w) - var(--hud-thumbs-w)); }
+  .hud-z-moments { width: min(18rem, var(--hud-story-w)); }
+  :root .hud-menu { left: 50%; width: min(44rem, calc(100vw - var(--hud-l) - var(--hud-r))); padding: 0.5rem 0.75rem; }
+  :root .hud-menu-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem 0.75rem; }
+}
+/* the menu opens upward out of the Actions bar, never taller than the space under the story strip */
+.hud-menu { position: absolute; bottom: calc(100% + 0.5rem); left: 50%; translate: -50% 0; width: min(46rem, calc(100vw - var(--hud-l) - var(--hud-r)));
+  max-height: calc(100vh - var(--hud-t) - var(--hud-story-h) - var(--hud-act-h) - var(--hud-b) - 2 * var(--hud-gap)); overflow-y: auto; padding: 0.85rem 1rem; }
+.hud-menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.25rem, 1fr)); gap: 0.85rem 1.1rem; }
+.hud-menu-item { transition: background-color 0.15s, translate 0.15s; }
+.hud-menu-item:hover, .hud-menu-item:focus-visible { background: color-mix(in srgb, var(--glow) 18%, transparent); translate: 2px 0; }
+/* (new tabbed menu, not yet mounted: components/game/hud/menu/GameMenu.tsx; root class .hud-gmenu) */
+/* ----- the menu: a centred modal (bottom sheet on narrow screens). One column, no horizontal scroll, ≥14px text, ≥44px targets. ----- */
+.hud-menu-veil { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; background: rgb(6 8 18 / 0.62); backdrop-filter: blur(2px);
+  padding: max(env(safe-area-inset-top), 0.75rem) max(env(safe-area-inset-right), 0.75rem) max(env(safe-area-inset-bottom), 0.75rem) max(env(safe-area-inset-left), 0.75rem); }
+.hud-gmenu { display: flex; flex-direction: column; width: min(40rem, 100%); max-height: 100%; min-height: 0; overflow: hidden; padding: 0; font-size: 15px; }
+.hud-menu-head { display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1rem 0.5rem 1.25rem; }
+.hud-menu-x { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 999px; font-size: 1.25rem; font-weight: 800; background: rgb(0 0 0 / 0.25); color: inherit; }
+.hud-menu-x:hover, .hud-menu-x:focus-visible { background: color-mix(in srgb, var(--glow) 30%, transparent); }
+.hud-menu-tabs { display: flex; gap: 0.25rem; padding: 0 0.75rem 0.5rem; flex-wrap: wrap; }
+.hud-menu-tabs > button { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 2.75rem; padding: 0.25rem 0.75rem; border-radius: 0.75rem;
+  font-size: 15px; font-weight: 800; line-height: 1.1; text-align: center; background: rgb(0 0 0 / 0.22); color: inherit; }
+.hud-menu-tabs > button[aria-selected="true"] { background: var(--glow); color: #2a1a0a; box-shadow: 0 0 14px -2px var(--glow); }
+.hud-menu-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: 0.5rem 0.75rem 0.75rem; display: flex; flex-direction: column; gap: 1rem; }
+.hud-menu-row { background: rgb(0 0 0 / 0.2); color: inherit; }
+.hud-menu-row-btn { transition: background-color 0.15s; }
+.hud-menu-row-btn:hover, .hud-menu-row-btn:focus-visible { background: color-mix(in srgb, var(--glow) 24%, rgb(0 0 0 / 0.2)); }
+.hud-menu-foot { display: flex; justify-content: flex-end; padding: 0.5rem 0.75rem 0.75rem; border-top: 1px solid rgb(255 255 255 / 0.14); }
+.hud-menu-signout { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0 1rem; border-radius: 0.75rem; font-size: 15px; font-weight: 800; background: rgb(0 0 0 / 0.25); color: inherit; }
+.hud-menu-signout:hover, .hud-menu-signout:focus-visible { background: color-mix(in srgb, var(--berry, #d23a46) 55%, transparent); }
+.hud-gmenu .hud-btn { min-height: 2.75rem; padding: 0 1rem; border-radius: 0.75rem; font-size: 15px; font-weight: 800; background: var(--glow); color: #2a1a0a; white-space: nowrap; }
+.hud-emotes { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.25rem, 1fr)); gap: 0.4rem; }
+.hud-emotes > button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.15rem; min-height: 3.5rem; padding: 0.3rem; border-radius: 0.75rem; background: rgb(0 0 0 / 0.2); color: inherit; }
+.hud-emotes > button:hover, .hud-emotes > button:focus-visible { background: color-mix(in srgb, var(--glow) 24%, rgb(0 0 0 / 0.2)); }
+.hud-seg { display: flex; flex-wrap: wrap; gap: 0.25rem; padding: 0.25rem; border-radius: 0.9rem; background: rgb(0 0 0 / 0.28); }
+.hud-seg > button { flex: 1 1 6rem; min-height: 2.75rem; padding: 0.25rem 0.5rem; border-radius: 0.65rem; font-size: 15px; font-weight: 800; line-height: 1.15; color: inherit; }
+.hud-seg > button[data-on="true"] { background: var(--glow); color: #2a1a0a; }
+.hud-switch { position: relative; flex: none; width: 3.25rem; height: 1.9rem; border-radius: 999px; background: #5d5448; box-shadow: inset 0 1px 3px rgb(0 0 0 / 0.5), 0 0 0 2px rgb(255 255 255 / 0.28); transition: background-color 0.2s; }
+.hud-switch[data-on="true"] { background: #2f8a55; }
+.hud-switch-knob { position: absolute; top: 50%; left: 0.2rem; display: grid; place-items: center; width: 1.5rem; height: 1.5rem; margin-top: -0.75rem; border-radius: 999px; background: #fff; color: #1d6b3f; font-size: 0.9rem; font-weight: 900; box-shadow: 0 1px 3px rgb(0 0 0 / 0.5); transition: left 0.2s; }
+.hud-switch[data-on="true"] .hud-switch-knob { left: calc(100% - 1.7rem); }
+.hud-switch:focus-visible, .hud-gmenu button:focus-visible { outline: 3px solid var(--glow); outline-offset: 2px; }
+.hud-gmenu select { max-width: 100%; }
+/* narrow portrait screens: a bottom sheet */
+@media (max-width: 640px) {
+  .hud-menu-veil { place-items: end center; padding-bottom: 0; }
+  .hud-gmenu { width: 100%; max-height: 92%; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+}
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  .hud-menu-veil { place-items: center; padding-bottom: var(--fb-sb); }
+  .hud-gmenu { max-height: 100%; width: min(40rem, 100%); border-radius: inherit; }
+  .hud-menu-head { padding-top: 0.4rem; padding-bottom: 0.2rem; }
+  .hud-menu-tabs { flex-wrap: nowrap; }
+  .hud-menu-tabs > button { padding: 0.25rem 0.4rem; font-size: 14px; }
+}
+/* ===== /hud zones ===== */
+
+@keyframes fb-lang-pop { from { opacity: 0; transform: translateY(-6px) scale(.9) } to { opacity: 1; transform: none } }
+/* Hindi: wide tracking tears the shirorekha (the headline bar joining Devanagari letters). Unlayered so it beats tracking-* utilities. */
+html[lang="hi"] [class*="tracking-"] { letter-spacing: 0.01em; }
+
+/* ===== controls ===== */
+/* The sound control, the touch joystick + thumb cluster, coach marks and <Tip> (owned by the controls agent).
+   Bottom corners, read together with the "hud zones" block above:
+
+     desktop / tablet (in game)                         phone held sideways (in game)
+     ┌──────────────────────────────────────┐            ┌────────────────────────────────────────────┐
+     │ (tablet: STICK above the corner)     │            │                                  ╭ EMOTE    │
+     │ SOUND │ CHAT ─ ─ ─ ACTIONS ─ ─ ─     │            │ SOUND │ STICK │ ─ ACTIONS ─ │ MIC  THROW USE │
+     └──────────────────────────────────────┘            └────────────────────────────────────────────┘
+   SOUND is always the very bottom-left corner (login, lobby, room). --hud-sound-w (read by .hud-z-chat and
+   .hud-z-actions) and, on phones, --hud-stick-w (read by .hud-z-actions) are fed from here. */
+:root {
+  --ctl-gap: var(--hud-gap, 0.75rem);
+  --ctl-sound-w: 3.5rem;            /* the bell medallion (+ its wind-key knob) */
+  --ctl-sound-h: 3.5rem;
+  --ctl-stick: 7rem;                /* touch joystick diameter */
+  --ctl-thumbs-w: 8.75rem;          /* touch thumb cluster */
+  --ctl-thumbs-h: 9.75rem;
+  --hud-sound-w: calc(var(--ctl-sound-w) + var(--ctl-gap));
+}
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  :root {
+    --ctl-sound-w: 3rem;
+    --ctl-sound-h: 3rem;
+    --ctl-stick: 7rem;
+    --ctl-thumbs-w: 9.75rem;          /* + the call-options chevron left of the mic */
+    --ctl-thumbs-h: 9.5rem;
+    /* the joystick sits right of the sound corner; Actions starts after both */
+    --hud-stick-w: calc(var(--ctl-sound-w) + var(--ctl-gap) + var(--ctl-stick) + var(--ctl-gap));
+    --hud-thumbs-w: calc(var(--ctl-thumbs-w) + var(--ctl-gap));
+  }
+  /* the Today column never runs down into the thumb cluster */
+  .fb-game .hud-z-today { max-height: calc(100% - var(--hud-t) - var(--hud-b) - var(--ctl-thumbs-h) - var(--ctl-gap)); }
+}
+
+/* ---- sound control: a carved walnut medallion with the jingle bell; the wind-key knob opens the music box ---- */
+.fb-sound { position: fixed; z-index: 50; left: var(--hud-l); bottom: var(--hud-b); display: flex; align-items: flex-end; gap: 0.5rem; }
+.fb-sound-plaque {
+  position: relative; display: flex; align-items: center; gap: 0.35rem;
+  height: var(--ctl-sound-h); min-width: var(--ctl-sound-w); padding: 0 0.15rem;
+  border-radius: 999px;
+  color: var(--frame-text);
+  background:
+    radial-gradient(circle at 35% 22%, rgba(255, 255, 255, 0.16), transparent 50%),
+    var(--grain),
+    repeating-linear-gradient(177deg, rgba(255, 255, 255, 0.035) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, var(--frame-top), var(--frame-bot));
+  border: 2px solid var(--frame-edge);
+  box-shadow: inset 0 1.5px 0 var(--frame-hi), inset 0 -3px 0 rgba(0, 0, 0, 0.35), 0 0 0 1px color-mix(in srgb, var(--rim) 45%, transparent), 0 10px 22px -8px rgba(0, 0, 0, 0.75);
+}
+.fb-sound-plaque::before { /* a little snow crust on the top edge */
+  content: ""; position: absolute; top: -4px; left: 18%; right: 18%; height: 7px; pointer-events: none; border-radius: 6px 9px 4px 8px;
+  background: radial-gradient(circle at 20% 60%, #fff 0 3px, transparent 3.5px), radial-gradient(circle at 55% 40%, #fff 0 4px, transparent 4.5px), radial-gradient(circle at 85% 65%, #fff 0 3px, transparent 3.5px), linear-gradient(#f4fbff, #dcebf5);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25); opacity: 0.95;
+}
+:root[data-theme="spooky"] .fb-sound-plaque::before { background: linear-gradient(90deg, transparent, rgba(190, 175, 255, 0.35), transparent); filter: blur(1.5px); }
+.fb-sound .bell-btn { width: calc(var(--ctl-sound-h) - 0.25rem); height: calc(var(--ctl-sound-h) - 0.25rem); }
+.fb-sound .bell-btn svg { width: 78%; height: auto; }
+.fb-sound-label { display: flex; flex-direction: column; line-height: 1.05; padding-right: 0.15rem; white-space: nowrap; }
+.fb-sound-label b { font-family: var(--font-display); font-weight: 400; font-size: 1.02rem; }
+.fb-sound-label small { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.72; }
+.fb-sound-key { /* wind-key knob riding on the medallion's shoulder (compact) or sitting inline (wide) */
+  --ib: 30px;
+}
+.fb-sound[data-compact="true"] .fb-sound-plaque { width: var(--ctl-sound-w); justify-content: center; padding: 0; }
+.fb-sound[data-compact="true"] .fb-sound-keywrap { position: absolute; right: -0.55rem; top: -0.6rem; }
+.fb-sound[data-compact="true"] .fb-sound-key { --ib: 26px; }
+.fb-sound[data-compact="true"] .fb-sound-key::after { content: ""; position: absolute; inset: -7px; border-radius: 50%; } /* bigger touch target */
+.fb-sound .pop-card { max-height: calc(100svh - var(--ctl-sound-h) - 2 * var(--hud-b) - 1rem); overflow-y: auto; }
+/* every other overlay outranks it while you play; photo mode hides it */
+body:has(.fb-game) .fb-sound { z-index: 30; }
+:root[data-photo] .fb-sound, :root[data-cinema] .fb-sound { opacity: 0; pointer-events: none; transition: opacity 0.35s; }
+
+/* ---- <Tip>: the CSS .tip is hidden on touch; a long-press shows it (data-show) ---- */
+.tip[data-show] { display: block; opacity: 1; scale: 1; transition-delay: 0s; }
+
+/* ---- touch joystick placement (phones: right of the sound corner) ---- */
+.fb-stick-pos { left: var(--hud-l); bottom: calc(var(--hud-b) + var(--hud-act-h) + 1.25rem); width: var(--ctl-stick); height: var(--ctl-stick); }
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  .fb-stick-pos { left: calc(var(--hud-l) + var(--ctl-sound-w) + var(--ctl-gap)); bottom: var(--hud-b); }
+}
+.fb-stick-ring { fill: none; stroke: color-mix(in srgb, var(--rim) 80%, white 10%); stroke-width: 2.5; }
+.fb-stick[data-run="true"] .fb-stick-ring { stroke: var(--glow); }
+.fb-stick-move { /* the one-time "Move" flag over the joystick */
+  position: absolute; left: 50%; bottom: calc(100% + 6px); translate: -50% 0; pointer-events: none; white-space: nowrap;
+  padding: 0.12rem 0.5rem; border-radius: 6px 8px 6px 9px; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--paper-ink); background: var(--grain), linear-gradient(180deg, var(--paper), var(--paper-2)); box-shadow: 0 0 0 1px var(--paper-edge), 0 4px 10px -3px rgba(0, 0, 0, 0.6);
+  animation: fb-hint-bob 2.4s ease-in-out infinite;
+}
+
+/* ---- thumb cluster: each button = symbol + short label ---- */
+.fb-thumbs { position: absolute; z-index: 20; right: var(--hud-r); bottom: calc(var(--hud-b) + var(--hud-act-h) + 0.75rem); width: var(--ctl-thumbs-w); height: var(--ctl-thumbs-h); pointer-events: none; }
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) { .fb-thumbs { bottom: var(--hud-b); } }
+.fb-thumb { position: absolute; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.fb-thumb-label {
+  pointer-events: none; font-size: 9.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1; white-space: nowrap;
+  color: #fff; padding: 2px 5px; border-radius: 999px; background: rgba(10, 16, 34, 0.55); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+.fb-thumb svg { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45)); }
+.fb-thumb-btn { width: 3.25rem !important; height: 3.25rem !important; }
+.fb-thumb-btn:active { scale: 0.92; }
+.fb-thumb-slot:empty { display: none; }
+
+/* ---- coach marks ---- */
+/* HUD z-order (low → high): hud-z-* 20–40 · SnowChip 18 · emote wheel 60 · coach tour 66 (yields to / pauses under any modal) · menu veil 70.
+   While the tour is up it owns the screen, so the transient chips under it hide instead of peeking through the dim veil. */
+.fb-coach { position: fixed; inset: 0; z-index: 66; pointer-events: auto; }
+:root[data-coach="on"] [data-hud-chip] { visibility: hidden; }
+.fb-coach-veil { position: absolute; inset: 0; background: rgba(4, 8, 22, 0.32); }
+.fb-coach-ring { /* a soft glowing ring around the control being explained; the rest of the screen dims */
+  position: absolute; border-radius: 999px; pointer-events: none;
+  box-shadow: 0 0 0 3px var(--glow), 0 0 26px 6px color-mix(in srgb, var(--glow) 65%, transparent), 0 0 0 200vmax rgba(4, 8, 22, 0.42);
+  transition: left 0.45s cubic-bezier(0.3, 1.3, 0.5, 1), top 0.45s cubic-bezier(0.3, 1.3, 0.5, 1), width 0.45s, height 0.45s;
+  animation: fb-coach-pulse 1.6s ease-in-out infinite;
+}
+@keyframes fb-coach-pulse { 50% { box-shadow: 0 0 0 5px var(--glow), 0 0 34px 10px color-mix(in srgb, var(--glow) 55%, transparent), 0 0 0 200vmax rgba(4, 8, 22, 0.42); } }
+.fb-coach-card {
+  position: absolute; width: max-content; max-width: min(17rem, calc(100vw - 2rem)); padding: 0.6rem 0.8rem 0.55rem;
+  color: var(--paper-ink); background: var(--grain), radial-gradient(120% 90% at 30% 0%, var(--paper), var(--paper-2));
+  border-radius: 10px 14px 11px 15px / 14px 10px 15px 11px; box-shadow: 0 0 0 1.5px var(--paper-edge), 0 18px 36px -12px rgba(0, 0, 0, 0.75);
+  transition: left 0.45s cubic-bezier(0.3, 1.3, 0.5, 1), top 0.45s cubic-bezier(0.3, 1.3, 0.5, 1);
+  animation: pop 0.3s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+.fb-coach-arrow { position: absolute; width: 14px; height: 14px; rotate: 45deg; background: var(--paper); box-shadow: 0 0 0 1.5px var(--paper-edge); clip-path: polygon(0 0, 100% 0, 100% 100%); }
+.fb-coach-dot { width: 6px; height: 6px; border-radius: 50%; background: color-mix(in srgb, var(--paper-ink) 25%, transparent); transition: background 0.2s, scale 0.2s; }
+.fb-coach-dot[data-on="true"] { background: var(--ribbon); scale: 1.3; }
+:root[data-motion="reduce"] .fb-coach-ring, :root[data-motion="reduce"] .fb-stick-move { animation: none; }
+@media (prefers-reduced-motion: reduce) { .fb-coach-ring, .fb-stick-move { animation: none; } }
+/* ===== /controls ===== */
+
+/* ───────────── flicker-free navigation (proxy + server auth, persistent backdrop, view transitions) ───────────── */
+/* never a white frame: the canvas behind everything is the night sky, even before <body> styles apply */
+html { background: #070d1f; }
+/* AUTH_BOOT (app/layout.tsx) is replacing "/" with the lobby: paint nothing but the night until it lands */
+html[data-auth-redirect] body { visibility: hidden; }
+
+/* route changes crossfade page content (React <ViewTransition enter/exit="fb-page"> in each page.tsx);
+   the persistent village backdrop lives in the (game) layout, so it never takes part */
+::view-transition { pointer-events: none; }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+::view-transition-old(.fb-page) { animation: 160ms ease-in both fb-vt-out; }
+::view-transition-new(.fb-page) { animation: 260ms ease-out 60ms both fb-vt-in; }
+@keyframes fb-vt-out { to { opacity: 0; } }
+@keyframes fb-vt-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*), ::view-transition-new(*), ::view-transition-group(*) { animation-duration: 0s !important; animation-delay: 0s !important; }
+}
+
+/* the room's HUD + world arrive as one: a single wrapper-level fade (GameClient <main class="fb-game fb-arrive">) */
+.fb-arrive { animation: fb-arrive 380ms ease-out both; }
+@keyframes fb-arrive { from { opacity: 0; } }
+:root[data-motion="reduce"] .fb-arrive { animation: none; }
+
+/* NOTE: route changes are not wrapped in React <ViewTransition>: in slow (dev) renders the browser aborts the transition
+   with an uncaught "Transition was aborted because of timeout in DOM update". Continuity comes from the persistent
+   (game) layout backdrop + the .fb-arrive fade instead. */
+
+/* ---- floating joystick touch zone (components/game/mobile/FloatingStick.tsx) ----
+   Landscape phones: left 40% x lower 70% (clear of the Party column above it, never reaches the Today panel on the right).
+   Portrait / tablets: left 55% x lower 40%. The ghost ring inside keeps using .fb-stick-pos (home spot). */
+.fb-stick-zone { left: 0; bottom: 0; width: 55%; height: 40%; padding-left: var(--hud-l); overscroll-behavior: none; }
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) { .fb-stick-zone { width: 40%; height: 70%; } }
+.fb-stick-zone .fb-stick-pos { position: absolute; }
+
+/* High contrast (player choice, <html data-contrast="high">): near-black ink on lighter paper, pure-white frame text,
+   thicker focus rings and underlined links. Tokens only, so the tuned layout never moves. */
+:root[data-contrast="high"] { --paper-ink: #000; --frame-text: #fff; --act-text: #fff; --paper: #fffaf0; --paper-2: #f3e6c8; }
+:root[data-contrast="high"][data-theme="spooky"] { --paper-ink: #000; --paper: #f7f5fb; --paper-2: #e4dff0; }
+:root[data-contrast="high"] :focus-visible { outline-width: 3.5px; outline-color: #ffbf00; outline-offset: 3px; }
+:root[data-contrast="high"] .paper :focus-visible { outline-color: #0030c0; }
+:root[data-contrast="high"] .opacity-70, :root[data-contrast="high"] .opacity-75, :root[data-contrast="high"] .opacity-80 { opacity: 1; }
+:root[data-contrast="high"] a { text-decoration: underline; }
+:root[data-contrast="high"] .chip, :root[data-contrast="high"] .paper, :root[data-contrast="high"] .note { outline: 1.5px solid currentColor; outline-offset: -1.5px; }
+
+/* Emote wheel + sit / warm-hands prompts (components/game/hud/EmoteWheel.tsx, components/world2d/life/SitWarm.tsx) */
+.fb-wheel-slice { transition: transform .14s cubic-bezier(.3,1.6,.5,1), background-color .14s; }
+.fb-wheel-slice[data-on="true"] { transform: translate(-50%, -50%) scale(1.18) !important; }
+.fb-warm-glow { animation: fb-warm 2.4s ease-in-out infinite; }
+@keyframes fb-warm { 50% { opacity: .65; } }

@@ -1,0 +1,1231 @@
+{
+ "id": 51,
+ "lang": "hinglish",
+ "at": 1797764083266,
+ "fields": {
+  "title": {
+   "h": "311e16fc88b5",
+   "t": "The Midnight Manor Lockdown"
+  },
+  "tagline": {
+   "h": "e02df4840576",
+   "t": "Paanch mehmaan, do jaadu se sulaaye gaye log, aur ek ornament jiske dil mein badla hai."
+  },
+  "setting.description": {
+   "h": "13b1b518243e",
+   "t": "Barf se ghira pahaadi manor, jahan khidkiyon par barf ke pankh jamte hain, neeli lanterns bina kisi wajah ki hawa mein jhoolti hain, aur har ghadi saat minute dheere chalti hai. Har Christmas Eve dost yahan candlelight supper, ek mazedaar gift swap, aur sabse overdramatic toast dene ki riwaayati competition ke liye jama hote hain."
+  },
+  "hook": {
+   "h": "4c36646faa7e",
+   "t": "Paanch mehmaan Christmas manane Gloamglass Manor aate hain, ajeeb gifts aur purani ranjishein lekar—jinhe koi maanta nahi. Aadhi raat ko, saamne ke darwaaze barf ki jaalidaar parat mein band ho jaate hain, aur peetal ki ghadi ek halki si ulta bajti ghanti deti hai. Subah tak, mehmaan Elian ek bilkul nuksaan na pahunchane wali jaadui neend mein jam chuka hota hai, ek ajeeb ornament gaayab hota hai, aur kisi ne barf par ek note chhoda hota hai: “Der se nibhaya gaya vaada bhi vaada hota hai.” Manor kisi aur ko sulaane se pehle sach dhoondo, phir ek purane dard ko behtar anjaam do."
+  },
+  "premise.who": {
+   "h": "82974bdf30d4",
+   "t": "Tum aur tumhare dost Gloamglass Manor mein candlelight Christmas supper, mazedaar gift swap, aur har saal hone wali overdramatic-toast competition ke liye jama hote ho. Baahar, barf pahaad ko khamosh kar deti hai; andar, har ghadi saat minute dheere chalti hai."
+  },
+  "premise.stakes": {
+   "h": "dfd924ba999d",
+   "t": "Manor ke jaadu ne pehle hi ek mehmaan ko sula diya hai, aur uska barfeela lockdown tumhari garamjoshi bhari, mehmaan-nawaz Christmas gathering ko khatre mein daal raha hai. Kisi aur ke uske jaal mein phansne se pehle sach dhoondo."
+  },
+  "premise.goal": {
+   "h": "c946ca8af651",
+   "t": "Paanch din tak manor ko explore karo, uski bechain kar dene wali Christmas mystery ke tukde jodo, aur andar ke doston ko aage badhne ka zyada pyaara raasta dhoondhne mein madad karo. Jashn saath manane ke liye angeethi ki lau roshan rakho."
+  },
+  "meter.name": {
+   "h": "bd925dd2c8a6",
+   "t": "Angaare ki Roshni"
+  },
+  "tokenName": {
+   "h": "f04d50b5d73b",
+   "t": "Barf ke Clues"
+  },
+  "roles.0.name": {
+   "h": "e8eed5c616ea",
+   "t": "Lantern Jalane Wala"
+  },
+  "roles.0.ability": {
+   "h": "6ea62ea0b965",
+   "t": "Har din, kisi bhi puzzle se ek free hint nikaalo: andhere mein sach ki halki si jhalak."
+  },
+  "roles.0.bestFor": {
+   "h": "8f94da66b5ee",
+   "t": "Aise groups jinhe puzzle ulajhne par thoda sa ishara pasand ho."
+  },
+  "roles.0.storyRole": {
+   "h": "605b7a97216f",
+   "t": "Tum woh dost ho jo andhere kone se thodi si baat saaf karna pasand karta hai. Candlelight aur fusfusaati mysteries se bhare manor mein, tumhari parkhi nazar group ko agla kadam dhoondhne mein madad karti hai."
+  },
+  "roles.1.name": {
+   "h": "105889556fdf",
+   "t": "Baithak ka Jasoos"
+  },
+  "roles.1.ability": {
+   "h": "f210eb89508a",
+   "t": "Har din NPCs se teen extra sawaal poochho; ghabraya hua mehmaan bhi doosra jumla bol hi deta hai."
+  },
+  "roles.1.bestFor": {
+   "h": "bc8f0aea458a",
+   "t": "Aise groups jinhe interviews aur characters ke clues pasand hon."
+  },
+  "roles.1.storyRole": {
+   "h": "b9317ef443c0",
+   "t": "Tum woh dost ho jo pehle sambhal kar diye gaye jawaab ke baad bhi baat jaari rakh sakta hai. Dobara poochhne ki tumhari kala group ko yeh sunne mein madad karti hai ki mehmaan kehna kya chahte hain, sirf itna nahi jo woh keh paate hain."
+  },
+  "roles.2.name": {
+   "h": "401e2883f86a",
+   "t": "Angithi ka Rakhwala"
+  },
+  "roles.2.ability": {
+   "h": "2f967a58851e",
+   "t": "Har din, 10 Angaare ki Roshni paane ke liye ek cozy ya bahadur break lo."
+  },
+  "roles.2.bestFor": {
+   "h": "42e94d7811a9",
+   "t": "Aise groups jo mushkil round ke baad dostana sahare chahte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "ac68a1a6eefd",
+   "t": "Tum woh dost ho jo samajh leta hai ki sabko kab garmahat, thoda aaraam, ya himmat badhane wali chhoti si hansi chahiye. Manor ke thande jaadu ke beech, tumhari cozy mazbooti sabka hausla banaye rakhti hai."
+  },
+  "roles.3.name": {
+   "h": "3b420ec983cf",
+   "t": "Yaadgaar Banane Wala"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "2e20a31e4d0d",
+   "t": "Aise groups jinhe details milakar dekhna aur case board saaf-suthra rakhna pasand ho."
+  },
+  "roles.3.storyRole": {
+   "h": "b631d16d8f17",
+   "t": "Tum woh dost ho jo woh chhoti details sambhaal kar rakhta hai jo doosron ki nazar se chhoot sakti hain. Manor ke purane records aur Christmas ki anokhi cheezon ke beech clues jama hote jaate hain, aur tum group ki yaadein saath rakhne mein madad karte ho."
+  },
+  "roles.4.name": {
+   "h": "d5b702ddc0dc",
+   "t": "Ghanti Bajane Wala"
+  },
+  "roles.4.ability": {
+   "h": "27cd562a6353",
+   "t": "Har din ek sequence ya rhythm puzzle se milne wala Angaare ki Roshni ka inaam dugna karo."
+  },
+  "roles.4.bestFor": {
+   "h": "5b4e0b7577d3",
+   "t": "Aise groups jinhe musical memory aur timing games pasand hon."
+  },
+  "roles.4.storyRole": {
+   "h": "542b26d00c94",
+   "t": "Tum woh dost ho jo ek baar sunkar dhun yaad rakh leta hai aur group ko saath mein taal pakadne ke liye mana sakta hai. Ghantiyan bajati ghadiyon aur purane Christmas music se bhare manor mein, yeh hunar kaam aata hai."
+  },
+  "roles.5.name": {
+   "h": "c51caa36b6e0",
+   "t": "Raasta Talaashne Wala"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed puzzles mein 20% zyada waqt aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "bbe54159db53",
+   "t": "Aise groups jinhe dhoondhna aur tezi wale challenges pasand hon."
+  },
+  "roles.5.storyRole": {
+   "h": "8570bb67f2c1",
+   "t": "Tum woh dost ho jo side route, chhupa hua kona, ya woh akeli lantern dekh leta hai jo baaki sabse chhoot gayi. Manor badalte raaston aur dhundhle kamron se bhara hai, isliye tumhari jigyaasa raasta dikhati hai."
+  },
+  "npcs.0.title": {
+   "h": "78794374ea96",
+   "t": "Kitaabon ka Jildsaaz"
+  },
+  "npcs.0.personality": {
+   "h": "10ea0a05d791",
+   "t": "Naramdil, bareekiyon par dhyaan dene wala, aur furniture se takra jaaye toh usse maafi maangne lagta hai. Sabse pehle jaadu ki neend mein jaata hai."
+  },
+  "npcs.0.speechStyle": {
+   "h": "77b620c85e68",
+   "t": "Naram aur sateek jumle; ziddi darwaaze se bhi kehta hai, “Agar aap bura na maanein.”"
+  },
+  "npcs.0.bio": {
+   "h": "a03c51e38588",
+   "t": "Kitaabon ka jildsaaz Elian Voss naram aur sateek jumlon mein baat karta hai, aur ziddi darwaazon se bhi kehta hai, “Agar aap bura na maanein.” Tum usse Gloamglass Manor ki Christmas gathering mein mehmaanon ke beech milte ho."
+  },
+  "npcs.0.wants": {
+   "h": "970be90dd80b",
+   "t": "Woh sukoon bhari Christmas chahta hai, achhi company aur kitaabon ke liye thoda sa waqt."
+  },
+  "npcs.1.title": {
+   "h": "086b0ec53a23",
+   "t": "Manor ka Abhilekh-Paal"
+  },
+  "npcs.1.personality": {
+   "h": "fad5d189f6d4",
+   "t": "Dramatic aur tez nazar wali; mystery ki deewani, khaaskar jab usne use pehle hi alphabet ke hisaab se saja diya ho."
+  },
+  "npcs.1.speechStyle": {
+   "h": "80e9d3edf774",
+   "t": "Bade bade elaan ke baad ek sookha sa “obviously.”"
+  },
+  "npcs.1.bio": {
+   "h": "fbd152937b96",
+   "t": "Mara Quill, Manor ki Archivist, mystery ko itna pasand karti hai ki breakfast se pehle hi usse alphabet ke order mein laga deti hai, phir ek sookha sa “obviously.” bhi jod deti hai. Woh manor ko achhi tarah jaanti hai aur Christmas guests ke beech tumhare saath shamil hoti hai."
+  },
+  "npcs.1.wants": {
+   "h": "38e9ab97be23",
+   "t": "Woh chahti hai ki Christmas ki gathering yaadgaar ho—and uski dher saari details theek se record ki jaayen."
+  },
+  "npcs.2.title": {
+   "h": "c5dd5c45dd41",
+   "t": "The Clock-Mender"
+  },
+  "npcs.2.personality": {
+   "h": "45d49f7ab080",
+   "t": "Sabr wala, bechain sa, aur machinery mein dilchaspi rakhne wala. Emergency aur jam jars ke liye ek chhota screwdriver saath rakhta hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "135ebc577c4e",
+   "t": "Ungliyon par apne khayalon ka hisaab rakhta hai aur concentrate karte waqt dheemi si clock ki awaazein nikaalta hai."
+  },
+  "npcs.2.bio": {
+   "h": "4b2aee5d7008",
+   "t": "Tomas Reed, Clock-Mender, ek chhota screwdriver saath rakhta hai aur concentrate karte waqt ungliyon par apne khayalon ka hisaab rakhta hai. Guests ke beech woh manor ki clocks par nazar rakhta mil jaayega."
+  },
+  "npcs.2.wants": {
+   "h": "5e6b02197ba6",
+   "t": "Woh chahta hai ki manor ki clocks theek se chalein aur Christmas ka jashn sahi waqt par shuru ho."
+  },
+  "npcs.3.title": {
+   "h": "ddf36dda46bd",
+   "t": "The Kitchen Magpie"
+  },
+  "npcs.3.personality": {
+   "h": "4c7dc893ad28",
+   "t": "Ek hoshiyaar magpie jo chamakdaar cheezein jama karti hai, jaise buttons, teaspoons aur tareef."
+  },
+  "npcs.3.speechStyle": {
+   "h": "f502d86b4f73",
+   "t": "Chahakti hui cheekhein, baar-baar dohraaye gaye lafz, aur kabhi-kabhi bilkul sahi waqt par “Not me!”"
+  },
+  "npcs.3.bio": {
+   "h": "54066d12e94c",
+   "t": "Pip, Kitchen Magpie, chamakdaar cheezein jama karti hai aur baar-baar chahak kar, kabhi-kabhi bilkul sahi waqt par “Not me!” kehkar kitchen ko khushnuma bana deti hai. Yeh hoshiyaar bird manor ki raunak bhari Christmas toli ka hissa hai."
+  },
+  "npcs.3.wants": {
+   "h": "4ba12966db16",
+   "t": "Pip ek khushnuma Christmas, thodi tareef, aur shayad ek aur chamakti hui khazaane ki cheez chahti hai."
+  },
+  "npcs.4.title": {
+   "h": "d020303147eb",
+   "t": "The Guest of the Green Scarf"
+  },
+  "npcs.4.personality": {
+   "h": "c2b83f4d252d",
+   "t": "Dil se garamjoshi bhara, tameezdaar, aur jab bhi purane manor ke riwaazon ki baat hoti hai toh saaf taur par uncomfortable."
+  },
+  "npcs.4.speechStyle": {
+   "h": "9af3531a16dc",
+   "t": "Soch-samajh kar bole gaye, polished jumle; jawab aksar “To be fair…” se shuru karta hai."
+  },
+  "npcs.4.bio": {
+   "h": "63d640e9ccf5",
+   "t": "Oren Vale, Guest of the Green Scarf, polished aur soch-samajh kar bole gaye jumle kehta hai, jo aksar “To be fair…” se shuru hote hain. Woh Gloamglass Manor mein har Christmas par aa chuka hai, phir bhi neeche wala cloakroom nahi dhoondh paata."
+  },
+  "npcs.4.wants": {
+   "h": "c512e73189e7",
+   "t": "Woh umeed karta hai ki gathering aaraam se guzregi aur use fikr hai ki purane riwaaz shaam ko awkward bana sakte hain."
+  },
+  "npcs.5.title": {
+   "h": "755ec9919aec",
+   "t": "The Lantern Keeper"
+  },
+  "npcs.5.personality": {
+   "h": "b32bef42a71a",
+   "t": "Khushi-khushi andhvishwasi, aur itni practical ki bhoot ke liye extra wicks bhi le aaye."
+  },
+  "npcs.5.speechStyle": {
+   "h": "ffd8f6c2dbdf",
+   "t": "Halki-phulki kahavatein, jinmein aksar mausam ya soup ka zikr hota hai."
+  },
+  "npcs.5.bio": {
+   "h": "634a0638eb34",
+   "t": "Nessa Bell, Lantern Keeper, bhoot ke liye extra wicks laati hai aur apni halki-phulki kahavaton mein mausam ya soup ka zikr karti rehti hai. Woh un guests mein hai jo Christmas par manor ko roshan mehsoos karne mein madad karte hain."
+  },
+  "npcs.5.wants": {
+   "h": "899f403e5fff",
+   "t": "Woh chahti hai ki lanterns garmahat se jalte rahein aur sabko mehfooz aur welcome mehsoos ho."
+  },
+  "trickster.name": {
+   "h": "a1173c879145",
+   "t": "The Mistletoe Menace"
+  },
+  "trickster.pranks.0": {
+   "h": "73984eaa7d69",
+   "t": "Chupke se do harmless gift tags aapas mein badal do, phir badlaav ko ek badha-chadha kar kiye gaye bow ke saath dikhao."
+  },
+  "trickster.pranks.1": {
+   "h": "45b56d5e2cd9",
+   "t": "Ek dost ke boot mein chhota sa paper snowflake chhod do, saath mein note ho “Maine kuch nahi dekha.”"
+  },
+  "trickster.pranks.2": {
+   "h": "f044c2a33491",
+   "t": "Ek lantern ko thodi der ke liye dheema karke aisa lagne do ki woh “wink” kar rahi hai, phir kaho ki woh party ki practice kar rahi hai."
+  },
+  "days.0.title": {
+   "h": "306e2bc0cf09",
+   "t": "The Door That Chimed Back"
+  },
+  "days.0.locationName": {
+   "h": "e15cbc50fe85",
+   "t": "The Frosted Foyer"
+  },
+  "days.0.event": {
+   "h": "04545893a120",
+   "t": "Gloamglass Manor ki unchi khidkiyon par barf sarsaraati hai, jab paanch guests apne boots se slush jhaadte hain aur neend mein doobe fox ke shape wale brass umbrella stand ke paas coats taangte hain. Aadhi raat ko, saamne ke darwaazon par neeli barf ki jaali jam jaati hai; foyer ki clock ek baar bajti hai, phir teen ulte suron mein khud ko jawaab deti hai. Sheeshe par paale ki ek chhoti si lakeer khud likhne lagti hai: “Der se nibhaya gaya vaada bhi vaada hota hai.”"
+  },
+  "days.0.goal": {
+   "h": "b3438a31e6f5",
+   "t": "Band darwaazon par kya hua, yeh pata lagao aur guests ke pehle clues jama karo."
+  },
+  "days.0.clue": {
+   "h": "a55d30c39374",
+   "t": "Teen ulte suron wali ghanti ne darwaaze band kar diye. Oren sabse aakhir mein aaya, hara muffler liye hue; entry log dikhata hai ki darwaaze se andar aane wala aakhri guest wahi tha."
+  },
+  "days.0.twist": {
+   "h": "8a9b4be6d3af",
+   "t": "Foyer ki clock apni sui hilaye bina terah baar bajti hai. The East Guest Room mein Elian ek harmless neele paale ki razai ke neeche aaraam se sota hua milta hai; display case se chaandi ki ghanti wala ornament gayab hai."
+  },
+  "days.0.vote.question": {
+   "h": "dca00d766c75",
+   "t": "Band darwaazon par doston ko kya karna chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "481b14ed84bc",
+   "t": "Tomas ke clockwork checks follow karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "952f2c2d3bf3",
+   "t": "Group milkar locks aur clock check karta hai aur pata lagata hai ki maamla ghanti ka hai—kisi toote hue darwaaze ka nahi."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "7d67245a6396",
+   "t": "Himmat wali cocoa patrol karo"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "17bfd2dc0bae",
+   "t": "Sab garam mugs lekar foyer mein ghoomte hain; group ke aas-paas spirits kam nidar lagte hain."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "9ccfbf3dc337",
+   "t": "Darwaaze ko ghoorne ki takkar do"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "f01c5cf1ddc0",
+   "t": "Bina palak jhapkaye darwaaza jeet jaata hai. Guests hanste hain, haalaanki barf thodi aur door tak phail jaati hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "6aedbd2e2fb3",
+   "t": "Mehmaan aur unki yaadgaar"
+  },
+  "days.0.activities.0.story": {
+   "h": "36f5064e89ca",
+   "t": "Paanch mehmaan travel tokens aur Christmas gifts ke saath entry bench par jama ho gaye hain. Har insaan ko us cheez se match karo jo pakka usi ki hai."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "7dcdd550b537",
+   "t": "Descriptions aur aadaton ka use karke har mehmaan ko uski yaadgaar tak drag karo. Paanchon pairs sahi hone chahiye."
+  },
+  "days.0.activities.0.winText": {
+   "h": "b73049e1ba2f",
+   "t": "Har mehmaan ki sahi yaadgaar ke saath pairing ho gayi hai, aur bhari hui bench aakhirkaar lagbhag organised dikh rahi hai."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "dc71b8495566",
+   "t": "Do players ke saath, paanch ke bajay chaar pairs dikhao aur details compare karne ke liye extra time do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "3c8a85484465",
+   "t": "Do teams mein baanto aur chhote timer par paanchon pairs match karo; final board par dono teams ki sehmat hona zaroori hai."
+  },
+  "days.0.activities.0.why": {
+   "h": "067bdc8bf5e0",
+   "t": "Har mehmaan ko ek jaani-pehchaani yaadgaar se match karne par group ko manor mein jama logon ka ek saaf pehla impression milta hai."
+  },
+  "days.0.activities.0.data.theme": {
+   "h": "f451bc6ff0a8",
+   "t": "Paanch mehmaan aur woh travel tokens jo woh manor mein laaye"
+  },
+  "days.0.activities.0.data.pairs.0.a": {
+   "h": "40390a59f524",
+   "t": "Elian, kitaabon ka jildsaaz"
+  },
+  "days.0.activities.0.data.pairs.0.b": {
+   "h": "06b4838bffdf",
+   "t": "Ribbon se bandhi kitaab"
+  },
+  "days.0.activities.0.data.pairs.1.a": {
+   "h": "5e4d33f72ad3",
+   "t": "Mara, archive sambhaalne waali"
+  },
+  "days.0.activities.0.data.pairs.1.b": {
+   "h": "003f5ddb3bcb",
+   "t": "Padhne ka chashma"
+  },
+  "days.0.activities.0.data.pairs.2.a": {
+   "h": "25f4370636c1",
+   "t": "Tomas, ghadi theek karne waala"
+  },
+  "days.0.activities.0.data.pairs.2.b": {
+   "h": "b434e3b3f242",
+   "t": "Peetal ka chhota gear"
+  },
+  "days.0.activities.0.data.pairs.3.a": {
+   "h": "7ac9adf9364f",
+   "t": "Oren, hara muffler pehne mehmaan"
+  },
+  "days.0.activities.0.data.pairs.3.b": {
+   "h": "cebda269fb88",
+   "t": "Hara ooni muffler"
+  },
+  "days.0.activities.0.data.pairs.4.a": {
+   "h": "7fb0b991be8f",
+   "t": "Nessa, lantern sambhaalne waali"
+  },
+  "days.0.activities.0.data.pairs.4.b": {
+   "h": "321b6016f622",
+   "t": "Kaanch ki lantern"
+  },
+  "days.0.activities.1.title": {
+   "h": "3941d641fe4d",
+   "t": "Barf se dhaki entry log"
+  },
+  "days.0.activities.1.story": {
+   "h": "801129083a17",
+   "t": "Hawa ke ek jhonke ne entry log ko farsh par gira diya hai, jahan aane ke paanch waqt dhundhle ho gaye hain par abhi bhi padhne layak hain. Mehmaanon ko unke aane ke order mein lagao."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "a8fa92e8864b",
+   "t": "Aane ki entries ko waqt ke mutabik, sabse pehle se sabse aakhir tak drag karke lagao. Waqt entries par likhe hain, isliye andaaza lagane ki zaroorat nahi."
+  },
+  "days.0.activities.1.winText": {
+   "h": "63a9081b6b85",
+   "t": "Log phir se order mein hai, pehli dastak se lekar sabse aakhir mein aane waale tak."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "39365e52953e",
+   "t": "Do players ke saath, chaar entries use karo aur sorting ke liye zyada waqt do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "c3c63f89ecd8",
+   "t": "Chhe players ke saath, entries ko do teams mein baanto; har team apna hissa order kare, phir chhote timer par dono hisson ko mila do."
+  },
+  "days.0.activities.1.why": {
+   "h": "20757488a9a6",
+   "t": "Barf se dhundhli entry log ko order mein lagane se sabko ek saath samajh aata hai ki kaun kab aaya."
+  },
+  "days.0.activities.1.data.prompt": {
+   "h": "0a831b5ae5d9",
+   "t": "Entry log mein likhe waqt ke mutabik mehmaanon ko lagao, jo sabse pehle aaya use pehle rakho."
+  },
+  "days.0.activities.2.title": {
+   "h": "3c1706db25f8",
+   "t": "Barf mein chhupi chetaavni"
+  },
+  "days.0.activities.2.story": {
+   "h": "34d4f93c2c28",
+   "t": "Jama hua saamne ka darwaaza apni chamakti barf ke neeche ek paighaam chhupa raha hai. Tomas kehta hai, akshar “aage khiske hue lagte hain, jaise ghadi ki suiyan.”"
+  },
+  "days.0.activities.2.instructions": {
+   "h": "7b61a5bb40f8",
+   "t": "Secret code clue ka use karke paighaam decode karo. Saaf likha hua paighaam woh chetaavni hai jo darwaaza tumhe dene ki koshish kar raha hai."
+  },
+  "days.0.activities.2.winText": {
+   "h": "041ba11d7c18",
+   "t": "Barf aakhri aksharon ko nigal paaye, usse pehle tum darwaaze ki chetaavni padh lete ho."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "8c02aba388a5",
+   "t": "Do players ke saath, shuruaat ke liye ek extra akshar dikhao aur extra time do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "ab1c8328cd60",
+   "t": "Chhe players ke saath, jaldi team solve ke liye alphabet ko hisson mein baanto; timer khatam hone se pehle aksharon ke andaazon ko mila lo."
+  },
+  "days.0.activities.2.why": {
+   "h": "17f1ab5ce500",
+   "t": "Barfili likhaai manor ki pehli chetaavni hai, aur ise samajhne se ajeeb ghanti ki awaaz ka matlab samajhne mein madad mil sakti hai."
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "906a1d125965",
+   "t": "Har akshar ko teen jagah aage khiskaya gaya hai; use teen jagah peeche le jao."
+  },
+  "days.1.title": {
+   "h": "f4642949ce9f",
+   "t": "Neeli roshni mein basa kamra"
+  },
+  "days.1.locationName": {
+   "h": "7d9097ba794e",
+   "t": "The East Guest Room"
+  },
+  "days.1.event": {
+   "h": "c3df1e3baf23",
+   "t": "Subah ki roshni Elian ki khidkiyon par jami barf ko neele stained-glass ke naqsh mein badal deti hai. Woh chain se sota hai, saansein barabar chal rahi hain, jabki uska cocoa bina chhua pada hai aur chamach pyaali ke plate par aise tika hai jaise beech mein hilana ruk gaya ho. Chamakti barf ki ek halki lakeer uske bistar ke paas se aisi kitaabon ki shelf tak jaati hai jo deewar se kabhi bilkul chipak kar nahi baithi."
+  },
+  "days.1.recap": {
+   "h": "520fb48c439a",
+   "t": "Aadhi raat ko foyer ke darwaaze neeli barf se seal ho gaye aur ghadi ne ulte suron mein khud hi jawaab diya. Subah tak, Elian be-zarar barf ke neeche surakshit so raha tha, aur chaandi ki ghanti wala ornament gaayab tha."
+  },
+  "days.1.goal": {
+   "h": "17d471e8e8ae",
+   "t": "Elian ke kamre ko explore karo aur pata lagao ki us ajeeb raat ke baad kya nishaan reh gaye."
+  },
+  "days.1.clue": {
+   "h": "9e1a713cb0ba",
+   "t": "Chaandi ka dhaaga aur neeli barf bookcase ke peeche le jaate hain. Teen suron waali ghanti bajne se thodi der pehle Elian wahaan jaag raha tha; raasta manor ke puraane records ki taraf jaata hai."
+  },
+  "days.1.twist": {
+   "h": "0f7f69aed406",
+   "t": "Bookcase ke peeche se, ek chhoti si ghanti clock ko jawab deti hai. Purane guestbook ke cover par frost mein ek anjaani line ubhar aati hai: “Woh vaada karna mera hi tha.”"
+  },
+  "days.1.vote.question": {
+   "h": "ac9a4ea703c2",
+   "t": "Group ko sabse pehle kis lead ka peecha karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "d7509507a56c",
+   "t": "Chhupa hua bookcase passage kholo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "ff1ac2c9e5aa",
+   "t": "Group ko ek purana panel milta hai aur unhe yakeen hota hai ki raaz manor ke andar hi hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "e3c14728e657",
+   "t": "Har guest se sochi-samjhi timeline poochho"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "fae5d0e0ec08",
+   "t": "Guests cocoa peete hue apni yaadein milate hain, aur chhote-mote farq aasani se nazar aane lagte hain."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "accf091ec08a",
+   "t": "Pip se chamach ki poochtaach karne ko kaho"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "6e7b81b876f8",
+   "t": "Pip zabardast poochtaach karta hai. Chamach bolne se mana kar deta hai, par sabko hansi aa jaati hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "82dbecd3bda7",
+   "t": "Elian ke Room mein talaash karo"
+  },
+  "days.1.activities.0.story": {
+   "h": "ff864f1b26d7",
+   "t": "Room mein cedar, thande cocoa aur us lavender soap ki khushboo hai jo Elian saath laaya tha. Saaf-suthre chhote room mein aisi cheezein dhoondo jo samjha sakein ki uski jaadui neend kaise shuru hui."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "bd9bcc707bdc",
+   "t": "Bikhri cheezon mein chhupi objects dhoondo: aath mein se kam se kam chaar. Frosted key, hila hua blanket aur silver thread sabse zyada kaam ke hain."
+  },
+  "days.1.activities.0.winText": {
+   "h": "8e6896d79718",
+   "t": "Talaash mein kam se kam chaar clues milte hain, shayad unmein ek silver thread bhi ho jo aisi jagah atka hai jahan use nahi hona chahiye."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "799e0e5ff6f3",
+   "t": "Do players ke saath, shuruaat mein ek clue highlight karo aur talaash ke liye zyada waqt do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "e0c80f3e57cc",
+   "t": "Chhe players ke saath, room ko search zones mein baanto aur chhota timer lagao; jo mile use shared board par batao."
+  },
+  "days.1.activities.0.why": {
+   "h": "3ca6175d606e",
+   "t": "Elian ke room ki dhyaan se talaash se pata chal sakta hai ki frost pahunchne se pehle woh kya kar raha tha."
+  },
+  "days.1.activities.0.data.room": {
+   "h": "e8cbbaa99359",
+   "t": "Elian ka East Guest Room"
+  },
+  "days.1.activities.1.title": {
+   "h": "ffcf3dbfa6fe",
+   "t": "Hearth ke Paas Alibis"
+  },
+  "days.1.activities.1.story": {
+   "h": "cfb5a2353993",
+   "t": "Guests aisi fireplace ke paas ikattha hote hain jiske kinaare hare rang mein chatakte hain. Har koi us ajeeb raat ki ek baat batata hai. Room ke clues se jaana-pehchaana aur sirf spooky lagne waali baaton ko alag karna mumkin hai."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "cddfc994c35c",
+   "t": "Arrival log aur room ke clues ka use karke har sawaal ka sabse achha jawab chuno. Kam se kam teen sawaalon ke sahi jawab dekar pass ho jao."
+  },
+  "days.1.activities.1.winText": {
+   "h": "3613d416b4ad",
+   "t": "Alibis aapas mein fit baithte hain, aur ajeeb raat ki baat samajh aane lagti hai."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "aeace9c0bfe4",
+   "t": "Do players ke saath, teen sawaal poochho aur do sahi jawaab qabool karo."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "9fba3a0bb4ba",
+   "t": "Chhe players ke saath, teams mein baanto, chhote timer par chaaron sawaal poochho, aur submit karne se pehle jawaab milao."
+  },
+  "days.1.activities.1.why": {
+   "h": "d6d7d780cb6b",
+   "t": "Guests ki yaadon ko raat ke waqyaat se milane par group pakki baaton ko bechain andaazon se alag kar sakta hai."
+  },
+  "days.1.activities.1.data.questions.0.q": {
+   "h": "83322c25e34b",
+   "t": "Manor ke darwaaze kis awaaz se band hue?"
+  },
+  "days.1.activities.1.data.questions.0.options.0": {
+   "h": "d3928a359926",
+   "t": "Ek hi drumbeat"
+  },
+  "days.1.activities.1.data.questions.0.options.1": {
+   "h": "8e714931a9bd",
+   "t": "Teen ulte chime notes"
+  },
+  "days.1.activities.1.data.questions.0.options.2": {
+   "h": "10f08498f92e",
+   "t": "Raven ki pukaar"
+  },
+  "days.1.activities.1.data.questions.0.options.3": {
+   "h": "f6f28189542f",
+   "t": "Clock ka terah baar bajna"
+  },
+  "days.1.activities.1.data.questions.0.explain": {
+   "h": "aefeffa63e23",
+   "t": "Darwaaze ki chetavni aur Tomas ki jaanch teen-note chime ki taraf ishaara karti hai."
+  },
+  "days.1.activities.1.data.questions.1.q": {
+   "h": "958c2b554c99",
+   "t": "Entry log ke mutaabik sabse aakhir mein kaun aaya?"
+  },
+  "days.1.activities.1.data.questions.1.options.0": {
+   "h": "e8286b031698",
+   "t": "Elian"
+  },
+  "days.1.activities.1.data.questions.1.options.1": {
+   "h": "105c652cebd0",
+   "t": "Mara"
+  },
+  "days.1.activities.1.data.questions.1.options.2": {
+   "h": "5fad2aa041dd",
+   "t": "Tomas"
+  },
+  "days.1.activities.1.data.questions.1.options.3": {
+   "h": "9f0357023c51",
+   "t": "Oren"
+  },
+  "days.1.activities.1.data.questions.1.explain": {
+   "h": "89c1368c7061",
+   "t": "Oren ki entry par 9:10 likha hai, jo sabse aakhri waqt hai."
+  },
+  "days.1.activities.1.data.questions.2.q": {
+   "h": "bfe8cf3e2142",
+   "t": "Elian ke bedside se kaunsa nishaan door tak gaya?"
+  },
+  "days.1.activities.1.data.questions.2.options.0": {
+   "h": "aba3f67b3c07",
+   "t": "Sunehre crumbs"
+  },
+  "days.1.activities.1.data.questions.2.options.1": {
+   "h": "8e86ef0fcafe",
+   "t": "Neeli chamakti frost"
+  },
+  "days.1.activities.1.data.questions.2.options.2": {
+   "h": "57a2315b2cc2",
+   "t": "Geelay bootprints"
+  },
+  "days.1.activities.1.data.questions.2.options.3": {
+   "h": "c5a0e1cbe71b",
+   "t": "Hare feathers"
+  },
+  "days.1.activities.1.data.questions.2.explain": {
+   "h": "d06754cd9fce",
+   "t": "Neeli barf ki ek lakeer bookcase tak ja rahi thi."
+  },
+  "days.1.activities.1.data.questions.3.q": {
+   "h": "12da9f1ebd28",
+   "t": "Elian ke room mein kya cheez chhui bhi nahi gayi thi?"
+  },
+  "days.1.activities.1.data.questions.3.options.0": {
+   "h": "04ddc5e930a3",
+   "t": "Uska cocoa"
+  },
+  "days.1.activities.1.data.questions.3.options.1": {
+   "h": "caf07168e816",
+   "t": "Uski kitaab"
+  },
+  "days.1.activities.1.data.questions.3.options.2": {
+   "h": "8a3833b8deea",
+   "t": "Uska muffler"
+  },
+  "days.1.activities.1.data.questions.3.options.3": {
+   "h": "7b92203fc965",
+   "t": "Uski chaabi"
+  },
+  "days.1.activities.1.data.questions.3.explain": {
+   "h": "8dfc523b30b7",
+   "t": "Cocoa uske paas adhoora pada tha."
+  },
+  "days.1.activities.2.title": {
+   "h": "1fe351130d05",
+   "t": "Elian ki Bedside Paheli"
+  },
+  "days.1.activities.2.story": {
+   "h": "dce379afc4a3",
+   "t": "Elian ke takiye ke neeche ek note pada hai, jiske kinaare barf se sakht ho gaye hain, par uski syaahi abhi bhi saaf padh sakte hain. Paheli us jagah ki taraf ishara karti hai jahan use aakhri baar jaagte hue dekha gaya tha."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "3b98518d310e",
+   "t": "Paheli ka sahi chhota jawab type karo. Jeet tab hogi jab tum room ki woh cheez pehchaan loge jahan Elian gaya tha."
+  },
+  "days.1.activities.2.winText": {
+   "h": "453d7bd26167",
+   "t": "Jawab us jagah ki taraf ishara karta hai jahan Elian aakhri baar jaag raha tha—aur uske peeche kya ho sakta hai."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "124f64f4c236",
+   "t": "Do players ke saath, halka sa hint jaldi dikhao aur type karne ke liye extra time do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "12889ce7c5f7",
+   "t": "Chhe players ke saath, group apni choice submit karne se pehle har player ko ek jawab suggest karne do."
+  },
+  "days.1.activities.2.why": {
+   "h": "9ddfdd12f12b",
+   "t": "Elian ki bedside paheli us jagah ki taraf ishara karti hai jahan woh aakhri baar jaag raha tha, aur talaash shuru karne ke liye ek jagah batati hai."
+  },
+  "days.1.activities.2.data.riddle": {
+   "h": "5759e47e573e",
+   "t": "Main sau safaron ko kas ke sambhale rakhta hoon, phir bhi apni lakdi ki deewar se kabhi nahi jaata. Meri peeth kheecho aur raat dhoondo; main kya hoon?"
+  },
+  "days.1.activities.2.data.hint": {
+   "h": "c50da016140e",
+   "t": "Us jagah ko dhoondo jahan Elian ki kitaabein rakhi hain—aur jahan se aage jaane ka raasta chhupa ho sakta hai."
+  },
+  "days.2.title": {
+   "h": "a9da03d0404b",
+   "t": "Woh Raasta Jo Sab Yaad Rakhta Hai"
+  },
+  "days.2.locationName": {
+   "h": "f023e69d5210",
+   "t": "The Turning Gallery"
+  },
+  "days.2.event": {
+   "h": "224e1b540174",
+   "t": "Chhupa hua raasta library ki shelves ke peeche se upar chadhta hai aur ek band chapel ke darwaaze ki taraf mudta hai; lantern hilte hi uske panels ghoom jaate hain. Hari aurora ki roshni daraaron se jhaankti hai, aur nakkashi waale holly ke patte aise lagte hain jaise saans le rahe hon. Mara ko ek purane record kaagaz ka tukda ek hinge mein chhupa milta hai: manor ki Christmas gathering ek maafi maangne ke waade ke baad khatam hui thi, jo kabhi maangi hi nahi gayi."
+  },
+  "days.2.recap": {
+   "h": "bf272477cf38",
+   "t": "Elian ke room mein, group ko bookcase ke peeche aur purane records ki taraf jaane ke nishaan mile. Guestbook par ek note saamne aaya, jabki chhupe hue raaste ke paar se ek chhoti si ghanti ka jawab sunai diya."
+  },
+  "days.2.goal": {
+   "h": "c4fd0d032966",
+   "t": "Manor ke ghoomte raaste par chalo aur purane record ko guests ke bayaan se mila kar dekho."
+  },
+  "days.2.clue": {
+   "h": "f992799d7274",
+   "t": "Purane record mein adhoori maafi ko ranjish ki jad bataya gaya hai. Oren ke bayaan mein jhoothi baat hai ki maafi pehle hi maangi ja chuki thi; chaandi ki ghanti waala ornament teen suron ki ghanti se juda hai."
+  },
+  "days.2.twist": {
+   "h": "46c4c2ded71f",
+   "t": "Chapel mein ek portrait palak jhapkata hai—phir bina nuksaan wali barf ki phoonk ke saath chheenkta hai. Uske neeche, chaandi ka ek naya dhaaga ballroom display ki taraf jaata hai, aur Oren ka hara muffler ek kone ke paas pal bhar ko dikhta hai."
+  },
+  "days.2.vote.question": {
+   "h": "9d74c28edc32",
+   "t": "Group ko Oren ke uljhe hue bayaan ko kaise sambhaalna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "eee8b1b6266a",
+   "t": "Purane record ke baare mein pyaar se poochho"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "bf8b01048491",
+   "t": "Oren maanta hai ki yeh kahaani uske liye personal hai aur waada karta hai ki jab group ke paas saare saboot honge, tab woh samjha dega."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "379a9267e48a",
+   "t": "Kisi ka saamna karne se pehle saboot milate raho"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "ccdb27066f09",
+   "t": "Group kisi par jaldi ilzaam lagane se bachta hai aur is virodhaabhaas ko shared board par jod deta hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "823374d81023",
+   "t": "Portrait ka trial rakho"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "06c304937752",
+   "t": "Portrait ko ek chhoti si kaagaz ki wig milti hai; khushkismati se, asli saboot board par hi rehta hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "46625ebd8c2a",
+   "t": "The Turning Gallery Se Guzarta Raasta"
+  },
+  "days.2.activities.0.story": {
+   "h": "3548d3fe12e2",
+   "t": "Manor ke raaste ki tiles halki lakdi ki thak-thak ke saath ghoomti hain. Badalti deewaron mein raasta bhatkaaye bina library ke entrance ko chapel ke exit se jodo."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "d60ebddb1f5a",
+   "t": "Tiles ko ghumao ya sarakao, taaki Library ko Chapel se jod sako."
+  },
+  "days.2.activities.0.winText": {
+   "h": "2571579ba320",
+   "t": "Aakhri tile jagah par click karti hai, aur raasta purane records ki taraf khul jaata hai."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "7defa437d593",
+   "t": "Do players ke saath, chhota 4-by-4 layout use karo aur extra time do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "26eb7f614b39",
+   "t": "Chhe players ke saath, tiles ko do teams mein baanto aur sections ko jodne se pehle chhota timer rakho."
+  },
+  "days.2.activities.0.why": {
+   "h": "3620830c6ae0",
+   "t": "Raasta manor ke neeche khisakta rehta hai, isliye ghoomti deewaron ke paar jo hai wahan pahunchne ka ek hi tareeka hai—raasta dhoondhna."
+  },
+  "days.2.activities.0.data.from": {
+   "h": "b8100f5ba8bd",
+   "t": "Library"
+  },
+  "days.2.activities.0.data.to": {
+   "h": "1ba6beb15e3d",
+   "t": "Chapel"
+  },
+  "days.2.activities.1.title": {
+   "h": "c683ff644c47",
+   "t": "Teen Suron Ko Sab Yaad Hai"
+  },
+  "days.2.activities.1.story": {
+   "h": "dcadd70aa2b3",
+   "t": "Chapel panel ke peeche chandi ki ghantiyan latak rahi hain, waqt ke saath dhundhli ho gayi hain. Unka pattern wahi hai jisne manor ki purani magic ko jagaya tha."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "17481d35cc3e",
+   "t": "Ghantiyon ko dhyaan se suno jab woh badhta hua pattern bajati hain, phir har sequence ko sahi order mein dohrao. Saare rounds poore karke jeeto."
+  },
+  "days.2.activities.1.winText": {
+   "h": "7e636ad8e8f5",
+   "t": "Aakhri pattern sahi bajta hai, aur chapel panel dhool ki aah bharte hue unlock ho jaata hai."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "f309403a6e79",
+   "t": "Do players ke saath, teen rounds rakho aur do notes se shuru karo."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "9fa784713e1c",
+   "t": "Chhe players ke saath, teammates ko baari-baari se sequence dohrane do aur response timer chhota rakho."
+  },
+  "days.2.activities.1.why": {
+   "h": "e9d39a4d44b0",
+   "t": "Purani ghantiyon mein aisa pattern hai jo manor ko yaad lagta hai, aur ise sunne se pata chal sakta hai ki passage kaise respond karta hai."
+  },
+  "days.2.activities.2.title": {
+   "h": "3ada0f97a2d9",
+   "t": "Ek Kahaani Sach Nahi Lagti"
+  },
+  "days.2.activities.2.story": {
+   "h": "6ea4bdcb6b94",
+   "t": "Purani guestbook ke mutabik, maafi maangne ke vaade ke baad sardiyon ka milan band ho gaya tha. Jhagde ke baare mein teen guests apni kahaaniyan sunaate hain, par ek baat record se takraati hai."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "8452c0333a8c",
+   "t": "Sirf ek guest jhooth bol raha hai. Purani guestbook ki tareekh aur lafzon se namumkin bayaan dhoondo."
+  },
+  "days.2.activities.2.winText": {
+   "h": "6d352013749a",
+   "t": "Tumhe woh ek bayaan mil jaata hai jo purani guestbook se takraata hai."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "af037aa135df",
+   "t": "Do players ke saath, teen bayaan pesh karo aur submit karne se pehle guestbook ki tareekh dikhao."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "a72025c93169",
+   "t": "Chhe players ke saath, accounts ko record se cross-check karne ke liye teams banao, phir ek shared answer submit karo."
+  },
+  "days.2.activities.2.why": {
+   "h": "3143f0af6464",
+   "t": "Guestbook aur guests ki kahaaniyan aapas mein theek se nahi baithti, isliye group ko har bayaan record se check karna hoga."
+  },
+  "days.2.activities.2.data.suspects.0.statement": {
+   "h": "b0e58e716218",
+   "t": "Guestbook kehti hai ki maafi agle Christmas ke liye maangne ka vaada kiya gaya tha."
+  },
+  "days.2.activities.2.data.suspects.1.statement": {
+   "h": "09649d03ac73",
+   "t": "Jhagde ke baad, vaade ki gayi maafi ko yaad rakhne ke liye teen-note wali ghanti jodi gayi thi."
+  },
+  "days.2.activities.2.data.suspects.2.statement": {
+   "h": "9aa34632c4b2",
+   "t": "Record kehta hai ki maafi usi raat pehle hi maangi ja chuki thi."
+  },
+  "days.2.activities.2.data.suspects.3.statement": {
+   "h": "09d77973dd0f",
+   "t": "Mehfil khatam ho gayi, isse pehle ki koi vaade ki hui maafi maang paata."
+  },
+  "days.2.activities.2.data.reveal": {
+   "h": "56bcaf92a1c1",
+   "t": "Oren ki baat guestbook se takraati hai: maafi agle Christmas ke liye maangne ka vaada kiya gaya tha, aur record mein uske maange jaane ka zikr kabhi nahi hua. Oren purani family kahaani ko bacha raha hai, par saboot abhi yeh saabit nahi karte ki enchantment usne kiya tha."
+  },
+  "days.3.title": {
+   "h": "1747b5efc7d5",
+   "t": "Doosri Khamosh Ghanti"
+  },
+  "days.3.locationName": {
+   "h": "2018e837ad3b",
+   "t": "The Candlelit Ballroom"
+  },
+  "days.3.event": {
+   "h": "90b163c9f69d",
+   "t": "Ballroom display ke ird-gird neeli frost ka doosra ghera khil uthta hai, jahan candle ki lau ek khaali velvet hook ki taraf jhukti hai. Nessa kursi par soti hui milti hai, muskura rahi hai jaise kisi ne abhi use lazeez soup diya ho; woh safe aur garam hai, aur use jagana namumkin hai. Chandi ki ghanti wala ornament ab Oren ke hare muffler se latak raha hai, uski nanhi ghanti bina hile baj rahi hai."
+  },
+  "days.3.recap": {
+   "h": "f8dcb759aecc",
+   "t": "Turning gallery group ko manor ke ateet mein aur gehra le gayi, jahan ek purane record mein adhoori chhodi gayi maafi ka zikr tha. Oren ki baat usse match nahi hui, aur ek naya trail sabka dhyaan ballroom ki taraf kheench laaya."
+  },
+  "days.3.goal": {
+   "h": "4110368c2acd",
+   "t": "Ballroom ke ornaments ko dhyaan se dekho aur badhti frost ko kam karne ka tareeka dhoondo."
+  },
+  "days.3.clue": {
+   "h": "c52c09a9cd55",
+   "t": "Ornament ka teen-kat wala crescent sketch aur Elian ke room ke silver thread se match karta hai. Woh Oren ke muffler par hai. Nessa ki recipe saabit karti hai ki jab warmth, evergreen aur bajti hui note ko ek saath laaya jaata hai, toh spell kamzor padta hai."
+  },
+  "days.3.twist": {
+   "h": "922df0af62a1",
+   "t": "Protective mixture se ballroom ki candles phir se sunehri jalne lagti hain. Oren apne muffler se ornament utaarta hai aur kehta hai, “Mujhe laga ise saath rakhne se maafi maangna aasaan hoga. Mera kisi ko sulane ka iraada nahi tha.”"
+  },
+  "days.3.vote.question": {
+   "h": "611d8c694296",
+   "t": "Curse todne ki taiyaari ke dauraan ornament kiske paas hona chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "9e0059d7c19d",
+   "t": "Oren ko doston ke saath ise apne paas rakhne do"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "292950eee0bb",
+   "t": "Oren maan jaata hai; ab woh purane dard ke saath akela nahi hai. Ornament ki jhankaar dheemi ho jaati hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "c48835f4d3fe",
+   "t": "Ise gaddedaar tray par rakho aur sab milkar nazar rakho"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "9c0c6128f7dc",
+   "t": "Group ornament ko safe rakhta hai aur saaf karta hai ki kisi ko bhi curse ka saamna akele nahi karna hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "ef403d6fe3bf",
+   "t": "Ise ek nanha muffler pehnao aur ise chief guest bulao"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "0d8b04dbf391",
+   "t": "Ornament zaroorat se zyada hi shaan se dikh raha hai. Oren hans padta hai, aur room zyada garam mehsoos hota hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "2cd212bc0696",
+   "t": "Cursed Ornaments Gino"
+  },
+  "days.3.activities.0.story": {
+   "h": "d801acc21b0d",
+   "t": "Ballroom display chamakte decoys se bhara hai: chandi ki nanhi ghantiyan aur ek jaise dikhne wale ornaments. Sirf un gol ornaments ko gino jin par cursed ornament jaisa teen-kat wala crescent bana hai."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "6572752f0362",
+   "t": "Sirf crescent-marked ornaments gino, nanhi ghantiyon wale decoys ko chhodkar. Jeetne ke liye bilkul sahi number submit karo."
+  },
+  "days.3.activities.0.winText": {
+   "h": "6a79e84227a6",
+   "t": "Tum marked ornaments sahi ginte ho aur pattern mein baar-baar aane wala crescent dekh lete ho."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "72ae04190561",
+   "t": "Do players ke saath, kam ornaments dikhao aur ginti ke liye zyada waqt do."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "96df49a33574",
+   "t": "Chhe players ke saath, display ke alag-alag hisson ko teams mein baanto; phir chhote timer mein ginti jodo."
+  },
+  "days.3.activities.0.why": {
+   "h": "12e846eab0bf",
+   "t": "Alag pehchaan wale ornaments ginne se group ballroom ki maayne rakhne wali sajawat ko chamakdaar dhyaan-bhatkaane wali cheezon se alag kar paata hai."
+  },
+  "days.3.activities.0.data.question": {
+   "h": "dbd7e7b201af",
+   "t": "Display mein crescent-marked kitne ornaments latak rahe hain? (Nanhi ghantiyon ko chhod do.)"
+  },
+  "days.3.activities.1.title": {
+   "h": "3f5431c3dd5c",
+   "t": "Teen-Notch Wali Bell Banao"
+  },
+  "days.3.activities.1.story": {
+   "h": "d68a965efbc2",
+   "t": "Mara ornament ko chhoone se pehle uska description deti hai: “Chandi jaisa, bell ke shape ka, jis par teen jagah crescent ka nishaan khuracha hua hai, aur clapper mein se ek dhaaga bandha hai.” Iska sketch banao, taaki group drawing ko original se compare kar sake."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "4c1a3cb63f59",
+   "t": "Mara ki silver bell ka sketch banao: bell ka shape, crescent, teen notches, aur ek dhaaga ya clapper."
+  },
+  "days.3.activities.1.winText": {
+   "h": "39bd30e5a501",
+   "t": "Tumhare sketch mein ornament ka khaas nishaan itna saaf hai ki Oren ke muffler par bane nishaan se compare kiya ja sakta hai."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "3d535ebef0a9",
+   "t": "Do players ke saath, bell ke shape, crescent aur teen notches par focus karo; drawing ke liye thoda extra time do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "d85bc9c0f4e4",
+   "t": "Chhe players ke saath, partners ko baari-baari se details add karne do aur drawing timer chhota rakho."
+  },
+  "days.3.activities.1.why": {
+   "h": "8841857aeca6",
+   "t": "Ek dhyaan se banaya gaya sketch sabko ornament se compare karne ke liye ek saaf description deta hai."
+  },
+  "days.3.activities.1.data.subject": {
+   "h": "c20ca05bdf54",
+   "t": "Apne pehchaan ke nishaanon wala silver-bell Christmas ornament"
+  },
+  "days.3.activities.1.data.features.0": {
+   "h": "fe88f1e3a319",
+   "t": "bell ke shape ka silver ornament"
+  },
+  "days.3.activities.1.data.features.1": {
+   "h": "cdd7525c0b12",
+   "t": "crescent ka nishaan"
+  },
+  "days.3.activities.1.data.features.2": {
+   "h": "a8844b0f4920",
+   "t": "bilkul teen notches"
+  },
+  "days.3.activities.1.data.features.3": {
+   "h": "9268214f7429",
+   "t": "clapper ke beech se ya uske paas se guzarta dhaaga"
+  },
+  "days.3.activities.2.title": {
+   "h": "5831991abf24",
+   "t": "Pala ke Liye Ek Mixture"
+  },
+  "days.3.activities.2.story": {
+   "h": "2319b9b1f77c",
+   "t": "Nessa ki lantern book ek recipe par khuli reh gayi hai, jo kinare par likhi hai: “Khamoshi se taaqat paane wale jaadu ke liye, garmahat, evergreen aur ghanti ki goonj laao.” Candle ke paas pantry ki kuch lazeez cheezein rakhi hain."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "f921957940c7",
+   "t": "Clue se mel khaane wali teen cheezein chuno: garmahat, evergreen aur ghanti ki goonj."
+  },
+  "days.3.activities.2.winText": {
+   "h": "50a2cac0155a",
+   "t": "Sahi teen cheezein bowl mein jaati hain, aur neela pala kinaaron se pighalne lagta hai."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "70839ce7c6b0",
+   "t": "Do players ke saath, paanch cheezein dikhao aur clue dobara padhne ke liye extra time do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "ef35f31c8d2d",
+   "t": "Chhe players ke saath, teams ko ek saath cheezein chunne do, phir final teen par sehmat hone ke liye chhota timer rakho."
+  },
+  "days.3.activities.2.why": {
+   "h": "be680b19f6a8",
+   "t": "Nessa ki lantern-book recipe, pehchaani hui Christmas cheezon ka istemaal karke pala ka saamna karne ka ek kaam ka tareeka batati hai."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "2cf33c9af1bb",
+   "t": "Nessa ke clue mein batayi gayi teen cheezein chuno: garmahat, evergreen aur ghanti ki goonj."
+  },
+  "days.3.activities.2.data.clue": {
+   "h": "dcf1beb8dfce",
+   "t": "Garmahat ka matlab candle; evergreen ka matlab pinecone; ghanti ki goonj ka matlab bell. Baaki cheezein dhokha dene ke liye hain."
+  },
+  "days.4.title": {
+   "h": "766695283836",
+   "t": "Woh Toast Jisne Ghar Ka Pala Pighla Diya"
+  },
+  "days.4.locationName": {
+   "h": "fbc963baa671",
+   "t": "The Gloamglass Ballroom"
+  },
+  "days.4.event": {
+   "h": "30a42fa4519b",
+   "t": "Dost silver-bell ornament ko ballroom mein le jaate hain, jahaan khidkiyan hare aur teal rang ke aurora se chamak rahi hain aur pala ne har sheeshe ke chaaron taraf holly ke nanhe patte bana diye hain. Elian aur Nessa ab bhi garam kambalon ke neeche chain se so rahe hain, jabki sabke liye rakhe cups mein cocoa se bhaap uth rahi hai—un do cups mein se bhi, jo sabr se intezaar kar rahe hain. Oren ornament ke paas khada hai, aakhirkaar poori kahaani batane ke liye taiyaar."
+  },
+  "days.4.recap": {
+   "h": "1c36a57bfd8e",
+   "t": "Candle-lit ballroom mein, group ne ornament ko dekha aur kamre ko garam karne wala mixture taiyaar kiya. Oren ne maana ki woh ise lekar aaya tha aur kaha ki uska kisi ko sulane ka iraada kabhi nahi tha."
+  },
+  "days.4.goal": {
+   "h": "d0d0ad6009ae",
+   "t": "Doston ko ikattha karo, purane vaade ka milkar saamna karo, aur Christmas ki khushiyon bhari mehfil phir se sajao."
+  },
+  "days.4.clue": {
+   "h": "5837d29b427b",
+   "t": "Oren batata hai ki purani mehfil ke khatam hone ke baad uske parivaar ne maafi maangne ka vaada kiya tha, par sharm ki wajah se woh vaada kabhi bola nahi gaya. Woh silver-bell ornament lautane ke liye laaya tha aur chupke se maafi maangna chahta tha; khamoshi se use lekar chalne par jaadu ko taaqat milti rahi. Shaap ek purana, akela jaadu tha, jaan-boojhkar kiya gaya hamla nahi."
+  },
+  "days.4.twist": {
+   "h": "aa8ff5ceef3e",
+   "t": "Oren zor se maafi maangta hai, phir group ko ornament ka ribbon deta hai taaki woh use guestbook ke chaaron taraf baandh sake. Silver bell pyaar se ek baar bajti hai; Elian aur Nessa jaagkar, cocoa ko dekhte hue palkein jhapkaate hain aur poochte hain ki kya gift swap shuru ho gaya. Darwaaze khul jaate hain, barf tik jaati hai, aur Gloamglass Manor lantern ki tarah chamak uthta hai."
+  },
+  "days.4.vote.question": {
+   "h": "5602dc538530",
+   "t": "Dost phir se shuru hui Christmas mehfil ka aagaaz kaise karein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "c965abc74dc1",
+   "t": "Aangan ki aag ke paas sabke saath welcome toast karo"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "8d6c0814c349",
+   "t": "Sabka waapas swagat hota hai, aur manor se neeli parchhaiyan aakhirkaar mit jaati hain."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "20ce382c9750",
+   "t": "Gift swap shuru karo, par dene wale ka andaaza mat lagao"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "f25ad50470fd",
+   "t": "Kamra hansi, kagaz ke ribbons aur josh bhare andaazon se bhar jaata hai, jinhe turant galat bata diya jaata hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "a5d3624c56c8",
+   "t": "Pip ko pehla gaana chunne do"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "e94fd9ec2588",
+   "t": "Pip do suron wali dhun chunta hai aur bade bharose ke saath use baar-baar bajata hai, jab tak sab saath na dene lagen."
+  },
+  "days.4.activities.0.title": {
+   "h": "13d8ef35486b",
+   "t": "Manor Ka Purana Geet Bajao"
+  },
+  "days.4.activities.0.story": {
+   "h": "cfde548b84bf",
+   "t": "Chapel ke record mein purana Christmas geet diya hai—aise taal wala jo kabhi mehmaanon ko saath laata tha, isse pehle ki ranjish ne unhein alag kar diya. Aakhri beat ke liye silver-bell ornament taiyaar hai."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "fc7372744cf9",
+   "t": "Beats bajte waqt bataye gaye geet ke saath thapki do. Shaap ki aakhri mohar kholne ke liye, waqt par kam se kam zaroori beats bajao."
+  },
+  "days.4.activities.0.winText": {
+   "h": "73c2149daaa5",
+   "t": "Aakhri beat saaf goonjti hai; har candle garam aur sthir lau ke saath jawaab deti hai."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "643bf83d8778",
+   "t": "Do players ke saath, kam sahi thapkiyan zaroori rakho aur tempo thoda dheema rakho."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "b524d655d4e2",
+   "t": "Chhe players ke saath, beats ko partners mein baant do aur response window thodi chhoti rakho."
+  },
+  "days.4.activities.0.why": {
+   "h": "c044cc022fa8",
+   "t": "Manor ka purana chant uski Christmas gathering se juda hai, aur uski jaani-pehchaani rhythm ek zaroori pal par group ko saath le aati hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "ff1c8752b572",
+   "t": "Teen Bells, Ek Hearth"
+  },
+  "days.4.activities.1.title": {
+   "h": "a843ca3bae18",
+   "t": "Andhere Hall Se Guzarte Hue"
+  },
+  "days.4.activities.1.story": {
+   "h": "116502a63340",
+   "t": "Jab chant seal kholta hai, ballroom badal kar shadowy corridors aur dheere-dheere hilte lanterns ki maze ban jaata hai. Safe raaste par chalo aur manor clock ke neeche ornament ki purani jagah tak pahucho."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "a4c09b40ed98",
+   "t": "Silver-bell ornament tak pahuchne ke liye maze se guzro, jo clock alcove mein hai. Dead ends se bacho aur chamakti lantern trail follow karo."
+  },
+  "days.4.activities.1.winText": {
+   "h": "6330d1720cf5",
+   "t": "Tum sab saath clock alcove tak pahuchte ho, jahan ornament purane guestbook ke paas rakha hona chahiye."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "2cca47604e7d",
+   "t": "Do players ke saath, chhoti maze use karo aur ek extra lantern hint dikhne do."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "aac3da5034c9",
+   "t": "Chhe players ke saath, maze ko route sections mein baanto aur timer thoda chhota rakho; aage badhne se pehle routes jod lo."
+  },
+  "days.4.activities.1.why": {
+   "h": "5bcab0148631",
+   "t": "Andhera ballroom tumhare ird-gird badal jaata hai, isliye gathering aage badhne se pehle raasta dhoondhna zaroori hai."
+  },
+  "days.4.activities.1.data.goalName": {
+   "h": "6f7bdccb10d7",
+   "t": "Silver-bell ornament"
+  },
+  "days.4.activities.2.title": {
+   "h": "c1428e3785c3",
+   "t": "Adhoore Vaade Ke Naam Ek Toast"
+  },
+  "days.4.activities.2.story": {
+   "h": "3409d5f58523",
+   "t": "Clock alcove mein, purana guestbook us page par khulta hai jahan ek family ne maafi maangne ka vaada kiya tha, phir woh kabhi laut kar nahi aayi. Oren aage aata hai, woh kehne ke liye tayyar jo record kabhi nahi keh saka."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "08e1cfb1f3a5",
+   "t": "15+ words ka toast likho: Oren ki virasat mein mili ranjish ka naam lo, adhoori maafi ki zimmedari lo, aur sabko Christmas par wapas aane ke liye welcome karo."
+  },
+  "days.4.activities.2.winText": {
+   "h": "42ec49d9c4cb",
+   "t": "Group ke toast mein dard ka zikr hota hai, bina use aage badhaye; silver bell bajti hai, curse toot jaata hai, aur dono soye hue log jaag jaate hain."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "82f7ea95f981",
+   "t": "Do players ke saath, kam se kam 8 words ka chhota toast allow karo aur har person ko ek sentence contribute karne do."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "e0acb3c5c24c",
+   "t": "Chhe players ke saath, har player ko ek line add karne ke liye bolo aur unhe mila kar ek shared toast banao."
+  },
+  "days.4.activities.2.why": {
+   "h": "411f98b13177",
+   "t": "Ek pyaara, imaandaar toast dost ko adhoore vaade ko maan lene aur ek-doosre ka saath mein welcome karne ka mauka deta hai."
+  },
+  "days.4.activities.2.data.prompt": {
+   "h": "cb25a7aa5c46",
+   "t": "Christmas ke liye ek warm reconciliation toast do, purani ranjish ka zikr karo aur soye hue logon ka wapas welcome karo."
+  },
+  "days.4.activities.2.data.criteria": {
+   "h": "155dbf3396d9",
+   "t": "Oren ya uski family ki purani ranjish ka zikr hona chahiye, yeh maana jaana chahiye ki maafi adhoori reh gayi thi, maaf karne ya fresh start ka offer hona chahiye, aur Elian aur Nessa ka pyaar se welcome hona chahiye. Ise kind, specific aur celebratory rakho."
+  },
+  "finale.winText": {
+   "h": "5f0eb0dac7fd",
+   "t": "Group 70 ya usse zyada Hearthglow paata hai, manor ne saalon se jis maafi ka intezaar kiya woh kehta hai, aur spell tod deta hai. Elian aur Nessa surakshit jaag jaate hain, darwaaze khul jaate hain, aur dost Christmas saath manate hain, aurora-lit windows ke neeche."
+  },
+  "finale.softLoseText": {
+   "h": "5f936095dc24",
+   "t": "Shaam khatam hone se pehle manor ki barfili parat thodi naram hoti hai, par poori tarah nahi pighalti. Sab warm aur safe rehte hain, aur soye hue log sukoon se enchanted rehte hain, jabki dost cocoa peete hain aur vaada karte hain ki kal ek aur song, ek aur clue, aur kaafi behtar maafi ke saath lautenge."
+  },
+  "rewards.0": {
+   "h": "6bff33057ba2",
+   "t": "Gloamglass Aurora Lantern"
+  },
+  "rewards.1": {
+   "h": "ca53bdba84f7",
+   "t": "Silver-Bell Ornament Backpack Charm"
+  },
+  "rewards.2": {
+   "h": "f1261d478d38",
+   "t": "Frosted Foyer Window Frame"
+  },
+  "rewards.3": {
+   "h": "33ecbd1142f5",
+   "t": "Teen Bells, Ek Hearth Emote"
+  }
+ }
+}

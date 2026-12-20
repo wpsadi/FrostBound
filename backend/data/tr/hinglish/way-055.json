@@ -1,0 +1,1227 @@
+{
+ "id": 55,
+ "lang": "hinglish",
+ "at": 1797771615911,
+ "fields": {
+  "title": {
+   "h": "e1a81ee6116e",
+   "t": "Barfili Clock Tower"
+  },
+  "tagline": {
+   "h": "78387fbcdd53",
+   "t": "Paanch Christmas Eves, ek ruki hui ghadi, aur ek aisa gaon jo apne hi punchlines bhoolta rehta hai."
+  },
+  "setting.description": {
+   "h": "739c8463e87f",
+   "t": "Pahaadon ke beech ek cozy sa gaon, jahan dost Christmas manane ke liye purane clock tower ke neeche wale hall mein ikattha hote hain. Khidkiyon par paale ki pankh jaisi parat jamti hai, market ke upar lantern hilte rehte hain, aur hawa mein pine, candle wax aur cocoa ki khushboo hai. Ghadi 11:59 par ruk gayi hai; uska jaadu Christmas Eve ko baar-baar dohrata hai, aur har baar gaon waalon ki thodi aur yaadein chura leta hai. Sabko wapas pehle jaisa kiya ja sakta hai—agar dost Din 5 ki aadhi raat se pehle ghadi phir se chala dein."
+  },
+  "hook": {
+   "h": "d107cf6bc61d",
+   "t": "Tower ki aakhri tik kabhi nahi aati. Bellweather ki har khidki mein wahi neeli-kaali aadhi raat jami hui hai, har ketli wahi lagbhag-poori dhun gaati hai, aur clock face zid karta hai ki abhi 11:59 hi hain. Nashtay par baker apne hi rolling pin se apna parichay deti hai; shaam tak, gaon ke sabse purane dost ek-doosre ke naam bhi yaad nahi rakh paate. Bikhri yaadon ka raasta tower ke jam chuke gears se ek veeraan workshop tak jaata hai—aur ek clockmaker tak, jo Christmas Eve ki ek behtareen raat ko hamesha ke liye sambhaal kar rakhna chahti thi."
+  },
+  "premise.who": {
+   "h": "0fc47fc8a07d",
+   "t": "Tum aur tumhare dost Bellweather mein purane clock tower ke neeche Christmas celebration ke liye ikattha hue ho, jahan cocoa ki bhaap uthti hai aur market ke upar lantern hilte rehte hain. Phir ghadi 11:59 par ruk jaati hai, aur Christmas Eve baar-baar shuru hone lagti hai."
+  },
+  "premise.stakes": {
+   "h": "3200c1159943",
+   "t": "Har dohrati hui shaam ke saath, Bellweather ke gaon waale aur zyada yaadein aur naam bhool jaate hain. Agar ghadi jami rahi, toh gaon un dosti aur riwaazon ko bhool sakta hai jo Christmas ko unka apna banate hain."
+  },
+  "premise.goal": {
+   "h": "165b689aa3da",
+   "t": "Paanch din tak, tower, market, jungle aur workshop se guzarte hue bikhri yaadon ka raasta dhoondo. Paanchve din aadhi raat se pehle ghadi phir se chalaane ke liye zaroori cheezein ikatthi karo aur Bellweather ko uska Christmas wapas dilao."
+  },
+  "meter.name": {
+   "h": "e9a6fc7066c3",
+   "t": "Chulhe ki roshni"
+  },
+  "tokenName": {
+   "h": "a33773912695",
+   "t": "Yaadon ke tukde"
+  },
+  "roles.0.name": {
+   "h": "d0b31a55a69b",
+   "t": "Lantern sunne wala"
+  },
+  "roles.0.ability": {
+   "h": "c8a1261d7b82",
+   "t": "Roz ek baar, tumhara lantern kisi bhi puzzle par ek free hint dikhata hai."
+  },
+  "roles.0.bestFor": {
+   "h": "9779e90f5afe",
+   "t": "Woh dost jinhe puzzle uljhan bhara ho jaaye toh halka sa ishara pasand ho."
+  },
+  "roles.0.storyRole": {
+   "h": "831a1edcee80",
+   "t": "Tum woh dost ho jo ek bharosemand lantern saath rakhta hai aur sunta hai ki parchhaiyan kya kehna chahti hain. Jab puzzle dhundhla lage, tumhara shaant dhyaan group ko sahi raasta dhoondhne mein madad karta hai."
+  },
+  "roles.1.name": {
+   "h": "2835969c9f1e",
+   "t": "Market ki gupshup"
+  },
+  "roles.1.ability": {
+   "h": "8ad63f72f9bd",
+   "t": "Roz ek baar, gaon ke NPCs se teen extra sawaal poochho."
+  },
+  "roles.1.bestFor": {
+   "h": "b7e4c4a0265c",
+   "t": "Jigyasu dost jo kahaani ka har version sunna chahte hain."
+  },
+  "roles.1.storyRole": {
+   "h": "f4b5870cb865",
+   "t": "Tum group ke jigyasu baatcheet-saathi ho, market ki gupshup ke beech hamesha ek aur sawaal poochhne ko taiyaar. Jis gaon mein yaadein dagmagati hain, wahan tumhara dhyaan se sunne ka hunar bahut kaam aata hai."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa sambhaalne wala"
+  },
+  "roles.2.ability": {
+   "h": "c81c11d876ee",
+   "t": "Roz ek baar, thoda cozy aur himmat bhara break lekar 10 Chulhe ki roshni wapas pao."
+  },
+  "roles.2.bestFor": {
+   "h": "7946478a1d17",
+   "t": "Woh dost jo group ko garamjoshi aur sambhal dete hain."
+  },
+  "roles.2.storyRole": {
+   "h": "0593d3fad358",
+   "t": "Tum woh dost ho jo samajh jaata hai ki sabko ek garam mug aur saans lene ka pal chahiye. Tumhari bharosemand meherbaani Bellweather ki thandi, ajeeb raaton mein group ko bahadur banaye rakhti hai."
+  },
+  "roles.3.name": {
+   "h": "e584371f075e",
+   "t": "Yaadon ke tukdon ka archivist"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "368897f2ceef",
+   "t": "Woh dost jo chhoti details dekh lete hain aur chahte hain ki sab unhein yaad rakhein."
+  },
+  "roles.3.storyRole": {
+   "h": "9a04b2fce47e",
+   "t": "Tum group ke dhyaan se notes lene wale dost ho, jo woh chhoti details sambhaal kar rakhte ho jo doosron se chhoot sakti hain. Bellweather mein yaadein fisalti rehti hain, isliye doston ki khoj ko ek saath sambhaal kar rakhna ek kaabil-e-kadar hunar hai."
+  },
+  "roles.4.name": {
+   "h": "91d2d51000fa",
+   "t": "Ghanti bajane wala"
+  },
+  "roles.4.ability": {
+   "h": "e0a60a279aca",
+   "t": "Roz ek baar, sequence, rhythm ya catch puzzle se milne wala Chulhe ki roshni ka inaam dugna karo."
+  },
+  "roles.4.bestFor": {
+   "h": "95ad181d5e0a",
+   "t": "Woh dost jinka kaan tez aur tap jaldi hota hai."
+  },
+  "roles.4.storyRole": {
+   "h": "7658e4b80fc5",
+   "t": "Tum woh dost ho jiska patterns ke liye kaan tez hai aur rhythm ki samajh fauran aa jaati hai. Jab tower ki ghantiyan aur chimes kaam aate hain, tumhara musical focus group ko apni lay dhoondhne mein madad kar sakta hai."
+  },
+  "roles.5.name": {
+   "h": "249c0f869bd5",
+   "t": "Dhundh ka scout"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed puzzles mein 20% zyada waqt aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "a824462c70c9",
+   "t": "Woh dost jinhein dhoondhna, explore karna aur har kona check karna pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "9a19e6db99fc",
+   "t": "Tum group ke utsaahi raasta dhoondhne wale dost ho, jo agle paale se dhake kone ke paar jhaankne mein sabse zyada khush hote ho. Dhoondhne aur explore karne ka tumhara sabr tab khaas kaam aata hai jab Bellweather ki dhundh raasta chhupa deti hai."
+  },
+  "npcs.0.title": {
+   "h": "e90bde4099be",
+   "t": "Clockmaker"
+  },
+  "npcs.0.personality": {
+   "h": "924e072006db",
+   "t": "Baariki se kaam karne wali, naram-dil, aur apni late-night workshop ki aadat ko bahut yaad karne par chupchaap sharminda."
+  },
+  "npcs.0.speechStyle": {
+   "h": "21d20985a898",
+   "t": "Jazbaaton ko minute mein naapti hai; ghabrahat mein kehti hai, “bas ek aur tik.”"
+  },
+  "npcs.0.bio": {
+   "h": "3725b55df095",
+   "t": "Apne ruki hui ghadi wale cottage mein, Mara Venn tumhara swagat us ehtiyaat bhari garmajoshi se karti hai jo jazbaaton ko minute mein naapti hai; ghabrahat mein woh dheere se kehti hai, “bas ek aur tik.”"
+  },
+  "npcs.0.wants": {
+   "h": "4e88d75b753f",
+   "t": "Mara chahti hai ki Christmas narm aur lambe waqt tak yaad rehne wala lage, aur use fikr hai ki gaon ki badhti bhoolne ki aadat milan ko bigaad rahi hai."
+  },
+  "npcs.1.title": {
+   "h": "55f7ae212c09",
+   "t": "Tower ka rakhwaala"
+  },
+  "npcs.1.personality": {
+   "h": "5ae58218a097",
+   "t": "Dramatic, andhvishwasi, aur achhe snack se aasani se dhyaan bhatak jaata hai."
+  },
+  "npcs.1.speechStyle": {
+   "h": "79f0eafc7745",
+   "t": "Fusfusakar kehta hai, “gears ke kaan hote hain,” phir zor se poochta hai ki biscuits kaun laya."
+  },
+  "npcs.1.bio": {
+   "h": "70e4cc54bff5",
+   "t": "Tower ka dramatic rakhwaala, Tovin Bell, tumhara swagat fusfusahat mein karta hai—“gears ke kaan hote hain”—phir turant poochta hai ki kya koi biscuits laya hai."
+  },
+  "npcs.1.wants": {
+   "h": "aad0b1cb4480",
+   "t": "Tovin chahta hai ki tower aur uski Christmas bells phir se safe mehsoos hon, lekin use fikr hai ki ajeeb si dohraati raat kya le aayegi."
+  },
+  "npcs.2.title": {
+   "h": "e2afdaf1efa2",
+   "t": "Market ka Baker"
+  },
+  "npcs.2.personality": {
+   "h": "84e4d2c704cb",
+   "t": "Khushmizaaj, ziddi, aur pakka maanta hai ki har problem bun se behtar ho jaati hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "ac2011d1a799",
+   "t": "Har salah ke aakhir mein kehta hai, “aur ek chutki elaichi!”"
+  },
+  "npcs.2.bio": {
+   "h": "e6da715f00ec",
+   "t": "Market bakery mein, Pip Porridge haath mein elaichi bun liye khushmizaaj salah deta hai aur hamesha aakhir mein kehta hai, “aur ek chutki elaichi!”"
+  },
+  "npcs.2.wants": {
+   "h": "6df15528d10d",
+   "t": "Pip chahta hai ki Bellweather mein sab ek garam, pet-bhar Christmas manayein, aur use fikr hai ki dohrata hua market day shehar ko bhulakkad bana raha hai."
+  },
+  "npcs.3.title": {
+   "h": "a7e66fc380ce",
+   "t": "Festival ka Organiser"
+  },
+  "npcs.3.personality": {
+   "h": "a3028561c4a5",
+   "t": "Kaam mein tez, dil se warm, aur koi ribbon bina baandhe chhod hi nahi sakti."
+  },
+  "npcs.3.speechStyle": {
+   "h": "dd8658eaaa81",
+   "t": "Zor se lists banati hai aur stress mein kehti hai, “lovely, ab lagbhag sab theek-thaak hai.”"
+  },
+  "npcs.3.bio": {
+   "h": "939f47617ff4",
+   "t": "Festival organiser Orla Fenn ko ribbons ke paas aasaani se dhoondh sakte ho; woh zor se lists banati hai aur ghabrahat mein khud se kehti hai, “lovely, ab lagbhag sab theek-thaak hai.”"
+  },
+  "npcs.3.wants": {
+   "h": "363e7378d9bd",
+   "t": "Orla chahti hai ki Christmas ki gathering bina kisi rukawat ke chale, aur use fikr hai ki shehar ki loop hoti shaam uske plans ko uljha degi."
+  },
+  "npcs.4.title": {
+   "h": "ff7ec898de96",
+   "t": "Market ki Magpie"
+  },
+  "npcs.4.personality": {
+   "h": "3a4935e140c0",
+   "t": "Taak-jhaank karne wala, chamakdaar cheezon ka deewana, aur jitna maanta hai usse zyada helpful."
+  },
+  "npcs.4.speechStyle": {
+   "h": "1bfe27e9f536",
+   "t": "Sabse interesting lafz do baar dohrata hai: “tick-tick,” “secret-secret.”"
+  },
+  "npcs.4.bio": {
+   "h": "133de9326d5c",
+   "t": "Nim, market ki magpie, har stall par nazar rakhta hai aur sabse mazedaar lafz do baar dohrata hai; chamakdaar cheezon ko lekar uski chhoti si jigyaasa ki wajah se use nazarandaaz karna mushkil hai."
+  },
+  "npcs.4.wants": {
+   "h": "040f19b439c0",
+   "t": "Nim chahta hai ki market raunaq se bhara aur interesting cheezon se bhara rahe, aur use umeed hai ki Christmas par kuch aisa aayega jo dekhne laayak ho."
+  },
+  "npcs.5.title": {
+   "h": "6282df5bd029",
+   "t": "Trail ka Warden"
+  },
+  "npcs.5.personality": {
+   "h": "b7a81c1c9d0a",
+   "t": "Practical, dhyaan se dekhne wala, aur mausam ko nickname dene ka shaukeen."
+  },
+  "npcs.5.speechStyle": {
+   "h": "6e11c53c8f64",
+   "t": "Har kohre ke guchchhe ko “taak-jhaank wala” kehta hai aur ek bhi lafz zaya nahi karta."
+  },
+  "npcs.5.bio": {
+   "h": "83c4b99d405f",
+   "t": "Trail Warden Edda Pine, Bellweather ke baahar ke raaston ko achhi tarah jaanti hai; woh har kohre ke guchchhe ko “taak-jhaank wala” kehti hai aur mausam par ek bhi lafz zaya nahi karti."
+  },
+  "npcs.5.wants": {
+   "h": "9e7ce16ed58d",
+   "t": "Edda chahti hai ki Christmas ke musafir apna raasta safe tareeke se dhoondh lein, aur use fikr hai ki ghana hota kohra trails ko kam dostana bana dega."
+  },
+  "trickster.name": {
+   "h": "919ba9675fa1",
+   "t": "Pocket Prankster"
+  },
+  "trickster.pranks.0": {
+   "h": "d8acf8db1b18",
+   "t": "Sabse zyada khadoos dikhne wale clockwork gear par ek chhota sa kaagaz ka taaj rakh deta hai."
+  },
+  "trickster.pranks.1": {
+   "h": "2756e87706f4",
+   "t": "Cocoa ke dibbon par do harmless labels aapas mein badal deta hai, phir ek note chhodta hai: “Dalchini kuch rahasyamayi mehsoos kar rahi hai.”"
+  },
+  "trickster.pranks.2": {
+   "h": "c41320c647cf",
+   "t": "Tower ki sabse chhoti bell par buna hua mitten pehna deta hai aur kehta hai ki use thand lag rahi thi."
+  },
+  "trickster.pranks.3": {
+   "h": "5b829c8c0e03",
+   "t": "Paper ki moochhon wale pinecones ki ek line chhod jaata hai."
+  },
+  "days.0.title": {
+   "h": "2edeb0785e22",
+   "t": "Aakhri Pal"
+  },
+  "days.0.locationName": {
+   "h": "a06a3256f479",
+   "t": "The Blueglass Mechanism Room"
+  },
+  "days.0.event": {
+   "h": "76b39c70f3ff",
+   "t": "11:59 par tower aise kaanpta hai ki chhat ki kadiyon se paala jhad jaata hai, phir woh khamosh ho jaata hai. Neeche, shehar bilkul wahi Christmas Eve greeting lafz-ba-lafz dohrata hai; cocoa ka ek mug bhi bilkul usi aakaar mein bhaap ka chhota sa ghera bana kar neeche rakh deta hai. Tovin fusfusata hai, “Gears ke kaan hote hain,” aur Nim magpie uska biscuit chura leta hai."
+  },
+  "days.0.goal": {
+   "h": "9b260309b52e",
+   "t": "Khamosh tower ko explore karo aur aage ka raasta dhoondhne ke liye uske pehle ishare follow karo."
+  },
+  "days.0.clue": {
+   "h": "f2f6e57fee49",
+   "t": "Clock face ka message forest trail ki taraf ishara karta hai. Tower ki kaanpti bell aur phadphadata note batate hain ki mechanism bas kharaab nahi hua: kisi cheez ne clock ki yaad ko hila diya hai."
+  },
+  "days.0.twist": {
+   "h": "de1efa14b306",
+   "t": "Agli dohrati aadhi raat ko, Tovin ko apna naam yaad rehta hai—lekin woh bhool jaata hai ki bell ko kya kehte hain. Woh use “gol zor se bajne wali cheez” kehta hai aur usse maafi maangta hai."
+  },
+  "days.0.vote.question": {
+   "h": "c0acc81514c4",
+   "t": "Dost apni pehli raat jaanch-padtaal mein kaise bitaayein?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "2a16e4c412c7",
+   "t": "Pehli roshni mein message follow karke forest trail par jao"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "82090dbef4dd",
+   "t": "Group saath milkar raaste ko mark karta hai, clock ke bikhre gears jahan gire the wahan talaash ke liye taiyaar."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "1bb72b7cfb90",
+   "t": "Tovin se kaho ki cocoa aur notebook ke saath tower ki rakhwaali kare"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "11eae30216da",
+   "t": "Tovin sabke naam likhta hai aur galti se cocoa mug ko bhi rehne waalon mein shaamil kar leta hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "e86eba885558",
+   "t": "Aadhi raat ko clock ke saath ghoorne ka muqaabla karo"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "1e58046493a1",
+   "t": "Ghadi palak nahi jhapakti. Dost aakhirkaar jhapka dete hain, aur chhoti-chhoti barfili moochhon ke saath jaagte hain."
+  },
+  "days.0.activities.0.title": {
+   "h": "1eee9f9a96d4",
+   "t": "Abhi Bhi Tik-Tik Karte Room Ko Dhoondo"
+  },
+  "days.0.activities.0.story": {
+   "h": "a3b05b32c791",
+   "t": "Mechanism room jam chuke peetal ke daanton, neele glass aur un parchhaiyon ka jungle hai jo aise hilti hain jaise unhe yaad karne ki koshish ho ki move kaise karte hain. Motion ka nishaan dikhane wali paanch cheezein dhoondo."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "86a9428072dd",
+   "t": "List mein di gayi cheezein dhoondhne ke liye bikhre samaan ko dekho: jo cheezein abhi bhi hil rahi hain ya jinhe haal hi mein chheda gaya hai."
+  },
+  "days.0.activities.0.winText": {
+   "h": "b1024fba091a",
+   "t": "Clockwork ke bikhre samaan ke beech chhupi paanchon naam waali cheezein dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "3184f9034a6d",
+   "t": "Zyada lamba timer rakho aur pehle kuch palon ke baad ek cheez highlight karo."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "0777f58465f8",
+   "t": "Teen search pairs mein baanto, do extra sajawati decoys jodo, aur chhota timer rakho."
+  },
+  "days.0.activities.0.why": {
+   "h": "6c5d91e8f09c",
+   "t": "Peetal, neela glass aur zinda-dil parchhaiyan: tower kya kar raha tha?"
+  },
+  "days.0.activities.0.data.room": {
+   "h": "8d1e92b29025",
+   "t": "Blueglass Mechanism Room"
+  },
+  "days.0.activities.1.title": {
+   "h": "b23967e00b94",
+   "t": "Ghadi ke Face ka Message"
+  },
+  "days.0.activities.1.story": {
+   "h": "c6725ce2f6b8",
+   "t": "Ghadi ke face par barf ke neeche aksharon ki ek line chamak rahi hai. Uski neeli roshni tower ke floor se neeche, us jagah ki taraf ishara karti hai jahan Christmas Eve baar-baar dohrati rehti hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "9031c21e4ce6",
+   "t": "Cipher hint ki madad se uljhe hue message ko decode karo. Jawab location ka ek chhota clue hai."
+  },
+  "days.0.activities.1.winText": {
+   "h": "0286beb15be2",
+   "t": "Ghadi ke face ka location clue decode karo."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "bde839431ced",
+   "t": "Pair ko extra time do aur hint jaldi dikhao."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "128a8b781be5",
+   "t": "Do decoding teams mein baanto; timer thoda chhota karo aur sabki ek hi jawab par razamandi zaroori rakho."
+  },
+  "days.0.activities.1.why": {
+   "h": "2508fe31f7ca",
+   "t": "Ghadi ke face par barf se chamakta message shayad dost ko unke agle Christmas Eve clue ki taraf le jaaye."
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "fe35da43fdcb",
+   "t": "Har letter ko alphabet mein teen jagah aage kar diya gaya hai (A, D bana); har ek ko padhne ke liye teen jagah peeche le jao."
+  },
+  "days.0.activities.2.title": {
+   "h": "3f718da9c003",
+   "t": "Keeper ki Paheli"
+  },
+  "days.0.activities.2.story": {
+   "h": "b497fc05a078",
+   "t": "Tovin ko peetal ki plate par khurchi hui ek paheli milti hai, haalaanki woh zor dekar kehta hai ki kal yeh wahan nahi thi. Uske mutabik, jawab woh cheez hai jiski tower ko aadhi raat bajane se pehle zaroorat hai."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "ea9ca9a02a66",
+   "t": "Paheli mein batayi gayi cheez type karo. Spelling ke alag roop aur list mein diye synonyms bhi maane jaayenge."
+  },
+  "days.0.activities.2.winText": {
+   "h": "ebdef5756ce1",
+   "t": "Batao tower ko aadhi raat bajane se pehle kis cheez ki zaroorat hai."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "7702bc775a0e",
+   "t": "Hint jaldi do aur jawab dene ke liye zyada lamba timer rakho."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "1ab470f540db",
+   "t": "Har player se ek suggestion lo, phir team ka ek hi jawab submit karo."
+  },
+  "days.0.activities.2.why": {
+   "h": "8cf6a02b4d6b",
+   "t": "Tovin ki peetal-plate waali paheli group ko yeh jaanne ka mauka deti hai ki tower ko aadhi raat bajane se pehle kis cheez ki zaroorat hai."
+  },
+  "days.0.activities.2.data.riddle": {
+   "h": "6a5bfbc9b090",
+   "t": "Main crystal ka ek chhota sa tukda hoon, itna chhota ki haath mein aa jaaun; mere andar ek pal ko boodha hone se roka gaya hai. Har baar ghoomti Eve mein, gaon mujh mein se aur tukde gira deta hai—main kya hoon, logon ki yaadon ka toota hua hissa?"
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "59046e04fb66",
+   "t": "Socho har loop ke saath Bellweather kya kho raha hai—crystal ka ek chhota, nukila tukda."
+  },
+  "days.1.title": {
+   "h": "d7f81f744e85",
+   "t": "Barf Mein Naam"
+  },
+  "days.1.locationName": {
+   "h": "c84b3e2bbd4f",
+   "t": "The Hushbell Christmas Market"
+  },
+  "days.1.event": {
+   "h": "c8765c2c33ba",
+   "t": "Market ke stalls kohre ke beech chamak rahe hain, unke lantern hawa shaant hone ke bawajood jhool rahe hain. Pip dost ko unke naam se salaam karti hai, rukti hai, phir usi belan se teesri baar apna parichay deti hai. Chandi jaisi barf ki ek patti khaali cocoa stall ke gird sawaaliya nishaan ki tarah lipat jaati hai."
+  },
+  "days.1.recap": {
+   "h": "84adf082b3fd",
+   "t": "Ghadi 11:59 par ruk gayi, aur Bellweather ne wahi Christmas Eve greeting dohra di. Ghadi ke face par ek message ne jungle ke trail ki taraf ishara kiya, jabki Tovin bhoolne laga ki ghanti ko kya kehte hain."
+  },
+  "days.1.goal": {
+   "h": "86383581002c",
+   "t": "Market ke yaadgaar aur baar-baar dohraayi gayi baaton ko compare karke pata lagao ki Bellweather kya bhool raha hai."
+  },
+  "days.1.clue": {
+   "h": "4747812aa1c6",
+   "t": "Pip ko yaad hai ki clockmaker ne winter chime set ki thi. Orla ko yaad hai ki ghadi rukne se pehle Mara apni workshop mein gear ke shape ka parcel le ja rahi thi. Har loop gaon ki yaadon ka ek aur tukda le jaata hai."
+  },
+  "days.1.twist": {
+   "h": "0020c596e075",
+   "t": "Market ka kohra itni der ke liye hatta hai ki sabko ghadi tower par barf mein likhe apne-apne naam dikh jaate hain. Ek-ek karke akshar mit jaate hain—doston ke naam ko chhodkar, jo halki roshni mein chamakte hain."
+  },
+  "days.1.vote.question": {
+   "h": "cf2f09c1dba9",
+   "t": "Trail dhoondhne se pehle doston ko madad ke liye kisse poochhna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "feddf5995bc2",
+   "t": "Pip se rehne waalon ki aakhri saaf yaadein likhne ko kaho"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "04fff0a188f9",
+   "t": "Pip unki baatein aate ki boriyon par likhti hai aur ek par label lagati hai: “shayad haunted, phir bhi khaane layak.”"
+  },
+  "days.1.vote.options.1.label": {
+   "h": "5f75d5621b3d",
+   "t": "Orla se clues ko timeline mein jamaane ko kaho"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "2230df437037",
+   "t": "Orla ek saaf-suthra chart banati hai, phir bahut official se box mein cocoa break bhi jod deti hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "f6cb0b69094b",
+   "t": "Nim se chamakte gear se pooch-taach karne ko kaho"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "e1c789cec360",
+   "t": "Nim us par do baar chonch maarta hai aur kehta hai, “Shakki-shakki!” Gear bekaar mein chamakta hi rehta hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "42736758c479",
+   "t": "Bina Maalik Ke Yaadgaar"
+  },
+  "days.1.activities.0.story": {
+   "h": "03009fc35e21",
+   "t": "Gaon waale bazaar ke din wali apni baatein dohrate rehte hain, par unke yaadgaar ab bhi jaante hain ki woh kiske hain. Har cheez ko us insaan se milao jiske bolne ka tareeka aur aadatein usse match karti hain."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "fad794fefebd",
+   "t": "Bazaar ki baaton se madad lekar har yaadgaar ko uske maalik ke paas drag karo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "46ee7ec8903c",
+   "t": "Saare chhe yaadgaar sahi gaon waale se match karo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "92d1d0fa7e67",
+   "t": "Ek baar mein chaar jode dikhao aur clues dekhne ke liye thoda extra time do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "bc0e08118c43",
+   "t": "Chhe jodon ko teen teams mein baanto aur timer chhota karo."
+  },
+  "days.1.activities.0.why": {
+   "h": "a61801ca4948",
+   "t": "Bazaar ke pehchaane hue yaadgaar, doston ko gaon waalon ko unki aadaton aur unse jude logon se phir jodne mein madad kar sakte hain."
+  },
+  "days.1.activities.0.data.theme": {
+   "h": "e0be2d8380c4",
+   "t": "Bellweather ke gaon waale aur Christmas market ke unke pehchaan wale yaadgaar"
+  },
+  "days.1.activities.0.data.pairs.0.a": {
+   "h": "350e85f1c5cc",
+   "t": "Elaichi bun"
+  },
+  "days.1.activities.0.data.pairs.0.b": {
+   "h": "2f63c268ffb5",
+   "t": "Pip Porridge, jo har suggestion mein elaichi daalte hain"
+  },
+  "days.1.activities.0.data.pairs.1.a": {
+   "h": "5865a3e10ca1",
+   "t": "Peetal ki seedhi ki chaabi"
+  },
+  "days.1.activities.0.data.pairs.1.b": {
+   "h": "2a7ec55f50e1",
+   "t": "Tovin Bell, tower ke rakhwaale"
+  },
+  "days.1.activities.0.data.pairs.2.a": {
+   "h": "3ca1c687800a",
+   "t": "Neela gear parcel tag"
+  },
+  "days.1.activities.0.data.pairs.2.b": {
+   "h": "1445e6d6ab4b",
+   "t": "Mara Venn, ghadi banaane waali"
+  },
+  "days.1.activities.0.data.pairs.3.a": {
+   "h": "ee2dc42457ad",
+   "t": "Suthri tarah se bandhi ribbon"
+  },
+  "days.1.activities.0.data.pairs.3.b": {
+   "h": "db4de59bc4cc",
+   "t": "Orla Fenn, festival ki organizer"
+  },
+  "days.1.activities.0.data.pairs.4.a": {
+   "h": "bf19e71c91d7",
+   "t": "Chamkila button"
+  },
+  "days.1.activities.0.data.pairs.4.b": {
+   "h": "8f235d4e6c8b",
+   "t": "Nim, magpie"
+  },
+  "days.1.activities.0.data.pairs.5.a": {
+   "h": "50785aede36f",
+   "t": "Kaagaz ki topi wala pinecone"
+  },
+  "days.1.activities.0.data.pairs.5.b": {
+   "h": "99b9c3779a6b",
+   "t": "Edda Pine, trail ki rakhwaali"
+  },
+  "days.1.activities.1.title": {
+   "h": "53f19c7c0613",
+   "t": "Kya Badla Hai?"
+  },
+  "days.1.activities.1.story": {
+   "h": "9ec282f00339",
+   "t": "Dukaannon ke beech wahi baatein baar-baar chalti hain, par chhote farq saamne aate rehte hain: koi bhoola hua naam, paale ka naya nishaan, aur ek yaad reh gaya kaam—Orla ko pakka yaad hai ki usne clockmaker Mara ko ghadi rukne se pehle, gear ke shape wala parcel lekar apni workshop ki taraf jaate dekha tha. Dost apni dekhi hui cheezon ka muqaabla gaon waalon ko ab bhi yaad baaton se karte hain."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "c0305167760f",
+   "t": "Tower ke message, bazaar ke yaadgaar aur gaon waalon ki baaton se chaar sawaalon ke jawaab do."
+  },
+  "days.1.activities.1.winText": {
+   "h": "0372b37c9115",
+   "t": "Chaar mein se kam se kam teen sawaalon ke sahi jawaab do."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "539f6a919140",
+   "t": "0.5 pass ratio rakho aur baat-cheet ke liye thoda zyada time do."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "5e18c0539ecc",
+   "t": "0.75 pass ratio rakho aur group ko sawaalon par baat-cheet baantne do."
+  },
+  "days.1.activities.1.why": {
+   "h": "dc1608f328a1",
+   "t": "Baar-baar dohrayi gayi baaton ke beech chhote farq dikhate hain ki shehar ki yaadein kaise badal rahi hain."
+  },
+  "days.1.activities.1.data.questions.0.q": {
+   "h": "c55d5e181fab",
+   "t": "Tower ki ghadi par kaunsa waqt jam gaya hai?"
+  },
+  "days.1.activities.1.data.questions.0.explain": {
+   "h": "ae26433ae987",
+   "t": "Ghadi aadhi raat se ek minute pehle ruk gayi."
+  },
+  "days.1.activities.1.data.questions.1.q": {
+   "h": "00df799d5e32",
+   "t": "Chamakte ghadi ke chehre par likhe message ne kis jagah ki taraf ishara kiya?"
+  },
+  "days.1.activities.1.data.questions.1.options.0": {
+   "h": "dc48576ee98e",
+   "t": "Jungle ka trail"
+  },
+  "days.1.activities.1.data.questions.1.options.1": {
+   "h": "ae2144038f90",
+   "t": "Jami hui jheel"
+  },
+  "days.1.activities.1.data.questions.1.options.2": {
+   "h": "53f24fdccff8",
+   "t": "Bazaar ki bakery"
+  },
+  "days.1.activities.1.data.questions.1.options.3": {
+   "h": "faa40f7fd8df",
+   "t": "Festival hall"
+  },
+  "days.1.activities.1.data.questions.1.explain": {
+   "h": "8ee9f5dd8b33",
+   "t": "Decode kiye gaye message mein FOREST TRAIL likha tha."
+  },
+  "days.1.activities.1.data.questions.2.q": {
+   "h": "6de5d6cf33d7",
+   "t": "Har baar dohrayi gayi Christmas Eve ke dauraan gaon waale kya khona shuru kar dete hain?"
+  },
+  "days.1.activities.1.data.questions.2.options.0": {
+   "h": "13ab77ab32f8",
+   "t": "Apne mittens"
+  },
+  "days.1.activities.1.data.questions.2.options.1": {
+   "h": "6dad09d1070d",
+   "t": "Raasta pehchaanne ki samajh"
+  },
+  "days.1.activities.1.data.questions.2.options.2": {
+   "h": "1315dce03197",
+   "t": "Apni yaadein aur naam"
+  },
+  "days.1.activities.1.data.questions.2.options.3": {
+   "h": "04c6e0ff4b65",
+   "t": "Bake karne ki ability"
+  },
+  "days.1.activities.1.data.questions.2.explain": {
+   "h": "efa05c867d91",
+   "t": "Pip aur gaon ke doosre log naam aur apni personal yaadein bhool rahe hain."
+  },
+  "days.1.activities.1.data.questions.3.q": {
+   "h": "148de577c23b",
+   "t": "Kaun gear-jaisa parcel workshop ki taraf le ja raha tha?"
+  },
+  "days.1.activities.1.data.questions.3.options.0": {
+   "h": "08de389facf3",
+   "t": "Edda"
+  },
+  "days.1.activities.1.data.questions.3.options.1": {
+   "h": "8bcd0a2c5237",
+   "t": "Nim"
+  },
+  "days.1.activities.1.data.questions.3.options.2": {
+   "h": "7799e3ddf75d",
+   "t": "Orla"
+  },
+  "days.1.activities.1.data.questions.3.options.3": {
+   "h": "105c652cebd0",
+   "t": "Mara"
+  },
+  "days.1.activities.1.data.questions.3.explain": {
+   "h": "90596ce324b1",
+   "t": "Orla ko yaad hai ki usne clockmaker Mara ko parcel le jaate dekha tha."
+  },
+  "days.1.activities.2.title": {
+   "h": "e8492edc9612",
+   "t": "Winter Eve ka Order"
+  },
+  "days.1.activities.2.story": {
+   "h": "aebffb9c754a",
+   "t": "Orla ki list baar-baar dohraate din ki wajah se ulat-pulat ho gayi hai, lekin kai logon ko usi shaam ke kuch tukde yaad hain. Lamho ko pehle se aakhri tak, jis order mein woh hue the, usmein lagao."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "e657f66ee5fc",
+   "t": "Logon ke bayaan ke hisaab se events ko kheenchkar sahi order mein lagao."
+  },
+  "days.1.activities.2.winText": {
+   "h": "259424241f36",
+   "t": "Yaad kiye gaye paanchon events ko sahi order mein lagao."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "970b6622e3c6",
+   "t": "Ek baar mein chaar events dikhao aur timer thoda lamba rakho."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "1de6f782125d",
+   "t": "Timeline ko teams mein baanto, phir submit karne se pehle dono hisse jodo."
+  },
+  "days.1.activities.2.why": {
+   "h": "3e51b22f2b35",
+   "t": "Orla ki ulat-pulat shaam wali list mein pehli Christmas Eve ke kuch tukde hain, jinhe doston ko sahi context mein rakhna hai."
+  },
+  "days.1.activities.2.data.prompt": {
+   "h": "e6ec0163274d",
+   "t": "In events ko pehli Christmas Eve ke sahi order mein lagao: pehle market ki lights jalayi gayin; phir Mara gear ka parcel workshop le gayi; phir gaon waale festival hall mein ikattha hue; phir tower mein 11:59 baje; aur aakhir mein, ghadi ruk gayi."
+  },
+  "days.2.title": {
+   "h": "0bc3744dcb3d",
+   "t": "Yaadon ki Raah"
+  },
+  "days.2.locationName": {
+   "h": "222e20ccb25c",
+   "t": "The Pinehush Trail and Buried Gear Field"
+  },
+  "days.2.event": {
+   "h": "f9bb5a3a67ca",
+   "t": "Gaon ke peeche wale trail par barf dheere se sarsaraati hai, har footprint ko dhak deti hai—bas peetal ke gears ki ek line barf ke teelon mein chamakti nazar aati hai. Doston ke lantern pines ke beech lambi, hilti-dulti parchhaiyan banaate hain, aur neeli ribbon ka ek tukda shaakh mein atak jaata hai. Barf ke neeche se kisi aisi dhun ko gungunaane ki awaaz aati hai jo lagta hai unhe lagbhag yaad hai."
+  },
+  "days.2.recap": {
+   "h": "45f4bbeb02c8",
+   "t": "Market mein logon ke yaadgaar aur badalti baaton se pata chala ki har loop ke saath yaadein phisal rahi thi. Doston ko pata laga ki ghadi 11:59 par jam gayi thi aur uska message jungle ke trail ki taraf le jaata tha."
+  },
+  "days.2.goal": {
+   "h": "617927534db7",
+   "t": "Barf se dhake trail par aage badho aur dekho ki gaon ki bikhri yaadein abhi kya dikha sakti hain."
+  },
+  "days.2.clue": {
+   "h": "5e7e24e7150f",
+   "t": "Mila hua shard Mara ko uski workshop mein ek neeli ribbon se bandhe chaandi ke gear ke paas dikhata hai. Yeh tasveer Orla ke bayaan ki pushti karti hai: ghadi rukne se pehle Mara gear ka parcel le gayi thi, aur bikhre hue gears uski cottage tak wapas jaane wali raah banaate hain."
+  },
+  "days.2.twist": {
+   "h": "5d0654d68dca",
+   "t": "Ek roshan se pal ke liye, shard ek gaon waale ko saath mein gaaye Christmas gaane ki yaad dilaata hai. Doston ko dhund ke paar poora gaon us dhun ke saath gungunaata sunayi deta hai—phir dhun kho jaati hai, aur sab ek hi waqt par muskurate reh jaate hain."
+  },
+  "days.2.vote.question": {
+   "h": "fc92dc3729f9",
+   "t": "Cottage jaane se pehle doston ko shard ke saath kya karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "76e74283b146",
+   "t": "Uski tasveer shared clue board par pin karo"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "c251e4057447",
+   "t": "Sketch doosre clues ke paas chamakne lagta hai, itna saaf ki sab usse dekh saken."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "903f446a9ae0",
+   "t": "Nim se kaho ki woh use apne button nest mein sambhaal kar rakhe"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "173d86d13812",
+   "t": "Nim maan jaata hai, bas shart yeh hai ki woh “chamki-chamki” ho. Woh pinecone se uski hifaazat karta hai, jiski kagaz ki moochhein hain."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "c51a2978a655",
+   "t": "Shard ko agli raah chunne do"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "bf0d7acfeb05",
+   "t": "Woh cottage ki taraf ishara karta hai, phir aise dagmagaata hai jaise uska mann cocoa ki taraf ishara karne ka ho."
+  },
+  "days.2.activities.0.title": {
+   "h": "e7d34f571cc2",
+   "t": "Pines Ke Neeche Ki Raah"
+  },
+  "days.2.activities.0.story": {
+   "h": "5e0c9b719e88",
+   "t": "Tower ke neeche chhupa entrance ek clearing ke paar hai, lekin barf ne raah ke tiles ko uljha kar tedhi-medhi bana diya hai. Tiles ko ghumaao aur sarkaao, taaki clearing se purani patthar ki seedhiyon tak raah jud jaaye."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "bca894047066",
+   "t": "Tiles ko ghumao ya sarkaao, taaki Forest Clearing se Tower Undercroft tak raah jud jaaye."
+  },
+  "days.2.activities.0.winText": {
+   "h": "c53731295c8a",
+   "t": "Forest Clearing ko tower ke neeche chhupe entrance se jodo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "c64d08907727",
+   "t": "Zyada waqt do aur 4-by-4 ka chhota layout rakho."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "c99a50b8d1b0",
+   "t": "Poora 5-by-5 layout use karo, sections ko jodiyon mein baanto, aur timer chhota rakho."
+  },
+  "days.2.activities.0.why": {
+   "h": "e315de8cfc2b",
+   "t": "Pines ke neeche barf ne raah ko uljha diya hai, aur doston ko jungle se hokar purani tower ki seedhiyon tak pahunchne ka raasta chahiye."
+  },
+  "days.2.activities.0.data.from": {
+   "h": "6914b307ffca",
+   "t": "Forest Clearing"
+  },
+  "days.2.activities.0.data.to": {
+   "h": "3f7f8c48d5ee",
+   "t": "Tower Undercroft"
+  },
+  "days.2.activities.1.title": {
+   "h": "de8fb5c98713",
+   "t": "Yaad Ke Liye Khodo"
+  },
+  "days.2.activities.1.story": {
+   "h": "218a932b1e4d",
+   "t": "Gear field naram barf ke neeche daba hai, jo har kadam par halki si aah bharti hai. Neeche kahin ek crystal shard chhupa hai; barf mein dabe clock ke daanton aur jami hui paani ki chhoti jagahon se bacho."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "9aa64a890ec4",
+   "t": "Memory shard dhoondhne ke liye 6-by-6 field par snow tiles tap karo. Hazards se bacho."
+  },
+  "days.2.activities.1.winText": {
+   "h": "098107ee92f9",
+   "t": "Group ki searches khatam kiye bina memory shard dhoondh nikalo."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "6b56426b1052",
+   "t": "Kam hazards aur extra searches ke saath 5-by-5 field use karo."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "6ecf203206d9",
+   "t": "Poora field rakho, use search zones mein baanto, aur timer chhota rakho."
+  },
+  "days.2.activities.1.why": {
+   "h": "98c1ae7f1cad",
+   "t": "Buried Gear Field mein shayad aisi memory ho jo gaon ab apni kahaani mein sambhaal kar nahi rakh sakta."
+  },
+  "days.2.activities.1.data.treasureName": {
+   "h": "caa6f9c68f45",
+   "t": "Ek blue memory shard"
+  },
+  "days.2.activities.2.title": {
+   "h": "7621d4999d33",
+   "t": "Gumshuda Figure Banao"
+  },
+  "days.2.activities.2.story": {
+   "h": "b87a322a212b",
+   "t": "Shard mittens waale haathon mein garma-garam chamakta hai aur barfili hawa mein ek aadhi yaad reh gayi scene dikhata hai. Jo figure ismein nazar aa raha hai, uska sketch banao taaki dost pehchaan sakein ki silver gear ke paas kaun khada tha."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "228879fa2536",
+   "t": "Subject ka sketch banao. AI judge listed features dhoondhega."
+  },
+  "days.2.activities.2.winText": {
+   "h": "8f230b407bf2",
+   "t": "Silver gear ke paas ek clockmaker banao, saath mein blue ribbon aur workshop ka warm lamp."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "8b779e7ed5af",
+   "t": "Drawing ke liye zyada time do aur dono players ko ek hi sketch mein kuch jodne do."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "6ae95b91596b",
+   "t": "Ek shared canvas use karo, har player se ek feature judwao, aur drawing timer chhota rakho."
+  },
+  "days.2.activities.2.why": {
+   "h": "18c8acca3ab0",
+   "t": "Shard se mili aadhi yaad reh gayi scene ko ek saaf sketch chahiye, tabhi dost uska matlab samajh paayenge."
+  },
+  "days.2.activities.2.data.subject": {
+   "h": "6e0e3104a4bf",
+   "t": "Mara Venn apni workshop mein silver gear ke paas"
+  },
+  "days.2.activities.2.data.features.0": {
+   "h": "7b72c97dbef3",
+   "t": "Gol chashma pehne hue ek insaan"
+  },
+  "days.2.activities.2.data.features.1": {
+   "h": "6da0251ce184",
+   "t": "Us insaan ke paas ek bada gear"
+  },
+  "days.2.activities.2.data.features.2": {
+   "h": "f28b64baa2ee",
+   "t": "Gear par bandhi hui blue ribbon"
+  },
+  "days.2.activities.2.data.features.3": {
+   "h": "5db75e406323",
+   "t": "Workshop ka ek chhota chamakta lamp"
+  },
+  "days.2.activities.2.data.features.4": {
+   "h": "3c456afca20a",
+   "t": "11:59 dikhata hua clock face"
+  },
+  "days.3.title": {
+   "h": "1e5ae7f786dc",
+   "t": "Woh Workshop Jisne Intezaar Kiya"
+  },
+  "days.3.locationName": {
+   "h": "2a3cb3825032",
+   "t": "Mara’s Stopped-Clock Cottage"
+  },
+  "days.3.event": {
+   "h": "6685c685664b",
+   "t": "Mara’s cottage shaant aur garam hai, khidkiyon ke andar paale ke pankh jaise naqsh bane hain aur kettle seeti bajne se bas pehle hi jam gayi hai. Deewaron par ghadiyan lagi hain, sab 11:59 par ruki hui; ek blue ribbon gear cabinet se latak rahi hai, jaise kisi udaas kahaani mein chhoda hua bookmark. Workbench ke neeche, kisi ne chhe mugs ko gol ghere mein sajaya hai, har ek par alag dost ka naam hai."
+  },
+  "days.3.recap": {
+   "h": "0df7e7c57216",
+   "t": "Doston ne jungle ka trail follow kiya, ek memory shard dhoondh nikala, aur silver gear ke paas workshop ka scene dekha. Tasveer ne market mein yaad aaye tukdon ki goonj di, jabki Christmas ka ek shared tune thodi der ke liye gaon mein laut aaya."
+  },
+  "days.3.goal": {
+   "h": "c77e0aa4d790",
+   "t": "Cottage ke notes aur chimes dhyaan se dekho, taaki jami hui clock ko aage badhane ka ek narm tareeka taiyaar kar sako."
+  },
+  "days.3.clue": {
+   "h": "0ee52aaeacad",
+   "t": "Counterspell ke liye shard, ek gear aur ek ember chahiye. Chime pattern se Mara ka cabinet khulta hai, jahan uske notes confirm karte hain ki clock ko bina nuksaan pahunchaye phir se chalu kiya ja sakta hai. Mara maanti hai ki usne spell isliye dala tha taaki ek keemti Christmas Eve khatam na ho; use afsos hai ki isse gaon ki yaadein mitne lagi."
+  },
+  "days.3.twist": {
+   "h": "aadc3dd7c022",
+   "t": "Mara turant spell ko palatne ki peshkash karti hai, lekin clock ko midnight par doston ki madad chahiye. Jaise hi woh maafi maangti hai, cottage ka har mug ek halki, dostana khanak deta hai—ek par har player ka naam hai."
+  },
+  "days.3.vote.question": {
+   "h": "0e70f11e84e7",
+   "t": "Aakhri midnight ke liye doston ko kaise taiyaari karni chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "6443b2d98585",
+   "t": "Mara ko maaf karo aur clock phir se chalu karne mein madad maango"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "3208eeb66952",
+   "t": "Mara wrench, kaanpti hui muskaan aur poori party mein rukne ke waade ke saath group mein shaamil hoti hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "81b0661869dd",
+   "t": "Mara se pehle gaon ko spell samjhaane ko kaho"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "3c22b11c4d02",
+   "t": "Mara apni maafi ka baar-baar abhyas karti hai, jab tak woh gear manual ke bajaye dil se diya gaya toast na lage."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "b6df5fbeb106",
+   "t": "Sabse mittens pehenkar bell chant ki practice karwao"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "e4979a5d13ca",
+   "t": "Chant ki awaaz dabi hui hai, par josh poora hai; Tovin zor deta hai ki mittens se acoustics behtar hoti hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "03752348a236",
+   "t": "Ek Narm Counterspell"
+  },
+  "days.3.activities.0.story": {
+   "h": "48f9136c5375",
+   "t": "Mara ke notes mein ek counterspell ka zikr hai jo jami hui clock ko tode bina dheela kar sakta hai. Recipe seedhi clockmaking craft hai, lekin workshop mein aisi cheezein bhari padi hain jo lubhaati toh hain, par bilkul kaam ki nahi."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "125b18e68905",
+   "t": "Mara ke note mein se teen ingredients chuno: ek jo kisi pal ko sambhaale, ek jo harkat laaye, aur ek jo garmahat de."
+  },
+  "days.3.activities.0.winText": {
+   "h": "682b860b3141",
+   "t": "Note mein bataye gaye theek teen ingredients chuno—koi aur nahi."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "46b703e6cfa4",
+   "t": "Ek baar mein chhe ingredients dikhao aur chunne ke liye zyada waqt do."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "55b0b5a29ef2",
+   "t": "Saare aath options saamne rakho, discussion ko teams mein baanto, aur timer chhota rakho."
+  },
+  "days.3.activities.0.why": {
+   "h": "60420e9f41ea",
+   "t": "Mara ke workshop notes mein ek sambhaal kar kiye jaane wale counterspell ka zikr hai, aur doston ko samajhna hoga ki safe repair mein kya-kya lagega."
+  },
+  "days.3.activities.0.data.prompt": {
+   "h": "7f9e3bb58ace",
+   "t": "Mara’s note mein likha hai: “Aise jaadu ke liye jo yaad rakhta ho, ek cheez lo jo kisi pal ko sambhaal ke rakhe, ek jo harkat ko aage le jaaye, aur ek jo thodi si garmahat de. Baaki cheezein aam marammat ke liye chhod do.”"
+  },
+  "days.3.activities.0.data.clue": {
+   "h": "496483230539",
+   "t": "Memory shard ek pal ko sambhaal ke rakhta hai; gear harkat ko aage le jaata hai; ember garmahat deta hai."
+  },
+  "days.3.activities.1.title": {
+   "h": "75eff9355b5a",
+   "t": "Mara’s Chime Pattern"
+  },
+  "days.3.activities.1.story": {
+   "h": "20134c101710",
+   "t": "Cabinet ke neeche chhupi ek note mein chime pattern ka zikr hai, jo gear case ko unlock karta hai. Chhoti bells par dhool jami hai, par thapthapane par woh ek bahut thandi subah ke pehle sip jaisi bajti hain."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "b55184aa79c9",
+   "t": "Bells ka badhta hua pattern suno, phir use usi order mein dohrao."
+  },
+  "days.3.activities.1.winText": {
+   "h": "a527de0f5153",
+   "t": "Paanchon rounds mein poora pattern dohrao."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "f9421982560a",
+   "t": "Teen rounds use karo aur har attempt se pehle replay ka option do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "c2fa06983e27",
+   "t": "Paanch rounds rakho, har turn par tap karne wale ko badlo, aur rounds ke beech ka pause chhota karo."
+  },
+  "days.3.activities.1.why": {
+   "h": "1408b117694d",
+   "t": "Dhool bhari bells mein ek pattern chhupa hai, jo workshop notes se bhara cabinet khol sakta hai."
+  },
+  "days.3.activities.2.title": {
+   "h": "9b7588ece27a",
+   "t": "Teen Mein Se Ek Baat Jhoothi Nahi Ho Sakti"
+  },
+  "days.3.activities.2.story": {
+   "h": "76bcc9e4eaf8",
+   "t": "Dost mile hue shard aur market ki timeline ke saath teen bayaan compare karte hain. Koi galat hai—ya phir woh ek baat chhupa raha hai jo frozen clock ka raaz samjha de."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "8697c4209008",
+   "t": "Teen mein se ek jhooth pehchaano. Clues: Clock rukne se pehle Mara gear ka parcel le ja rahi thi; shard mein woh silver gear ke paas dikh rahi hai."
+  },
+  "days.3.activities.2.winText": {
+   "h": "5bea508413da",
+   "t": "Pehle mile clues se takraane wala ek bayaan pehchaano."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "03233869bc5a",
+   "t": "Jodi ko pehle mile clues dekhne ke liye extra time do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "ceac16af6faa",
+   "t": "Teen jodiyon se alag-alag vote karwao, phir majority ka jawaab submit karo."
+  },
+  "days.3.activities.2.why": {
+   "h": "92a4632d0f43",
+   "t": "Gaon waalon ke bayaan ko dost ab tak jo dhoondh chuke hain usse compare karne par, shak aur sach ko alag karna aasaan ho sakta hai."
+  },
+  "days.3.activities.2.data.suspects.0.statement": {
+   "h": "869dc6ca85ef",
+   "t": "Clock rukne se pehle main apni workshop mein ek silver gear le gaya tha."
+  },
+  "days.3.activities.2.data.suspects.1.statement": {
+   "h": "f61d56055fe1",
+   "t": "Maine Mara ko gear ka parcel le jaate dekha tha, usse pehle ki gaon waale hall mein jama hote."
+  },
+  "days.3.activities.2.data.suspects.2.statement": {
+   "h": "9b820e266ef9",
+   "t": "Clock rukne se pehle maine Mara ko workshop ke paas kabhi nahi dekha."
+  },
+  "days.3.activities.2.data.reveal": {
+   "h": "89af451e406f",
+   "t": "Tovin ka bayaan jhootha hai: Orla ko yaad hai ki usne Mara ko parcel le jaate dekha tha, aur mile hue shard mein Mara apni workshop mein silver gear ke saath dikh rahi hai. Mara maanti hai ki usne apne doston ke saath ek behtareen Christmas Eve ko hamesha ke liye sambhaalne ke liye clock rok di thi. Jaadu sabki yaadein chura raha tha—wahi cheez jise woh sambhaal ke rakhna chahti thi."
+  },
+  "days.4.title": {
+   "h": "3e72991c3182",
+   "t": "Woh Pal Jo Sabka Tha"
+  },
+  "days.4.locationName": {
+   "h": "edba75e54a93",
+   "t": "The Everbright Festival Hall"
+  },
+  "days.4.event": {
+   "h": "df1336fb397b",
+   "t": "Clock ke face ke neeche poora gaon jama hota hai, aur teal rang ki aurora ki roshni unchi khidkiyon se andar aakar floor par chamakti lakeerein banaati hai. Mara marammat kiya hua gear apni jagah lagati hai; Pip cinnamon stars baantta hai, aur bhulakkad gaon waale bhi chime ki dhun gungunaate hain. 11:59 par dost apni jagah lete hain, taiyaar hain aakhri minute sabko lautane ke liye."
+  },
+  "days.4.recap": {
+   "h": "70f6b7737705",
+   "t": "Mara’s Stopped-Clock Cottage mein doston ne uske counterspell notes padhe aur workshop ki bells se chime pattern seekha. Mara ne samjhaya ki jaadu ka maqsad ek anmol Christmas Eve ko sambhaalna tha, par spell yaadein churaane laga tha."
+  },
+  "days.4.goal": {
+   "h": "ba8e9a964156",
+   "t": "Bellweather ko ek saath laao aur tower ko agle midnight ka swagat karne mein madad karo."
+  },
+  "days.4.clue": {
+   "h": "1261ea5858c9",
+   "t": "Doston ke jama kiye memory shards, Mara ka counterspell, aur gaon ki bell chant milkar clock ki poori chime wapas laate hain. Clockmaker ka iqraar jaadu ki wajah samjhata hai, aur sabke saath ki gayi toast spell ko ek naya maqsad deti hai: yaadon ko sambhaal ke rakha ja sakta hai, bina un logon ko qaid kiye jinhone woh yaadein banaayi hain."
+  },
+  "days.4.twist": {
+   "h": "846efbddb471",
+   "t": "Aakhri ghanti par tower baarah baar bajta hai. Yaadein garam lehar ki tarah laut aati hain: naam, jokes, purane gaane, aur Pip ke rolling pin par chhota muffler kyun hai. Mara ka jaadu be-asar neeli chingariyon mein khul jaata hai, jo hall mein neend-si aati jugnuon ki tarah tairti hain."
+  },
+  "days.4.vote.question": {
+   "h": "348f4a16fdd8",
+   "t": "Pehli lauti hui midnight kiski honi chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "82dd0757828b",
+   "t": "Mara aur poore gaon ke saath milkar Christmas daawat"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "0316e550d2dc",
+   "t": "Dost darwaaze kholte hain, hall ko khaane aur lantern ki roshni se bhar dete hain, aur laut aane wali har yaad ke liye jagah banaate hain."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "f0c27d33028a",
+   "t": "Sabki toast, phir cocoa khatam hone tak naach"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "6004aa19a3dd",
+   "t": "Orla ko apni bhooli hui aakhri toast ki line beech jumle mein yaad aa jaati hai, aur gaon waale cocoa mug ke liye bhi taali bajaate hain."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "2dcf2f22d22f",
+   "t": "Tower ko shukriya kehne ke liye chupchaap bells bajana"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "446535afb198",
+   "t": "Clock sukoon se ek tick karta hai. Tovin use shukriya kehta hai, phir poochhta hai ki kya use biscuit chahiye."
+  },
+  "days.4.activities.0.title": {
+   "h": "d322a6dbe93e",
+   "t": "Christmas Eve Bell Chant"
+  },
+  "days.4.activities.0.story": {
+   "h": "6f3d36c90d25",
+   "t": "Gaon waale hamesha midnight se pehle milkar bells bajaate aaye hain, aur chant hall ke paale se dhake floor ke ird-gird chalk se likhi hai. Beat ko barabar rakho taaki clock ka pendulum phir se jhoolna yaad kar sake."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "0cf1d981b016",
+   "t": "Beat par chant ke saath tap karo."
+  },
+  "days.4.activities.0.winText": {
+   "h": "8972da2d3a87",
+   "t": "12 mein se kam se kam 10 beats par sahi tap karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "27b9cbe99ec2",
+   "t": "Tempo dheema rakho aur taps ke beech zyada waqt do."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "81e7f00ac4a6",
+   "t": "Beats ko do groups mein baanto aur tempo thoda tez rakho."
+  },
+  "days.4.activities.0.why": {
+   "h": "fb1a2842b011",
+   "t": "Gaon ke sab log Christmas Eve par jo ghanti wala chant gaate hain, usse sabko woh rhythm mil sakti hai jo ghadi se kho gayi hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "ccd4899c1bc1",
+   "t": "Bellweather ka Christmas Eve Chant"
+  },
+  "days.4.activities.1.title": {
+   "h": "462b144bc13a",
+   "t": "Aadhi Raat ki Gear Daud"
+  },
+  "days.4.activities.1.story": {
+   "h": "3167e7d54385",
+   "t": "Aakhri gear ko clockwork maze se guzarkar aadhi raat ki ghanti tak pahunchna hoga. Uske peetal ke chhote daant besabri se khatak rahe hain, jaise poore hafte se apni baari ka intezaar kar rahe hon."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "0ade79ea3aea",
+   "t": "Gear ko maze se ghanti tak pahunchao."
+  },
+  "days.4.activities.1.winText": {
+   "h": "caca04b19351",
+   "t": "Aakhri gear lekar aadhi raat ki ghanti tak pahunch jao."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "382be3e3eac9",
+   "t": "8-by-8 maze aur zyada time ka timer use karo."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "90671f4a2492",
+   "t": "12-by-12 maze use karo, players ke beech steering ki baari badalte raho, aur timer kam rakho."
+  },
+  "days.4.activities.1.why": {
+   "h": "5e30e6dd8845",
+   "t": "Aakhri gear ko clockwork maze se guzarna hoga, tabhi aadhi raat ki ghanti ki baari aayegi."
+  },
+  "days.4.activities.1.data.goalName": {
+   "h": "afa3cfa9988a",
+   "t": "Aadhi Raat ki Ghanti"
+  },
+  "days.4.activities.2.title": {
+   "h": "fe6c672baeb4",
+   "t": "Lautte Hue Ghante ke Naam Toast"
+  },
+  "days.4.activities.2.story": {
+   "h": "fc2424f64830",
+   "t": "Ghadi taiyaar hai, lekin jaadu ko un logon se ek vaada chahiye jinki hifazat ke liye yeh bana tha. Gaon ki yaadon ka swagat karte hue ek chhota sa toast do—aur ek achhe joke ke liye jagah chhodna."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "84a6ee7342f3",
+   "t": "Yaadon, dosti aur Christmas ke naam toast do. Judge garmajoshi, umeed, dosti aur ek festive detail ke liye score dega."
+  },
+  "days.4.activities.2.winText": {
+   "h": "7eb11231851b",
+   "t": "Kam se kam 12 words ka toast do, jismein gaon ki lautti yaadon ka swagat ho."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "c8c2a9cc69f5",
+   "t": "Pair ko likhne ke liye extra time do aur unhe milkar ek toast likhne do."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "6f8217e20e29",
+   "t": "Har player se ek toast ke liye ek phrase likhwao, aur writing timer chhota rakho."
+  },
+  "days.4.activities.2.why": {
+   "h": "bddfd49cca42",
+   "t": "Dil se diya gaya toast, ikattha hue doston aur gaon waalon ko aadhi raat par share karne ke liye ek umeed bhara vaada de sakta hai."
+  },
+  "days.4.activities.2.data.prompt": {
+   "h": "abe7780855c4",
+   "t": "Ghadi ke aadhi raat bajte hi Bellweather ke naam toast likho, sabki yaadon ka swagat karo aur dosti ka jashn manao."
+  },
+  "days.4.activities.2.data.criteria": {
+   "h": "428d448ab53e",
+   "t": "Lautti yaadon ka saaf taur par swagat karne, group ki dosti, umeed bhare andaaz, aur ek khaas festive tasveer ya detail ke liye reward do."
+  },
+  "finale.winText": {
+   "h": "1c4a9da52b29",
+   "t": "70 ya usse zyada Hearthlight hone par tower mein baarah saaf ghantiyan bajti hain aur har yaad laut aati hai. Dost festival hall ko khushiyon bhari Christmas daawat se bhar dete hain, Mara ka toli mein phir se swagat hota hai, aur ghadi aakhirkaar aage badhkar ek naya din shuru karti hai."
+  },
+  "finale.softLoseText": {
+   "h": "bbcbe9d2e6b0",
+   "t": "Agar Hearthlight 70 se kam ho, toh ghadi phir bhi restart hoti hai, lekin uski pehli ghanti se ek mazedaar si chhoti cheekh nikalti hai. Sabki yaadein kuch be-zarar khaali jagahon ke saath laut aati hain, jinhe dost cocoa peete hue aur adventure ko josh se dobara sunaate hue bhar dete hain. Party thodi der se shuru hoti hai—aur thodi der zyada chalti hai."
+  },
+  "rewards.0": {
+   "h": "921c2f679ea9",
+   "t": "Blueglass Lantern: teal roshni se chamakti lantern, jis par paale ke naqsh chhoti ghadi ki suiyon ki tarah ghoomte hain."
+  },
+  "rewards.1": {
+   "h": "b492e11d9532",
+   "t": "Memory-Shard Pin: crystal jaisa lapel pin, jo doston ke saath khade hone par chamak uthta hai."
+  },
+  "rewards.2": {
+   "h": "301b058d1010",
+   "t": "Mara’s Clockwork Scarf: naram winter muffler, jismein ek chhota sa be-zarar gear hai jo tumhare hansne par tik-tik karta hai."
+  },
+  "rewards.3": {
+   "h": "5fa818770af8",
+   "t": "Bellweather Midnight Emote: mug uthao, chhoti si ghanti bajao aur apne doston ke naam toast do."
+  }
+ }
+}

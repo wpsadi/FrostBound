@@ -1,0 +1,901 @@
+{
+  "id": 10,
+  "title": "The Lost Gift Tags",
+  "theme": "light",
+  "tagline": "Eighteen gifts, zero labels, and one magpie with excellent taste in stationery.",
+  "setting": {
+    "name": "Maple Row",
+    "description": "A snug street of terraced houses linked by shared back gardens, rooftop shortcuts, a corner shop, and one enormous old oak. Every Christmas, the friends hold a gift swap beneath the oak; this year, a night storm has blown all eighteen gift tags from the porch pile. The paper is still wrapped, and nobody is allowed to peek."
+  },
+  "hook": "Maple Row’s group chat never sleeps, its shared sledges never stay in one garden, and its Christmas gift swap is practically a civic institution. After a stormy night, the friends find eighteen beautifully wrapped gifts on the corner-house porch—and not one has a tag. Bright scraps are scattered across rooftops, gutters, hedges, and the old oak, while each gift’s paper, ribbon, and lumpy silhouette hold clues to its giver. The friends must recover the tags and solve the matches before Christmas Day, without opening a single present.",
+  "premise": {
+    "who": "You and your friends are Maple Row’s Christmas gift-swap crew, gathered beneath the old oak for your annual exchange. After a storm scatters all eighteen tags, you set out with cocoa, shared clues, and a strict no-peeking rule.",
+    "stakes": "If the tags stay lost, the carefully wrapped gifts may land in the wrong hands and Maple Row’s beloved exchange could become a merry muddle. The presents must stay wrapped, so only the clues can sort things out.",
+    "goal": "Over five days, recover the scattered tags and match them to their gifts before Christmas Day’s exchange. Use wrapping clues and neighbourly cooperation to keep every parcel a surprise."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#DCEAF2",
+    "accent": "#B83A3A",
+    "glow": "#F3C96A"
+  },
+  "meter": {
+    "name": "Gift Spirit",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Gift Tags",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-wrapping-expert",
+      "name": "The Wrapping Expert",
+      "ability": "Once a day, get a free hint on any activity by recognising a giver’s paper, ribbon, or tape habit.",
+      "abilityKind": "reveal",
+      "emoji": "🎁",
+      "bestFor": "Detail lovers",
+      "storyRole": "You’re the friend who notices every fold, knot, and suspicious strip of tape. That knack matters when the gifts must be matched without lifting a lid."
+    },
+    {
+      "id": "the-neighbour",
+      "name": "The Neighbour",
+      "ability": "Ask three extra NPC questions each day; the answers may reveal a wrapping habit or a tag’s whereabouts.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Friendly talkers",
+      "storyRole": "You’re the group’s friendly question-asker, on waving-and-chatting terms with half of Maple Row. Your knack helps turn porch conversations into useful neighbourly leads."
+    },
+    {
+      "id": "the-cheer-captain",
+      "name": "The Cheer Captain",
+      "ability": "Once a day, take a cosy cocoa break to restore 10 Gift Spirit.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Social players",
+      "storyRole": "You’re the friend who knows when the group needs cocoa, a laugh, and a moment to thaw. Keeping spirits warm matters when the tags and the weather are both being difficult."
+    },
+    {
+      "id": "the-logician",
+      "name": "The Logician",
+      "ability": "Pin a private note or photo of any clue to the shared Gift Grid board.",
+      "abilityKind": "snapshot",
+      "emoji": "📝",
+      "bestFor": "Puzzle lovers",
+      "storyRole": "You’re the one who keeps the clues tidy instead of letting them disappear under mittens and mugs. A clear record helps the friends compare wrapping habits across the week."
+    },
+    {
+      "id": "the-climber",
+      "name": "The Climber",
+      "ability": "Double the meter reward on a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🧗",
+      "bestFor": "Action players",
+      "storyRole": "You’re the nimble friend who is happiest when a task involves reaching, rhythm, or a quick catch. That steadiness is handy around rooftops, branches, and skittering tags."
+    },
+    {
+      "id": "the-weather-reader",
+      "name": "The Weather Reader",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight, by reading where the wind carried things.",
+      "abilityKind": "scout",
+      "emoji": "🌬️",
+      "bestFor": "Planners",
+      "storyRole": "You’re the friend who studies the wind before anyone blames the weather for a missing mitten. Reading where things drifted helps the group search Maple Row thoughtfully."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mina-bell",
+      "name": "Mina Bell",
+      "title": "Corner-house host",
+      "personality": "Organised, generous, and quietly competitive about her cinnamon rolls; she insists every gift swap needs a seating chart.",
+      "speechStyle": "Crisp lists, followed by a conspiratorial “and one more thing.”",
+      "knowledge": "She sorted the gifts by wrapping paper before the storm and remembers six paper patterns. She knows the oldest neighbour likes to reuse brown paper and red thread.",
+      "secret": "She lent someone her spool of red thread a fortnight ago, guessed exactly what it was for, and has been bursting not to spoil the surprise all week.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mina Bell hosts the corner-house porch, where the gifts gather in a drift of snow; her cinnamon rolls come with crisp lists and a conspiratorial “and one more thing.”",
+      "wants": "She wants the Christmas swap to run smoothly—and, naturally, for her cinnamon rolls to win the neighbourhood’s quiet vote.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83A3A",
+        "secondary": "#F3C96A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "rafi-vale",
+      "name": "Rafi Vale",
+      "title": "Rooftop photographer",
+      "personality": "Cheerfully dramatic, nimble, and prone to narrating ordinary errands as expeditions.",
+      "speechStyle": "“For the record…” and enthusiastic camera-click sound effects.",
+      "knowledge": "The gusts blew the brightest tags towards number 7’s roof. He saw a paper chain dangling from the next-door children’s window the following morning.",
+      "secret": "He used silver star paper for a gift and is embarrassed that the bow is visibly crooked.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Rafi Vale is Maple Row’s rooftop photographer, forever framing ordinary errands as expeditions and punctuating them with enthusiastic camera-click sounds.",
+      "wants": "He wants a splendid Christmas photo of the street, preferably one where everyone looks like they meant to pose.",
+      "look": {
+        "kind": "human",
+        "primary": "#355C45",
+        "secondary": "#DCEAF2",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tess-nib",
+      "name": "Tess Nib",
+      "title": "Corner-shop keeper",
+      "personality": "Quick-witted, practical, and fond of keeping a biscuit tin for every imaginable emergency.",
+      "speechStyle": "Dry one-liners with a little “right then” before any useful information.",
+      "knowledge": "She lent the street a ladder and spotted a child’s mitten in a gutter. The children were collecting pretty papers, not stealing gifts.",
+      "secret": "She has a roll of glittery tape in her till that she says is “for emergencies,” though nobody has seen the emergency.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tess Nib keeps the corner shop and a biscuit tin for every imaginable emergency; expect a dry one-liner, then a practical “right then.”",
+      "wants": "She wants the holiday rush to stay manageable and everyone to remember that a biscuit tin is not a universal solution.",
+      "look": {
+        "kind": "human",
+        "primary": "#486C91",
+        "secondary": "#E9B978",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "ollie-and-bea",
+      "name": "Ollie and Bea",
+      "title": "Next-door paper-chain makers",
+      "personality": "Inventive, energetic siblings who consider negotiation a festive sport.",
+      "speechStyle": "Finish each other’s sentences; call every deal “a very reasonable offer.”",
+      "knowledge": "They made a chain from four tags they found, and will trade them back for sweets and stickers. They remember a magpie carrying shiny tags to the old oak.",
+      "secret": "They made the chain extra long because the tags looked like decorations; the mitten belongs to Bea.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Ollie and Bea are next-door siblings whose paper chains reach around the room; they finish each other’s sentences and call every deal “a very reasonable offer.”",
+      "wants": "They want a Christmas trade that feels fair, festive, and possibly a little better than the one they started with.",
+      "look": {
+        "kind": "human",
+        "primary": "#E58B45",
+        "secondary": "#81A98A",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "june-wren",
+      "name": "June Wren",
+      "title": "Maple Row’s oldest neighbour",
+      "personality": "Warm, observant, and mischievous in the gentlest possible way; she remembers everyone’s first Christmas on the street.",
+      "speechStyle": "Soft stories that end with a sharp, funny observation.",
+      "knowledge": "She remembers the street’s gift traditions and knows the anonymous “To: Everyone” parcel was wrapped by someone who has lived on Maple Row longer than anyone else.",
+      "secret": "She made a framed photo gift for the whole street, using brown paper, red thread, and a tiny hand-drawn oak leaf.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "June Wren is Maple Row’s oldest neighbour, known for soft stories about the street that land on a surprisingly sharp, funny observation.",
+      "wants": "She hopes this Christmas brings the neighbours together and gives everyone a reason to share another story.",
+      "look": {
+        "kind": "human",
+        "primary": "#78659A",
+        "secondary": "#E6C987",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The old oak’s magpie",
+      "personality": "Bright-eyed, bold, and extremely particular about shiny things; not a villain, just a collector with a nest to decorate.",
+      "speechStyle": "Clicking calls, head tilts, and stolen buttons placed meaningfully on windowsills.",
+      "knowledge": "She has tucked some of the brightest tags into her nest and will trade them for shiny odds and ends.",
+      "secret": "She took tags because they glittered in the wind; she did not know they belonged on gifts.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip is the old oak’s bright-eyed magpie, a bold little collector who tilts her head at the goings-on from her lantern-lit branches.",
+      "wants": "She wants her nest to sparkle with interesting things, preferably things small enough to carry.",
+      "look": {
+        "kind": "animal",
+        "primary": "#253B3B",
+        "secondary": "#C9A85E",
+        "accessory": "none",
+        "species": "bird"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Bow Bandit",
+    "pranks": [
+      "Once a day, secretly stick one recovered tag on the wrong gift; leave a tiny ribbon bow as a tell.",
+      "Swap two gift positions on the shared board, then innocently ask whether the pile has always looked like that.",
+      "Add a paper moustache to a clue portrait or draw a tiny snowflake beside a friend’s wrapping style."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Storm Morning",
+      "zone": "cottage",
+      "locationName": "The Corner House’s Snowy Porch",
+      "ambience": "morning",
+      "event": "Doors swing open along Maple Row, and the friends find the corner-house porch buried beneath powdery snow, curling ribbon, and eighteen tagless gifts. Cocoa steams in mismatched mugs while loose tags skate past the railings like tiny paper kites. Mina rescues a bow from the birdbath and announces, “Nobody opens anything—not even if it sounds like a maraca.”",
+      "goal": "Sort the porch gifts by their wrapping and catch the tags the wind sends skimming past.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Porch Paper Sort",
+          "kind": "sort",
+          "story": "The gifts are sliding towards the porch steps, and the wind keeps trying to rearrange them. Line up the nearest seven parcels along the rail by their wrapping-paper pattern before another gust gets ideas.",
+          "instructions": "Drag the seven parcels into a line on the porch rail using only their wrapping and Mina’s chalked numbers. You have 90 seconds.",
+          "winText": "Line up all seven parcels in Mina’s order before the timer ends.",
+          "scale2": "Use four paper groups and add 60 seconds.",
+          "scale6": "Split into three teams of two, use all six groups, and shorten the timer by 15 seconds.",
+          "meterReward": 10,
+          "why": "The gifts are sliding towards the steps, so sorting their visible papers gives the friends a first orderly look at the tagless pile.",
+          "data": {
+            "prompt": "Mina’s chalk note: “Gold stars go at the far end. Every red check sits after every pinecone. Within a pattern, the chalked numbers climb as you walk away from the door.” Line them up from the door outwards.",
+            "items": [
+              "pinecone paper gift 1",
+              "pinecone paper gift 2",
+              "pinecone paper gift 3",
+              "red check gift 1",
+              "red check gift 2",
+              "red check gift 3",
+              "gold star gift 1"
+            ]
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Tag Catch",
+          "kind": "catch",
+          "story": "A gust sweeps loose tags past the porch lanterns, bobbing between snowflakes and ribbon scraps. Rafi calls the tags “tiny airborne invitations” and starts pointing with both hands.",
+          "instructions": "Catch the flying gift tags and avoid the scraps of ribbon. Catch 8 tags within 45 seconds.",
+          "winText": "Catch 8 tags before time runs out without mistaking ribbon for a tag.",
+          "scale2": "Take turns steering and call out the ribbon scraps for each other.",
+          "scale6": "Split the porch into three two-player catch teams that call out each tag as it flies past.",
+          "meterReward": 10,
+          "why": "Loose tags are flying past the porch lanterns, and each one caught brings the friends closer to restoring the gift swap.",
+          "data": {
+            "catchItem": "tag",
+            "avoidItem": "ribbon",
+            "target": 8,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Wrapping Habits",
+          "kind": "match",
+          "story": "Even without names, these parcels have unmistakable personalities: one is smothered in tape, another wears a lopsided bow, and one has a ribbon tied with almost mathematical precision. Mina remembers that the oldest neighbour reuses brown paper, the photographer’s bows are never straight, the shopkeeper hoards glittery tape, and her own red checks get a cinnamon-stick loop.",
+          "instructions": "Drag each distinct wrapping habit to the friend known for it. Make four correct matches using the clues from Maple Row.",
+          "winText": "Match at least four wrapping habits with the correct friends.",
+          "scale2": "Use four matches and reveal one free habit clue.",
+          "scale6": "Split the matching board between three pairs; each pair solves a different set of habits.",
+          "meterReward": 12,
+          "why": "Familiar wrapping habits can help the friends identify givers without opening a single parcel.",
+          "data": {
+            "theme": "Maple Row wrapping habits and their owners",
+            "pairs": [
+              {
+                "a": "brown paper and a tiny oak leaf",
+                "b": "June Wren"
+              },
+              {
+                "a": "crooked silver star bow",
+                "b": "Rafi Vale"
+              },
+              {
+                "a": "an alarming amount of glitter tape",
+                "b": "Tess Nib"
+              },
+              {
+                "a": "red checks with a neat cinnamon-stick tag loop",
+                "b": "Mina Bell"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Four tags are recovered from the porch. The wind was blowing towards the rooftops, and Mina confirms that the parcels use six distinct paper patterns.",
+      "twist": "At dusk, bright tags wink from the roof of number 7. A paper chain flutters from a nearby upstairs window, and one tag has a tiny mitten-shaped smear of jam.",
+      "vote": {
+        "question": "How should the friends prepare for the roof search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Borrow Tess’s ladder and check the gutters carefully",
+            "outcome": "The group lays out a safe route and spots a likely gutter search area.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Rafi to scout the rooftops from his window",
+            "outcome": "Rafi’s dramatic commentary is unhelpfully loud, but his wind notes prove useful.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Tie every loose ribbon to the porch rail as a windbreak",
+            "outcome": "The porch looks festive, though the ribbons flap directly into Mina’s cinnamon rolls.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Rooftops and Gutters",
+      "zone": "tower",
+      "locationName": "The Roofline at Number Seven",
+      "ambience": "afternoon",
+      "event": "The friends carry Tess’s ladder along the row, where icicles hang from the gutters like glass wind chimes and chimney smoke smells faintly of toast. Rafi spots bright tags snagged near number 7, while slushy leaves and a lost button clog the gutter below. From next door comes the unmistakable sound of children making a very enthusiastic paper chain.",
+      "recap": "The storm left eighteen wrapped gifts without labels, and the friends sorted the porch pile by paper while catching loose tags. Mina confirmed there are six paper patterns; by dusk, bright tags were visible above number 7 and a paper chain fluttered next door.",
+      "goal": "Follow a safe route along the roofline, search the gutters, and decode the damp tag clues.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Safe Rooftop Route",
+          "kind": "route",
+          "story": "Bright tags glint above the gutter, but the roofs and downspouts make a twisty little maze. Guide the friends along the safe route to number 7 without sending anyone onto a slippery dead end.",
+          "instructions": "Rotate or slide tiles to link Maple Row Porch to Bright Tags at Number 7 across the rooftop and gutter paths.",
+          "winText": "Connect the porch to the bright tags with an unbroken safe path.",
+          "scale2": "Use a smaller route board and reveal one safe tile.",
+          "scale6": "Work in three pairs, each checking a different section of the route; the timer is 15 seconds shorter.",
+          "meterReward": 12,
+          "why": "Bright tags glint above the gutter, but a safe path through the rooftop turns is needed to reach them.",
+          "data": {
+            "gridSize": 4,
+            "from": "Maple Row Porch",
+            "to": "Bright Tags at Number 7"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Gutter Sweep",
+          "kind": "hidden",
+          "story": "The gutter is a miniature winter junk drawer: slush, curled leaves, a button, and one very offended pinecone. Search carefully for the tags without mistaking every glittery thing for treasure.",
+          "instructions": "Tap the named objects in the cluttered gutter. Find at least three of eight: the four coloured tags matter most.",
+          "winText": "Spot at least three listed objects in the gutter clutter.",
+          "scale2": "Highlight one extra area and allow more search time.",
+          "scale6": "Divide the scene into three search zones; each pair checks one zone.",
+          "meterReward": 12,
+          "why": "The slushy gutter is crowded with winter clutter, and the friends need to search it carefully for tags.",
+          "data": {
+            "room": "Number Seven’s slushy rooftop gutter, crowded with curled leaves, icicles, a pinecone, and a mitten",
+            "items": [
+              {
+                "name": "bright paper tag",
+                "asset": "tag"
+              },
+              {
+                "name": "blue paper tag",
+                "asset": "tag"
+              },
+              {
+                "name": "red paper tag",
+                "asset": "tag"
+              },
+              {
+                "name": "gold paper tag",
+                "asset": "tag"
+              },
+              {
+                "name": "curled leaf",
+                "asset": "feather"
+              },
+              {
+                "name": "lost child’s mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "loose button",
+                "asset": "button"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 3
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Snow-Smudged Names",
+          "kind": "cipher",
+          "story": "The tags are damp, and their names have blurred into short coded messages. Rafi holds them near the lantern while Mina insists that the paper is not allowed to go anywhere near the cocoa.",
+          "instructions": "Decode the message with the given cipher to find the tag’s recipient. The tags point to the old oak and the children’s paper chain.",
+          "winText": "Decode the snow-smudged message and identify the recipient clue.",
+          "scale2": "Reveal the cipher method and one letter for free.",
+          "scale6": "Split into three pairs; each pair decodes a copy, then compare answers.",
+          "meterReward": 12,
+          "why": "The damp tags carry smudged names, so decoding them can point the friends towards the next part of their search.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "KIDS HAVE TAGS",
+            "hint": "Read the letters backward, word by word."
+          }
+        }
+      ],
+      "clue": "Four more tags are recovered, bringing the known total to eight. A mitten belongs to Bea, and Ollie and Bea have been collecting pretty papers to make a chain.",
+      "twist": "The children admit they have four tags woven into their paper chain and will trade them back. Beyond their window, Pip the magpie flits towards the old oak with something bright in her beak.",
+      "vote": {
+        "question": "What should the friends do before visiting Ollie and Bea?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Prepare a small, fair trade of sweets and stickers",
+            "outcome": "The children agree to hear an offer and promise not to tug the chain apart.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tess to explain that the tags belong to gifts",
+            "outcome": "Tess makes the case so persuasively that the children offer a discount in advance.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Challenge the children to a paper-chain length contest",
+            "outcome": "The chain wins by two metres; everyone laughs, and the negotiation takes longer.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Kids’ Collection",
+      "zone": "cottage",
+      "locationName": "Ollie and Bea’s Paper-Chain Parlour",
+      "ambience": "afternoon",
+      "event": "Ollie and Bea’s front room is strung with paper chains, star stickers, and one sock that nobody claims. They promise to return four tags for a “very reasonable offer,” while a kettle whistles and the smell of peppermint sweets fills the hallway. Outside, Pip lands on the old oak’s lowest branch and regards the whole negotiation like a tiny, feathered shopkeeper.",
+      "recap": "The friends found more tags on the roofline and learned that Ollie and Bea had gathered pretty papers for a chain. A snow-smudged message pointed towards the children, while Pip flew towards the old oak with something bright in her beak.",
+      "goal": "Make a fair offer to Ollie and Bea, free their tags from the paper chain, and earn their Christmas quiz’s bonus.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "A Very Reasonable Offer",
+          "kind": "mix",
+          "story": "Ollie and Bea will trade their four paper-chain tags for the exact treats they fancy. The kettle whistles, peppermint fills the hallway, and Pip watches from the oak like a tiny, feathered shopkeeper.",
+          "instructions": "Work out the three treats Ollie and Bea are describing and offer exactly those; leave the tempting extras behind.",
+          "winText": "Offer exactly the three treats the children have in mind to earn the four tags.",
+          "scale2": "With two players, reveal one requested item after the first choice and allow a second try.",
+          "scale6": "With six players, split into two teams to compare offers, then submit one shared choice.",
+          "meterReward": 12,
+          "why": "Ollie and Bea are willing to trade their chain tags, and a fair offer can bring the friends closer to the missing labels.",
+          "data": {
+            "prompt": "Ollie and Bea will swap their four paper-chain tags for a fair offer. Pick the three things they are describing.",
+            "clue": "Ollie: “Something cool as frost, striped like a barber’s pole.” Bea: “Something that smells of Christmas baking and goes crunch.” Both: “Something we can stick on the window that twinkles. Nothing to drink, nothing to tie, nothing to sew.”",
+            "ingredients": [
+              {
+                "name": "Peppermint sweet",
+                "asset": "candycane",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon biscuit",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Shiny star sticker sheet",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Red ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "Loose button",
+                "asset": "button",
+                "correct": false
+              },
+              {
+                "name": "Warm cocoa mug",
+                "asset": "mug",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Unhook the Paper Chain",
+          "kind": "sequence",
+          "story": "The four tags are woven into the chain like bright little flags, and one wrong tug could turn the children’s masterpiece into a paper avalanche. Bea taps out the safe sequence on the links with a mittened finger.",
+          "instructions": "Watch the paper-chain links glow, then repeat the growing sequence. It starts with two links.",
+          "winText": "Repeat the link pattern correctly through all three rounds and free the four tags.",
+          "scale2": "Use two rounds and allow an extra replay.",
+          "scale6": "Three pairs take turns repeating one round each; the timer is 15 seconds shorter.",
+          "meterReward": 15,
+          "why": "The tags are woven into the children’s paper-chain masterpiece, so the links must be released without causing a paper avalanche.",
+          "data": {
+            "instrument": "ornaments",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Kids’ Christmas Quiz",
+          "kind": "quiz",
+          "story": "With the tags safely free, Ollie and Bea offer a bonus round of questions, delivered with the seriousness of a championship quiz. A paper chain sways overhead every time the radiator clanks.",
+          "instructions": "Answer five multiple-choice Christmas questions. The children award bonus tags if the group gets at least four correct.",
+          "winText": "Answer at least four of the five questions correctly to earn bonus tags.",
+          "scale2": "Allow a shared hint on two questions.",
+          "scale6": "Split into two teams and agree on one answer per question.",
+          "meterReward": 15,
+          "why": "The children’s bonus quiz offers another chance to add tags to the friends’ recovered collection.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which plant is traditionally hung for a Christmas kiss?",
+                "options": [
+                  "Mistletoe",
+                  "Thistle",
+                  "Fern",
+                  "Basil"
+                ],
+                "answer": 0,
+                "explain": "Mistletoe is the traditional kissing plant."
+              },
+              {
+                "q": "What do people usually place at the very top of a Christmas tree?",
+                "options": [
+                  "A boot",
+                  "A star or angel",
+                  "A teapot",
+                  "A scarf"
+                ],
+                "answer": 1,
+                "explain": "A star or angel is a familiar tree-top decoration."
+              },
+              {
+                "q": "Which spice gives gingerbread its name?",
+                "options": [
+                  "Pepper",
+                  "Ginger",
+                  "Saffron",
+                  "Mustard"
+                ],
+                "answer": 1,
+                "explain": "Ginger is the defining spice in gingerbread."
+              },
+              {
+                "q": "In the song “Jingle Bells,” what kind of sleigh is mentioned?",
+                "options": [
+                  "A one-horse open sleigh",
+                  "A blue tandem sleigh",
+                  "A silver moon sled",
+                  "A little wooden cart"
+                ],
+                "answer": 0,
+                "explain": "The song names a one-horse open sleigh."
+              },
+              {
+                "q": "Which evergreen decoration is commonly hung on a door?",
+                "options": [
+                  "A wreath",
+                  "A ladle",
+                  "A pillow",
+                  "A lantern"
+                ],
+                "answer": 0,
+                "explain": "A wreath is commonly hung on a door."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        }
+      ],
+      "clue": "The four chain tags are back, bringing the recovered total to twelve. The children saw Pip fly towards the old oak carrying the remaining shiny tags.",
+      "twist": "At dusk, a glint appears high in the oak’s tangled branches: Pip’s nest is dressed with the last loose tags. A tiny scrap of brown paper is tucked beside it, tied with red thread.",
+      "vote": {
+        "question": "What should the friends bring to negotiate with Pip?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Foil, bright buttons, and a length of tinsel",
+            "outcome": "The shiny, harmless offerings are packed in a little basket for the magpie.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "A handful of plain brown paper",
+            "outcome": "Pip examines it, rejects it, and uses the basket as a temporary nest decoration.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Ask June for a story about what magpies like",
+            "outcome": "June shares a useful tale about Pip’s fondness for glints, buttons, and shiny foil.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Old Oak Tree",
+      "zone": "forest",
+      "locationName": "Pip’s Lantern-Lit Oak",
+      "ambience": "dusk",
+      "event": "The old oak’s branches creak softly over the shared gardens, each twig edged with frost and each lantern making the snow glow honey-gold. Pip watches from her nest, where bright tags flutter between twigs like a very small, very opinionated bunting display. June recognises the red thread on the scrap of brown paper—but keeps her smile to herself for now.",
+      "recap": "A fair trade and careful work brought the friends the tags woven into Ollie and Bea’s chain, bringing the recovered total to twelve. The children had seen Pip heading for the oak, and at dusk her nest glinted with loose tags beside a scrap of brown paper and red thread.",
+      "goal": "Trade Pip shiny offerings, reach her nest safely, and use the week’s clues to fill the Gift Grid.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Pip’s Shiny Swap",
+          "kind": "mix",
+          "story": "Pip will trade the tags for things that catch the light, not things that crumble or smell delicious. The friends lay out a tidy offering while Tess mutters, “At least this shop has no queue.”",
+          "instructions": "Choose the three items Pip would treasure from the offerings. Tess’s bird notes rule out everything else.",
+          "winText": "Offer exactly the three things Pip would treasure to earn the nest tags.",
+          "scale2": "Reveal one rejected offer and allow an extra attempt.",
+          "scale6": "Split into three pairs to evaluate the offerings, then make one agreed trade.",
+          "meterReward": 15,
+          "why": "Pip’s nest holds more tags, and a thoughtful shiny offering gives the friends a friendly way to negotiate.",
+          "data": {
+            "prompt": "Offer Pip exactly three things in exchange for the nest tags.",
+            "clue": "Tess’s bird notes: “Pip only keeps things that catch the light. Nothing that crumbles, nothing that burns, and nothing soft—wool makes her sneeze.”",
+            "ingredients": [
+              {
+                "name": "Crumpled foil star",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Shiny buttons",
+                "asset": "button",
+                "correct": true
+              },
+              {
+                "name": "Silver tinsel strand",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "Peppermint cookie",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Wool mitten",
+                "asset": "mitten",
+                "correct": false
+              },
+              {
+                "name": "Candle",
+                "asset": "candle",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Branch-to-Nest Maze",
+          "kind": "maze",
+          "story": "The ladder reaches the oak’s lower branches, but the safest way to Pip’s nest follows a winding path of broad boughs. Rafi volunteers to narrate the climb, then is gently reminded that everyone needs both hands free.",
+          "instructions": "Walk through the branch maze to reach Pip’s nest without stepping off the safe path. Use the broad, snow-free branches as your route.",
+          "winText": "Reach the magpie’s nest safely through the oak branches.",
+          "scale2": "Use a smaller maze and provide one extra path highlight.",
+          "scale6": "Three pairs guide the climb in turns; shorten the timer by 15 seconds.",
+          "meterReward": 15,
+          "why": "The ladder reaches the lower branches, but the broad, safe boughs are the route to Pip’s nest.",
+          "data": {
+            "size": 7,
+            "goalName": "Pip’s Magpie Nest",
+            "goalAsset": "tag"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Gift Grid",
+          "kind": "match",
+          "story": "With all the tags gathered, the friends lay out the remaining gifts beneath the oak. June’s small clues—brown paper, red thread, a little oak leaf—start to make the last matches click into place.",
+          "instructions": "Match each tag or wrapping clue to its gift using the habits on the shared board. No opening parcels.",
+          "winText": "Match all six wrapping clues to the right givers on the Gift Grid.",
+          "scale2": "Use twelve gifts and reveal one free grid cell.",
+          "scale6": "Divide the full eighteen-gift grid among three pairs and compare any overlapping clues.",
+          "meterReward": 18,
+          "why": "With the tags gathered, the friends can compare them with wrapping clues on the shared board without opening gifts.",
+          "data": {
+            "theme": "The Maple Row Gift Grid: match each distinctive wrapping clue to its recipient",
+            "pairs": [
+              {
+                "a": "brown paper, red thread, tiny oak leaf",
+                "b": "June Wren"
+              },
+              {
+                "a": "crooked silver star bow",
+                "b": "Rafi Vale"
+              },
+              {
+                "a": "glitter tape and a tiny shop-stamp flourish",
+                "b": "Tess Nib"
+              },
+              {
+                "a": "red checks with a cinnamon-stick loop",
+                "b": "Mina Bell"
+              },
+              {
+                "a": "blue snowflakes and an unusually tidy bow",
+                "b": "The Neighbour who made the gift"
+              },
+              {
+                "a": "green stripes with a folded paper crane",
+                "b": "The friend who loves origami"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "All eighteen tags are recovered. One tag reads “To: Everyone”; the brown paper, red thread, and tiny oak leaf match June’s familiar wrapping, though she has not yet confirmed it.",
+      "twist": "The friends find the “To: Everyone” parcel tucked safely beneath the porch bench. Nobody remembers wrapping it, and the corner of its brown paper carries a faint pencil sketch of the old oak.",
+      "vote": {
+        "question": "How should the friends handle the mystery parcel?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it wrapped and use the week’s clues to solve it",
+            "outcome": "The no-peek rule holds; the group saves the surprise for the final gathering.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask June if the parcel looks familiar",
+            "outcome": "June smiles and says, “A good mystery deserves one more cup of tea.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Shake it gently and guess from the sound",
+            "outcome": "It makes a soft clunk, and Mina bans parcel shaking for the remainder of the evening.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Christmas Day Exchange",
+      "zone": "hall",
+      "locationName": "Maple Row’s Garden of Lights",
+      "ambience": "night",
+      "event": "Christmas Day arrives beneath strings of fairy lights, with hot cider steaming beside the garden gate and frost glittering on every hedge. The eighteen gifts sit beneath the old oak, each tag ready to be checked, while Pip watches from a branch wearing one of the offered buttons like a medal. June brings a frame-sized parcel and says, “Well now—let’s see whether this street can solve its own present.”",
+      "recap": "At the oak, the friends recovered the remaining tags and began matching gifts using the clues gathered across Maple Row. They also found a wrapped “To: Everyone” parcel tucked beneath the porch bench, still unopened beneath its faint oak sketch.",
+      "goal": "Match every tag to its gift, check the clues together, and solve the riddle before the Christmas exchange begins.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Final Tagging",
+          "kind": "sort",
+          "story": "The gift swap is ready to begin, but the friends need every tag back on the right parcel before the cider cools. The wrapping clues are all on the shared board, and nobody gets to peek inside.",
+          "instructions": "Order the gifts by tag and wrapping evidence, following the list’s rule. You have two minutes.",
+          "winText": "Place all gifts in the correct tag order before time runs out.",
+          "scale2": "Use twelve gifts and add 60 seconds.",
+          "scale6": "Split the eighteen gifts across three two-player teams and shorten the timer by 15 seconds.",
+          "meterReward": 18,
+          "why": "The exchange is ready to begin, and the tags must be matched to the right wrapped parcels before the cider cools.",
+          "data": {
+            "prompt": "Sort the gifts in the order their tags were recovered: porch tags first, then rooftop tags. Within each group, go alphabetically by the wrapping description (brown before crooked, gold before green).",
+            "items": [
+              "Porch tag gift: brown paper and red thread",
+              "Porch tag gift: crooked silver star bow",
+              "Porch tag gift: glitter tape",
+              "Porch tag gift: red checks",
+              "Rooftop tag gift: blue snowflakes",
+              "Rooftop tag gift: gold stars",
+              "Rooftop tag gift: green stripes"
+            ]
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Who Swapped a Tag?",
+          "kind": "fib",
+          "story": "One tag has been found on the wrong gift, and a tiny bow-shaped clue suggests somebody has been having harmless fun. The friends compare statements with the week’s evidence before deciding whether to crown a Bow Bandit.",
+          "instructions": "Find the one lie using this week’s clues. No Trickster? Treat it as a friendly guessing game.",
+          "winText": "Spot the one statement contradicted by the clues; there is exactly one lie.",
+          "scale2": "Reveal one relevant clue before voting.",
+          "scale6": "Discuss in two teams, then make one shared accusation.",
+          "meterReward": 18,
+          "why": "Comparing the statements with the week’s clues helps the friends settle a harmless tag mix-up fairly.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mina Bell",
+                "statement": "The mystery parcel is wrapped in brown paper, tied with red thread, and marked with an oak leaf.",
+                "isLie": false
+              },
+              {
+                "name": "Rafi Vale",
+                "statement": "The wind carried the bright tags towards number 7’s roof.",
+                "isLie": false
+              },
+              {
+                "name": "Tess Nib",
+                "statement": "The children returned their four tags after trading for sweets and star stickers.",
+                "isLie": false
+              },
+              {
+                "name": "June Wren",
+                "statement": "I have never wrapped anything in brown paper or red thread.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The single lie is June’s: the friends have already matched her brown paper, red thread, and tiny oak-leaf wrapping style, and she made the “To: Everyone” parcel. If a secret Trickster is enabled, the misplaced tag and its little bow reveal the prank; the Trickster wears a giant bow and the group gains 10 Gift Spirit."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Gift for Everyone",
+          "kind": "riddle",
+          "story": "The last parcel waits beneath the oak, its paper warm from the lanterns and its red thread tied in a careful square knot. June stands nearby with the expression of someone who has been waiting all week to hear the right answer.",
+          "instructions": "Solve the riddle using the wrapping clues and the neighbourhood story. Type the name of the person who made the gift for everyone.",
+          "winText": "Name the giver correctly in no more than two guesses.",
+          "scale2": "Offer one gentle hint after the first guess.",
+          "scale6": "Let each pair discuss a possible answer, then submit one shared guess.",
+          "meterReward": 20,
+          "why": "The last parcel’s wrapping and neighbourhood story hold the key to identifying its giver without spoiling the surprise inside.",
+          "data": {
+            "riddle": "I wear brown leaves though I have none, red thread though I cannot sew. I hold a picture of the friends who make this street a home. Who wrapped me?",
+            "answer": "June Wren",
+            "accept": [
+              "june wren",
+              "june",
+              "the oldest neighbour",
+              "oldest neighbour",
+              "june the neighbour",
+              "oldest neighbor"
+            ],
+            "hint": "Look for the neighbour who used brown paper, red thread, and an oak leaf."
+          }
+        }
+      ],
+      "clue": "The mystery gift is from June, Maple Row’s oldest neighbour: inside is a framed photograph of all the friends together beneath the old oak, taken at last year’s Christmas swap.",
+      "twist": "Pip leaves a shiny button on the doorstep, then flaps away with a stolen ribbon loop like a victory sash. The friends exchange gifts under the lights, pass around hot cider, and agree the button belongs on the frame—not in Tess’s emergency tin.",
+      "vote": {
+        "question": "How should the friends finish the gift swap?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give June the first look at the framed photo",
+            "outcome": "June laughs, the friends crowd into the picture, and the garden fills with happy chatter.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Let Pip choose which ribbon becomes her nest decoration",
+            "outcome": "Pip selects the brightest one and receives a polite round of applause.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Take one last group photo with the mystery gift",
+            "outcome": "Rafi’s timer goes off too early, catching everyone mid-cider sip; the photo is perfect anyway.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the tags recovered, the Gift Grid solved, and Gift Spirit at 70 or higher, every parcel goes to its intended friend. June’s framed photograph becomes the centrepiece of the garden party, and the friends begin their Christmas swap beneath the oak’s warm fairy lights.",
+    "softLoseText": "A few parcels land in the wrong hands, but nobody opens anything by mistake. The friends swap the gifts back with laughter, share the cider, and award themselves the Happy Mix-Up badge for the most joyfully confusing gift exchange on Maple Row."
+  },
+  "rewards": [
+    "Gift Tag ornament",
+    "Magpie companion",
+    "Tag Master badge",
+    "Bow Hat cosmetic",
+    "Golden Gift Box (perfect run)"
+  ]
+}

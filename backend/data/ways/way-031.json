@@ -1,0 +1,834 @@
+{
+  "id": 31,
+  "title": "The Letter Beneath the Snow",
+  "theme": "light",
+  "tagline": "A lost Christmas wish, a trail of postmarks, and a band of friends determined to get one small envelope home.",
+  "setting": {
+    "name": "Brindlewick",
+    "description": "A snug mountain village where friends gather for a Christmas gift swap and a shared supper. The old post room, lantern-lit market, pine trail, frozen lake and bell tower all feed into the village’s one delightfully unreliable sorting machine."
+  },
+  "hook": "Somewhere in Brindlewick, under a great deal of snow, there is a letter that smells faintly of cinnamon. Young Juniper Vale wrote it for the friends’ Christmas wish-reading. It was going to her faraway grandmother and it was all about a wooden toy train, and on the morning of the gift swap it vanished from the post room. Its trail runs through a clattering sorting machine, a torn postmark and a snowdrift that has kept it cold but safe. Find it, thaw it gently, and help the whole village turn Juniper’s wish into a gift before the party.",
+  "premise": {
+    "who": "You and your friends have gathered in Brindlewick for a Christmas gift swap and shared supper, where the old post room’s sorting machine is about as dependable as a mitten with one thumb. When Juniper Vale’s wish-letter vanishes, your cosy village visit becomes a five-day search.",
+    "stakes": "If the letter stays lost, Juniper’s Christmas wish may miss its chance to become a gift before the village gathering. The swap and supper can still happen, but the friends are hoping for a happier, more timely surprise.",
+    "goal": "Spend five days following the letter’s trail through Brindlewick, from post-room bustle to snowbound paths. Help Juniper’s wish make its way home in time for Christmas."
+  },
+  "cast": [
+    {
+      "name": "Juniper’s grandmother",
+      "who": "Juniper’s faraway grandmother is helping make the gift Juniper hopes to give her for Christmas."
+    }
+  ],
+  "palette": {
+    "sky": "#B9D9E8",
+    "accent": "#B7473E",
+    "glow": "#F6C96B"
+  },
+  "meter": {
+    "name": "Christmas Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Postmarks",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "envelope-sleuth",
+      "name": "Envelope Sleuth",
+      "ability": "Once per day, ask for a free hint on any activity; it arrives as a helpful postmark annotation.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who like spotting the one detail everyone else missed.",
+      "storyRole": "You’re the friend who spots the detail tucked in the corner—the crooked stamp, the odd little mark, the clue everyone else nearly missed. That sharp eye matters when a letter’s trail winds through Brindlewick."
+    },
+    {
+      "id": "village-correspondent",
+      "name": "Village Correspondent",
+      "ability": "Ask three extra NPC questions each day; everyone loves a good post-room chat.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who enjoy talking to the locals and comparing stories.",
+      "storyRole": "You’re the group’s genial question-asker, the one who can turn a quick errand into a proper post-room chat. Your knack for getting people talking helps the friends compare what they’ve heard."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Christmas Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group warm when a puzzle gets chilly.",
+      "storyRole": "You’re the friend who knows a warm mug and a steady pause can rescue a chilly mood. When the search gets tangled, you help the group regroup with the cosiest tool in Brindlewick."
+    },
+    {
+      "id": "board-archivist",
+      "name": "Board Archivist",
+      "ability": "Pin a private note or photo of any clue to the shared board for the group to review.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who remember the small details and like keeping evidence tidy.",
+      "storyRole": "You’re the friend who remembers where the tiny details belong, keeping the group’s notes and pictures tidy. As the letter’s route takes shape, your careful record helps everyone look back together."
+    },
+    {
+      "id": "chime-conductor",
+      "name": "Chime Conductor",
+      "ability": "Double the Christmas Cheer reward from a sequence, rhythm, or catch activity once per day.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and quick timing.",
+      "storyRole": "You’re the friend with an ear for a beat and a knack for getting everyone in time. That musical sense suits a village where sorting machines, tower bells, and workshop wheels all have their own rhythm."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and reveal one extra hidden object highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like exploring every corner and taking their time.",
+      "storyRole": "You’re the group’s careful explorer, happiest checking the edges of a path and peering into every corner. Your patience is useful when Brindlewick’s clues are scattered through snug rooms and snowy places."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "The Letter Writer",
+      "personality": "Bright, earnest, and quietly determined; she folds every note into a tiny paper bird, and names each bird after whoever it’s for.",
+      "speechStyle": "Careful little bursts that keep revising themselves. Sample: “I’m quite sure—well, almost quite sure—it was right here. Ninety per cent. Eighty. Quite sure.”",
+      "knowledge": "Wrote the letter at the post-room desk and remembers drawing a blue train on its flap. She last saw it beside the brass sorting tray. She loves talking about her grandmother’s workshop, which smells of pine shavings and peppermints, and where every toy has a tiny signature carved underneath.",
+      "secret": "She slipped a cinnamon biscuit into the envelope as a surprise, then worried the whole thing might smell like a bakery.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Juniper Vale writes careful little notes, folds each one into a tiny paper bird, and names the bird after whoever it’s for. Right now she’s in the Candlewick Post Room, doing her very best to keep her Christmas wish on course.",
+      "wants": "She wants her letter to reach her grandmother in time for the Christmas gift swap and hopes her wish can become a gift.",
+      "look": {
+        "kind": "human",
+        "primary": "#D98369",
+        "secondary": "#4E7355",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "marlow-tikk",
+      "name": "Marlow Tikk",
+      "title": "Postmaster and Sorter-Tinkerer",
+      "personality": "Proud of his ingenious sorting machine, which has a habit of sorting his lunch into the wrong drawer. Uses the same oilcan as the machine and suspects it of taking more than its share.",
+      "speechStyle": "Precise, with a little mechanical flourish. Sample: “Tick, clack, and—usually—correct! Today, somewhat less usually. Clack.”",
+      "knowledge": "The letter entered the machine at the cottage post room, passed the blue-town chute, then jammed at the outgoing flap. A torn corner bearing a blue train mark points to Brindlewick’s lake route. He will grumble, fondly, that last Christmas the sorter delivered a fruitcake to the bell tower and the magpie has never been the same.",
+      "secret": "He has been quietly mending the squeaky bell inside his invention with a dab of plum jam; it now smells festive.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Marlow Tikk is Brindlewick’s clockwork postmaster and the proud inventor of its sorting contraption, which mostly works and keeps posting his lunch into the wrong drawer. He shares an oilcan with the machine and suspects it of taking more than its fair share. “Tick, clack, and—usually—correct!”",
+      "wants": "He wants the village’s sorting machine to do its job and hopes the Christmas post keeps moving.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#77918B",
+        "secondary": "#C69A55",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pippa-quill",
+      "name": "Pippa Quill",
+      "title": "Market Postcard Seller",
+      "personality": "A fast-talking collector of stamps, stories, and other people’s forgotten mittens. Has a stamp from every village within three valleys and one, she insists, from the moon.",
+      "speechStyle": "Rhymes when excited. Sample: “A stamp, a stamp, a clue to camp! Ooh—a smudge, a fudge, a terrible grudge!”",
+      "knowledge": "Blue-train marks belong to Brindlewick’s lake route. She saw a torn envelope scrap caught on a market parcel basket after a gust blew through the square. She trades gossip freely: Auntie Brin has been squirrelling away wood offcuts all autumn, and Tamsin chalks her fastest delivery time on her own front door.",
+      "secret": "She keeps a card addressed to herself in her apron because she likes receiving mail, even when she wrote it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pippa Quill sells postcards in Tinselhook Market Square and collects stamps, stories and other people’s forgotten mittens. She has a stamp from every village in three valleys, plus one she swears came from the moon, and when she gets excited she rhymes: “A stamp, a stamp, a clue to camp!”",
+      "wants": "She wants a lively Christmas market full of good stories, cheerful shoppers, and postcards worth keeping.",
+      "look": {
+        "kind": "human",
+        "primary": "#B7473E",
+        "secondary": "#E8C977",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "Lake-Lane Courier",
+      "personality": "Calm, capable, and mildly competitive about walking on icy paths. Chalks her fastest Lake Lane delivery time on her front door and rubs it out only to write a better one.",
+      "speechStyle": "Short, practical sentences, followed by a satisfied “There.” Sample: “Ice is just floor with opinions. Step there. Not there. There.”",
+      "knowledge": "Her route goes from the market to the lake footbridge. On the stormy evening, she saw a cream envelope tumble from a parcel sled into a drift beside the pine trail.",
+      "secret": "She practises balancing parcels on her head and once delivered a loaf of bread that way without anyone noticing.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Tamsin Reed walks the courier paths around Brindlewick, calm and practical and quietly competitive about icy ground. Her fastest Lake Lane time is chalked on her own front door, and after a good brisk walk she always finishes with a satisfied “There.”",
+      "wants": "She wants everyone to travel safely on the winter routes and worries about ice making a simple delivery into an adventure.",
+      "look": {
+        "kind": "human",
+        "primary": "#477A8C",
+        "secondary": "#E7E0D0",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "The Bell-Tower Magpie",
+      "personality": "Curious, dramatic, and very fond of shiny buttons; entirely harmless. Does a flawless impression of the sorting machine and uses it to confuse Marlow.",
+      "speechStyle": "Mimics interesting sounds, then adds a disclaimer. Sample: “Clank-clank-whirrr-DING! Mine? No. Borrowed? Maybe.”",
+      "knowledge": "He saw the sorter’s outgoing flap kick a letter towards the lake lane. The snowdrift beside the pine trail is where the cream envelope disappeared.",
+      "secret": "He has a nest of shiny buttons in the tower eaves, none of which belong to the post room. Probably.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Nettle, the Bell-Tower Magpie, loves shiny buttons and sound effects, and his impression of the sorting machine is so good that Marlow has twice gone to fix it. He always finishes with, “Mine? No. Borrowed? Maybe.” The ledges of Bellglass Tower are lined with his “borrowings.”",
+      "wants": "He wants the tower to stay an interesting place to perch and hopes the Christmas bustle provides a few good sounds to copy.",
+      "look": {
+        "kind": "animal",
+        "primary": "#343B44",
+        "secondary": "#D6B55D",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "auntie-brin",
+      "name": "Auntie Brin",
+      "title": "Village Mender and Gift-Maker",
+      "personality": "Warm, shrewd, and impossible to surprise with a torn seam or a weak excuse. Has darned half the village’s socks and can recognise each pair by the stitching.",
+      "speechStyle": "Affectionate instructions. Sample: “Now, dear, gently does it. Paper is like people: warm it slowly and it forgives you.”",
+      "knowledge": "The letter can be thawed safely between dry wool and warm air; no flame, hot water, or direct heater. Juniper’s requested gift is a wooden toy train with a blue engine and three green carriages.",
+      "secret": "She has been saving smooth little wood offcuts for Juniper’s grandmother to use in the gift.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Auntie Brin mends things and makes gifts, and her eye for a weak seam is famous. Half of Brindlewick’s best-loved scarves have been through her hands at least once, and she can tell whose socks are whose from the darning. Her instructions are always affectionate: “Now, dear, gently does it.”",
+      "wants": "She wants the village’s Christmas gifts to be made with care and worries that hurried hands can spoil a good piece of work.",
+      "look": {
+        "kind": "human",
+        "primary": "#8C5B49",
+        "secondary": "#E5B775",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Mistletoe Menace",
+    "pranks": [
+      "Moves one harmless post-room label to the wrong hook and leaves a note saying, “The hooks have been promoted.”",
+      "Adds tiny paper moustaches to the faces on old postcards.",
+      "Replaces the group’s clue-board heading with “Extremely Official Biscuit Evidence” for one round."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Post Tray",
+      "zone": "cottage",
+      "locationName": "The Candlewick Post Room",
+      "ambience": "morning",
+      "event": "Frost feathers the little windows, and the post-room stove gives off a cinnamon-and-woodsmoke smell. Juniper finds the brass tray empty where her letter should be; Marlow’s sorting machine answers with a guilty-sounding clank. A paper bird on the desk bears one blue pencil mark: a tiny train.",
+      "goal": "Find where Juniper last saw her letter and gather the friends around a hopeful search.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Where Did Juniper Last See It?",
+          "kind": "riddle",
+          "story": "Juniper remembers a blue train on the envelope and a warm patch of sunlight falling across the post room. She has one more clue, but it’s tucked into a rhyming note.",
+          "instructions": "Solve the riddle and type the place where Juniper last saw the letter. A single word is enough.",
+          "winText": "Name the spot where the letter was last seen.",
+          "scale2": "For 2 players, the riddle hint is available immediately.",
+          "scale6": "For 6 players, take turns proposing answers; the group gets one shared final entry.",
+          "meterReward": 8,
+          "why": "Juniper’s memory of where she was writing gives the search its first steady starting point.",
+          "data": {
+            "riddle": "I have four legs but never roam; by me a letter left its home. Beside the tray, beneath the light—where did Juniper last see her writing tonight?",
+            "answer": "desk",
+            "accept": [
+              "desk",
+              "the desk",
+              "writing desk",
+              "post desk"
+            ],
+            "hint": "It is furniture in the post room, not a route or a machine."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Post Room’s Other Clues",
+          "kind": "hidden",
+          "story": "The room is a cheerful mess: twine curls around a cocoa mug, and the lanterns sway whenever the sorter coughs. Find the objects that might tell you what happened to Juniper’s mail.",
+          "instructions": "Search the cluttered room and tap the named objects. Find at least 5 of the 7 objects to win.",
+          "winText": "Find five clues hidden in the post-room clutter.",
+          "scale2": "For 2 players, reveal one extra object highlight and allow more search time.",
+          "scale6": "For 6 players, split into two search teams; add extra clutter and use a shorter timer.",
+          "meterReward": 10,
+          "why": "The busy post room holds the everyday objects and details that may help the friends understand the letter’s journey.",
+          "data": {
+            "room": "A busy village post room with a brass sorting machine, frosted windows, twine, parcels, a stove, and swaying lanterns.",
+            "items": [
+              {
+                "name": "Juniper’s blue-train-marked envelope flap",
+                "asset": "letter"
+              },
+              {
+                "name": "A brass sorting bell",
+                "asset": "bell"
+              },
+              {
+                "name": "A blue postmark stamp",
+                "asset": "tag"
+              },
+              {
+                "name": "A loose piece of red twine",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A cream mitten beside the tray",
+                "asset": "mitten"
+              },
+              {
+                "name": "A parcel marked LAKE LANE",
+                "asset": "present"
+              },
+              {
+                "name": "A jam-smeared machine lever",
+                "asset": "gear"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Note for the Missing Letter",
+          "kind": "pitch",
+          "story": "Juniper’s shoulders droop, so the friends decide to leave a hopeful message with the empty tray. The stove pops, as if it approves of kind words.",
+          "instructions": "Encourage Juniper and say why her letter matters. Mention finding or protecting it.",
+          "winText": "Write a kind, hopeful note of at least five words.",
+          "scale2": "For 2 players, a sincere two-sentence note is enough; no extra criteria are added.",
+          "scale6": "For 6 players, each player contributes a phrase and the group assembles one shared note.",
+          "meterReward": 7,
+          "why": "A kind note lets the friends show Juniper they are on her side while the tray is still empty.",
+          "data": {
+            "prompt": "Write a hopeful note to Juniper about finding her letter before the Christmas gathering.",
+            "criteria": "Judge for kindness, hope, and a clear wish to find or keep the letter safe. Mention Juniper or the letter.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "Juniper last saw the letter beside the brass sorting tray. The envelope bore a blue train mark, and a parcel label points towards Lake Lane.",
+      "twist": "A gust rattles the windows. Marlow opens the sorter’s outgoing flap and finds a torn thread of cream paper caught on its edge. So the machine did send something out, only not to where it meant to. Up in the bell tower, Nettle gives a perfect, cheeky impression of the sorter’s clank.",
+      "vote": {
+        "question": "What should the friends do before closing the post room for the night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Marlow to show the sorter’s route",
+            "outcome": "Marlow demonstrates the levers, and the group records the blue-town chute.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the Lake Lane parcel label",
+            "outcome": "The friends mark a safe route towards the market and frozen lake.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let the Mistletoe Menace label the machine",
+            "outcome": "The prankster gives the sorter a paper moustache; everyone laughs, but the machine is no more helpful.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Sorter’s Song",
+      "zone": "market",
+      "locationName": "Tinselhook Market Square",
+      "ambience": "afternoon",
+      "event": "At the market, orange lanterns swing above stalls piled with apples, mittens, and parcels, while the air smells of toasted nuts. Marlow brings a sketch of the sorter, and Pippa recognises the blue train mark as the symbol for the lake route. Somewhere beneath the square, the old machine is still chiming its odd little tune.",
+      "recap": "Juniper’s wish-letter had vanished from the brass tray. A paper bird with a blue pencil train on it and a torn thread of cream paper caught in the sorter’s outgoing flap were all it left behind, and the machine looked very guilty indeed.",
+      "goal": "Trace the sorter’s route through the market and follow the blue-train lead towards Lake Lane.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Chime the Sorting Stages",
+          "kind": "sequence",
+          "story": "Marlow taps the sorter’s five stage-chimes: intake, stamp, blue chute, outgoing flap, and parcel sled. The machine plays a growing pattern, with one extra chime each round.",
+          "instructions": "Listen to the sequence and repeat it in order. Complete 3 rounds; the pattern begins with 2 chimes and grows by one each round.",
+          "winText": "Repeat all three growing chime patterns correctly.",
+          "scale2": "For 2 players, use 2 rounds and give a longer pause between chimes.",
+          "scale6": "For 6 players, split into teams that alternate repeats; keep all 3 rounds but shorten the pause.",
+          "meterReward": 12,
+          "why": "The sorter’s chimes give the friends a way to remember the stages along the letter’s route.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Match the Sorting Labels",
+          "kind": "match",
+          "story": "Pippa spreads recovered labels across a market crate, each smelling faintly of ink or gingerbread. Match each label to the destination or machine clue it belongs with.",
+          "instructions": "Drag each label to its unique matching destination or clue. Match all 5 pairs.",
+          "winText": "Match every sorting label to its correct destination or clue.",
+          "scale2": "For 2 players, show one completed example before play.",
+          "scale6": "For 6 players, split into two teams and give each team a different half of the pairs.",
+          "meterReward": 10,
+          "why": "Matching the labels helps the group connect familiar post-room clues with their places in Brindlewick.",
+          "data": {
+            "theme": "Marlow’s post-room labels and the route each one marks.",
+            "pairs": [
+              {
+                "a": "BLUE TRAIN",
+                "b": "Lake Lane chute"
+              },
+              {
+                "a": "BRASS BELL",
+                "b": "Sorter’s stamp stage"
+              },
+              {
+                "a": "CREAM ENVELOPE",
+                "b": "Juniper’s missing letter"
+              },
+              {
+                "a": "PARCEL SLED",
+                "b": "Outgoing flap’s next stop"
+              },
+              {
+                "a": "MARKET BASKET",
+                "b": "Where Pippa found a torn scrap"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Route the Missing Letter",
+          "kind": "route",
+          "story": "A chalk drawing on the market stones shows the sorter’s entry, two conveyor bends, and its outgoing flap. The friends must trace a continuous route to the Lake Lane parcel sled.",
+          "instructions": "Rotate or slide the path tiles to connect the entry to the outgoing sled chute. Reach the named destination without a broken path.",
+          "winText": "Connect the sorting entry to the Lake Lane parcel sled.",
+          "scale2": "For 2 players, begin with one tile already correctly oriented and allow extra time.",
+          "scale6": "For 6 players, assign each pair of players a section of the route and use a shorter timer.",
+          "meterReward": 14,
+          "why": "Tracing the route shows how the sorter’s outgoing path leads towards the lake-side delivery run.",
+          "data": {
+            "gridSize": 4,
+            "from": "Sorter entry",
+            "to": "Lake Lane parcel sled"
+          }
+        }
+      ],
+      "clue": "The sorter sent the letter through the blue train chute towards Lake Lane. Pippa found a torn envelope scrap caught on a market parcel basket.",
+      "twist": "Nettle swoops down with a paper scrap in his beak, then drops it directly into Marlow’s cocoa. The ink runs just enough to reveal a curved blue line and the letters BR—then Nettle loudly imitates a kettle.",
+      "vote": {
+        "question": "Which lead should the friends pursue tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take the scrap to the bell tower for a closer look",
+            "outcome": "Nettle promises to inspect the tear marks from his high perch.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tamsin to retrace the lake courier path",
+            "outcome": "Tamsin agrees to walk the icy route at first light.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Put the scrap on the market noticeboard",
+            "outcome": "Pippa pins it up; a gust turns it into a tiny festive flag.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Blue Train Postmark",
+      "zone": "tower",
+      "locationName": "Bellglass Tower Loft",
+      "ambience": "fog",
+      "event": "Fog curls around Bellglass Tower, softening its bells to a sleepy hum. Nettle has arranged the envelope scraps on a windowsill between a feather and three stolen-looking buttons. Their torn edges fit together around a blue train postmark, though the words beside it have been written in some sort of mirror code.",
+      "recap": "At Tinselhook Market the friends chimed through the sorter’s stages, matched every label and traced the letter’s route to the Lake Lane parcel sled. Then Nettle swooped down and dropped a scrap into Marlow’s cocoa, where the ink ran into a blue curve and the letters BR.",
+      "goal": "Examine the scraps and postmarks carefully to confirm what the friends know about the letter’s route.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Decode the Torn Postmark",
+          "kind": "cipher",
+          "story": "The surviving scrap bears a short message in a simple mirror alphabet. The tower window reflects the letters backward, but the message is still readable once the code is solved.",
+          "instructions": "Decode the message using the stated cipher hint. Enter the decoded words; spaces separate the words.",
+          "winText": "Decode the full postmark message.",
+          "scale2": "For 2 players, show the first decoded letter as a free nudge.",
+          "scale6": "For 6 players, split the message into sections, then combine the decoded words.",
+          "meterReward": 12,
+          "why": "The torn postmark is the friends’ best chance to read the message hidden in its remaining letters.",
+          "data": {
+            "cipherType": "atbash",
+            "plaintext": "BLUE TRAIN BRINDLEWICK",
+            "hint": "In this mirror alphabet, A swaps with Z, B with Y, C with X, and so on."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Fit the Envelope Fragments",
+          "kind": "sort",
+          "story": "Auntie Brin’s old paper-mending board has room for four fragments. Each tear edge is described in the clues: the blue curve meets the straight edge, then the stamp corner, then the flap.",
+          "instructions": "Drag the fragments into the order that follows the described tear-edge sequence: blue curve, straight edge, stamp corner, flap.",
+          "winText": "Arrange the four fragments from the blue curve to the flap.",
+          "scale2": "For 2 players, show one edge connection before play.",
+          "scale6": "For 6 players, let each pair inspect one fragment, then agree on the order together.",
+          "meterReward": 10,
+          "why": "Matching the envelope’s torn edges helps the friends see how the scattered scraps belong together.",
+          "data": {
+            "prompt": "Order the envelope fragments by the matching tear edges: begin with the blue curve; its torn edge meets the straight edge, which meets the stamp corner, which leads to the flap.",
+            "items": [
+              "Blue curve fragment",
+              "Straight-edge fragment",
+              "Stamp-corner fragment",
+              "Flap fragment"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Postmark Proof",
+          "kind": "quiz",
+          "story": "Marlow and Pippa compare notes while the tower’s little heater clicks and the fog beads on the glass. Answer questions about what the group has learned so far to confirm the letter’s town and route.",
+          "instructions": "Choose the best answer for each of the 4 questions. You need 3 correct answers to pass.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "For 2 players, allow discussion and remove one clearly wrong option from each question.",
+          "scale6": "For 6 players, divide into pairs; each pair answers two questions before the group checks them.",
+          "meterReward": 12,
+          "why": "A shared review of the postmark and route keeps the group’s growing picture consistent.",
+          "data": {
+            "questions": [
+              {
+                "q": "What mark was on Juniper’s envelope?",
+                "options": [
+                  "A red mitten",
+                  "A blue train",
+                  "A green pinecone",
+                  "A silver bell"
+                ],
+                "answer": 1,
+                "explain": "Juniper remembered drawing a blue train on the flap."
+              },
+              {
+                "q": "Which route did the blue train mark indicate?",
+                "options": [
+                  "Bellglass Tower",
+                  "Pine Trail",
+                  "Lake Lane",
+                  "Market Square"
+                ],
+                "answer": 2,
+                "explain": "Pippa identified the blue-train mark as the lake route."
+              },
+              {
+                "q": "Where did Pippa find a torn scrap?",
+                "options": [
+                  "On a market parcel basket",
+                  "Inside the tower bell",
+                  "Under Juniper’s desk",
+                  "By the stove"
+                ],
+                "answer": 0,
+                "explain": "Pippa found the scrap caught on a market parcel basket."
+              },
+              {
+                "q": "What does the completed postmark say?",
+                "options": [
+                  "RED HILL MARKET",
+                  "BLUE TRAIN BRINDLEWICK",
+                  "NORTH WOOD STATION",
+                  "LAKE LANE ONLY"
+                ],
+                "answer": 1,
+                "explain": "The decoded scrap names the blue train and Brindlewick."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The recovered scraps confirm the blue train postmark and Brindlewick. Nettle saw the outgoing flap send the letter towards the lake lane and pine trail.",
+      "twist": "Tamsin returns from the first stretch of the trail with snow on her boots and a worried crease between her brows. She found a shallow parcel-shaped hollow beside a drift, but the snow is too deep to search safely in fading light.",
+      "vote": {
+        "question": "How should the search party prepare for the drift?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark the trail and return with careful tools",
+            "outcome": "Tamsin lays bright ribbon markers so nobody loses the path.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Auntie Brin for safe thawing advice first",
+            "outcome": "Brin promises warm wool and dry towels, never a flame.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Send Nettle to scout alone in the fog",
+            "outcome": "Nettle returns immediately with a button and a dramatic fog story.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Drift That Kept a Secret",
+      "zone": "forest",
+      "locationName": "Ribbonpine Trailhead",
+      "ambience": "blizzard",
+      "event": "Snow hushes the pines, and the friends’ lanterns sway like little gold moons in the wind. Tamsin recognises the parcel-shaped hollow beside a ribbon-marked drift; beneath the crust, something cream-coloured glimmers. Auntie Brin insists the letter must be warmed gently, not rushed—the paper is precious, and so is the wish inside.",
+      "recap": "Up in the foggy bell tower the friends cracked the mirror-written postmark, fitted the torn envelope back together and checked everything they knew. Tamsin came back from the trail with snow on her boots and a worried frown: she had found a parcel-shaped hollow in a drift that was too deep to search in the dark.",
+      "goal": "Search the marked drift carefully and prepare a gentle, paper-safe way to warm what you find.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Search the Snowdrift",
+          "kind": "dig",
+          "story": "The drift hides the letter beneath a field of soft snow tiles, with harmless buried branches and icy stones scattered nearby. The friends dig carefully, following the marked trail.",
+          "instructions": "Tap snow tiles on the grid to uncover the treasure, avoiding hazards. Find the frozen letter to win.",
+          "winText": "Uncover the frozen letter without wasting too many taps on hazards.",
+          "scale2": "For 2 players, use fewer hazards and highlight one safe tile near the trail marker.",
+          "scale6": "For 6 players, split the grid into sections and add a few hazards; use a shorter timer.",
+          "meterReward": 16,
+          "why": "The marked snowdrift is where the friends can search for the letter without losing their way in the winter weather.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "letter",
+            "treasureName": "Juniper’s frozen cream envelope",
+            "hazards": 5
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Count the Cream Envelopes",
+          "kind": "count",
+          "story": "Several frost-covered parcels have tumbled from the drift, and the snow has made their colours look nearly alike. Count the genuine letter envelopes among the decoy parcels.",
+          "instructions": "Count the letter envelopes in the scene, ignoring the wrapped parcels. Enter the number you find.",
+          "winText": "Count the frost-covered letters correctly.",
+          "scale2": "For 2 players, reduce the clutter and give an extra look at the scene.",
+          "scale6": "For 6 players, split into teams and add more decoys while shortening the timer.",
+          "meterReward": 10,
+          "why": "Distinguishing letters from look-alike parcels helps the group make sense of what lies among the drift’s scattered post.",
+          "data": {
+            "asset": "letter",
+            "decoy": "present",
+            "question": "How many letter envelopes are visible among the parcels?",
+            "answer": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Gentle Thaw",
+          "kind": "mix",
+          "story": "Brin lays out dry wool, a warm mug, and a lantern set well back from the letter. She asks the friends to choose only the safe comforts that will warm the envelope slowly.",
+          "instructions": "Match Brin’s clue: dry wool, gentle warm air, a room-temperature board. Avoid hot water, open flame and direct heat.",
+          "winText": "Choose only the gentle, paper-safe comforts Brin describes; nothing that could scorch or soak the letter.",
+          "scale2": "For 2 players, Brin repeats the clue once before choices lock.",
+          "scale6": "For 6 players, each pair selects one safe item and the group rejects the tempting hazards.",
+          "meterReward": 14,
+          "why": "The envelope needs patient, gentle care if the friends are to protect both its paper and the wish inside.",
+          "data": {
+            "prompt": "Brin’s rule: use dry wool to protect the paper, gentle warm air to thaw it slowly, and a room-temperature board to keep it flat. Never use flame or hot water.",
+            "clue": "The safe method uses dry wool, gentle warm air, and a room-temperature board.",
+            "ingredients": [
+              {
+                "name": "Dry wool scarf",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Gentle warm air",
+                "asset": "lantern",
+                "correct": true
+              },
+              {
+                "name": "Room-temperature board",
+                "asset": "book",
+                "correct": true
+              },
+              {
+                "name": "Boiling kettle water",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "Open candle flame",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Ice-cold metal tray",
+                "asset": "gear",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The letter is recovered intact. Brin’s safe method begins to thaw it, and its blue train drawing matches Juniper’s memory.",
+      "twist": "A last icy corner comes free, and a little shower of cinnamon-biscuit crumbs falls out onto Brin’s table. Juniper goes pink to the ears. Then she reads the wish aloud: a wooden toy train with a blue engine and three green carriages. At the bottom it says, “Please let our friends help make it. They always make things merrier.”",
+      "vote": {
+        "question": "How should the friends spend the last evening before the gift swap?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Prepare the workshop and split the train-making jobs",
+            "outcome": "The group lays out safe tools, smooth wood, and green paint.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Juniper to tell the story behind the wish",
+            "outcome": "Juniper shares a memory of her grandmother’s tiny wooden trains.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Make a giant paper train for the noticeboard",
+            "outcome": "It looks splendid, though it blocks the post-room clock for a while.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Little Blue Engine",
+      "zone": "hall",
+      "locationName": "The Hearthlight Festival Hall",
+      "ambience": "aurora",
+      "event": "The rescued letter lies flat and dry on Auntie Brin’s worktable while green-and-gold aurora light ripples over the frosted hall windows. The friends gather wood, paint, wheels and a truly unreasonable number of tiny ribbons, and Brin opens a drawer of smooth offcuts she has been saving all autumn without telling anyone why. The gift swap is tonight, and the little train is still in pieces.",
+      "recap": "In a whirling blizzard the friends dug the letter out of the ribbon-marked drift, picked it out from among the frosty parcels and thawed it the way Auntie Brin showed them. It came out intact, crumbs and all, and Juniper read her wish aloud: a little blue engine and three green carriages, made by friends.",
+      "goal": "Work together on Juniper’s Christmas wish and bring the gift-swap day to a warm finish.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "One False Delivery Story",
+          "kind": "fib",
+          "story": "The helpers compare what they remember about the letter’s journey. One account contradicts the postmarks and clues the friends have collected.",
+          "instructions": "Find the one lying helper using the blue train postmark, the sorter route and Tamsin’s drift sighting.",
+          "winText": "Catch the one account that contradicts the postmark, the sorter route, and the drift sighting.",
+          "scale2": "For 2 players, show the relevant clue-board notes beside the statements.",
+          "scale6": "For 6 players, assign one statement to each player or pair, then vote on the lie.",
+          "meterReward": 16,
+          "why": "Comparing delivery stories with the clues the friends gathered helps put the letter’s long journey in order.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marlow",
+                "statement": "The blue-train letter went out towards Bellglass Tower, not Lake Lane.",
+                "isLie": true
+              },
+              {
+                "name": "Pippa",
+                "statement": "I found a torn cream scrap on a market parcel basket.",
+                "isLie": false
+              },
+              {
+                "name": "Tamsin",
+                "statement": "I saw a cream envelope tumble into the drift beside the pine trail.",
+                "isLie": false
+              },
+              {
+                "name": "Nettle",
+                "statement": "The outgoing flap sent the letter towards the lake lane.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Marlow’s claim is false: the blue-train postmark marked Lake Lane, the sorter route led to the parcel sled, and Tamsin saw the envelope fall beside the pine trail. Marlow confused the tower bell’s jam-repair delivery with the letter."
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Friends’ Workshop Chant",
+          "kind": "rhythm",
+          "story": "The workshop wheels need a steady beat to turn smoothly, and the hall’s old floorboards make excellent drums. Everyone joins the chant while the aurora shimmers beyond the windows.",
+          "instructions": "Tap along to the beat of “Blue Engine, Green Carriages.” Hit at least 10 of the 12 beats to power the final wheel fitting.",
+          "winText": "Tap in time for at least ten beats.",
+          "scale2": "For 2 players, allow a wider timing window and repeat the chant once.",
+          "scale6": "For 6 players, split the beats between two teams and use a slightly shorter timing window.",
+          "meterReward": 14,
+          "why": "A steady workshop chant gives the friends a shared rhythm as they work together on the train.",
+          "data": {
+            "song": "Blue Engine, Green Carriages",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Draw Juniper’s Wish",
+          "kind": "sketch",
+          "story": "Juniper describes the train as her grandmother did: a little blue engine, sturdy wheels, and three green carriages ready for an imaginary journey. The friends sketch the design together before the paint dries.",
+          "instructions": "Draw the requested gift. The judge looks for the key features in Juniper’s letter; include at least three to make the design recognizable.",
+          "winText": "Draw a wooden toy train with a blue engine, three green carriages, and wheels.",
+          "scale2": "For 2 players, the judge accepts any three of the listed features.",
+          "scale6": "For 6 players, each player draws one feature and the group combines them into a shared sketch.",
+          "meterReward": 16,
+          "why": "Sketching Juniper’s wish lets the friends agree on the little train they are making for her grandmother.",
+          "data": {
+            "subject": "Juniper’s wooden toy train for her grandmother",
+            "features": [
+              "A blue engine",
+              "Three green carriages",
+              "Wheels under the engine and carriages",
+              "A small chimney",
+              "A friendly, festive finish"
+            ]
+          }
+        }
+      ],
+      "clue": "The letter’s journey is fully explained: sorter, blue-train Lake Lane route, parcel sled, pine-trail drift. The recovered wish is now a finished wooden train.",
+      "twist": "The friends finish the train just as the cocoa is poured, and the hall gathers under the swaying lanterns for the gift swap. Then the door opens and lets in a gust of snow and a small woman in a peppermint-striped hat. It’s Juniper’s grandmother. “No letter came this year,” she says, “so I came to find out why.” Juniper gives her the little blue engine. Grandmother turns it over and finds Brin’s offcuts in it, the friends’ paint, and a faint smell of cinnamon, and she laughs until she has to sit down. The letter comes back to the friends with a fresh postmark: “DELIVERED BY FRIENDS.”",
+      "vote": {
+        "question": "What should the friends celebrate first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Juniper’s gift and the safe return of her letter",
+            "outcome": "The group raises cocoa mugs, and Christmas Cheer glows brighter.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Marlow’s sorter surviving another season",
+            "outcome": "Marlow gives a proud speech; the machine punctuates it with a sneeze-like clank.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Nettle’s suspiciously shiny button collection",
+            "outcome": "Nettle bows while the friends count buttons, and nobody asks where they came from.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 8 or more Postmarks and Christmas Cheer at 70 or higher, the lost letter is found, thawed and turned into a handmade gift, and its wish brings Juniper’s grandmother all the way to the party in person. The village celebrates with cocoa and music while the little blue train circles the Christmas tree. Pippa gets a postcard she didn’t write herself, from all of you.",
+    "softLoseText": "Auntie Brin and the friends still recover the letter and finish the train together, but the gift swap starts late. Juniper’s grandmother waits by the stove with cocoa and says, in the end, that a delayed surprise is still a lovely surprise, and that she’ll be expecting a letter next year, cinnamon included."
+  },
+  "rewards": [
+    "Blue Train Postmark badge",
+    "Ribbonpine Scarf cosmetic",
+    "Little Blue Engine shared hall decoration",
+    "Mistletoe Menace paper-moustache emote"
+  ]
+}

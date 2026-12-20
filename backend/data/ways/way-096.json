@@ -1,0 +1,794 @@
+{
+  "id": 96,
+  "title": "The Sealed Letters of 1888",
+  "theme": "dark",
+  "tagline": "Old friends, five days, and one Christmas truth buried beneath a century of frost.",
+  "setting": {
+    "name": "Bellweather Manor",
+    "description": "A shuttered lakeside manor where your group has gathered for a candlelit Christmas reunion. Frost feathers the windows from the inside, old toys tick in locked cabinets, and the frost itself remembers the family who celebrated here in 1888. They were never ghosts—every Bellweather moved on to a long, full life—but the house kept a shimmering echo of their one unfinished Christmas, still waiting for a truth nobody thought to say aloud."
+  },
+  "hook": "While sheltering from a sudden blue-white fog, your friends find a brass-bound box beneath the parlour settee, packed with sealed Christmas letters dated 1888. A warning on its lid says, KEEP THE LAST LETTER SEALED—but the moment you open the first, a translucent young woman appears in the window’s reflection and asks, “Did he ever come home?” The letters hint that one lie split a family, while the manor’s frost-echoes of that family have spent a century repeating different versions of the same Christmas. Find the original letter, tell the truth aloud, and reunite them before your own Christmas gathering becomes an evening of very awkward, very chilly silence.",
+  "premise": {
+    "who": "You and your friends have gathered at Bellweather Manor for a candlelit Christmas reunion, only to find a brass-bound box of sealed letters beneath the settee as blue-white fog curls at the windows.",
+    "stakes": "A century-old family rift—long since mended in real life, but never in the manor’s memory—is still whispering through its halls. If you leave the letters—and the truth they hold—unsettled, your Christmas reunion may end in a very chilly silence.",
+    "goal": "Across five days, follow the letters from the frosted parlour to the candlelit ballroom. Gather enough of the story to read the final letter aloud and help the family’s echoes find their way back to one another."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A3A",
+    "accent": "#664D91",
+    "glow": "#8FE9D5"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Letter Seals",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "whisper-listener",
+      "name": "Whisper-Listener",
+      "ability": "Once each day, hear a free hint from the manor’s murmuring walls on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "👂",
+      "bestFor": "Friends who love spotting the detail everyone else missed.",
+      "storyRole": "You’re the friend who catches the detail everyone else misses, especially when the manor’s walls murmur beneath the candlelight. Your knack matters when a clue is buried in the room’s whispers."
+    },
+    {
+      "id": "parlor-sleuth",
+      "name": "Parlour Sleuth",
+      "ability": "Ask three extra questions of NPCs each day; the answers are honest, if occasionally dramatic.",
+      "abilityKind": "chatter",
+      "emoji": "🕵️",
+      "bestFor": "Groups who want to interview every echo and neighbour.",
+      "storyRole": "You’re the group’s question-asker, happiest when an echo or neighbour has one more detail to share. Your knack matters when the family’s many accounts need patient, honest listening."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa-Keeper",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Teams who want a warm reset after a difficult puzzle.",
+      "storyRole": "You’re the friend who knows that a warm pause can rescue a cold afternoon—and usually brings cocoa to prove it. Your knack matters when the manor’s puzzles leave everyone needing a little comfort."
+    },
+    {
+      "id": "keepsake-curator",
+      "name": "Keepsake Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board for the group to revisit.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Friends who like collecting evidence and comparing details.",
+      "storyRole": "You’re the group’s collector of details, saving notes and images so a small clue won’t get lost in the fog. Your knack matters when the letters and keepsakes need to be compared together."
+    },
+    {
+      "id": "caroler",
+      "name": "Caroler",
+      "ability": "Once each day, double the Hearthlight reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🎵",
+      "bestFor": "Players who keep a beat and enjoy memory challenges.",
+      "storyRole": "You’re the friend who keeps a tune in your head and a steady beat in your hands. Your knack matters when the market chimes or a family carol needs everyone to find the rhythm."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Friends who like searching every nook and helping the team stay unhurried.",
+      "storyRole": "You’re the group’s careful searcher, happiest with a lantern in hand and every corner checked. Your knack matters when the fog hides small objects and the team needs time to look closely."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "The Appearing Letter-Writer",
+      "personality": "Earnest, lonely, and quick to apologise for things she never did; she worries at a silver locket when nervous.",
+      "speechStyle": "Soft questions, old-fashioned politeness, and the occasional startlingly modern joke she picked up from a century of overheard houseguests.",
+      "knowledge": "She wrote the opened letter and remembers waiting by the market postbox for her brother Elias, who never arrived.",
+      "secret": "She hid a second copy of her letter inside her locket because she feared the family would destroy it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "The manor’s frost-echo of a young woman with old-fashioned manners and a knack for startling modern jokes, Mara appears in the market square and asks you to hear her side of the family story.",
+      "wants": "This Christmas, Mara wants her story heard in her own words, not left to the family’s old version.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#B9D5E8",
+        "secondary": "#536A91",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "elias-bellweather",
+      "name": "Elias Bellweather",
+      "title": "The Snowbound Brother",
+      "personality": "Wry and restless; he taps a two-beat rhythm whenever anyone mentions the past.",
+      "speechStyle": "Dry remarks, clipped sentences, and a fond “well, that’s a pickle.”",
+      "knowledge": "He was sent away as a child and never received the Christmas telegram meant to bring him home.",
+      "secret": "The real Elias pressed a holly sprig from the market path in his diary and kept it for decades, half-certain Mara had written him off; his echo still smells faintly of holly.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Restless and wry, Elias has a habit of tapping out two beats when the past comes up; you’ll find him among the moonlit woods behind the manor.",
+      "wants": "This Christmas, Elias hopes to understand what became of the family he was separated from.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#7896C4",
+        "secondary": "#263454",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "agatha-bellweather",
+      "name": "Agatha Bellweather",
+      "title": "The Family Archivist",
+      "personality": "Precise, proud, and secretly sentimental; she dusts already-dusty books when uncomfortable.",
+      "speechStyle": "Formal declarations followed by a tiny, unguarded “oh dear.”",
+      "knowledge": "The family’s story blamed Mara for stopping Elias’s return, but the dates in the archive do not line up.",
+      "secret": "She altered the family tree in a ledger to hide that she was adopted; the family welcomed her, but she feared the truth would change that.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Formal in manner and precise with a book, Agatha is the family archivist you can meet at the manor, where she dusts already-dusty volumes when uneasy.",
+      "wants": "This Christmas, Agatha wants the family’s records treated with care and hopes the gathering can be a peaceful one.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#78618E",
+        "secondary": "#D4C6DE",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-tallow",
+      "name": "Pip Tallow",
+      "title": "The Toymaker’s Apprentice",
+      "personality": "Bubbly, nosy, and incapable of leaving a wind-up toy alone.",
+      "speechStyle": "Fast chatter, sound effects, and the catchphrase “and then it gets weirder!”",
+      "knowledge": "The manor’s letter box has a keyhole shaped like the old brass key; its lock was never magical.",
+      "secret": "Pip borrowed the key years ago to wind a toy soldier and forgot it in a flour tin—an innocent reason for the box to stay shut.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Fast-talking Pip Tallow is the manor’s bubbly toymaker’s apprentice; they are seldom far from the old toys, where a wind-up mechanism rarely stays untouched for long.",
+      "wants": "This Christmas, Pip wants the manor’s toys to keep everyone entertained—and, ideally, not to wind themselves into trouble.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#BA7B55",
+        "secondary": "#354D58",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "The Bellweather Sled Dog",
+      "personality": "A clever, patient dog who adores warm boots and considers every envelope a potential snack.",
+      "speechStyle": "Communicates with pointed looks, tail thumps, and extremely judgmental sneezes.",
+      "knowledge": "Juniper’s old pawprints lead to the buried telegram near the forest path; the envelope bears the post office’s arrival stamp.",
+      "secret": "She once stole a mitten from each guest and hid them in the same snowbank; she has no regrets.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "The Bellweather sled dog communicates in pointed looks and judgmental sneezes; Juniper is a patient companion who knows every snowy corner of the manor grounds by smell.",
+      "wants": "This Christmas, Juniper wants warm boots, friendly company, and no envelope left unattended long enough to become a snack.",
+      "look": {
+        "kind": "animal",
+        "primary": "#A77A56",
+        "secondary": "#F0D9B3",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "mr-wicks",
+      "name": "Mr. Wicks",
+      "title": "The Market Lamplighter",
+      "personality": "A kindly sceptic who finds every echo fascinating and every draught personally insulting.",
+      "speechStyle": "Low, measured sentences ending in “mark my words.”",
+      "knowledge": "His great-grandfather lit the market lamps in 1888, and the family lamp-log he still keeps records that, the night the letter was posted, the old lamplighter saw a messenger carry a telegram towards the manor.",
+      "secret": "He is afraid of the dark and has been carrying a tiny candle in his pocket for 40 years.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "The market lamplighter is a kindly sceptic who finds the manor’s echoes fascinating and draughts personally insulting; Mr. Wicks still lights the shuttered market’s lamps by hand, his great-grandfather’s lamp-log tucked in his coat.",
+      "wants": "This Christmas, Mr. Wicks hopes the market feels welcoming again and that its lamps keep shining through the cold.",
+      "look": {
+        "kind": "human",
+        "primary": "#476477",
+        "secondary": "#D0B889",
+        "accessory": "top-hat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Moves one button from a coat to a nearby snowman, leaving a tiny note that reads, “Your wardrobe has been promoted.”",
+      "Makes a toy soldier salute whenever someone says “evidence,” then insists it was already doing that.",
+      "Swaps two mugs so one bears a paper moustache and the other a label reading “Inspector Cocoa.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Box Beneath the Settee",
+      "zone": "cottage",
+      "locationName": "The Frosted Parlour",
+      "ambience": "fog",
+      "event": "Your friends push into Bellweather Manor as blue fog curls around the porch and presses its pale face to the windows. In the parlour, the hearth is cold but the cocoa on the side table still steams; beneath a settee, a brass box gives a single, impatient rattle. Its lid is furred with frost, and a card on top reads: KEEP THE LAST LETTER SEALED.",
+      "goal": "Search the frosted parlour, decipher the box’s warning, and work out what can open it.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The 1888 Inventory",
+          "kind": "hidden",
+          "story": "A brittle inventory has blown across the parlour floor, and its five listed objects are scattered among dust covers, toy parts, and one extremely suspicious cushion. Find them all before the fog fogs the whole room.",
+          "instructions": "Search the room for the five named objects, including the box of sealed Christmas letters.",
+          "winText": "Find all five inventory objects, including the sealed-letter box.",
+          "scale2": "For two players, reveal one object location and allow extra search time.",
+          "scale6": "For six players, split into two search teams; add two decoy objects and shorten the timer slightly.",
+          "meterReward": 8,
+          "why": "The scattered inventory points you through the parlour clutter towards the box at the heart of the gathering.",
+          "data": {
+            "room": "Frosted Parlour",
+            "items": [
+              {
+                "name": "sealed-letter box",
+                "asset": "letter"
+              },
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "cracked hand mirror",
+                "asset": "mirror"
+              },
+              {
+                "name": "red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "blue candle",
+                "asset": "candle"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Warning in the Frost",
+          "kind": "cipher",
+          "story": "The box’s warning has been scratched into the frost in a hand that trembles at the edges. The letters rearrange themselves whenever anyone breathes on them.",
+          "instructions": "Decode the scrambled message using the cipher clue. Enter the plaintext words in order.",
+          "winText": "Decode the full warning.",
+          "scale2": "For two players, show a second hint and give more time.",
+          "scale6": "For six players, split into small decoding pairs and use a shorter timer.",
+          "meterReward": 7,
+          "why": "The frost-scratched warning is your first clear instruction for handling the letters.",
+          "data": {
+            "cipherType": "symbols",
+            "plaintext": "KEEP THE LAST LETTER SEALED",
+            "hint": "Each strange mark stands for one letter; the repeated mark in the first two words is E."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Mirror’s Question",
+          "kind": "riddle",
+          "story": "A tall parlour mirror clouds over, then writes a riddle across its silvered glass. A little painted boy in the frame mouths the answer before the fog erases it.",
+          "instructions": "Read the rhyme and type the object that fits it. The answer is something in this parlour, not a person.",
+          "winText": "Name the object that opens the box.",
+          "scale2": "For two players, the mirror reveals the first letter after one guess.",
+          "scale6": "For six players, let each player offer one guess before the mirror gives a gentle nudge.",
+          "meterReward": 6,
+          "why": "The mirror’s riddle may point to the small object needed to open the box.",
+          "data": {
+            "riddle": "I have teeth but never bite; I turn in silence, out of sight. I open what is shut, yet I am not a door. What am I?",
+            "answer": "key",
+            "accept": [
+              "key",
+              "a key",
+              "brass key"
+            ],
+            "hint": "Look for a small object with teeth that turns in a lock."
+          }
+        }
+      ],
+      "clue": "The brass key opens the box. Inside, the first letter is from Mara Bellweather, dated December 22, 1888: “Elias, I am still waiting at the market postbox. I never sent you away.” Collect Letter Seal 1: Mara’s waiting letter.",
+      "twist": "At midnight the opened letter flutters shut by itself. A young woman appears in the window’s reflection, though the room behind you is empty. She whispers, “Did he ever come home?” and vanishes in a swirl of frost.",
+      "vote": {
+        "question": "What should the group do with the sealed letters tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep the box together by the hearth",
+            "outcome": "The box warms slightly, and the group agrees to open no more letters without reading each clue together.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Agatha to guard it",
+            "outcome": "Agatha accepts with great dignity, then admits she is afraid of the parlour mirror.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let the Button Bandit hide it",
+            "outcome": "The box is found inside a hat; the prank is harmless, but everyone spends ten minutes checking hats.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Voice at the Market",
+      "zone": "market",
+      "locationName": "The Shuttered Christmas Market",
+      "ambience": "night",
+      "event": "The market stalls stand shuttered beneath garlands glazed in ice, their painted signs clicking softly in the wind. Black envelopes drift down from the fog like slow moths, and a young frost-echo appears between the cocoa stand and a silent bell tower. “I’m Mara,” she says, watching the unopened letters in your hands. “Please don’t let them tell my story for me.”",
+      "recap": "In the parlour, you found a brass-bound box beneath the settee and a warning to keep the last letter sealed. Opening the first letter brought a young woman’s reflection to the window, asking whether someone ever came home.",
+      "goal": "Listen to the market’s voices and chimes, and piece together who wrote the opened letter.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Envelopes in the Fog",
+          "kind": "catch",
+          "story": "As Mara speaks, black envelopes whirl down from above while hard, glittering snowflakes tumble between them. The envelopes are harmless; the snowflakes are only icy splashes, but nobody wants one in their cocoa.",
+          "instructions": "Catch falling black envelopes and avoid the falling snowflakes. Move to collect the target number of envelopes before time runs out.",
+          "winText": "Catch 12 black envelopes without collecting snowflakes.",
+          "scale2": "For two players, lower the target to 8 and add 20 seconds.",
+          "scale6": "For six players, divide the sky into three lanes, raise the target to 18, and shorten the timer.",
+          "meterReward": 8,
+          "why": "The drifting envelopes draw you deeper into the market’s strange, letter-filled fog.",
+          "data": {
+            "catchItem": "letter",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Who Wrote the Letter?",
+          "kind": "quiz",
+          "story": "Mara’s words echo from the shuttered stalls, and Mr. Wicks, lighting the market lamps by hand, reads from his great-grandfather’s lamp-log: on the night the letter was posted, a messenger carried a telegram towards the manor. Put those facts and the opened letter together to identify the writer and the place she waited.",
+          "instructions": "Answer four questions using the letter and NPC clues.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "For two players, remove one incorrect option from each question and allow discussion time.",
+          "scale6": "For six players, split into teams to answer separate questions, then compare answers.",
+          "meterReward": 8,
+          "why": "The letter and the lamplighter’s recollection offer details to weigh against the family’s story.",
+          "data": {
+            "questions": [
+              {
+                "q": "Who wrote the opened letter?",
+                "options": [
+                  "Agatha",
+                  "Mara",
+                  "Pip",
+                  "Mr. Wicks"
+                ],
+                "answer": 1,
+                "explain": "The letter is signed by Mara and describes her waiting at the market."
+              },
+              {
+                "q": "Where was Mara waiting?",
+                "options": [
+                  "At the forest gate",
+                  "By the frozen lake",
+                  "At the market postbox",
+                  "In the manor tower"
+                ],
+                "answer": 2,
+                "explain": "Mara’s letter says she waited at the market postbox."
+              },
+              {
+                "q": "What does Mr. Wicks’s family lamp-log record that night?",
+                "options": [
+                  "A messenger carrying a telegram towards the manor",
+                  "Mara leaving town",
+                  "Elias burning a letter",
+                  "A toy soldier posting an envelope"
+                ],
+                "answer": 0,
+                "explain": "Mr. Wicks’s lamp-log records a messenger with a telegram."
+              },
+              {
+                "q": "What does the box warning ask you to do?",
+                "options": [
+                  "Burn the letters",
+                  "Keep the last letter sealed",
+                  "Send the box to the market",
+                  "Read only the last letter"
+                ],
+                "answer": 1,
+                "explain": "The card on the box says to keep the last letter sealed."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Name in the Chimes",
+          "kind": "sequence",
+          "story": "The market’s old chapel bell gives a soft, almost embarrassed ding; it is a bell for remembrance, not a warning. Its chimes repeat a pattern whenever Mara tries to say the name she cannot bear to speak.",
+          "instructions": "Listen to the growing chime pattern and repeat it in the same order. Complete four rounds, beginning with a two-chime pattern.",
+          "winText": "Repeat all four growing patterns correctly.",
+          "scale2": "For two players, use three rounds and replay each pattern once.",
+          "scale6": "For six players, have the group take turns calling out the next chime; use five rounds and a shorter replay interval.",
+          "meterReward": 9,
+          "why": "The repeating market chimes may give shape to a name that has been difficult to say.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The chimes resolve into “Elias.” Mara confirms he was her brother and says the family claimed she had driven him away. Collect Letter Seal 2: Mara’s signed letter and the name Elias.",
+      "twist": "For a breath, every market lantern burns upside down, flames pointing towards the snow. A second echoing voice answers from the forest: “I did come back.” Then the fog swallows the sound.",
+      "vote": {
+        "question": "Whose account should you follow up first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to tell the whole story",
+            "outcome": "Mara remembers a phrase from her last letter: “the green ribbon, not the red.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question Mr. Wicks about the messenger",
+            "outcome": "He recalls the telegram was stamped before the family claimed it had been sent.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Agatha to open the archive",
+            "outcome": "Agatha reluctantly agrees and reveals that several dates in the family ledger were recopied.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Snow Beneath the Story",
+      "zone": "forest",
+      "locationName": "The Moonlit Woods Behind the Manor",
+      "ambience": "aurora",
+      "event": "Juniper’s pawprints lead your friends through the moonlit woods, where snow-laden branches bow low like nosy old aunts. A green ribbon is knotted around one pine, and every few steps a toy soldier’s painted eyes seem to follow you. At a half-buried post, the frost-echo of Elias appears, rubbing his hands as if they are still cold from waiting.",
+      "recap": "At the market, you met Mara and learned that she had been waiting by the postbox; a second voice answered from the forest. The name in the chimes connected the letters to the Bellweather family, but the story of the separation remained unsettled.",
+      "goal": "Follow Juniper’s trail through the woods and put the scattered keepsakes, dates, and message in context.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Keepsakes and Connections",
+          "kind": "match",
+          "story": "The family left keepsakes along the woodland path, each beside a clue about the person it belongs to or the separation it remembers. Match each keepsake to its uniquely fitting letter clue.",
+          "instructions": "Drag each keepsake to the clue that identifies it. Pair all six correctly; each clue describes one distinct object or person.",
+          "winText": "Match all six keepsakes and letter clues.",
+          "scale2": "For two players, show one completed pair and allow extra time.",
+          "scale6": "For six players, split into three pairs and match two keepsakes each, then verify together.",
+          "meterReward": 9,
+          "why": "The woodland keepsakes link familiar objects to the people and events named in the letters.",
+          "data": {
+            "theme": "Bellweather family keepsakes and their clues",
+            "pairs": [
+              {
+                "a": "silver locket",
+                "b": "Mara’s letter says she kept a copy close to her heart"
+              },
+              {
+                "a": "brass key",
+                "b": "Pip says it fits the letter box"
+              },
+              {
+                "a": "green ribbon",
+                "b": "Mara’s note says it marked the postbox parcel"
+              },
+              {
+                "a": "toy soldier",
+                "b": "Elias tapped its two-beat marching rhythm"
+              },
+              {
+                "a": "blue candle",
+                "b": "Agatha’s archive records it on the 1888 table"
+              },
+              {
+                "a": "dog pawprint",
+                "b": "Juniper’s trail leads to the buried telegram"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Dates Under the Pines",
+          "kind": "sort",
+          "story": "Agatha’s copied ledger has blown apart in the woods, scattering dated Christmas events over the snow. Put the events in chronological order; the dates are printed plainly, even if the family’s version of them was not.",
+          "instructions": "Drag the events into date order, earliest first. Trust the printed years, not the family story.",
+          "winText": "Place all events in chronological order.",
+          "scale2": "For two players, reveal the earliest date and allow extra time.",
+          "scale6": "For six players, divide the list among pairs, then combine into one timeline with a shorter timer.",
+          "meterReward": 8,
+          "why": "The dates in the snowbound ledger can show how the family’s remembered sequence fits together.",
+          "data": {
+            "prompt": "Order these dated events from earliest to latest by the year and day printed in each item.",
+            "items": [
+              "December 20, 1888: Elias is sent to stay with an aunt",
+              "December 22, 1888: Mara writes that she is waiting for him",
+              "December 23, 1888: a telegram is sent towards Bellweather Manor",
+              "December 24, 1888: the market postbox is found empty",
+              "December 25, 1888: the family records that Elias never returned"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Telegram Under the Snow",
+          "kind": "dig",
+          "story": "Juniper sniffs at a drift beside the old post, then sits on it with the air of a dog who has solved the case and expects a biscuit. Beneath the snow, a sealed telegram waits in a rusted tin.",
+          "instructions": "Tap snow tiles on the 6-by-6 grid to uncover the telegram. Avoid the harmless icy patches; use the nearby clues to guide your search.",
+          "winText": "Find the buried telegram before uncovering too many icy patches.",
+          "scale2": "For two players, highlight one safe tile and reduce hazards to six.",
+          "scale6": "For six players, divide the grid into three search zones and add two hazards.",
+          "meterReward": 10,
+          "why": "The buried telegram may help explain what happened between the siblings and the manor.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "letter",
+            "treasureName": "Telegram addressed to Bellweather Manor",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The telegram is stamped December 23, 1888: “Elias, your sister Mara is waiting. Come home by the market path.” The family ledger’s claim that no message was sent is false. Collect Letter Seal 3: the telegram, proving Elias was invited home.",
+      "twist": "The forest fog parts around Elias, whose coat is dusted with snow that never melts. He smiles at Mara’s name, then flickers away before she can see him. Juniper trots after him carrying a mitten like a very small detective.",
+      "vote": {
+        "question": "What should you do with the telegram evidence?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Show it to Mara and Elias together",
+            "outcome": "Their voices briefly overlap; each realises the other had waited for a message that never arrived.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Let Agatha compare it with the ledger",
+            "outcome": "Agatha spots that the ledger’s ink is newer than the paper it describes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Juniper guard it",
+            "outcome": "Juniper lies across the telegram. The group accepts that the document is now under excellent security.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Writing on the Ice",
+      "zone": "lake",
+      "locationName": "The Frozen Lake and Old Boathouse",
+      "ambience": "dusk",
+      "event": "The frozen lake glows teal beneath the dusk sky, and the old boathouse groans as wind nudges its half-open door. Across the ice, a postbox stands beneath a lantern that sways without a breeze. Mara and Elias watch from opposite shores, each afraid the next letter will name the other as the liar.",
+      "recap": "In the moonlit woods, you found a telegram inviting Elias home, though the family record said no message had been sent. Elias appeared nearby, and the ledger’s dates no longer sat comfortably beside the evidence.",
+      "goal": "Bring the evidence across the ice and ask the echoes to compare their accounts before drawing conclusions.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Path Across the Lake",
+          "kind": "route",
+          "story": "A network of frozen paths connects the boathouse to the postbox, but several ice tiles have twisted out of alignment. Restore the route so the evidence can reach the echoes safely.",
+          "instructions": "Rotate or slide the tiles to link the boathouse to the frozen postbox.",
+          "winText": "Create a connected path from the boathouse to the postbox.",
+          "scale2": "For two players, start with two tiles already aligned and allow extra time.",
+          "scale6": "For six players, split into two groups working on mirrored sections, with a shorter timer.",
+          "meterReward": 10,
+          "why": "A safe route across the lake lets the group carry its evidence towards the waiting postbox.",
+          "data": {
+            "gridSize": 5,
+            "from": "Old Boathouse",
+            "to": "Frozen Market Postbox"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Fair Appeal",
+          "kind": "pitch",
+          "story": "The echoes are beginning to accuse one another, and their voices make the ice ring like a glass. Your friends can steady the moment with a short appeal for evidence before blame.",
+          "instructions": "Ask the echoes, calmly and kindly, to compare handwriting and evidence before accusing anyone.",
+          "winText": "Write at least 20 words that ask for a handwriting comparison and discourage blame before the evidence is checked.",
+          "scale2": "For two players, lower the minimum to 12 words and offer a sentence starter.",
+          "scale6": "For six players, each player contributes one sentence; keep the combined appeal under 80 words.",
+          "meterReward": 8,
+          "why": "A calm appeal can keep the echoes listening to one another while the letters are compared.",
+          "data": {
+            "prompt": "Speak to Mara and Elias: ask them to compare the letters before blaming each other, and remind them what the telegram proves.",
+            "criteria": "A gentle appeal for fairness; explicitly mentions comparing handwriting or letters; uses the telegram as evidence; avoids accusing either echo.",
+            "minWords": 20
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Looping Capital",
+          "kind": "sketch",
+          "story": "Mara remembers one detail from the unopened correspondence: “The liar always made the capital E curl back like a ribbon.” A frost-smeared sample appears on the lake, waiting for your friends to draw the distinctive letter.",
+          "instructions": "Draw a large uppercase E whose lower stroke loops like a ribbon.",
+          "winText": "Draw an uppercase E with a visible looping lower stroke.",
+          "scale2": "For two players, show a faint outline to trace and allow a second attempt.",
+          "scale6": "For six players, let everyone draw one attempt, then select the clearest sample for comparison.",
+          "meterReward": 9,
+          "why": "The distinctive capital E gives you a handwriting detail to examine alongside the correspondence.",
+          "data": {
+            "subject": "A capital E with a distinctive looping lower stroke",
+            "features": [
+              "recognizable uppercase E",
+              "three horizontal strokes",
+              "one vertical spine",
+              "lower stroke curls into a loop",
+              "loop resembles a ribbon"
+            ]
+          }
+        }
+      ],
+      "clue": "The recovered envelope samples show that the looping E belongs to the hand that copied the family ledger—not Mara or Elias. Agatha admits the ledger entries were recopied years later but insists she never changed the story. Collect Letter Seal 4: the handwriting description and the matched sample.",
+      "twist": "A dark shape glides beneath the lake ice, carrying a candle that burns upward. It stops under the postbox, taps twice, and leaves a reflection of a final letter—still sealed—on the water.",
+      "vote": {
+        "question": "How should you approach the final sealed letter?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Read it only after comparing every account",
+            "outcome": "The echoes agree to wait for the evidence, and the lake’s glow steadies.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Agatha to compare the handwriting herself",
+            "outcome": "Agatha agrees, though her hands shake; she asks everyone to stay beside her.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Open it immediately to end the suspense",
+            "outcome": "The seal holds fast, and the box gives a prim little click of disapproval.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Letter Read Aloud",
+      "zone": "hall",
+      "locationName": "Bellweather Manor’s Candlelit Ballroom",
+      "ambience": "aurora",
+      "event": "The ballroom doors swing wide onto a room full of swaying lanterns, polished floorboards, and candles whose reflections make a second, upside-down party beneath your feet. All the echoes gather around the last sealed letter as your friends bring the telegram and writing samples to the lectern. The fog outside lifts, revealing a sky bright with green aurora—and, at last, every echo can see the others clearly.",
+      "recap": "At the frozen lake, you urged Mara and Elias to compare letters rather than blame one another, and examined a distinctive looping capital E. A final sealed letter appeared in reflection beneath the postbox, waiting at the manor.",
+      "goal": "Bring everyone together in the ballroom, weigh the accounts, and read the final letter aloud.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "One Last Account",
+          "kind": "fib",
+          "story": "Each echo gives an account of the missing telegram and the copied ledger. One statement is contradicted by the telegram’s date, the handwriting sample, and the clues your friends collected.",
+          "instructions": "Find the single lie among four statements. Use the earlier evidence, not personalities.",
+          "winText": "Choose the one statement the handwriting evidence disproves.",
+          "scale2": "For two players, show the telegram date beside the statements and allow a second look at the handwriting clue.",
+          "scale6": "For six players, split into teams to test each statement against the evidence, then vote on one answer.",
+          "meterReward": 12,
+          "why": "The ballroom accounts must be considered against the telegram and handwriting evidence gathered over the earlier days.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "I wrote that I was waiting at the market postbox; I did not send Elias away.",
+                "isLie": false
+              },
+              {
+                "name": "Elias",
+                "statement": "I was sent away, and I never received the telegram inviting me home.",
+                "isLie": false
+              },
+              {
+                "name": "Mr. Wicks",
+                "statement": "My great-grandfather’s lamp-log says a messenger carried a telegram towards the manor on December 23.",
+                "isLie": false
+              },
+              {
+                "name": "Agatha",
+                "statement": "I never recopied the 1888 ledger, and the family’s story was written in Mara’s hand.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Agatha recopied the ledger and made the looping capital E identified in the samples. The telegram proves Elias was invited home; the family’s later account blamed Mara instead. Agatha changed the record to hide her own adoption, fearing the truth would make her feel less part of the family. She did not cause the separation, but her false version kept the siblings apart."
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Carol Between Them",
+          "kind": "rhythm",
+          "story": "Elias begins the old family carol, but the rhythm keeps slipping as the echoes look at one another. Your friends tap the beat together, giving the tune room for both the missing years and the people still here.",
+          "instructions": "Tap along with the named carol’s steady beat. Match at least 9 of the 12 beats to restore the song’s rhythm.",
+          "winText": "Tap at least nine beats in time.",
+          "scale2": "For two players, reduce the requirement to seven accurate beats and slow the tempo.",
+          "scale6": "For six players, split the beats into alternating groups and slightly shorten the count-in.",
+          "meterReward": 10,
+          "why": "A familiar carol gives the gathered echoes and friends a shared rhythm for this Christmas.",
+          "data": {
+            "song": "The Bellweather Christmas Round",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Through the Ballroom Shadows",
+          "kind": "maze",
+          "story": "The ballroom’s candlelit shadows rearrange themselves into a maze, but the lectern remains visible at its far end. The last letter waits there, and the echoes are ready to hear it at last.",
+          "instructions": "Walk through the shifting-shadow maze to reach the lectern. Avoid dead ends and follow the lit floor tiles towards the letter.",
+          "winText": "Reach the lectern and retrieve the last sealed letter.",
+          "scale2": "For two players, reveal a few safe path tiles and allow extra time.",
+          "scale6": "For six players, let three players guide the route and three watch for hazards; use a slightly smaller maze.",
+          "meterReward": 12,
+          "why": "The shifting ballroom shadows stand between the group and the lectern where the last letter waits.",
+          "data": {
+            "size": 9,
+            "goalName": "Lectern holding the last sealed letter",
+            "goalAsset": "letter"
+          }
+        }
+      ],
+      "clue": "Agatha opens the final letter herself. It is in her own handwriting, dated years after 1888: “I copied the ledger and changed the story. I was afraid that if the family remembered its old wounds, they would decide I did not belong. Mara and Elias, you were both waiting for each other. I am sorry.” The echoes forgive her; Mara and Elias take each other’s hands, and the frost lifts from the ballroom windows. Collect Letter Seal 5: Agatha’s confession.",
+      "twist": "The echoes reunite in peace, not by vanishing but by joining the party as warm, translucent guests. Agatha hangs the confession beside the old family portrait; Juniper steals the ceremonial ribbon, and the Button Bandit’s toy soldier salutes the dessert table as if it has finally been promoted.",
+      "vote": {
+        "question": "How should your friends celebrate the truth?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Read the letters together, then sing",
+            "outcome": "The echoes join the carol, and the ballroom fills with Hearthlight.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Give each echo a place at the table",
+            "outcome": "Everyone makes room; one chair squeaks by itself whenever Elias tells a joke.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Let Juniper choose the first dessert",
+            "outcome": "Juniper selects a biscuit and looks magnanimous about it.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight, the family’s truth is remembered and the echoes reunite for a joyful Christmas celebration. Mara and Elias sing together, Agatha is welcomed without conditions, and your friends share cocoa beneath windows clear of frost.",
+    "softLoseText": "If Hearthlight is below 70, the truth still reaches the echoes, but the reunion begins quietly. Your friends set an extra place, read the letter aloud once more, and promise to return next Christmas; by morning, the echoes are smiling in the family portrait."
+  },
+  "rewards": [
+    "Bellweather Letter-Seal Badge",
+    "Aurora-Frost Lantern",
+    "Looping-E Handwriting Emote",
+    "Juniper’s Very Official Detective Scarf"
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "id": 70,
+  "title": "The Raven Messenger",
+  "theme": "dark",
+  "tagline": "Five black letters. Five impossible predictions. One friend trapped behind the clock’s last chime.",
+  "setting": {
+    "name": "Gloamglass Village",
+    "description": "A snowbound village of blue slate roofs and candlelit windows, tucked beneath the abandoned observatory. Christmas here is a celebration friends make together: shared supper, handmade decorations, and a festival hall kept warm by many small hearths."
+  },
+  "hook": "On the first morning of the Christmas gathering, a raven taps at the frost-bitten manor window and drops a letter sealed in black wax. Its prediction comes true before the cocoa cools; the next letters grow stranger, each naming a harmless but uncanny mishap a few hours before it happens. Who could possibly know? A cipher points towards the abandoned clock tower, and the ink smells faintly of cold glass. The friends have five days to find the writer, stop the final prediction, and get everyone together for the party.",
+  "premise": {
+    "who": "You and your friends are gathering for Christmas in Gloamglass Village, where shared supper, handmade decorations, and many small hearths make the season. A raven’s black-wax letter turns your cosy reunion into a five-day adventure.",
+    "stakes": "If you fail, the final prediction may come true before anyone understands what it means—and your Christmas gathering will be missing someone who ought to be there. The uncanny mishaps are harmless, but the supper is getting cold.",
+    "goal": "Across five days, follow the letters’ trail, work out who is writing them and why, and stop the final prediction. Then bring everyone together for Christmas."
+  },
+  "cast": [
+    {
+      "name": "Selene",
+      "who": "An old friend who keeps the village’s star charts. She sent word that she would be “a little delayed by the weather” this Christmas."
+    }
+  ],
+  "palette": {
+    "sky": "#10172F",
+    "accent": "#332C5D",
+    "glow": "#67F1D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Raven Seals",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "waxreader",
+      "name": "Waxreader",
+      "ability": "Once per day, receive a free hint on any activity by warming its clue token over a candle.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Friends who like puzzles and keeping the group pointed in the right direction.",
+      "storyRole": "You’re the candlelit puzzle-reader of the group, happiest when a clue warms up under careful attention. That knack matters when letters and their clues are sealed in wax and winter fog."
+    },
+    {
+      "id": "market-listener",
+      "name": "Market Listener",
+      "ability": "Ask three extra NPC questions per day; the answers arrive with a little market gossip on the side.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Curious investigators who enjoy talking to everyone.",
+      "storyRole": "You’re the friend who can turn a casual chat into useful market gossip, without making anyone feel interrogated. Your curiosity helps the group gather voices and local details along the way."
+    },
+    {
+      "id": "hearthkeeper",
+      "name": "Hearthkeeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Groups who want a reassuring boost when the mystery gets chilly.",
+      "storyRole": "You’re the group’s keeper of cosy pauses, ready with cocoa and a reminder to thaw out before charging back into the fog. That steady warmth matters when the mystery makes Christmas feel chilly."
+    },
+    {
+      "id": "cluekeeper",
+      "name": "Cluekeeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting details and comparing evidence.",
+      "storyRole": "You’re the friend who saves the little details everyone else might forget: a mark, a pattern, a scrap of a letter. Your tidy notes help the group compare what the trail has shown you."
+    },
+    {
+      "id": "bellringer",
+      "name": "Bellringer",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy timing and memory challenges.",
+      "storyRole": "You’re the rhythm-minded friend who can keep a beat when bells, gears, or excited voices get out of step. That knack matters whenever the mystery asks the group to listen closely and move together."
+    },
+    {
+      "id": "ravenwatch",
+      "name": "Ravenwatch",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🪶",
+      "bestFor": "Sharp-eyed explorers and quick spotters.",
+      "storyRole": "You’re the sharp-eyed scout, alert to a glint in the fog and quick to spot what doesn’t belong. Your watchful eye matters in a tale full of hidden objects and hurried moments."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-venn",
+      "name": "Mara Venn",
+      "title": "Manor host and clockmaker",
+      "personality": "Generous, meticulous, and prone to naming every clock; insists the smallest one is called Lord Tickington.",
+      "speechStyle": "Warmly formal, with little clock puns she pretends not to notice.",
+      "knowledge": "She knows the manor’s old service passages and that the first raven feather was dusted with pale blue glass powder. Selene was due on Christmas Eve and sent only a short note about the weather, which Mara thought odd for someone who loves the snow.",
+      "secret": "She has been secretly repairing the observatory’s stopped pendulum so the friends can hold their festival on time.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Venn welcomes you into the manor with warmly formal manners and a clock pun she’ll pretend not to notice. As host and clockmaker, she knows the house down to its smallest ticking corner.",
+      "wants": "She wants the manor’s Christmas gathering to run smoothly, with every guest comfortable and every clock keeping civil time.",
+      "look": {
+        "kind": "human",
+        "primary": "#455C88",
+        "secondary": "#E7C99A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-sable",
+      "name": "Pip Sable",
+      "title": "Market bell-mender",
+      "personality": "Bouncy, nosy, and kind; always carries a pocketful of spare bells that jingle when they sneeze.",
+      "speechStyle": "Fast, bright sentences; says “Hear that?” even when nothing made a sound.",
+      "knowledge": "Pip heard the market bells ring in a pattern just before the first prediction came true; the same rhythm appears in the clock tower’s old release chant.",
+      "secret": "They swapped two market chimes to make a silly tune for the festival, then forgot which ones.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At Bellwether Snow Market, Pip Sable keeps the bells in tune and a pocketful of spares close; they jingle whenever Pip sneezes. Their bright “Hear that?” is part of the market’s bustle.",
+      "wants": "Pip wants the market’s bells to sound their best and the stallholders to have a cheerful, safe Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#A83A2F",
+        "secondary": "#F2C95C",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "orrin-quill",
+      "name": "Orrin Quill",
+      "title": "Observatory archivist",
+      "personality": "Dreamy and precise, with ink on one cheek and a habit of apologising to books when closing them.",
+      "speechStyle": "Long, thoughtful sentences that end in a tiny “thereabouts.”",
+      "knowledge": "The cipher phrase THE SEER WRITES names a person, not a title or a raven. The tower’s clock marks letters with symbols for each strike.",
+      "secret": "Orrin hid a spare observatory key in a hollow book because the old hook was too high to reach.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "The observatory archivist, Orrin Quill, talks in long, thoughtful sentences that settle into a tiny “thereabouts.” You can find him among the tower’s old books and records.",
+      "wants": "Orrin hopes the observatory’s old records can be cared for and that the village’s Christmas gathering stays peaceful.",
+      "look": {
+        "kind": "human",
+        "primary": "#493B69",
+        "secondary": "#D7D1E8",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "Raven with a silver toe-ring",
+      "personality": "Proud, clever, and very interested in shiny buttons; not remotely impressed by anyone’s hat.",
+      "speechStyle": "Croaks, head-tilts, and the occasional perfectly timed “Nevermore—unless there are crumbs.”",
+      "knowledge": "Nettle carries letters from the clock tower’s narrow vent but does not write them. A dark blue thread clings to the vent’s latch.",
+      "secret": "Nettle has been stealing buttons to line a nest in the belfry; every stolen button is returned on Day 5.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nettle, a proud raven with a silver toe-ring, has a keen eye for shiny buttons and little patience for hats. You’ll spot the clever bird around the manor and forest paths.",
+      "wants": "Nettle wants a comfortable perch and, if possible, a few crumbs from the Christmas gathering.",
+      "look": {
+        "kind": "animal",
+        "primary": "#202536",
+        "secondary": "#7B8EA8",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "edda-frost",
+      "name": "Edda Frost",
+      "title": "Forest path warden",
+      "personality": "Steady, practical, and quietly amused by drama; has a thermos labelled “NOT SOUP” that is definitely soup.",
+      "speechStyle": "Short, dry observations, followed by a helpful tip.",
+      "knowledge": "The final letter points to a ravine trail marker, and the brass key to the sealed hall is buried beneath a drift marked with three pinecones.",
+      "secret": "Edda once got lost in the observatory’s service maze and has been too embarrassed to tell anyone.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Forest path warden Edda Frost gives short, dry observations, then a useful tip. Her thermos says “NOT SOUP,” which is a bold claim for something that is definitely soup.",
+      "wants": "Edda wants the forest paths to stay safe and passable for everyone travelling between Christmas gatherings.",
+      "look": {
+        "kind": "human",
+        "primary": "#315E58",
+        "secondary": "#C6D7C4",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "tamsin-vale",
+      "name": "Tamsin Vale",
+      "title": "Festival-hall lantern keeper",
+      "personality": "Cheerful, stubbornly brave, and convinced every lantern has a personality.",
+      "speechStyle": "Encouraging little speeches to objects: “You’ve got this, wick.”",
+      "knowledge": "The seer is trapped behind a mirror binding beneath the hall; the release chant needs eight steady beats, not a shouted password.",
+      "secret": "Tamsin has been rehearsing a surprise lantern dance and has a hidden box of glow-ribbons.",
+      "knowsFromDay": 5,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Tamsin Vale tends the festival hall’s lanterns and cheers each wick on with a little speech. Around her, even the shadows seem to be trying their best.",
+      "wants": "Tamsin wants the hall glowing warmly and its Christmas guests feeling brave enough to come in from the cold.",
+      "look": {
+        "kind": "human",
+        "primary": "#D58A53",
+        "secondary": "#E6E0C7",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Moves one harmless mitten to the cocoa table and leaves a tiny note: “It wanted a warm drink.”",
+      "Turns three lanterns to face the wall, then leaves them a paper map back to the room.",
+      "Adds a paper crown to the Ravenwatch role token; it is much too small for anyone’s head.",
+      "Places a spare bell in an empty mug so it jingles when someone pours imaginary tea."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The First Black Letter",
+      "zone": "cottage",
+      "locationName": "The Frostbitten Manor Entry Hall",
+      "ambience": "fog",
+      "event": "Frost feathers the inside of the manor windows, though the fire is crackling and the cocoa smells like cinnamon. One place at the table is still waiting for Selene, who sent word she would be late. A raven taps three times, drops a black-wax letter onto the welcome mat, and watches as its prediction—“the portrait birds will turn to face the door”—comes true with a wooden creak. One carved bird has a real black feather tucked under its beak.",
+      "goal": "Search the manor, solve the raven’s riddle, and prepare for the next letter.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Clutter of Clues",
+          "kind": "hidden",
+          "story": "The entry hall is a cheerful jumble of damp boots, gift-swap parcels, spare scarves, and one very judgmental umbrella stand. Somewhere in it are the raven’s dropped clues.",
+          "instructions": "Search the room and collect the named objects. Find at least 5 of the 7 items to win; each object is picked up by interacting with it.",
+          "winText": "Find five clues to reveal that the raven came from the direction of the old observatory.",
+          "scale2": "With 2 players, highlight one clue after a short search and allow extra time.",
+          "scale6": "With 6 players, add two extra decorative clutter objects and divide the room into search halves.",
+          "meterReward": 10,
+          "why": "The raven has left clues amid the manor’s boots and parcels, and the group needs to learn where its trail begins.",
+          "data": {
+            "room": "The manor entry hall: frost-rimmed windowpanes, a damp boot tray, a swaying lantern, and cocoa steam fogging the mirror.",
+            "items": [
+              {
+                "name": "Black feather",
+                "asset": "feather"
+              },
+              {
+                "name": "Black-wax letter",
+                "asset": "letter"
+              },
+              {
+                "name": "Clockwork gear",
+                "asset": "gear"
+              },
+              {
+                "name": "Blue glass shard",
+                "asset": "shard"
+              },
+              {
+                "name": "Wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Small bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Where the Raven Goes",
+          "kind": "riddle",
+          "story": "The letter’s riddle is written in careful, slanted ink, with a tiny feather doodle in the margin. The answer points to the place the raven will visit next.",
+          "instructions": "Type the answer to the riddle. Spelling variants are accepted; use the hint if you need a gentle nudge.",
+          "winText": "Name the place the raven will visit next.",
+          "scale2": "With 2 players, reveal the first letter after one incorrect try.",
+          "scale6": "With 6 players, let everyone offer a guess before revealing the hint.",
+          "meterReward": 8,
+          "why": "The letter’s riddle points towards the raven’s next destination, giving the friends a place to continue their search.",
+          "data": {
+            "riddle": "I have no roof, yet stalls stand in rows; bells tell my hours and warm bread glows. By noon, where will black wings go?",
+            "answer": "market",
+            "accept": [
+              "market",
+              "the market",
+              "village market",
+              "town market"
+            ],
+            "hint": "Look for a place with stalls, shoppers, and ringing bells."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Portrait Gallery Count",
+          "kind": "count",
+          "story": "The manor’s portrait gallery is full of carved birds, all wearing expressions of deep wooden suspicion. Every true raven is marked with a small black rune; the rest are merely pigeons with excellent posture, shedding loose feathers.",
+          "instructions": "Count the black raven runes among the carved birds, ignoring the loose feathers. Enter the number you see.",
+          "winText": "Count every raven rune to find the number carved beneath the gallery frame.",
+          "scale2": "With 2 players, show the portraits in two slow pans and allow an extra count check.",
+          "scale6": "With 6 players, split the gallery into left and right walls; the image stays visible for less time.",
+          "meterReward": 6,
+          "why": "The carved birds’ number is a detail the group can carry forward as they piece together the manor’s strange message.",
+          "data": {
+            "asset": "rune",
+            "decoy": "feather",
+            "question": "How many black raven runes are carved among the gallery birds?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The black feather is dusted with pale blue glass powder; the letter’s wax contains a tiny clockwork gear imprint. The riddle points to the market, and the portrait frame bears the number twelve.",
+      "twist": "That evening, the second black letter arrives before anyone has gone to bed. It predicts that the market’s bell pattern will ring just before a stall awning collapses; oddly kindly, it adds that the awning will land on a pile of scarves and that Pip should bring a ladder.",
+      "vote": {
+        "question": "How should the friends prepare for tomorrow’s market visit?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip to walk us through the bell pattern",
+            "outcome": "Pip happily demonstrates the bells, with only one sneeze-related encore.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Bring cocoa and a repair kit for the stallholders",
+            "outcome": "The group packs warmly and earns grateful smiles from the market.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Follow Nettle immediately into the fog",
+            "outcome": "The raven leads everyone in a circle around the manor before accepting a biscuit.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Market Predicts Itself",
+      "zone": "market",
+      "locationName": "Bellwether Snow Market",
+      "ambience": "afternoon",
+      "event": "The market’s striped awnings sag under fresh snow, and every stall smells of ginger, oranges, or toasted chestnuts. The second letter predicts a bell pattern followed by a harmless awning collapse; the bells ring exactly as written, and the awning flops onto a mound of knitted scarves. Pip insists the scarves “broke the fall with excellent manners.”",
+      "recap": "At the manor, a black-wax letter predicted that carved portrait birds would turn towards the door, and it did. The raven’s riddle pointed to the market; that evening, another letter warned of a bell pattern and a harmless awning flop.",
+      "goal": "Study the market’s bells and letters to work out what the next prediction is telling you.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Pip’s Warning Bells",
+          "kind": "sequence",
+          "story": "Pip lines up the market bells beside a steaming cider urn. The letter says the bells will ring just before the next prediction, so the friends must remember their pattern.",
+          "instructions": "Listen to each growing bell sequence and repeat it in the same order. Complete 4 rounds, beginning with a 3-bell pattern.",
+          "winText": "Repeat all four bell patterns correctly to identify the rhythm hidden in the warning.",
+          "scale2": "With 2 players, start with 2 bells and give a longer pause between notes.",
+          "scale6": "With 6 players, split the sequence between two teams and shorten the pause between rounds.",
+          "meterReward": 12,
+          "why": "Pip’s bells rang before the awning drooped, so their pattern may help the friends understand how the warnings arrive.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Market Clue Check",
+          "kind": "quiz",
+          "story": "A market chalkboard has questions about the letters, the bells, and the village’s Christmas customs. Pip has drawn a tiny bell beside each useful answer.",
+          "instructions": "Choose one answer for each question. The group passes by getting at least 3 of 4 correct.",
+          "winText": "Answer at least three questions correctly to work out what the next letter is likely to predict.",
+          "scale2": "With 2 players, pass with 2 of 4 correct and show one clue reminder before each question.",
+          "scale6": "With 6 players, assign one question to each pair and keep the same 3-of-4 pass mark.",
+          "meterReward": 9,
+          "why": "Reviewing the market’s clues and Christmas customs helps the group keep the letters’ details straight.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did the first letter arrive?",
+                "options": [
+                  "At the manor",
+                  "At the lake",
+                  "At the market",
+                  "At the hall"
+                ],
+                "answer": 0,
+                "explain": "The first letter landed on the manor welcome mat."
+              },
+              {
+                "q": "What marked the feather found in the entry hall?",
+                "options": [
+                  "Red paint",
+                  "Pale blue glass powder",
+                  "Cocoa",
+                  "Silver glitter"
+                ],
+                "answer": 1,
+                "explain": "A dusting of pale blue glass powder clung to it."
+              },
+              {
+                "q": "What rang just before the market awning drooped?",
+                "options": [
+                  "The church clock",
+                  "The market bells",
+                  "A dinner gong",
+                  "A handbell at the manor"
+                ],
+                "answer": 1,
+                "explain": "Pip’s market bells rang in the predicted pattern."
+              },
+              {
+                "q": "What is a cosy way the friends celebrate Christmas here?",
+                "options": [
+                  "Sharing a meal",
+                  "Sending a letter to a king",
+                  "Keeping every gift secret",
+                  "Closing the market"
+                ],
+                "answer": 0,
+                "explain": "The village celebrates by gathering, sharing food, and making things together."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Envelope Flurry",
+          "kind": "catch",
+          "story": "A gust sweeps black envelopes from the awning, tumbling them through the market like overdramatic crows. Snowflakes drift with them, entirely innocent and very bad at staying in their lanes.",
+          "instructions": "Catch the black envelopes and avoid the harmless snowflakes. Catch 12 envelopes before the timer ends.",
+          "winText": "Catch twelve black envelopes to recover the third letter fragment.",
+          "scale2": "With 2 players, the round lasts longer and envelopes fall more slowly.",
+          "scale6": "With 6 players, split into three pairs and use a shorter timer with more envelopes on screen.",
+          "meterReward": 10,
+          "why": "The gust has scattered black envelopes through the market, and the friends need to recover the next piece of the message.",
+          "data": {
+            "catchItem": "letter",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "The third letter carries the same clockwork gear imprint and says, “When twelve strike, seek the tower where a watcher writes.” The bells’ pattern matches a mark on the old observatory dial.",
+      "twist": "A fourth prediction appears in the envelope pile: “At dusk, the clock will strike thirteen.” It does; a tiny extra chime rings from the abandoned tower, and every market lantern turns its glass towards the hill.",
+      "vote": {
+        "question": "What should the friends do with the tower’s strange thirteenth chime?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Visit the tower together at first light",
+            "outcome": "The friends agree to stay within sight of one another and bring warm lanterns.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ask Orrin to inspect the dial while we wait",
+            "outcome": "Orrin studies the mechanism, then admits he would rather not climb alone.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask Nettle to deliver a strongly worded note",
+            "outcome": "Nettle steals the note and returns with a button instead.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Watcher in the Tower",
+      "zone": "tower",
+      "locationName": "The Abandoned Clock Tower",
+      "ambience": "night",
+      "event": "The tower door opens with a sigh, and the air inside smells of cold iron, old paper, and one forgotten cinnamon lozenge. Gears turn behind cloudy glass though the clock face has no hands; between two teeth, the friends find a cipher strip tucked beside a blue-threaded latch. Somewhere above them, a raven gives the world’s least reassuring cough.",
+      "recap": "At Bellwether Snow Market, the predicted bell pattern rang before the awning slumped harmlessly onto scarves. A later letter spoke of twelve strikes and a watcher; a thirteenth chime sounded from the abandoned tower that night.",
+      "goal": "Explore the clock tower and piece together how the letters are being sent.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Clockwork Cipher",
+          "kind": "cipher",
+          "story": "The cipher strip has been brushed clean of snow, but the ink has scrambled itself into a short message. Its neat capitals look oddly like someone trying to keep calm.",
+          "instructions": "Decode the scrambled message using the cipher clue. Enter the plaintext in the answer box; spaces matter less than the words.",
+          "winText": "Decode the message to learn who is really composing the letters.",
+          "scale2": "With 2 players, show one decrypted letter as a starter clue.",
+          "scale6": "With 6 players, let two teams decode separately; add a short timer for the final shared answer.",
+          "meterReward": 14,
+          "why": "The scrambled message may reveal who is writing the letters and help the friends understand the tower’s role.",
+          "data": {
+            "cipherType": "atbash",
+            "plaintext": "THE SEER WRITES",
+            "hint": "Each letter is mirrored across the alphabet: A pairs with Z, B with Y, and so on."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Fragments in the Gears",
+          "kind": "match",
+          "story": "Four scraps of letter paper are caught in the clockwork, each marked with a symbol from the tower’s face. Match each fragment to the symbol it describes.",
+          "instructions": "Drag each clue fragment to its uniquely matching clockwork symbol. All four pairs must be correct.",
+          "winText": "Match the fragments to reveal that the writer uses the tower’s narrow vent and the clock’s twelve-strike mark.",
+          "scale2": "With 2 players, remove one decorative decoy symbol and allow more time per pair.",
+          "scale6": "With 6 players, split the pairs between two teams and use six pairs instead of four.",
+          "meterReward": 10,
+          "why": "Matching the scraps to the clockwork symbols helps turn scattered letter clues into a clearer trail.",
+          "data": {
+            "theme": "Tower letter clues",
+            "pairs": [
+              {
+                "a": "Feather dusted with pale blue glass",
+                "b": "Blue shard"
+              },
+              {
+                "a": "Wax stamped with a toothed wheel",
+                "b": "Gear"
+              },
+              {
+                "a": "The message says a person composes the letters",
+                "b": "Seer"
+              },
+              {
+                "a": "The letters arrive through a narrow opening",
+                "b": "Vent"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Twelve Strikes, Four Deliveries",
+          "kind": "sort",
+          "story": "Orrin finds a delivery ledger pinned beneath the clock face, but the page has been jostled out of order. The margin explains exactly how to sort it: follow the clock strikes, from earliest to latest.",
+          "instructions": "Arrange the delivery notes in increasing order of the clock strike written in each item.",
+          "winText": "Put the four deliveries back in clock-strike order, earliest to latest.",
+          "scale2": "With 2 players, show the earliest strike as a starting anchor.",
+          "scale6": "With 6 players, add two extra blank ledger cards that must be discarded before ordering.",
+          "meterReward": 7,
+          "why": "The jumbled delivery ledger may show how the letters relate to the tower’s strikes.",
+          "data": {
+            "prompt": "Arrange these deliveries by the clock strike that preceded each one, earliest to latest.",
+            "items": [
+              "3 o’clock: manor feather",
+              "6 o’clock: bell-and-awning letter",
+              "9 o’clock: twelve-strike letter",
+              "12 o’clock: tower cipher"
+            ]
+          }
+        }
+      ],
+      "clue": "The cipher reads THE SEER WRITES. The fragments place the writer in the tower’s vent-side chamber, and the delivery ledger shows the letters followed a clock-strike schedule. Blue thread from the latch matches the thread snagged on the raven’s route.",
+      "twist": "Behind a loose gear, the friends find a final letter addressed to “the watch at the dark pine trail.” It predicts that the trail’s old ravine marker will split in the morning, blocking the way to the festival hall. The word “split” is underlined twice, as if the writer is worried about the marker rather than threatening anyone.",
+      "vote": {
+        "question": "How should the group approach the predicted ravine blockage?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Edda to guide us along the marked trail",
+            "outcome": "Edda packs a thermos, checks every lantern, and says the thermos is definitely not soup.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Carry spare trail markers and repair rope",
+            "outcome": "The group gathers practical supplies and a coil of bright red rope.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Race ahead to prove the letter wrong",
+            "outcome": "Everyone reaches the trail early, but the sprint leaves them puffing like little steam engines.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Last Prediction",
+      "zone": "forest",
+      "locationName": "The Dark Pine Trail",
+      "ambience": "blizzard",
+      "event": "Snow blurs the pine trunks into a row of listening silhouettes, and the trail lanterns sway though the air is still. The final letter predicts the ravine marker will split and the old festival route will be blocked; a crack creeps across the wood as the friends arrive. Beyond it, a faint teal glow pulses beneath a drift, like a lantern trying to remember its way home.",
+      "recap": "Inside the abandoned tower, the friends decoded “THE SEER WRITES” and found clues about the letter route and its clock-strike schedule. A final letter addressed to the dark pine trail predicted a blockage at the ravine marker.",
+      "goal": "Find a safe way along the trail and reach the sealed hall before the final prediction can take hold.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Reconnect the Trail",
+          "kind": "route",
+          "story": "Edda’s map shows the forest gate, the ravine, and the hidden path to the hall, but the trail tiles have been twisted by the storm. Make a continuous path before the marker splits completely.",
+          "instructions": "Rotate or slide the tiles to link the forest gate to the ravine marker.",
+          "winText": "Connect the forest gate to the ravine marker to reveal the safe path beneath the drift.",
+          "scale2": "With 2 players, use a smaller layout and allow extra time for each tile move.",
+          "scale6": "With 6 players, use a larger layout and a shorter timer; divide the grid into sections.",
+          "meterReward": 14,
+          "why": "The storm has tangled the trail, and the group needs a connected route towards the ravine marker.",
+          "data": {
+            "gridSize": 5,
+            "from": "Forest Gate",
+            "to": "Ravine Marker"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Plea for the Watch",
+          "kind": "pitch",
+          "story": "The village watch is ready to help, but the letter’s ominous wording has made everyone imagine a rather dramatic disaster. The friends need to explain what the evidence actually says and why a careful rescue matters.",
+          "instructions": "Ask the watch to help reach the ravine and hidden chamber safely. Give a clear reason and one clue from the letters.",
+          "winText": "Write at least 20 words that mention the prediction, a clue, and a plan to help together.",
+          "scale2": "With 2 players, allow a short spoken plea transcribed by one player and a forgiving word-count check.",
+          "scale6": "With 6 players, each pair contributes one sentence; the group combines them into one plea.",
+          "meterReward": 8,
+          "why": "The village watch can help the friends travel safely if they understand the prediction and the evidence behind the request.",
+          "data": {
+            "prompt": "Ask the village watch to help the friends stop the final prediction and reach the seer safely.",
+            "criteria": "A convincing plea mentions the ravine prediction, a clue such as the blue thread or clock cipher, and a safe plan made together.",
+            "minWords": 20
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Buried Brass Key",
+          "kind": "dig",
+          "story": "Three pinecones mark the drift Edda described, exactly where she said it would be. Beneath the snow are the brass key and a few harmless lumps of ice that make an unnecessarily dramatic clunk.",
+          "instructions": "Tap snow tiles to uncover the brass key. Avoid the marked icy hazards; reveal the key to win.",
+          "winText": "Find the brass key to open the sealed festival hall below the observatory.",
+          "scale2": "With 2 players, reduce the hazards and reveal a warm-glow hint near the key.",
+          "scale6": "With 6 players, use the full grid and add a few hazards; players take turns choosing tiles.",
+          "meterReward": 12,
+          "why": "The sealed festival hall lies beyond the trail, and the buried brass key is needed to reach it.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "The Seer’s Brass Key",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The safe trail leads to the sealed hall beneath the observatory. The brass key bears the same gear imprint as the letters, and a note in the lock says, “The writer is waiting, not warning.” The ravine marker is repaired before it can fall.",
+      "twist": "A thin blue thread runs from under the sealed hall’s door, where an old mirror glints through the keyhole, up to the tower vent. Behind that mirror, someone taps three slow beats, then pauses—exactly the opening of the market bell pattern. The friends realise the predictions were pleas for help from a trapped seer, not threats.",
+      "vote": {
+        "question": "What should the friends do before opening the sealed hall?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tell the watch we are entering together and ask them to keep lanterns lit",
+            "outcome": "The watch forms a calm, glowing line from the trail to the door.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Leave cocoa and a note for whoever is inside",
+            "outcome": "A mug is set by the door; a soft tap answers from beyond the mirror.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Have Nettle knock dramatically",
+            "outcome": "Nettle knocks once, steals a button, and looks pleased with the acoustics.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Seer Behind the Glass",
+      "zone": "hall",
+      "locationName": "The Sealed Festival Hall",
+      "ambience": "aurora",
+      "event": "The brass key turns, and the hall opens onto a maze of mirror-bright passages lit by teal lanterns. At its heart, Selene, the friend whose chair has stood empty all week, is held in a harmless glass enchantment, awake and tapping out the bell rhythm the group heard all week; every black letter was her attempt to guide friends to the binding. The last bell waits above the hall, and the friends have just enough time to free her before their Christmas supper goes cold.",
+      "recap": "On the dark pine trail, the friends repaired the ravine marker and found the brass key beneath the drift. A note called the writer waiting, not warning; then three slow beats answered from behind the hall’s mirror.",
+      "goal": "Reach the hall’s mirror chamber, understand the letters’ message, and free your friend in time for Christmas supper.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Through the Mirror Maze",
+          "kind": "maze",
+          "story": "The hall’s mirror passages slide gently from side to side, reflecting lanterns and an alarming number of identical cocoa mugs. Selene’s teal glow marks the way to her glass chamber.",
+          "instructions": "Walk through the shifting maze to reach the chamber. Follow the lantern route and avoid looping back through the same corridor.",
+          "winText": "Reach the chamber marked by the teal lantern to find Selene before the last bell.",
+          "scale2": "With 2 players, use a smaller maze and keep the route hints visible longer.",
+          "scale6": "With 6 players, use a larger maze, shorten the timer, and let players call directions as a team.",
+          "meterReward": 14,
+          "why": "The shifting mirror passages hide the way to Selene’s chamber, where the group can finally reach the seer.",
+          "data": {
+            "size": 9,
+            "goalName": "Selene’s Glass Chamber",
+            "goalAsset": "mirror"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One False Statement",
+          "kind": "fib",
+          "story": "Selene’s rescuers gather around the mirror: Mara, Pip, and Orrin each offer one statement about the letters. One statement is false, and the earlier clues make it possible to spot which one.",
+          "instructions": "Read all three statements and select the single lie. Use the cipher, the blue-thread clue, and the delivery pattern as evidence.",
+          "winText": "Identify the one statement that the cipher, thread and delivery clues disprove.",
+          "scale2": "With 2 players, show the relevant clue notes beside each statement.",
+          "scale6": "With 6 players, let each pair present evidence for one statement before the group chooses.",
+          "meterReward": 10,
+          "why": "Comparing the rescuers’ statements with the clues gathered over the previous days helps the friends make sense of the letters.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Venn",
+                "statement": "The first letter’s feather was dusted with pale blue glass powder.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Sable",
+                "statement": "The letters arrived in a random order, unrelated to the clock strikes.",
+                "isLie": true
+              },
+              {
+                "name": "Orrin Quill",
+                "statement": "The cipher said THE SEER WRITES, so the raven delivered messages written by a person.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip’s statement is the only lie: the tower ledger listed the deliveries at 3, 6, 9, and 12 o’clock. Pip was not the writer; they misremembered the ledger while flustered by the bells."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Selene’s Release Chant",
+          "kind": "rhythm",
+          "story": "Selene remembers the release chant as a rhythm, not a spell-word: eight steady beats that match the old market bells. The mirror’s frost dims each time the friends keep the beat together.",
+          "instructions": "Tap in time with the chant and land at least 6 of its 8 beats. Keep the rhythm steady rather than rushing the final notes.",
+          "winText": "Tap six or more beats accurately to break the binding and restore Selene.",
+          "scale2": "With 2 players, slow the tempo and allow one extra practice measure.",
+          "scale6": "With 6 players, shorten the timer between practice and performance; split the beat count across the group.",
+          "meterReward": 16,
+          "why": "The mirror binding responds to a steady rhythm, so the friends must keep the chant together to free Selene.",
+          "data": {
+            "song": "Selene’s Lantern Chant",
+            "beats": 8,
+            "required": 6,
+            "bpm": 92
+          }
+        }
+      ],
+      "clue": "Selene is the seer who wrote the letters while trapped behind the hall mirror. The clockwork binding made her predictions appear true by pulling the old mechanisms into motion; the raven carried her messages, and the frightening words were attempts to get friends to the observatory. Once the chant breaks the binding, the black wax melts into harmless blue glass beads.",
+      "twist": "The mirror clears, and Selene steps out safe, warm, and very glad of a hug. Nettle returns the stolen buttons—mostly—and the hall fills with lantern light, spiced cocoa, shared supper, and a wildly off-key bell chorus. Selene promises her next letter will simply say “Bring extra biscuits.”",
+      "vote": {
+        "question": "How should the friends welcome Selene back into the Christmas celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set a place at the table and let Selene choose the first song",
+            "outcome": "Selene chooses the lantern chant, this time with everyone laughing between verses.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Hang the black letters as a mystery-story garland",
+            "outcome": "The letters become a keepsake display, with the scary bits crossed out in bright ribbon.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Ask Nettle to make a toast",
+            "outcome": "Nettle says “Nevermore—unless there are crumbs,” and receives three biscuits immediately.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends restore Selene, reunite everyone, and celebrate Christmas together beneath the hall’s glowing lanterns. At 70 or more Hearthlight, the party’s lights shimmer brighter and Selene adds a tiny glass raven to the shared keepsake shelf.",
+    "softLoseText": "The friends still free Selene and bring everyone safely back, but the last bell steals a few minutes from supper. The cocoa is reheated, the pastries are slightly lopsided, and the group agrees that next year’s invitations will include a very clear map."
+  },
+  "rewards": [
+    "Blueglass Raven Keepsake",
+    "Teal Lantern Trail",
+    "Clockwork Feather Pin",
+    "Selene’s Bell-Chant Emote",
+    "Gloamglass Festival Scarf"
+  ]
+}

@@ -1,0 +1,863 @@
+{
+  "id": 1,
+  "title": "The Lost Bell Mystery",
+  "theme": "light",
+  "tagline": "Follow the paw prints, untangle the gossip, and get Holly Hollow ringing before midnight.",
+  "setting": {
+    "name": "Pinecrest Chalet, above Holly Hollow",
+    "description": "A rented mountain chalet overlooks Holly Hollow’s snowy winter festival. The friends have been chosen to ring the town’s polished brass Festival Bell, a tradition shared for a hundred years—but the bell vanishes from the chalet porch just before Winter Eve."
+  },
+  "hook": "Snow has fallen for three days, and Pinecrest Chalet smells of cinnamon, wet mittens, and the sock someone insists they did not lose to the fireplace. Mayor Juniper hung the Festival Bell on the porch hook: polished brass, red velvet ribbon, a sound bright enough to reach the frozen lake. By morning the hook is empty, the ribbon is chewed, and glitter, muddled footprints, and a half-eaten gingerbread biscuit are left behind. The friends have five days to find the bell and ring it at midnight—ideally before the mayor arrives for cocoa.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together at Pinecrest Chalet, above Holly Hollow, after being chosen to ring the town’s polished Festival Bell. A three-day snowfall has made the chalet cosy, the mittens damp, and the porch hook mysteriously empty.",
+    "stakes": "If you cannot find the bell in time, Holly Hollow’s Winter Eve celebration may begin without its hundred-year tradition. The town can still sing, but the midnight chime would be sorely missed.",
+    "goal": "Across five days, follow the trail, hear out the town, and bring the Festival Bell back in time for Winter Eve. Keep your clue board clear and your cocoa warm."
+  },
+  "cast": [
+    {
+      "name": "Band Leader Ollie",
+      "who": "Band Leader Ollie helps warm up Holly Hollow’s brass band, whose notes sometimes sound like one confused goose."
+    }
+  ],
+  "palette": {
+    "sky": "#B9D9EA",
+    "accent": "#A83A2F",
+    "glow": "#F6C85F"
+  },
+  "meter": {
+    "name": "Jingle Meter",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Clue Cards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-tracker",
+      "name": "The Tracker",
+      "ability": "Once per day, reveal one hidden footprint or paw print on any map tile.",
+      "abilityKind": "reveal",
+      "emoji": "🐾",
+      "bestFor": "Players who notice the tiny details.",
+      "storyRole": "You’re the friend who notices the little things others step over, from a scuffed patch of snow to a track beneath a lantern. That sharp eye matters when the trail is easy to blur."
+    },
+    {
+      "id": "the-chatterbox",
+      "name": "The Chatterbox",
+      "ability": "Ask the townsfolk three extra questions per day.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Social, talkative players.",
+      "storyRole": "You’re the group’s cheerful question-asker, the one who can turn a quick hello into a full market story. Your knack matters when Holly Hollow has plenty to say."
+    },
+    {
+      "id": "the-cocoa-host",
+      "name": "The Cocoa Host",
+      "ability": "Once per day, serve cocoa during a cosy break to restore 10 Jingle Meter.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Supportive players who keep the group warm.",
+      "storyRole": "You’re the friend who knows a warm mug and a kind pause can keep everyone together. In a snowy search, comfort is as useful as a good hunch."
+    },
+    {
+      "id": "the-sketcher",
+      "name": "The Sketcher",
+      "ability": "Pin a private scene photo or note about any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Players with a visual memory.",
+      "storyRole": "You’re the visual thinker who remembers the shape of a scene after the snow starts falling again. Your eye helps the group keep its observations straight."
+    },
+    {
+      "id": "the-bell-ringer",
+      "name": "The Bell-Ringer",
+      "ability": "Double the meter reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who like music and timing.",
+      "storyRole": "You’re the friend who finds the beat in a clatter of mittens and a band warming up. That sense of timing suits a town waiting for a proper chime."
+    },
+    {
+      "id": "the-snow-scout",
+      "name": "The Snow Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching and action.",
+      "storyRole": "You’re the group’s energetic searcher, happy to look around the next snowbank while everyone else checks their scarf. Your patience and pace help in a winter full of things to spot."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Mayor of Holly Hollow",
+      "personality": "Warmly determined, and prone to worrying about refreshments at exactly the wrong moment.",
+      "speechStyle": "“Panic, politely. And do take a biscuit.”",
+      "knowledge": "Hung the bell on the porch hook herself. She expects the friends to ring it at midnight on Winter Eve.",
+      "secret": "She had a tiny brass plate engraved for the bell as a surprise, but has not had time to attach it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mayor Juniper Vale is warmly determined and frets about refreshments at precisely the wrong moment; she’s expecting you at Holly Hollow’s Winter Eve celebration.",
+      "wants": "She wants the town’s Christmas tradition to feel welcoming and properly festive.",
+      "look": {
+        "kind": "human",
+        "primary": "#426B48",
+        "secondary": "#D8A03D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mabel-bramble",
+      "name": "Mabel Bramble",
+      "title": "Neighbour and Bell Polisher",
+      "personality": "Practical, generous, and fond of telling people how to polish things properly.",
+      "speechStyle": "“A shine is a promise, dear.”",
+      "knowledge": "She unhooked the bell from the chalet porch before dawn to polish it as a surprise, untying its ribbon there while Biscuit gave the ribbon a quick chew. She carried the bell home, then left it on her own porch while fetching a fresh cloth.",
+      "secret": "She is preparing apology cookies because she suspects her surprise has caused confusion.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mabel Bramble is the practical neighbour who likes to remind everyone, “A shine is a promise, dear”; she’s rarely seen around Holly Hollow without an apron and a polishing cloth.",
+      "wants": "She wants everything looking its best for the town’s Christmas celebrations.",
+      "look": {
+        "kind": "human",
+        "primary": "#8C4B42",
+        "secondary": "#E5C98A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "mrs-pemberton",
+      "name": "Mrs. Pemberton",
+      "title": "Market Gossip-Keeper",
+      "personality": "Cheerful, sharp-eared, and able to hear a rumour through a brass band.",
+      "speechStyle": "“I’m not saying I know, but listen closely…”",
+      "knowledge": "At dawn she heard jingling going by low to the ground. The baker’s gingerbread was all accounted for, so the biscuit clue does not clear the trail.",
+      "secret": "She has been secretly rehearsing a one-woman brass-band solo using two soup ladles.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Mrs. Pemberton keeps market gossip moving and can hear a rumour through a brass band; look for her beneath the Twelve-Stall Square lanterns, listening closely.",
+      "wants": "She wants to keep the market lively and make sure nobody misses a good story.",
+      "look": {
+        "kind": "human",
+        "primary": "#735085",
+        "secondary": "#E8B65C",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-crumb",
+      "name": "Pip Crumb",
+      "title": "Festival Baker",
+      "personality": "Earnest, flour-dusted, and unable to pass a pastry without counting it.",
+      "speechStyle": "“Crumbs don’t lie. Usually.”",
+      "knowledge": "His van is parked at the bottom of the chalet path, its open back full of gingerbread. Every biscuit from the morning batch is accounted for.",
+      "secret": "He ate one test biscuit and wrote “quality control” in his ledger.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Crumb is the earnest, flour-dusted festival baker who counts pastries as carefully as Christmas guests; his gingerbread is a familiar sight at the market.",
+      "wants": "He wants his festival baking to be plentiful, delicious, and accounted for—usually in that order.",
+      "look": {
+        "kind": "human",
+        "primary": "#C57A43",
+        "secondary": "#F3E4C7",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "title": "Mabel’s Beagle",
+      "personality": "Affectionate, determined, and convinced every ribbon is a snack-adjacent discovery.",
+      "speechStyle": "“Woof!” (followed by a hopeful sneeze)",
+      "knowledge": "His small four-toed paw prints lead down the hill. He borrowed the bell from Mabel’s porch and hid it in his favourite place.",
+      "secret": "He thinks the bell is an excellent oversized chew toy, though he has mostly licked it.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Biscuit, Mabel’s affectionate beagle, treats every ribbon as a snack-adjacent discovery; he’s a familiar four-pawed presence around Holly Hollow.",
+      "wants": "He wants a cosy Christmas, friendly company, and perhaps one more interesting thing to sniff.",
+      "look": {
+        "kind": "animal",
+        "primary": "#B77B45",
+        "secondary": "#F2D8B8",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "tavi-reed",
+      "name": "Tavi Reed",
+      "title": "Skate-Rental Teen and Band Helper",
+      "personality": "Quick, observant, and always trying to make a game out of a chore.",
+      "speechStyle": "“Bet you can’t guess the next bit.”",
+      "knowledge": "Biscuit was seen with glitter on his nose near the rink; a faint bell sound came from that direction after midnight.",
+      "secret": "They borrowed a handful of glitter for a rink poster and spilled some on their mittens.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Tavi Reed helps with skate rentals and the band, turning chores into challenges with a quick “Bet you can’t guess the next bit”; they’re usually somewhere near the rink.",
+      "wants": "They want the rink and band to keep everyone entertained through the winter festivities.",
+      "look": {
+        "kind": "human",
+        "primary": "#4A7891",
+        "secondary": "#E7E4D5",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jolly Joker",
+    "pranks": [
+      "Once per day, secretly swap the label on one clue card or add a harmless false glitter trail to the board.",
+      "At the end of Day 5, everyone guesses who played the Trickster; a correct group guess adds 10 Jingle Meter. If wrong, the Trickster earns the Jolly Joker scarf. Keep every prank friendly and easy to undo. Grease-free glitter only—Biscuit has enough already. ",
+      "For a group without a Trickster, use Day 5’s Who Said It? question instead."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Silent Porch",
+      "zone": "cottage",
+      "locationName": "Pinecrest Chalet’s Cinnamon Porch",
+      "ambience": "morning",
+      "event": "Morning light turns the frost on the chalet windows into a lace map, but the porch hook is bare. Mayor Juniper’s note on the fridge reads, “I’ll pop by on Winter Eve,” beside a cocoa stain shaped suspiciously like a tiny continent. The red ribbon lies in the snow with tooth marks at one end; inside, the kettle steams while everyone panics, politely.",
+      "goal": "Search the silent porch and chalet for a clear starting point on the bell’s disappearance.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Footprint Match",
+          "kind": "match",
+          "story": "Eight snowy prints cross the porch beneath a lantern that sways in the mountain wind. Match each print to its maker before fresh flakes soften the edges.",
+          "instructions": "Drag each print card to its matching boot, slipper or paw print. Each print matches only once.",
+          "winText": "Match all eight prints correctly.",
+          "scale2": "Use six prints and allow four minutes; the friends can compare every card together.",
+          "scale6": "Split into two teams and solve four prints each, then compare matches.",
+          "meterReward": 12,
+          "why": "The snow keeps a record of who crossed the porch, if you can match each mark before fresh flakes soften it.",
+          "data": {
+            "theme": "Snow prints and the soles that made them",
+            "pairs": [
+              {
+                "a": "Four-toed paw print",
+                "b": "Beagle paw"
+              },
+              {
+                "a": "Deep square heel",
+                "b": "Mayor’s winter boot"
+              },
+              {
+                "a": "Small zigzag tread",
+                "b": "Skate-rental teen’s boot"
+              },
+              {
+                "a": "Flour-dusted rounded sole",
+                "b": "Baker’s clog"
+              },
+              {
+                "a": "Narrow slipper marks",
+                "b": "Chalet guest slipper"
+              },
+              {
+                "a": "Double-barred tread",
+                "b": "Market vendor boot"
+              },
+              {
+                "a": "Tiny crescent toe",
+                "b": "Child-sized snow boot"
+              },
+              {
+                "a": "Worn smooth heel",
+                "b": "Mabel’s garden boot"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Chalet Sweep",
+          "kind": "hidden",
+          "story": "Cocoa steam fogs one corner of the window, and the living room looks as if a mitten storm passed through. Search the blankets, book piles, and lopsided tree for misplaced objects and useful clues.",
+          "instructions": "Tap the listed objects in the cluttered room before the timer ends. Each counts once.",
+          "winText": "Find eight of the ten listed objects.",
+          "scale2": "After 90 seconds, briefly highlight the remaining objects to help the pair search.",
+          "scale6": "Add four extra pieces of clutter and use a shared two-minute timer; players can call out finds to one searcher.",
+          "meterReward": 10,
+          "why": "A hurried chalet search may turn up useful things among the blankets, cocoa, and domestic chaos.",
+          "data": {
+            "room": "A chalet living room with frosted windows, a steaming cocoa mug, a rumpled blanket fort, a crooked tree, and a fireplace full of orange embers.",
+            "items": [
+              {
+                "name": "Red mitten beside the cocoa tray",
+                "asset": "mitten"
+              },
+              {
+                "name": "Brass key under the rug edge",
+                "asset": "key"
+              },
+              {
+                "name": "Gingerbread biscuit on the windowsill",
+                "asset": "gingerbread"
+              },
+              {
+                "name": "Bell-shaped ornament on the little tree",
+                "asset": "ornament"
+              },
+              {
+                "name": "Folded map behind the sofa cushion",
+                "asset": "map"
+              },
+              {
+                "name": "Pinecone in the boot basket",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Candle near the fireplace",
+                "asset": "candle"
+              },
+              {
+                "name": "Mabel’s note under the cocoa mug",
+                "asset": "note"
+              },
+              {
+                "name": "Strip of red ribbon by the hearth",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Small pawprint card tucked in a book",
+                "asset": "pawprint"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Alibi Cocoa",
+          "kind": "quiz",
+          "story": "Everyone remembers the night differently: the kettle hissed, the wind rattled the shutters, and somebody claims to have seen a sock escape towards the fireplace. Compare the friends’ stated whereabouts before the cocoa goes cold.",
+          "instructions": "Each player picks where they were last night: kitchen, living room, porch or upstairs bedroom. Then answer questions about the others.",
+          "winText": "Correctly recall at least 70% of the group’s recorded whereabouts.",
+          "scale2": "Each player answers one quiz question about their partner’s chosen room.",
+          "scale6": "Use ten recall questions, drawing from the full group’s choices.",
+          "meterReward": 8,
+          "why": "Comparing everyone’s chosen whereabouts gives the friends a shared picture of the night.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which four rooms could a friend choose for their alibi?",
+                "options": [
+                  "Kitchen, living room, porch, or upstairs bedroom",
+                  "Market, tower, rink, or forest",
+                  "Pantry, attic, garage, or dock",
+                  "Hall, lake, stable, or shop"
+                ],
+                "answer": 0,
+                "explain": "Those are the four rooms used to record each friend’s alibi."
+              },
+              {
+                "q": "What should you remember about another friend’s answer?",
+                "options": [
+                  "Their favourite biscuit",
+                  "Which of the four rooms they chose",
+                  "Their boot size",
+                  "How much cocoa they drank"
+                ],
+                "answer": 1,
+                "explain": "The quiz asks the group to recall the room each friend selected."
+              },
+              {
+                "q": "What clue was found on the porch ribbon?",
+                "options": [
+                  "A burn mark",
+                  "A smear of flour",
+                  "Tooth marks",
+                  "A blue ink stamp"
+                ],
+                "answer": 2,
+                "explain": "The ribbon has tooth marks at one end."
+              }
+            ],
+            "passRatio": 0.7
+          }
+        }
+      ],
+      "clue": "Clue Cards: the ribbon has tooth marks, and small four-toed paw prints lead downhill. The print pattern is consistent with a beagle-sized critter; the identity is not yet confirmed.",
+      "twist": "At the bottom of the chalet path, Pip’s baker’s van sits with its back door open and trays of gingerbread stacked inside. A gust swings the van door with a clang; Biscuit barks somewhere down the hill.",
+      "vote": {
+        "question": "Whom should the group tentatively clear tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pip the baker",
+            "outcome": "The friends verify his van’s gingerbread ledger and pin Pip as provisionally cleared; the biscuit clue still deserves checking.",
+            "meterDelta": 2
+          },
+          {
+            "id": "b",
+            "label": "Mayor Juniper",
+            "outcome": "The mayor’s note confirms she plans to visit, but the group leaves her on the board until they know more.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Unknown critter",
+            "outcome": "The group marks the paw prints for follow-up rather than clearing an unnamed suspect.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Winter Market",
+      "zone": "market",
+      "locationName": "Holly Hollow’s Twelve-Stall Square",
+      "ambience": "afternoon",
+      "event": "Twelve wooden stalls glow beneath strings of lanterns, their snow-capped awnings dripping into neat little puddles. Chestnuts crackle in a copper pan while the brass band warms up and produces three notes that sound like one confused goose. Everyone has an opinion about the missing bell; nobody has it.",
+      "recap": "The porch hook was bare, with a ribbon bearing tooth marks and small four-toed prints leading downhill. The friends checked the chalet and the baker’s van; a gust and a bark sent the trail onward.",
+      "goal": "Gather market stories and listen carefully for details that can sharpen the group’s search.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Market Swap",
+          "kind": "mix",
+          "story": "The stallholders trade useful gossip for the right little offerings, and the friends have a jumble of market goods to barter. Choose what could earn information tokens, following the stallholders’ posted requests.",
+          "instructions": "Pick the goods that answer the stallholders’ clues. Read each request’s wording closely.",
+          "winText": "Choose exactly the three goods that answer the three stall requests.",
+          "scale2": "Only three information tokens are needed; the pair may use the request clues twice.",
+          "scale6": "Split into three pairs, each responsible for one stall; pairs may trade findings before submitting.",
+          "meterReward": 12,
+          "why": "The stallholders’ requested goods offer a friendly way to open conversations and gather local information.",
+          "data": {
+            "prompt": "The mitten mender has mittens aplenty and wants something warm to wrap round her neck; the sweets stall wants a peppermint treat; the band leader wants a small jingly instrument. Pick the goods that fit those three requests.",
+            "clue": "One stall asks for warmth for the neck (not the hands), one for peppermint, and one for something that jingles like a tiny instrument.",
+            "ingredients": [
+              {
+                "name": "Wool scarf",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Peppermint candy cane",
+                "asset": "candycane",
+                "correct": true
+              },
+              {
+                "name": "Small brass bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Snowy pinecone",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Ceramic cocoa mug",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "Red mitten",
+                "asset": "mitten",
+                "correct": false
+              },
+              {
+                "name": "Gingerbread biscuit",
+                "asset": "gingerbread",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Jingle Echo",
+          "kind": "sequence",
+          "story": "The brass band tries a bell phrase beneath the chestnut stall’s striped awning. A lantern sways above the players as the melody grows, tone by tone.",
+          "instructions": "Listen to the band’s bell tones, then repeat them in order. The pattern grows each round.",
+          "winText": "Repeat the band’s sequence correctly through five rounds.",
+          "scale2": "Cap the longest sequence at six tones and allow one replay before each attempt.",
+          "scale6": "Players take turns entering one tone at a time, with the group agreeing on the next note.",
+          "meterReward": 15,
+          "why": "The band’s bell phrase gives the friends a chance to listen closely amid the market bustle.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 4
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Gossip Telephone",
+          "kind": "pitch",
+          "story": "Mrs. Pemberton leans close beneath a wreath of dried oranges, delivering a market whisper with the seriousness of a royal proclamation. Pass the line along in whispers and see what survives the journey.",
+          "instructions": "Read the stallholder’s quote once, then whisper it down the line without repeating it aloud. The last player reports it.",
+          "winText": "Retell all three key details: jingling, at dawn, and low to the ground.",
+          "scale2": "Read the quote once, play a 30-second distraction round, then have the second player retell it.",
+          "scale6": "Pass the whisper through the full player chain; only the first player may see the original quote.",
+          "meterReward": 10,
+          "why": "A whispered market account may lose its details unless the group passes it along carefully.",
+          "data": {
+            "prompt": "Whisper this quote down the line, then report what remains.",
+            "criteria": "The final report should preserve three ideas: a jingling sound, the time was dawn, and whatever made it was moving low to the ground. Accept close paraphrases.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "Mrs. Pemberton heard jingling going by at dawn, low to the ground. Pip is cleared: his gingerbread is all accounted for. The bell’s trail continues downhill, not along the van road.",
+      "twist": "A blizzard warning rattles from the market noticeboard. The friends hurry back uphill as the chalet lights flicker; a bell gives one distant, uncertain-sounding note.",
+      "vote": {
+        "question": "Who should be cleared after today’s evidence?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pip the baker",
+            "outcome": "The group confirms Pip’s ledger and clears him. His test biscuit remains a separate, very serious matter.",
+            "meterDelta": 3
+          },
+          {
+            "id": "b",
+            "label": "Mrs. Pemberton",
+            "outcome": "The group appreciates her sharp ears but keeps her on the board until the paw-print trail is explained.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Biscuit",
+            "outcome": "The group removes the beagle’s name from the suspect board temporarily, but his paw prints still need following.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Snowed In",
+      "zone": "cottage",
+      "locationName": "The Candlelit Beam Room",
+      "ambience": "blizzard",
+      "event": "The power clicks off, leaving the chalet full of blue window-frost and the warm, small flicker of candles. The friends build a blanket fort that immediately steals one cushion from the mayor’s chair. In candlelight, old carvings emerge on a ceiling beam above the cocoa shelf.",
+      "recap": "At the market, the friends heard of jingling at dawn, low to the ground, and confirmed the baker’s gingerbread was accounted for. A blizzard warning sent everyone back to the chalet, where a distant note sounded through the storm.",
+      "goal": "Use the candlelit evening to compare the clues and make careful, evidence-based decisions.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Candle Code",
+          "kind": "cipher",
+          "story": "Four candles cast a trembling glow over the innkeeper’s carved message, where the letters seem to shuffle in the shadows. Decode the words the old innkeeper left for anyone stuck indoors on a snowy night.",
+          "instructions": "Use the cipher hint to decode the displayed message, then enter the original words.",
+          "winText": "Decode the innkeeper’s full four-word message.",
+          "scale2": "Reveal the first letter of each word before the pair begins.",
+          "scale6": "Each player sees one part of the beam; combine the fragments before submitting a solution.",
+          "meterReward": 18,
+          "why": "The old carving above the cocoa shelf may offer a useful message to anyone patient enough to read it.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE DOG DIGS DEEP",
+            "hint": "The old innkeeper wrote each word backwards; turn every word around."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Draw the Bell",
+          "kind": "sketch",
+          "story": "The missing bell has left a bright shape in everyone’s memory, though those memories may contain a few extra tassels. Sketch it from memory and inspect the clearest drawing for its maker’s hidden mark.",
+          "instructions": "Each player draws the Festival Bell from memory. An AI judge looks for the brass body, red velvet ribbon and clapper.",
+          "winText": "Make a sketch containing at least three recognizable details: brass bell body, red velvet ribbon, clapper, or hanging loop.",
+          "scale2": "Compare the two drawings side by side; either drawing can earn the group the win.",
+          "scale6": "Sketch in teams of two, then compare the three team drawings together.",
+          "meterReward": 12,
+          "why": "Drawing the missing bell helps everyone agree on the details they remember.",
+          "data": {
+            "subject": "The missing Festival Bell from Holly Hollow: a polished brass bell with a red velvet ribbon, a visible clapper, and a loop for hanging.",
+            "features": [
+              "A recognizable bell-shaped brass body",
+              "A red velvet ribbon tied near the handle",
+              "A clapper visible inside or below the bell",
+              "A loop, handle, or hook for hanging"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Blanket Fort Debate",
+          "kind": "fib",
+          "story": "Inside the fort, the friends pin clue cards to a cushion and make their case for clearing suspects. The candlelight makes every shadow look suspicious, including the sock that escaped the laundry basket.",
+          "instructions": "Pick the one suspect statement that contradicts a clue card: paw prints, ribbon marks, dawn jingling or the baker’s ledger.",
+          "winText": "Spot the one statement that clashes with the clue cards; a suspect may remain under investigation if evidence is incomplete.",
+          "scale2": "Make and evaluate one careful clearing argument together.",
+          "scale6": "Each player gets a 30-second speaking turn before the group agrees on two clears.",
+          "meterReward": 12,
+          "why": "The blanket-fort debate gives the friends a warm place to test their suspicions against what they know.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip Crumb",
+                "statement": "All the gingerbread in my van is accounted for, and the paw prints are not baker’s clogs.",
+                "isLie": false
+              },
+              {
+                "name": "Mrs. Pemberton",
+                "statement": "I heard jingling at dawn, and it was close to the ground.",
+                "isLie": false
+              },
+              {
+                "name": "Mabel Bramble",
+                "statement": "The bell’s red ribbon had no tooth marks when I last saw it.",
+                "isLie": true
+              },
+              {
+                "name": "Mayor Juniper",
+                "statement": "I hung the bell on the porch hook before the friends went to bed.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Mabel’s statement conflicts with the evidence: tooth marks were found on the ribbon. That makes her statement unreliable, but does not yet prove she took the bell; she later explains she left it on her porch after polishing it."
+          }
+        }
+      ],
+      "clue": "The carving says THE DOG DIGS DEEP. The “B” engraving is the bellmaker’s initial, not the thief’s name. The four-toed paw prints fit a beagle-sized critter; the maker mark does not identify who moved the bell.",
+      "twist": "At midnight, from somewhere towards the skating rink, the friends hear a faint ding. The sound is followed by a distant bark and what may be a very pleased sneeze.",
+      "vote": {
+        "question": "Which two people should the friends provisionally clear from the mystery board?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pip and Mayor Juniper",
+            "outcome": "Pip’s ledger and Juniper’s account of hanging the bell are consistent with the clues; both are provisionally cleared.",
+            "meterDelta": 3
+          },
+          {
+            "id": "b",
+            "label": "Mabel and Tavi",
+            "outcome": "The group clears them without enough evidence and earns a gentle reminder to follow the clues, not the glitter.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Pip and Mrs. Pemberton",
+            "outcome": "The group clears the baker and keeps the sharp-eared witness available for questions.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Skating Rink",
+      "zone": "lake",
+      "locationName": "Holly Hollow’s Lantern Rink",
+      "ambience": "afternoon",
+      "event": "The storm clears, leaving the frozen lake shining like a sheet of blue glass beneath strings of swaying lanterns. Skaters carve looping tracks while the friends spot Biscuit, Mabel’s beagle, with glitter on his nose and an expression of enormous innocence. Mabel waves from the shore, already carrying a polishing cloth and a basket of apology cookies.",
+      "recap": "With the power out, the friends found an old message carved into a beam and compared their memories of the bell. At midnight, a faint ding and a distant bark seemed to come from the direction of the rink.",
+      "goal": "Follow the rink’s fresh trail and test each account against the clues already gathered.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Ice Path",
+          "kind": "route",
+          "story": "Cracks divide the skating path between the friends and Biscuit’s kennel, where little paw prints circle a snowbank. Arrange the path tiles to make one safe route across the ice.",
+          "instructions": "Rotate or slide the tiles on the 5-by-5 grid to link the shore to Biscuit’s kennel.",
+          "winText": "Connect the starting shore to Biscuit’s kennel in 12 moves or fewer.",
+          "scale2": "Allow 15 moves and give the pair one extra path-tile preview.",
+          "scale6": "Split into two teams and solve two parallel rink paths at the same time.",
+          "meterReward": 16,
+          "why": "A safe path across the rink lets the friends reach the place where small tracks circle a snowbank.",
+          "data": {
+            "gridSize": 5,
+            "from": "Lantern Shore",
+            "to": "Biscuit’s Kennel"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Snowball Relay",
+          "kind": "catch",
+          "story": "Biscuit has left a trail of dropped things across the rink: a mitten, a ribbon scrap, and a carrot from somebody’s snowman. Toss the snowball baskets just right to collect the useful bits and avoid the flying pinecones.",
+          "instructions": "Move the baskets to catch Biscuit’s dropped mittens as they fall; avoid pinecones. Catch 20 mittens within 60 seconds.",
+          "winText": "Catch 20 falling mittens without collecting the pinecones.",
+          "scale2": "The pair needs 14 catches in the same 60 seconds.",
+          "scale6": "Run a three-lane relay with two players per lane; the team shares a 60-second timer.",
+          "meterReward": 15,
+          "why": "The dropped belongings scattered across the ice may help the friends make sense of the trail.",
+          "data": {
+            "catchItem": "mitten",
+            "avoidItem": "pinecone",
+            "target": 20,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Suspect Lineup at the Rink",
+          "kind": "fib",
+          "story": "Mabel, Biscuit, the band leader, and Tavi give their accounts while the rink lanterns swing overhead. One statement cannot be true, and the clue cards provide the way to catch it.",
+          "instructions": "Pick the one statement that conflicts with the evidence: the paw print, the ribbon’s tooth marks, the dawn jingling.",
+          "winText": "Identify the one false statement and the clue that disproves it.",
+          "scale2": "Use three statements; the correct false statement is still contradicted by the paw-print and bell clues.",
+          "scale6": "Use five statements, including one extra witness, and submit a secret group vote before the reveal.",
+          "meterReward": 18,
+          "why": "Comparing the rink-side accounts gives the group a chance to spot a claim that clashes with the evidence.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mabel Bramble",
+                "statement": "Biscuit never had the bell; I’m certain it stayed on my porch after I polished it.",
+                "isLie": true
+              },
+              {
+                "name": "Biscuit",
+                "statement": "I followed a shiny ribbon and carried a jingling thing to my favourite hiding place.",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Reed",
+                "statement": "I saw glitter on Biscuit’s nose near the rink after the chalet blackout.",
+                "isLie": false
+              },
+              {
+                "name": "Band Leader Ollie",
+                "statement": "The faint bell sound came from somewhere in the direction of the rink.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Mabel’s denial is false. She did unhook the bell from the chalet to polish it as a surprise—Biscuit chewed its ribbon there—then left it on her porch while fetching a cloth. Biscuit borrowed it from there and carried it to his hiding place. The clues line up: tooth-marked ribbon, beagle-sized paw prints, and a low jingling sound."
+          }
+        }
+      ],
+      "clue": "Mabel admits she unhooked the bell from the chalet before dawn to polish it as a surprise; Biscuit, trotting at her heels, chewed the ribbon she had untied and dropped on the chalet porch. She then left the bell on her own porch while fetching a cloth, and Biscuit borrowed it from there. The paw prints and dawn jingling now have a clear maker: Biscuit, who has glitter on his nose and no regrets.",
+      "twist": "Biscuit’s favourite hiding place is the giant snowman in the town square, which is due to be judged tomorrow. One round snowman belly gives a faint, unmistakable metallic “ting.”",
+      "vote": {
+        "question": "What should the friends do before tomorrow’s snowman judging?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Plan a careful excavation",
+            "outcome": "The group agrees to uncover the bell without damaging the snowman and prepares tools and warm mittens.",
+            "meterDelta": 4
+          },
+          {
+            "id": "b",
+            "label": "Ask Mabel to distract Biscuit",
+            "outcome": "Mabel volunteers a plate of cookies; Biscuit follows her with great enthusiasm, but the bell remains buried for tomorrow.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Poke the snowman and hope",
+            "outcome": "A carrot nose wobbles alarmingly. The group laughs, then promises to use a proper plan tomorrow.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Winter Eve",
+      "zone": "hall",
+      "locationName": "Holly Hollow’s Lanternlit Festival Square",
+      "ambience": "aurora",
+      "event": "Lanterns warm the square beneath a green-and-gold aurora, while snow curls around the snowman contest’s velvet ropes. The friends carefully work around the town’s best snowman as Biscuit watches, wearing the expression of a dog who definitely remembers where the bell is. When the brass glints free, Mabel hugs the bell, Juniper hugs the friends, and Pip quietly counts the cookies.",
+      "recap": "At the rink, the friends spotted Biscuit with glitter on his nose and heard several accounts beneath the lanterns. A faint metallic ting from the town-square snowman gave them a destination to prepare for.",
+      "goal": "Carefully recover the Festival Bell and bring Holly Hollow together for its Winter Eve chime.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Snowman Excavation",
+          "kind": "dig",
+          "story": "The bell is buried inside the snowman, whose carefully packed layers hold up its tall hat and lopsided smile. Dig gently around the structural snow and recover the bell before the judges arrive.",
+          "instructions": "Tap tiles on the 6-by-6 snow grid to dig. Avoid structural tiles: each one is a collapse.",
+          "winText": "Find the bell with fewer than three structural collapses.",
+          "scale2": "Outline the bell’s general area on the grid for the pair.",
+          "scale6": "Three players dig while three players patch structural tiles; alternate roles whenever the team finds a safe tile.",
+          "meterReward": 20,
+          "why": "The snowman’s packed layers need a gentle search so the friends can recover what they came to find without spoiling the contest.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "bell",
+            "treasureName": "The polished Festival Bell with its red velvet ribbon",
+            "hazards": 10
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Count the Festival Bells",
+          "kind": "count",
+          "story": "With the bell safe, the friends gather under the lanterns to solve one last small mystery. Count the little brass bells strung among the round baubles around the square to test the memory of the whole group.",
+          "instructions": "With a Trickster, everyone secretly votes for who played the Jolly Joker. Without one, count the little bells (ignore the round baubles).",
+          "winText": "With a Trickster, correctly identify them for the group bonus; without one, give the exact number of little bells.",
+          "scale2": "Give the pair one replay of the Trickster’s recorded harmless pranks or one extra look at the ornament display.",
+          "scale6": "Use a secret vote; each player submits one guess before the reveal.",
+          "meterReward": 10,
+          "why": "Once the bell is safe, the friends can enjoy one last light-hearted mystery beneath the square’s lanterns.",
+          "data": {
+            "asset": "bell",
+            "decoy": "ornament",
+            "question": "How many little bells (not round baubles) hang around the square’s central lantern arch?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Ring In Winter Eve",
+          "kind": "rhythm",
+          "story": "The band gathers beneath the festival arch as cocoa steam rises from the stalls and the snowman’s carrot nose points towards midnight. The friends lift the recovered Festival Bell and prepare to give Holly Hollow its first clear ring of Winter Eve.",
+          "instructions": "Tap the beat to the band’s midnight-chime song for 12 beats. Ring at least nine chimes on beat to welcome Winter Eve.",
+          "winText": "Hit at least nine of the twelve midnight chimes on beat.",
+          "scale2": "Give each beat a wider timing window so the pair can settle into the rhythm together.",
+          "scale6": "Players take turns ringing two chimes each, cheering one another through the pattern.",
+          "meterReward": 20,
+          "why": "The band and the friends need to find a shared rhythm to welcome Winter Eve with a bright chime.",
+          "data": {
+            "song": "Holly Hollow, Ring Out Bright",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        }
+      ],
+      "clue": "The complete trail is solved: Biscuit chewed the ribbon at the chalet while Mabel unhooked the bell for a surprise polish, later borrowed the bell from her porch, and hid it in the town-square snowman. The paw prints, tooth-marked ribbon, low dawn jingling, carved message, and rink sighting all agree.",
+      "twist": "Biscuit receives a soft festival scarf, and Mabel hands out apology cookies—one for each friend and one “for quality control.” The Festival Bell rings at midnight, fireworks bloom over Holly Hollow, and a postcard arrives inviting everyone back next year.",
+      "vote": {
+        "question": "How should the friends begin the Winter Eve celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ring the Festival Bell together",
+            "outcome": "Everyone takes a place around the bell and rings it in time with the band; Holly Hollow’s celebration begins in a bright brass shimmer.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Biscuit wear the bell ribbon first",
+            "outcome": "Biscuit gets a tiny festival scarf instead, and the bell stays safely in human hands until midnight.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Pip to count the cookies aloud",
+            "outcome": "Pip counts them twice, loses track at the third taste-test, and everyone laughs before the bell rings.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With at least 9 Clue Cards and 60 Jingle Meter, the friends find the bell, preserve the snowman, and ring at least 9 of 12 chimes on beat. Holly Hollow erupts in music and fireworks; Biscuit gets a festival scarf, Mabel shares apology cookies, and the friends are invited back next year.",
+    "softLoseText": "The bell is found, but the friends ring it late. Holly Hollow laughs kindly, sings anyway, and gives the group the “Fashionably Late” badge. The campaign can be replayed for another chance at the midnight chimes."
+  },
+  "rewards": [
+    "Brass Bell ornament for the in-game tree",
+    "Bell Hunter badge",
+    "Biscuit pet companion",
+    "Glittering red velvet scarf",
+    "Golden Bell ornament for a perfect run with all 15 Clue Cards"
+  ]
+}

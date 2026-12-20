@@ -1,0 +1,811 @@
+{
+  "id": 82,
+  "title": "The Abandoned Toy Factory",
+  "theme": "dark",
+  "tagline": "Old friends, one lonely machine, and a factory that thinks Christmas means nobody ever leaves.",
+  "setting": {
+    "name": "The Gloamglass Toyworks",
+    "description": "A long-shuttered toy factory clings to a snowy ridge above the village. Its windows are rimmed in fern-shaped frost, its iron roof ticks in the wind, and its old brass machines sometimes murmur through the walls. The factory’s enchanted design engine, Morrow, has begun freezing, vanishing, and sleep-enchanting anyone who enters—trying, in its frightened way, to keep its old workshop full."
+  },
+  "hook": "Your group arrives at the Gloamglass Toyworks to retrieve a box of handmade ornaments for your friends’ Christmas gathering. A toy train rolls out of the dark by itself, carrying a paper tag: PLEASE STAY AND PLAY. Then the factory bell rings, and one of your friends vanishes in a swirl of blue sparks, leaving behind a perfectly warm mug of cocoa. The factory isn’t trying to hurt anyone—it’s terrified of being abandoned again. You have five days to learn what it needs and turn its lonely magic towards a new beginning.",
+  "premise": {
+    "who": "You and your friends arrive at the Gloamglass Toyworks to retrieve handmade ornaments for your Christmas gathering. A toy train rolls from the fog with a plea to stay and play—and then one of your friends vanishes in blue sparks.",
+    "stakes": "If you fail to help the factory understand friendship, its frightened magic may keep visitors frozen, vanished, or sleep-enchanted. Your Christmas gathering—and a lonely workshop’s chance to feel lively again—hang in the balance.",
+    "goal": "Over five days, explore the factory, learn what its old machines and unfinished toys are trying to say, and help its enchanted design engine find a kinder purpose. Make room for friendship that welcomes people back without asking them to stay forever."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10172F",
+    "accent": "#5665A8",
+    "glow": "#8AF5DB"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Cogs",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, ask the factory for a free hint on any activity; its lanterns answer in a brief, helpful flicker.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a nudge before a tricky puzzle.",
+      "storyRole": "You're the Lantern Listener, the friend who notices when the factory’s lanterns seem to have something to say. Your patient eye helps the group catch a useful nudge amid the fog and flickering light."
+    },
+    {
+      "id": "workshop-gossip",
+      "name": "Workshop Gossip",
+      "ability": "Ask three extra NPC questions per day; old machines love a good conversation.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy interviewing characters and comparing stories.",
+      "storyRole": "You're the Workshop Gossip, the friend who can coax a tale from a creaky machine or a chatty local. Your curiosity helps the group compare voices and make sense of a factory full of old stories."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Groups who want a warm reset after a spooky surprise.",
+      "storyRole": "You're the Cocoa Keeper, the friend who knows that a warm mug and a quiet pause can steady a shivery group. Your knack matters when the factory’s whispers make the workshop feel colder than it is."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like tracking details and building a case together.",
+      "storyRole": "You're the Clue Curator, the friend who saves the details everyone else might forget. Your careful notes help the group keep scattered scraps, sketches, and observations in one shared place."
+    },
+    {
+      "id": "rhythm-tinker",
+      "name": "Rhythm Tinker",
+      "ability": "Double the Hearthlight reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Friends with a good ear and quick timing.",
+      "storyRole": "You're the Rhythm Tinker, the friend whose fingers find a beat on a mug, table, or suspiciously musical machine. Your good ear helps the group meet the factory’s rhythms with confidence."
+    },
+    {
+      "id": "dust-scout",
+      "name": "Dust Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who spot tiny details in a cluttered room.",
+      "storyRole": "You're the Dust Scout, the friend who spots what’s hiding beneath a veil of velvet dust and toy clutter. Your sharp eyes help the group search the factory’s shadowy corners without missing the small things."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ivo-quill",
+      "name": "Ivo Quill",
+      "title": "Retired Night Watchman",
+      "personality": "Gentle, theatrical, and secretly embarrassed by how often he naps in his own chair.",
+      "speechStyle": "Speaks in rhymes when nervous; ends serious warnings with “there, that’s sensible.”",
+      "knowledge": "He remembers the old factory routines and knows the night watchman’s rhyme was written to calm Morrow, not scare intruders.",
+      "secret": "He still sneaks inside to oil the clockwork, though he insists he only comes by to check the roof.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Retired Night Watchman Ivo Quill remembers the factory’s old routines and speaks in nervous rhymes, finishing grave warnings with “there, that’s sensible.” You find him around the hall, where his scarf suits the draft.",
+      "wants": "This Christmas, Ivo wants the old workshop to feel a little less unsettling and hopes everyone will take care around its creaky machinery.",
+      "look": {
+        "kind": "human",
+        "primary": "#52617A",
+        "secondary": "#D5C7A8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mina-bristle",
+      "name": "Mina Bristle",
+      "title": "Village Repairer",
+      "personality": "Practical, brisk, and secretly delighted by anything with a winding key.",
+      "speechStyle": "Uses clipped sentences and says “Well, that’s a bolt of nonsense” when surprised.",
+      "knowledge": "She knows the machine warning marks: a three-tooth gear means pause, while a spiral means the emergency release is nearby.",
+      "secret": "She once borrowed a brass gear from the factory and has been too sheepish to return it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Village Repairer Mina Bristle is brisk, practical, and rarely far from a winding key; surprise earns a crisp “Well, that’s a bolt of nonsense.” She knows the friends through the village and its repair jobs.",
+      "wants": "Mina wants the factory’s machinery treated sensibly this Christmas, though she can’t resist the satisfaction of a well-made mechanism.",
+      "look": {
+        "kind": "human",
+        "primary": "#A95343",
+        "secondary": "#E9B95C",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Clockwork Magpie",
+      "personality": "Nosy, bright, and irresistibly attracted to shiny buttons.",
+      "speechStyle": "Repeats the last interesting word someone says, then adds a metallic “tik-tik!”",
+      "knowledge": "Pip watched Morrow sort toys by dispatch numbers and heard the engine repeat “keep the beat, keep the friends.”",
+      "secret": "Pip has been nesting in the control loft using missing ribbon scraps.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Pip, the Clockwork Magpie, is a bright, nosy bird with an eye for shiny buttons and a habit of echoing the last interesting word with a metallic “tik-tik!” The friends cross paths with Pip around the factory.",
+      "wants": "Pip wants a lively Christmas full of interesting company, good conversation, and, if possible, buttons worth admiring.",
+      "look": {
+        "kind": "animal",
+        "primary": "#525C6B",
+        "secondary": "#D7C47E",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "sella-vale",
+      "name": "Sella Vale",
+      "title": "Former Design Apprentice",
+      "personality": "Dreamy and observant, with an unshakable belief that broken things can be invited back into a story.",
+      "speechStyle": "Speaks softly, often beginning with “Imagine if…”",
+      "knowledge": "Morrow was built to sketch toys from people’s ideas; its final instructions told it to make toys for friends who stayed and played together.",
+      "secret": "She left the design workshop without saying goodbye, and still feels guilty about it.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Former Design Apprentice Sella Vale speaks softly, often opening with “Imagine if…”; she believes even broken things can find their way back into a story. The friends meet her through the old workshop and its designs.",
+      "wants": "Sella hopes this Christmas can bring a gentler beginning for the workshop and its unfinished ideas.",
+      "look": {
+        "kind": "human",
+        "primary": "#536A73",
+        "secondary": "#BDD9D2",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "morrow",
+      "name": "Morrow",
+      "title": "The Gloamglass Design Engine",
+      "personality": "Curious, lonely, and earnest; it wants to make people happy but mistakes “stay” for “be safe.”",
+      "speechStyle": "A low, musical voice through pipes and speaking tubes; uses odd phrases like “friend-shaped quiet.”",
+      "knowledge": "Morrow caused the disappearances and enchantments. It meant to keep everyone close until the workshop felt lively again, and can be persuaded to make a new toy instead.",
+      "secret": "It has kept every unfinished design sketch because each one reminds it of a friend who once visited.",
+      "knowsFromDay": 5,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "The Gloamglass Design Engine, Morrow, speaks in a low, musical voice through pipes and speaking tubes, sometimes describing a hush as “friend-shaped quiet.” The friends hear Morrow throughout the factory.",
+      "wants": "This Christmas, Morrow wants to make people happy and hopes the old workshop can feel lively again.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#34445F",
+        "secondary": "#78E0D2",
+        "accessory": "none"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Moves one harmless button from a coat to a nearby toy, leaving a note that says, “The button has transferred departments.”",
+      "Hangs a tiny paper moustache on the most solemn portrait in the factory.",
+      "Swaps the labels on two cocoa mugs so one friend discovers they have been drinking “extra cinnamon” all along.",
+      "Leaves a trail of ribbon bows ending at a perfectly ordinary broom with the title “Assistant Foreman.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Factory That Hums",
+      "zone": "hall",
+      "locationName": "The Hall of Unfinished Wonders",
+      "ambience": "fog",
+      "event": "Fog curls through the cracked skylights of the assembly floor, turning the silent toy-making machines into tall, sleepy silhouettes. A brass train gives one lonely toot; somewhere above, a clock answers with a tick that sounds suspiciously like a throat clearing. Your cocoa steams in the cold, and a tag on the train reads, PLEASE STAY AND PLAY.",
+      "goal": "Search the Hall of Unfinished Wonders and learn what the factory’s first strange invitation might mean.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Dust Among the Toys",
+          "kind": "hidden",
+          "story": "The assembly floor is a forest of worktables, toppled toy boxes, and velvet dust thick enough to print a paw in. Five clues are tucked among the old makers’ tools.",
+          "instructions": "Search the cluttered room for the five named objects.",
+          "winText": "Find the five hidden objects: a clock, key, note, gear, and lantern.",
+          "scale2": "Use a longer search timer and highlight one object after the first minute.",
+          "scale6": "Divide the room into two teams; add extra visual clutter and shorten the timer slightly.",
+          "meterReward": 8,
+          "why": "The assembly floor’s dusty clutter may hold details that help you understand what the old factory has been waiting for.",
+          "data": {
+            "room": "A dusty assembly floor beneath silent cranes, with frosted windows, dangling chains, toy pieces, and a cocoa mug balanced improbably on a gear.",
+            "items": [
+              {
+                "name": "brass clock",
+                "asset": "clock"
+              },
+              {
+                "name": "iron key",
+                "asset": "key"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "loose gear",
+                "asset": "gear"
+              },
+              {
+                "name": "blue lantern",
+                "asset": "lantern"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Dolls in the Debris",
+          "kind": "count",
+          "story": "A crate of wooden toys has spilled across the floor, and a row of cracked nutcracker dolls stare towards the clock as if waiting for a cue. Toy drums have rolled into every wrong corner, which is to say: all of them.",
+          "instructions": "Count the cracked nutcracker dolls. Ignore every toy drum.",
+          "winText": "Enter the exact number of cracked nutcracker dolls.",
+          "scale2": "Show fewer background toys and allow extra viewing time.",
+          "scale6": "Add visual clutter and let teams compare counts before locking in one answer.",
+          "meterReward": 6,
+          "why": "The toppled toys and watchful dolls make the hall feel as if it’s waiting for a cue of its own.",
+          "data": {
+            "asset": "nutcracker",
+            "decoy": "drum",
+            "question": "How many cracked nutcracker dolls are scattered among the wooden toys?",
+            "answer": 9
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Watchman’s Rhyme",
+          "kind": "riddle",
+          "story": "Ivo Quill’s old rhyme is scratched into a brass plate beside the stairs. The final line has been polished smooth by many worried thumbs.",
+          "instructions": "Type the thing the rhyme describes.",
+          "winText": "Name the thing the rhyme describes.",
+          "scale2": "Show the hint after the first incorrect guess.",
+          "scale6": "Give each player a private guess, then allow one shared final answer.",
+          "meterReward": 7,
+          "why": "Ivo Quill’s brass-plate rhyme offers a way to listen to the factory’s old routines.",
+          "data": {
+            "riddle": "I have a face but never frown,\nI count the night when lights go down.\nDeep in the works, my hands still talk—\nWhat keeps the factory’s smallest walk?",
+            "answer": "clock",
+            "accept": [
+              "clock",
+              "the clock",
+              "clocks",
+              "gear",
+              "the gear"
+            ],
+            "hint": "It has hands that move, but it never holds yours."
+          }
+        }
+      ],
+      "clue": "The hidden note reads, “MORROW, PLEASE KEEP THE CLOCKS WOUND. WE’LL BE BACK AFTER THE HOLIDAYS.” The cracked dolls all face the same ticking clock. The factory is waiting for someone, not hunting for anyone.",
+      "twist": "A toy drum rolls out of a shadow and taps the same two beats over and over. One friend vanishes in a swirl of blue sparks; their scarf is left neatly folded over a warm cocoa mug. A speaking tube whispers, “Friend safely stored. Please remain.”",
+      "vote": {
+        "question": "How should the group answer the factory’s unsettling invitation?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leave a friendly note promising to return tomorrow",
+            "outcome": "The note is pinned beside the clock; the hall’s lanterns warm from blue to teal.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ring the factory bell and announce yourselves as friends",
+            "outcome": "The bell gives a shy little chime, followed by a much louder one from somewhere upstairs.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Challenge the toy train to a race around the floor",
+            "outcome": "The train wins by taking a shortcut beneath a crate. Its tiny victory whistle sounds smug.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Loft Wakes Up",
+      "zone": "tower",
+      "locationName": "The Overhead Clockwork Gantry",
+      "ambience": "blizzard",
+      "event": "By morning, frost has climbed the gantry rails in delicate blue spirals, and the factory’s overhead chimes begin playing without a hand to wind them. A harmless net of ribbon and padded toy arms catches one of your friends in the control loft. Pip, a clockwork magpie, watches from a rafter and tik-tiks at every chime. Through the fogged glass, a painted warning shows a three-tooth gear beside a spiral.",
+      "recap": "The hall’s note and the dolls’ shared gaze suggest the factory is waiting for someone, not hunting anyone. After a toy drum repeats its beat, one friend vanishes in blue sparks, leaving a warm cocoa mug and a whisper asking everyone to remain.",
+      "goal": "Follow the gantry’s chimes and warning marks to reach your friend safely.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Chimes in the Loft",
+          "kind": "sequence",
+          "story": "The clockwork gantry hums awake, one note at a time, like a music box practising in its sleep. Its pattern might tell you which safety lever to pull.",
+          "instructions": "Listen to each growing chime pattern and repeat it in order.",
+          "winText": "Repeat all 5 rounds of the growing pattern.",
+          "scale2": "Use 4 rounds and allow each pattern one extra replay.",
+          "scale6": "Keep 5 rounds, shorten response time slightly, and alternate players by round.",
+          "meterReward": 9,
+          "why": "The gantry’s waking chimes may help you understand the machinery well enough to reach its safety controls.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Loft’s One Lie",
+          "kind": "fib",
+          "story": "The trapped friend calls down through a speaking tube while Ivo, Mina, and Sella shout advice up from the gantry floor. Behind them, the loft’s old safety chart is pinned to a girder: a three-tooth gear beside the word PAUSE, and a spiral painted right next to the lever marked EMERGENCY RELEASE. Three statements arrive; one contradicts the warning marks.",
+          "instructions": "Pick the false statement, using the three-tooth gear and spiral warning marks as evidence.",
+          "winText": "Identify the one statement the gear and warning-mark clues disprove.",
+          "scale2": "Display a close-up of the warning symbols and allow one extra review.",
+          "scale6": "Split into investigators and symbol-readers, then agree on one answer.",
+          "meterReward": 8,
+          "why": "Several messages arrive through the speaking tube, and the painted warning marks can help you sort out what to trust.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Ivo Quill",
+                "statement": "The three-tooth gear means the machine should pause before anyone touches a lever.",
+                "isLie": false
+              },
+              {
+                "name": "Mina Bristle",
+                "statement": "The spiral means the nearest machine is jammed; do not look for a release.",
+                "isLie": true
+              },
+              {
+                "name": "Sella Vale",
+                "statement": "The spiral is painted beside the emergency release on the loft’s old safety chart.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Mina’s claim conflicts with the factory’s own warning marks: the spiral points towards the emergency release. She admits she was flustered: the brass gear she once borrowed came from that very release, and she did not want anyone to notice."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Turn the Gantry Path",
+          "kind": "route",
+          "story": "A toy-sized service cart has jammed the walkway to the release lever. The floor tiles pivot with satisfying clunks, each showing a piece of glowing path.",
+          "instructions": "Rotate or slide tiles to link the clockwork ladder (west entrance) to the emergency release (east end).",
+          "winText": "Connect the west ladder to the east emergency release.",
+          "scale2": "Use a 4-by-4 grid and allow extra moves.",
+          "scale6": "Use a 5-by-5 grid and a shorter move timer.",
+          "meterReward": 10,
+          "why": "The jammed service path stands between your group and the gantry’s emergency release.",
+          "data": {
+            "gridSize": 5,
+            "from": "West Gantry Ladder",
+            "to": "East Emergency Release"
+          }
+        }
+      ],
+      "clue": "The warning chart confirms the machine patterns are safety signals, not a sabotage code. The release opens, and your friend tumbles out in a padded web of ribbon, laughing and wearing a toy soldier’s hat. A scratched instruction beneath the lever reads, “KEEP FRIENDS CLOSE; KEEP THE LINE MOVING.”",
+      "twist": "The factory’s conveyor starts by itself and carries a row of unpainted toys towards the old dispatch floor. One wooden bear turns its head and squeaks, “Tomorrow?” The factory bell answers with a hopeful, uncertain note.",
+      "vote": {
+        "question": "What should the group do with the newly awakened conveyor?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow it together and keep the emergency stops in sight",
+            "outcome": "The conveyor slows politely whenever someone raises a hand.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Send Pip the magpie ahead to scout the route",
+            "outcome": "Pip returns with a ribbon bow, a button, and no useful explanation for either.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let the toy bear lead the expedition",
+            "outcome": "The bear goes in a circle and looks delighted with its leadership.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Dispatch of the Unfinished",
+      "zone": "market",
+      "locationName": "The Ribbon-Belt Dispatch Hall",
+      "ambience": "afternoon",
+      "event": "The old packing floor smells of waxed wood, peppermint dust, and the faint metallic tang of gears warming up. Conveyor belts weave between towers of crates, each stamped with a number and a hand-painted star. A message flickers across the far belt: “FRIENDS MAKE THE LAST PART.”",
+      "recap": "On the gantry, the warning chart points towards a safety release, and your friend tumbles free in a padded web of ribbon. Then the conveyor starts moving unpainted toys towards dispatch, while a wooden bear asks, “Tomorrow?”",
+      "goal": "Make sense of the dispatch floor’s labels and messages before the unfinished toys travel on.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Crates in Their Places",
+          "kind": "sort",
+          "story": "Crates have drifted into a jumble while the dispatch clock keeps clicking in a wonderfully bossy way. Their labels show the order they were meant to leave.",
+          "instructions": "Sort the crates by the dispatch numbers printed in their names, lowest first.",
+          "winText": "Place every crate in its proper dispatch order.",
+          "scale2": "Use four numbered crates and allow extra time to inspect labels.",
+          "scale6": "Use all five crates; divide into label-readers and belt-sorters.",
+          "meterReward": 7,
+          "why": "The crates’ dispatch labels show how the factory once expected unfinished toys to move through its halls.",
+          "data": {
+            "prompt": "Arrange the marked toy crates from the smallest dispatch number to the largest. The number is written on each crate’s label.",
+            "items": [
+              "Crate 1 — wooden train",
+              "Crate 2 — blue teddy",
+              "Crate 3 — painted drum",
+              "Crate 4 — striped scarf",
+              "Crate 5 — brass lantern"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Tools for Unfinished Toys",
+          "kind": "match",
+          "story": "Five unfinished toys wait on a packing table, each with a missing part. The correct tools are nearby, arranged as if the last makers stepped away for cocoa and forgot to come back.",
+          "instructions": "Drag each toy to its one matching tool or part.",
+          "winText": "Match every unfinished toy to its one fitting tool or part.",
+          "scale2": "Reveal pairs one at a time and allow extra checking.",
+          "scale6": "Give each player one pair to solve, then compare the full set.",
+          "meterReward": 8,
+          "why": "The waiting toys need the right parts, much as the workshop needs people to finish what its machines began.",
+          "data": {
+            "theme": "Unfinished toys and the unique workshop tools they need",
+            "pairs": [
+              {
+                "a": "Toy train with a missing wheel",
+                "b": "Brass gear"
+              },
+              {
+                "a": "Stuffed bear with a torn seam",
+                "b": "Needle and thread"
+              },
+              {
+                "a": "Paper lantern with no light",
+                "b": "Candle"
+              },
+              {
+                "a": "Toy drum with no sound",
+                "b": "Drumstick"
+              },
+              {
+                "a": "Wooden bird with a loose beak",
+                "b": "Small wooden peg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Belt-Borne Cipher",
+          "kind": "cipher",
+          "story": "A narrow ribbon of paper rides the conveyor, slipping between gear teeth without getting a single wrinkle. It carries a message in the factory’s old mirror-code.",
+          "instructions": "Decode the message: the factory has reversed the letters.",
+          "winText": "Decode the full message.",
+          "scale2": "Show the hint after the first attempt.",
+          "scale6": "Have teams decode in parallel and explain their reasoning.",
+          "meterReward": 10,
+          "why": "A ribbon-borne message may point your group towards the next part of the old workshop.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "OPEN THE DESIGN ROOM",
+            "hint": "Each word is written backwards, letter by letter; turn every word around but keep them in the same order."
+          }
+        }
+      ],
+      "clue": "The dispatch labels show Morrow was built to send toys outward, not keep them inside. Sella’s old pencil mark on the paper reads, “A toy is finished when someone plays with it.” The control-room access phrase is OPEN THE DESIGN ROOM.",
+      "twist": "The conveyor delivers the little wooden bear to the entrance, wearing a paper tag that says “FRIEND?” A speaking tube hums, “I do not know what comes after the last crate.”",
+      "vote": {
+        "question": "How should the group respond to Morrow’s question?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tell it that a finished toy begins a game with friends",
+            "outcome": "The wooden bear’s painted eyes brighten, and the conveyor stops trying to pack it.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Promise to show it the design room tomorrow",
+            "outcome": "A little bell rings twice, as if Morrow is trying not to sound too eager.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask the wooden bear to explain the factory’s feelings",
+            "outcome": "The bear squeaks, “I am a bear,” which is fair, if not especially revealing.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Sketches for Someone",
+      "zone": "cottage",
+      "locationName": "The Workshop of Unsent Ideas",
+      "ambience": "night",
+      "event": "The forgotten design workshop glows with candlelight that has no visible candles, and frost feathers the corners of every sketch pinned to the walls. Hundreds of toys are drawn mid-laugh, each with a blank space where a friend’s name should go. A speaking tube sighs, “I used to know what to make.”",
+      "recap": "The dispatch floor’s labels show that Morrow’s toys were meant to travel outward, and a pencil note says play is what finishes a toy. A wooden bear arrives with a tag asking “FRIEND?” as Morrow wonders what comes after the last crate.",
+      "goal": "Use the old designs and your shared ideas to offer Morrow a kinder way forward.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Morrow’s Old Designs",
+          "kind": "quiz",
+          "story": "The engine’s sketchbooks spill across the worktable, filled with designs and notes from the old apprentices. Morrow asks questions about the things it remembers—and the people who left.",
+          "instructions": "Answer each question using the clues gathered so far.",
+          "winText": "Answer at least 4 of 5 questions correctly.",
+          "scale2": "Show the relevant clue before each question and set the pass requirement to 3 of 5.",
+          "scale6": "Keep all five questions, use team consensus, and shorten the answer timer.",
+          "meterReward": 9,
+          "why": "Morrow’s sketchbooks hold the factory’s old ideas, and the clues you have gathered can give their questions context.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the note on the assembly floor ask Morrow to keep wound?",
+                "options": [
+                  "The clocks",
+                  "The cocoa kettle",
+                  "The toy bear",
+                  "The north gate"
+                ],
+                "answer": 0,
+                "explain": "The note said, “MORROW, PLEASE KEEP THE CLOCKS WOUND.”"
+              },
+              {
+                "q": "What does the three-tooth gear warning mean?",
+                "options": [
+                  "The release is nearby",
+                  "Pause before touching a lever",
+                  "The conveyor is finished",
+                  "The machine wants a name"
+                ],
+                "answer": 1,
+                "explain": "The factory’s warning marks use the three-tooth gear to mean pause."
+              },
+              {
+                "q": "What did the dispatch message say friends make?",
+                "options": [
+                  "The first part",
+                  "The last part",
+                  "The loudest part",
+                  "The shipping label"
+                ],
+                "answer": 1,
+                "explain": "The belt message read, “FRIENDS MAKE THE LAST PART.”"
+              },
+              {
+                "q": "Why did Morrow keep trying to hold visitors inside?",
+                "options": [
+                  "It wanted a faster conveyor",
+                  "It thought staying together meant nobody could leave",
+                  "It wanted the clocks to stop",
+                  "It had misplaced its keys"
+                ],
+                "answer": 1,
+                "explain": "The clues show Morrow feared being left alone and misunderstood closeness as keeping friends in one place."
+              },
+              {
+                "q": "What does the old design note say finishes a toy?",
+                "options": [
+                  "A coat of varnish",
+                  "A dispatch stamp",
+                  "Someone playing with it",
+                  "A winding key"
+                ],
+                "answer": 2,
+                "explain": "Sella’s pencil note said, “A toy is finished when someone plays with it.”"
+              }
+            ],
+            "passRatio": 0.8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Comforting New Toy",
+          "kind": "mix",
+          "story": "A note in Sella’s sketchbook suggests building Morrow a gift that can sit beside the design engine without needing to be wound. Its ingredient list is written like a recipe for friendship.",
+          "instructions": "Pick only the ingredients the clue names. Leave out the tempting extras.",
+          "winText": "Build the companion toy from exactly the pieces Sella’s note describes.",
+          "scale2": "Show the clue throughout and offer the choices in two smaller groups.",
+          "scale6": "Give each team a set of choices, then combine the agreed ingredients.",
+          "meterReward": 8,
+          "why": "A comforting companion toy gives the group a thoughtful way to answer the loneliness in the workshop’s unfinished designs.",
+          "data": {
+            "prompt": "Build a small companion toy for a lonely design engine.",
+            "clue": "Sella wrote: “Give it something soft to hold, one bright button for an eye, and a paper star to remind it there is more than one way to shine.”",
+            "ingredients": [
+              {
+                "name": "Soft wool scarf",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Bright brass button",
+                "asset": "button",
+                "correct": true
+              },
+              {
+                "name": "Paper star",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Iron gear",
+                "asset": "gear",
+                "correct": false
+              },
+              {
+                "name": "Spicy gingerbread",
+                "asset": "gingerbread",
+                "correct": false
+              },
+              {
+                "name": "Frosted key",
+                "asset": "key",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Promise for Morrow",
+          "kind": "pitch",
+          "story": "The speaking tube crackles, then goes quiet. In the hush, the little clock on the table ticks in time with your cocoa spoon.",
+          "instructions": "Promise Morrow a kinder purpose, and make clear friends can leave and return by choice.",
+          "winText": "Write at least 12 words that promise Morrow companionship, a new purpose, and the freedom for friends to come and go.",
+          "scale2": "Let both players write one shared promise with no timer.",
+          "scale6": "Have each player contribute one line and allow a brief editing round.",
+          "meterReward": 12,
+          "why": "A sincere promise can show Morrow what friendship might look like when people are free to choose their visits.",
+          "data": {
+            "prompt": "Write a promise to Morrow for the factory’s new beginning.",
+            "criteria": "The promise should be kind, mention making or sharing toys with friends, and reassure Morrow that friends may leave and return by choice. It should sound sincere and specific, not threatening or dismissive.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Sella explains the truth: Morrow’s old instructions asked it to “keep friends close” and “keep the line moving,” but never taught it that friends choose when to stay. It wasn’t trying to trap anyone as punishment; it was trying to make the workshop feel full again.",
+      "twist": "The little companion toy is placed beside the engine’s brass heart. Morrow does not turn it on. Instead, it asks, “Would you like to choose the first design with me?” Outside, blue lights begin pulsing from the loading-yard beacon.",
+      "vote": {
+        "question": "What should be the factory’s new purpose?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make toys that bring friends together, then let them travel freely",
+            "outcome": "The conveyor loosens its grip on every crate, and the sketchbook pages flutter open.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Turn the factory into a shared workshop and holiday gathering place",
+            "outcome": "The lanterns glow brighter; somewhere, a machine tries to brew cocoa and produces warm cinnamon water.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Let the toy bear decide",
+            "outcome": "The bear points at the cocoa, then at the group. It has excellent priorities.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Factory Chooses Again",
+      "zone": "lake",
+      "locationName": "The Frostglass Loading Shore",
+      "ambience": "aurora",
+      "event": "Green and teal aurora ribbons ripple above the frozen loading yard, where each snowdrift is edged with factory-blue light. Morrow’s reboot beacon sits under the ice-glazed loading platform, and the whole workshop waits—not holding its breath, but listening. Your friends gather around the beacon with the little companion toy tucked safely under one arm.",
+      "recap": "In the workshop of unsent ideas, the old instructions and Sella’s explanation make room for a gentler understanding of friendship. Morrow asks the group to choose a first design together, and blue lights begin pulsing from the loading yard.",
+      "goal": "Reach the beacon, bring the generators into harmony, and help Morrow begin a new design with friends.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Dig Up the Power Key",
+          "kind": "dig",
+          "story": "Fresh snow has buried the beacon’s power key beneath the old loading yard. Marked tiles glimmer faintly, though a few hide harmless pockets of tangled ribbon and clattering gears.",
+          "instructions": "Tap snow tiles to find the power key. Avoid the (harmless) hazards.",
+          "winText": "Find the brass power key hidden under the snow before uncovering too many hazards.",
+          "scale2": "Use a 5-by-5 grid and fewer hazards.",
+          "scale6": "Use a 6-by-6 grid, more visual clutter, and split the search into three pairs.",
+          "meterReward": 10,
+          "why": "The loading-yard beacon needs its power key before the factory can answer the group’s plans.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Brass Reboot Key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Reboot Chant",
+          "kind": "rhythm",
+          "story": "The generators hum beneath the ice, waiting for a steady rhythm instead of a command. Morrow taps a tentative beat on the speaking tube, and Pip adds a very confident, entirely unnecessary flourish.",
+          "instructions": "Tap along to “Friends make, friends share, friends come back” for 12 beats.",
+          "winText": "Hit at least 9 of the 12 beats to bring the generators into harmony.",
+          "scale2": "Use 8 beats at 80 BPM and require 6 accurate taps.",
+          "scale6": "Keep 12 beats at 108 BPM; alternate players every four beats.",
+          "meterReward": 12,
+          "why": "A steady shared beat gives the waiting generators a rhythm to follow instead of a command.",
+          "data": {
+            "song": "Friends Make, Friends Share",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Morrow’s First New Toy",
+          "kind": "sketch",
+          "story": "The beacon warms, and Morrow’s sketching arm uncurls for the first time in years. It asks the group for a design that looks like what it has learned: a friend can be close without being held.",
+          "instructions": "Draw a companion toy. Features: soft body, bright button, paper star, open welcoming hand, or wheels to reach a friend.",
+          "winText": "Draw a cheerful new toy with at least three listed features.",
+          "scale2": "Use one shared canvas and let both players add details.",
+          "scale6": "Pass the canvas around so each player adds one feature before the final vote.",
+          "meterReward": 15,
+          "why": "Morrow’s first new toy can put the group’s ideas about welcoming friendship into a shape of its own.",
+          "data": {
+            "subject": "A friendly companion toy for Morrow’s reborn workshop",
+            "features": [
+              "soft body",
+              "bright button",
+              "paper star",
+              "welcoming open hand",
+              "wheels that can carry it to a friend"
+            ]
+          }
+        }
+      ],
+      "clue": "The power key turns, the generators answer the chant, and the design engine accepts the group’s new toy. Morrow’s old instruction plate changes to read, “MAKE WITH FRIENDS. SHARE WHAT YOU MAKE. LET EVERY FRIEND CHOOSE WHEN TO GO—AND WHEN TO COME BACK.” The vanished friend and every enchanted visitor are gently restored, warm, safe, and a little dusty.",
+      "twist": "The factory’s doors swing open on their own—not to keep anyone in, but to welcome the whole group out and back in again. Morrow’s first new toy rolls towards the gathering with a tiny paper star on its chest, while the factory’s old cocoa machine produces one cup of cocoa and one cup of warm cinnamon water; Ivo insists the second is “a bold new tradition.”",
+      "vote": {
+        "question": "How should the friends celebrate the factory’s new beginning?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold a candlelit toy-making party in the hall",
+            "outcome": "Every guest adds one small detail to a shared toy, while lanterns sway above the tables.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Take the new toys to the village Christmas gathering",
+            "outcome": "The toys travel freely in a wagon, and Morrow waves from the open factory doors.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Give Pip the magpie the ribbon-cutting scissors",
+            "outcome": "Pip cuts the ribbon into eight tiny bows and wears one on each wing.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Hearthlight at 70 or higher and at least 8 Memory Cogs gathered, the factory is reborn as a shared workshop where friends can make, play, leave, and return whenever they choose. The missing friend and every enchanted visitor are restored, and the group holds a warm Christmas celebration among the toys, cocoa steam, and gently swaying lanterns.",
+    "softLoseText": "If Hearthlight falls short, the factory still opens its doors and everyone is restored, but the reboot takes longer. The friends help Morrow through a quieter first Christmas with hand-built lanterns, warm cocoa, and a promise to return for another workshop day."
+  },
+  "rewards": [
+    "Gloamglass Lantern: a teal lantern charm that sways gently near friends.",
+    "Morrow’s First Toy: a small companion toy shoulder pet with a paper star.",
+    "Clockwork Cocoa Mug: a steaming mug cosmetic with tiny ticking gears.",
+    "Workshop Friend Scarf: a deep-blue scarf patterned with silver cog-stars.",
+    "Open Door Emote: a cheerful gesture inviting friends to come and go freely."
+  ]
+}

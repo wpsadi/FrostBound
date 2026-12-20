@@ -1,0 +1,1183 @@
+{
+ "id": 23,
+ "lang": "hinglish",
+ "at": 1797762398544,
+ "fields": {
+  "title": {
+   "h": "5d6d0fff3ded",
+   "t": "Gayab Ho Gaya Wrapping Paper"
+  },
+  "tagline": {
+   "h": "121c59fca018",
+   "t": "Paanch din, ek darjan gayab rolls, aur ek bahut hi shakki chamakdar snowshoe."
+  },
+  "setting.description": {
+   "h": "83dde780090f",
+   "t": "Ek cozy pahaadi gaon jahan dost har Christmas gift swap aur wrapping contest ke liye ikattha hote hain. Cottage ki khidkiyon par barf ke pankh jami hain, bazaar ke lantern hare cords par jhoolte hain, aur har shaam pine, santre ke chilke aur cocoa ki khushboo aati hai. Is saal, wrapping paper ka har roll gayab ho gaya hai."
+  },
+  "hook": {
+   "h": "d95ab989555e",
+   "t": "Hearthpine ke Christmas week ki pehli subah, wrapping room khaali shelves se bhara hai—andar kisi aise shakhs ke paper phaadne ki awaaz aa rahi hai jise koi dekh nahi sakta. Har roll nazron se gayab hai, haalaanki ribbon bows hawa mein tair rahe hain, jaise invisible parcels par bandhe hon. Doston ko halki chamakti lakeerein aur pehchaani-si ghoomti handwriting mein ek note milta hai: “PAPER YAHIN HAI. BAS TUMHEIN DIKH NAHI RAHA.” Wrapping contest mein sirf paanch din baaki hain, unhe jaadu ka raaz kholna hoga, uska ilaaj banana hoga, aur pata lagana hoga ki paper galti se chhupaya gaya tha—ya kisi bahut hi safai-pasand shararti ne shararat ki hai."
+  },
+  "premise.who": {
+   "h": "137ee8659eda",
+   "t": "Tum aur tumhare dost har Christmas gift swap aur wrapping contest ke liye Hearthpine mein ikattha hote ho, lekin is saal paper nazron se gayab ho gaya hai. Cocoa se bhaap uth rahi hai aur wrapping room mein ribbon bows tair rahe hain; tumhari paanch din ki chhutti ne achanak anokha mod le liya hai."
+  },
+  "premise.stakes": {
+   "h": "8d02387d35a8",
+   "t": "Agar raaz nahi suljha, toh contest khaali shelves aur extra mufflers ke beech afra-tafri ban sakta hai. Tedha-medha parcel bhi mitten mein lapet diye jaane se behtar ka haqdar hai."
+  },
+  "premise.goal": {
+   "h": "2d707923287c",
+   "t": "Paanch din tak invisible paper ke ajeeb asar ka peecha karo, use dikhane ka tareeka seekho, aur Christmas celebration ke liye Hearthpine ke gifts taiyaar karo."
+  },
+  "meter.name": {
+   "h": "33814a6faec7",
+   "t": "Toli ki Chamak"
+  },
+  "tokenName": {
+   "h": "9414b33a0139",
+   "t": "Chamakta Clue"
+  },
+  "roles.0.name": {
+   "h": "32786873bc48",
+   "t": "Syaahi-Dekhne Wala"
+  },
+  "roles.0.ability": {
+   "h": "3930d8c06668",
+   "t": "Roz ek baar, kisi bhi puzzle par muft hint maango; tumhara chhota lens woh dekh leta hai jo aam aankhon se chhoot jaata hai."
+  },
+  "roles.0.bestFor": {
+   "h": "4ad9a1aae789",
+   "t": "Aise players jinhe patterns dhoondhna aur raaz suljhana pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "4ce17d0efea6",
+   "t": "Tum woh dost ho jo kisi clue ko aam kehne se pehle do baar gaur se dekhta hai, chhote lens aur patterns pehchanne wali nazar ke saath. Jab room khaali dikhe lekin shayad khaali na ho, tab yeh hunar kaam aata hai."
+  },
+  "roles.1.name": {
+   "h": "9e9f0efaf929",
+   "t": "Cocoa Ka Rajdoot"
+  },
+  "roles.1.ability": {
+   "h": "395b327164c2",
+   "t": "Roz teen extra NPC sawaal poochho; garam mug aur achha sawaal lagbhag har baatcheet ka darwaza khol dete hain."
+  },
+  "roles.1.bestFor": {
+   "h": "a00d7a27eb85",
+   "t": "Aise players jinhe gaon ke characters se baat karna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "b42fd41245c7",
+   "t": "Tum woh dost ho jo garam mug aur pyaare se sawaal ko ek achhi baatcheet mein badal sakta hai. Christmas ki taiyaariyon se bhare gaon mein, isse tum logon ko baat karne ke liye raazi karne mein khaas taur par achhe ho."
+  },
+  "roles.2.name": {
+   "h": "ef9e2ee555e8",
+   "t": "Chulhe Ka Rakhwala"
+  },
+  "roles.2.ability": {
+   "h": "baee5dfce399",
+   "t": "Roz ek baar, cozy ya bahaduri bhara break lo aur 10 Toli ki Chamak wapas pao."
+  },
+  "roles.2.bestFor": {
+   "h": "9a5eb43885d4",
+   "t": "Aise players jinhe poori toli ko sambhaal kar rakhna pasand hai."
+  },
+  "roles.2.storyRole": {
+   "h": "c527aca8d31f",
+   "t": "Tum woh dost ho jo yaad rakhta hai ki aag ke paas thoda rukne se sabka hausla sambhal sakta hai. Jab talaash thandi pad jaaye ya toli ghabra jaaye, tumhari cozy himmat din ko aage badhati hai."
+  },
+  "roles.3.name": {
+   "h": "c15e65f4bd84",
+   "t": "Clue Board Ka Sanyojak"
+  },
+  "roles.3.ability": {
+   "h": "27a2edba82bb",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo, taaki zaroori baat kisi se chhoote nahi."
+  },
+  "roles.3.bestFor": {
+   "h": "f1a49ab86842",
+   "t": "Aise players jinhe saboot jama karna aur clues jodna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "aab413d44f98",
+   "t": "Tum toli ke kaam ke chhote-chhote details jama karne wale dost ho, notes aur snapshots sambhaal kar rakhte ho, isse pehle ki woh mittens ya cocoa cups ke neeche kho jaayein. Tumhari dhyaan se dekhne wali nazar doston ko unki khoji hui cheezein milane mein madad karti hai."
+  },
+  "roles.4.name": {
+   "h": "988d1313f792",
+   "t": "Taal-Sambhaalne Wala"
+  },
+  "roles.4.ability": {
+   "h": "640bfddfcb3b",
+   "t": "Roz ek baar sequence, rhythm, ya catch puzzle ke liye meter reward dugna pao."
+  },
+  "roles.4.bestFor": {
+   "h": "1fc272e72854",
+   "t": "Aise players jinhe musical aur tez reaction wale challenges pasand hain."
+  },
+  "roles.4.storyRole": {
+   "h": "7987f1fad59d",
+   "t": "Tum woh dost ho jo sochte waqt table par ungliyaan thapthapata hai aur na jaane kaise sabko taal mein le aata hai. Jab chimes, tezi se cheezein pakadna, ya wrapping chant milkar kaam karne ko kahe, tab yeh rhythm kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "bde9afc7a640",
+   "t": "Barf Ka Talaashi Dost"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed puzzles mein 20% zyada waqt aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "62d0fbe8c288",
+   "t": "Aise players jinhe rooms explore karna aur trails follow karna pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "d588ba578429",
+   "t": "Tum woh dost ho jo konon mein jhaankta hai, trail ka peecha karta hai, aur notice karta hai jab barf par koi nishaan padta hai. Bikhre hue rooms aur tik-tik karti ghadi ke beech tumhari exploring ki aadat kaam aati hai."
+  },
+  "npcs.0.title": {
+   "h": "3c3e715630f6",
+   "t": "Wrapping room ki dekhbhaal karne wali"
+  },
+  "npcs.0.personality": {
+   "h": "a49090ad4b73",
+   "t": "Baariki ka khayaal rakhne wali, pyaar se bhari, aur har ribbon ke sire ko chai ke cup ke handle se chhota rakhne par tuli hui."
+  },
+  "npcs.0.speechStyle": {
+   "h": "fe89eed739c6",
+   "t": "Saaf-suthri lists mein baat karti hai, phir dheere se ek achanak joke suna deti hai."
+  },
+  "npcs.0.bio": {
+   "h": "a2ca7e359aef",
+   "t": "Marnie Bellweather Tanglewood Wrapping Room ko saaf-suthre dhang se sambhaalti hai aur dekhbhaal karne wali ki safai se ribbon ke sire kaat-ti hai. Woh tumhe Hearthpine ki Christmas taiyaariyon se jaanti hai aur ek seedhi-si list ko bhi punchline jaisa bana sakti hai."
+  },
+  "npcs.0.wants": {
+   "h": "9f6660460573",
+   "t": "Woh chahti hai ki wrapping room gift swap ke liye taiyaar ho, har ribbon tameez se rahe aur koi bow zaroorat se zyada lamba na ho."
+  },
+  "npcs.1.title": {
+   "h": "b129ffe1fa94",
+   "t": "Bazaar ke lantern theek karne wali"
+  },
+  "npcs.1.personality": {
+   "h": "ec5af9eb2206",
+   "t": "Ek khushmizaaj tinkerer jo har problem ko pulley behtar banane ka mauka samajhti hai."
+  },
+  "npcs.1.speechStyle": {
+   "h": "c5f31697090d",
+   "t": "Sawaalon wale daawon ke saath “ekdum scientific sense mein” jodta hai."
+  },
+  "npcs.1.bio": {
+   "h": "e40467dd2808",
+   "t": "Market mein, lantern theek karne wala Pip Thistlewick aksar pulley adjust karta ya apne chashme se cords ke hilne ko dekhta milta hai. Woh tumhe gaon ki Christmas ki chahal-pahal se jaanta hai aur apni tinkering ko “ekdum scientific sense mein” batata hai."
+  },
+  "npcs.1.wants": {
+   "h": "38b3f2e65c7c",
+   "t": "Woh chahta hai ki celebrations ke liye market ke lanterns lagataar chamakte rahein, un tez hawaon ke bawajood jo uski pulley ko naye-naye tareeke se aazmaati rehti hain."
+  },
+  "npcs.2.title": {
+   "h": "075e0e5cf926",
+   "t": "Jungle mein berries chunne waali"
+  },
+  "npcs.2.personality": {
+   "h": "6d3dcb7b2b08",
+   "t": "Sabr se kaam leti hai aur dhyaan se dekhti hai, aur har milne wale bird ka naam rakhne ki aadat hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "72b096d66e5b",
+   "t": "Chhoti, dilchasp misaalon ka use karti hai: “jaise jam ke jar mein beetle.”"
+  },
+  "npcs.2.bio": {
+   "h": "27f5ee758ab8",
+   "t": "Juniper Vale jungle mein winter berries chunti hai aur un chhoti cheezon ko notice karti hai jinhe aksar log dekhkar bhi aage nikal jaate hain; woh birds ke naam bhi rakhti hai. Tum use Hearthpine ki mausami taiyaariyon se jaante ho, aur uski misaalon se berry jam ke jar mein beetle jaisi lag sakti hai."
+  },
+  "npcs.2.wants": {
+   "h": "7f5292b6293e",
+   "t": "Woh Christmas treats ke liye sahi berries chunna chahti hai aur jungle ki winter wali shaanti ko uljhan mein badalne se rokna chahti hai."
+  },
+  "npcs.3.title": {
+   "h": "164e825f7111",
+   "t": "Jheel ki baraf saaf karne wala"
+  },
+  "npcs.3.personality": {
+   "h": "2099e4376df1",
+   "t": "Dheemi awaaz mein bolne wala snowman, jise apni thodi dagmagati rhythm par naaz hai."
+  },
+  "npcs.3.speechStyle": {
+   "h": "efdac4cfb44f",
+   "t": "Carrot maangte waqt bhi dramatic asar ke liye rukta hai."
+  },
+  "npcs.3.bio": {
+   "h": "32d5faf2b91c",
+   "t": "Jheel ki baraf saaf karne wala Orlo, dheemi awaaz mein bolne wala snowman hai, jise apni thodi dagmagati rhythm par naaz hai. Woh tumhe rink se jaanta hai, jahan carrot maangte waqt bhi dramatic asar ke liye rukta hai."
+  },
+  "npcs.3.wants": {
+   "h": "f8aad7c2639b",
+   "t": "Woh chahta hai ki Christmas week ke liye rink chikna aur sabka swaagat karne ko taiyaar ho, jahan aaraam se glide karne—ya kisi zabardast dance step—ke liye kaafi jagah ho."
+  },
+  "npcs.4.title": {
+   "h": "def82be65a7b",
+   "t": "Clocktower mein print banane waali"
+  },
+  "npcs.4.personality": {
+   "h": "468ae80a10e1",
+   "t": "Joshili, jigyaasu, aur kisi bhi pattern ka raaz samjhaaye bina reh hi nahi sakti."
+  },
+  "npcs.4.speechStyle": {
+   "h": "0cca6d9fcd26",
+   "t": "Tezi se baat karti hai aur sabko “mere pyaare chhote detectives” kehti hai."
+  },
+  "npcs.4.bio": {
+   "h": "4a63f280b953",
+   "t": "Tamsin Gear clocktower ke print room mein presses aur ink pots ke beech kaam karti hai, aur puzzle ke peeche chhupe pattern ko hamesha dhoondhti rehti hai. Woh tumhe Hearthpine ki wrapping ki taiyaariyon se jaanti hai aur group ka swaagat “mere pyaare chhote detectives” kehkar karti hai."
+  },
+  "npcs.4.wants": {
+   "h": "a319a568cfcd",
+   "t": "Woh chahti hai ki contest ke liye uske print room ke samples aur designs taiyaar hon, aur umeed karti hai ki gaon ke paas wrap karne ke liye kuch pyaara hoga."
+  },
+  "trickster.name": {
+   "h": "043bc983c69d",
+   "t": "Tinsel Bandit"
+  },
+  "trickster.pranks.0": {
+   "h": "815a148d3c10",
+   "t": "Chhote ribbon bows ki trail chhodo jo paper ki moochhon wale cocoa mug tak le jaaye."
+  },
+  "trickster.pranks.1": {
+   "h": "e6d75af6465b",
+   "t": "Do bekaar, khaali gift boxes ke labels aapas mein badal do aur kisi ke unhe wrap karne se pehle gadbad bata do."
+  },
+  "trickster.pranks.2": {
+   "h": "d9c05efc42e3",
+   "t": "Ek mitten ko lantern ke hook par rakho, saath mein note ho “Maine chandelier banne ka naya career chuna hai.”"
+  },
+  "days.0.title": {
+   "h": "a6fb3451c792",
+   "t": "Khaali Shelves"
+  },
+  "days.0.locationName": {
+   "h": "e9fbed6a51f0",
+   "t": "The Tanglewood Wrapping Room"
+  },
+  "days.0.event": {
+   "h": "ecd128c7ab46",
+   "t": "Khidki ke sheeshon par baraf ke pankh jam rahe hain aur worktable ke upar cocoa ki bhaap ghoom rahi hai, jahan wrapping paper ki har shelf khaali padi hai. Tab hawa mein roll jaisa ek gaddha ubharta hai, dheere-dheere ghoomta hai, aur paper khulne ki pehchaani hui awaaz nikaalta hai. Ek akela ribbon bow Marnie ki naak ke paas se tairta hua guzarta hai; woh use pakadkar kehti hai, “Achha. Kam se kam bow toh theek se behave kar raha hai.”"
+  },
+  "days.0.goal": {
+   "h": "c263d17ba738",
+   "t": "Wrapping room ko dhoondo, uski chamakti trail ka peecha karo, aur pata lagao ki khaali shelves tumhe kya bata sakti hain."
+  },
+  "days.0.clue": {
+   "h": "08cdc22457b8",
+   "t": "Cottage mein abhi bhi baarah rolls hain. Kuch bhi uthakar nahi le jaaya gaya: khaali shelf ke kinaaron se ek chamakti lakeer chipki hui hai. Jab koi teen saaf suron mein gungunaata hai, toh yeh chamak pal bhar ke liye tez ho jaati hai."
+  },
+  "days.0.twist": {
+   "h": "3b53d09fc00f",
+   "t": "Jab dost wrapping room ka darwaaza band karte hain, toh roll jaisa ubhaar baahar ki taraf se dhundhli khidki par dheere-dheere aage badhta hai. Woh rukta hai, tameez se sheeshe par thapthapata hai, phir dobara gaayab ho jaata hai."
+  },
+  "days.0.vote.question": {
+   "h": "4a76de042d25",
+   "t": "Group ko kal sabse pehle kis cheez ki jaanch karni chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "2453557406dd",
+   "t": "Market ke lantern theek karne wale se kal raat ki tez hawaon ke baare mein poochho"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "df323012734e",
+   "t": "Pip mausam ki poori report dene ka vaada karta hai aur hawa ki disha dikhane ke liye turant ek lantern utaar deta hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "9a589137a0dc",
+   "t": "Jami hui jheel ki taraf chamak ka peecha karo"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "c3df8b4b61b3",
+   "t": "Group ko jheel ke paas wale raaste par baraf ke chhote-chhote kanon ki trail milti hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "dcdfcce48aec",
+   "t": "Ghaayab rolls ko naam do aur unki roll call lo"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "4b2559a54621",
+   "t": "Khaali shelves ek tameez bhari sarsarahat se jawaab deti hain. Sab hans padte hain, lekin yeh plan khaas jaankari nahi deta."
+  },
+  "days.0.activities.0.title": {
+   "h": "9edec393a0a2",
+   "t": "Woh Room Jo Khaali Dikhta Hai"
+  },
+  "days.0.activities.0.story": {
+   "h": "9172db1f49a6",
+   "t": "Marnie paanch jagah dikhati hai jahan paper hona chahiye: dhool bhari shelf par ek saaf aayat, khincha hua ribbon spool, aur cutting table ke neeche ek shak ki had tak chikni jagah. Room mein scissors, tags, mugs aur aadhi bani decorations bikhri hui hain."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "ab3640753dd3",
+   "t": "Room mein dhoondo aur naam li gayi chhe cheezein dhoondo. Highlight kiye gaye hisse tumhara guide hain; timer par nazar rakho."
+  },
+  "days.0.activities.0.winText": {
+   "h": "35bf58b8b7d0",
+   "t": "Di gayi cheezon mein se chaar ya zyada dhoondo aur cutting table ke neeche chamakti lakeer khojo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "8015fb704345",
+   "t": "2 players ke liye, ek extra highlight dikhao aur 30 extra seconds do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "cf49dceb1293",
+   "t": "6 players ke liye, do search teams banao aur do decoy clutter objects add karo; original target list ko waise hi rakho."
+  },
+  "days.0.activities.0.why": {
+   "h": "f0ab079cbb48",
+   "t": "Bheed-bhaad wale room mein jo hua uska pehla dikhne wala nishaan mil sakta hai, chahe paper khud kahin nazar na aaye."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "e1d39fd3eea7",
+   "t": "Ek cozy wrapping room, jismein barf jami khidkiyan, latakte lanterns, table par cocoa ka daag, ribbon ke spools aur khaali paper racks hain."
+  },
+  "days.0.activities.1.title": {
+   "h": "80ffaa402938",
+   "t": "Woh Roll Jo Apne Peeche Nishaan Chhod Gaya"
+  },
+  "days.0.activities.1.story": {
+   "h": "5214d6b114b9",
+   "t": "Sparkles ki ek halki si lakeer shelves se door mudti hui cottage ke darwaaze ke bahar jami barf mein ek chhote se gaddhe tak jaati hai. Marnie ka zor hai ki clue koi footprint nahi hai, kyunki “footprints aam taur par itne cylindrical nahi hote.”"
+  },
+  "days.0.activities.1.instructions": {
+   "h": "59262e79a08e",
+   "t": "Paheli padho aur us object ka naam type karo jiska ismein zikr hai. Spelling ke alag versions aur milte-julte synonyms bhi accept honge."
+  },
+  "days.0.activities.1.winText": {
+   "h": "dfb374a47922",
+   "t": "Us cheez ka naam batao jisne chamakti hui curl peeche chhodi."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "1ac270ae2fe0",
+   "t": "2 players ke liye, ek galat guess ke baad pehli line dobara dikhao."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "a797c8fa8ae7",
+   "t": "6 players ke liye, group ke answer lock karne se pehle har player ek guess de sakta hai."
+  },
+  "days.0.activities.1.why": {
+   "h": "77c5e0f63575",
+   "t": "Shelves se door jaata hua trail bata sakta hai ki ajeeb glitter kis cheez ka hai."
+  },
+  "days.0.activities.1.data.riddle": {
+   "h": "f19dfaf90205",
+   "t": "Chamkile coats pehenta hoon, par sleeves nahi; gift lapetkar phir chala jaata hoon. Bas ek glitter curl dikhata hoon—main kya hoon, jabki meri chamak koi dekh nahi sakta?"
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "cc262dd41f9f",
+   "t": "Yeh woh cheez hai jise tum present ke chaaron taraf phaadte, fold karte aur tape lagate ho."
+  },
+  "days.0.activities.2.title": {
+   "h": "2e510a9dbbcd",
+   "t": "Bows Ki Ginti"
+  },
+  "days.0.activities.2.story": {
+   "h": "e89498200052",
+   "t": "Hawa mein tairte bows workbench ke upar ek line banaye hain, har ek aise uchhal raha hai jaise kisi invisible parcel ka intezaar kar raha ho. Marnie aankhein sikodkar kehti hai ki woh inhe ribbon ke ends ki tarah ginegi: dhyaan se, aur do baar."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "04670a986cbd",
+   "t": "Scene mein dikh rahe laal bows gino aur total enter karo. Latakti garland ke peeche bhi dekho, aur table par bhi."
+  },
+  "days.0.activities.2.winText": {
+   "h": "b7b188ee7bcc",
+   "t": "Har bow gino, taaki pata chale room mein kitne invisible rolls rakhe the."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "4c1977cdefc8",
+   "t": "2 players ke liye, scene se chaar non-bow decorations hatao."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "dc434c758a02",
+   "t": "6 players ke liye, scene ko table, shelf aur window sections mein baanto, phir har teammate ki ginti jodo."
+  },
+  "days.0.activities.2.why": {
+   "h": "07ac329effcd",
+   "t": "Hawa mein tairte bows ki ginti badi curious hai, aur unki tadaad group ko samajhne mein madad kar sakti hai ki room mein pehle kya tha."
+  },
+  "days.0.activities.2.data.question": {
+   "h": "45744753baad",
+   "t": "Wrapping room ke aas-paas kitne laal ribbon bows tair rahe hain ya rakhe hue hain?"
+  },
+  "days.1.title": {
+   "h": "0baa5d77f21a",
+   "t": "Hawa Mein Saans"
+  },
+  "days.1.locationName": {
+   "h": "351e23120e86",
+   "t": "The Blueglass Rink"
+  },
+  "days.1.event": {
+   "h": "3558be6a8501",
+   "t": "The Blueglass Rink par barf sheeshe jaisi chamak tak polish ki gayi hai aur kinaare ke upar chhote lanterns jhool rahe hain. Orlo dost ko dikhata hai ki garam saans ka dheema phoonk barf par ek ajeeb chaandi jaisi outline kaise bana deta hai—phir woh tab gayab ho jaati hai jab woh bahut zor se hans padta hai. Outline purane workshop path ki taraf jaati hai, aur teen saaf notes ki chime bajte hi phir chamak uthti hai."
+  },
+  "days.1.recap": {
+   "h": "31fa9feb884a",
+   "t": "Wrapping room ki shelves khaali thi, lekin glitter ka ek chamakta nishaan reh gaya tha aur doston ko pata chala ki cottage mein abhi bhi baarah rolls the. Ek shimmer teen notes ki goonj mein chamak utha, aur roll jaisa ajeeb ubhaar barf jami khidki par thapthapaya, phir gayab ho gaya."
+  },
+  "days.1.goal": {
+   "h": "a37068eff985",
+   "t": "Rink se workshop path ki taraf frost-breath shimmer ka peecha karo."
+  },
+  "days.1.clue": {
+   "h": "1facfa52d6d6",
+   "t": "Frost-breath paper ki invisible outline dikhata hai, lekin sirf tab jab teen notes ki chime bajti hai. Workshop mein group ko MOONBLUE INK likhi ek bottle aur chhoti-chhoti ink drops ka pattern milta hai, jo Tamsin’s Clocktower Print Room ki taraf jaata hai."
+  },
+  "days.1.twist": {
+   "h": "dba776da1578",
+   "t": "Ek invisible roll rink ke paar khulta hua jaata hai, barf par ek perfect bow banata hai aur peeche ek akeli chamakti neeli boond chhod jaata hai."
+  },
+  "days.1.vote.question": {
+   "h": "d162346db7e9",
+   "t": "Chamakti neeli ink ke baare mein samjhane ke liye kise poochhna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "0cd17f512076",
+   "t": "Tamsin’s Clocktower Print Room mein Tamsin se milo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "6482549ecd86",
+   "t": "Tamsin group ko apne ink swatches dikhane ke liye raazi hoti hai aur sabse kehti hai ki brass press ko haath na lagayein."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "8175e97a2950",
+   "t": "Juniper se winter berries ke baare mein poochho"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "91596b071092",
+   "t": "Juniper ek kaam ka berry clue aur bina maange jam ka sample deti hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "854b7e082196",
+   "t": "Orlo se chimes ki poochtaach karne ko kaho"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "38131f7047c0",
+   "t": "Orlo ek sanjeeda interview leta hai; chimes ekdum convincing ding nikaalti hain."
+  },
+  "days.1.activities.0.title": {
+   "h": "9cc4fec4a71e",
+   "t": "Barf Ke Fahaare Pakdo"
+  },
+  "days.1.activities.0.story": {
+   "h": "7546fa547a90",
+   "t": "Orlo hawa ki taraf phoonk maar-maar kar frost-breath dikhata hai, jab tak chhupa hua shimmer nazar nahi aa jaata. Ek breeze rink mein chamkile frost flakes bikher deti hai, aur aam wrapping paper ke phate hue tukde unke saath udte hain."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "e199c1107474",
+   "t": "Girti hui chamakti snowflakes ko pakdo, aur phate hue paper ke tukdon se bacho. 45-second timer khatam hone se pehle 12 snowflakes pakdo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "592a48f1311f",
+   "t": "Paper scraps ko frost samjhe bina kam se kam 12 snowflakes pakdo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "5261b3a8e1d7",
+   "t": "2 players ke liye, target 9 catches karo aur timer mein 15 seconds badhao."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "9de2af347cb4",
+   "t": "6 players ke liye, do catching teams banao, target 18 karo aur timer ko 40 seconds tak ghatao."
+  },
+  "days.1.activities.0.why": {
+   "h": "59351632f7e5",
+   "t": "Orlo ka demonstration is baat par depend karta hai ki hawa mein udte hue chamakte frost ko aam paper ke tukdon se alag pehchana jaaye."
+  },
+  "days.1.activities.1.title": {
+   "h": "46f7496d9940",
+   "t": "Frost-Breath ke Liye Teen Notes"
+  },
+  "days.1.activities.1.story": {
+   "h": "9a31d3018c5e",
+   "t": "Orlo kehta hai ki jab chimes ko ek narm pattern mein bajaya jaata hai, toh frost zyada dhyaan se sunta hai. Woh chimes ko hausla dene ke liye sir hilaata hai, par chimes jawaab mein sir nahi hilaate."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "93c67d1576ad",
+   "t": "Chimes ka pattern suno, phir uske badhte jaane par use isi order mein dohrao. Chaar rounds poore karo; pattern do chimes se shuru hota hai."
+  },
+  "days.1.activities.1.winText": {
+   "h": "7acf7f53e0cb",
+   "t": "Chaaron rounds mein badhte pattern ko sahi-sahi dohrao."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "f730b98650d9",
+   "t": "2 players ke liye, puzzle ko teen rounds tak rakho."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "aa6e800f82a4",
+   "t": "6 players ke liye, har chime ko ek player do aur pattern ko group mein aage pass karo."
+  },
+  "days.1.activities.1.why": {
+   "h": "492c387f4f5a",
+   "t": "Chime ka pattern un palon se juda hai jab chhupi hui outline dikhne lagti hai."
+  },
+  "days.1.activities.2.title": {
+   "h": "406c09a0a1ec",
+   "t": "Workshop Se Guzarta Raasta"
+  },
+  "days.1.activities.2.story": {
+   "h": "4b1083e68562",
+   "t": "Frost ki outlines purane workshop ke raaste par teen stations dikhati hain: berry table, lantern post, aur ek crate jis par chhoti si bell bani hai. Raaste ki kuch tiles raat mein ghoom gayi hain, aur chamakti trail lagbhag kho chuki hai."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "78fdcefd062b",
+   "t": "Tiles ko ghumao ya slide karo, taaki marked stations se hote hue rink gate ko purane workshop crate se joda ja sake."
+  },
+  "days.1.activities.2.winText": {
+   "h": "b0ac8ff16a1f",
+   "t": "Berry table aur lantern post se hote hue rink gate ko workshop crate se jodo."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "2fe0ab0a5fde",
+   "t": "2 players ke liye, ek blocked tile kam rakhte hue 4-by-4 grid use karo."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "12664add130a",
+   "t": "6 players ke liye, 5-by-5 grid use karo aur har pair ko raaste ka ek section sambhalne do."
+  },
+  "days.1.activities.2.why": {
+   "h": "44b3ba390c0e",
+   "t": "Dikhe hue stations group ko rink se workshop ki taraf aur uske agle kaam ke clue tak pahunchne ka raasta dete hain."
+  },
+  "days.1.activities.2.data.from": {
+   "h": "b74472ad6db0",
+   "t": "Blueglass Rink gate"
+  },
+  "days.1.activities.2.data.to": {
+   "h": "fadf5a314c61",
+   "t": "purane workshop ka crate"
+  },
+  "days.2.title": {
+   "h": "c56294010f3c",
+   "t": "Barf Ke Neeche Ki Syaahi"
+  },
+  "days.2.locationName": {
+   "h": "4164a8da035c",
+   "t": "Tamsin’s Clocktower Print Room"
+  },
+  "days.2.event": {
+   "h": "e576321ca9b4",
+   "t": "Tamsin ke print room mein cedar ki lakdi ki chheelan aur garam metal ki khushboo hai; ink pots ki ek row ke peeche chhoti si clock tik-tik karti hai. Woh chamakte swatches table par phailaati hai aur kehti hai ki adrishya chamak moonblue ink jaisi hoti hai, “mere pyaare chhote detectives.” Ek swatch par frost se saamne aaya wahi teen-note pattern hai, aur hawa ka jhonka ek adhoori recipe ko khidki ki taraf uda deta hai."
+  },
+  "days.2.recap": {
+   "h": "83dd44c7f9b9",
+   "t": "Rink par frost-breath aur teen-note chime se paper ki outline dikhne lagi, aur ek raasta purane workshop ki taraf gaya. Wahan dost ko MOONBLUE INK label wali bottle aur ink ki chhoti boondon ki trail mili, jo clocktower ki taraf ishara kar rahi thi."
+  },
+  "days.2.goal": {
+   "h": "f0e0ffb6b3d5",
+   "t": "Clocktower ke ink samples dekho aur patterns aur notes ka matlab samjho."
+  },
+  "days.2.clue": {
+   "h": "93fb10766fba",
+   "t": "Moonblue ink hi charm ka source hai. Tamsin maanti hai ki usne contest ke surprise ke liye yeh adrishya chamak banayi thi—bilkul harmless. Par hawa ke jhonke ne uski test recipe ko gaon mein bikhair diya. Yeh asar har roll ko dhakne ke liye nahi tha; jab recipe ka ek dheela panna cottage ke khule vent se udkar guzra, tab yeh phail gaya."
+  },
+  "days.2.twist": {
+   "h": "dc4671283558",
+   "t": "Hawa ka ek jhonka Tamsin ki notebook se panna utha leta hai. Woh ek baar phadphadata hai, hawa mein hi adrishya ho jaata hai, aur halki neeli chamak ke saath uske sir par aa girta hai."
+  },
+  "days.2.vote.question": {
+   "h": "bd5d5ff3fa89",
+   "t": "Group ko kal Tamsin ki recipe ka istemaal kaise karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "a110740efdaf",
+   "t": "Ingredient clue follow karo aur dhyaan se reveal potion banao"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "34026669a2c5",
+   "t": "Tamsin peetal ka ek chhota stirring spoon deti hai aur hawa ke chura le jaane se pehle recipe board par likh deti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "992e39463d61",
+   "t": "Har roll se moonblue chamak khurach kar utaarne ki koshish karo"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "e40a870c1387",
+   "t": "Group ek bahut chamakdar scraper banata hai aur koi paper nazar nahi aata."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "ff9ef625ebe4",
+   "t": "Juniper se pehle berries confirm karne ko kaho"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "7243b0e3737a",
+   "t": "Juniper sahi winter berries pehchaan leti hai aur chetaati hai ki aam laal berries se potion ka taste sirfote jaisa ho jaayega."
+  },
+  "days.2.activities.0.title": {
+   "h": "822d46dacf57",
+   "t": "Ink Ko Uske Pattern Se Milao"
+  },
+  "days.2.activities.0.story": {
+   "h": "4eaab1fd605e",
+   "t": "Tamsin samjhaati hai ki frosted paper par dabane par har ink sample ek alag pattern banata hai. Usne jaldi-jaldi samples aur test cards sajaaye hain, phir zor deti hai ki sabse saaf solution hi sabse sundar bhi hota hai."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "32bbdba384fd",
+   "t": "Har ink sample ko us ek pattern par drag karo jo wahi banaata hai. Chhe ke chhe pairs milao."
+  },
+  "days.2.activities.0.winText": {
+   "h": "2a91a8782f19",
+   "t": "Chhe ink ko unke sahi test patterns se milao."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "6c591994860b",
+   "t": "2 players ke liye, chhe ki jagah chaar pairs use karo."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "794ef459665e",
+   "t": "6 players ke liye, do teams banao aur full board check karne se pehle har team teen pairs milaye."
+  },
+  "days.2.activities.0.why": {
+   "h": "497df403cd6e",
+   "t": "Ink samples ko unke test patterns se milane par pata chal sakta hai ki kaunse materials ek jaise behave karte hain."
+  },
+  "days.2.activities.0.data.theme": {
+   "h": "82a7ccb73f9d",
+   "t": "Moonblue ink samples aur frosted test paper par banne wale patterns"
+  },
+  "days.2.activities.0.data.pairs.0.a": {
+   "h": "05a157e505ae",
+   "t": "moonblue ink"
+  },
+  "days.2.activities.0.data.pairs.0.b": {
+   "h": "3ad0d52cd346",
+   "t": "teen-note wali spiral"
+  },
+  "days.2.activities.0.data.pairs.1.a": {
+   "h": "c2b9b64fde23",
+   "t": "berry-red ink"
+  },
+  "days.2.activities.0.data.pairs.1.b": {
+   "h": "c6e6f8df6e11",
+   "t": "gol berry jaise dots"
+  },
+  "days.2.activities.0.data.pairs.2.a": {
+   "h": "fda01890f9e0",
+   "t": "pine-green ink"
+  },
+  "days.2.activities.0.data.pairs.2.b": {
+   "h": "7907412f5284",
+   "t": "do shaakhon mein banti branch"
+  },
+  "days.2.activities.0.data.pairs.3.a": {
+   "h": "674e58cf674b",
+   "t": "lantern-gold ink"
+  },
+  "days.2.activities.0.data.pairs.3.b": {
+   "h": "d8262f8b1489",
+   "t": "chaaron taraf chamakta star"
+  },
+  "days.2.activities.0.data.pairs.4.a": {
+   "h": "147f1e5f655c",
+   "t": "cocoa-brown ink"
+  },
+  "days.2.activities.0.data.pairs.4.b": {
+   "h": "6c1b7392bb23",
+   "t": "ek ke upar ek rakhe mug ke chhalle"
+  },
+  "days.2.activities.0.data.pairs.5.a": {
+   "h": "ee6e8565b803",
+   "t": "frost-white ink"
+  },
+  "days.2.activities.0.data.pairs.5.b": {
+   "h": "24bbcbc39f62",
+   "t": "pankh jaisa frost ka kinaara"
+  },
+  "days.2.activities.1.title": {
+   "h": "7ae55b67986d",
+   "t": "Swatches mein chhupa ek message"
+  },
+  "days.2.activities.1.story": {
+   "h": "899bca7f8c20",
+   "t": "Tamsin ke ink test notes mein ek message chhupa hai. Brass press ke reflection mein letters ulte dikhte hain, aur Tamsin ek aankh band karke mirror mein unhe padhne ki koshish karti rehti hai."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "6cf69f06695b",
+   "t": "Clue ka use karke uljhe hue message ko decode karo aur words daalo. Server ne plaintext ke letters ko ek-ek karke ulta kar diya hai."
+  },
+  "days.2.activities.1.winText": {
+   "h": "b022881315f3",
+   "t": "Tamsin ke swatch note ko decode karke paper ki magical ink pehchaano."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "3dda32fef4c4",
+   "t": "2 players ke liye, ek galat koshish ke baad ek sample word dikhao."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "99f75a872270",
+   "t": "6 players ke liye, teen pairs ko alag-alag decode karne do, phir submit karne se pehle answers compare karo."
+  },
+  "days.2.activities.1.why": {
+   "h": "34a5bedf5a14",
+   "t": "Tamsin ke uljhe hue notes mein ink ke baare mein ek zaroori observation padhne layak words mein ho sakti hai."
+  },
+  "days.2.activities.1.data.hint": {
+   "h": "5fb5c6f8c276",
+   "t": "Har word ko uske aakhri letter se pehle letter tak padho."
+  },
+  "days.2.activities.2.title": {
+   "h": "9802b161bdea",
+   "t": "Number Wale Swatch Tests"
+  },
+  "days.2.activities.2.story": {
+   "h": "fade409bfc2c",
+   "t": "Tamsin ne paanch ink swatches ko ek board par pin kiya hai, har ek par test ke order ke mutabik number hai. Likhe note mein hai ki number hi rule hai: pehle test one, phir ginti badhate jao—“rule mushkil nahi, par bharosemand hai.”"
+  },
+  "days.2.activities.2.instructions": {
+   "h": "26e283f5ce86",
+   "t": "Test cards ko unke chhape hue numbers ke order mein, sabse chhote se sabse bade tak drag karo. Neeche diye labels tumhare liye shuffle kiye gaye hain."
+  },
+  "days.2.activities.2.winText": {
+   "h": "6b7d0b88b914",
+   "t": "Cards ko test 1 se test 5 tak ke order mein lagao."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "131acada1215",
+   "t": "2 players ke liye, chaar cards use karo."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "61aa0a4ea341",
+   "t": "6 players ke liye, har player ko ek card sahi jagah rakhne do, phir group se poora order saath mein check karwao."
+  },
+  "days.2.activities.2.why": {
+   "h": "1a9f0276fa78",
+   "t": "Swatch tests ko order karne se group ko samples ki jaanch ka saaf record milta hai."
+  },
+  "days.2.activities.2.data.prompt": {
+   "h": "51d7635fba67",
+   "t": "Ink tests ko unke kiye jaane ke order mein lagao: 1 number wala card pehle, uske baad 2, 3, 4, aur 5."
+  },
+  "days.3.title": {
+   "h": "9586c36f7efc",
+   "t": "Reveal-Potion ki Recipe"
+  },
+  "days.3.locationName": {
+   "h": "bc9134f22930",
+   "t": "Juniper’s Emberberry Clearing"
+  },
+  "days.3.event": {
+   "h": "76b1591fdb07",
+   "t": "Barf Juniper ki clearing ke aas-paas ke pines ko khamosh kar deti hai, jahan emberberries shaakhon ke neeche chhote lamps ki tarah chamakti hain. Woh samjhati hai ki recipe mein do mutthi emberberries aur saaf barf chahiye, lekin aam laal berries se potion ka taste “aisi boot jaisa aata hai jiske apne opinions hon.” Group ko trail ke paas dabi Tamsin ki brass spoon milti hai, jiske aas-paas be-nuksaan barf ke gole bikhre hain."
+  },
+  "days.3.recap": {
+   "h": "c8257622b932",
+   "t": "Clocktower par, doston ne moonblue ink ko invisible sheen ka source pehchana aur jaana ki hawa ke jhonke ne ek loose recipe sheet ko cottage ke vent se uda diya tha. Us page ka safar Tamsin ke sir par halki blue glow ke saath khatam hua."
+  },
+  "days.3.goal": {
+   "h": "84fa8d83ade1",
+   "t": "Juniper ka reveal-potion banane ke liye zaroori ingredients aur tools ikattha karo."
+  },
+  "days.3.clue": {
+   "h": "f5781e965d65",
+   "t": "Potion mein emberberries aur saaf barf lagti hai. Tamsin ki stirring spoon mil gayi hai, aur group ko ab pata hai ki charm tab phaila jab hawa ke jhonke ne uski loose recipe cottage ke vent se uda di. Kisi ne jaan-boojhkar paper chori ya chhupaya nahi tha."
+  },
+  "days.3.twist": {
+   "h": "7d2d9bb3405f",
+   "t": "Potion ka pehla bubble upar uthta hai, Juniper ke sir par ek nanhi paper hat banata hai, phir phoot jaata hai. Juniper us hat ko aise bow karti hai jaise usne abhi contest jeeta ho."
+  },
+  "days.3.vote.question": {
+   "h": "9e7cde91e44e",
+   "t": "Taiyaar potion ko pehle kahan use karna chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "ed093b0f620c",
+   "t": "Cottage mein, jahan paper pehli baar gayab hua tha"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "596fd52bf4ce",
+   "t": "Dost wrapping room taiyaar karte hain aur roll jaisi har jagah ko order mein lagate hain."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "aed6f14c9a68",
+   "t": "Market mein, taaki poora gaon dekh sake"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "c77cacce653c",
+   "t": "Pip stalls ke paas lantern ki roshni mein ek safe demonstration space taiyaar karta hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "15d34a886d42",
+   "t": "Orlo ki hat par, bas dekhne ke liye ki kya hota hai"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "3147b7c61b78",
+   "t": "Hat dikhne lagti hai, jo bas ek second ke liye useful hai aur baaki poori shaam bahut hi funny."
+  },
+  "days.3.activities.0.title": {
+   "h": "de09373e5cd3",
+   "t": "Reveal-Potion mix karo"
+  },
+  "days.3.activities.0.story": {
+   "h": "37980de23675",
+   "t": "Juniper barf par recipe likhti hai: emberberries ke do measures aur saaf barf ka ek scoop. Baaki ingredients bhi tempting hain, par ek se brew fizzy ho jayega aur doosra iska rang purane socks jaisa kar dega."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "fe36d1cb2666",
+   "t": "Juniper ke recipe clue mein diye gaye ingredients chuno. Chhe options mein se do sahi ingredients select karo."
+  },
+  "days.3.activities.0.winText": {
+   "h": "a15380c632da",
+   "t": "Sirf wahi ingredients chuno jo Juniper ki recipe mein hain."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "bc4072c8b881",
+   "t": "2 players ke liye, recipe clue highlight karo aur ek galat ingredient hata do."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "8126ceeeb834",
+   "t": "6 players ke liye, do ingredient teams banao aur final selection par dono teams ki sehmat zaroori rakho."
+  },
+  "days.3.activities.0.why": {
+   "h": "a5dcf35d5ea8",
+   "t": "Kisi ke reveal-potion try karne se pehle Juniper ke bataye ingredients chunna zaroori hai."
+  },
+  "days.3.activities.0.data.prompt": {
+   "h": "ad0aea632540",
+   "t": "Juniper ki recipe mein woh berries chahiye jo paale mein neeli chamakti hain, aur saaf barf ka ek scoop."
+  },
+  "days.3.activities.0.data.clue": {
+   "h": "b42bb73a466e",
+   "t": "Neeli chamak wali emberberries use karo, aam laal berries nahi, aur saaf barf daalo. Is batch mein aur kuch nahi jaana chahiye."
+  },
+  "days.3.activities.1.title": {
+   "h": "439f138d43cd",
+   "t": "Brass Spoon dhoondo"
+  },
+  "days.3.activities.1.story": {
+   "h": "52792c3f342e",
+   "t": "Recipe gholne se pehle, barf ka ek bahata hua teela Tamsin ka spoon nigal gaya. Uska garam brass handle satah ke neeche halki si chamak deta hai, aur barf ke tukdon ko thapthapane par mazedaar si khanak aati hai."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "f64683a466a5",
+   "t": "Stirring spoon dhoondhne ke liye barf ki tiles tap karo. Barf ke khatron se bacho, aur khudai ki jagah dhoondhne ke liye chamakte clues ka use karo."
+  },
+  "days.3.activities.1.winText": {
+   "h": "7dda73784bab",
+   "t": "Barf ke neeche kahin chhupa brass spoon dhoondhkar nikalo."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "8582974210c9",
+   "t": "2 players ke liye, 5-by-5 grid use karo jismein sirf paanch khatre hon."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "9a1365a18bf7",
+   "t": "6 players ke liye, 6-by-6 grid use karo aur toli mein rows baant do."
+  },
+  "days.3.activities.1.why": {
+   "h": "6f083d897c56",
+   "t": "Recipe ke liye Tamsin ka stirring spoon chahiye, jo clearing ki barf ke neeche gaayab ho gaya hai."
+  },
+  "days.3.activities.1.data.treasureName": {
+   "h": "c5777b528e40",
+   "t": "Tamsin ka brass stirring spoon"
+  },
+  "days.3.activities.2.title": {
+   "h": "b37a05e7e7b2",
+   "t": "Juniper ka Recipe Check"
+  },
+  "days.3.activities.2.story": {
+   "h": "2361d8032414",
+   "t": "Potion gholne se pehle, Juniper toli se sawaal poochti hai taaki pakka ho jaaye ki kisi ne galti se boot-flavour wala ingredient toh nahi daal diya. Bowl se thodi bhaap ghoomti hui nikalti hai aur pal bhar ke liye hawa mein jawaab dikhati hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "7b1d244e90d0",
+   "t": "Recipe clue aur ab tak doston ne jo seekha hai, uske basis par chaar multiple-choice sawaalon ke jawaab do. Kam se kam teen jawaab sahi do."
+  },
+  "days.3.activities.2.winText": {
+   "h": "ee5fb8cc6f11",
+   "t": "Teen ya usse zyada sawaalon ke sahi jawaab do aur confirm karo ki potion tayyar hai."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "cfb8e745924f",
+   "t": "2 players ke liye, passRatio kam kar do taaki do sahi jawaab kaafi hon."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "a73600739b1a",
+   "t": "6 players ke liye, har jodi ko ek sawaal solve karne do, phir jawaab mila lo."
+  },
+  "days.3.activities.2.why": {
+   "h": "d78af5ab5536",
+   "t": "Juniper ke sawaal toli ko check karne ka mauka dete hain ki recipe aur pehle ki khojein aapas mein fit hoti hain."
+  },
+  "days.3.activities.2.data.questions.0.q": {
+   "h": "2fcbd72dccfb",
+   "t": "Kaunsi ink se invisible chamak aayi?"
+  },
+  "days.3.activities.2.data.questions.0.options.0": {
+   "h": "c6e5196cbd29",
+   "t": "Moonblue ink"
+  },
+  "days.3.activities.2.data.questions.0.options.1": {
+   "h": "25259c29a687",
+   "t": "Cocoa-brown ink"
+  },
+  "days.3.activities.2.data.questions.0.options.2": {
+   "h": "69ed8bd92db9",
+   "t": "Frost-white ink"
+  },
+  "days.3.activities.2.data.questions.0.options.3": {
+   "h": "9ff0c1f7451a",
+   "t": "Pine-green ink"
+  },
+  "days.3.activities.2.data.questions.0.explain": {
+   "h": "8fcfa6a3b045",
+   "t": "Milta-julta swatch aur decoded message, dono moonblue ink ki pehchaan karte hain."
+  },
+  "days.3.activities.2.data.questions.1.q": {
+   "h": "5ebcfc6653d3",
+   "t": "Juniper ke potion mein kaunsi berries daalni chahiye?"
+  },
+  "days.3.activities.2.data.questions.1.options.0": {
+   "h": "60a15522b0fb",
+   "t": "Aam laal berries"
+  },
+  "days.3.activities.2.data.questions.1.options.1": {
+   "h": "d94303893d10",
+   "t": "Emberberries"
+  },
+  "days.3.activities.2.data.questions.1.options.2": {
+   "h": "39a99b4ed29c",
+   "t": "Jami hui cranberries"
+  },
+  "days.3.activities.2.data.questions.1.options.3": {
+   "h": "0bb49ccddd27",
+   "t": "Pine berries"
+  },
+  "days.3.activities.2.data.questions.1.explain": {
+   "h": "200eb88fbe70",
+   "t": "Recipe mein woh berries chahiye jo paale mein neeli chamakti hain: emberberries."
+  },
+  "days.3.activities.2.data.questions.2.q": {
+   "h": "b1a8c4420bb4",
+   "t": "Invisible paper ki outline kis cheez se nazar aati hai?"
+  },
+  "days.3.activities.2.data.questions.2.options.0": {
+   "h": "945f9d59fd81",
+   "t": "Zor se bajta drumbeat"
+  },
+  "days.3.activities.2.data.questions.2.options.1": {
+   "h": "c32c883ab565",
+   "t": "Teen suron ki chime aur frost-breath"
+  },
+  "days.3.activities.2.data.questions.2.options.2": {
+   "h": "9a8018c0451e",
+   "t": "Paas pakdi hui candle"
+  },
+  "days.3.activities.2.data.questions.2.options.3": {
+   "h": "8dfafe4209b8",
+   "t": "Uske chaaron taraf bandhi laal ribbon"
+  },
+  "days.3.activities.2.data.questions.2.explain": {
+   "h": "aeff2b074891",
+   "t": "Teen-sur wali chime aur thandi saans ke baad toli ne outline ko chamakte dekha."
+  },
+  "days.3.activities.2.data.questions.3.q": {
+   "h": "efd36fa15b94",
+   "t": "Charm har roll tak kyun phail gaya?"
+  },
+  "days.3.activities.2.data.questions.3.options.0": {
+   "h": "1478db95ddfa",
+   "t": "Hawa ke jhonke ne Tamsin ki khuli recipe ko open vent se uda diya"
+  },
+  "days.3.activities.2.data.questions.3.options.1": {
+   "h": "a13048dbf4e6",
+   "t": "Orlo ne baraf par bahut zor se tap kiya"
+  },
+  "days.3.activities.2.data.questions.3.options.2": {
+   "h": "5b69d657062a",
+   "t": "Juniper se uska jam gir gaya"
+  },
+  "days.3.activities.2.data.questions.3.options.3": {
+   "h": "5c350e1144a3",
+   "t": "Marnie ne bahut zyada paste lagaya"
+  },
+  "days.3.activities.2.data.questions.3.explain": {
+   "h": "a4ba91b8ba47",
+   "t": "Tamsin ki recipe sheet hawa ke jhonke mein aa gayi aur test ka asar wrapping room tak le gayi."
+  },
+  "days.4.title": {
+   "h": "d4fda54a01b9",
+   "t": "Bada Khulasa aur Wrapping"
+  },
+  "days.4.locationName": {
+   "h": "208647aee326",
+   "t": "The Hearthpine Lantern Hall"
+  },
+  "days.4.event": {
+   "h": "271a5004dc62",
+   "t": "Jhoomti lanterns aur aurora ki roshni se jagmagati chhat ke neeche, dost reveal-potion ko Hearthpine ke festival hall mein le jaate hain. Ek sambhal kar kiya gaya stir hawa mein neeli chamak phaila deta hai, aur saare invisible rolls ek saath nazar aa jaate hain—itne saare ki Marnie ko tartan paper ki udti tube ke neeche jhukna padta hai. Tamsin maanti hai ki charm ka maqsad ek mazedaar surprise tha; dost use maaf kar dete hain, achha paper sambhaal lete hain, aur wrapping contest shuru kar dete hain, jabki hall cocoa aur hansi se bhar jaata hai."
+  },
+  "days.4.recap": {
+   "h": "600a0fbfc97d",
+   "t": "Juniper’s Emberberry Clearing mein doston ne emberberries aur saaf baraf se reveal-potion taiyaar ki aur Tamsin ka peetal ka chamcha dhoondh nikala. Unhe yeh bhi pata chala ki hawa ke jhonke ne khuli recipe ko cottage ke vent se uda diya tha; potion ke pehle bubble ne ek nanhi si paper hat bana di."
+  },
+  "days.4.goal": {
+   "h": "ca6e1c7a185a",
+   "t": "Dhoondha hua paper contest table par le jao aur doston ke kamaal ka jashn manao."
+  },
+  "days.4.clue": {
+   "h": "17936a5f09e1",
+   "t": "Raaz sulajh gaya: Tamsin ka harmless moonblue-ink contest charm tab phaila jab uski khuli recipe sheet hawa ke jhonke ke saath cottage ke vent se ud gayi. Potion ne saare rolls wapas la diye hain, aur paper gift swap ke liye taiyaar hai."
+  },
+  "days.4.twist": {
+   "h": "14ebd5e10d78",
+   "t": "Tamsin ko “Sabse Zyada Maafi Maangne Wali Printmaker” ka khitaab milta hai, jabki wrapping contest champion ko ek paper crown milta hai jo, is baar, poori tarah nazar aa raha hai. Orlo apna mitten-jaisa victory dance karta hai; crown phisal kar uski snowman wali naak par aa tikta hai, aur kisi ka dil use hataane ka nahi karta."
+  },
+  "days.4.vote.question": {
+   "h": "936025f7ba40",
+   "t": "Group ko Christmas celebration kaise khatam karna chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "fb26bcfd57b2",
+   "t": "Jeetne wale design ko centre table par rakho aur paper baanto"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "6b50411a972b",
+   "t": "Har koi apni pasandeeda sheet deta hai, aur hall chamkile, alag-alag andaaz ke parcels se bhar jaata hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "dc483f8f95ab",
+   "t": "Ek aakhri friendly wrapping awards round rakho"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "b06faacdad76",
+   "t": "Group sabse saaf bow, sabse daring pattern, aur “invisible paper se sabse achhi recovery” ke liye prizes deta hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "266c3214afa9",
+   "t": "Orlo ko uske dance ke liye crown pehnao aur use cocoa toppings chunne do"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "a8b336d0f6e2",
+   "t": "Orlo cinnamon chunta hai, phir galti se uski hat par paper bow chipak jaata hai. Cocoa bahut lazeez hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "c69085a05244",
+   "t": "Paper ko Contest Table Tak Le Jao"
+  },
+  "days.4.activities.0.story": {
+   "h": "d1deb9340dd4",
+   "t": "Wapas mile rolls hall ke pichhle corridors mein idhar-udhar bikhre pade hain, boxes, garlands aur lakdi ki gift carts ki ek line ke beech atke hue. Contest table sabse badi lantern ke neeche intezaar kar rahi hai, aur ek chamakta star manzil dikha raha hai."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "bdd9600b3e7f",
+   "t": "Dhoondhe hue wrapping paper ko contest table tak le jaane ke liye maze se guzro. Band raaston se bacho aur nishaan lage goal tak pahuncho."
+  },
+  "days.4.activities.0.winText": {
+   "h": "609f874df098",
+   "t": "Dhoondhe hue wrapping paper ke saath contest table tak pahuncho."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "2e48acd85974",
+   "t": "2 players ke liye, kam dead ends wala 7-by-7 maze use karo."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "cbd093db0892",
+   "t": "6 players ke liye, 11-by-11 maze use karo aur har pair ko ek paper cart le jaane do."
+  },
+  "days.4.activities.0.why": {
+   "h": "8441e997f718",
+   "t": "Hall ko phir se ek proper wrapping room banane se pehle dhoondhe hue rolls ko contest table tak pahunchna hoga."
+  },
+  "days.4.activities.0.data.goalName": {
+   "h": "ceb0b7234f15",
+   "t": "lantern ki roshni mein contest table"
+  },
+  "days.4.activities.1.title": {
+   "h": "80cdf8ce8811",
+   "t": "Wrapping ke Naam Ek Toast"
+  },
+  "days.4.activities.1.story": {
+   "h": "21e768763e3c",
+   "t": "Contest shuru hone se pehle, har team ko chhote lakdi ke podium par apna moment milta hai. Tamsin ne har toast ke end ka signal dene ke liye ek nanhi bell taiyaar ki hai, haalaanki woh vaada karti hai ki is baar use invisible nahi karegi."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "fd6d1d80abfc",
+   "t": "Is baat par ek khushnuma toast likho ki tumhari wrapping crown ki haqdaar kyun hai. Dosti, ek festive detail aur use khaas banane wali baat ka zikr karo."
+  },
+  "days.4.activities.1.winText": {
+   "h": "a77067327557",
+   "t": "Kam se kam 12 words ka ek khushnuma toast do, jo team ke design aur use banaane wale doston ka jashn manaye."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "d802156ca51a",
+   "t": "2 players ke liye, kam se kam 8 words ka toast kaafi hai."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "fda97ce9b348",
+   "t": "6 players ke liye, har pair kam se kam 18 words ke shared toast mein ek line jodega."
+  },
+  "days.4.activities.1.why": {
+   "h": "68f1285dfb74",
+   "t": "Toast se har team apne parcel ke design aur uske peeche ki dosti ka jashn mana sakti hai."
+  },
+  "days.4.activities.1.data.prompt": {
+   "h": "09537fc1f042",
+   "t": "Apne wrapping design aur use banaane wale doston ke liye ek khushnuma toast do. Ek festive detail aur ek wajah shaamil karo ki tumhara design crown ka haqdaar kyun hai."
+  },
+  "days.4.activities.1.data.criteria": {
+   "h": "80161e5429d6",
+   "t": "Garmjoshi bhara, jashn wala andaaz; teamwork ya dosti ka zikr; ek khaas festive detail shaamil ho; aur koi mazedaar wajah de ki design crown ka haqdaar kyun hai."
+  },
+  "days.4.activities.2.title": {
+   "h": "7c04a2727173",
+   "t": "Wrapping Contest ki Beat"
+  },
+  "days.4.activities.2.story": {
+   "h": "eab2423b56f7",
+   "t": "Contest shuru hota hai Orlo ki favourite rhythm se, jo table par tap ki jaati hai jab paper fold, crease aur tie hota hai. Upar lanterns jhoolte hain, aur har sahi beat se wapas mila moonblue pattern aur zyada chamakne lagta hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "fb4307ff098c",
+   "t": "Orlo ke festive wrapping chant ke saath tap karo. Music ke saath contest time par finish karne ke liye 12 mein se kam se kam 10 beats hit karo."
+  },
+  "days.4.activities.2.winText": {
+   "h": "e9e85045f43a",
+   "t": "Kam se kam 10 beats sahi tap karo aur team ke wrapping champion ko crown karne mein madad karo."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "57063e45553b",
+   "t": "2 players ke liye, 12 mein se 8 beats zaroori rakho."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "ed670c93659b",
+   "t": "6 players ke liye, do rhythm teams banao aur milkar 12 mein se 10 beats zaroori rakho."
+  },
+  "days.4.activities.2.why": {
+   "h": "9111d68a85e8",
+   "t": "Orlo ki festive rhythm wrapping contest ko ek lively beat deti hai, jiske saath fold aur tie karna hai."
+  },
+  "days.4.activities.2.data.song": {
+   "h": "6a58879bd63d",
+   "t": "Fold, crease, ribbon, bow—moonblue patterns ko chamkao!"
+  },
+  "finale.winText": {
+   "h": "97ac2897970c",
+   "t": "Dost wrapping paper wapas laate hain, pata lagate hain ki Tamsin ki khuli recipe ki wajah se harmless invisibility charm hua tha, aur Lantern Hall mein saath celebrate karte hain. Gathering Glow 70 ya usse zyada hone par, group ka design wrapping contest jeet jaata hai aur jhoolte lanterns se saji chhat ke neeche gift swap shuru hota hai."
+  },
+  "finale.softLoseText": {
+   "h": "1f9be86aedd5",
+   "t": "Paper wapas aa jaata hai, lekin aakhri folds aur bows ek khushnuma gadbad ban jaate hain. Dost phir bhi Christmas celebration ke liye ikattha hote hain, kuch gifts extra mufflers mein wrap karte hain aur har tedhe-medhe parcel ko ek naya design style declare kar dete hain."
+  },
+  "rewards.0": {
+   "h": "e96577b61d48",
+   "t": "Moonblue Shimmer wrapping-paper pattern"
+  },
+  "rewards.1": {
+   "h": "7075f67197a5",
+   "t": "Lantern Hall paper-crown headwear"
+  },
+  "rewards.2": {
+   "h": "99568a5275f3",
+   "t": "Tanglewood Ribbon Curl backpack charm"
+  },
+  "rewards.3": {
+   "h": "fb01a7c13d6e",
+   "t": "Orlo’s Mitten-Step dance emote"
+  }
+ }
+}

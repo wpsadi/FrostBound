@@ -1,0 +1,807 @@
+{
+  "id": 63,
+  "title": "The Missing Guests of Hollowpine",
+  "theme": "dark",
+  "tagline": "Old friends arrive for Christmas. The house starts keeping them.",
+  "setting": {
+    "name": "Hollowpine Lodge",
+    "description": "A snowbound lodge where frost feathers the windowpanes from the inside, candles lean away from unseen drafts, and the old clock ticks whenever nobody is looking at it. Five visiting friends—Mara, Kit, Jo, Ellis, and Ren—have come to share a Christmas feast. A concealed wing, a handful of peculiar gift boxes, and a host with a very tidy idea of friendship threaten to turn their visit into a rather permanent sleepover."
+  },
+  "hook": "On the first night at Hollowpine Lodge, the clock strikes thirteen and a knock answers from inside the locked wall. By morning, Mara has vanished, leaving behind a perfectly wrapped gift box and a mitten frozen upright on the hearth. Each night another friend disappears, while clues tucked into the boxes point towards a hidden wing of the lodge. Find the host's secret, open the way in, and bring everyone back to the Christmas table before the final bell.",
+  "premise": {
+    "who": "You and your friends have come to snowbound Hollowpine Lodge to share a Christmas feast, trading boots for slippers while frost feathers the windows from within. Then the old clock strikes thirteen, and something knocks from inside the wall.",
+    "stakes": "If you fail, the lodge may keep your friends tucked away in its enchanted rooms, and your Christmas table will stay painfully short of laughter. The night is unsettling, but everyone can still be brought home safely.",
+    "goal": "Spend five days following the lodge’s strange trail, opening the way through its hidden spaces and bringing everyone back to the Christmas table. Keep your wits warm; the cocoa is doing its best."
+  },
+  "cast": [
+    {
+      "name": "Mara",
+      "who": "One of the five visiting friends, Mara is the first to go missing after the lodge’s thirteenth chime."
+    },
+    {
+      "name": "Kit",
+      "who": "A visiting friend whose empty chair and gift box deepen the trail of strange disappearances."
+    },
+    {
+      "name": "Jo",
+      "who": "A visiting friend whose scarf marks the trail as the lodge’s mystery reaches the pines."
+    },
+    {
+      "name": "Ellis",
+      "who": "A visiting friend who vanishes after the trail points towards the clock tower."
+    },
+    {
+      "name": "Ren",
+      "who": "One of the five friends who arrives at Hollowpine Lodge for a Christmas feast."
+    }
+  ],
+  "palette": {
+    "sky": "#111A38",
+    "accent": "#694B8A",
+    "glow": "#75F2D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frostmarked Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-candle-reader",
+      "name": "The Candle Reader",
+      "ability": "Once each day, your candle throws a revealing shadow: get one free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Friends who love spotting what a mystery is trying to tell them.",
+      "storyRole": "You’re the Candle Reader: the friend who notices what candlelight reveals on a wall or in a room. In a lodge where the shadows seem to have opinions, your eye for small details can help the group choose where to look."
+    },
+    {
+      "id": "the-parlour-listener",
+      "name": "The Parlour Listener",
+      "ability": "Once each day, coax three extra questions from the lodge's talkative residents.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Players who enjoy comparing stories and interviewing suspects.",
+      "storyRole": "You’re the Parlour Listener: the friend who gives people room to talk, then remembers the details others miss. With Hollowpine’s residents carrying their own versions of events, your questions help the group compare stories."
+    },
+    {
+      "id": "the-hearth-tender",
+      "name": "The Hearth Tender",
+      "ability": "Once each day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🔥",
+      "bestFor": "The friend who remembers that a warm drink is sometimes part of the plan.",
+      "storyRole": "You’re the Hearth Tender: the friend who knows when everyone needs a pause, a warm drink, and a chance to breathe. Your steady care helps keep the group brave when the lodge’s corners grow chilly."
+    },
+    {
+      "id": "the-keepsake-keeper",
+      "name": "The Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who want to preserve details for the whole group.",
+      "storyRole": "You’re the Keepsake Keeper: the friend who saves notes, snapshots, and the tiny details everyone else might forget. Your careful record helps the group keep its clues together as the trail winds through Hollowpine."
+    },
+    {
+      "id": "the-bell-dancer",
+      "name": "The Bell Dancer",
+      "ability": "Once each day, double the Hearthlight reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear and a better sense of timing.",
+      "storyRole": "You’re the Bell Dancer: the friend who hears a rhythm in the room and can coax the others into keeping time. Hollowpine’s old chimes and Christmas music make that knack especially welcome."
+    },
+    {
+      "id": "the-snowpath-scout",
+      "name": "The Snowpath Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching carefully and keeping the team on track.",
+      "storyRole": "You’re the Snowpath Scout: the friend who searches carefully and keeps the group moving together. In fog, snow, and cluttered old rooms, your patient eye helps spot what the rest might walk past."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "vesper-vale",
+      "name": "Vesper Vale",
+      "title": "The Lodge Host",
+      "personality": "Impeccably gracious, a little too pleased when everyone follows the house rules.",
+      "speechStyle": "Soft and formal; calls every unsettling event 'a small seasonal irregularity.'",
+      "knowledge": "Knows the lodge's old chimes, the midnight carol, and how the concealed wing is locked.",
+      "secret": "Vesper built a frost enchantment to keep cherished guests together forever after a lonely Christmas long ago. The enchantment hides and enchants people; it does not harm them.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Vesper Vale, the Lodge Host, welcomes you with soft formality and calls unsettling happenings “a small seasonal irregularity.” You meet them in the candlelit halls of Hollowpine.",
+      "wants": "Vesper wants Christmas at Hollowpine to proceed with everyone observing the house rules.",
+      "look": {
+        "kind": "human",
+        "primary": "#24315A",
+        "secondary": "#D2C8E8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-thistle",
+      "name": "Pip Thistle",
+      "title": "The Market Bell-Ringer",
+      "personality": "Cheerful, nosy, and genuinely incapable of whispering.",
+      "speechStyle": "Fast, bright sentences, often followed by 'Well, that's a bell-ringer!'",
+      "knowledge": "Saw a gift box carried from the lodge towards the covered arcade and knows which market stalls supplied its wrapping.",
+      "secret": "Pip has been swapping stall signs to make the market more 'festive and confusing.' The prank explains a few misleading footprints, but not the vanishings.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Thistle, the Market Bell-Ringer, greets you among the foggy stalls with quick, bright chatter and a ringing bell. They seem unable to let a quiet moment stay quiet.",
+      "wants": "Pip wants the market’s Christmas bustle to stay cheerful, busy, and full of bell-worthy moments.",
+      "look": {
+        "kind": "human",
+        "primary": "#B85F4E",
+        "secondary": "#E8C978",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nell-bramble",
+      "name": "Nell Bramble",
+      "title": "The Pine-Trail Herbalist",
+      "personality": "Practical, observant, and fond of giving plants names.",
+      "speechStyle": "Measured, dry, with occasional asides to her pinecone, Mr. Crumbs.",
+      "knowledge": "Recognises the ingredients that reveal enchanted tracks and remembers the order of the friends' sightings.",
+      "secret": "Nell secretly gathers moonlit mushrooms for a very ordinary midnight soup. She avoids the lodge because Vesper once called it 'ambitious.'",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Nell Bramble, the Pine-Trail Herbalist, speaks in measured, dry asides and keeps a pinecone called Mr. Crumbs nearby. You can find her along the snowy trail beyond Hollowpine.",
+      "wants": "Nell wants a peaceful Christmas on the trail, with her plants left to grow and the lodge kept at a respectful distance.",
+      "look": {
+        "kind": "human",
+        "primary": "#466D56",
+        "secondary": "#C7D8C0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "orlo-wick",
+      "name": "Orlo Wick",
+      "title": "The Clock-Tower Caretaker",
+      "personality": "Nervous, meticulous, and protective of the tower's draughty old machinery.",
+      "speechStyle": "Counts things aloud; begins many sentences with 'For the record—'",
+      "knowledge": "Knows the clock-tower attic's routes, the keyhole emblem, and which doors are genuinely locked.",
+      "secret": "Orlo has been sleeping in the tower so nobody discovers he is afraid of the lodge's wind-up toys.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orlo Wick, the Clock-Tower Caretaker, counts things aloud and begins many remarks with “For the record—”. You’ll find him minding the tower’s old machinery.",
+      "wants": "Orlo wants the tower’s machinery to stay orderly and its draughty attic to remain undisturbed.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#647C91",
+        "secondary": "#C99E67",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "mallow",
+      "name": "Mallow",
+      "title": "The Window-Perching Raven",
+      "personality": "A shiny-object enthusiast with impeccable timing and no respect for dramatic pauses.",
+      "speechStyle": "Croaks a single word, then drops something inconveniently shiny.",
+      "knowledge": "Has seen a black wax seal pressed with three marks: a crescent, a bell, and a key.",
+      "secret": "Mallow collects buttons from coats and returns them to the wrong pockets.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Mallow, the Window-Perching Raven, has impeccable comic timing: one croak, then something inconveniently shiny drops into view. The raven keeps watch around Hollowpine’s windows.",
+      "wants": "Mallow wants shiny things, preferably within easy reach and not already claimed by someone else.",
+      "look": {
+        "kind": "animal",
+        "primary": "#242B3A",
+        "secondary": "#A6D9DC",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "ada-wren",
+      "name": "Ada Wren",
+      "title": "The Lodge Cook",
+      "personality": "Warm, brisk, and unimpressed by spooky theatrics unless they delay dinner.",
+      "speechStyle": "Friendly commands; calls everyone 'dear heart' and every problem 'a kitchen problem.'",
+      "knowledge": "Knows the host's favourite mixture, the midnight carol's beat, and that the old wing has a second entrance behind the grand hall's snow display.",
+      "secret": "Ada has been hiding extra ginger biscuits in a flour tin and denying it with crumbs on her apron.",
+      "knowsFromDay": 5,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Ada Wren, the Lodge Cook, gives brisk, friendly commands, calls you “dear heart,” and treats spooky theatrics as kitchen problems. She keeps the feast moving at Hollowpine.",
+      "wants": "Ada wants Christmas dinner served warm and on time, with no haunting delaying the biscuits.",
+      "look": {
+        "kind": "human",
+        "primary": "#8E4C49",
+        "secondary": "#F1DAB4",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Secretly switch two friends' mittens, then leave a note saying the mittens have 'made a new friendship.'",
+      "Place a tiny paper crown on the clock and insist it is now in charge of the hour.",
+      "Add one harmless jingle bell to a friend's scarf, then pretend the lodge is trying to communicate.",
+      "Turn a portrait slightly towards the snack table so it looks as if the painted person is watching the biscuits."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Thirteenth Knock",
+      "zone": "cottage",
+      "locationName": "Hollowpine Lodge's Candlelit Entrance Hall",
+      "ambience": "night",
+      "event": "The five friends stamp snow from their boots as the storm stitches white seams across the windows. Cocoa steams on the sideboard; above it, the lodge clock strikes twelve, pauses, and gives one extra, very deliberate chime. Something knocks from inside the wall, and Vesper Vale smiles as if this happens every Christmas.",
+      "goal": "Explore the candlelit entrance hall, follow the strange knock, and learn what Hollowpine’s guest book has to say.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Guest Book Riddle",
+          "kind": "riddle",
+          "story": "Vesper offers a riddle to reveal where the lodge guest book is kept. The answer may be less alarming than the sound coming from behind the wallpaper.",
+          "instructions": "Read the riddle and type the answer. Work together; the answer names a familiar room object.",
+          "winText": "Solve the riddle to learn where the guest book is hidden.",
+          "scale2": "With 2 players, the rhyme is read twice and a gentle hint is available after one minute.",
+          "scale6": "With 6 players, split into two teams to brainstorm, then agree on one answer.",
+          "meterReward": 7,
+          "why": "The guest book may tell you where the lodge keeps its records—and why that inside-the-wall knock feels so unwelcome.",
+          "data": {
+            "riddle": "I keep your face but have no eyes,\nI show the room and all its lies.\nLook behind my silver skin,\nAnd find the names tucked safe within.",
+            "answer": "mirror",
+            "accept": [
+              "mirror",
+              "the mirror",
+              "looking glass",
+              "looking-glass"
+            ],
+            "hint": "It reflects the entrance hall, but cannot see the knock."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Warning in the Guest Book",
+          "kind": "cipher",
+          "story": "The guest book's last page bears a message in a peculiar backwards script. The ink smells faintly of cloves and cold ashes.",
+          "instructions": "Each word is spelled backward but stays in order. Reverse them to read the phrase.",
+          "winText": "Decode the message to learn the lodge's warning.",
+          "scale2": "With 2 players, show the message in two short chunks.",
+          "scale6": "With 6 players, divide the message into three sections and compare the results.",
+          "meterReward": 8,
+          "why": "The last page’s backward message offers a warning before the lodge’s night sounds grow harder to ignore.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "IGNORE MIDNIGHT KNOCKS",
+            "hint": "The ink runs backward within each word; reverse every word in place to read the warning."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Eyes in the Parlour",
+          "kind": "hidden",
+          "story": "A cold draft slides beneath the parlour door, though the windows are latched. Something among the holiday clutter has been arranged to watch the guests.",
+          "instructions": "Search the cluttered 3D parlour for the named objects. Work together and highlight each one when found.",
+          "winText": "Find all six objects: a mirror, candle, key, mask, book, and snowglobe.",
+          "scale2": "With 2 players, highlight two objects at a time and allow extra search time.",
+          "scale6": "With 6 players, split into pairs across the room; reduce the search timer slightly.",
+          "meterReward": 7,
+          "why": "The parlour’s watchful decorations may hold details the hall’s first glance missed.",
+          "data": {
+            "room": "The parlour: a cramped room with frosted windows, a sagging sofa, dusty portraits, and a tree whose ornaments turn towards the door.",
+            "items": [
+              {
+                "name": "Small hand mirror",
+                "asset": "mirror"
+              },
+              {
+                "name": "Half-burned candle",
+                "asset": "candle"
+              },
+              {
+                "name": "Brass key",
+                "asset": "key"
+              },
+              {
+                "name": "Ivory mask",
+                "asset": "mask"
+              },
+              {
+                "name": "Guest book",
+                "asset": "book"
+              },
+              {
+                "name": "Snowglobe with a tiny lodge inside",
+                "asset": "snowglobe"
+              }
+            ],
+            "required": 6
+          }
+        }
+      ],
+      "clue": "Behind the mirror, the guest book says five friends checked in, but its final line—written in a different hand—reads: 'NO GUEST LEAVES BEFORE THE LAST BELL.' The six found objects are all turned towards the lodge's north wall.",
+      "twist": "At bedtime, a knock sounds from inside Mara's bedroom wall. In the morning, Mara is gone; her room is empty except for a gift box, a black wax seal, and one mitten frozen upright on the hearth.",
+      "vote": {
+        "question": "Who should the friends ask about the strange seal before setting out?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Question Vesper, the host",
+            "outcome": "Vesper explains the lodge's old bell symbols but avoids saying why the wall knocks. Gain useful confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mallow the raven",
+            "outcome": "Mallow croaks 'SHINY' and returns with a black button. The group laughs, but learns little.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Stay up watching the north wall",
+            "outcome": "Everyone takes turns staring at wallpaper. Nothing happens; the cocoa does get reheated.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Empty Mitten Stall",
+      "zone": "market",
+      "locationName": "Hollowpine's Snowbound Christmas Market",
+      "ambience": "fog",
+      "event": "Morning fog curls between the market stalls, blurring lanterns into floating amber moons. Mara's gift box waits beneath the covered arcade, its wax seal unbroken and its paper strangely warm; nearby, the mitten stall is empty except for a pair of footprints that stop at the snowbank. Pip rings the market bell and announces, far too loudly, that this is 'a bell-ringer of a morning.'",
+      "recap": "The clock struck thirteen, and the knock came from inside the wall. The guest book warned that no guest leaves before the last bell; by morning, Mara was gone, with a sealed gift box and a mitten frozen upright on the hearth.",
+      "goal": "Examine Mara’s gift box and trace the market’s foggy paths without losing sight of the strange seal.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Box Contents, Stall Origins",
+          "kind": "match",
+          "story": "The box holds market purchases arranged like a tiny inventory. Pip recognises the vendors but insists the players do the matching.",
+          "instructions": "Drag each item to the stall that uniquely sells it. Match all six pairs.",
+          "winText": "Pair every item in the box with the stall that sold it.",
+          "scale2": "With 2 players, remove two pairs from the board and allow extra matching time.",
+          "scale6": "With 6 players, each pair of players handles two matches; shorten the round timer.",
+          "meterReward": 8,
+          "why": "Matching the box’s contents to their stalls can show how its pieces travelled through Hollowpine’s market.",
+          "data": {
+            "theme": "The market stalls that supplied objects found in Mara's gift box",
+            "pairs": [
+              {
+                "a": "Candle",
+                "b": "Wax & Wick stall"
+              },
+              {
+                "a": "Gingerbread biscuit",
+                "b": "Crumb & Crust bakery"
+              },
+              {
+                "a": "Red ribbon",
+                "b": "Ribbons by Rue"
+              },
+              {
+                "a": "Hand bell",
+                "b": "Pip's Bell Stand"
+              },
+              {
+                "a": "Blue mug",
+                "b": "Morrow's Mugs"
+              },
+              {
+                "a": "Pinecone charm",
+                "b": "Nell's Woodland Cart"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Lanterns Through the Fog",
+          "kind": "route",
+          "story": "A trail of dripping candle wax leads from the empty mitten stall towards the covered arcade. The fog keeps folding the market paths into confusing little loops.",
+          "instructions": "Rotate or slide the path tiles to connect the Empty Mitten Stall to the Covered Arcade. Keep the route continuous from start to finish.",
+          "winText": "Make one unbroken lantern-lit route from the Empty Mitten Stall to the Covered Arcade.",
+          "scale2": "With 2 players, use a 4×4 grid and start with two helpful tiles already aligned.",
+          "scale6": "With 6 players, use the full 5×5 grid and assign each player a row to inspect.",
+          "meterReward": 10,
+          "why": "A route through the fog may connect the empty mitten stall to the covered arcade.",
+          "data": {
+            "gridSize": 5,
+            "from": "Empty Mitten Stall",
+            "to": "Covered Arcade"
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Host's Black Seals",
+          "kind": "count",
+          "story": "A display of market trinkets glitters in the fog. Hidden among the decorations are identical black wax seals, each pressed with a crescent, bell, and key.",
+          "instructions": "Count the round black wax seals among the decoy gift tags and enter the total.",
+          "winText": "Enter the exact number of black wax seals.",
+          "scale2": "With 2 players, reveal the display in two sections and allow more counting time.",
+          "scale6": "With 6 players, split the display into three areas and compare totals before submitting.",
+          "meterReward": 7,
+          "why": "The marked black seals may help the group recognise a pattern among the market’s decorations.",
+          "data": {
+            "asset": "button",
+            "decoy": "tag",
+            "question": "How many black wax seals are mixed among the market trinkets?",
+            "answer": 9
+          }
+        }
+      ],
+      "clue": "Inside the box is a note: 'The crescent names the night, the bell names the hour, the key names the way.' Pip confirms the supplies came from ordinary market stalls, but saw Vesper carry a box towards the covered arcade after the market closed.",
+      "twist": "That night, the clock gives thirteen chimes again. Kit's chair is empty by dawn, and a second gift box sits on it. Its seal bears a faint pine-needle smell.",
+      "vote": {
+        "question": "How should the friends follow the trail from the market?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the wax drops to the covered arcade",
+            "outcome": "The group finds a dry path and a tiny scrape mark pointing towards the pine trail.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to ring the market bell for clues",
+            "outcome": "Pip rings it so enthusiastically that three shopkeepers come out to complain; one remembers a box heading towards the woods.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Search every stall for a secret compartment",
+            "outcome": "They find a stash of Pip's mismatched mitten pairs and lose a little time.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Bell Pattern in the Pines",
+      "zone": "forest",
+      "locationName": "The Pine Trail Beyond Hollowpine",
+      "ambience": "aurora",
+      "event": "Green aurora ripples above the pines, painting the snow like a sheet of glass. Every few minutes, a bell pattern travels through the trees—three notes, a pause, then two—though no branches move. Jo disappears during the night; in the morning, only Jo's scarf remains, tied neatly around a trail marker.",
+      "recap": "At the market, the gift box’s note linked a crescent, a bell, and a key, while the fog kept folding the paths around you. Kit’s chair was empty by dawn, and the second box carried a faint pine-needle smell.",
+      "goal": "Follow the trail into the pines and compare its strange signs with the friends’ last known whereabouts.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Chimes Beside the Trail Marker",
+          "kind": "sequence",
+          "story": "A little box beside the marker opens only when the bell pattern is repeated. The chimes seem to remember more notes each time.",
+          "instructions": "Listen to the growing bell pattern and repeat it in the same order. Complete the configured rounds without missing a note.",
+          "winText": "Repeat all 5 rounds of the growing pattern, beginning with 3 notes.",
+          "scale2": "With 2 players, begin with 2 notes and replay each pattern once before input.",
+          "scale6": "With 6 players, each player repeats a section in turn; the team gets one group retry.",
+          "meterReward": 10,
+          "why": "The chimes beside the trail marker may echo a pattern that belongs to the path ahead.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Mixture for Invisible Tracks",
+          "kind": "mix",
+          "story": "Nell leaves a recipe scratched on bark: the right mixture will make enchanted tracks shine silver. Mr. Crumbs the pinecone is supervising, apparently.",
+          "instructions": "Pick the three ingredients the clue names. The recipe is literal: festive smells don’t count.",
+          "winText": "Select exactly the three ingredients the recipe names.",
+          "scale2": "With 2 players, the clue is shown beside the ingredients and the team gets an extra selection attempt.",
+          "scale6": "With 6 players, divide the ingredients among the team and have each player defend one choice before submitting.",
+          "meterReward": 10,
+          "why": "A careful mixture could make the enchanted tracks visible against the snowy trail.",
+          "data": {
+            "prompt": "Choose the ingredients that the clue names.",
+            "clue": "Use water gathered beneath the moon, ash from a cooled ember, and sticky resin from a pine. Nothing sweet, shiny, or alive belongs in the bowl.",
+            "ingredients": [
+              {
+                "name": "Moonwater",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Cooled ember ash",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Peppermint syrup",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Silver bell dust",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Snowdrop petals",
+                "asset": "snowflake",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Sightings in the Right Order",
+          "kind": "sort",
+          "story": "The silver tracks split into three trails. Notes from the first three nights describe the friends' last sightings in a sequence that points to one path.",
+          "instructions": "Arrange the four sightings in chronological order, using the exact order stated by the prompt.",
+          "winText": "Place all four sightings in the order the notes describe.",
+          "scale2": "With 2 players, place the first sighting for free and order the remaining three.",
+          "scale6": "With 6 players, give each pair one set of sightings to discuss, then build one shared timeline.",
+          "meterReward": 8,
+          "why": "Putting the sightings in order helps the group follow the trail without losing its place.",
+          "data": {
+            "prompt": "Sort the sightings from earliest to latest. Mara was seen first at the hall mirror; Kit was seen after Mara at the market arcade; Jo was seen after Kit at the pine trail marker; Ellis was seen last at the clock tower.",
+            "items": [
+              "Mara — hall mirror",
+              "Kit — market arcade",
+              "Jo — pine trail marker",
+              "Ellis — clock tower"
+            ]
+          }
+        }
+      ],
+      "clue": "The revealed tracks all point towards the clock tower. The second box contains a sketch of a keyhole marked with a crescent, a bell, and a key—the same marks as the wax seals. The trail ends at a door whose lock is cold, not frozen.",
+      "twist": "Just before dawn, Ellis vanishes. A little wooden toy soldier is found standing on the breakfast table, holding a paper sign that reads: 'THREE GUESTS LEFT TO TUCK IN.' Ada turns it around; the other side says, 'Please don't put me near the soup.'",
+      "vote": {
+        "question": "Which trail should the friends investigate first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the silver tracks to the clock tower",
+            "outcome": "The team reaches the tower door and spots a fresh key scrape beneath its unusual emblem.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Return to Nell for another look at the mixture",
+            "outcome": "Nell confirms the tracks are enchanted and lends the group a warm flask.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask the toy soldier what it knows",
+            "outcome": "The soldier remains wooden. Someone has put a tiny scarf on it, which is undeniably flattering.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Door Behind the Clock",
+      "zone": "tower",
+      "locationName": "Hollowpine's Locked Clock-Tower Attic",
+      "ambience": "blizzard",
+      "event": "The tower's attic smells of dust, cedar, and a candle just blown out. Frost has traced a keyhole emblem on the concealed door, while the old gears turn slowly in the wall as if listening. Behind the door come muffled voices, then a familiar laugh—and a very indignant demand for better pillows.",
+      "recap": "The trail led towards the clock tower, and the second box held a sketch of the seal’s three marks. Jo vanished overnight, and then Ellis; at breakfast, a toy soldier’s sign promised more guests to tuck in.",
+      "goal": "Search the clock-tower attic for the concealed way forward and find out what is keeping the missing friends out of reach.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Draw the Hidden-Door Emblem",
+          "kind": "sketch",
+          "story": "A gift-box clue shows a strange emblem, but the frost has blurred its lines. Reconstruct it carefully to identify which attic panel conceals the door.",
+          "instructions": "Draw a clear keyhole outline with three marks inside: a crescent, a bell and a key.",
+          "winText": "Draw a recognizable keyhole containing a crescent, a bell, and a key.",
+          "scale2": "With 2 players, show the emblem clue continuously and allow several redraws.",
+          "scale6": "With 6 players, take turns drawing one feature each; the team submits one shared emblem.",
+          "meterReward": 10,
+          "why": "The emblem’s marks may help identify the panel that hides a door in the attic.",
+          "data": {
+            "subject": "A tall old-fashioned keyhole emblem",
+            "features": [
+              "clear keyhole outline",
+              "crescent moon inside the top",
+              "small bell in the middle",
+              "simple key at the bottom"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Story Doesn't Fit",
+          "kind": "fib",
+          "story": "The tower staff and caretaker each explain why the hidden wing cannot be opened. Earlier clues—and the trail to the tower—make one claim impossible.",
+          "instructions": "Read the four statements and identify the single lie. Exactly one speaker is lying; use earlier clues rather than guessing.",
+          "winText": "Identify the one statement the earlier evidence makes impossible.",
+          "scale2": "With 2 players, bring the market note and guest-book warning back onto the evidence board.",
+          "scale6": "With 6 players, assign each pair two statements to test against the evidence, then vote on the lie.",
+          "meterReward": 12,
+          "why": "Comparing the tower’s explanations with what you have already seen can show which account does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Vesper Vale",
+                "statement": "I have never entered the hidden wing, and no one has used its door in years.",
+                "isLie": true
+              },
+              {
+                "name": "Orlo Wick",
+                "statement": "The clock-tower attic door opens with a key, not by turning the clock hands.",
+                "isLie": false
+              },
+              {
+                "name": "Nell Bramble",
+                "statement": "The silver tracks began at the pine trail marker and continued towards this tower.",
+                "isLie": false
+              },
+              {
+                "name": "Ada Wren",
+                "statement": "The midnight carol is played in a steady four-beat pattern.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Vesper's claim is contradicted by the evidence: the host's distinctive sealed gift boxes connect the lodge to the vanished friends, and the trail from those boxes led to the hidden-wing door. The other statements match the clues and known layout."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Through the Attic Cages",
+          "kind": "maze",
+          "story": "Storage cages make a maze of the attic: stacked trunks, swaying lanterns, and a toy train that keeps returning to the same shelf. The friends can hear the missing guests on the other side of the far door.",
+          "instructions": "Walk the maze to reach the hidden wing door. Follow open passages and avoid dead ends until you reach the goal.",
+          "winText": "Reach the hidden wing door behind the clockwork storage cages.",
+          "scale2": "With 2 players, use a 7×7 maze with one dead end removed.",
+          "scale6": "With 6 players, use the full 9×9 maze and let each player scout one section before the team chooses a route.",
+          "meterReward": 12,
+          "why": "Getting through the storage cages brings the group closer to the voices beyond the attic.",
+          "data": {
+            "size": 9,
+            "goalName": "Hidden Wing Door",
+            "goalAsset": "key"
+          }
+        }
+      ],
+      "clue": "The keyhole emblem fits a hidden panel behind the clock. On the other side, the friends can see Mara, Kit, Jo, and Ellis asleep inside softly glowing snowglobes. Their expressions are peaceful, though Ellis has somehow acquired a paper moustache.",
+      "twist": "Vesper appears at the attic stair and admits the wing exists, but says the enchantment cannot be undone until the lodge's midnight carol is interrupted and its master key recovered. Vesper retreats—not in a puff of smoke, but in a hurried flurry of apologies.",
+      "vote": {
+        "question": "What should the friends prepare for the final attempt?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Practise Ada's midnight carol together",
+            "outcome": "The friends learn its four-beat cadence and regain confidence.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Map the hall floor for the hidden key",
+            "outcome": "They mark likely snow-covered hiding places and avoid the slipperiest rug.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Make a tiny paper crown for the clock",
+            "outcome": "The clock looks delighted. It still ticks thirteen times.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Bell and the Christmas Table",
+      "zone": "hall",
+      "locationName": "Hollowpine's Grand Christmas Hall",
+      "ambience": "aurora",
+      "event": "Aurora light pours through the grand hall windows, and the old clock's shadow stretches all the way to the feast table. Vesper stands beside the locking mechanism while the snowglobes glow behind the concealed door; inside, the four missing friends wake and wave. The hall smells of pine, cinnamon, and Ada's unmistakable emergency ginger biscuits.",
+      "recap": "Behind a hidden panel, you saw Mara, Kit, Jo, and Ellis asleep inside glowing snowglobes. Vesper admitted the wing existed and said the midnight carol must be interrupted and its master key recovered before the enchantment could be undone.",
+      "goal": "Disrupt the midnight carol, recover the master key, and welcome your friends back to the Christmas table.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Break the Midnight Carol",
+          "kind": "rhythm",
+          "story": "The locking mechanism is listening for the lodge's familiar carol. Tap its rhythm together, then deliberately break the final beat to unhook the spell.",
+          "instructions": "Tap along to the named carol at the stated tempo. Meet the required beat accuracy, then hold the final beat instead of tapping it.",
+          "winText": "Tap at least 10 of 12 beats at 96 BPM, then hold the last beat to disrupt the lock.",
+          "scale2": "With 2 players, reduce the target to 9 accurate beats and provide one practice run.",
+          "scale6": "With 6 players, split into two teams of three; both teams must reach the target, with a slightly shorter round.",
+          "meterReward": 12,
+          "why": "The locking mechanism listens to the familiar carol, so changing its beat is part of opening the way.",
+          "data": {
+            "song": "Hollowpine's Midnight Carol",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Find the Master Key",
+          "kind": "dig",
+          "story": "When the carol falters, frost cracks across the hall floor and reveals patches of fresh snow beneath the rugs. The master key is buried nearby, among harmless tripwires and a ridiculous number of decorative buttons.",
+          "instructions": "Tap snow tiles on the grid to uncover the master key. Avoid the marked hazards and keep searching until you find the treasure.",
+          "winText": "Find the master key on the 7×7 hall grid while avoiding its 8 hazards.",
+          "scale2": "With 2 players, use a 5×5 grid with 4 hazards and reveal one safe tile at the start.",
+          "scale6": "With 6 players, use the full 7×7 grid; divide it into sectors so each pair searches a region.",
+          "meterReward": 12,
+          "why": "The master key is somewhere beneath the grand hall’s rugs and snow, close to the door you need to open.",
+          "data": {
+            "gridSize": 7,
+            "treasure": "key",
+            "treasureName": "The Grand Hall Master Key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast That Opens the Door",
+          "kind": "pitch",
+          "story": "The door is nearly open, but the enchantment responds to the way the friends speak to one another. Make a toast that names the scheme, welcomes the missing friends home, and sounds like your group.",
+          "instructions": "Write a toast of 12+ words: the truth about Vesper’s plan, an invite home, and one warm or funny Christmas detail.",
+          "winText": "Deliver a toast of at least 12 words that exposes the plan, welcomes every friend home, and celebrates Christmas together.",
+          "scale2": "With 2 players, write the toast together and allow a shorter 8-word minimum.",
+          "scale6": "With 6 players, each player contributes one phrase; combine them into a single toast before submitting.",
+          "meterReward": 15,
+          "why": "A shared toast gives the friends a chance to speak together as they welcome everyone home.",
+          "data": {
+            "prompt": "Make a united Christmas toast to free the guests and bring everyone back to the table.",
+            "criteria": "Score for naming Vesper's plan to keep friends together through enchantment; welcoming Mara, Kit, Jo, and Ellis home; expressing friendship and celebration; and including a warm, specific, or funny festive detail.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The carol's broken final beat and the recovered key release the hidden-wing lock. Vesper confesses that loneliness made them enchant the lodge, hoping nobody would ever leave; the friends explain that being together matters because they can choose to return. The snowglobes open, and Mara, Kit, Jo, and Ellis step out sleepy, safe, and laughing.",
+      "twist": "The enchantment melts into harmless glittering frost. Vesper joins the friends at the feast after apologising, and Ellis admits the paper moustache was an improvement. Mallow steals a biscuit, drops a button into the gravy boat, and the clock—at last—strikes twelve.",
+      "vote": {
+        "question": "How should the friends welcome everyone back to the table?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share the feast and let Vesper make a proper apology",
+            "outcome": "Everyone agrees to celebrate together, with clear promises and an extra place at the table.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Start with a loud, ridiculous group toast",
+            "outcome": "The whole hall joins in; Mallow contributes a croak on the last beat.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Give Vesper a paper crown and ask them to serve cocoa",
+            "outcome": "Vesper accepts the crown. The cocoa is excellent, if slightly over-ceremonial.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The master key turns, the hidden door swings wide, and all four missing friends return safely to the grand hall. Vesper apologises and stays to celebrate by choice, not enchantment. The friends share a Christmas feast beneath the aurora, while the clock strikes twelve exactly once and Mallow makes off with the last ginger biscuit.",
+    "softLoseText": "The friends find the hidden wing and bring everyone home, but the lodge's frost takes longer to melt. The Christmas feast begins a little late, with warm cocoa, a stubborn door, and a promise to finish the investigation together tomorrow. Nobody is left behind, and Vesper agrees to help put things right."
+  },
+  "rewards": [
+    "Hollowpine Aurora Scarf",
+    "Tiny Clockwork Crown",
+    "Black Wax Seal Keepsake",
+    "Mallow's Button-Bandit Badge",
+    "Grand Hall Midnight-Carol Emote"
+  ]
+}

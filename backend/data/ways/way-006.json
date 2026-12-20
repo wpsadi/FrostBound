@@ -1,0 +1,871 @@
+{
+  "id": 6,
+  "title": "The Runaway Snowman",
+  "theme": "light",
+  "tagline": "Follow the crumbs, untangle the scarf, and bring Sir Frostbert home before the cocoa gets cold.",
+  "setting": {
+    "name": "Pinecrest Lodge",
+    "description": "A lakeside cabin with a sloping garden, a frozen pond, a pine wood, and a village park down the lane. Frost feathers the windowpanes; the fireplace ticks and pops while cocoa steams in mismatched mugs. Every Christmas trip, the friends build a snowman together before their party."
+  },
+  "hook": "On the first night of the trip, the friends build their tallest snowman yet, give him coal buttons and a carrot nose, and tie the host’s lucky red scarf around his neck. At breakfast, the garden holds only a round dent in the snow, one coal button, and carrot crumbs leading towards the gate. Did the Juniper Lane kids borrow Sir Frostbert for their snowman contest—or did someone simply roll him away? The friends have five days to follow the trail, find out what happened, and get him home in time for Christmas Eve.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together at Pinecrest Lodge, where building a snowman is part of every trip. After breakfast reveals only a dent, a coal button, and carrot crumbs, your cosy holiday turns into a five-day search.",
+    "stakes": "If you don’t get Sir Frostbert home safely, the friends’ Christmas garden tradition will be missing its tallest guest. The cocoa can wait a little; the Christmas Eve party cannot.",
+    "goal": "Over five days, follow the trail from the lodge through the pine wood, village park, and frozen pond. Find out what happened to Sir Frostbert and bring him home in time for Christmas Eve."
+  },
+  "cast": [
+    {
+      "name": "Sir Frostbert",
+      "who": "The friends’ tallest snowman, built together at Pinecrest Lodge each Christmas, is the missing guest whose trail you must follow."
+    },
+    {
+      "name": "Sir Wobbles",
+      "who": "If Frostbert comes home lopsided, the friends give their patched-up snowman this affectionate name."
+    }
+  ],
+  "palette": {
+    "sky": "#C8DFF0",
+    "accent": "#B64237",
+    "glow": "#F5C66B"
+  },
+  "meter": {
+    "name": "Frost Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Trail Tokens",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-tracker",
+      "name": "The Tracker",
+      "ability": "Once each day, reveal one hidden footprint or crumb on the trail map.",
+      "abilityKind": "reveal",
+      "emoji": "👣",
+      "bestFor": "Friends who love exploring and spotting trails.",
+      "storyRole": "You’re the trail-spotter in your friend group, happiest when a little mark in the snow turns into a useful lead. That knack matters when crumbs and tracks wind away from the lodge."
+    },
+    {
+      "id": "the-snack-keeper",
+      "name": "The Snack Keeper",
+      "ability": "Ask three extra villager questions per day—a shared cocoa break loosens every tongue on the trail.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Friendly negotiators who like chatting with locals.",
+      "storyRole": "You’re the friend who remembers that a warm mug can open a conversation as well as thaw cold fingers. Your knack matters when locals and woodland neighbours may be more willing to share over a treat."
+    },
+    {
+      "id": "the-storyteller",
+      "name": "The Storyteller",
+      "ability": "Once each day, turn a comforting story break into +10 Frost Cheer.",
+      "abilityKind": "restore",
+      "emoji": "📖",
+      "bestFor": "Friends who can lift everyone’s spirits after a stumble.",
+      "storyRole": "You’re the group’s comfort-giver, ready with a tale when cold toes or a stubborn puzzle threaten to sour the mood. That steady warmth helps keep the friends cheerful on the search."
+    },
+    {
+      "id": "the-photographer",
+      "name": "The Photographer",
+      "ability": "Once each day, pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Sharp-eyed friends who notice details others miss.",
+      "storyRole": "You’re the detail-catcher in the group, the one who wants a snapshot before snow, steam, or mittens obscure a clue. Your knack helps the friends keep their observations together."
+    },
+    {
+      "id": "the-snowball-ace",
+      "name": "The Snowball Ace",
+      "ability": "Double the Frost Cheer reward from a successful catch or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "❄️",
+      "bestFor": "Action players with a good throwing arm and a steady beat.",
+      "storyRole": "You’re the friend whose throws find their mark and whose sense of rhythm keeps a chorus moving. That combination comes in handy around a snow fort and during Frostbert’s welcome home."
+    },
+    {
+      "id": "the-builder",
+      "name": "The Builder",
+      "ability": "Once each day, get extra time on a timed activity and one extra hidden-object highlight; in the story, they can rebuild one small snow structure for free.",
+      "abilityKind": "scout",
+      "emoji": "🧤",
+      "bestFor": "Creative friends who like making and mending things.",
+      "storyRole": "You’re the maker and mender of the friend group, glad to shape snow into something sturdy and fix what winter has knocked crooked. That knack matters whenever the trail calls for a quick, practical repair."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Pinecrest Lodge host",
+      "personality": "Warm, decisive, and quietly sentimental about her lucky red scarf; she fusses over everyone’s cocoa.",
+      "speechStyle": "“Mug first, mystery second.” Calls everyone “dear heart.”",
+      "knowledge": "She tied the scarf on Sir Frostbert herself and remembers the garden was still when she went to bed.",
+      "secret": "She planned to put a tiny bell on the scarf as a surprise, but never got the chance.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Pinecrest Lodge’s warm-hearted host knows you from your Christmas trips and keeps cocoa close at hand; “Mug first, mystery second” is her house rule.",
+      "wants": "Mara wants everyone to feel at home and hopes the lodge’s Christmas traditions bring the group together.",
+      "look": {
+        "kind": "human",
+        "primary": "#A64C3F",
+        "secondary": "#F1D6A7",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-juniper",
+      "name": "Pip Juniper",
+      "title": "Juniper Lane kid and snow-fort captain",
+      "personality": "Boisterous, fair-minded, and fiercely loyal to the kids’ snowman contest.",
+      "speechStyle": "“Fort rules!” punctuated by dramatic salutes.",
+      "knowledge": "The kids found a sled with a name tag in the woods; they saw a snowman rolled towards the pond but did not take it.",
+      "secret": "Pip borrowed a garden shovel and forgot to return it.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "A Juniper Lane kid and snow-fort captain, Pip greets the friends with a dramatic salute and a firm “Fort rules!”",
+      "wants": "Pip wants the kids’ snowman contest and snow-fort rules to be treated fairly this Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#477B52",
+        "secondary": "#E7B84B",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nell-crowley",
+      "name": "Nell Crowley",
+      "title": "Pine-wood forager",
+      "personality": "Practical, quick-witted, and in a friendly standoff with the local crows over snack ownership.",
+      "speechStyle": "Dry little observations, followed by “There you have it.”",
+      "knowledge": "A sled scraped through the wood; a red thread caught on a branch, and the crows collected crumbs from its path.",
+      "secret": "She keeps a pocketful of shiny buttons to distract the crows from her lunch.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Nell forages in the pine wood and knows the friends from their search there; she offers dry little observations, then concludes, “There you have it.”",
+      "wants": "Nell wants to keep her snacks safe from the local crows and get through the winter with her wits—and lunch—intact.",
+      "look": {
+        "kind": "human",
+        "primary": "#6F584B",
+        "secondary": "#D7E4E6",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "click-clack",
+      "name": "Click-Clack",
+      "title": "Clever crow of the pine wood",
+      "personality": "Curious, theatrical, and very particular about snack trades.",
+      "speechStyle": "Repeats the last delicious-sounding word, then caws as if sealing a bargain.",
+      "knowledge": "The sled went towards the pond; it carried a red scarf thread and a trail of carrot crumbs.",
+      "secret": "He stole one coal button because it looked like a very small moon.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "This clever crow of the pine wood meets the friends with theatrical curiosity, repeating the last delicious-sounding word before sealing a bargain with a caw.",
+      "wants": "Click-Clack wants trades that suit his flock’s tastes and make a satisfying bit of crow business.",
+      "look": {
+        "kind": "animal",
+        "primary": "#323A43",
+        "secondary": "#9CAAB4",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "tansy-reed",
+      "name": "Tansy Reed",
+      "title": "Juniper Lane snow-fort riddler",
+      "personality": "Clever, kind, and delighted by a well-earned truce.",
+      "speechStyle": "Speaks in playful rhymes, even when asking for mittens back.",
+      "knowledge": "The kids saw Sir Frostbert being rolled to the frozen pond. They did not move him; they heard a clunk near the café that night.",
+      "secret": "She writes winter riddles in a notebook and sometimes forgets the answers.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "A Juniper Lane snow-fort riddler, Tansy welcomes the friends with playful rhymes—even when she’s asking for her mittens back.",
+      "wants": "Tansy wants a fair, friendly Christmas around the fort, with room for a well-earned truce.",
+      "look": {
+        "kind": "human",
+        "primary": "#8156A8",
+        "secondary": "#F0D5BB",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "oona-vale",
+      "name": "Oona Vale",
+      "title": "Café owner at the frozen pond",
+      "personality": "Proud of her window displays, tender-hearted, and quick to apologise when she gets things wrong.",
+      "speechStyle": "“A little sparkle never hurt,” followed by an earnest sigh.",
+      "knowledge": "She moved Sir Frostbert near her café window to show him off, not knowing he belonged to the friends; her outdoor heater warmed him too much.",
+      "secret": "She has been saving a special cocoa blend for the Christmas party and is nervous nobody will like it.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Oona owns the café at the frozen pond, where the friends find her tending a festive window display; “A little sparkle never hurt,” she says, then sighs earnestly.",
+      "wants": "Oona wants her café to look lovely for Christmas and hopes everyone will enjoy the cocoa she is preparing for the party.",
+      "look": {
+        "kind": "human",
+        "primary": "#A54B3B",
+        "secondary": "#E9C17C",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "bram-fenn",
+      "name": "Bram Fenn",
+      "title": "Café barista and delivery runner",
+      "personality": "Observant, good-natured, and prone to narrating his own errands.",
+      "speechStyle": "“And then—plot twist—I carried the cinnamon.”",
+      "knowledge": "He saw Oona roll the snowman away from the heater once she noticed the melting; the café’s window was misted with cocoa steam.",
+      "secret": "He accidentally delivered a sack of carrots to the bakery instead of the café.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Bram is the café barista and delivery runner; the friends hear his good-natured running commentary whenever he’s carrying something, especially cinnamon.",
+      "wants": "Bram wants his deliveries to reach the right place and the Christmas café bustle to go smoothly.",
+      "look": {
+        "kind": "human",
+        "primary": "#547B86",
+        "secondary": "#EFE4CF",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Snow-Sneak",
+    "pranks": [
+      "Once a day, add one harmless fake footprint to the trail map.",
+      "Once a day, hide a carrot in a silly but visible place; on Day 5, the group can vote who did it. If caught, the prankster wears Sir Frostbert’s bucket hat and the group gains +10 Frost Cheer. Without a Trickster, play “Who Has the Carrot?” as a cheerful group guessing game. Keep all pranks friendly and reveal them before the party. Prefer off at 2–3 players, optional at 4, and on (optional) at 5–6. Might the kitchen tracks tomorrow be another prank? Only the next morning will tell. ",
+      "A carrot turns up in a boot, a mug, or somewhere equally ridiculous—never hidden so well that it blocks progress."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Garden",
+      "zone": "cottage",
+      "locationName": "Pinecrest Lodge’s Sloping Garden",
+      "ambience": "morning",
+      "event": "Frost feathers the lodge windows as the friends pull back the curtains. Where Sir Frostbert stood is a perfect round dent, one coal button, and carrot crumbs pointed at the gate; Mara clutches her empty scarf hook and says, “Mug first, mystery second—unless that scarf is out there freezing.”",
+      "goal": "Search Pinecrest Lodge’s sloping garden and work out which way Sir Frostbert’s trail leads.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Scene Sweep",
+          "kind": "hidden",
+          "story": "The dawn light turns every drift silver, and a flock of mitten prints crisscrosses the garden. Somewhere among the shovel, birdseed, and lopsided snowballs are the details Sir Frostbert left behind.",
+          "instructions": "Search the snowy garden scene and tap the named clues. Find at least five of the six listed objects to complete the sweep.",
+          "winText": "Find five clues, including the coal button, scarf thread, and mitten print.",
+          "scale2": "With 2 players, highlight one extra clue and require 4 finds.",
+          "scale6": "With 6 players, split into two teams, add two extra scene objects, and require 8 finds across both teams.",
+          "meterReward": 12,
+          "why": "A careful look through the dawn garden may reveal what the snow and scattered bits can tell you about Frostbert’s departure.",
+          "data": {
+            "room": "Snowy garden at dawn: a round dent in the snow, shovel by the gate, birdseed scattered under a frosted window, and footprints winding between snow-laden firs.",
+            "items": [
+              {
+                "name": "coal button",
+                "asset": "button"
+              },
+              {
+                "name": "red scarf thread",
+                "asset": "scarf"
+              },
+              {
+                "name": "mitten print",
+                "asset": "mitten"
+              },
+              {
+                "name": "carrot crumb",
+                "asset": "carrot"
+              },
+              {
+                "name": "sled tag",
+                "asset": "tag"
+              },
+              {
+                "name": "boot print",
+                "asset": "boot"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Print Match",
+          "kind": "match",
+          "story": "Boot prints, paw prints, and strange round dents overlap beside the garden gate. Pip insists every track has a source, then salutes a particularly suspicious snowball.",
+          "instructions": "Drag each garden track onto the source that best fits it. Match all eight unique track-and-source pairs.",
+          "winText": "Match all eight tracks to their sources; a round rolling print matches a snowball, not a foot.",
+          "scale2": "With 2 players, match five pairs with no timer.",
+          "scale6": "With 6 players, match all eight pairs in 30 seconds, split into two teams.",
+          "meterReward": 10,
+          "why": "Matching each track to its likely source helps the friends distinguish rolling marks from ordinary footsteps.",
+          "data": {
+            "theme": "Garden tracks and their sources",
+            "pairs": [
+              {
+                "a": "Two neat oval boot prints",
+                "b": "Mara’s winter boots"
+              },
+              {
+                "a": "Tiny zigzag paw prints",
+                "b": "A village dog"
+              },
+              {
+                "a": "A line of round dents",
+                "b": "A snowball rolling"
+              },
+              {
+                "a": "Deep heel marks by the gate",
+                "b": "Pip’s snow boots"
+              },
+              {
+                "a": "Scattered crumb-sized marks",
+                "b": "A crow hopping"
+              },
+              {
+                "a": "A single mitten-shaped press",
+                "b": "A dropped mitten"
+              },
+              {
+                "a": "Long narrow grooves",
+                "b": "A sled runner"
+              },
+              {
+                "a": "A broad, smooth drag",
+                "b": "A snowman being moved"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Quick Rebuild",
+          "kind": "sequence",
+          "story": "To learn how quickly a snowman could be moved, the friends build a little snowman on the porch mat. The old wind-up music box gives a jolly clack whenever a snowball lands squarely.",
+          "instructions": "Watch the growing sequence of instrument notes, then repeat it in order. Complete three rounds, beginning with a two-note pattern.",
+          "winText": "Repeat the sequence correctly through all three rounds to prove your rebuilding rhythm.",
+          "scale2": "With 2 players, start with a one-note pattern and allow one replay.",
+          "scale6": "With 6 players, take turns calling and repeating the pattern as a relay; add one extra round.",
+          "meterReward": 8,
+          "why": "Building a small snowman together gives the friends a hands-on sense of how a snowman can be put together and moved.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 3,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The round prints are not feet: they are rolling tracks. The crumbs and sled grooves point away from the garden gate.",
+      "twist": "A damp flyer flaps onto the lodge door: “Snowman Contest, Saturday, Juniper Lane Park Gates.” Pip’s name is on the back in enormous pencil letters.",
+      "vote": {
+        "question": "Which lead should the group follow first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the carrot crumbs into the pine wood",
+            "outcome": "The friends pack mittens and mark the trail on their shared map.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Visit the Juniper Lane kids at the park",
+            "outcome": "The friends plan a polite visit—and a very small snowball truce.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Search the lodge pantry for more clues",
+            "outcome": "Everyone finds cocoa and one suspiciously empty carrot basket.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Crumbs Through the Wood",
+      "zone": "forest",
+      "locationName": "The Pine-Needle Tangle",
+      "ambience": "afternoon",
+      "event": "The carrot trail threads into the pine wood, where branches bend low beneath soft snow and one red scarf thread dangles from a twig. Click-Clack the crow lands on a signpost and asks, “Crumbs?” as if he has just invented the word.",
+      "recap": "The friends found a round dent, a coal button, and crumbs leading towards the gate; the tracks suggested something had rolled away. A contest flyer pointed them towards Juniper Lane.",
+      "goal": "Follow the fresh crumbs through the pine wood and learn where the trail leads next.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Trail Run",
+          "kind": "route",
+          "story": "The pines hush the village noise, but fresh orange crumbs sparkle at each fork. Nell points out that the newest crumbs sit on top of the snow, not underneath it.",
+          "instructions": "Rotate or slide tiles to link Pinecrest Gate to the Clearing along the fresh-crumb route, before the timer ends.",
+          "winText": "Connect the path from Pinecrest Gate to the Clearing without choosing a stale trail.",
+          "scale2": "With 2 players, add 30 seconds and one helpful path highlight.",
+          "scale6": "With 6 players, split into two teams and solve two parallel trails with a shorter timer.",
+          "meterReward": 14,
+          "why": "Choosing the fresh-crumb route keeps the friends on the trail instead of wandering deeper among the pines.",
+          "data": {
+            "gridSize": 4,
+            "from": "Pinecrest Gate",
+            "to": "Clearing"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Bird Bargain",
+          "kind": "mix",
+          "story": "Three crows have gathered the trail tokens, arranging them like a tiny, shiny market. Click-Clack will trade, but only for the snacks the flock actually likes.",
+          "instructions": "Choose the correct offerings from the picnic selection using the clue. Pick the three crow-approved snacks to earn three Trail Tokens.",
+          "winText": "Offer the three crow-approved snacks in four choices or fewer.",
+          "scale2": "With 2 players, allow five choices and give one extra hint.",
+          "scale6": "With 6 players, the flock asks for one extra correct snack, and the team must agree on each choice.",
+          "meterReward": 12,
+          "why": "A fair snack trade gives the crow flock a reason to share what it has noticed in the wood.",
+          "data": {
+            "prompt": "Choose the snacks the crows will trade for: Click-Clack says, “Small, dry, and easy to carry. No sticky sweets, no crumbs that melt.”",
+            "clue": "Crows trade for grains, fruit and nuts—small, dry, unsalted things that keep in a beak. Sugar and salt upset their tummies, and anything wet or fresh spoils on the way to the nest.",
+            "ingredients": [
+              {
+                "name": "Oats",
+                "asset": "acorn",
+                "correct": true
+              },
+              {
+                "name": "Dried berries",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Unsalted nuts",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Sticky icing cookie",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Mug of cocoa",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "Carrot sticks",
+                "asset": "carrot",
+                "correct": false
+              },
+              {
+                "name": "Peppermint candy",
+                "asset": "candycane",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Thread Pull",
+          "kind": "maze",
+          "story": "A red thread has snagged in a thicket, looping around twigs like a tiny festive maze. Nell holds the branches apart while the wind makes them creak like a chorus of old doors.",
+          "instructions": "Guide the red scarf thread through the branch maze to its loose end, tracing a safe route through the tangles.",
+          "winText": "Untangle the thread by reaching its loose end.",
+          "scale2": "With 2 players, allow fifteen moves and mark one safe branch.",
+          "scale6": "With 6 players, allow ten moves; teammates take turns choosing each move.",
+          "meterReward": 10,
+          "why": "Untangling the red thread may help the friends follow the trail without losing a useful piece of it.",
+          "data": {
+            "size": 7,
+            "goalName": "Loose red thread",
+            "goalAsset": "scarf"
+          }
+        }
+      ],
+      "clue": "In the clearing, the friends find fresh snow packed onto a wooden sled, large enough to carry a snowman. Its rope has a name tag: “Property of the Juniper Lane Kids.”",
+      "twist": "The sled tag is unmistakable, but the sled itself is not the kids’ snowman. A faint trail continues towards the village park; the friends spot a red thread caught on the rope.",
+      "vote": {
+        "question": "How should the group approach the Juniper Lane kids?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the sled tag and ask calmly",
+            "outcome": "Pip promises to hear the whole story before anyone starts a snowball volley.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Challenge them to a snowball match first",
+            "outcome": "The kids accept with enormous enthusiasm and equally enormous mittens.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Sneak around the snow fort",
+            "outcome": "A bell jingles, a snowdrift collapses harmlessly, and everyone is spotted.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Snowball Truce",
+      "zone": "market",
+      "locationName": "Juniper Lane Park Snow Fort",
+      "ambience": "afternoon",
+      "event": "The friends reach Juniper Lane Park, where Pip and Tansy guard a snow fort with a crooked banner that reads “FORT RULES (MOSTLY).” The kids will talk after a friendly snowball match; their fort wall is patched with pinecones, and a kettle of cider steams beside the gate.",
+      "recap": "The friends followed the crumbs into the pine wood, where a tagged sled and a red thread pointed towards the village park. They set out to speak calmly with the Juniper Lane kids.",
+      "goal": "Win the snow-fort kids’ trust and hear what they know about Sir Frostbert.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Snowball Showdown",
+          "kind": "catch",
+          "story": "Pip points out ten soft snow targets on the fort wall, while the kids prepare a volley of harmless, fluffy snowballs. The goal is a truce, not a siege—though Pip has clearly practised his victory pose.",
+          "instructions": "Catch snowflakes to pack snowballs. Dodge the candy canes the kids lob over the wall.",
+          "winText": "Catch eight snowflakes without grabbing the kids’ candy-cane decoys.",
+          "scale2": "With 2 players, require six hits and give a longer timer.",
+          "scale6": "With 6 players, split into teams and require twelve hits across the group.",
+          "meterReward": 14,
+          "why": "A friendly snowball match gives the friends and the fort crew a playful way to reach a truce.",
+          "data": {
+            "catchItem": "snowflake",
+            "avoidItem": "candycane",
+            "target": 8,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Fort Riddles",
+          "kind": "riddle",
+          "story": "Tansy leans over the gate with the solemnity of a tiny judge. “One riddle, friends,” she says, “and the fort will hear your case.”",
+          "instructions": "Type an answer to Tansy’s winter riddle to earn entry to the fort.",
+          "winText": "Solve the riddle to win the kids’ trust.",
+          "scale2": "With 2 players, give a gentle hint after the first missed answer.",
+          "scale6": "With 6 players, solve all three as a team but allow everyone to suggest answers.",
+          "meterReward": 10,
+          "why": "Solving Tansy’s riddles earns the friends a chance to make their case at the fort.",
+          "data": {
+            "riddle": "I fall without feet and I cover the ground; roll me in balls and a snowman is found. What am I?",
+            "answer": "snow",
+            "accept": [
+              "snow",
+              "snowfall",
+              "the snow"
+            ],
+            "hint": "It is what the friends used to build Sir Frostbert."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Trade Table",
+          "kind": "pitch",
+          "story": "The kids set out a little table beside the fort: ten Snow Points, two useful clues, and a plate of gingerbread that is mostly crumbs. Pip says a fair offer deserves a fair answer.",
+          "instructions": "Write a friendly offer for two clues. The judge wants a clear offer, a respectful tone and a reason to trust you.",
+          "winText": "Make a friendly, convincing offer costing ten or fewer Snow Points and earn two clues.",
+          "scale2": "With 2 players, the kids accept any clear offer of ten points or fewer.",
+          "scale6": "With 6 players, the group must agree on one shared offer before submitting it.",
+          "meterReward": 12,
+          "why": "A respectful offer gives the kids a fair reason to share their account of the snowman’s journey.",
+          "data": {
+            "prompt": "Convince the Juniper Lane kids to share what they know about Sir Frostbert. Offer no more than ten Snow Points for two useful clues.",
+            "criteria": "A successful offer clearly proposes ten or fewer Snow Points, asks for two clues, treats the kids respectfully, and promises to share what the group learns. Do not pressure or accuse them.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "The kids admit they saw Sir Frostbert being rolled towards the frozen pond. They did not take him; they were guarding their fort the whole time.",
+      "twist": "That night, while lanterns sway outside the lodge windows, the friends hear a distant “plop” and see a warm glow near the pond. Pip’s snowball truce comes with a promise to help search at first light.",
+      "vote": {
+        "question": "What should the group bring to the pond tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A cool blanket and fresh snow",
+            "outcome": "The friends prepare a safe, gentle rescue kit for a sagging snowman.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "A café cocoa and a question list",
+            "outcome": "Mara packs the cocoa in a thermos and labels it “for investigators.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "A pile of snowballs for whoever is there",
+            "outcome": "The group packs soft ammunition; Frost Cheer wobbles at the thought.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Frozen Pond",
+      "zone": "lake",
+      "locationName": "The Lantern-Lit Pond Café",
+      "ambience": "dusk",
+      "event": "At the frozen pond, Sir Frostbert sits beside the café’s outdoor heater, his middle slumped and one coal button missing. Oona hurries out beneath a swaying lantern, cheeks pink with embarrassment: she moved him to show him off in her window and did not know he belonged to anyone.",
+      "recap": "At Juniper Lane Park, the kids said they had seen Sir Frostbert being rolled towards the frozen pond and promised to help search. A distant plop and a warm glow sent the friends pondward.",
+      "goal": "Reach Frostbert at the pond, move him somewhere cool, and find out how to get him home safely.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Rescue Roll",
+          "kind": "route",
+          "story": "The café heater paints a warm orange patch across the snow, and Frostbert’s lopsided middle is beginning to sag. Oona, Bram, and the friends make a careful path to roll him into the cold shade without losing any snow pieces.",
+          "instructions": "Rotate or slide tiles to roll Sir Frostbert from the heater to the shaded snowbank. Don’t cross the hot zone.",
+          "winText": "Reach the shaded snowbank on a safe route with no pieces lost.",
+          "scale2": "With 2 players, widen the safe route and show one safe tile.",
+          "scale6": "With 6 players, two teams steer together on a shorter timer; all must agree before each move.",
+          "meterReward": 16,
+          "why": "Guiding Frostbert away from the heater gives the softening snow a chance to stay together.",
+          "data": {
+            "gridSize": 4,
+            "from": "Café heater",
+            "to": "Shaded snowbank"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Café Questions",
+          "kind": "quiz",
+          "story": "The café windows fog with cocoa steam while the owner, barista, and delivery driver give their accounts. Oona owns up to moving Frostbert, but the friends piece together who made the decision and why.",
+          "instructions": "Use what Oona, Bram and the trail clues told you to work out who moved Frostbert, and why.",
+          "winText": "Answer at least three of four questions correctly and identify Oona as the person who moved him.",
+          "scale2": "With 2 players, use three questions and reveal one clue after a miss.",
+          "scale6": "With 6 players, answer all four questions together; teammates may discuss before each choice.",
+          "meterReward": 14,
+          "why": "Listening closely to the café accounts and comparing them with the trail helps the friends understand how Frostbert reached the pond.",
+          "data": {
+            "questions": [
+              {
+                "q": "Who moved Sir Frostbert from the pond’s edge?",
+                "options": [
+                  "Bram the barista",
+                  "Oona the café owner",
+                  "Pip the fort captain",
+                  "Nell the forager"
+                ],
+                "answer": 1,
+                "explain": "Oona admits she moved him to show him off in the café window."
+              },
+              {
+                "q": "Why did Oona move him?",
+                "options": [
+                  "She wanted to display him in her festive window",
+                  "She wanted to hide the kids’ sled",
+                  "She was returning him to the lodge",
+                  "She was collecting his coal buttons"
+                ],
+                "answer": 0,
+                "explain": "Oona wanted to show Frostbert off and did not know he belonged to the friends."
+              },
+              {
+                "q": "What shows the snowman travelled on a sled?",
+                "options": [
+                  "A feather on the café sill",
+                  "Long runner grooves and a tagged sled",
+                  "A cocoa stain on the scarf",
+                  "A row of boot prints only"
+                ],
+                "answer": 1,
+                "explain": "The group found a sled in the clearing and tracked its grooves."
+              },
+              {
+                "q": "What caused Frostbert to start sagging?",
+                "options": [
+                  "The snowball match",
+                  "The café outdoor heater",
+                  "A crow stealing a button",
+                  "The pine-wood branches"
+                ],
+                "answer": 1,
+                "explain": "He was found beside the heater, which warmed him too much."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Patch Job",
+          "kind": "sketch",
+          "story": "Bram brings fresh snow from the shaded bank in a wide wooden bowl, while Oona offers a tray as a shaping board. Frostbert’s middle needs a neat, sturdy patch before the friends can carry him home.",
+          "instructions": "Draw a patch for Sir Frostbert’s sagging middle. The judge looks for a rounded snow patch, a centred join, and a sturdy, smooth shape.",
+          "winText": "Draw a sturdy patch that scores 70 or higher.",
+          "scale2": "With 2 players, the judge accepts a clear rounded patch at 60 or higher.",
+          "scale6": "With 6 players, each teammate adds one part of the shared patch; aim for 70 or higher.",
+          "meterReward": 12,
+          "why": "A sturdy patch helps Frostbert hold together for the trip back to Pinecrest Lodge.",
+          "data": {
+            "subject": "A fresh-snow patch for Sir Frostbert’s sagging middle",
+            "features": [
+              "rounded mound of fresh snow",
+              "centred over the sagging middle",
+              "smooth, sturdy join",
+              "no heater or warm spot nearby"
+            ]
+          }
+        }
+      ],
+      "clue": "Oona moved Frostbert to show him off, not to steal him. When she noticed he was melting by the heater, she moved him away and now offers to help return him safely.",
+      "twist": "Frostbert is too soft and lopsided to ride home on the old sled. The group needs a cool, shady snow fort in the lodge garden—and Oona volunteers her best café blankets for the build.",
+      "vote": {
+        "question": "What kind of garden shelter should the friends build?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A shady snow fort with thick walls",
+            "outcome": "Oona sketches a fort, and Pip volunteers to bring the kids’ spare shovels.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "A bright open display beside the lodge window",
+            "outcome": "It would look lovely, but Mara gently points out that windows can leak warmth.",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "A little snowbank with a lantern nearby",
+            "outcome": "The lanterns will look festive, but the group agrees to keep them well away from Frostbert.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Sir Frostbert Comes Home",
+      "zone": "cottage",
+      "locationName": "Pinecrest Lodge Christmas Garden",
+      "ambience": "aurora",
+      "event": "Christmas Eve paints the snow green and gold beneath a soft aurora, and the friends, Juniper Lane kids, Oona, and Bram carefully guide Frostbert home. The lodge windows glow; cocoa steam curls into the cold as everyone builds him a shady fort beside the firs, with the lucky red scarf waiting for its rightful owner.",
+      "recap": "At the café, the friends learned why Frostbert was beside the heater and moved him to a cooler spot. Too lopsided for the old sled, he needs a shady garden shelter before the party.",
+      "goal": "Build Frostbert a shady home in the garden and welcome him back in time for Christmas Eve.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Fort Home",
+          "kind": "dig",
+          "story": "Pip leads the fort crew while Mara marks a shady patch of garden snow away from the lodge windows. Under the aurora, shovels flash and lanterns sway; the shelter must be ready before the evening party.",
+          "instructions": "Clear the garden snow tiles to find the fort supplies. Watch for hidden obstacles: safe digs are limited.",
+          "winText": "Uncover the fort supplies and clear a safe spot for Frostbert’s shady snow fort.",
+          "scale2": "With 2 players, use a smaller grid and fewer hazards.",
+          "scale6": "With 6 players, add a roof to the fort after uncovering the supplies; teammates can dig in parallel.",
+          "meterReward": 16,
+          "why": "Clearing a safe spot and finding shelter supplies gives Frostbert a cool place to stay for the Christmas celebration.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "shard",
+            "treasureName": "Smooth snow-fort roof panel",
+            "hazards": 5
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Who Left the Fake Prints?",
+          "kind": "fib",
+          "story": "A fresh set of round tracks appears near the kitchen path—too neat, too silly, and suspiciously close to a carrot wearing a mitten. The friends compare stories before the Snow-Sneak has to surrender the bucket hat.",
+          "instructions": "Find the one lie in the friends’ accounts. Remember: the round prints were rolling marks, not footprints.",
+          "winText": "Identify the single false account using the Day 1 track clue.",
+          "scale2": "With 2 players, reveal the garden track clue again before the vote.",
+          "scale6": "With 6 players, discuss all five accounts and vote together before the reveal.",
+          "meterReward": 12,
+          "why": "Comparing everyone’s accounts with the garden tracks lets the friends sort a playful false print from the real trail.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "The original round tracks were made by something rolling, not by boots.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Juniper",
+                "statement": "The sled belonged to the Juniper Lane kids, but we saw Sir Frostbert rolled towards the pond; we did not take him.",
+                "isLie": false
+              },
+              {
+                "name": "Nell Crowley",
+                "statement": "A red scarf thread snagged on a pine-wood branch beside the sled trail.",
+                "isLie": false
+              },
+              {
+                "name": "Oona Vale",
+                "statement": "I moved Sir Frostbert near my window, and the outdoor heater made him start to sag.",
+                "isLie": false
+              },
+              {
+                "name": "Bram Fenn",
+                "statement": "Those round tracks in the garden were ordinary boot prints, so no snowman could have rolled anywhere.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Bram’s claim contradicts the Day 1 clue: the round prints were rolling tracks, not feet—he was only guessing from behind the café counter. If the group chose to include a Trickster, reveal the playful prankster now; otherwise, everyone votes on who hid the kitchen carrot, then laughs as it is found in a boot. If a Trickster is caught, they wear Frostbert’s bucket hat and the group gains +10 Frost Cheer."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Welcome in Rhythm",
+          "kind": "rhythm",
+          "story": "The friends wrap the lucky red scarf around Frostbert, add a hat and safe, cool decorations, and gather beneath the swaying garden lanterns. The café brings free cocoa, and Pip starts a welcome chant that is just a little too proud of its own rhyme.",
+          "instructions": "Tap along to the welcome chant while the group decorates Frostbert. There are twelve beats.",
+          "winText": "Tap at least ten beats in time with the chant.",
+          "scale2": "With 2 players, require eight hits and play the chant more slowly.",
+          "scale6": "With 6 players, split into two groups to tap alternate beats; require ten hits before the final chorus.",
+          "meterReward": 18,
+          "why": "A shared welcome chant brings the friends together as they decorate Frostbert for the party.",
+          "data": {
+            "song": "Welcome Home, Sir Frostbert",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        }
+      ],
+      "clue": "The friends have the whole story: Sir Frostbert was rolled on the kids’ sled, taken to the pond by Oona for a festive display, and warmed by the outdoor heater. The lucky red scarf is home again, and the café treats everyone to cocoa.",
+      "twist": "At the party, the friends vote on Frostbert’s best look; the crowd chooses the red scarf, a jaunty hat, and a string of cool, battery-powered lights. Next morning, new round tracks lead towards the kitchen—and a carrot is found tucked into a boot.",
+      "vote": {
+        "question": "How should the friends celebrate Frostbert’s safe return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give him the red scarf, a hat, and cool lights",
+            "outcome": "Frostbert looks splendid; the group shares cocoa and a well-earned cheer.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let everyone vote for the silliest decoration",
+            "outcome": "A gingerbread bow tie wins by one vote, and Frostbert looks delightedly ridiculous.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Race to build a second snowman before dessert",
+            "outcome": "The friends start a friendly building contest and nearly forget the cocoa.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Frost Cheer and with enough Trail Tokens, Sir Frostbert comes home happily beneath his lucky red scarf. The friends celebrate with the Juniper Lane kids and free café cocoa, while the shady snow fort keeps him sturdy through the party.",
+    "softLoseText": "If the group finishes below 70 Frost Cheer or short on Trail Tokens, Frostbert still makes it home—just a little lopsided. The friends name him Sir Wobbles, patch his middle together, and award everyone the “Snowman Mended” badge; the party goes on with extra cocoa and plenty of affectionate photographs."
+  },
+  "rewards": [
+    "Carrot Nose ornament",
+    "Mini Frostbert companion",
+    "Trail Tracker badge",
+    "Lucky Red Scarf cosmetic",
+    "Golden Coal Button for a perfect run"
+  ]
+}

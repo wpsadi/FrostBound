@@ -1,0 +1,835 @@
+{
+  "id": 42,
+  "title": "The Present Weight Puzzle",
+  "theme": "light",
+  "tagline": "One impossible parcel, one very sleepy passenger, and a Christmas party that refuses to be late.",
+  "setting": {
+    "name": "Hearthglow Valley",
+    "description": "A snug mountain village of pine-green roofs, red market awnings, and windows blurred by frost. Friends gather each Christmas at the Hearthglow chalet before taking a festive sleigh ride; tonight, the sleigh is grounded by one parcel that weighs far more than any parcel has a right to."
+  },
+  "hook": "The friends’ Christmas sleigh sinks into the chalet courtyard snow until its runners rest flat on the ground. Every parcel has been weighed, labelled, and checked—yet the load is impossibly heavy, and the village party starts in five days. A trail of smudged labels, suspicious scale readings, and one faint, baffled snore leads the friends from the market to a very unexpected passenger. Find the truth, give a small visitor a safe ride home, and get the sleigh—and the celebration—moving in time.",
+  "premise": {
+    "who": "You and your friends gather at Hearthglow Chalet for your Christmas sleigh ride, with parcels aboard and cocoa steaming by the door. Then the sleigh sinks into the snow, and the village celebration is only five days away.",
+    "stakes": "If the sleigh stays grounded, your festive ride will be late and the Christmas gathering may have to wait. A parcel’s impossible weight—and a very faint snore—need sorting out first.",
+    "goal": "Across five days, follow the weight puzzle from the chalet to the market, festival hall, wrapping room, and lake. Find what’s holding up the ride, help a small visitor, and get your friends’ Christmas celebration moving."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#C8DDF0",
+    "accent": "#B84235",
+    "glow": "#F6C76B"
+  },
+  "meter": {
+    "name": "Party Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Jingle Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "keen-eyed-caroler",
+      "name": "Keen-Eyed Caroler",
+      "ability": "Once each day, ask for a free hint on any activity; your friends swear you hear the answer hiding in the jingle.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy spotting patterns and solving puzzles.",
+      "storyRole": "You're the friend who catches a clue tucked between the lines—or the notes—and helps the group hear what a puzzle is really saying. Your sharp ear matters when the sleigh mystery starts singing its own tune."
+    },
+    {
+      "id": "market-minglemaster",
+      "name": "Market Minglemaster",
+      "ability": "+3 extra NPC questions per day; everyone in town has a story for you, usually after offering a biscuit.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like chatting with characters and gathering context.",
+      "storyRole": "You're the friend who can turn a quick market stop into a cheerful conversation, usually with a biscuit appearing somewhere along the way. Your knack for drawing out local stories helps the group learn how the town sees the puzzle."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy break to restore 10 Party Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want a friendly way to steady the group’s meter.",
+      "storyRole": "You're the friend who notices when everyone needs a warm mug and a moment to breathe. In a five-day Christmas scramble, your cosy pauses help the group keep its good humour."
+    },
+    {
+      "id": "memory-mitten-maker",
+      "name": "Memory-Mitten Maker",
+      "ability": "Pin a private note or photo of any clue to the shared board so the group can keep its details close.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting and comparing evidence.",
+      "storyRole": "You're the friend who keeps small details from drifting away like snow: a useful note, a picture, a clue worth comparing. That careful memory helps the group piece its discoveries together."
+    },
+    {
+      "id": "rhythm-ribbon-dancer",
+      "name": "Rhythm-Ribbon Dancer",
+      "ability": "Double the meter reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🎶",
+      "bestFor": "Players who enjoy timing, patterns, and quick reactions.",
+      "storyRole": "You're the friend who finds the beat in bells, quick catches, and the group’s odd little chant. Your sense of timing matters when the sleigh team needs everyone moving together."
+    },
+    {
+      "id": "lantern-pathfinder",
+      "name": "Lantern Pathfinder",
+      "ability": "+20% time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who like searching and navigating at their own pace.",
+      "storyRole": "You're the friend who spots the way forward in a busy room or snowy route, lantern held high and patience intact. Your steady eye helps the group search carefully without turning every ribbon into a clue."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Chalet Host and Sleigh-Ride Organiser",
+      "personality": "Practical, generous, and determined to keep the Christmas gathering cheerful; fusses over everyone’s mittens.",
+      "speechStyle": "Warmly brisk, with lists and the refrain, “One thing at a time, friends.”",
+      "knowledge": "She packed the sleigh with the friends and remembers that every parcel was ordinary in size. She knows the sleigh was balanced before the final, mysteriously heavy parcel was added.",
+      "secret": "She put a tin of spiced biscuits in the sleigh without writing it on her loading list, and is embarrassed that she forgot to mention it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Bellweather hosts the friends at Hearthglow Chalet and organises their Christmas sleigh ride. She keeps the gathering cheerful with brisk lists and a mitten check for anyone standing still long enough.",
+      "wants": "She wants the friends’ sleigh ride and Christmas gathering to stay cheerful and on schedule.",
+      "look": {
+        "kind": "human",
+        "primary": "#A84235",
+        "secondary": "#E8C878",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-tallow",
+      "name": "Pip Tallow",
+      "title": "Market Scale Keeper",
+      "personality": "Exacting, theatrical, and secretly delighted whenever a scale does something strange.",
+      "speechStyle": "Speaks in neat measurements and dramatic pauses: “And now, the astonishing remainder…”",
+      "knowledge": "The suspect parcel’s label says it is light, but its reading is wildly out of range. On Day 2 Pip can show the recorded weights and explain how to compare them.",
+      "secret": "Pip has been calibrating the public scale with a brass counterweight that looks like a tiny pudding. It is not in the parcel, but the odd-looking weight makes Pip look guilty.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market’s weighing stall, Pip Tallow gives the friends a theatrical tour of the scales, complete with neat measurements and a pause for effect. Even a plain reading seems to deserve an audience.",
+      "wants": "Pip wants the market’s weighing to be accurate—and would not mind if the scales supplied a little drama.",
+      "look": {
+        "kind": "human",
+        "primary": "#315A45",
+        "secondary": "#D9B66E",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "Festival Hall Balance-Scale Maker",
+      "personality": "Patient, inventive, and proud of tools that are both useful and slightly too elaborate.",
+      "speechStyle": "Uses workshop metaphors and calls every puzzle “a lovely little mechanism.”",
+      "knowledge": "Her hall’s giant balance scale can isolate the overweight parcel without opening it. Her notes make clear which platforms correspond to which gifts.",
+      "secret": "She built a small hidden compartment into the scale’s control box for her peppermint stash; the compartment is harmless and empty today.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Tamsin Reed makes the festival hall’s balance scales, and welcomes the friends among their polished arms and careful notes. To her, every puzzle is “a lovely little mechanism.”",
+      "wants": "She wants her tools to help the Christmas preparations run smoothly and give the friends a fair way to compare their findings.",
+      "look": {
+        "kind": "human",
+        "primary": "#6C4A78",
+        "secondary": "#C9D6D0",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "ollie-wick",
+      "name": "Ollie Wick",
+      "title": "Chalet Gift Wrapper",
+      "personality": "Cheerful, nimble-fingered, and capable of tying a bow while holding a mug in each hand.",
+      "speechStyle": "Rhymes by accident, then insists it was “just the ribbon talking.”",
+      "knowledge": "The parcel’s wrapping was disturbed from the inside: the ribbon knot is stretched outward, and there are tiny damp whisker marks beneath the tissue. Ollie knows how to open it gently.",
+      "secret": "Ollie swapped two gift tags as a joke, then quietly swapped them back when the mix-up stopped being funny.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Ollie Wick wraps gifts at the chalet, tying bows with nimble fingers and somehow keeping two mugs within reach. If a phrase rhymes, Ollie blames the ribbon.",
+      "wants": "Ollie wants the gifts ready for Christmas and the wrapping room kept warm, tidy-ish, and welcoming.",
+      "look": {
+        "kind": "elf",
+        "primary": "#D35A43",
+        "secondary": "#F1D18A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nori",
+      "name": "Nori",
+      "title": "Young Walrus, Unexpected Parcel Passenger",
+      "personality": "Sleepy, curious, and very fond of warm towels and the sound of bells.",
+      "speechStyle": "Soft huffs, contented snuffles, and occasional emphatic “blub.”",
+      "knowledge": "Nori crawled into a roomy parcel to nap among its soft packing wool. The parcel became very heavy because Nori is a growing walrus, not because anyone played a trick. Nori’s family is waiting by the lake shore.",
+      "secret": "Nori has been quietly collecting shiny ribbon bows as nap-time treasures. None are eaten or damaged; a small bow is stuck to one whisker.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Nori is a young walrus whose unexpected parcel-sized arrival brings the friends into the chalet’s warm wrapping room. Sleepy snuffles and a fondness for warm towels make a memorable introduction.",
+      "wants": "Nori wants warmth, a soft place to rest, and the comfort of being with family.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8D786B",
+        "secondary": "#E4D9C8",
+        "accessory": "none",
+        "species": "seal"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Sled-Dog Handler and Lake Guide",
+      "personality": "Calm, attentive, and good at reading weather, ice, and dogs’ moods.",
+      "speechStyle": "Gentle practical advice, often ending with “and nobody needs to hurry.”",
+      "knowledge": "Nori’s family was last seen at the sheltered lake inlet. Juniper knows the safe route and can identify the reindeer-bell pattern used to guide the sleigh team over the marked trail.",
+      "secret": "Juniper has been teaching the dogs a new arrival song. They only know the first three notes, which they perform whenever Juniper opens a snack tin.",
+      "knowsFromDay": 5,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Juniper Vale handles sled dogs and guides the friends around Hearthglow Lake, reading the trail with calm attention. Practical advice often ends with, “and nobody needs to hurry.”",
+      "wants": "Juniper wants everyone to travel safely and reach the sheltered lake inlet without rushing.",
+      "look": {
+        "kind": "human",
+        "primary": "#3D6B61",
+        "secondary": "#E7C99C",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Ribbon Bandit",
+    "pranks": [
+      "Quietly changes one parcel tag to read “Definitely Not Biscuits,” then leaves a biscuit beside it as an apology.",
+      "Ties a tiny festive bow around the sleigh’s most serious-looking runner.",
+      "Moves a wooden nutcracker a few inches between scenes so it appears to be inspecting the evidence."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Sleigh in the Snow",
+      "zone": "cottage",
+      "locationName": "The Frosted Courtyard of Hearthglow Chalet",
+      "ambience": "morning",
+      "event": "The sleigh’s runners press deep into the courtyard snow, and its bells give a discouraged little clink. Cocoa steam curls from the open chalet door while Mara checks the loading list for the third time; every parcel is there, but the sleigh will not budge. A mitten on the porch rail slowly fills with snow, as if it too is waiting for an explanation.",
+      "goal": "Check the loading notes, steady the sleigh team, and begin investigating why the loaded sleigh is too heavy.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Loading-List Quiz",
+          "kind": "quiz",
+          "story": "Mara spreads her loading notes across a bench, holding each corner down with a mug because the pages keep trying to fly away.",
+          "instructions": "Answer four questions using Mara’s notes and the scene.",
+          "winText": "Pass by answering at least three questions correctly and earn 8 Party Cheer.",
+          "scale2": "With 2 players, Mara reads the notes aloud and allows a little extra time for each answer.",
+          "scale6": "With 6 players, split into two teams, answer in turns, and finish the four questions on a shorter timer.",
+          "meterReward": 8,
+          "why": "Mara’s loading notes give the friends a dependable starting point for checking what went aboard.",
+          "data": {
+            "questions": [
+              {
+                "q": "What is keeping the sleigh from lifting out of the courtyard?",
+                "options": [
+                  "Its runners are frozen to the snow",
+                  "The loaded sleigh is too heavy",
+                  "A wheel is missing",
+                  "The bells have no clappers"
+                ],
+                "answer": 1,
+                "explain": "The sleigh sits low in the snow under the weight of its load."
+              },
+              {
+                "q": "What did Mara check before asking the friends for help?",
+                "options": [
+                  "The weather vane",
+                  "The dogs’ water bowls",
+                  "The loading list",
+                  "The chimney"
+                ],
+                "answer": 2,
+                "explain": "Mara has checked the loading list more than once."
+              },
+              {
+                "q": "What do the notes say about the parcels?",
+                "options": [
+                  "One parcel is missing",
+                  "Every parcel is listed",
+                  "All parcels are empty",
+                  "They were loaded at the market"
+                ],
+                "answer": 1,
+                "explain": "Mara confirms every parcel is present, so the mystery is about weight."
+              },
+              {
+                "q": "What is a sensible first clue to investigate?",
+                "options": [
+                  "Compare the parcel weights",
+                  "Paint the runners gold",
+                  "Hide the bells",
+                  "Move the chalet"
+                ],
+                "answer": 0,
+                "explain": "Comparing parcel weights can show what is making the sleigh too heavy."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Parcel Catch",
+          "kind": "catch",
+          "story": "A gust sneaks around the chalet and sends loose parcels sliding off the sleigh while fragile lanterns wobble on its cargo rail.",
+          "instructions": "Catch falling presents and avoid falling lanterns. Reach the target number of presents before the timer ends to win.",
+          "winText": "Catch 12 presents in 60 seconds while avoiding lanterns to earn 8 Party Cheer.",
+          "scale2": "With 2 players, the timer is extended by 15 seconds and fewer lanterns fall.",
+          "scale6": "With 6 players, split into two catching teams; more objects fall, but the timer is shortened to 50 seconds.",
+          "meterReward": 8,
+          "why": "The gust-scrambled parcels need catching before the courtyard becomes an even bigger tangle.",
+          "data": {
+            "catchItem": "present",
+            "avoidItem": "lantern",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Pep Talk for the Team",
+          "kind": "pitch",
+          "story": "The sleigh team’s bells have gone quiet, and the friends gather near their patient reindeer with warm breath fogging the air.",
+          "instructions": "Explain how the friends will solve the weight mystery: teamwork, a clue-finding plan and Christmas cheer.",
+          "winText": "Write a pep talk of at least five words that mentions teamwork and investigating the parcels to earn 7 Party Cheer.",
+          "scale2": "With 2 players, write one shared pep talk and take extra time to polish it.",
+          "scale6": "With 6 players, split into two groups, write one line each, and combine them into a single rousing speech.",
+          "meterReward": 7,
+          "why": "The sleigh team needs a little encouragement while the friends decide how to tackle the weight mystery.",
+          "data": {
+            "prompt": "Encourage the sleigh team and explain how your friends will solve the mystery of the heavy load.",
+            "criteria": "Reward teamwork, a clear plan to check clues or weights, and warm festive encouragement. Accept playful phrasing and short speeches.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The loading list is complete, but Mara’s final note says the sleigh sank lower only after the last parcel was placed aboard. Collect 2 Jingle Clues: a full inventory and a timing clue.",
+      "twist": "As evening settles, one parcel gives a soft, unmistakable snore. Everyone freezes. Then it snores again, politely, through the wrapping.",
+      "vote": {
+        "question": "How should the friends investigate before the market opens?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a careful list of every parcel",
+            "outcome": "The group prepares a tidy inventory and earns a little confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask the parcel to please stop snoring",
+            "outcome": "The friends try; the parcel answers with a smaller snore. The moment is memorable, if not informative.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Blame the sleigh bells and polish them all night",
+            "outcome": "The bells gleam beautifully, but the sleigh remains just as heavy.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Market Scale Mystery",
+      "zone": "market",
+      "locationName": "Pip’s Frost-Rimmed Weighing Stall",
+      "ambience": "afternoon",
+      "event": "At the market, cinnamon buns steam beside baskets of pinecones and jars of red currant jam. Pip’s brass scale gives a suspicious wobble when the largest parcel reaches its platform, and the little pudding-shaped counterweight glints beneath the counter. “A reading like this,” Pip declares, “deserves a dramatic pause—and perhaps a second reading.”",
+      "recap": "The sleigh sat low in the courtyard snow, though Mara’s loading list showed every parcel present. By evening, one parcel had answered the friends’ concern with a soft, unmistakable snore.",
+      "goal": "Compare the market’s parcel counts and readings, then use Pip’s message to guide the next check.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Count the Parcel Pile",
+          "kind": "count",
+          "story": "Pip has stacked the market parcels into a tidy little mountain, with one ribbon end poking out like a flag.",
+          "instructions": "Count the present parcels and enter the total. Ignore the ornaments among them.",
+          "winText": "Count every present in the pile correctly to earn 8 Party Cheer.",
+          "scale2": "With 2 players, show fewer decoy parcels and allow extra counting time.",
+          "scale6": "With 6 players, split the scene into sections, count in parallel, and combine totals before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "Counting the market parcels gives the friends a useful sense of the load they are comparing.",
+          "data": {
+            "asset": "present",
+            "decoy": "ornament",
+            "question": "How many present parcels are in the pile?",
+            "answer": 14
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Lightest to Heaviest",
+          "kind": "sort",
+          "story": "Pip pins a row of weight slips to the stall’s wooden board; the corners curl in the cold, but the numbers remain clear.",
+          "instructions": "Drag the parcels into order from lightest to heaviest using the recorded weight on each slip.",
+          "winText": "Arrange all six parcels from lightest to heaviest to earn 8 Party Cheer.",
+          "scale2": "With 2 players, read the weight slips aloud together and allow extra time.",
+          "scale6": "With 6 players, split into pairs to order separate sections, then combine the sections before a shorter timer ends.",
+          "meterReward": 8,
+          "why": "Pip’s recorded weights can show whether one parcel stands apart from the rest.",
+          "data": {
+            "prompt": "Arrange from lightest to heaviest using Pip’s recorded readings: 1 kg, 2 kg, 3 kg, 4 kg, 5 kg, then 18 kg. The last reading is strangely far above the others.",
+            "items": [
+              "Blue mitten parcel — 1 kg",
+              "Striped scarf parcel — 2 kg",
+              "Pinecone parcel — 3 kg",
+              "Cookie tin parcel — 4 kg",
+              "Little book parcel — 5 kg",
+              "Unmarked velvet parcel — 18 kg"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Scale Keeper’s Message",
+          "kind": "cipher",
+          "story": "Pip finds a short note tucked under the scale, written in neat capitals and flecked with a crumb of market shortbread.",
+          "instructions": "Decode the scrambled message using the hint, then enter the words. The game presents the message in its coded form.",
+          "winText": "Decode Pip’s tucked-away message to earn 9 Party Cheer.",
+          "scale2": "With 2 players, reveal the first decoded letter after a short pause.",
+          "scale6": "With 6 players, split into small teams to test decoding ideas, then submit one shared answer before the shorter timer ends.",
+          "meterReward": 9,
+          "why": "Pip’s tucked-away note offers a small direction for examining the parcel puzzle.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CHECK THE LABEL",
+            "hint": "Read each word from its last letter to its first."
+          }
+        }
+      ],
+      "clue": "Pip’s readings reveal a clear outlier: the velvet parcel is recorded at 18 kg, while the other parcels weigh 1–5 kg. The note says CHECK THE LABEL, and the velvet parcel’s label is smudged beyond recognition. Collect 2 Jingle Clues: the weight gap and the coded warning.",
+      "twist": "Pip admits the brass pudding counterweight was used to calibrate the scale. It is accounted for, but the confession gives everyone a new suspect to tease.",
+      "vote": {
+        "question": "What should the group do with the 18 kg parcel?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take the readings to Tamsin’s balance scale",
+            "outcome": "The friends bring the evidence to the festival hall for a fair comparison.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Wrap it in a second blanket and hope for the best",
+            "outcome": "It looks snug, but the added blanket makes it heavier; the friends laugh and remove it.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Ask Pip to weigh the pudding counterweight again",
+            "outcome": "Pip obliges with great ceremony. The result is entirely normal and slightly sticky.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Hall of Balances",
+      "zone": "hall",
+      "locationName": "The Old Festival Hall",
+      "ambience": "dusk",
+      "event": "The festival hall’s rafters wear loops of evergreen, and old paper stars sway whenever the doors open. Tamsin unveils her giant balance scale, its polished arms stretching above the floor like a brass seesaw. The velvet parcel drops one side so sharply that a row of wooden nutcrackers tips their hats in unison.",
+      "recap": "The friends found one market reading far above the others and a message telling them to check a label. Pip’s scale had its own curious counterweight, but the friends carried their findings onward to Tamsin’s hall.",
+      "goal": "Use Tamsin’s balance equipment and notes to examine the parcel readings carefully.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Match the Readings",
+          "kind": "match",
+          "story": "Tamsin lays her scale notes beside six gift tags, carefully weighing down each paper with a smooth river stone.",
+          "instructions": "Match each parcel to its unique balance-scale reading using the notes. Each parcel has one correct reading; drag pairs together.",
+          "winText": "Match all six parcels to their readings and earn 9 Party Cheer.",
+          "scale2": "With 2 players, use four parcel-reading pairs and allow extra time to compare notes.",
+          "scale6": "With 6 players, split into pairs to solve separate tags, then review all matches together on a shorter timer.",
+          "meterReward": 9,
+          "why": "Matching Tamsin’s tags to the readings lets the friends compare the parcels on common terms.",
+          "data": {
+            "theme": "Parcel tags and their recorded balance readings",
+            "pairs": [
+              {
+                "a": "Blue mitten parcel",
+                "b": "1 kg"
+              },
+              {
+                "a": "Striped scarf parcel",
+                "b": "2 kg"
+              },
+              {
+                "a": "Pinecone parcel",
+                "b": "3 kg"
+              },
+              {
+                "a": "Cookie tin parcel",
+                "b": "4 kg"
+              },
+              {
+                "a": "Little book parcel",
+                "b": "5 kg"
+              },
+              {
+                "a": "Unmarked velvet parcel",
+                "b": "18 kg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Balance-Scale Route",
+          "kind": "route",
+          "story": "Tamsin’s floor tiles form a route between the parcel platforms and the scale’s reading desk; the brass lines glow where the apparatus is connected.",
+          "instructions": "Rotate or slide tiles to complete the scale’s circuit, from the start platform to the reading desk.",
+          "winText": "Connect the velvet parcel platform to the balance reading desk to earn 9 Party Cheer.",
+          "scale2": "With 2 players, use a 4-by-4 route board and allow extra time for tile moves.",
+          "scale6": "With 6 players, use a 6-by-6 board, divide the route into sections, and complete it on a shorter timer.",
+          "meterReward": 9,
+          "why": "The hall’s connected scale route helps the friends bring the parcel platforms and readings together.",
+          "data": {
+            "gridSize": 5,
+            "from": "Velvet Parcel Platform",
+            "to": "Balance Reading Desk"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Scale-Maker’s Riddle",
+          "kind": "riddle",
+          "story": "Tamsin taps a gloved finger on the balance arm and recites a rhyme she wrote for apprentices who rush to open every box.",
+          "instructions": "Solve the riddle with a typed answer. Look for the parcel described by the comparison and the dramatic tilt; one or two words are enough.",
+          "winText": "Name the parcel the riddle describes to earn 8 Party Cheer.",
+          "scale2": "With 2 players, reveal a gentle extra nudge after one attempt.",
+          "scale6": "With 6 players, let each pair propose an answer, then submit the group’s choice before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "Tamsin’s apprentice rhyme asks the friends to put their observations into words.",
+          "data": {
+            "riddle": "I wear no name, yet weigh a ton; beside me all the small gifts run. I tip the beam and hush the hall—what wrapped-up parcel outweighs them all?",
+            "answer": "velvet parcel",
+            "accept": [
+              "velvet parcel",
+              "the velvet parcel",
+              "velvet gift",
+              "velvet present",
+              "velvet",
+              "heavy parcel",
+              "unmarked parcel",
+              "18 kg parcel"
+            ],
+            "hint": "Think back to Pip’s weight slips: which unnamed parcel sat far above all the others, and what was it wrapped in?"
+          }
+        }
+      ],
+      "clue": "The balance scale confirms the velvet parcel is the only outlier. Tamsin’s notes show no evidence of a hidden counterweight; the pressure moves from the parcel’s base and something inside shifts gently. Collect 2 Jingle Clues: a confirmed identity and evidence that the weight is living—or at least moving.",
+      "twist": "A tiny damp mark appears beneath the parcel. It is shaped rather like a whisker, and the parcel gives a soft “blub.” The hall’s nutcrackers all face the wrong way by morning.",
+      "vote": {
+        "question": "How should the friends handle the parcel tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open it gently in the warm wrapping room",
+            "outcome": "Ollie can prepare soft towels and the right tools for a careful opening.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Shake it once to see what is inside",
+            "outcome": "Everyone immediately agrees that shaking a mysterious, snoring parcel was not their best plan.",
+            "meterDelta": -5
+          },
+          {
+            "id": "c",
+            "label": "Ask Tamsin to build a larger scale",
+            "outcome": "Tamsin sketches an impressively large scale; the friends decide a gentle opening is more practical.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Snore Beneath the Ribbon",
+      "zone": "cottage",
+      "locationName": "The Chalet’s Warm Gift-Wrapping Room",
+      "ambience": "morning",
+      "event": "Ollie’s wrapping room smells of orange peel, paper, and warm wool; spools of ribbon sway from pegs whenever the radiator clanks. Under a lamp, the velvet parcel gives a sleepy snuffle, and a damp whisker mark darkens the tissue from within. Ollie sets out scissors, towels, and a mug of warm water, then asks everyone to make the gentlest opening team in the valley.",
+      "recap": "Tamsin’s balance confirmed that the velvet parcel was the lone outlier, and something inside shifted gently. A damp whisker-shaped mark and a quiet “blub” made the friends choose a gentle opening in Ollie’s warm wrapping room.",
+      "goal": "Prepare a soft, safe place and carefully welcome the parcel’s sleepy visitor.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Wrapping-Room Search",
+          "kind": "hidden",
+          "story": "Ollie’s workbench is a joyful clutter of ribbon spools, paper scraps, cookie crumbs, and tools hidden beneath folded tissue.",
+          "instructions": "Search the room for the named objects and clues that can open the parcel safely. Find at least six of the listed items to win.",
+          "winText": "Find at least six of the useful objects hidden around the room to earn 10 Party Cheer.",
+          "scale2": "With 2 players, highlight one extra object and allow extra search time.",
+          "scale6": "With 6 players, divide the room into search zones, add extra clutter items, and shorten the timer.",
+          "meterReward": 10,
+          "why": "Finding useful wrapping-room supplies helps the friends open the parcel with care.",
+          "data": {
+            "room": "Ollie’s warm gift-wrapping room",
+            "items": [
+              {
+                "name": "Soft wool scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "Warm knitted mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Loose ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Ollie’s note",
+                "asset": "note"
+              },
+              {
+                "name": "Spare stocking",
+                "asset": "stocking"
+              },
+              {
+                "name": "Warm water mug",
+                "asset": "mug"
+              },
+              {
+                "name": "Gift tag",
+                "asset": "tag"
+              },
+              {
+                "name": "Cookie tin",
+                "asset": "cookie"
+              },
+              {
+                "name": "Small lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "Pinecone decoration",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Cosy Nest for a Visitor",
+          "kind": "mix",
+          "story": "Ollie finds a note tucked in the parcel’s bow: “If someone small is cold, make a warm, soft nest—nothing sharp, nothing sweet.”",
+          "instructions": "Choose the ingredients that fit the note’s instructions. Select the soft towel, warm water, and clean wool; avoid sharp tools and food.",
+          "winText": "Choose the towel, warm water, and clean wool to make the nest safely and earn 10 Party Cheer.",
+          "scale2": "With 2 players, show five choices and allow a little more time.",
+          "scale6": "With 6 players, discuss choices in two teams, with extra decoys and a shorter timer.",
+          "meterReward": 10,
+          "why": "A warm, soft nest gives a small visitor a comfortable place to settle.",
+          "data": {
+            "prompt": "Choose exactly the items named by the note: one soft towel, one mug of warm water, and clean wool for bedding. Nothing sharp or edible belongs in the nest.",
+            "clue": "The visitor needs warmth and softness, not tools or treats.",
+            "ingredients": [
+              {
+                "name": "Folded warm towel",
+                "asset": "mitten",
+                "correct": true
+              },
+              {
+                "name": "Mug of warm water",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Clean wool packing",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Safety scissors",
+                "asset": "scarf",
+                "correct": false
+              },
+              {
+                "name": "Spiced biscuit",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Cold metal bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Ribbon spool",
+                "asset": "ribbon",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Portrait of a Sleepy Guest",
+          "kind": "sketch",
+          "story": "The parcel opens without a tear. A baby walrus blinks from a nest of soft wool, a tiny gift bow stuck to one whisker, and lets out the relieved snuffle of someone who has found a warm room.",
+          "instructions": "Draw the sleepy baby walrus revealed inside. The judge looks for whiskers, two small tusks, a tiny gift bow, and a cosy wool nest.",
+          "winText": "Draw at least three of the four requested features to earn 10 Party Cheer.",
+          "scale2": "With 2 players, accept two of the features and give extra drawing time.",
+          "scale6": "With 6 players, draw in pairs or take turns adding a feature; use a shorter shared timer.",
+          "meterReward": 10,
+          "why": "Drawing the sleepy guest lets the friends remember the surprising arrival they have just welcomed.",
+          "data": {
+            "subject": "A sleepy baby walrus nestled in soft wool with a tiny gift bow caught on one whisker",
+            "features": [
+              "Several clear whiskers",
+              "Two small tusks",
+              "A tiny gift bow",
+              "A soft, cosy wool nest"
+            ]
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Nori, a young walrus, crawled into the roomy parcel for a nap before it was wrapped. Nori is safe, warm, and very pleased with the towel; Juniper Vale, the lake guide, sends word that the walrus family is waiting at the sheltered lake inlet. Collect 2 Jingle Clues: Nori’s identity and the safe destination.",
+      "twist": "Nori’s family sends a friendly call across the lake. Nori answers with one enthusiastic blub, then falls asleep in the towel. The friends agree that tomorrow’s ride needs a cheerful guide and a careful route.",
+      "vote": {
+        "question": "How should the friends prepare Nori’s journey?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Juniper to guide the group to the safe inlet",
+            "outcome": "Juniper marks the route and prepares a warm, steady ride for Nori.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Pack a mountain of cookies for the road",
+            "outcome": "The cookies are for the friends, not Nori; everyone packs them away for the party instead.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Give Nori every ribbon bow in the room",
+            "outcome": "Nori is delighted by one bow, but the group saves the rest for decorating the hall.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Home Across the Snow",
+      "zone": "lake",
+      "locationName": "The Sheltered Shore of Hearthglow Lake",
+      "ambience": "aurora",
+      "event": "The lake’s safe path glows with lanterns, and green aurora ribbons ripple above the dark pines. Nori’s family waits in the sheltered inlet, their whiskers bright with frost, while Juniper’s dogs wag so hard their harness bells jingle out of time. The friends guide Nori home, then turn back towards the chalet as the sleigh team stamps the snow and the party lights begin to twinkle.",
+      "recap": "The friends discovered Nori, a young walrus who had curled up in the parcel for a nap, and learned that Nori’s family was waiting by the sheltered lake inlet. With Nori warm and safe, everyone agreed to prepare a careful journey.",
+      "goal": "Guide Nori safely to family at the sheltered inlet, then help the friends’ sleigh take off.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Guide-Bell Sequence",
+          "kind": "sequence",
+          "story": "Juniper plays the familiar bell pattern used to mark the safe ice route, and the sleigh team listens with their ears pricked forward.",
+          "instructions": "Watch and repeat the growing pattern played on the bells. Complete the sequence rounds to guide everyone along the marked path.",
+          "winText": "Repeat five rounds, beginning with a pattern of three bells, to earn 12 Party Cheer.",
+          "scale2": "With 2 players, use four rounds and a starting pattern of two bells.",
+          "scale6": "With 6 players, let players take turns repeating rounds; use six rounds with a shorter response timer.",
+          "meterReward": 12,
+          "why": "Juniper’s familiar bell pattern marks the safe route across the snowy lakeside path.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Nori’s Shoreline Maze",
+          "kind": "maze",
+          "story": "A drift of soft snow has blurred the marked trail between Nori’s warm nest and the waiting family at the inlet.",
+          "instructions": "Guide Nori through the snowy maze to the goal, following the open paths and avoiding blocked drifts. Reach Nori’s waiting family to win.",
+          "winText": "Guide Nori through the 9-by-9 shoreline maze to the walrus family to earn 12 Party Cheer.",
+          "scale2": "With 2 players, use a 7-by-7 maze with extra time and fewer blocked paths.",
+          "scale6": "With 6 players, use a 12-by-12 maze, divide navigation into sections, and finish on a shorter timer.",
+          "meterReward": 12,
+          "why": "A drift has blurred the way between Nori’s warm nest and the waiting family.",
+          "data": {
+            "size": 9,
+            "goalName": "Nori’s waiting walrus family",
+            "goalAsset": "pawprint"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Friends’ Takeoff Chant",
+          "kind": "rhythm",
+          "story": "With Nori safely reunited, the friends gather beside the sleigh and sing their own takeoff chant; even the dogs join in with bright, determined barks.",
+          "instructions": "Tap along to the beat of “Runners on the Snow.” Hit at least 10 of the 12 beats to help the sleigh lift smoothly into the aurora.",
+          "winText": "Tap 10 of 12 beats at the chant’s rhythm to earn 12 Party Cheer.",
+          "scale2": "With 2 players, require 9 successful taps and allow a little more time between beats.",
+          "scale6": "With 6 players, share the taps across the group, use 14 beats, and keep a brisker pace.",
+          "meterReward": 12,
+          "why": "The friends’ shared chant brings the group and sleigh team together for the ride home.",
+          "data": {
+            "song": "Runners on the Snow",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        }
+      ],
+      "clue": "The friends return every Jingle Clue to the shared board: the complete inventory, timing note, outlier weight, coded label warning, balance confirmation, moving parcel evidence, Nori’s identity, the family’s inlet, and the safe route. Nori is home, and the sleigh is free of its unexpected passenger.",
+      "twist": "The sleigh rises cleanly above the lake, its bells ringing bright and steady. Back at the village, the friends arrive to find the hall dressed for Christmas; a ribbon bow is tied to every chair, including one on the nutcracker that still appears to be inspecting the case.",
+      "vote": {
+        "question": "How should the friends celebrate their successful ride and reunion?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Return to the hall for the shared Christmas feast",
+            "outcome": "The friends share cocoa, songs, and a joyful gift swap while Nori’s family watches from the warm shore.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Hold the party beside the sleigh",
+            "outcome": "The party begins outdoors, then everyone sensibly carries the cocoa inside before it cools.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Give the nutcracker a thank-you speech",
+            "outcome": "The speech is heartfelt. The nutcracker offers no reply, but someone has tied a tiny bow to its hat.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends solve the parcel puzzle, reunite Nori with family, and lift the sleigh into the aurora just in time for the Hearthglow Christmas celebration. The party is full of warm cocoa, bright bells, and a gift swap in which nobody accidentally wraps a walrus.",
+    "softLoseText": "The sleigh ride waits until morning, but Nori is safely home and the friends hold a cosy Christmas gathering at the chalet. The only thing left unresolved is who tied a bow to the nutcracker—and why it now seems to be facing the biscuit table."
+  },
+  "rewards": [
+    "Velvet Parcel Sleigh Sash cosmetic",
+    "Frosted Market-Scale Badge",
+    "Nori’s Tiny Bow accessory",
+    "Hearthglow Aurora Lantern trail"
+  ]
+}

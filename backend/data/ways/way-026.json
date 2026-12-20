@@ -1,0 +1,827 @@
+{
+  "id": 26,
+  "title": "The Silver-Star Hat Swap",
+  "theme": "light",
+  "tagline": "A missing stitch of winter magic, a snowman with suspiciously good posture, and five days to get the glow back before the friends’ Christmas feast.",
+  "setting": {
+    "name": "Pineglow Village",
+    "description": "A snug lakeside village where the friends host an annual Christmas gathering in the old Clockwork Hall. Their beloved friend and master hat-maker, Merrit Vale, wears a deep-red winter hat with a silver star stitched inside its brim; its gentle glow helps light the hall’s great evergreen. Frost feathers the cottage windows, market lanterns sway in the wind, and every doorstep smells faintly of pine and cinnamon."
+  },
+  "hook": "On the morning of the friends’ Christmas preparations, Merrit lifts an ordinary red hat from the hall’s hat stand—and the silver-star magic that usually warms the great evergreen is gone. The real hat has been swapped, not stolen for profit: clues point to a harmless prank that has somehow left it hidden on a snowman. As the party approaches, the friends follow silver thread, compare stitching, and question a suspiciously cheerful village. The culprit’s secret is gentler—and funnier—than anyone expects.",
+  "premise": {
+    "who": "You and your friends are in Pineglow Village for your annual Christmas gathering at Clockwork Hall, where frost feathers the windows and the worktable smells of cocoa, pine, and cinnamon. Your preparations begin with Merrit Vale’s silver-star hat mysteriously swapped for an ordinary red one.",
+    "stakes": "Without the hat’s gentle magic, the great evergreen’s golden glow dwindles to a pinprick. If you can’t set things right, your Christmas feast will have to make do with candlelight and a rather sleepy tree.",
+    "goal": "Across five days, follow the stitching and silver-thread clues, compare the village’s stories, and bring the missing glow back to the friends’ Christmas gathering."
+  },
+  "cast": [
+    {
+      "name": "Professor Puddle",
+      "who": "Bramble’s carefully built lake snowman prefers the shady side and has acquired a taste for tiny paper books."
+    }
+  ],
+  "palette": {
+    "sky": "#A9C9DC",
+    "accent": "#B83D35",
+    "glow": "#F6D77A"
+  },
+  "meter": {
+    "name": "Gathering Glow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Silver Stitch Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once each day, ask for a free hint on any activity; your pocket lantern gives one warm wink towards the answer.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like uncovering details and keeping the group moving.",
+      "storyRole": "You’re the friend who keeps a pocket lantern ready and notices when the group could use a little direction. In a village of swaying market lights and frosted corners, your warm wink can help everyone press on."
+    },
+    {
+      "id": "village-listener",
+      "name": "Village Listener",
+      "ability": "Ask three extra NPC questions each day; people tend to tell you the useful bit after they finish their story.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Players who enjoy talking to characters and collecting testimony.",
+      "storyRole": "You’re the friend who lets a story finish before asking the question that matters. That knack helps the group hear the useful detail beneath the village’s Christmas chatter."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Gathering Glow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to keep the group’s spirits high.",
+      "storyRole": "You’re the friend who knows that cold fingers and tired spirits improve dramatically near a mug of cocoa. Your cosy pauses help keep the group cheerful through the winter search."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board for everyone to revisit.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like organising evidence and spotting connections.",
+      "storyRole": "You’re the friend who pins notes and pictures where nobody can lose them under a mitten or a gingerbread crumb. Your tidy clue board gives the group a place to revisit what they’ve noticed."
+    },
+    {
+      "id": "chime-captain",
+      "name": "Chime Captain",
+      "ability": "Once each day, double the meter reward earned from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy musical and memory challenges.",
+      "storyRole": "You’re the friend who can hold a tune—or at least a beat—when everyone else is distracted by the cocoa. That musical ear matters when the village’s patterns start calling for a steady echo."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% extra time on timed activities and reveal one extra hidden item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching and timed challenges.",
+      "storyRole": "You’re the friend who spots the way through a snowy tangle and checks beneath the obvious places. Your sharp eye suits a search full of clutter, winter paths, and tiny details."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "merrit-vale",
+      "name": "Merrit Vale",
+      "title": "Hat-maker and Christmas host",
+      "personality": "Warm, practical, and delighted by tiny repairs; frets over crooked napkins more than grand disasters.",
+      "speechStyle": "Calls everyone “dear heart” and taps a finger to count stitches.",
+      "knowledge": "His true hat has a silver star worked into the inner brim, followed by three tiny diagonal stitches. He left it on the hall stand before carrying evergreen boughs to the market.",
+      "secret": "He secretly made a spare ordinary red hat because he was afraid the real one would get cocoa on it.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "At Clockwork Hall’s Christmas worktable, hat-maker and host Merrit Vale taps a finger to count stitches and calls the friends “dear heart.” He frets over crooked napkins with the same care he gives a fine seam.",
+      "wants": "Merrit wants the friends’ Christmas preparations to go smoothly and the hall’s great evergreen to shine warmly for the feast.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83D35",
+        "secondary": "#E8C987",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tilda-thimblewick",
+      "name": "Tilda Thimblewick",
+      "title": "Market mender",
+      "personality": "Quick-witted, competitive about neat seams, and incapable of walking past a loose button.",
+      "speechStyle": "Speaks in brisk little bursts: “Thread first, theories later!”",
+      "knowledge": "She sold three ordinary red hats on Day 1. None had silver thread; one had a bright green pom-pom that fell off near the fountain.",
+      "secret": "She has been secretly mending the friends’ tablecloth and does not want anyone to notice the tiny patch.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tilda Thimblewick mends at the market stalls and can’t pass a loose button without sizing up its seam. “Thread first, theories later!” is her brisk motto when the friends come by.",
+      "wants": "Tilda wants a tidy, successful market day and hopes nobody leaves a button or hem in need of rescue.",
+      "look": {
+        "kind": "human",
+        "primary": "#4C8B63",
+        "secondary": "#E9B04D",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "orrin-pinewhistle",
+      "name": "Orrin Pinewhistle",
+      "title": "Lantern keeper",
+      "personality": "Thoughtful and theatrical, with a fondness for dramatic pauses and terrible wordplay.",
+      "speechStyle": "Whispers observations, then announces the punchline at full volume.",
+      "knowledge": "At dusk he saw someone carry a red hat past the lantern arch towards the forest path; a strand of silver thread snagged on the low pine bough.",
+      "secret": "He has been practising a surprise lantern song and keeps humming the same four notes.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Lantern keeper Orrin Pinewhistle watches over the village lights with a flair for dramatic pauses: he whispers an observation, then delivers its terrible wordplay at full volume. The friends can find him along the lantern-lit paths.",
+      "wants": "Orrin wants the Christmas lanterns to make the village feel welcoming, and worries the winter wind will spoil their glow.",
+      "look": {
+        "kind": "elf",
+        "primary": "#D59B74",
+        "secondary": "#315E47",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The village magpie",
+      "personality": "Shiny-object enthusiast with impeccable timing and no respect for personal space.",
+      "speechStyle": "Repeats the last interesting word and adds a triumphant “caw!”",
+      "knowledge": "Pip saw the hat placed on the snowman by the lake. A small silver star was tucked under the brim, and the snowman wore one lopsided twig arm.",
+      "secret": "Pip stole a spoon from the cocoa stall and has been using it as a tiny mirror.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "The village magpie Pip is a shiny-object enthusiast with impeccable timing and little respect for personal space. Around the friends, Pip repeats the last interesting word and adds a triumphant “caw!”",
+      "wants": "Pip wants the village festivities to stay lively—and, preferably, to include something shiny to admire.",
+      "look": {
+        "kind": "animal",
+        "primary": "#303944",
+        "secondary": "#F0F1EA",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "juniper-bell",
+      "name": "Juniper Bell",
+      "title": "Evergreen decorator",
+      "personality": "Patient, inventive, and a little too fond of making lists for things that do not need lists.",
+      "speechStyle": "Uses cheerful numbered points and says “for the record” before every observation.",
+      "knowledge": "She noticed the hat’s distinctive three diagonal stitches on a scrap of red felt beside the hall evergreen. The pattern matches the inside of Merrit’s hat, not the market hats.",
+      "secret": "She has been hiding a crooked ornament behind the tree until she can straighten it.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Evergreen decorator Juniper Bell makes cheerful numbered lists for jobs that hardly need them, prefacing observations with “for the record.” The friends know her from the village’s Christmas decorating.",
+      "wants": "Juniper wants the evergreen decorations to look just right and hopes the friends’ Christmas preparations go beautifully.",
+      "look": {
+        "kind": "human",
+        "primary": "#E1B76A",
+        "secondary": "#526B46",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Snowman-builder",
+      "personality": "Cheerful, proud of his snow sculptures, and prone to giving them names and biographies.",
+      "speechStyle": "Talks about snowmen as if they are neighbours: “He prefers the shady side.”",
+      "knowledge": "He built the lake snowman and gave it a carrot nose, a pinecone button, and a little red scarf. Someone later added a hat and tucked the brim down against the snow.",
+      "secret": "He gave the snowman a name—Professor Puddle—and has been leaving it tiny paper books.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Bramble builds snow sculptures and gives them names and biographies, talking about snowmen as if they were neighbours. The friends can find him by the lakeside snow creations he tends with evident pride.",
+      "wants": "Bramble wants his snow sculptures to look their best and hopes the Christmas gathering brings them a little admiration.",
+      "look": {
+        "kind": "snowman",
+        "primary": "#EFF6F8",
+        "secondary": "#5B7483",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Gremlin",
+    "pranks": [
+      "Swaps the labels on two cocoa jars, then leaves a note: “You have discovered the cinnamon of mystery.”",
+      "Turns a row of market hats backward so every pom-pom faces the wall.",
+      "Leaves tiny paper snowflake footprints leading to a completely innocent pinecone."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Brim",
+      "zone": "hall",
+      "locationName": "Clockwork Hall Hat Nook",
+      "ambience": "morning",
+      "event": "Frost makes fern patterns across the hall windows while cocoa steam curls above a crowded worktable. Merrit lifts the hat from its stand and finds an ordinary red one in its place; the evergreen’s familiar golden glow dwindles to a sleepy pinprick. “Dear hearts,” he says, tapping the empty stand, “someone has switched my silver-star hat.”",
+      "goal": "Search Merrit’s hat nook, pair each clue with its place, and decode the note beside the empty stand.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Hat-Nook Search",
+          "kind": "hidden",
+          "story": "The hat nook is a cheerful disaster of mittens, ribbon ends, pine needles, and tools that all seem to have rolled beneath something. Find the useful holiday clutter before Merrit tidies it into a single very confusing pile.",
+          "instructions": "Tap each listed object as you spot it. Some hide behind or beneath bigger props.",
+          "winText": "Find at least 8 of the 10 listed objects.",
+          "scale2": "Two players get extra search time and one highlighted object.",
+          "scale6": "Split into two three-player search teams; add two extra clutter objects and shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "Merrit’s busy hat nook is full of the ordinary Christmas clutter that may help the friends understand what happened.",
+          "data": {
+            "room": "Merrit’s hat nook: frost-laced windows, a leaning hat stand, spools under a bench, and cocoa rings on the worktable.",
+            "items": [
+              {
+                "name": "ordinary red hat",
+                "asset": "hat"
+              },
+              {
+                "name": "silver thread spool",
+                "asset": "ribbon"
+              },
+              {
+                "name": "brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "fallen star ornament",
+                "asset": "star"
+              },
+              {
+                "name": "mended mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "small key",
+                "asset": "key"
+              },
+              {
+                "name": "striped scarf",
+                "asset": "scarf"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Clue to Its Corner",
+          "kind": "match",
+          "story": "A silver thread, a bell-shaped charm, and a feather are scattered through the nook—but each has a very particular story. Match every found clue to the place where it turned up.",
+          "instructions": "Drag each clue to its one matching location.",
+          "winText": "Match all five clues to their correct places.",
+          "scale2": "Two players get one pair pre-matched and extra time.",
+          "scale6": "Split into two teams, each solving a separate set of five pairs before comparing answers.",
+          "meterReward": 10,
+          "why": "Matching each found clue to where it turned up gives the group a clearer picture of the hat nook.",
+          "data": {
+            "theme": "Hat-nook evidence",
+            "pairs": [
+              {
+                "a": "silver thread, still looped round a peg",
+                "b": "caught on the hat stand"
+              },
+              {
+                "a": "bell-shaped charm, furred with sawdust",
+                "b": "under the workbench"
+              },
+              {
+                "a": "feather, rimed with frost from the draught",
+                "b": "beside the open window"
+              },
+              {
+                "a": "pine needle, sticky with cocoa",
+                "b": "on the cocoa tray"
+              },
+              {
+                "a": "red felt scrap, dusted with potting soil",
+                "b": "by the evergreen pot"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Note in the Brim",
+          "kind": "cipher",
+          "story": "A folded scrap was tucked beside the empty stand, its ink blurred by a cocoa splash shaped suspiciously like a duck. Decode the short message to learn where the swap happened.",
+          "instructions": "Each letter was shifted three forward (A→D; X, Y, Z wrap to A, B, C). Shift back three and enter the words.",
+          "winText": "Decode the note to learn when the swap happened.",
+          "scale2": "Two players receive the first decoded letter for free.",
+          "scale6": "Split into decoding pairs; each pair gets a different word to solve, then combine them.",
+          "meterReward": 10,
+          "why": "The cocoa-splashed note may reveal where the swap took place.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "SWAP AT PREP",
+            "hint": "Move each ciphertext letter three steps backward in the alphabet (D becomes A); the note points to the preparations."
+          }
+        }
+      ],
+      "clue": "The swap happened during Christmas preparations. Silver thread was caught on the hat stand, and the hat’s magic has not vanished—its identifying star and stitch pattern are still out there.",
+      "twist": "That evening, a gust rattles the hall shutters. On the windowsill lies a single silver thread, curled into the shape of a question mark. Merrit recognises the thread, but not the knot: “Someone tied this with cold fingers—or very dramatic ones.”",
+      "vote": {
+        "question": "How should the friends spend tonight’s first lead?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Tilda about her market hats",
+            "outcome": "Tilda brings her sample hats and insists on inspecting every seam with a magnifying glass.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the silver thread towards the forest",
+            "outcome": "Orrin’s lanterns mark the route, though the friends get distracted by his four-note humming.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Search the hall for more cocoa-shaped clues",
+            "outcome": "The search finds two cocoa stains and one biscuit. The biscuit is useful only for morale.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Stitch in the Crowd",
+      "zone": "market",
+      "locationName": "Lantern Row Hat Stalls",
+      "ambience": "afternoon",
+      "event": "The market’s red hats bob above baskets of cranberries and gingerbread, while lanterns sway and paint the snow gold. Tilda lays out every hat she sold and declares, “Thread first, theories later!” Orrin adds that a silver strand caught on a pine bough at dusk, and Pip loudly repeats “star! star!” from the roof of the cocoa stall.",
+      "recap": "Merrit found an ordinary red hat where his silver-star hat should have been, and the clues placed the swap amid Christmas preparations. A silver thread appeared on the hall windowsill that evening, leaving the friends with a fresh lead.",
+      "goal": "Check the market hats, put the stall-day timings in order, and work out what the distinctive stitch pattern means.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Count the Plain Brims",
+          "kind": "count",
+          "story": "Tilda’s stall displays a jumble of ordinary hats so the friends can check whether the magic hat was accidentally mixed in. Look closely: the distinctive silver-star stitching is absent from every plain red brim.",
+          "instructions": "Count each matching red hat in the scene; ignore the mittens and all other objects. Select the total number you see.",
+          "winText": "The group’s count matches the ordinary red hats.",
+          "scale2": "Two players see fewer stall distractions and get extra time.",
+          "scale6": "Divide the market stalls among three pairs; each pair counts one section, then combine totals.",
+          "meterReward": 8,
+          "why": "Checking the ordinary red hats at Tilda’s stall helps the friends see whether Merrit’s special hat was mixed in with the market stock.",
+          "data": {
+            "asset": "hat",
+            "decoy": "mitten",
+            "question": "How many ordinary red hats are displayed?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Stall-Day Timeline",
+          "kind": "sort",
+          "story": "Four vendors remember seeing hats appear at different times, and Tilda has written their order on a paper bag. Put the hats in the exact morning-to-evening order given by their recorded arrival times.",
+          "instructions": "Drag the items into the order stated in the prompt, earliest first. The times are printed on each hat’s label, so no guessing is needed.",
+          "winText": "Order the hats from the 9 o’clock arrival through the 4 o’clock arrival.",
+          "scale2": "Two players receive the first item in place and extra time.",
+          "scale6": "Make two teams; each orders half the timeline, then join the halves.",
+          "meterReward": 8,
+          "why": "The vendors’ arrival times help the friends place the market’s hats within the busy preparation day.",
+          "data": {
+            "prompt": "Order the hats by the time their owners brought them to the stall, earliest to latest: 9 o’clock, 11 o’clock, 1 o’clock, then 4 o’clock.",
+            "items": [
+              "9 o’clock: berry-red cap",
+              "11 o’clock: pine-green cap",
+              "1 o’clock: cocoa-brown cap",
+              "4 o’clock: blue pom-pom cap"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Three-Stitch Riddle",
+          "kind": "riddle",
+          "story": "A silver star glints on a scrap of felt, but the important feature is small enough to miss unless the friends know what to seek. Solve Tilda’s riddle and add the answer to the clue board.",
+          "instructions": "Read the riddle and type a short answer; spelling variants are accepted. Use the hint if the image of the stitching is hard to picture.",
+          "winText": "Name the small detail that follows the silver star.",
+          "scale2": "Two players receive an extra hint after one attempt.",
+          "scale6": "Each player offers one short guess, then the group chooses a final answer.",
+          "meterReward": 10,
+          "why": "Tilda’s riddle points the friends towards the small stitching detail that distinguishes the hat.",
+          "data": {
+            "riddle": "I’m not a star, yet I follow its light; three slanting steps make my pattern just right. What am I?",
+            "answer": "three stitches",
+            "accept": [
+              "three stitches",
+              "three diagonal stitches",
+              "diagonal stitches",
+              "three slants",
+              "three slanted stitches",
+              "slanted stitches",
+              "three slanting stitches",
+              "3 stitches",
+              "3 diagonal stitches"
+            ],
+            "hint": "Merrit’s true hat has a little row of stitching just after the silver star—name those slanted marks and how many there are."
+          }
+        }
+      ],
+      "clue": "No market hat has the silver star and three diagonal stitches. The true hat was carried from the hall towards the forest at dusk, then likely continued towards the lakeside.",
+      "twist": "Pip swoops down with a spoon in his beak and drops it into Tilda’s hat display. “Shiny! Shiny!” he caws. Under the spoon is a scrap of red felt bearing three tiny diagonal stitches.",
+      "vote": {
+        "question": "Which lead deserves the group’s next daylight visit?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Inspect Orrin’s lantern route",
+            "outcome": "Orrin walks the path with a lantern and admits he saw someone carrying a red hat at dusk.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip what he saw by the lake",
+            "outcome": "Pip trades the answer for a spoon-shaped cracker and repeats “snowman! snowman!”",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Check every stall for a hidden hat",
+            "outcome": "The friends find several hats, a mitten in a jam jar, and no magic stitching.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Three Hats, One Pattern",
+      "zone": "cottage",
+      "locationName": "Juniper’s Evergreen Conservatory",
+      "ambience": "dusk",
+      "event": "Juniper’s little glass conservatory glows with candlelight; frost rims the panes and a paper list flutters on the door. She has narrowed the trail to three people who were near the preparations at dusk: Tilda, Orrin, and Juniper herself. “For the record,” she says, “the three diagonal stitches are not decorative unless you enjoy very tiny ladders.”",
+      "recap": "At Lantern Row, the friends learned that the market hats lack the silver star and three diagonal stitches, while the trail led from the hall towards the forest and lakeside. Pip’s silver-felt scrap added another stitch-pattern clue.",
+      "goal": "Compare the known clues, echo Juniper’s chime pattern, and sketch the marks the friends are looking for.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Who Fits the Stitch Clues?",
+          "kind": "quiz",
+          "story": "Juniper has pinned the known evidence beside three possible owners. Tilda adds that none of her sold hats kept a pom-pom—the one green pom-pom fell off near the fountain—and Pip keeps cawing “snowman! lake!” after spotting the hat on the lake snowman. Answer from the clues gathered so far: the true hat has a silver star and three diagonal stitches, and the trail led past the forest towards the lake.",
+          "instructions": "Answer using only details from the story and NPCs.",
+          "winText": "Answer at least 4 of the 5 questions correctly to narrow the trail to the three suspects.",
+          "scale2": "Two players get one eliminated option on each question.",
+          "scale6": "Split into pairs; each pair answers a different question, then the group checks all five.",
+          "meterReward": 12,
+          "why": "Juniper’s quiz lets the friends compare the hat’s identifying details with the witness accounts they have gathered.",
+          "data": {
+            "questions": [
+              {
+                "q": "What distinctive feature belongs to Merrit’s true hat?",
+                "options": [
+                  "A silver star and three diagonal stitches",
+                  "A green pom-pom and a brass bell",
+                  "A blue feather and two buttons",
+                  "A gold ribbon around the crown"
+                ],
+                "answer": 0,
+                "explain": "Merrit described the silver star and three diagonal stitches."
+              },
+              {
+                "q": "Which direction did Orrin see the red hat carried from the hall?",
+                "options": [
+                  "Towards the market fountain",
+                  "Towards the forest path",
+                  "Towards the clock tower",
+                  "Towards the lake rink"
+                ],
+                "answer": 1,
+                "explain": "Orrin saw it pass the lantern arch towards the forest."
+              },
+              {
+                "q": "Which market hat had a green pom-pom?",
+                "options": [
+                  "The 9 o’clock berry-red cap",
+                  "The 11 o’clock pine-green cap",
+                  "The 1 o’clock cocoa-brown cap",
+                  "None; the pom-pom had fallen off nearby"
+                ],
+                "answer": 3,
+                "explain": "Tilda said the green pom-pom fell off near the fountain."
+              },
+              {
+                "q": "Who saw the hat on the snowman by the lake?",
+                "options": [
+                  "Merrit",
+                  "Tilda",
+                  "Pip",
+                  "Juniper"
+                ],
+                "answer": 2,
+                "explain": "Pip saw the hat placed on the lake snowman."
+              },
+              {
+                "q": "How many diagonal stitches follow the silver star?",
+                "options": [
+                  "One",
+                  "Two",
+                  "Three",
+                  "Five"
+                ],
+                "answer": 2,
+                "explain": "The felt scrap and riddle both point to three."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Chime the Stitch Count",
+          "kind": "sequence",
+          "story": "Juniper taps a pattern of chimes inspired by the stitch marks: a short, repeating pattern that grows by one note at a time. Listen carefully and echo each sequence before the next one begins.",
+          "instructions": "Repeat each chime pattern in order. Each round adds one more tone.",
+          "winText": "Complete 4 growing rounds, starting with a 3-tone pattern.",
+          "scale2": "Two players get fewer rounds and a slower replay.",
+          "scale6": "Split into two teams; one team listens while the other echoes, then switch.",
+          "meterReward": 12,
+          "why": "Echoing Juniper’s growing chime pattern gives the group a way to practise careful listening together.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Sketch the Brim Marks",
+          "kind": "sketch",
+          "story": "Juniper lays out the felt scrap beside three hat sketches, inviting the friends to draw the unusual pattern from memory. The hall’s candlelight makes the silver thread look like it is winking at every pencil.",
+          "instructions": "Draw the silver star on the brim, with three small diagonal stitches right after it in a short row.",
+          "winText": "Include a silver star, three diagonal stitches, and a clear brim placement.",
+          "scale2": "Two players may draw together and receive a broader similarity threshold.",
+          "scale6": "Form two teams and submit one shared sketch from each; either acceptable sketch wins.",
+          "meterReward": 10,
+          "why": "A shared sketch helps the friends keep the small brim pattern clear as they continue their search.",
+          "data": {
+            "subject": "The magic hat’s inner brim stitch pattern",
+            "features": [
+              "a silver star",
+              "three diagonal stitches",
+              "the stitches directly after the star",
+              "a curved hat brim",
+              "red fabric"
+            ]
+          }
+        }
+      ],
+      "clue": "The three suspects remain Tilda, Orrin, and Juniper, but only one has an account that fits the hat’s path. Pip’s sighting places the real hat on Bramble’s lake snowman; the pattern identifies it even under the brim.",
+      "twist": "Juniper’s evergreen flickers gold for one bright second, then dims again. A tiny silver glint is visible in the snowman’s reflection on the conservatory glass, though the real lake is too far away to see from here.",
+      "vote": {
+        "question": "Who should the friends ask to guide them to the snowman tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bramble, who built it",
+            "outcome": "Bramble promises to bring Professor Puddle’s biography and a very small shovel.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Pip, who spotted the hat",
+            "outcome": "Pip agrees after receiving a shiny button; he immediately hides the button in his feathers.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Orrin, who knows the lantern path",
+            "outcome": "Orrin offers a dramatic midnight tour, complete with four notes and one unnecessary pause.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Snowman’s Secret",
+      "zone": "lake",
+      "locationName": "Professor Puddle’s Lakeside Post",
+      "ambience": "fog",
+      "event": "Mist curls over the frozen lake, softening the far shore into watercolor; the lanterns along the path sway like sleepy fireflies. Professor Puddle wears a red hat low over its brow, and one silver thread peeks from beneath the brim. Bramble pats the snowman’s shoulder and says, “He prefers the shady side—and, apparently, excellent hats.”",
+      "recap": "At Juniper’s conservatory, the friends reviewed the trail from hall to forest and lake and narrowed the lead to Tilda, Orrin, and Juniper. Pip’s sighting placed the hat on Bramble’s lake snowman, and a silver glint showed in the conservatory glass.",
+      "goal": "Compare the suspects’ accounts, map the lantern route, and find a safe way to retrieve the hat from the snowman.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Has a Snag",
+          "kind": "fib",
+          "story": "Tilda, Orrin, and Juniper each give an account of the night the hat moved. One statement contradicts the established evidence: the hat was seen heading towards the forest at dusk, and Pip later saw it placed on the snowman.",
+          "instructions": "Read all three statements and select the one lie. Exactly one is false; compare each claim with the known path and sightings.",
+          "winText": "Identify the single statement that cannot be true.",
+          "scale2": "Two players get one contradiction highlighted after their first choice.",
+          "scale6": "Split into three pairs, give each pair one statement to test, then vote on the lie.",
+          "meterReward": 12,
+          "why": "Comparing the three accounts with the route and sightings helps the friends sort out which story does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Tilda",
+                "statement": "I stayed at the market stall until the lanterns were lit; I never carried the hat away from the hall.",
+                "isLie": false
+              },
+              {
+                "name": "Orrin",
+                "statement": "I saw a red hat pass my lantern arch towards the forest at dusk.",
+                "isLie": false
+              },
+              {
+                "name": "Juniper",
+                "statement": "The hat never left the hall at all; there was no red hat on the forest path or by the lake.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Juniper’s claim is contradicted by Orrin’s dusk sighting and Pip’s later sighting on the lake snowman. She is the only one whose account denies the known route; the others describe what they personally observed."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Lantern Route to the Lake",
+          "kind": "route",
+          "story": "Orrin’s lantern map marks the route from the town square to Professor Puddle, but a gust has scrambled several path tiles. Restore the connected path through the places named in the witnesses’ accounts.",
+          "instructions": "Rotate or slide the tiles to link the town square to the snowman, via the lantern arch and frozen-lake shore.",
+          "winText": "Connect the town square to Professor Puddle through the lantern arch and lake shore.",
+          "scale2": "Two players get one fixed path tile and extra time.",
+          "scale6": "Split into two route teams on mirrored boards and compare the completed path.",
+          "meterReward": 12,
+          "why": "Following the lantern route connects the witnesses’ places to the lakeside search.",
+          "data": {
+            "gridSize": 5,
+            "from": "Town Square",
+            "to": "Professor Puddle at the Lake"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Dig Beneath the Snowman",
+          "kind": "dig",
+          "story": "The hat is visible, but Bramble says Professor Puddle has a very important snow base and asks the friends not to topple him. Search the little drift beside the snowman for the spare silver-star pin that will safely loosen the brim.",
+          "instructions": "Tap snow tiles to find the silver-star pin; dodge icy patches. It’s near Professor Puddle, not under him.",
+          "winText": "Find the silver-star pin before hitting too many icy patches.",
+          "scale2": "Two players receive one safe tile reveal and a smaller hazard field.",
+          "scale6": "Work in two teams on separate halves of the grid; share discoveries before choosing final taps.",
+          "meterReward": 12,
+          "why": "Bramble wants the snowman’s base left intact, so the friends need to search nearby for a safe way to lift the hat.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "star",
+            "treasureName": "silver-star pin",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The hat is on Professor Puddle, the lake snowman. Juniper’s claim that it never left the hall is the only lie; the silver-star pin will let the friends lift the hat without wrecking Bramble’s sculpture.",
+      "twist": "When the pin is found, Pip lands on Professor Puddle’s head and caws, “Hat! Hat!” The friends discover a tiny paper book tucked into the snowman’s scarf, titled The Snowman’s Guide to Staying Cool. Bramble looks pleased; Juniper looks relieved.",
+      "vote": {
+        "question": "How should the group treat the hat while retrieving it?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use Bramble’s pin and lift it gently",
+            "outcome": "Professor Puddle keeps his carrot nose and dignity; the hat comes free with only a polite puff of snow.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Juniper to document every stitch first",
+            "outcome": "Juniper makes a neat list, then adds a second list about the first list.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let Pip grab it in one heroic swoop",
+            "outcome": "Pip succeeds, but returns wearing the hat backward and demanding a cracker.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "A Hat, a Toast, and a Glow",
+      "zone": "hall",
+      "locationName": "Clockwork Hall Evergreen Floor",
+      "ambience": "aurora",
+      "event": "The friends bring the hat home as green-and-gold aurora ribbons ripple beyond the frosted windows. Juniper admits she placed it on the snowman to stage a harmless “hat parade” for Merrit, then lost her nerve when the hall’s evergreen began to dim; she meant to confess as soon as she could find it again. Merrit laughs, settles the silver-star brim on his head, and the whole tree blooms with warm golden light.",
+      "recap": "At the lake, the friends found the hat on Professor Puddle and learned that one account contradicted the established route. They also found a silver-star pin nearby and a tiny book tucked into the snowman’s scarf.",
+      "goal": "Bring the hat home, celebrate its return with Merrit and the friends, and help the hall’s evergreen shine for Christmas.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Wake the Silver Star",
+          "kind": "rhythm",
+          "story": "The returned hat gives a faint shimmer, waiting for the friends’ familiar workshop bell chant. Merrit taps out the steady beat while cocoa steam rises in little curls from the side table.",
+          "instructions": "Tap along to the beat of the named chant, keeping time for the full sequence. Success depends on steady taps rather than speed.",
+          "winText": "Hit at least 10 of the 12 beats in “Merrit’s Merry Measure.”",
+          "scale2": "Two players get a slower beat and a wider timing window.",
+          "scale6": "Split into two teams; each team taps half the chant, with a slightly shorter timer.",
+          "meterReward": 15,
+          "why": "Merrit’s workshop bell chant welcomes the returned hat back into the warm rhythm of the hall.",
+          "data": {
+            "song": "Merrit’s Merry Measure",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Toast for the Hat",
+          "kind": "pitch",
+          "story": "The silver star glows again, but Merrit says a little welcome is the final polish a hat deserves. The friends take turns offering a cheerful toast before the feast begins.",
+          "instructions": "In 12+ words: a warm welcome, the hat’s return, and a festive nod to friendship or Christmas.",
+          "winText": "Give a warm, festive toast that welcomes the hat home and celebrates the friends.",
+          "scale2": "Two players can combine their words into one shared toast and need only 8 words.",
+          "scale6": "Make three pairs; each pair contributes one line to a shared group toast.",
+          "meterReward": 12,
+          "why": "A toast gives the friends a chance to celebrate the hat’s return and their Christmas gathering together.",
+          "data": {
+            "prompt": "Welcome Merrit’s silver-star hat home and toast the friends who found it.",
+            "criteria": "A positive welcome, a reference to the returned hat or silver star, and a Christmas or friendship celebration.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Catch the Silver Sparkles",
+          "kind": "catch",
+          "story": "The evergreen’s restored glow sends silver stars drifting through the hall like soft, bright snow. Catch the stars for the tree’s final decoration, and let the plain snowflakes drift past.",
+          "instructions": "Move your catcher to collect silver stars as they fall; avoid plain snowflakes. Reach the target before time runs out.",
+          "winText": "Catch 12 silver stars in 45 seconds without collecting snowflakes.",
+          "scale2": "Two players get 60 seconds and a slower fall speed.",
+          "scale6": "Play in three pairs, each catching for a shorter round; combine the teams’ star totals.",
+          "meterReward": 15,
+          "why": "The drifting silver stars offer the friends a final chance to dress the evergreen in its restored glow.",
+          "data": {
+            "catchItem": "star",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The swap was Juniper’s playful hat parade, not a theft. She placed Merrit’s hat on Professor Puddle to make the snowman look “official,” then could not find it again in the fog; the friends’ clues reunited it with Merrit.",
+      "twist": "The hat’s silver star shines bright enough to turn every frost fern on the windows into a tiny golden tree. Juniper’s crooked ornament finally hangs straight, Pip returns the stolen spoon, and Professor Puddle receives a fresh paper book titled Christmas Parties for Beginners.",
+      "vote": {
+        "question": "What should the friends do with the last glow from the hat?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share it across the whole evergreen",
+            "outcome": "The tree glows evenly, lighting every friend’s handmade ornament.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Give Professor Puddle a tiny star ornament",
+            "outcome": "The snowman gets a tasteful decoration and Bramble adds it to his biography.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Save a little glow for tomorrow’s cocoa",
+            "outcome": "The mug shines softly; everyone agrees this is not how cocoa usually works.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Gathering Glow and at least 9 Silver Stitch Clues, the friends restore Merrit’s silver-star hat, relight the evergreen, and celebrate together in Clockwork Hall. Juniper apologises, Merrit forgives her with a laugh, and Professor Puddle gets an honorary place in the group photo—wearing a paper crown.",
+    "softLoseText": "If the friends fall short, Merrit still gets his hat back and the Christmas gathering goes ahead with candles, lanterns, and plenty of cocoa. The evergreen glows softly rather than brilliantly, while Juniper promises a properly supervised hat parade next year."
+  },
+  "rewards": [
+    "Silver-Star Stitch cosmetic for winter hats",
+    "Clockwork Hall aurora-lantern decoration",
+    "Professor Puddle paper-crown photo frame",
+    "Group title: Keepers of the Silver Stitch"
+  ]
+}

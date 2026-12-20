@@ -1,0 +1,1231 @@
+{
+ "id": 61,
+ "lang": "hinglish",
+ "at": 1797765854264,
+ "fields": {
+  "title": {
+   "h": "e6b4a636b001",
+   "t": "The Looking-Glass Workshop"
+  },
+  "tagline": {
+   "h": "05bb0ab9f097",
+   "t": "Jab mirror ke toys dost ko gaayab karne lagen, toh sirf asli log hi sabko ghar laane mein tumhari madad kar sakte hain."
+  },
+  "setting.description": {
+   "h": "02afe9eecf3f",
+   "t": "Pahaadon ke beech ek cozy gaon, jahan dost Christmas ke liye lantern ki ladiyon ke neeche aur aadhi raat jaise neele aasman tale milte hain. Purane shared hearth ke peeche ek band toy workshop hai—andar ke daraar pade mirror mein gaon ki ulti copy dikhti hai, jahan reflections ek pal der se hilte hain."
+  },
+  "hook": {
+   "h": "a575f4996207",
+   "t": "Hearthglass ki Christmas gathering se ek raat pehle, gaon ke hearth ke peeche chhupe mirror mein ek aisi toy workshop dikhti hai jahan ke toys kabhi bane hi nahi—andar ek reflection hai jo kisi ke haath hilaane se pehle hi wave karta hai. Subah tak, Mara ke workshop ke teen helpers—Hob, Wren aur Lottie—gaayab ho chuke hote hain, aur unki jagah mirror mein unnaturally perfect doubles reh jaate hain. Doubles muskurate hain, par unki saans se kabhi khidki dhundhli nahi hoti, aur purana mirror andar se dheere-dheere frost se dhak raha hai. Tumhare paas copies ka asli chehra saamne laane, apne gaayab doston ko dhoondhne aur feast ke liye sabko wapas laane ke liye paanch din hain."
+  },
+  "premise.who": {
+   "h": "c1e86d59002a",
+   "t": "Tum aur tumhare dost Christmas ke liye Hearthglass Village mein lantern ki ladiyon ke neeche ikattha hote ho, feast share karne aur purane shared hearth ki band workshop explore karne ke liye ready. Uske daraar pade mirror ke apne hi iraade hain: reflection ek pal der se hilta hai."
+  },
+  "premise.stakes": {
+   "h": "007f1cc81876",
+   "t": "Agar tum nakaam rahe, toh Hob, Wren aur Lottie shayad mirror ke peeche jaadu ke asar mein hi reh jaayen, aur unki jagah perfect, saans na lene wale doubles le len. Hearthglass ki Christmas gathering un doston ke bina bhi ho sakti hai, jinhe welcome karne ke liye woh rakhi gayi thi."
+  },
+  "premise.goal": {
+   "h": "6bc909371c7f",
+   "t": "Paanch din tak hearth se glass lake tak ke nishaan follow karo, copies ko pehchaano, gaayab helpers tak pahuncho aur sabko surakshit ghar le aao. Phir pakka karo ki mirror dosti ko phir kabhi looking-glass ke jaal mein na badal sake."
+  },
+  "cast.0.who": {
+   "h": "a549880da39c",
+   "t": "Mara ka toy-painter, jo kaam karte waqt gungunata hai aur hamesha brush apne baayein haath mein pakadta hai."
+  },
+  "cast.1.who": {
+   "h": "425807cfe87e",
+   "t": "Pip ka bell apprentice, jo jawab ke liye sabr se ruk kar teen suron ka signal dene ke liye mashhoor hai."
+  },
+  "cast.2.who": {
+   "h": "4a9c280e86f1",
+   "t": "Workshop ka gingerbread baker aur festival volunteer, jiska ghoomta hua signature har cheez par hai."
+  },
+  "meter.name": {
+   "h": "46ffc5de1acc",
+   "t": "Hearthwarmth"
+  },
+  "tokenName": {
+   "h": "f97c9bff2de4",
+   "t": "Glass Shards"
+  },
+  "roles.0.name": {
+   "h": "76f55e943b16",
+   "t": "Glimmer Reader"
+  },
+  "roles.0.ability": {
+   "h": "9331055ef623",
+   "t": "Har din ek baar, kisi bhi puzzle par mirror se free hint maango; frost mein ek feeka haath kaam ki ek detail bana deta hai."
+  },
+  "roles.0.bestFor": {
+   "h": "0bc21158c522",
+   "t": "Aise players jinhe patterns dhoondhna aur clues jodna pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "dea18db3c4aa",
+   "t": "Tum Glimmer Reader ho, woh dost jo ziddi reflection mein patterns dhoondhta hai aur poochhta hai ki frost kya kehna chahta hai. Tumhari yeh khaas nazar tab kaam aati hai jab workshop ki ajeeb details tik kar ek jagah nahi rehtin."
+  },
+  "roles.1.name": {
+   "h": "aee034a140e9",
+   "t": "Market Listener"
+  },
+  "roles.1.ability": {
+   "h": "8dfa4f767453",
+   "t": "Har din teen extra NPC sawaal poochho; sabse sharmila gaon waala bhi ek achhe listener se kehne ke liye ek baat aur rakhta hai."
+  },
+  "roles.1.bestFor": {
+   "h": "2237c05d5955",
+   "t": "Aise players jinhe kahaaniyan ikatthi karna aur bayaanon ka milaan karna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "101befacdd4e",
+   "t": "Tum Market Listener ho, woh dost jo logon ko apni kahaani poori karne ka mauka deta hai—chahe beech mein bell baj jaaye. Tumhara sabr tab kaam aata hai jab gaon ki pehchaani awaazein kuch theek si na lagen."
+  },
+  "roles.2.name": {
+   "h": "4991633da55d",
+   "t": "Hearth Tender"
+  },
+  "roles.2.ability": {
+   "h": "ebb315a44af1",
+   "t": "Har din ek baar, cozy cocoa aur candle ke saath break lo aur 10 Hearthwarmth restore karo."
+  },
+  "roles.2.bestFor": {
+   "h": "c502737e2e2c",
+   "t": "Aise players jo group meter ko sambhaalne ka ek aasan tareeka chahte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "da5931ba0a49",
+   "t": "Tum Hearth Tender ho, woh dost jo samajh jaata hai ki sabko cocoa, candlelight aur saans lene ke liye ek pal chahiye. Tumhari bharosemand garmahat tab kaam aati hai jab talaash thandi aur bechain karne waali jagahon tak jaati hai."
+  },
+  "roles.3.name": {
+   "h": "efdffe3d86e9",
+   "t": "Shard Keeper"
+  },
+  "roles.3.ability": {
+   "h": "51a287d055bf",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo, badalte reflections se mehfooz."
+  },
+  "roles.3.bestFor": {
+   "h": "e28c32ed9b52",
+   "t": "Aise players jinhe poore group ke liye saboot tarteeb se rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "1c7c5ac5eb0d",
+   "t": "Tum Shard Keeper ho, woh dost jo un details ko sambhaal kar rakhta hai jinhe baaki log frost aur reflections ke bhanwar mein kho sakte hain. Tumhare dhyaan se likhe notes group ko apni khojein saath rakhne mein madad karte hain."
+  },
+  "roles.4.name": {
+   "h": "84603c9bcc6e",
+   "t": "Chant Keeper"
+  },
+  "roles.4.ability": {
+   "h": "87afc9b2552e",
+   "t": "Har din ek baar, sequence ya rhythm puzzle se milne wala Hearthwarmth reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "79b5c53a32fb",
+   "t": "Aise players jinhe music aur memory challenges pasand hain."
+  },
+  "roles.4.storyRole": {
+   "h": "3bcf05482bda",
+   "t": "Tum Chant Keeper ho, woh dost jise beat yaad rehti hai aur jo sabko taal mein laata hai. Tumhari musical samajh wahan kaam aati hai jahan ek pause bhi sur jitna kuch kehta hai."
+  },
+  "roles.5.name": {
+   "h": "bb34f1b67e12",
+   "t": "Lantern Scout"
+  },
+  "roles.5.ability": {
+   "h": "2698ebd538e8",
+   "t": "Timed activities mein 20% zyada waqt pao aur har din ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "18ff737f9b3b",
+   "t": "Aise players jinhe bikhri hui jagahen explore karna aur tezi se aage badhna pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "d570ec1e0638",
+   "t": "Tum Lantern Scout ho, woh dost jo bikhre hue konon mein jhaankta hai aur dhundh ke beech se raasta dhoondh leta hai. Tumhari tez nazar aise gaon mein kaam aati hai jahan reflections kisi kamre ko dugna bhara hua dikha sakte hain."
+  },
+  "npcs.0.title": {
+   "h": "e280acf80704",
+   "t": "Workshop Keeper"
+  },
+  "npcs.0.personality": {
+   "h": "38c198cb823c",
+   "t": "Practical, meharbaan, aur apne repair kiye har toy se chupke se dil laga baithi hai."
+  },
+  "npcs.0.speechStyle": {
+   "h": "bb2e4fec8dec",
+   "t": "Chhote, seedhe jumle, phir achanak ek pyaar bhari baat: “Lo. Bas, ho gaya. Oh—aur jam se zara bachke.”"
+  },
+  "npcs.0.bio": {
+   "h": "429176cc77c9",
+   "t": "Hearthglass Repair Room mein, Mara Mothwick gaon ke toys ko theek-thaak rakhti hai aur chhote, seedhe jumlon mein baat karti hai, phir achanak “jam se zara bachke” kehkar narm pad jaati hai. Tum use shared hearth aur Christmas ki taiyaariyon ke zariye jaante ho."
+  },
+  "npcs.0.wants": {
+   "h": "eca8fc94901a",
+   "t": "Woh chahti hai ki workshop bilkul theek-thaak rahe aur har pyaara toy gaon ke Christmas get-together ke liye ready ho."
+  },
+  "npcs.1.title": {
+   "h": "6a1ba4aba433",
+   "t": "Market ki Bell-Mender"
+  },
+  "npcs.1.personality": {
+   "h": "08ddf156f4bf",
+   "t": "Uchhalti-koodti, naye ideas se bhari, aur koi bhi bell bina test kiye chhod hi nahi sakti."
+  },
+  "npcs.1.speechStyle": {
+   "h": "e1e2c2f25675",
+   "t": "Baat ke beech chhote sound effects nikaalti hai: “Ek chamakdaar ting, phir ek suspicious clunk!”"
+  },
+  "npcs.1.bio": {
+   "h": "5ffac537a057",
+   "t": "Pip Thistlewick market ki bells theek karti hai aur kisi ko bina test kiye chhod nahi sakti: baat ke beech ek chhota “ting” ya suspicious “clunk” sunne ko milega. Pip Snowbell Market Square ki purani dost hai, jahaan bells Christmas ki raunak ka hissa hain."
+  },
+  "npcs.1.wants": {
+   "h": "718a14dd2de1",
+   "t": "Pip chahti hai ki Christmas gathering ke liye market ki bells khushnuma aur chamakdaar bajen."
+  },
+  "npcs.2.title": {
+   "h": "d6775f56573f",
+   "t": "Festival Hall ki Archivist"
+  },
+  "npcs.2.personality": {
+   "h": "fb491a25d0a9",
+   "t": "Khushi-khushi har cheez ka dhyaan rakhne waali; biscuits tak par label laga deti hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "b976e00ae792",
+   "t": "Formal aur bilkul precise, har fact se pehle thoda “record ke liye”."
+  },
+  "npcs.2.bio": {
+   "h": "979c53e32533",
+   "t": "Oona Bramble Festival Hall ke records sambhalti hai, har cheez par—biscuits tak par—label lagati hai, aur aksar fact ki shuruaat “record ke liye” se karti hai. Tumhari pehli mulaqat usse hall aur uski Christmas taiyaariyon ke dauraan hui thi."
+  },
+  "npcs.2.wants": {
+   "h": "b04704396ce6",
+   "t": "Woh chahti hai ki festival ke records aur intezaam itne saaf-suthre hon ki sab gathering ka maza le saken."
+  },
+  "npcs.3.title": {
+   "h": "efc087f22811",
+   "t": "Clocktower Attic ka Automaton"
+  },
+  "npcs.3.personality": {
+   "h": "237420375d8f",
+   "t": "Ek tameezdaar, charmarata wind-up bird jo har muhavare ko bilkul literal leta hai."
+  },
+  "npcs.3.speechStyle": {
+   "h": "1db79867f669",
+   "t": "Soch-samajh kar rukta hai aur mechanical misaalein deta hai: “Main… theek se… tick kar raha hoon.”"
+  },
+  "npcs.3.bio": {
+   "h": "09673e0e2e4b",
+   "t": "Tallow clocktower attic ka ek tameezdaar, charmarata wind-up bird hai jo muhavaron ko literal leta hai aur aise rukta hai jaise apne gears ki haan ka intezaar kar raha ho. Gaon ke clockwork waale konon mein woh ek jaana-pehchaana chehra hai."
+  },
+  "npcs.3.wants": {
+   "h": "f0e55e7303eb",
+   "t": "Woh chahta hai ki achhe se tick karta rahe aur doston ke Christmas celebration mein shaamil hone ke liye ready ho."
+  },
+  "npcs.4.title": {
+   "h": "4d5f3e52a4c9",
+   "t": "Lantern-Path ka Fox"
+  },
+  "npcs.4.personality": {
+   "h": "470716cd386e",
+   "t": "Chalaak, ribbons dekhkar aasaani se dhyaan bhatak jaata hai, aur biscuit milne par raasta batane mein bada dilwaala."
+  },
+  "npcs.4.speechStyle": {
+   "h": "e106cc69840b",
+   "t": "Chhoti observations, aakhir mein dheemi awaaz mein ek “fox fact”."
+  },
+  "npcs.4.bio": {
+   "h": "8acfa9dc5c1f",
+   "t": "Nix, lantern path ka fox, chhoti observations aur dheemi awaaz mein ek “fox fact” batata hai; ribbon dekhkar kuch pal ke liye uska dhyaan bhatak sakta hai. Woh gaon aur jangal ke beech ke raaston ka purana dost hai."
+  },
+  "npcs.4.wants": {
+   "h": "5d73aa37b45e",
+   "t": "Nix chahta hai ki Christmas ke poore season mein lantern paths roshan rahen aur un par aasaani se chala ja sake."
+  },
+  "npcs.5.title": {
+   "h": "089bbaa0fd8d",
+   "t": "Lake-Candle Maker"
+  },
+  "npcs.5.personality": {
+   "h": "8859d4341e4c",
+   "t": "Naramdil, bilkul shaant, aur rozmarra ki cheezon ko chhoti si rasam bana dene ki shaukeen."
+  },
+  "npcs.5.speechStyle": {
+   "h": "5f533a523740",
+   "t": "Naram, tasveer jaisi baatein: “Chhoti si lau ko bhi pata hota hai ki ghar kis taraf hai.”"
+  },
+  "npcs.5.bio": {
+   "h": "34d3c2f9b1e3",
+   "t": "Edda Vale lake ke liye candles banati hai aur naram, tasveer jaisi baatein karti hai; uske kehne par, chhoti si lau ko bhi pata hota hai ki ghar kis taraf hai. Tumhari pehli mulaqat usse gaon ki candlelit Christmas taiyaariyon ke dauraan hui thi."
+  },
+  "npcs.5.wants": {
+   "h": "a255f7b58c76",
+   "t": "Woh chahti hai ki uski candles gathering ko garmaahat bhari, apnapan waali roshni dein."
+  },
+  "trickster.name": {
+   "h": "919ba9675fa1",
+   "t": "The Pocket Prankster"
+  },
+  "trickster.pranks.0": {
+   "h": "fb2ae9d05da1",
+   "t": "Do players ke cocoa mugs ko bilkul waise hi mugs se badal deta hai, jin par chhoti paper ki moochhein lagi hoti hain."
+  },
+  "trickster.pranks.1": {
+   "h": "5fe4dd6dca14",
+   "t": "Mitten ke shape waale footprints ka raasta chhodta hai, jo ek snowman tak jaakar khatam hota hai; snowman ke haath mein sign hai jis par likha hai “Mujhe phansaaya gaya.”"
+  },
+  "trickster.pranks.2": {
+   "h": "c6bf112960c8",
+   "t": "Dost ke boot mein ek harmless, squeaky bell laga deta hai, jo sirf tab bajti hai jab woh “shaant” kehte hain."
+  },
+  "days.0.title": {
+   "h": "bdc330cccec5",
+   "t": "Hearth ke Peechhe Wali Workshop"
+  },
+  "days.0.locationName": {
+   "h": "6d956cdc43e5",
+   "t": "Mara’s Hearthglass Repair Room"
+  },
+  "days.0.event": {
+   "h": "50bf4fecab9a",
+   "t": "Mil-jule hearth ke peeche neeli roshni ki ek daraar khulti hai; wahaan patthar garam hai, par lohe ke tools par paale ki parat jami hai. Uske paar ek toy workshop intezaar kar rahi hai, jo ulte aks mein dikh rahi hai: chhoti trains chhat se latak rahi hain, aur ek lakdi ka sipahi galat haath se salaam kar raha hai. Sabse gehre mirror mein Mara ke teen helpers—Hob, Wren aur Lottie—ke aks khade hain, bilkul sthir, haalaanki asli waale ghar par bistar mein hain. Phir ek aks pehle palkein jhapkata hai."
+  },
+  "days.0.goal": {
+   "h": "b043fe000a8a",
+   "t": "Hearth ke peeche waali workshop ko explore karo aur pata lagao ki uske bechain karne waale aks kya kar sakte hain—aur kya nahi."
+  },
+  "days.0.clue": {
+   "h": "2663972e603f",
+   "t": "Mirror mein jo bhi khada hai, woh ek copy hai. Copies thande glass par saans ke nishaan nahi chhod sakti, aur mirror se bane toys aise tukdon se jode gaye hain jo ek-doosre ke nahi hain. 3 Glass Shards ikatthe karo."
+  },
+  "days.0.twist": {
+   "h": "9d428fe39eac",
+   "t": "Jab tak tum nikalte ho, Hob, Wren aur Lottie apne bistar se gaayab ho chuke hote hain. Workshop mein unki jagah muskuraate doubles khade hain, haath bilkul sthir pakde hue; unke paas waali khidki par saans ke paale ka koi nishaan nahi hai."
+  },
+  "days.0.vote.question": {
+   "h": "5649faf33636",
+   "t": "Agli market subah se pehle group ko kya karna chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "6bfed3339759",
+   "t": "Mara ko batao aur sabke saans ke nishaan compare karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "34c013cfada4",
+   "t": "Mara thande sheeshe aur cocoa nikaalti hai; group ke paas check karne ka safe tareeka hai ki asli kaun hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "2319de7518eb",
+   "t": "Raat bhar jodiyon mein pehra do"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "f88252bb382f",
+   "t": "Doubles par tameez se nazar rakhi jaati hai, halanki ek baar-baar poochta rehta hai ki dekhne waale sahi tareeke se dekh rahe hain ya nahi."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "fadde5b58449",
+   "t": "Reflections ko ghoorne ki contest ke liye challenge karo"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "002f30edae93",
+   "t": "Contest tab tak chalta hai jab tak ek toy soldier palak nahi jhapkata. Woh wind-up toy tha, par phir bhi sab hans padte hain."
+  },
+  "days.0.activities.0.title": {
+   "h": "037a9828f3b9",
+   "t": "Alag-alag Toy Parts"
+  },
+  "days.0.activities.0.story": {
+   "h": "b0134252367b",
+   "t": "Mirror se bane toys ek saaf-suthre, par dil ko gehri bechaini dene waale dher mein bikhar gaye hain. Unke missing pieces cocoa ke dabbon, khule gears aur teacup ko topi ki tarah pehne teddy ke beech pade hain."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "9c9f2ac887a7",
+   "t": "Workshop ke bikhre samaan mein chhe naam waale toy parts dhoondo, har ek milte hi use select karo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "44e0ef0a6ec1",
+   "t": "Toote hue mirror-toys ke beech chhupi list ki saari chhe cheezein dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "e4edd60f8a6a",
+   "t": "Do players ke liye, workshop ek waqt mein ek cheez highlight karta hai aur dhoondhne ke liye extra time deta hai."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "24a1fc150e2e",
+   "t": "Chhe players ke liye, do search teams mein bant jao aur chhota shared timer khatam hone se pehle saari chhe cheezein dhoondo."
+  },
+  "days.0.activities.0.why": {
+   "h": "3757f42ed813",
+   "t": "Mirror se bane toys bikhre samaan mein pade hain. Unke ajeeb pieces se pata chal sakta hai ki yahan kya gadbad hai."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "bad18c49ff24",
+   "t": "Mara ke hearth ke peeche ulta-pulta workshop, toy shelves, paale se chamakte tools aur ek aaine se bhara hua, jo kamre ka reflection ek second der se dikhata hai."
+  },
+  "days.0.activities.1.title": {
+   "h": "dc3fe407015a",
+   "t": "Daraar Mein Chhupe Lafz"
+  },
+  "days.0.activities.1.story": {
+   "h": "ba031ff4bfab",
+   "t": "Ek message toote hue aaine se chamakta hai, glass mein letters ulte nazar aate hain, jaise workshop khud bolne ki koshish kar raha ho. Jab bhi koi nazar hataata hai, lafzon ke ird-gird paala jamne lagta hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "74f171fcabbc",
+   "t": "Cipher clue ki madad se uljhe hue message ko decode karo aur bilkul waise hi enter karo. Isse pata chalta hai ki ajeeb aakritiyan kya hain."
+  },
+  "days.0.activities.1.winText": {
+   "h": "60443253f655",
+   "t": "Toote hue aaine ka poora message decode karke enter karo."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "9e86aac4fdcb",
+   "t": "Do players ke liye, har galat koshish ke baad ek extra letter dikhao."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "4a13a70ba787",
+   "t": "Chhe players ke liye, chhoti decoding teams mein bant jao; ciphertext aur tezi se ulajhta hai, par hint dikhai deta rahega."
+  },
+  "days.0.activities.1.why": {
+   "h": "4c2a7eb62baf",
+   "t": "Toote hue glass mein ek message ulta chamakta hai, jo workshop ki aakritiyon ka apna bechain kar dene waala description deta hai."
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "ed46682874be",
+   "t": "Har lafz ko ulta padho; spaces pehle se sahi jagah par hain."
+  },
+  "days.0.activities.2.title": {
+   "h": "dcb357e21ac1",
+   "t": "Foreman ka Darr"
+  },
+  "days.0.activities.2.story": {
+   "h": "b36aed458c51",
+   "t": "Purane foreman ne workbench par ek chhoti peetal ki plate kas ke laga di hai, halanki kisi ko yaad nahi ki usne pehle kabhi ise dekha ho. Jab bhi aaina muskurata chehra dikhane ki koshish karta hai, iske letters chamak uthte hain."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "065320d85f11",
+   "t": "Paheli ka jawaab type karo: aisi cheez jise reflection sach mein imitate nahi kar sakta. Spelling ke alag versions bhi maane jaayenge."
+  },
+  "days.0.activities.2.winText": {
+   "h": "c7b51fdfeac9",
+   "t": "Us cheez ka naam batao jo reflection glass par nahi chhod sakta."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "47d1325bcb7d",
+   "t": "Do players ke liye, rhyme par sochte waqt plaque ki pehli line jalti rahegi."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "4ae311fbd360",
+   "t": "Chhe players ke liye, baari-baari se ek-ek guess do; reflection kam time deta hai, par hint zyada chamakdaar hai."
+  },
+  "days.0.activities.2.why": {
+   "h": "1e68d436fc64",
+   "t": "Foreman ki paheli zindagi ki ek seedhi si nishaani ki taraf ishara karti hai, jise udhaar ka chehra shayad copy na kar paaye."
+  },
+  "days.0.activities.2.data.riddle": {
+   "h": "50286a23e7b9",
+   "t": "Sardi chubhe toh main sheeshe ko dhundhla kar doon,\nGaram hoon, par jaldi hi gayab ho jaaun;\nUdhar ka chehra muskaan ki naqal kar sakta hai,\nPar mujhe glass par nahi chhod sakta. Main kya hoon?"
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "44802441de2f",
+   "t": "Socho ki zinda insaan thandi khidki par kya chhodta hai."
+  },
+  "days.1.title": {
+   "h": "7062b7d2e4c4",
+   "t": "Dugni Ghantiyon ka Bazaar"
+  },
+  "days.1.locationName": {
+   "h": "588a932f7f7a",
+   "t": "Snowbell Market Square"
+  },
+  "days.1.event": {
+   "h": "ee8dc51cf667",
+   "t": "Subah ki dhund market ke stalls ko itna narm kar deti hai ki har lantern oon ki topi pehne chhota chaand lagta hai. Wren ka double Pip ke bell stall ko sambhaal raha hai, Hob ka double galat haath se sign paint kar raha hai, aur Lottie ka double aisa gingerbread baant raha hai jiska taste halka sa tin jaisa hai. Pip double ko test karne ke liye Wren ka purana signal bajata hai; aakhri sur khatam hone se pehle hi woh jawaab de deta hai."
+  },
+  "days.1.recap": {
+   "h": "9e40067418c5",
+   "t": "Hearth ke peeche, workshop ke message aur ajeeb toy pieces ne chetaya tha ki aaine ki aakritiyan copies thi. Jaate waqt Hob, Wren aur Lottie gayab ho gaye the, aur unki jagah muskurate hue doubles reh gaye the, jo paas ki khidki ko dhundhla nahi karte the."
+  },
+  "days.1.goal": {
+   "h": "11f8fc369953",
+   "t": "Market ke pehchane hue tools aur awaazon se milaan karke bharosemand nishaan aur jaldi mein banayi naqal mein farq samjho."
+  },
+  "days.1.clue": {
+   "h": "9b1fa1a25beb",
+   "t": "Doubles chehre aur tools copy kar sakte hain, par zaroori waqfe ko jaldi nipta dete hain, Hob ka brush galat haath mein pakadte hain, aur saans ki paale waali dhund nahi bana sakte. 2 Glass Shards jama karo."
+  },
+  "days.1.twist": {
+   "h": "542a25a9aa1b",
+   "t": "Shaam ko, Oona ko festival ki sign-in book mein ek nayi entry milti hai—Lottie ke ghoomte hue signature jaisi, par us waqt ki jab kisi ne hearth khola bhi nahi tha. Woh ek baar hansti hai, phir sabse kehti hai ki ink mein paala toh nahi, check karo."
+  },
+  "days.1.vote.question": {
+   "h": "19763af3d874",
+   "t": "Doston ko pehle shak waale replacement ki jaanch kaise karni chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "336b69075526",
+   "t": "Oona ki sign-in book ke saath aane ke times ka milaan karo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "51b4d77e6a60",
+   "t": "Group ko ek saaf timeline milti hai aur madadgaaron ki izzat bani rehti hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "7461cf9e0313",
+   "t": "Har madadgaar se kaho ki sab milkar bell signal dobara bajaye"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "e8e3903300a7",
+   "t": "Jaldi wala waqfa saaf nazar aa jaata hai, halanki ek asli madadgaar galti se mug baja deta hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "6c60688ba609",
+   "t": "Sabko paper ki moochh pehnao, taaki copies aasani se pehchaan mein aa jaayein"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "2b18f84abd58",
+   "t": "Koi bhi zyada pehchaan mein nahi aata, par market kamaal ka funny lagta hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "134f8f7dc35a",
+   "t": "Tools Apne Owners Ko Dhoondhte Hain"
+  },
+  "days.1.activities.0.story": {
+   "h": "0f7890c3e72b",
+   "t": "Workshop crew ne apne tools mitten se dhaki table par chhod diye hain, aur doubles baar-baar galat tools utha rahe hain. Har asli helper ke paas ek aisa tool hai jo woh har din use karta hai aur jise pehchanna aasaan hai."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "dc0f1131af72",
+   "t": "Har tool ko us person ke paas drag karo jo sirf wahi use karta hai, aur saare chhe pairs match karo. Jab har tool ka sahi owner mil jaaye, tum jeet jaoge."
+  },
+  "days.1.activities.0.winText": {
+   "h": "19f47d55099c",
+   "t": "Di gayi descriptions ka use karke chhe alag pehchaan waale tools ko unke owners se match karo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "023463224a4f",
+   "t": "Do players ke liye, ek baar mein sirf chaar pairs dikhao aur jitni baar chaaho rearrange karne do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "eebccabee740",
+   "t": "Chhe players ke liye, pairs mein baanto aur alag sets match karo; shared board par extra decoy tools aur chhota timer hoga."
+  },
+  "days.1.activities.0.why": {
+   "h": "8d1c4be350bd",
+   "t": "Har helper ka roz ka tool uske owner ke paas hi hota hai, jisse group ko gaon ke jaane-pehchaane chehron ko compare karne ka practical tareeka milta hai."
+  },
+  "days.1.activities.0.data.theme": {
+   "h": "10f83fff5da9",
+   "t": "Hearthglass workshop crew aur unke aasani se pehchaan mein aane waale kaam ke tools"
+  },
+  "days.1.activities.0.data.pairs.0.a": {
+   "h": "4413e4f3eba3",
+   "t": "Pip Thistlewick"
+  },
+  "days.1.activities.0.data.pairs.0.b": {
+   "h": "72faaedde10b",
+   "t": "Bell-mender ka tuning fork"
+  },
+  "days.1.activities.0.data.pairs.1.a": {
+   "h": "af4ced7e5f08",
+   "t": "Mara Mothwick"
+  },
+  "days.1.activities.0.data.pairs.1.b": {
+   "h": "90aad4a767ff",
+   "t": "Workshop repair awl"
+  },
+  "days.1.activities.0.data.pairs.2.a": {
+   "h": "a3d84507e46f",
+   "t": "Oona Bramble"
+  },
+  "days.1.activities.0.data.pairs.2.b": {
+   "h": "34e2170f802a",
+   "t": "Festival sign-in book"
+  },
+  "days.1.activities.0.data.pairs.3.a": {
+   "h": "877f7a4a66e7",
+   "t": "Hob Fennick"
+  },
+  "days.1.activities.0.data.pairs.3.b": {
+   "h": "7f7d30800234",
+   "t": "Baayein haath se use hone wala paintbrush"
+  },
+  "days.1.activities.0.data.pairs.4.a": {
+   "h": "d2b3b331e31d",
+   "t": "Wren Ashby"
+  },
+  "days.1.activities.0.data.pairs.4.b": {
+   "h": "cc67d10da5b6",
+   "t": "Apprentice ki handbell"
+  },
+  "days.1.activities.0.data.pairs.5.a": {
+   "h": "d05aa831507c",
+   "t": "Lottie Crumb"
+  },
+  "days.1.activities.0.data.pairs.5.b": {
+   "h": "68244627cbd0",
+   "t": "Taare ke shape ka gingerbread cutter"
+  },
+  "days.1.activities.1.title": {
+   "h": "144fca268bc5",
+   "t": "Pip ka Teen-Sur Wala Signal"
+  },
+  "days.1.activities.1.story": {
+   "h": "fcd7e10e3370",
+   "t": "Pip tumhe Wren ka signal sikhata hai: chamakdaar bell notes ka ek pattern, jisme itna lamba pause hota hai ki dost jawab de sake. Wren ka double uski nakal karne ke liye betaab hai, par silence ko jaldi khatam kar deta hai."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "d2043ef4f2ca",
+   "t": "Bell pattern ko badhte hue dhyaan se suno, phir usi order mein repeat karo. Teen notes ke pattern se shuru karke chaar rounds poore karo."
+  },
+  "days.1.activities.1.winText": {
+   "h": "5f745172a92f",
+   "t": "Chaaron badhte rounds mein bell pattern sahi-sahi repeat karo."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "a68070f45718",
+   "t": "Do players ke liye, do-note pattern se shuru karo aur jawab dene se pehle har pattern ko ek baar phir suno."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "532e164a914b",
+   "t": "Chhe players ke liye, do teams mein baanto jo baari-baari rounds karein; har pattern mein ek extra note hoga aur replay ka time kam hoga."
+  },
+  "days.1.activities.1.why": {
+   "h": "40c64b258572",
+   "t": "Pip ke teen-note signal mein dost ke jawab ke liye ek pause hai; yeh chhoti si khamoshi bells jitni hi zaroori ho sakti hai."
+  },
+  "days.1.activities.2.title": {
+   "h": "ba39f7f04d8f",
+   "t": "Kisne Jaldi Jawab De Diya?"
+  },
+  "days.1.activities.2.story": {
+   "h": "55ee4fa09a85",
+   "t": "Pip ne likh liya hai ki group ne kya seekha, par doubles ne ghatnaon ka apna version jod diya hai. Din ke clues aur gaon ki jaane-pehchaane aadaton ke basis par sawaalon ke jawab do."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "02ca0b273c48",
+   "t": "Chaaron sawaalon mein se har ek ke liye ek jawab chuno. Kam se kam teen sahi jawab dekar pass ho jao."
+  },
+  "days.1.activities.2.winText": {
+   "h": "0372b37c9115",
+   "t": "Chaar mein se kam se kam teen sawaalon ke sahi jawab do."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "85fb993da1ae",
+   "t": "Do players ke liye, har sawaal mein chaar ke bajay teen choices hongi aur clues ko araam se dobara padhne ka mauka milega."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "925369ab298d",
+   "t": "Chhe players ke liye, chhote timer ke andar team ki tarah jawab do; saath mein ek extra sawaal bhi hoga."
+  },
+  "days.1.activities.2.why": {
+   "h": "2ac3ed86cce7",
+   "t": "Group ke market observations ko tab bhi sahi rehna hoga jab doubles ghatnaon ka apna version pesh karein."
+  },
+  "days.1.activities.2.data.questions.0.q": {
+   "h": "53d294b46be8",
+   "t": "Ek asli person thande sheeshe par kya nishaan chhod sakta hai jo mirror copy nahi chhod sakti?"
+  },
+  "days.1.activities.2.data.questions.0.options.0": {
+   "h": "bbf8d6e4979d",
+   "t": "Garam saans ka nishaan"
+  },
+  "days.1.activities.2.data.questions.0.options.1": {
+   "h": "037f015ae716",
+   "t": "Bell ki awaaz"
+  },
+  "days.1.activities.2.data.questions.0.options.2": {
+   "h": "538b023ce4e2",
+   "t": "Boot ka nishaan"
+  },
+  "days.1.activities.2.data.questions.0.options.3": {
+   "h": "74e2a7ffdeea",
+   "t": "Ek candle ki batti"
+  },
+  "days.1.activities.2.data.questions.0.explain": {
+   "h": "71252de56aa0",
+   "t": "Toli ne seekha ki asli dost thandi sheeshe par garam saans se dhund jama dete hain."
+  },
+  "days.1.activities.2.data.questions.1.q": {
+   "h": "02b263949141",
+   "t": "Wren ne Pip ke saath kaunsa signal use kiya?"
+  },
+  "days.1.activities.2.data.questions.1.options.0": {
+   "h": "5edb18733573",
+   "t": "Dhol ki do thaap"
+  },
+  "days.1.activities.2.data.questions.1.options.1": {
+   "h": "bf20209effca",
+   "t": "Ghanti ke teen suron ka pattern"
+  },
+  "days.1.activities.2.data.questions.1.options.2": {
+   "h": "d91b9974de35",
+   "t": "Lantern ki chamak"
+  },
+  "days.1.activities.2.data.questions.1.options.3": {
+   "h": "18ef0c0f8190",
+   "t": "Lakdi par dastak"
+  },
+  "days.1.activities.2.data.questions.1.explain": {
+   "h": "32def7260e84",
+   "t": "Pip ko apni apprentice ka teen-sur wala ghanti signal yaad hai."
+  },
+  "days.1.activities.2.data.questions.2.q": {
+   "h": "1a177a835255",
+   "t": "Wren ke double ne signal mein kya galat kiya?"
+  },
+  "days.1.activities.2.data.questions.2.options.0": {
+   "h": "fe22c2880214",
+   "t": "Unhone ghanti chhupa di"
+  },
+  "days.1.activities.2.data.questions.2.options.1": {
+   "h": "0d04e4602e68",
+   "t": "Unhone beech ka pause jaldi khatam kar diya"
+  },
+  "days.1.activities.2.data.questions.2.options.2": {
+   "h": "8df2470b4456",
+   "t": "Unhone use ulta bajaya"
+  },
+  "days.1.activities.2.data.questions.2.options.3": {
+   "h": "df12a27dedfc",
+   "t": "Unhone gaane ke bajaye kuch aur kiya"
+  },
+  "days.1.activities.2.data.questions.2.explain": {
+   "h": "773e80bf1140",
+   "t": "Copies us pause ko jaldi khatam kar dete hain jisme dost jawab de sakta hai."
+  },
+  "days.1.activities.2.data.questions.3.q": {
+   "h": "a81d34218f33",
+   "t": "Aaina pehli baar kahan dikha?"
+  },
+  "days.1.activities.2.data.questions.3.options.0": {
+   "h": "392c3459a2f7",
+   "t": "Sabke saanjhe hearth ke peeche"
+  },
+  "days.1.activities.2.data.questions.3.options.1": {
+   "h": "841cba9202bf",
+   "t": "Market ke fountain ke neeche"
+  },
+  "days.1.activities.2.data.questions.3.options.2": {
+   "h": "933b85e5daf4",
+   "t": "Jheel ki barf mein"
+  },
+  "days.1.activities.2.data.questions.3.options.3": {
+   "h": "4d29ad05405c",
+   "t": "Festival hall ke andar"
+  },
+  "days.1.activities.2.data.questions.3.explain": {
+   "h": "8f468996866e",
+   "t": "Hearth ke peeche mirror workshop ka pata chala."
+  },
+  "days.2.title": {
+   "h": "509c5b001564",
+   "t": "The Hall of Doubled Faces"
+  },
+  "days.2.locationName": {
+   "h": "7a2d5c7645f2",
+   "t": "Candlewick Festival Hall"
+  },
+  "days.2.event": {
+   "h": "e27d540c4664",
+   "t": "Festival hall candlelight se jagmaga raha hai, har khidki par frost ki lace jami hai aur har brass ornament mein ek extra chehra dikh raha hai. Teenon doubles, kandhe se kandha milakar, un portraits ke neeche muskura rahe hain jo aag ki lapton ke jhukne par fusfusate lagte hain. Oona sign-in book kholti hai: aane ka ek time kisi aise ne likha hai jo tab tak wahan pahuncha hi nahi tha."
+  },
+  "days.2.recap": {
+   "h": "0e0683b37460",
+   "t": "Snowbell Market mein, tumne workshop crew ko unke tools se match kiya aur Wren ka ghanti signal jaana, jiske pause ko uske double ne jaldi khatam kar diya. Shaam tak, Oona ko festival sign-in book mein Lottie ki likhaai mein ek shak bhari, bahut jaldi ki entry mili."
+  },
+  "days.2.goal": {
+   "h": "b7f16917d23e",
+   "t": "Hall ke records aur reflections ka use karke helpers ki baaton ko parakho aur unke nishaan ka peecha karne ki taiyaari karo."
+  },
+  "days.2.clue": {
+   "h": "c62a625533cf",
+   "t": "Doubles mirror khulne se pehle nahi aa sakte the, aur woh thande sheeshe par dhund nahi jama sakte. Sign-in book aur jaldi khatam kiya gaya ghanti ka pause unka bhed khol dete hain; asli Hob, Wren aur Lottie ne ek nishaan chhoda hai jo upar mirror observatory tak jaata hai. 2 Glass Shards ikattha karo."
+  },
+  "days.2.twist": {
+   "h": "ef924064a27f",
+   "t": "Hall ka sabse bada portrait apne frame mein ghoomta hai aur Hob, Wren aur Lottie ko chaandi ke sheeshe ki deewar ke peeche sote hue dikhata hai. Lottie, abhi bhi so rahi hai, ek chhota sa sign uthaaye hue hai: “Please knock politely.”"
+  },
+  "days.2.vote.question": {
+   "h": "81d63927c199",
+   "t": "Toli ko kal observatory mein kya le jaana chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "58c5fd78242f",
+   "t": "Sign-in book aur test karne ke liye thanda sheesha le jao"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "414b0c569a76",
+   "t": "Oona ka saboot aur saans se frost jamane wala test toli ke saath surakshit safar karenge."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "f1b77067a2d5",
+   "t": "Pip ki ghanti le jao aur pause chhodne ki practice karo"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "1c0df05b75ea",
+   "t": "Toli ke paas ek bharosemand rhythm hoga jisse woh ek-doosre ko pehchaan sakegi."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "1cac94771f5d",
+   "t": "Portrait ko raasta poochhne ke liye le jao"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "5959517f8276",
+   "t": "Woh tab tak madad karne se mana karta hai jab tak koi uska frame saaf na kare; toli hansate hue aisa karti hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "f93e5052acbb",
+   "t": "Copies Gino"
+  },
+  "days.2.activities.0.story": {
+   "h": "f5ea52c20e9f",
+   "t": "Portrait gallery par aisa jaadu kiya gaya hai ki woh toy-soldier reflections se bhar jaati hai, sabke chehron par teenon doubles wali muskaan hai. Mirror copies gino, original portraits mein paint kiye gaye asli chehre nahi."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "5b33b1b91826",
+   "t": "Portraits aur reflections ke beech toy-soldier copies gino. Ornaments ko nazarandaaz karo."
+  },
+  "days.2.activities.0.winText": {
+   "h": "77eb4ca7e783",
+   "t": "Gallery mein mirror copies ki bilkul sahi ginti daalo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "a2bf611e3924",
+   "t": "Do players ke liye, pehle scan ke baad har portrait frame ko highlight karo aur ginti ke liye extra time do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "607169d4c09d",
+   "t": "Chhe players ke liye, gallery ko sections mein baanto, har section alag gino aur chhote timer ke andar totals jodo."
+  },
+  "days.2.activities.0.why": {
+   "h": "c04383598cbb",
+   "t": "Portrait gallery reflected figures se bhar jaati hai, isliye dhyaan se ginna zaroori hai taaki extra chehron ko asli painted chehron se alag pehchaan sako."
+  },
+  "days.2.activities.0.data.question": {
+   "h": "6cc058625cde",
+   "t": "Portraits aur unke reflections ke beech kitni toy-soldier mirror copies chhupi hain?"
+  },
+  "days.2.activities.1.title": {
+   "h": "0bc8e3380832",
+   "t": "Namumkin Aane Ka Order"
+  },
+  "days.2.activities.1.story": {
+   "h": "d6292550f356",
+   "t": "Oona pehli raat ke asli arrival notes ko ek line mein lagaati hai. Jaise hi hearth khola gaya, mirror jaag utha, isliye jo bhi usse pehle wahan hone ka daawa karega, woh phas jaayega."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "a3cd66dbbb42",
+   "t": "Har note par likhe clock time ke hisaab se arrival notes ko sabse pehle se sabse aakhir tak lagao."
+  },
+  "days.2.activities.1.winText": {
+   "h": "91fada9786e9",
+   "t": "Saare chhe arrivals ko sabse pehle se sabse aakhir tak order karo."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "d7fc36ce06c4",
+   "t": "Do players ke liye, chaar arrival notes use karo aur sabse pehle wale time ko starting anchor ke roop mein dikhao."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "1943137cbff8",
+   "t": "Chhe players ke liye, aath notes use karo, jinmein namumkin times wali decoy copies bhi hon, aur timer chhota rakho."
+  },
+  "days.2.activities.1.why": {
+   "h": "3658f4633a92",
+   "t": "Oona ke arrival notes ek timeline dete hain, jise group hall mein kiye gaye daawon se milaakar check kar sakta hai."
+  },
+  "days.2.activities.1.data.prompt": {
+   "h": "95bae62b6213",
+   "t": "Pehli raat ke recorded arrivals ko har note par likhe clock time ke hisaab se sabse pehle se sabse aakhir tak lagao."
+  },
+  "days.2.activities.2.title": {
+   "h": "748ee8c45ca9",
+   "t": "Ek Daawa Zyada"
+  },
+  "days.2.activities.2.story": {
+   "h": "8d1f619c79f8",
+   "t": "Crew ke teen log aur ek muskurata hua double us raat ke baare mein bayaan dete hain jab mirror khula tha. Teen bayaan sign-in book aur breath-frost test se match karte hain; ek daawa chupke se dono se takraata hai."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "ef45b4d8a030",
+   "t": "Chaar mein se ek jhooth pakdo. Copy glass par breath-frost nahi chhod sakti."
+  },
+  "days.2.activities.2.winText": {
+   "h": "fba6d53da477",
+   "t": "Us ek bayaan ko pehchaano jo sign-in timeline aur breath-frost rule se takraata hai."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "f788d3afa366",
+   "t": "Do players ke liye, clues ko ek baar dhyaan se dobara padhne ke baad jhootha bayaan underline kiya jaata hai."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "39a086bcba96",
+   "t": "Chhe players ke liye, do sachche bayaan aur jodo aur discussion timer chhota rakho; bilkul ek bayaan jhootha rahega."
+  },
+  "days.2.activities.2.why": {
+   "h": "0baf9ce89765",
+   "t": "Candlelight wale hall mein ek bayaan baaki clues se match nahi karta, aur group ko tay karna hoga ki kis bayaan ko dobara dhyaan se dekhna chahiye."
+  },
+  "days.2.activities.2.data.suspects.0.statement": {
+   "h": "a1a0ecc84d92",
+   "t": "Maine 5:40 par hearth workshop khola, aur meri saans se lohe ki khidki dhundhli ho gayi."
+  },
+  "days.2.activities.2.data.suspects.1.statement": {
+   "h": "2f9e7cb77948",
+   "t": "Main 5:50 par aaya, aur bell signal ke suron ke beech ek pause tha."
+  },
+  "days.2.activities.2.data.suspects.2.statement": {
+   "h": "2de400d11eee",
+   "t": "Maine 6:05 par sign in kiya, jab workshop ka mirror pehle hi khola ja chuka tha."
+  },
+  "days.2.activities.2.data.suspects.3.statement": {
+   "h": "fbde2b24b7cf",
+   "t": "Maine 5:30 par sign in kiya, kisi ke hearth kholne se pehle, aur khidki par breath-frost chhoda."
+  },
+  "days.2.activities.2.data.reveal": {
+   "h": "b212d384bace",
+   "t": "Mirror tabhi jaaga jab Mara ne 5:40 par hearth khola, aur asli Lottie 6:50 par aayi—matlab 5:30 par kisi ne sign in nahi kiya. Double breath-frost chhodne ka daawa bhi karta hai, jo copies kabhi nahi kar sakti. Asli Lottie glass ke peeche kahin hai."
+  },
+  "days.3.title": {
+   "h": "64015f7555ba",
+   "t": "Ulta Observatory"
+  },
+  "days.3.locationName": {
+   "h": "9264af9789b2",
+   "t": "The Mirror Observatory Attic"
+  },
+  "days.3.event": {
+   "h": "037444e7880e",
+   "t": "Clocktower ke upar, observatory ka brass dome hara aurora reflect karta hai, jabki baahar ka aasmaan neela-kaala aur baadalon se bhara hai. Telescope ki jagah ek mirror door khada hai, jo doosri taraf barf se dhake courtyard mein Hob, Wren aur Lottie ko sota hua dikhata hai. Tallow apne squeaky left foot ko wind karta hai, barf mein aadhi dabi silver key ki taraf ishara karta hai, aur dheere se kehta hai, “Please floor ko mat jagana.”"
+  },
+  "days.3.recap": {
+   "h": "b3d16534b635",
+   "t": "Candlewick Festival Hall mein, arrival notes aur breath-frost test ne Lottie ke double ko benaqaab kar diya. Ek portrait mein teen asli helpers silver glass ke peeche soye hue dikhe, aur nishaan upar observatory ki taraf jaa raha tha."
+  },
+  "days.3.goal": {
+   "h": "2e47de06c0a9",
+   "t": "Ulte observatory se surakshit raasta dhoondo aur silver barrier ke paar soye hue helpers tak pahuncho."
+  },
+  "days.3.clue": {
+   "h": "2795321ddfd3",
+   "t": "Asli helpers barrier ke peeche surakshit so rahe hain. Silver key courtyard gate kholti hai, aur salve—pinecone, candle ember, snowflake—mirror ko itna narm karti hai ki un tak pahuncha ja sake. 2 Glass Shards ikattha karo."
+  },
+  "days.3.twist": {
+   "h": "b6dde233a632",
+   "t": "Barrier transparent ho jaata hai, aur Hob, Wren aur Lottie harmless silver snow ki kambal ke neeche simte hue dikhte hain. Unke kharraate Wren ke bell signal jaisa hi teen-sur ka pattern banaate hain, pause samet; Hob har teesri saans par ek chhoti si squeak karta hai."
+  },
+  "days.3.vote.question": {
+   "h": "ef75c3c3c1ff",
+   "t": "Kal sabko ghar laane ke liye group ko kaise taiyaari karni chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "48d310a16f33",
+   "t": "Key, salve aur ek garam kambal le jao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "8cc326aab5ac",
+   "t": "Soye hue helpers ka pyaar se swaagat hoga aur barrier ke paas dhyaan se jaaya jaayega."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "5a97d5217512",
+   "t": "Workshop ka chant saath milkar practice karo"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "b42040c2e563",
+   "t": "Group ki lay mirror door ko sthir karti hai aur sabka hausla badhaati hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "395b0517f9d8",
+   "t": "Soye hue helpers ko glass ke paar se cocoa do"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "9fcd69cc2920",
+   "t": "Mugs mirror ko dhundhli si pyari blur se dhak dete hain; koi use peeta nahi, par gesture ki qadr hoti hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "4f7a17525754",
+   "t": "Wapas Ghoomte Corridors"
+  },
+  "days.3.activities.0.story": {
+   "h": "c60fac9ad04d",
+   "t": "Mirrored corridors kagaz ke khilone ki tarah mudkar tumhe tumhare apne footprints tak wapas le aate hain, jab tak tum soye hue helpers tak jaane wala raasta na dhoond lo. Door ke aakhir mein chamber ka darwaaza chhote neele chaand ki tarah chamakta hai."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "d6373f88303a",
+   "t": "Asli helpers ko jahan rakha gaya hai, us chamber tak pahunchne ke liye 9-by-9 mirrored maze se raasta banao. Chamber entrance par pahunchte hi tum jeet jaate ho."
+  },
+  "days.3.activities.0.winText": {
+   "h": "0974b27ad576",
+   "t": "Mirrored corridor maze ke aakhir mein chamber door tak pahuncho."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "7ab3edb04f71",
+   "t": "Do players ke liye, visible path hint aur extra time ke saath 7-by-7 maze use karo."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "813720c2cdfb",
+   "t": "Chhe players ke liye, alag routes par race karti do teams aur shorter timer ke saath 11-by-11 maze use karo."
+  },
+  "days.3.activities.0.why": {
+   "h": "90b5504c4dad",
+   "t": "Observatory ke mirrored corridors ghoom kar khud par hi laut aate hain, isliye raasta dhoondhne se group helpers ke aur kareeb pahunchta hai."
+  },
+  "days.3.activities.0.data.goalName": {
+   "h": "f938f64ed181",
+   "t": "Sote Hue Helpers ka Chamber"
+  },
+  "days.3.activities.1.title": {
+   "h": "18170d9aa6db",
+   "t": "Courtyard ki Silver Key"
+  },
+  "days.3.activities.1.story": {
+   "h": "a1bbd9e9f0fb",
+   "t": "Ulta courtyard barf se dhaka hai, aur mirror-world ki hawa har snowdrift se laapata doston ke naam fusfuswati hai. Kahin neeche silver key chhupi hai; marked shards se koi nuksaan nahi hoga, par woh tumhe courtyard ke kinaare wapas bhej denge."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "8ec26854fca3",
+   "t": "6-by-6 snow grid mein tiles tap karke marked mirror shards se bachte hue silver key dhoondo. Key milte hi tum jeet jaoge."
+  },
+  "days.3.activities.1.winText": {
+   "h": "c0a11718b4ba",
+   "t": "Shard tile chune bina, barf mein dabi silver key dhoondo."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "ecef699995aa",
+   "t": "Do players ke liye, kam hazards aur ek free safe reveal ke saath 5-by-5 grid use karo."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "56bb81fb74dd",
+   "t": "Chhe players ke liye, zyada hazards, alag search teams aur shorter timer ke saath 7-by-7 grid use karo."
+  },
+  "days.3.activities.1.why": {
+   "h": "e8a8e17aa74d",
+   "t": "Courtyard ki barf ke neeche kahin silver key hai, aur aage ke gate ke liye uski zaroorat hogi."
+  },
+  "days.3.activities.1.data.treasureName": {
+   "h": "2cca162d6c34",
+   "t": "Silver Key"
+  },
+  "days.3.activities.2.title": {
+   "h": "f391dd417d2d",
+   "t": "Silver Barrier ke liye Salve"
+  },
+  "days.3.activities.2.story": {
+   "h": "2f0c28484c8e",
+   "t": "Courtyard mein ek note par teen ingredients ke naam hain jo barrier ko tode bina naram kar denge. Baaki bottles lalchaati hain, chamakdaar hain, aur unmein se zyaadatar se peppermint ki khushboo aati hai—which, Tallow kehta hai, koi qualification nahi hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "0ebf14f78504",
+   "t": "Note ke clues se match karne wale teen ingredients chuno. Koi decoy nahi."
+  },
+  "days.3.activities.2.winText": {
+   "h": "5ae82809fc03",
+   "t": "Note mein bataye gaye theek teen ingredients select karo, aur kuch bhi nahi."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "29eaa473cb7a",
+   "t": "Do players ke liye, note ke teen clues ek-ek karke dikhao aur doosri baar selection karne do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "c5eb98b69e0b",
+   "t": "Chhe players ke liye, do aur decoy ingredients jodo aur shorter timer mein chuno."
+  },
+  "days.3.activities.2.why": {
+   "h": "fa9d45815fd8",
+   "t": "Barrier ke note mein ek gentle mixture ka zikr hai jo silver ko tode bina naram kar sakta hai."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "ee270591a2aa",
+   "t": "Note kehta hai: “Evergreen se giri hui koi cheez chuno, candle ki bachi hui garam chingari, aur aasman se aaya ek khamosh crystal.”"
+  },
+  "days.3.activities.2.data.clue": {
+   "h": "e28614d5a06a",
+   "t": "Evergreen ka cone; candle ki garam chingari; girta hua sky crystal."
+  },
+  "days.4.title": {
+   "h": "6a31ce85dfc7",
+   "t": "Glass Lake par Jamaavda"
+  },
+  "days.4.locationName": {
+   "h": "d71ea31ba934",
+   "t": "Moonbell Lake aur Mirror Seal"
+  },
+  "days.4.event": {
+   "h": "e74d5d11598c",
+   "t": "Tower ke neeche lake par aasman itna saaf hai ki barf ke neeche aur uske upar, dono jagah taare dikh rahe hain—jaise gaon ko do aasman mil gaye hon. Hob, Wren aur Lottie mirror gate ke andar jaag uthte hain, jabki tumhare dost Mara, Pip aur Oona ke saath ek garamjoshi bhara ghera banate hain; unke paas key, salve aur bell ka sabr bhara intezaar hai. Aaj raat, reflection ya toh ghar ka darwaaza ban sakta hai—or phir aisa darwaaza jo hamesha ke liye band rahe."
+  },
+  "days.4.recap": {
+   "h": "0a875291dede",
+   "t": "Observatory mein, tumhe courtyard ki key mili aur pata chala ki kaunse ingredients barrier ko naram kar sakte hain. Sote hue helpers kaanch ke paar dikh rahe the, unke kharraate ek jaani-pehchaani teen suron ki dhun mein goonj rahe the."
+  },
+  "days.4.goal": {
+   "h": "277f7d3bcfa1",
+   "t": "Helpers ko ghar le chalo, group ki rhythm ko ek saath milao, aur mirror ke saamne ek swaagat bhara waada karo."
+  },
+  "days.4.clue": {
+   "h": "6a440c78784f",
+   "t": "Aakhri Glass Shard ko seal mein fit kar diya gaya hai. Raasta, chant aur sabka milkar kiya hua waada mirror ko asli workshop ke saath align kar dete hain; helpers surakshit ghar ja sakte hain, aur reflection ko kisi ko phansaaye bina band kiya ja sakta hai."
+  },
+  "days.4.twist": {
+   "h": "b9550a8c4c9b",
+   "t": "Mirror aakhri baar halka sa dagmagata hai, phir tham jaata hai. Hob, Wren aur Lottie asli barf par qadam rakhte hain, aur thand ki bhaap ke bade-bade baadal chhodte hain. Unke doubles be-zarar silver glitter ban kar pighal jaate hain; ek glittery toy soldier paper ki moochh pehne reh jaata hai, jise banane ki baat koi nahi maanta."
+  },
+  "days.4.vote.question": {
+   "h": "5b7dc9f75ceb",
+   "t": "Ab jab sab ghar aa gaye hain, dost kaise jashn manayein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "bdd901bae49f",
+   "t": "Sabke liye Christmas ki daawat shuru karo aur har helper ka swaagat karo"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "79f4c1fd458c",
+   "t": "Workshop ke darwaaze khule rehte hain, cocoa behne lagta hai, aur laut aaye dost jamaavde mein shaamil ho jaate hain."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "fe7253bfc117",
+   "t": "Supper se pehle lantern ki roshni mein lake par dance karo"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "ebec377ea13b",
+   "t": "Sab double stars ke neeche dance karte hain; Tallow ka squeaky foot shaam ka sabse zyada farmaaish kiya gaya instrument ban jaata hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "744815f91686",
+   "t": "Mirror ke saath ek aakhri stare-down karo"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "23a169f590e6",
+   "t": "Woh bilkul nahi hilta. Dost khud ko winner ghoshit karte hain aur cookies khane andar chale jaate hain."
+  },
+  "days.4.activities.0.title": {
+   "h": "6f21c96c1d00",
+   "t": "Ghar Jaane ke Raaste"
+  },
+  "days.4.activities.0.story": {
+   "h": "b1f6f7228a6a",
+   "t": "Workshop gate se ghar ki taraf wale kinaare tak ek chamakta hua raasta jodna hoga, jahan barf ke us paar ke kinaare par teen helpers intezaar kar rahe hain. Mirror tiles pairon ke neeche ghoomte hain, par raaste ko ghar ki taraf mod sakte ho."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "6aeda4e7ca6c",
+   "t": "5-by-5 ice grid par tiles ko ghumao ya slide karo, taaki mirror workshop gate se helpers ke kinaare tak raasta jud jaaye."
+  },
+  "days.4.activities.0.winText": {
+   "h": "b8593a62df1f",
+   "t": "Ek hi lagataar ice path se mirror gate ko helpers ke kinaare se jodo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "6244e8c5bd6a",
+   "t": "Do players ke liye, 4-by-4 grid use karo aur starting hint ke taur par ek connected path tile reveal karo."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "468b22fbddba",
+   "t": "Chhe players ke liye, 6-by-6 grid use karo aur use teen sections mein baanto, har team ke liye ek, chhote timer ke saath."
+  },
+  "days.4.activities.0.why": {
+   "h": "99f0815f7f81",
+   "t": "Mirror tiles ko workshop gate se baraf ke paar intezaar kar rahe helpers tak saaf raaste banane chahiye."
+  },
+  "days.4.activities.0.data.from": {
+   "h": "0cfb0b4e138b",
+   "t": "Mirror Workshop Gate"
+  },
+  "days.4.activities.0.data.to": {
+   "h": "b2a7f0b8fb78",
+   "t": "Hob, Wren aur Lottie ghar waale kinaare par"
+  },
+  "days.4.activities.1.title": {
+   "h": "82de21146619",
+   "t": "Purani Workshop ki Dhun"
+  },
+  "days.4.activities.1.story": {
+   "h": "06cd24be3f94",
+   "t": "Seal us rhythm ko sunta hai jisse helpers milkar toys banate the: ek steady beat, ek rest, phir ek bright finish. Edda candle snuffer se beat pakadti hai, jabki Tallow ka baaya pair rest par bilkul sahi waqt pe cheekhta hai."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "2e96a5f0adb3",
+   "t": "Workshop ki dhun ko 100 BPM par tap karo."
+  },
+  "days.4.activities.1.winText": {
+   "h": "4be98cc5331e",
+   "t": "“Mittens on the Mantel” ke 12 beats mein se kam se kam 9 par tap karo."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "655a58230778",
+   "t": "Do players ke liye, dhun ko 85 BPM tak dheema karo aur 12 mein se 8 beats zaroori rakho."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "bb5608df0d7a",
+   "t": "Chhe players ke liye, baari-baari se tapping pairs banao; dhun 110 BPM tak tez hogi aur 12 mein se 10 beats zaroori honge."
+  },
+  "days.4.activities.1.why": {
+   "h": "74e758e384ff",
+   "t": "Purani workshop ki dhun laut rahe helpers aur mirror seal ko follow karne ke liye ek shared rhythm deti hai."
+  },
+  "days.4.activities.1.data.song": {
+   "h": "40b5226b6919",
+   "t": "Mittens on the Mantel"
+  },
+  "days.4.activities.2.title": {
+   "h": "c31b32a4c16b",
+   "t": "Mirror ke Paas Ek Vaada"
+  },
+  "days.4.activities.2.story": {
+   "h": "780cdd788063",
+   "t": "Aakhri silver line baraf ke paar intezaar kar rahi hai, moonlight ke neeche ribbon ki tarah chamakti hui. Woh password nahi maangti; woh poochti hai ki ajeeb raat khatam hone ke baad tum kaise dost banoge."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "82983599bb31",
+   "t": "Asli helpers se ek vaada likho: unka ghar par swagat karo, dosti ya Christmas ka zikr karo, workshop ko saath rakho."
+  },
+  "days.4.activities.2.winText": {
+   "h": "2ecb254bc701",
+   "t": "Helpers ka ghar par swagat karne aur Christmas par dosti ka jashn manane wala, 8 ya usse zyada words ka vaada likho."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "4a7489bef85f",
+   "t": "Do players ke liye, milkar kam se kam 5 words likho aur ek zaroori theme use karo: swagat, dosti, ya Christmas."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "c7e365f46d69",
+   "t": "Chhe players ke liye, har dost chhote timer ke andar shared vaade mein ek phrase jodega; taiyaar toast 12 ya usse zyada words ka hona chahiye."
+  },
+  "days.4.activities.2.why": {
+   "h": "fb2d54397d6b",
+   "t": "Aakhri line doston se aisa vaada karne ko kehti hai jo helpers ka unke beech wapas swagat kare."
+  },
+  "days.4.activities.2.data.prompt": {
+   "h": "c57072104fa3",
+   "t": "Helpers se vaada karo ki woh tumhare saath apne hain, aur workshop ko doston ke haathon banaya hua ek future do."
+  },
+  "days.4.activities.2.data.criteria": {
+   "h": "1f8608601880",
+   "t": "Garamjoshi bhara, swagat karta vaada; dosti ya Christmas ka saaf zikr ho; helpers ko safe aur apnaya hua mehsoos karaye."
+  },
+  "finale.winText": {
+   "h": "208d50832a96",
+   "t": "Seal ek halki, chamakdaar chime ke saath baraf mein jam jaata hai. Hob, Wren aur Lottie ghar aa gaye hain, mirror ab copies nahi bana sakta, aur Hearthglass ke dost workshop mein saath Christmas manate hain—cocoa, Lottie ki asli gingerbread aur duniya ke sabse tedhe-medhe cookies baantte hue, jinka sabne kabhi na kabhi bachav kiya hai."
+  },
+  "finale.softLoseText": {
+   "h": "63a402600f7c",
+   "t": "Seal tik jaata hai, par aakhri note thoda tedha padta hai. Sab wapas aa gaye hain aur safe ghar par hain; mirror halki si enchanted roshni mein rehta hai, isliye dost us par parda latka dete hain aur extra lanterns ke saath Christmas feast jaari rakhte hain, aur vaada karte hain ki agle saal milkar use tune karenge."
+  },
+  "rewards.0": {
+   "h": "ed7b9f737213",
+   "t": "Glass-Glow Lantern: ek teal lantern jismein chhote-chhote mirror ke flecks dheere-dheere tairte hain."
+  },
+  "rewards.1": {
+   "h": "c74632d929c2",
+   "t": "Hearthglass Scarf: gehra neela muffler, jiske kinaare chamakti frost thread se saje hain."
+  },
+  "rewards.2": {
+   "h": "d8828f232f6f",
+   "t": "Silver-Speckled Cocoa Mug: isse bhaap uthkar chhoti si bell ki shape banati hai."
+  }
+ }
+}

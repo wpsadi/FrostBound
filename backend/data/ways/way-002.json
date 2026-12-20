@@ -1,0 +1,850 @@
+{
+  "id": 2,
+  "title": "The Vanishing Lantern Map",
+  "theme": "light",
+  "tagline": "Five snowy days, eighteen map scraps, and one very artsy wrapping emergency.",
+  "setting": {
+    "name": "Birchwater Cabin",
+    "description": "A lakeside log cabin at the edge of Whispering Pines, where frost feathers the windows, cocoa steams in striped mugs, and paper lanterns sway beside the door. Every Christmas, Grandma Ivy’s hand-painted map guides the friends along a forest trail to gifts tucked at nine lantern stops."
+  },
+  "hook": "For thirty years, Grandma Ivy’s watercolour map has hung above Birchwater Cabin’s mantel, its nine little lanterns leading friends to their Christmas gifts. On the first morning of the Lantern Walk, the frame is empty; only a corner clings to a candy cane, and a strip of shiny tape glints on the rug. Soon map scraps begin turning up in the strangest places, from the craft table to the frozen lake. The friends have five days to piece the map back together—and discover why someone used a beloved painting as wrapping paper.",
+  "premise": {
+    "who": "You and your friends gather at Birchwater Cabin for your Christmas Lantern Walk, where Grandma Ivy’s hand-painted map has guided you to gifts for thirty years. This morning, the frame is empty—and cocoa-fuelled detective work beats standing around looking at the mantel.",
+    "stakes": "If the map stays in pieces, your familiar Christmas trail to the gifts may be lost. The gifts will still be there, but the friends’ cherished walk—and a bit of Grandma Ivy’s history—deserves better than guesswork by flashlight.",
+    "goal": "Across five snowy days, gather the scattered map pieces, restore the lantern trail, and learn how the painting ended up in the wrapping pile. Then follow the route together and make room for a new Christmas memory."
+  },
+  "cast": [
+    {
+      "name": "Tomas Vale",
+      "who": "A market visitor whose account of the craft-table afternoon becomes one piece of the group’s timeline."
+    }
+  ],
+  "palette": {
+    "sky": "#A9C7D8",
+    "accent": "#B94135",
+    "glow": "#F6C85F"
+  },
+  "meter": {
+    "name": "Glow Meter",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Map Pieces",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-lantern-keeper",
+      "name": "The Lantern Keeper",
+      "ability": "Once per day, light a lantern to reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Patient explorers who love noticing small details.",
+      "storyRole": "You’re the friend who checks that a lantern is ready before anyone steps into the dark. Your patient eye for small details matters when the trail and its scattered clues need careful attention."
+    },
+    {
+      "id": "the-storyteller",
+      "name": "The Storyteller",
+      "ability": "Ask family members three extra memory questions each day.",
+      "abilityKind": "chatter",
+      "emoji": "📖",
+      "bestFor": "Friends who draw out the best stories.",
+      "storyRole": "You’re the group’s gentle question-asker, the one who can turn a family anecdote into a proper fireside story. That knack matters when Grandma Ivy and the others have memories to share."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Glow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The team’s warm-hearted morale booster.",
+      "storyRole": "You’re the friend who notices when cold fingers and tired spirits are getting the better of the investigation. A warm mug and a well-timed pause help keep everyone together."
+    },
+    {
+      "id": "the-cartographer",
+      "name": "The Cartographer",
+      "ability": "Pin a private note or photo of any map clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "🧭",
+      "bestFor": "Spatial puzzlers who like keeping every detail in view.",
+      "storyRole": "You’re the map-minded friend who likes every useful detail where the group can see it. That habit matters when scraps, routes, and sketches need to make sense side by side."
+    },
+    {
+      "id": "the-riddler",
+      "name": "The Riddler",
+      "ability": "Double the Glow reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "❓",
+      "bestFor": "Word lovers and quick pattern-spotters.",
+      "storyRole": "You’re the word-lover who hears a pattern hiding in a rhyme, a rhythm, or a catch. Your knack matters when the trail speaks in symbols instead of plain directions."
+    },
+    {
+      "id": "the-forager",
+      "name": "The Forager",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧤",
+      "bestFor": "Action players who never leave a snowbank unsearched.",
+      "storyRole": "You’re the friend who checks under the mitten pile and then the snowbank, just in case. That restless eye matters when small map pieces and other easy-to-miss details turn up in unexpected places."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Cousin and Ornament Enthusiast",
+      "personality": "Earnest, impulsive, and proud of every lopsided paper snowflake.",
+      "speechStyle": "Fast, enthusiastic, and full of 'Ta-da!'",
+      "knowledge": "Pip borrowed the zig-zag scissors for paper snowflakes, and later wrapped gifts in a pretty old painting.",
+      "secret": "Pip thought the map was spare decorative paper and wanted to make the gifts look special.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Pip, your cousin, turns every ornament into a small celebration and delivers each one with a rapid-fire “Ta-da!” You’ll find Pip wherever ribbon, glitter, or an ambitious paper snowflake has taken over.",
+      "wants": "Pip wants the Christmas decorations to look special and hopes the craft table can survive the season with at least one clear patch.",
+      "look": {
+        "kind": "human",
+        "primary": "#D66B50",
+        "secondary": "#F2D27D",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mara-bell",
+      "name": "Mara Bell",
+      "title": "Neighbour and Bell-Mender",
+      "personality": "Practical, observant, and secretly delighted by gossip.",
+      "speechStyle": "Crisp little sentences; often says, 'Well, that’s a clue.'",
+      "knowledge": "Saw the craft drawer open on the first morning and remembers the dock wind blowing paper scraps towards the ice.",
+      "secret": "She borrowed the cabin’s brass bell and forgot to return it until the next day.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Your neighbour Mara Bell mends bells with practical care and keeps her sentences crisp; “Well, that’s a clue” is a favourite. At the market, she’s as likely to notice the clock as the gossip.",
+      "wants": "Mara wants the neighbours’ Christmas preparations to run smoothly, with the market bustle kept cheerful rather than chaotic.",
+      "look": {
+        "kind": "human",
+        "primary": "#457B68",
+        "secondary": "#E2B35B",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "edda-pine",
+      "name": "Edda Pine",
+      "title": "Forest Guide",
+      "personality": "Quietly funny, deeply knowledgeable about trails, and fond of dramatic pauses.",
+      "speechStyle": "Soft and thoughtful, with the occasional pine-tree pun.",
+      "knowledge": "The map’s trail has nine stops; its third riddle points to the Old Pine.",
+      "secret": "She once moved a trail lantern three steps to the left so a curious fox would stop nudging it.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Edda Pine is the forest guide you can ask about trails, and she lets a thoughtful pause do half the talking. Her occasional pine-tree pun tends to arrive just when the path gets quiet.",
+      "wants": "Edda wants everyone to enjoy the winter trails safely and leave the pines with their mittens—and their sense of direction.",
+      "look": {
+        "kind": "human",
+        "primary": "#577B4D",
+        "secondary": "#CFD8C0",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "ollie-reed",
+      "name": "Ollie Reed",
+      "title": "Dockside Ice-Fisher",
+      "personality": "Patient, easily distracted by interesting knots, and generous with cocoa.",
+      "speechStyle": "Long pauses, then a cheerful 'There it is.'",
+      "knowledge": "The ice scraps came from a bag of gift-wrap off-cuts, not from under the lake.",
+      "secret": "He tucked his bright red boots beside the ice-fishing hut, where they became a suspicious-looking clue.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Down at Birchwater Dock, ice-fisher Ollie Reed is patient with a fishing line and generous with cocoa from his thermos. A long pause often ends with his cheerful, “There it is.”",
+      "wants": "Ollie wants a peaceful day by the lake and enough warm cocoa to share when the cold starts bargaining for everyone’s toes.",
+      "look": {
+        "kind": "human",
+        "primary": "#6487A5",
+        "secondary": "#F0E2C7",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "grandma-ivy",
+      "name": "Grandma Ivy",
+      "title": "Map Painter and Family Historian",
+      "personality": "Warm, wry, and happiest when everyone is telling a story at once.",
+      "speechStyle": "Gentle observations and affectionate teasing.",
+      "knowledge": "The map was painted with nine lantern stops and a little compass rose; the clean zig-zag cuts came from craft scissors.",
+      "secret": "She left a blank corner on purpose, hoping the friends would add a new stop of their own.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Grandma Ivy, your family’s map painter and historian, gathers everyone’s stories with gentle teasing and a warm eye for a good detail. Around the cabin, she’s happiest when several voices share the same room.",
+      "wants": "Grandma Ivy wants the friends to enjoy their Christmas traditions together and keep the family stories alive around the cabin.",
+      "look": {
+        "kind": "human",
+        "primary": "#9673A0",
+        "secondary": "#E8D9A9",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "button",
+      "name": "Button",
+      "title": "The Neighbour’s Snowman",
+      "personality": "A snowman with a carrot nose, excellent scarf taste, and no known talent for keeping secrets.",
+      "speechStyle": "Silent, but somehow expressive; leans dramatically in the wind.",
+      "knowledge": "The last map pieces are tucked into Button’s scarf, tied there by Pip.",
+      "secret": "Button’s scarf is actually a spare of Grandma Ivy’s, borrowed for the winter.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Button is the neighbour’s snowman, a silent presence with a carrot nose and a scarf that leans dramatically whenever the wind gets theatrical. You’ll spot Button near the forest trail.",
+      "wants": "Button’s Christmas wish is hard to ask about, but a well-fitted scarf and a little shelter from the gusts seem like reasonable comforts.",
+      "look": {
+        "kind": "snowman",
+        "primary": "#E5F0F1",
+        "secondary": "#B94135",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Harmless Helpful Hand",
+    "pranks": [
+      "Hide one map piece in a safe, silly spot 'for later,' then reveal it with a flourish at the finale.",
+      "Add a tiny fake lantern sticker to a map scrap; confess before it can mislead the final trail.",
+      "Leave a cocoa-mug-shaped snow angel beside a clue."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Frame",
+      "zone": "cottage",
+      "locationName": "Birchwater Cabin’s Hearth Room",
+      "ambience": "morning",
+      "event": "The frame above the mantel is empty, its glass still warm from the fire and its brass hooks swinging gently. A corner of watercolour paper clings to a candy cane, while shiny tape curls on the rug like a very small silver snake. Outside, snow presses its nose to the frosted windows; inside, the friends begin a careful, cocoa-fuelled search.",
+      "goal": "Search Birchwater Cabin, follow the tape through its rooms, and study Grandma Ivy’s map portrait to start piecing together what is missing.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Cabin Search",
+          "kind": "hidden",
+          "story": "The cabin is full of mittens, mugs, and holiday clutter—but four map scraps have slipped among them. A dusting of glitter leads from the hearth to the window seat.",
+          "instructions": "Find the four named map scraps hidden among the room’s objects. Tap each scrap when you spot it.",
+          "winText": "Find all four map scraps.",
+          "scale2": "Two players get a sparkle hint after 60 seconds.",
+          "scale6": "Each player searches one room, with one scrap in each.",
+          "meterReward": 12,
+          "why": "With the frame empty and holiday clutter everywhere, a careful cabin search may turn up the first pieces of Grandma Ivy’s map.",
+          "data": {
+            "room": "Hearth Room",
+            "items": [
+              {
+                "name": "Candy-cane corner",
+                "asset": "candycane"
+              },
+              {
+                "name": "Blue-lantern scrap",
+                "asset": "map"
+              },
+              {
+                "name": "Pine-tree scrap",
+                "asset": "map"
+              },
+              {
+                "name": "Compass-rose scrap",
+                "asset": "map"
+              },
+              {
+                "name": "Striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "Brass key",
+                "asset": "key"
+              },
+              {
+                "name": "Storybook",
+                "asset": "book"
+              },
+              {
+                "name": "Wool scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Snow globe",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "Candle",
+                "asset": "candle"
+              }
+            ],
+            "required": 4
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Tape Trail",
+          "kind": "route",
+          "story": "Silver tape marks a route through the cabin, but the doors only open in one direction: follow the arrows and don’t double back. Each floorboard squeaks a different note.",
+          "instructions": "Rotate and slide the tiles to link the first room to the last, following the one-way arrows. No backtracking.",
+          "winText": "Connect the Hearth Room to the Window Nook and follow the tape trail.",
+          "scale2": "The route has six rooms and extra time.",
+          "scale6": "Two teams solve separate halves of a ten-room route, then connect them.",
+          "meterReward": 10,
+          "why": "The silver tape curls across the cabin like a trail of breadcrumbs, and following it may show where the morning’s activity led.",
+          "data": {
+            "gridSize": 4,
+            "from": "Hearth Room",
+            "to": "Window Nook"
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Grandma’s Gallery",
+          "kind": "quiz",
+          "story": "Grandma Ivy opens an old photograph of the map. The picture shows a blue lake, nine lanterns, and a compass rose whose north point looks suspiciously like a carrot. Beside it, the scraps from the search show neat zig-zag edges.",
+          "instructions": "Study the map portrait, then answer the questions about its colours, symbols, and stops.",
+          "winText": "Answer at least four questions correctly.",
+          "scale2": "Two players get 30 seconds to study the picture.",
+          "scale6": "The group answers ten questions instead of six.",
+          "meterReward": 12,
+          "why": "Grandma Ivy’s old map portrait gives the friends a clear picture of the lanterns and symbols they are trying to restore.",
+          "data": {
+            "questions": [
+              {
+                "q": "How many lantern stops are marked on the map?",
+                "options": [
+                  "Seven",
+                  "Eight",
+                  "Nine",
+                  "Ten"
+                ],
+                "answer": 2,
+                "explain": "Grandma Ivy’s map has nine lantern stops."
+              },
+              {
+                "q": "What colour is the lake in the old painting?",
+                "options": [
+                  "Blue",
+                  "Red",
+                  "Gold",
+                  "Violet"
+                ],
+                "answer": 0,
+                "explain": "The lake is painted blue."
+              },
+              {
+                "q": "Which symbol marks the map’s direction?",
+                "options": [
+                  "A bell",
+                  "A compass rose",
+                  "A mitten",
+                  "A snowman"
+                ],
+                "answer": 1,
+                "explain": "The map has a compass rose."
+              },
+              {
+                "q": "What is unusual about the scraps’ edges?",
+                "options": [
+                  "They are singed",
+                  "They are zig-zag cut",
+                  "They are wet",
+                  "They are scalloped"
+                ],
+                "answer": 1,
+                "explain": "The clean edges match zig-zag craft scissors."
+              },
+              {
+                "q": "Where was one corner found?",
+                "options": [
+                  "On a candy cane",
+                  "In a boot",
+                  "Under the lake",
+                  "Inside a mug"
+                ],
+                "answer": 0,
+                "explain": "A map corner was stuck to a candy cane."
+              },
+              {
+                "q": "What hangs ready by the cabin door?",
+                "options": [
+                  "Paper lanterns",
+                  "Copper pots",
+                  "Wind chimes",
+                  "Fishing nets"
+                ],
+                "answer": 0,
+                "explain": "A dozen paper lanterns are ready for the walk."
+              }
+            ],
+            "passRatio": 0.67
+          }
+        }
+      ],
+      "clue": "The map pieces were cut cleanly with zig-zag craft scissors; they were not torn by an animal. Grandma Ivy confirms the original map has nine lantern stops.",
+      "twist": "The craft drawer is standing open, and the zig-zag scissors are missing. A faint sparkle of silver tape leads towards the kitchen.",
+      "vote": {
+        "question": "What should the friends do before searching farther?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check the craft drawer carefully",
+            "outcome": "They note which tools are missing without disturbing any clues.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the tape trail together",
+            "outcome": "The group finds the route’s first turn and keeps its spirits up.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Accuse the candy cane",
+            "outcome": "The candy cane is interrogated. It remains deliciously unhelpful.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Craft Table",
+      "zone": "market",
+      "locationName": "Pinebell Market’s Ornament Stall",
+      "ambience": "afternoon",
+      "event": "Pip and the neighbours arrive for ornament-making, and the market’s craft table is already buried under ribbon, glitter, and one alarming amount of glue. Painted map colours peek from a paper chain draped over the stall; a bell jingles every time someone bumps the table. Pip’s paper snowflake has six points, seven glitter dots, and the confidence of a royal portrait.",
+      "recap": "The cabin search found map scraps, and Grandma Ivy confirmed that her map has nine lantern stops. The scraps have clean zig-zag edges; the craft drawer is open, the scissors are missing, and a sparkle of silver tape leads towards the kitchen.",
+      "goal": "Compare the craft-table ornaments and visitors’ accounts, then gather what the market can tell you about the scattered map scraps.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Paper Chain Memory",
+          "kind": "sequence",
+          "story": "A paper chain tangles around the scissors’ empty hook. Remember the ornament-chime pattern to identify the map-coloured links without pulling the whole chain apart.",
+          "instructions": "Listen to the growing pattern of ornament chimes, then repeat it in order. Each successful round frees a map-coloured link.",
+          "winText": "Repeat the pattern through all rounds and free three coloured links.",
+          "scale2": "Two players start with a shorter pattern and fewer rounds.",
+          "scale6": "Two teams try separate chains and compare their freed links.",
+          "meterReward": 14,
+          "why": "Map-coloured links are tangled in the ornament chain, and freeing them could add useful pieces to the group’s collection.",
+          "data": {
+            "instrument": "ornaments",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Ornament Copycat",
+          "kind": "sketch",
+          "story": "Grandma Ivy’s map border has a tiny repeating pattern: gold lantern, blue dot, red ribbon, gold lantern. Pip has made a bauble to match, though the glitter is currently winning.",
+          "instructions": "Draw a bauble with the map-border pattern: gold lantern, blue dot, red ribbon, repeating in that order.",
+          "winText": "The group’s baubles match at least 60% of the pattern features.",
+          "scale2": "Two players use a simpler three-feature reference.",
+          "scale6": "Everyone draws, then the team votes on the closest match.",
+          "meterReward": 10,
+          "why": "Recreating the familiar border pattern helps everyone recognise the painted details when the map scraps turn up elsewhere.",
+          "data": {
+            "subject": "A round Christmas bauble decorated with Grandma Ivy’s map-border pattern",
+            "features": [
+              "round bauble shape",
+              "gold lantern",
+              "blue dot",
+              "red ribbon",
+              "repeating pattern in the correct order"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Who Holds the Scissors?",
+          "kind": "fib",
+          "story": "Five visitors offer their scissors alibis while the market clock ticks above the stall. Mara remembers the clock struck three while Pip was making snowflakes; one visitor’s timing cannot be right.",
+          "instructions": "Find the one false statement. Clock clue: the craft session began at three, when Mara saw Pip snipping snowflakes with the zig-zag scissors.",
+          "winText": "Spot the visitor whose statement conflicts with the clock and the known timeline.",
+          "scale2": "Two players question three visitors; the contradictory alibi is still included.",
+          "scale6": "All six players vote secretly before discussing the alibis.",
+          "meterReward": 14,
+          "why": "The visitors’ accounts and the market clock can help the friends understand who was where during the craft session.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip",
+                "statement": "I used the zig-zag scissors for paper snowflakes after the clock struck three.",
+                "isLie": false
+              },
+              {
+                "name": "Mara Bell",
+                "statement": "I saw Pip and Tomas Vale side by side at the craft table when the clock struck three.",
+                "isLie": false
+              },
+              {
+                "name": "Ollie Reed",
+                "statement": "I was at the dock at three; I came to the market after the clock struck four.",
+                "isLie": false
+              },
+              {
+                "name": "Edda Pine",
+                "statement": "I was guiding a walk at three, and reached the market just before four.",
+                "isLie": false
+              },
+              {
+                "name": "Tomas Vale",
+                "statement": "I left the market at half past two, before the craft table opened at three.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Mara saw Pip and Tomas together at the craft table when the clock struck three. Tomas claims he left at half past two, before the table opened, so his timeline cannot be right. Pip did borrow the scissors, but only for snowflakes."
+          }
+        }
+      ],
+      "clue": "Pip had the zig-zag scissors for paper snowflakes, as Pip said. A few map-coloured scraps have blown from a gift-wrap off-cut bag towards the lake.",
+      "twist": "A fresh gust sends one map piece skimming across the frozen lake. It stops just beyond the dock, trapped beneath a skin of clear ice.",
+      "vote": {
+        "question": "How should the group handle Pip’s scissors borrowing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip to show the snowflakes",
+            "outcome": "The snowflakes confirm the zig-zag cuts and Pip relaxes enough to explain the craft-table mess.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the gift-wrap scraps together",
+            "outcome": "They find a blue-and-gold off-cut in the bag and add it to the shared board.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Challenge the market clock to a race",
+            "outcome": "Everyone loses to the clock, including the one person who tried to negotiate.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Frozen Lake",
+      "zone": "lake",
+      "locationName": "Birchwater Dock and Mirror Ice",
+      "ambience": "afternoon",
+      "event": "The frozen lake shines like a glass mirror, with coloured scraps glimmering beneath its clear edge. Ollie sets up an ice-fishing hut and pours cocoa from a dented thermos; its steam curls around the fishing line. Boots and pinecones tumble down the snowy bank whenever the breeze nudges the old rack.",
+      "recap": "At the market, the friends freed map-coloured links, studied Grandma Ivy’s border pattern, and compared the visitors’ timelines. Some painted off-cuts have blown towards the lake, where a map piece now sits beyond the dock beneath clear ice.",
+      "goal": "Search the lake’s edge and match the map’s lantern symbols to trail stops so the friends can make sense of the next stretch.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Ice Fishing for Scraps",
+          "kind": "catch",
+          "story": "Glowing paper scraps bob up through the ice-fishing hole, mixed with boots and pinecones that have blown down the bank. Ollie says the trick is to watch the line, not the cocoa.",
+          "instructions": "Catch the glowing map scraps as they fall and avoid the boots and pinecones. Together, reel in thirty scraps before time runs out.",
+          "winText": "Catch thirty map scraps as a team without collecting the falling decoys.",
+          "scale2": "Two players have two minutes.",
+          "scale6": "Use three fishing holes and switch players after each catch.",
+          "meterReward": 15,
+          "why": "Gift-wrap scraps are bobbing near the ice-fishing hole, so Ollie’s dockside setup offers a chance to bring useful pieces back safely.",
+          "data": {
+            "catchItem": "map",
+            "avoidItem": "boot",
+            "target": 30,
+            "seconds": 90
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Skating Figures",
+          "kind": "match",
+          "story": "The map’s painted lantern symbols show through the ice like little stained-glass windows. Match each symbol to the stop it marks before the group’s skates turn the lake into a scribble.",
+          "instructions": "Match each painted lantern symbol to its named trail stop. Trace each figure on the ice as you connect the pairs.",
+          "winText": "Match all four lantern symbols to their correct stops.",
+          "scale2": "Two players trace three pairs.",
+          "scale6": "Play as a relay: each player traces one part of a pair.",
+          "meterReward": 12,
+          "why": "Matching the lantern symbols to their trail stops can turn familiar painted marks into a route the group can follow.",
+          "data": {
+            "theme": "Lantern symbols and trail stops",
+            "pairs": [
+              {
+                "a": "Pine-needle lantern",
+                "b": "Old Pine"
+              },
+              {
+                "a": "Blue-wave lantern",
+                "b": "Birchwater Dock"
+              },
+              {
+                "a": "Bell-shaped lantern",
+                "b": "Pinebell Market"
+              },
+              {
+                "a": "Little-roof lantern",
+                "b": "Birchwater Cabin"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Riddle of Stop Three",
+          "kind": "riddle",
+          "story": "Grandma Ivy’s third lantern symbol is a small pine tree, painted beside the clearest patch of lake ice. Its riddle is written in the old looping hand: “I have needles but cannot sew.”",
+          "instructions": "Type the answer to the riddle. You have three guesses; think of something evergreen rather than something in a sewing basket.",
+          "winText": "Name the third lantern’s stop within three guesses.",
+          "scale2": "The Riddler’s hint is free.",
+          "scale6": "Make one team guess together.",
+          "meterReward": 10,
+          "why": "The third lantern’s old riddle connects the map’s painted symbols to a real place along the winter trail.",
+          "data": {
+            "riddle": "I have needles but cannot sew. I wear snow like a coat, and I stand where lanterns glow. What am I?",
+            "answer": "old pine",
+            "accept": [
+              "old pine",
+              "pine tree",
+              "pine",
+              "evergreen",
+              "the old pine"
+            ],
+            "hint": "Think of a tree with needles."
+          }
+        }
+      ],
+      "clue": "Ollie recognises the paper scraps as gift-wrap off-cuts blown from a bag near the dock. The wind scattered them across the ice; they were not hidden beneath it.",
+      "twist": "The off-cut bag belongs to whoever wrapped gifts early. Back at the cabin, the friends look at the present pile—and notice three parcels wrapped in a familiar watercolour pattern.",
+      "vote": {
+        "question": "What should the friends investigate first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Compare the lake scraps with the wrapped gifts",
+            "outcome": "The colours and brushstrokes match, giving the group a clear lead for tomorrow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Ollie about the wind and the bag",
+            "outcome": "Ollie draws a little wind arrow on the board and offers the last of his cocoa.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Challenge a pinecone to a skating race",
+            "outcome": "The pinecone wins by staying still. The friends laugh, but lose a little time.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "All Wrapped Up",
+      "zone": "cottage",
+      "locationName": "Birchwater Cabin’s Present Nook",
+      "ambience": "dusk",
+      "event": "Under the tree, three presents are wrapped in paper painted with the map’s familiar blue hills and gold lanterns. The tree lights blink on the satin ribbon, while the fireplace makes the parcel shadows wobble like tiny dancing mountains. Pip’s smile grows very small when Grandma Ivy recognises her own brushstrokes.",
+      "recap": "At the lake, the friends identified the third stop and learned that the scraps had blown from a gift-wrap bag. Back at the cabin, three presents showed familiar watercolour patterns, giving the group a new reason to inspect the wrapping.",
+      "goal": "Carefully recover the pieces from the present nook, assemble as much of Grandma Ivy’s trail as you can, and speak kindly with Pip.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Careful Unwrap",
+          "kind": "dig",
+          "story": "Three parcels hide map pieces beneath their wrapping. The tape is stuck fast, and one careless tug could tear the painted paper.",
+          "instructions": "Tap through the snowy parcels to uncover the hidden map piece. Avoid the hazard tiles and handle each wrapping layer gently.",
+          "winText": "Find the hidden map piece without tearing the wrapping.",
+          "scale2": "Two players search fewer parcels and get more time.",
+          "scale6": "Split into three pairs, each carefully searching a parcel.",
+          "meterReward": 14,
+          "why": "Three painted parcels sit beneath the tree, and careful unwrapping may recover map pieces without damaging the paper.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "map",
+            "treasureName": "Map piece",
+            "hazards": 4
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Patchwork Assembly",
+          "kind": "sort",
+          "story": "The shared board is covered with map fragments, pencil marks, and a cocoa ring shaped almost exactly like a compass rose. Connect the pieces by matching their edges to restore the trail.",
+          "instructions": "Order the fragments from the cabin to the final stop, matching each edge. Use the trail notes to place them.",
+          "winText": "Restore seven or more lantern stops.",
+          "scale2": "Two players begin with the outer edges already placed.",
+          "scale6": "Each player owns a map quadrant; talk through the connections to join them.",
+          "meterReward": 16,
+          "why": "Putting the collected fragments together gives the friends a clearer route and shows which parts still need attention.",
+          "data": {
+            "prompt": "Put the seven stops in trail order, starting at the Cabin Door. Birch Gate is the first stop after the door; the Old Pine is stop three (the riddle stop); Foxglove Bend comes straight after the Old Pine; the Frozen Brook comes before Bellpost Hill; Lantern Arch is the last stop before the Gift Glade.",
+            "items": [
+              "Cabin Door",
+              "Birch Gate",
+              "Old Pine",
+              "Foxglove Bend",
+              "Frozen Brook",
+              "Bellpost Hill",
+              "Lantern Arch"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Pip’s Gentle Confession",
+          "kind": "pitch",
+          "story": "Pip sits beside the tree, twisting a ribbon while the fire crackles. Gentle questions make it easier to explain how the wrapping began and where the last pieces went.",
+          "instructions": "Write a short, kind dialogue asking Pip what was wrapped, why that paper, and where the rest went. Keep it warm and curious.",
+          "winText": "Learn three facts without scolding: Pip ran out of paper, mistook the painting for spare, and gave the rest to the snowman as a scarf.",
+          "scale2": "Two players can take turns asking one question each, with an example gentle opener.",
+          "scale6": "Each player contributes one kind question before the group responds.",
+          "meterReward": 12,
+          "why": "A warm conversation with Pip can help the group understand the wrapping mishap and what should happen next.",
+          "data": {
+            "prompt": "Ask Pip gently about the wrapping, the choice of paper, and the last map pieces.",
+            "criteria": "The dialogue is kind and non-accusatory, establishes that Pip ran out of wrapping paper, learns Pip thought the painting was spare paper, and discovers the last pieces were tied to the neighbour’s snowman as a scarf.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "Pip ran out of wrapping paper, found the “pretty old painting,” and wrapped the gifts with it as a surprise. Pip tied the last two map pieces to the neighbour’s snowman as a scarf.",
+      "twist": "The restored board shows seven stops clearly, but two lanterns are still missing. From the window, Button the snowman leans in the wind with a scarf whose hem is suspiciously lumpy.",
+      "vote": {
+        "question": "How should the friends approach Pip and Button’s scarf?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Thank Pip, then ask to borrow the scarf",
+            "outcome": "Pip beams with relief and agrees to help return every piece.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Prepare a cheerful carol distraction for tomorrow",
+            "outcome": "The friends pick a tune and practise softly by the fire.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Button to hand over the scarf",
+            "outcome": "Button remains a snowman, but gives a very persuasive sideways lean.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Lantern Walk",
+      "zone": "forest",
+      "locationName": "Whispering Pines Gift Glade Trail",
+      "ambience": "aurora",
+      "event": "At dusk, the friends light the paper lanterns; warm gold shines through their painted panes as the northern lights ripple over the pines. A carol begins by Button’s snowman, whose scarf flutters like a very festive flag. Pip helps slip the last map scraps free, and the trail opens ahead towards the Gift Glade.",
+      "recap": "The friends pieced together much of the trail and learned how the painted paper became gift wrap. The last two map pieces are still away from the board, while Button’s scarf waits outside in the wind.",
+      "goal": "Recover the remaining pieces, follow the restored lantern trail to the Gift Glade, and share a Christmas toast with Grandma Ivy.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Snowman Scarf Rescue",
+          "kind": "rhythm",
+          "story": "Button’s scarf is tied in a very fine knot around the last map scraps. The neighbour is nearby, so the friends plan a merry carol while Pip carefully swaps the scarf for a real one.",
+          "instructions": "Tap along to the carol’s beat to keep the neighbour distracted while the map pieces are rescued.",
+          "winText": "Keep time for enough beats to finish the scarf swap before the carol ends.",
+          "scale2": "Two players get 60 seconds for the song.",
+          "scale6": "A three-person carol choir keeps the beat while the others rescue the scraps.",
+          "meterReward": 16,
+          "why": "A cheerful carol gives Pip a merry moment to help with the scarf while the friends work to retrieve the last map pieces.",
+          "data": {
+            "song": "Lanterns Bright, Cocoa Warm",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Lantern Stops",
+          "kind": "maze",
+          "story": "The restored map leads through a snowy forest maze, past branches dusted white and lanterns swaying on their hooks. The Gift Glade waits where the nine lights meet.",
+          "instructions": "Walk the maze by following the restored trail from the Birch Gate to the Gift Glade. Keep to the connected path and reach the goal.",
+          "winText": "Reach the Gift Glade, lighting at least seven of the nine lantern stops along the way.",
+          "scale2": "The trail has a little extra room between turns and more time.",
+          "scale6": "Split into two teams to explore alternate branches, then guide everyone to the shared goal.",
+          "meterReward": 18,
+          "why": "The restored trail is the friends’ guide through the snowy pines towards the gifts waiting at the end of their Christmas walk.",
+          "data": {
+            "size": 9,
+            "goalName": "Gift Glade",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to Grandma Ivy",
+          "kind": "pitch",
+          "story": "At the final stop, gifts wait beneath the oldest pine, each wrapped in paper that Pip has promised to replace next year. Grandma Ivy’s map has one blank corner left, just large enough for a new memory.",
+          "instructions": "Write a one-line toast to Grandma Ivy: the map, the friends or the Lantern Walk. Every toast goes on the restored map.",
+          "winText": "Everyone adds a one-line toast to the map.",
+          "scale2": "Two players may write their toast together.",
+          "scale6": "Each player adds a toast, then the group chooses one to read aloud.",
+          "meterReward": 12,
+          "why": "A toast gives everyone a chance to celebrate Grandma Ivy’s map and the shared Christmas walk it has brought back to life.",
+          "data": {
+            "prompt": "Write a one-line Christmas toast to Grandma Ivy for the Lantern Walk.",
+            "criteria": "The toast is warm, celebratory, and mentions Grandma Ivy, the friends, the map, or the Lantern Walk.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The last pieces were tucked into Button’s scarf, placed there by Pip. With the scraps returned, the map’s nine lantern stops are whole again.",
+      "twist": "Grandma Ivy paints one new stop in the blank corner: “Pip’s Wrapping Station.” Pip promises to use proper paper next year, though everyone reserves the right to inspect the craft drawer.",
+      "vote": {
+        "question": "What should the friends add to the blank corner for next year?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A new lantern stop called Pip’s Wrapping Station",
+            "outcome": "Grandma Ivy paints the new stop, and Pip gets to choose its lantern colour.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "A tiny cocoa mug beside the Gift Glade",
+            "outcome": "The map gains a warm little mug, and Ollie contributes the first cocoa recipe.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "A portrait of Button wearing two scarves",
+            "outcome": "Button receives a second scarf in the painting and looks extremely pleased.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With at least seven lantern stops restored and the Glow Meter at 70 or more, the friends follow Grandma Ivy’s map to the Gift Glade. They find every gift, welcome Pip’s new map stop, and toast the friends who turned a wrapping mishap into a Lantern Walk to remember.",
+    "softLoseText": "If the Glow Meter is below 70 or fewer than seven stops are ready, the friends take a shorter trail by flashlight. Every gift is still found, Grandma Ivy calls it “an adventure,” and the group earns the Lost but Merry badge."
+  },
+  "rewards": [
+    "Paper Lantern ornament",
+    "Taped-Map wall decoration for Birchwater Cabin",
+    "Trailblazer badge",
+    "Pip companion cosmetic",
+    "Golden Compass ornament for finding all 18 map pieces"
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "id": 87,
+  "title": "The Ice Queen’s Riddle",
+  "theme": "dark",
+  "tagline": "Five riddles. One old hurt. A Christmas gathering stubborn enough to thaw a heart.",
+  "setting": {
+    "name": "Gloamglass Village",
+    "description": "A close-knit mountain village of slate roofs, warm windows, and friends who make Christmas together. Its old skating pavilion, bell tower, and winding lanes are now veiled in blue frost and whispering fog."
+  },
+  "hook": "On the first evening of the village’s Christmas gathering, a woman in a crown of clear ice steps from the fog and freezes every street but the friends gathered in the square. She calls herself the Ice Queen, hangs a riddle on the bell post, and promises one riddle each day until the village remembers what it chose to forget. Her magic has left the townsfolk safe but frozen in place, like figures in a snow globe; no one is hurt, though several look deeply unimpressed. Five days remain before the friends’ candlelit gathering, and the Queen’s riddles point towards a Christmas betrayal, an unsent apology, and a heart-shaped lantern that still remembers both.",
+  "premise": {
+    "who": "You and your friends are gathered for Christmas in Gloamglass Village, where slate roofs and warm windows now hide beneath blue frost and whispering fog. A crowned stranger has left you free to move—and a riddle at the bell post.",
+    "stakes": "The townsfolk are frozen safely in place, and the village’s candlelit Christmas gathering is only five days away. If the frost holds, the friends who make this celebration together may have to keep it by lantern-light and memory.",
+    "goal": "Over five days, follow the Queen’s riddles through the village, piece together an old hurt, and help the friends find a way forward. Keep warmth and goodwill alive as you work towards a Christmas gathering everyone can share."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#101A3A",
+    "accent": "#6956A6",
+    "glow": "#8FF4E6"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Riddle Shards",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, your lantern reveals a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who enjoy untangling riddles and noticing small details.",
+      "storyRole": "You’re the friend who angles a lantern towards the detail everyone else nearly misses. In a village of fog, frost and riddles, your steady curiosity helps the group look twice."
+    },
+    {
+      "id": "parlour-listener",
+      "name": "Parlour Listener",
+      "ability": "Your patient questions earn three extra NPC questions per day.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Friends who love talking to characters and comparing stories.",
+      "storyRole": "You’re the friend who lets a pause finish before asking the kind of question that opens a conversation. With several village voices to hear, your patience helps the group listen well."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once per day, share a cosy or brave break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "🫖",
+      "bestFor": "Friends who keep the group steady when the fog gets dramatic.",
+      "storyRole": "You’re the friend who notices when everyone is getting chilly, quiet or theatrically dramatic about the fog. Your knack for making a cosy pause helps the group keep its courage and kindness."
+    },
+    {
+      "id": "keepsake-keeper",
+      "name": "Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Friends who collect evidence and remember what everyone said.",
+      "storyRole": "You’re the friend who remembers where the note was found and who said what beside the lanterns. As the village’s old story comes together, your careful eye helps the group hold on to what matters."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the Hearthwarmth reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with sharp ears, steady fingers, and a fondness for musical puzzles.",
+      "storyRole": "You’re the friend who can pick a rhythm out of a jumble of chimes and keep the rest of the group in time. That ear is welcome wherever the village’s bells have something to say."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Friends who like searching every corner and taking the lead.",
+      "storyRole": "You’re the friend happiest taking the first look down a misty lane and checking the corners everyone else missed. With a village full of winding paths, your sense of direction keeps the group moving together."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "The Ice Queen",
+      "personality": "Proud, lonely, and more tender than she wants anyone to notice.",
+      "speechStyle": "Speaks in neat rhyming couplets; breaks into plain speech when flustered.",
+      "knowledge": "Her riddles describe a friendship, a betrayal at the old pavilion, and the steps needed to make things right.",
+      "secret": "She was once Mara Vale, a village friend who left after her Christmas song was claimed as someone else’s. The cold magic grew around her hurt; she never intended to frighten anyone.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Mara Vell, who calls herself the Ice Queen, wears a clear-ice crown that catches the lantern glow like a tiny frozen chandelier. She steps from the fog into the friends’ Christmas gathering with a riddle and a voice that likes its rhymes tidy.",
+      "wants": "This Christmas, she wants the village to remember what it chose to forget and to take her riddles seriously—even if she pretends not to care whether anyone does.",
+      "look": {
+        "kind": "human",
+        "primary": "#C5E8F4",
+        "secondary": "#443C75",
+        "accessory": "crown"
+      }
+    },
+    {
+      "id": "ivo-bellweather",
+      "name": "Ivo Bellweather",
+      "title": "The Bell Keeper",
+      "personality": "Cheerfully fussy, devoted to punctuality, and easily distracted by his own jingling keys.",
+      "speechStyle": "Begins every explanation with “Strictly speaking,” then wanders into a very specific anecdote.",
+      "knowledge": "He knows the old pavilion chimes and remembers who stood where at the Christmas gathering years ago.",
+      "secret": "He secretly oils the bell clappers with cinnamon-scented wax because he thinks a bell should smell festive.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "At the village bell tower, Ivo Bellweather keeps time with a jingle of keys and begins nearly every explanation, “Strictly speaking…” He knows the friends from the close-knit village and has a punctual answer for almost anything, eventually.",
+      "wants": "He wants the Christmas gathering to run on time, the bells to sound properly, and everyone to appreciate that a schedule can be festive.",
+      "look": {
+        "kind": "human",
+        "primary": "#A87547",
+        "secondary": "#E7C86B",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nessa-quill",
+      "name": "Nessa Quill",
+      "title": "The Market Bookbinder",
+      "personality": "Quick-witted, observant, and incapable of leaving a crooked label uncorrected.",
+      "speechStyle": "Dry little asides; calls everyone “dear witness,” even when asking about muffins.",
+      "knowledge": "She remembers the Queen’s first riddle and can identify the old handwriting on the pavilion keepsake.",
+      "secret": "She once borrowed Mara’s songbook without asking and still has it wrapped beneath her market counter.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Nessa Quill binds books at the market and corrects crooked labels with the air of someone rescuing civilisation one letter at a time. She knows the friends around the village stalls and calls even muffin-seekers “dear witness.”",
+      "wants": "This Christmas, she wants the market in order and the village’s stories told clearly, with no labels left tilting at an alarming angle.",
+      "look": {
+        "kind": "human",
+        "primary": "#497C87",
+        "secondary": "#E7D8C2",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Pavilion Magpie",
+      "personality": "Nosy, shiny-object obsessed, and unexpectedly good at spotting patterns.",
+      "speechStyle": "Repeats the last interesting word, then adds “excellent” whether or not it is.",
+      "knowledge": "Pip saw the old gathering from the rafters and remembers a red ribbon, a dropped songbook, and a hurried departure.",
+      "secret": "The bird has been collecting loose buttons and has hidden a truly unreasonable number inside a mitten.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Pip, the Pavilion Magpie, keeps watch around Moonlace Lake Pavilion and has a keen eye for anything shiny. The friends may hear Pip repeat an interesting word, then add “excellent,” with unwavering confidence.",
+      "wants": "Pip wants an interesting Christmas, a good view of the pavilion, and—if fortune allows—something bright to admire.",
+      "look": {
+        "kind": "animal",
+        "primary": "#343B4A",
+        "secondary": "#A8DCE2",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "The Cottage Caretaker",
+      "personality": "Kind, practical, and brave enough to admit when she has made a mess.",
+      "speechStyle": "Gentle and direct; offers tea before difficult truths.",
+      "knowledge": "She knows whose apology was written, why it was never sent, and what Mara needs to hear now.",
+      "secret": "Tamsin took credit for Mara’s Christmas song at the old gathering, then let Mara leave believing the friendship meant less to everyone than it did. She has kept the apology letter for years.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Tamsin Reed tends Ashglass Cottage, where the friends find her ready with practical help and, before difficult conversations, an offer of tea. Her gentle, direct manner makes even a frosty room feel a little more welcoming.",
+      "wants": "She wants the cottage warm, the tea hot, and everyone gathered round the table before the snow closes the lanes.",
+      "look": {
+        "kind": "human",
+        "primary": "#7E4E58",
+        "secondary": "#C8AA81",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Button Bandit",
+    "pranks": [
+      "Harmlessly swaps two friends’ mittens, then leaves them side by side with a note: “A close match!”",
+      "Adds a tiny paper crown to a mug of cocoa and insists it is now the guest of honour.",
+      "Arranges pinecones in a very serious-looking circle around a single cookie.",
+      "Replaces a clue-board label with “Definitely Not A Clue,” then puts the real label back."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The First Riddle",
+      "zone": "market",
+      "locationName": "Bellpost Square",
+      "ambience": "fog",
+      "event": "Fog spills between the market stalls, turning every lantern into a blurry gold moon. The village freezes in a glittering hush; a baker is caught mid-yawn, and one snow-dusted bun remains suspended inches above a tray. A woman in a clear-ice crown pins a verse to the bell post: “I’m lost when pride speaks louder than care; find me, and warmth may enter there.”",
+      "goal": "Gather at Bellpost Square, meet the Queen’s first riddle, and search the frosted market for a way onward.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "What the Frost Took",
+          "kind": "riddle",
+          "story": "The first verse curls at the edges as if it is trying to hide its own answer. The Queen watches from the fog, pretending not to hope you solve it.",
+          "instructions": "Read the riddle and type the thing the frost has taken from the village. You can discuss together before submitting one answer.",
+          "winText": "Solve the riddle to name what the frost took.",
+          "scale2": "With two players, the verse stays visible and you may request one shared reread.",
+          "scale6": "With six players, split into pairs to suggest answers, then choose one together.",
+          "meterReward": 8,
+          "why": "The verse at the bell post sets the group’s first question and gives the Queen a chance to see whether anyone will answer.",
+          "data": {
+            "riddle": "I have no lock, yet pride can close me tight; I grow when shared and fade when friends take flight. What am I?",
+            "answer": "friendship",
+            "accept": [
+              "friendship",
+              "a friendship",
+              "trust",
+              "togetherness"
+            ],
+            "hint": "It is something between people, not something you can hold in one hand."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Market Under Glass",
+          "kind": "hidden",
+          "story": "Frost has sealed the stalls, but a few objects glimmer beneath it: the last traces of the street before the fog arrived. Search carefully; the market’s bunting is still trying to wave.",
+          "instructions": "Search the 3D market scene and collect the named objects hidden among the iced-over stalls. Find at least five to complete the search.",
+          "winText": "Find at least five of the hidden objects: a bell, a mitten, a note, a lantern, a key, and a pinecone.",
+          "scale2": "With two players, show six objects and give extra search time.",
+          "scale6": "With six players, split into three pairs; add two decoy clutter objects and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "The iced-over stalls preserve small traces of the village just before the fog arrived, making this market worth searching closely.",
+          "data": {
+            "room": "Frosted stalls, a crooked cocoa cart, a bell post, and strings of lanterns half-buried in powdery snow.",
+            "items": [
+              {
+                "name": "small brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "blue lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "iron key",
+                "asset": "key"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Scratchings in the Ice",
+          "kind": "cipher",
+          "story": "A message has been scratched into the ice beneath the market’s old map. It shines whenever the bell sways, as if the words are listening.",
+          "instructions": "Decode the scrambled message by solving the cipher. The answer is a short clue naming where the next trace leads.",
+          "winText": "Decode the three-word message to learn where the trail leads.",
+          "scale2": "With two players, show the cipher hint from the start and allow extra time.",
+          "scale6": "With six players, divide into two teams to compare possible letter mappings before entering one answer.",
+          "meterReward": 10,
+          "why": "A message scratched beneath the old market map may point the friends beyond the square.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "FOLLOW THE FOOTBRIDGE",
+            "hint": "Each letter has been shifted forward three places in the alphabet; shift it back."
+          }
+        }
+      ],
+      "clue": "Riddle Shard 1: friendship. The hidden market objects include a note marked with the old pavilion’s bell symbol. The cipher points to a footbridge beyond the street.",
+      "twist": "The street nearest the square softens from solid ice to slush. Behind the thawed patch, a tiny carved crown appears in the frost. The Queen’s silhouette whispers, “Tomorrow, the path remembers.”",
+      "vote": {
+        "question": "How should the friends prepare for the first thaw?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share lanterns and mark the safe path",
+            "outcome": "The group lays a glowing trail for anyone who can move again.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Ivo to ring the bell once",
+            "outcome": "One careful bell note steadies everyone’s courage.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Build an extremely small snow throne for the Queen",
+            "outcome": "It is lopsided, dignified, and clearly not to scale.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Path Remembers",
+      "zone": "forest",
+      "locationName": "Whisperpine Footbridge Trail",
+      "ambience": "morning",
+      "event": "The street by the square has thawed, leaving wet cobbles shining beneath a pale winter sun. Past it, snow chokes the forest trail, and the footbridge creaks though nobody is standing on it. Nessa says the Queen used to take this path after the old pavilion gathering; then she adds, “Dear witnesses, do try not to mistake a creaky bridge for a confession.”",
+      "recap": "At Bellpost Square, the friends faced the Queen’s first riddle, searched the frozen market and found a message to follow. A patch of street thawed, and the Queen’s silhouette promised that the path would remember.",
+      "goal": "Follow the thawed street along the frosted trail and work out how the route leads towards the old pavilion.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Turn the Trail Signs",
+          "kind": "route",
+          "story": "Buried trail signs point every which way, their arrows rimed in blue. Rotate the path pieces until the party can follow a continuous route from the thawed street to the abandoned footbridge.",
+          "instructions": "Rotate or slide tiles to link the thawed street entrance to the footbridge exit, with no gaps.",
+          "winText": "Connect the street entrance to the Queen’s abandoned footbridge.",
+          "scale2": "With two players, use a smaller 4-by-4 grid and allow unlimited tile rotations.",
+          "scale6": "With six players, use the full 5-by-5 grid and split into two teams to plan separate sections.",
+          "meterReward": 12,
+          "why": "Buried signs and a creaking footbridge make the trail itself a puzzle the friends must read together.",
+          "data": {
+            "gridSize": 5,
+            "from": "Thawed Street Gate",
+            "to": "Abandoned Footbridge"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Which Street Thaws Next?",
+          "kind": "quiz",
+          "story": "The Queen’s clues, the old village customs, and a suspiciously tidy set of footprints are scattered across the trail. Answer together to work out where warmth will reach next.",
+          "instructions": "Choose one answer for each question. The questions use clues from the story so far and familiar Christmas customs.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "With two players, show one question at a time and allow discussion before each choice.",
+          "scale6": "With six players, split into small teams; each team answers two questions, then compare.",
+          "meterReward": 10,
+          "why": "Questions about the first riddle and village customs help the group compare what it already knows with the road ahead.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the first riddle say the frost had taken?",
+                "options": [
+                  "A crown",
+                  "Friendship",
+                  "A bell",
+                  "A songbook"
+                ],
+                "answer": 1,
+                "explain": "The answer to the first riddle was friendship."
+              },
+              {
+                "q": "What clue did the cipher point towards?",
+                "options": [
+                  "The footbridge",
+                  "The clock tower",
+                  "The market bakery",
+                  "The frozen lake"
+                ],
+                "answer": 0,
+                "explain": "The decoded message said, “Follow the footbridge.”"
+              },
+              {
+                "q": "What do friends commonly decorate together at Christmas?",
+                "options": [
+                  "A fishing net",
+                  "A tree",
+                  "A rain barrel",
+                  "A garden fence"
+                ],
+                "answer": 1,
+                "explain": "Decorating a tree together is a familiar Christmas custom."
+              },
+              {
+                "q": "Which place lies beyond the thawed street on this trail?",
+                "options": [
+                  "The abandoned footbridge",
+                  "The market ovens",
+                  "The pavilion stage",
+                  "The cottage pantry"
+                ],
+                "answer": 0,
+                "explain": "The trail leads to the Queen’s abandoned footbridge."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Order of the Thaw",
+          "kind": "sort",
+          "story": "Four frost-marked slips cling to a trail sign. The Queen’s verse says warmth must return in a particular order, but the slips have blown into a muddle.",
+          "instructions": "Order the places as the thaw spreads: from the village square outward along your route.",
+          "winText": "Put all four places in the order the thaw travels outward.",
+          "scale2": "With two players, show a small map with the four places connected by a single trail.",
+          "scale6": "With six players, give each player a slip and have the group physically line up in the correct order.",
+          "meterReward": 10,
+          "why": "The trail’s frost-marked places need to be put in travelling order before the friends can follow the thaw outward.",
+          "data": {
+            "prompt": "Put these places in the order the thaw must unfold, starting at the village square and following the route outward towards the Queen’s old memory.",
+            "items": [
+              "Bellpost Square",
+              "Thawed Street",
+              "Whisperpine Footbridge",
+              "Old Pavilion"
+            ]
+          }
+        }
+      ],
+      "clue": "Riddle Shard 2: the next warmth follows the Queen’s old route from the square to the footbridge, then towards the pavilion. The memory of the old gathering is waiting at the lake.",
+      "twist": "The path stones glow teal beneath the snow. One frozen villager’s mitten twitches, then gives a polite little thumbs-up. The Queen’s voice drifts between the pines: “A song was taken. A name was left behind.”",
+      "vote": {
+        "question": "What should the group do before visiting the old pavilion?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the clues and listen to the chimes",
+            "outcome": "The group agrees to let the old sounds guide the next step.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Nessa to check the handwriting",
+            "outcome": "Nessa promises to be “only moderately smug” if she is right.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Have everyone whisper their best bridge joke",
+            "outcome": "The bridge does not laugh, but Pip does.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Pavilion’s Echo",
+      "zone": "lake",
+      "locationName": "Moonlace Lake Pavilion",
+      "ambience": "dusk",
+      "event": "The lake is a sheet of dark glass, reflecting the pavilion’s crooked garlands and the friends’ lanterns. A cracked locket lies beneath the ice, its tiny music-box chimes sounding when the wind passes. Mara appears on the far shore and says, “A song can be kept, a song can be claimed; the cold grows deepest when friendship is unnamed.”",
+      "recap": "The friends followed the Queen’s route from the square to the footbridge and sorted the stages of the thaw. The path stones began to glow, and a voice among the pines spoke of a song and a name left behind.",
+      "goal": "Explore Moonlace Lake Pavilion and listen carefully to the keepsakes, chimes and accounts of the old gathering.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Keepsakes and Their Owners",
+          "kind": "match",
+          "story": "The pavilion floor is scattered with keepsakes from the Christmas gathering that ended Mara’s friendship with the village. Match each object to the person whose history fits it.",
+          "instructions": "Drag each keepsake to its uniquely matching owner using the evidence from NPC stories and the clues so far. Complete all six pairs.",
+          "winText": "Match all six keepsakes to their owners.",
+          "scale2": "With two players, reveal one short owner clue after each successful pair.",
+          "scale6": "With six players, split into three pairs and give each pair two keepsakes to investigate.",
+          "meterReward": 12,
+          "why": "Keepsakes scattered through the pavilion connect the people who gathered there to the objects they left behind.",
+          "data": {
+            "theme": "Pavilion keepsakes and the friends who left them behind",
+            "pairs": [
+              {
+                "a": "Bell oil tin",
+                "b": "Ivo"
+              },
+              {
+                "a": "Unfinished songbook",
+                "b": "Mara"
+              },
+              {
+                "a": "Wrapped bookbinder’s thread",
+                "b": "Nessa"
+              },
+              {
+                "a": "Button-filled mitten",
+                "b": "Pip"
+              },
+              {
+                "a": "Unsent apology letter",
+                "b": "Tamsin"
+              },
+              {
+                "a": "Red ribbon from the music stand",
+                "b": "The old pavilion gathering"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Chimes of the Last Christmas",
+          "kind": "sequence",
+          "story": "The pavilion’s old chimes remember the gathering better than anyone wants to admit. Their pattern is soft, clear, and just a little smug.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in the same order.",
+          "winText": "Repeat all four growing chime patterns correctly.",
+          "scale2": "With two players, start with two notes and repeat each sequence once more before it disappears.",
+          "scale6": "With six players, assign one player to each chime and let the group coordinate each round.",
+          "meterReward": 12,
+          "why": "The pavilion’s old chimes carry a memory of Christmas that the friends can hear in their pattern.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Three Stories, One Lie",
+          "kind": "fib",
+          "story": "Ivo, Nessa, and Tamsin each offer a version of the night Mara left. The clues agree on two details: a red ribbon was still on the music stand when the gathering ended, and Mara’s songbook lies among the keepsakes left behind that very night.",
+          "instructions": "Find the single lie by checking each claim against your clues. Exactly one witness is lying.",
+          "winText": "Choose the one witness whose statement the pavilion keepsakes prove false.",
+          "scale2": "With two players, keep the red-ribbon clue visible beside the statements.",
+          "scale6": "With six players, have each pair test one statement against the evidence before voting on the lie.",
+          "meterReward": 14,
+          "why": "Three accounts of the night Mara left invite the group to compare what each witness says with the clues at hand.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Ivo",
+                "statement": "The red ribbon was still tied to the music stand when Mara left.",
+                "isLie": false
+              },
+              {
+                "name": "Nessa",
+                "statement": "Mara’s songbook was already missing before the gathering began.",
+                "isLie": true
+              },
+              {
+                "name": "Tamsin",
+                "statement": "I sang Mara’s song that night and let everyone think I had written it.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Nessa’s claim is false: Pip saw the songbook at the gathering, and the keepsakes place it with Mara. Ivo’s red-ribbon detail matches the pavilion evidence. Tamsin admits she claimed Mara’s song, the betrayal that made Mara leave."
+          }
+        }
+      ],
+      "clue": "Riddle Shard 3: Tamsin claimed Mara’s Christmas song as her own. Mara left with the songbook still present and the red ribbon still on the stand. Tamsin is the friend who must apologise.",
+      "twist": "The lake ice turns transparent, revealing a little ring of trapped bubbles around the locket. For one breath, the pavilion lights glow as they did years ago; then the scene fades, leaving the friends with the truth and a very damp-looking snow bun.",
+      "vote": {
+        "question": "How should the friends approach Tamsin?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give her space to write and speak honestly",
+            "outcome": "The group agrees the apology must be hers, not a performance for the crowd.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask her to bring the old songbook",
+            "outcome": "Nessa volunteers to retrieve it and denies being pleased about it.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Rehearse a dramatic apology chorus",
+            "outcome": "The chorus is catchy; the timing is absolutely not.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Letter in the Cottage",
+      "zone": "cottage",
+      "locationName": "Ashglass Cottage",
+      "ambience": "night",
+      "event": "Tamsin’s abandoned cottage sits under a heavy drift, its windows filmed with frost from the inside. A cold hearth holds the ghost of cinnamon and smoke, while unsent letters rustle whenever the door moves. Tamsin is waiting at the table with a blank sheet, a mug gone cold, and the expression of someone who has practised saying “I’m sorry” to a kettle.",
+      "recap": "At Moonlace Lake Pavilion, the friends matched keepsakes, listened to the chimes and compared three accounts of the old gathering. They learned that Mara’s song had been claimed by someone else, and Tamsin was the friend who needed to speak with her.",
+      "goal": "Visit Ashglass Cottage, help Tamsin put her thoughts into honest words, and prepare a kind offering for the climb ahead.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dig for the Apology",
+          "kind": "dig",
+          "story": "The apology letter is buried beneath soft snow in the cottage garden, near patches of brittle ice that crackle with harmless blue light. Find it before the wind covers the tracks.",
+          "instructions": "Tap snow tiles on the grid to uncover the letter. Avoid brittle ice hazards and keep searching until you find the treasure.",
+          "winText": "Uncover the letter before tapping too many brittle ice tiles.",
+          "scale2": "With two players, use a 5-by-5 grid with fewer hazards and a generous search limit.",
+          "scale6": "With six players, use the full 6-by-6 grid and divide the search into zones; add two hazards.",
+          "meterReward": 14,
+          "why": "Tamsin’s long-kept letter is somewhere beneath the cottage garden’s soft snow, waiting to be brought into the open.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "letter",
+            "treasureName": "Tamsin’s unsent apology",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Words That Make Amends",
+          "kind": "pitch",
+          "story": "Tamsin asks for help finding words that do not make excuses. The cottage is quiet except for the kettle, which keeps making an encouraging little click.",
+          "instructions": "Write Tamsin’s apology for taking credit for Mara’s song.",
+          "winText": "Write 20+ words: accept responsibility, acknowledge Mara’s hurt, and offer specific amends, like publicly crediting her song.",
+          "scale2": "With two players, brainstorm together and submit one shared apology.",
+          "scale6": "With six players, each pair drafts one sentence—responsibility, impact, or amends—then combine them into one apology.",
+          "meterReward": 12,
+          "why": "Tamsin needs words that acknowledge the hurt and make room for a sincere attempt to set things right.",
+          "data": {
+            "prompt": "Write Tamsin’s sincere apology to Mara. She should admit that she claimed Mara’s song as her own, recognise that this betrayed their friendship, and offer to tell the whole village the truth and return credit to Mara.",
+            "criteria": "Must clearly accept responsibility for taking credit for the song, acknowledge hurt or betrayal, and offer a concrete way to make amends without demanding forgiveness.",
+            "minWords": 20
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Warming Christmas Gift",
+          "kind": "mix",
+          "story": "A recipe is tucked inside the apology letter. Tamsin says Mara used to make the same warming drink before the gathering, though she adds that the mug should not be “seasoned with anything that has legs.”",
+          "instructions": "Choose the ingredients named by the recipe clue. Select exactly three ingredients; the clue identifies each one directly.",
+          "winText": "Choose cinnamon, berry, and honey as the three ingredients.",
+          "scale2": "With two players, read the recipe clue aloud together before choosing.",
+          "scale6": "With six players, assign each pair to argue for one ingredient, then make one group selection.",
+          "meterReward": 12,
+          "why": "The cottage recipe offers the friends a warming drink to carry alongside the difficult conversation.",
+          "data": {
+            "prompt": "The recipe says: “Warm the mug with cinnamon, stir in a handful of winter berries, then sweeten it with honey. Leave the peppermint, pine needles, and peppercorns for someone else.”",
+            "clue": "Choose the three ingredients named as additions in the recipe, not the ingredients the note says to leave out.",
+            "ingredients": [
+              {
+                "name": "Cinnamon",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Winter berries",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Honey",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Peppermint",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Pine needles",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Peppercorns",
+                "asset": "acorn",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Riddle Shard 4: Tamsin’s apology is addressed to Mara. The words must name the stolen credit and the hurt it caused, then offer a public correction. The warming drink is an invitation, not a substitute for the apology.",
+      "twist": "Tamsin signs the letter, then nearly drops the mug because her hands are shaking. The fog outside thins enough to reveal a staircase of icy light climbing the clock tower. From its summit, a bell answers with three soft notes.",
+      "vote": {
+        "question": "What should the group carry to the tower?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The signed apology and the warming drink",
+            "outcome": "The friends carry both truth and kindness, carefully wrapped against the cold.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "The songbook and the red ribbon",
+            "outcome": "They bring the evidence so the truth can be spoken in front of everyone.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "A spare mug in case the Queen is thirsty",
+            "outcome": "The mug is sensible, though Ivo labels it “emergency mug” with great seriousness.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Heart-Lantern",
+      "zone": "tower",
+      "locationName": "Gloamglass Clocktower Summit",
+      "ambience": "aurora",
+      "event": "At the clock tower’s summit, the Queen waits beside a heart-shaped lantern frozen solid, while green and violet aurora ribbons ripple through the high windows. Tamsin gives Mara the signed apology and names the truth plainly: Mara wrote the song, and Tamsin took the credit. Mara reads it, then says, “I cannot give back the years—but I can choose what happens next,” and the lantern answers with a small, hopeful chime.",
+      "recap": "At Ashglass Cottage, the friends helped Tamsin find her letter and shape an honest apology, then made a warming drink. Tamsin signed the letter, and a staircase of icy light appeared towards the clock tower.",
+      "goal": "Climb to the clocktower summit, face the Queen’s final challenge, and make space for a Christmas gathering among friends.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Corridors of Cold Light",
+          "kind": "maze",
+          "story": "The tower’s icy halls shift like the inside of a snow globe. Find the way through to the heart-lantern before its last teal glow dims.",
+          "instructions": "Walk through the tower maze to reach the lantern. Follow open corridors and avoid dead ends until you reach the goal.",
+          "winText": "Reach the heart-shaped lantern at the end of the maze.",
+          "scale2": "With two players, use a 7-by-7 maze and keep the goal marker visible.",
+          "scale6": "With six players, use an 11-by-11 maze and split into two scouts who call directions to the rest of the group.",
+          "meterReward": 14,
+          "why": "The tower’s shifting corridors stand between the friends and the heart-shaped lantern waiting at the summit.",
+          "data": {
+            "size": 9,
+            "goalName": "Heart-Lantern",
+            "goalAsset": "lantern"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Tower’s Answering Bells",
+          "kind": "rhythm",
+          "story": "The old Christmas carol is written around the bell rim in frost. Its beat is familiar, though the tower insists on adding one dramatic pause.",
+          "instructions": "Tap along with the beat of “Friends Around the Fire.” Match at least nine of its twelve beats to make the bells answer.",
+          "winText": "Tap at least nine of twelve beats in time.",
+          "scale2": "With two players, play the beat at a gentler tempo and allow one practice run.",
+          "scale6": "With six players, tap in pairs and let each pair take a short section of the song.",
+          "meterReward": 12,
+          "why": "The old Christmas carol’s beat gives the tower bells a familiar pattern to answer.",
+          "data": {
+            "song": "Friends Around the Fire",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Queen’s Final Riddle",
+          "kind": "riddle",
+          "story": "The lantern opens like a flower of ice, showing the final verse inside. Mara listens while Tamsin stands beside her—not to be forgiven on demand, but to make things right in the open.",
+          "instructions": "Solve the final riddle together. The answer tells Mara what can begin again after an apology and an honest choice.",
+          "winText": "Solve the Queen’s final riddle. Tamsin then publicly credits Mara, and Mara chooses to rejoin the village Christmas gathering.",
+          "scale2": "With two players, the riddle remains visible while you talk through possible answers.",
+          "scale6": "With six players, each friend offers one word they think belongs in a repaired friendship before the group submits its answer.",
+          "meterReward": 16,
+          "why": "The final verse asks the friends to consider what may grow after an apology and an honest choice.",
+          "data": {
+            "riddle": "I cannot be demanded, nor returned by a song; I grow when truth is spoken and choices stay strong. What may begin again, if both friends agree?",
+            "answer": "trust",
+            "accept": [
+              "trust",
+              "the trust",
+              "faith",
+              "confidence",
+              "friendship",
+              "a friendship"
+            ],
+            "hint": "It is something rebuilt through honest actions, not something an apology can instantly hand over."
+          }
+        }
+      ],
+      "clue": "Riddle Shard 5: trust can begin again through truth, patience, and choices kept. Mara accepts the apology but asks that the village remember whose song it is.",
+      "twist": "The ice Queen’s crown melts into harmless droplets that float like bright beads before vanishing. All the frozen villagers thaw at once, blinking, stretching, and immediately asking whether the cocoa is still warm. Mara and Tamsin place the songbook on the music stand together, and the whole village joins the friends’ Christmas gathering.",
+      "vote": {
+        "question": "How should the friends begin the restored Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Mara to lead her song, with Tamsin naming its author",
+            "outcome": "The village sings Mara’s song together, and the bells sound warm again.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Start with the warming drink and let Mara choose the first song",
+            "outcome": "Mara smiles, chooses her old melody, and adds an extra verse about stubborn friends.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a very serious toast to the emergency mug",
+            "outcome": "The mug receives a toast, a ribbon, and possibly a new career.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthwarmth, the lantern blooms with teal light and spring-like warmth rolls through Gloamglass Village. Every frozen friend is restored, the truth about Mara’s song is told openly, and the Christmas gathering begins with music, steaming berry-cinnamon drinks, and a pavilion full of friends choosing to try again.",
+    "softLoseText": "If Hearthwarmth is below 70, the lantern still opens when Mara hears the apology and the village still thaws—everyone is safe, and the party happens. The frost lingers in pretty patterns on the windows, so the friends celebrate a little more quietly, promising to keep tending the friendship after Christmas."
+  },
+  "rewards": [
+    "Aurora Thread scarf",
+    "Heart-Lantern shoulder charm",
+    "Frosted Songbook emote",
+    "Gloamglass Pavilion music track",
+    "Tiny Emergency Mug companion accessory"
+  ]
+}

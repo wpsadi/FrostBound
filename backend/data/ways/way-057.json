@@ -1,0 +1,794 @@
+{
+  "id": 57,
+  "title": "The Cursed Snow Globe",
+  "theme": "dark",
+  "tagline": "One tiny house. One missing friend. Five nights to bring every reflection home.",
+  "setting": {
+    "name": "Gloamglass",
+    "description": "A snug mountain village where friends gather for Christmas in a creaking old house above a frozen lake. Its lantern-lit market, abandoned observatory and festival hall are close enough to reach on foot—though the fog sometimes makes familiar paths look suspiciously unfamiliar."
+  },
+  "hook": "On the first evening of your Christmas gathering, a snow globe on the parlour mantel reveals a perfect miniature of the house—with one of your friends missing from the tiny scene. By morning, that friend has vanished from the real house too, leaving only a ring of frost on their empty chair. The globe’s snow begins to swirl whenever anyone speaks their name, and messages appear inside the glass in a handwriting everyone recognises. You have five days to discover what the reflections want before the Christmas party becomes a very small, very chilly affair.",
+  "premise": {
+    "who": "You and your friends have gathered for Christmas in Gloamglass, a snug mountain village of lantern-lit lanes and foggy paths. In a creaking old house above the frozen lake, a snow globe shows one friend missing—and then the real chair is empty too.",
+    "stakes": "Your missing friend is safe but trapped in the globe’s tiny world, and the Christmas gathering is in danger of becoming a very small, very chilly affair. The swirling snow and strange messages make each night matter.",
+    "goal": "Over five days, follow the globe’s messages through Gloamglass, learn how its reflections work, and find a way to bring your friend—and everyone caught inside—home in time to celebrate Christmas together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11182E",
+    "accent": "#536C9C",
+    "glow": "#7FF6DC"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glass-Snow Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "reflection-reader",
+      "name": "Reflection Reader",
+      "ability": "Once per day, read the frost-script for free: receive a hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🔍",
+      "bestFor": "Friends who love noticing tiny details and asking what a reflection is hiding.",
+      "storyRole": "You’re the friend who notices what a reflection leaves out, from a lagging glint to a curl of frost-script. Your careful eye helps the group make sense of the globe’s strange messages."
+    },
+    {
+      "id": "market-whisperer",
+      "name": "Market Whisperer",
+      "ability": "Once per day, ask three extra questions of the village’s talkative locals.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Friends who can coax a useful story out of even a stubborn shopkeeper.",
+      "storyRole": "You’re the friend who can coax a story out of a shuttered stall and a shopkeeper with a very tidy counter. Your easy questions help the group gather the village’s perspective."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who remember that warm hands and a steady breath are useful tools.",
+      "storyRole": "You’re the friend who remembers that cocoa, warm hands, and a steady breath belong in any Christmas investigation. When the fog feels close, you help everyone find their footing again."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Friends who keep the group’s discoveries tidy and easy to revisit.",
+      "storyRole": "You’re the friend who keeps notes and pictures from vanishing beneath mittens, cocoa rings, or the next exciting discovery. Your tidy record helps the group compare what they’ve found."
+    },
+    {
+      "id": "chime-keeper",
+      "name": "Chime Keeper",
+      "ability": "Double the Hearthglow reward on sequence, rhythm or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear, quick hands and an excellent sense of timing.",
+      "storyRole": "You’re the friend with a sharp ear for a pattern and a knack for keeping the group in time. That matters when taps, bells, and the winter chant carry messages through the snow."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Friends who spot a path through a mess of mist, mittens and suspicious ornaments.",
+      "storyRole": "You’re the friend who spots a way forward when the familiar path disappears under mist, mittens, or suspiciously placed ornaments. Your patience helps the group search and move with confidence."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "Antique-glass seller",
+      "personality": "Meticulous, kind, and determined that every object be dusted even during a mystery.",
+      "speechStyle": "Precise little observations; begins sentences with “For the record…”",
+      "knowledge": "She sold the old globe to the house’s previous owner and recognises its maker’s mark. From Day 2, she can explain that its glass was made to join two matching reflections.",
+      "secret": "She secretly kept a tiny cracked glass stopper from the original set, afraid the globe was incomplete without it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At her antique-glass stall, Mara Vell adjusts her glasses and dusts each piece as if a mystery might leave fingerprints on the polish. She knows you through the house and village market.",
+      "wants": "This Christmas, she wants her glassware—and the market—to be treated with care, even when everyone’s asking questions.",
+      "look": {
+        "kind": "human",
+        "primary": "#394C78",
+        "secondary": "#D5C9B0",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "orin-bellweather",
+      "name": "Orin Bellweather",
+      "title": "Retired observatory keeper",
+      "personality": "A dramatic romantic about weather and a practical worrier about ladders.",
+      "speechStyle": "Whispers loudly; calls every discovery “a most suspicious circumstance.”",
+      "knowledge": "From Day 3, he recalls the observatory’s mirror was built to align with the globe’s maker’s mark. The old instructions describe a safe crossing, not a breaking spell.",
+      "secret": "He has been sneaking into the tower to polish its mirror, which he insists is “for science and the general morale.”",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Retired observatory keeper Orin Bellweather whispers loudly enough for the fog to hear, calling any surprise “a most suspicious circumstance.” You know him from the old tower above the lake.",
+      "wants": "He wants the observatory kept in order and hopes nobody attempts anything foolish on its ladders.",
+      "look": {
+        "kind": "human",
+        "primary": "#4A426B",
+        "secondary": "#B8D7D0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pippa-wick",
+      "name": "Pippa Wick",
+      "title": "Candle-maker and market seller",
+      "personality": "Cheerful, nosy in a helpful way, and easily delighted by a good pun.",
+      "speechStyle": "Fast, bright chatter; appends “wick-ed, isn’t it?” to bad jokes.",
+      "knowledge": "From Day 1, she remembers the candlelit house being reflected in the globe before the missing friend disappeared. From Day 4, she knows the glass responds to warm light and friendly voices, not force.",
+      "secret": "She has been leaving little candles outside the observatory because she thinks the tower looks lonely.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Candle-maker Pippa Wick chatters at cheerful speed and can turn nearly any bad joke into “wick-ed, isn’t it?” She is an old friend from her bright stall at the Christmas market.",
+      "wants": "She wants the village’s Christmas lights glowing warmly and the market full of neighbours sharing a laugh.",
+      "look": {
+        "kind": "human",
+        "primary": "#9D5363",
+        "secondary": "#F0C96A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "The observatory’s resident cat",
+      "personality": "Self-appointed supervisor, deeply offended by closed doors, fond of warm maps.",
+      "speechStyle": "Communicates in blinks, pointed meows and sitting directly on the important clue.",
+      "knowledge": "From Day 1, Nettle has seen a silver key fall beneath a snowdrift near the observatory. From Day 4, the cat leads anyone patient enough to follow to the right drift.",
+      "secret": "Nettle has been sleeping on the map because it is warm where the mirror-light falls.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Nettle, the observatory’s resident cat, communicates with pointed blinks and sits on anything that looks important. You’ll find this self-appointed supervisor around the old tower.",
+      "wants": "Nettle wants warm spots, open doors, and uninterrupted access to whichever map is currently most interesting.",
+      "look": {
+        "kind": "animal",
+        "primary": "#77798D",
+        "secondary": "#E7D9C5",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "edda-frost",
+      "name": "Edda Frost",
+      "title": "House steward and keeper of the old stories",
+      "personality": "Calm, observant, and quietly amused by everyone’s theatrics.",
+      "speechStyle": "Soft, measured sentences; offers tea before delivering unsettling facts.",
+      "knowledge": "From Day 1, she knows the globe’s old verse: it can hold a reflection of someone who steps willingly towards it while their likeness is unguarded. From Day 5, she confirms that all who were drawn inside remain safe and can return when the mirrors are aligned.",
+      "secret": "She recognised the verse at once but held it back until the group had seen enough evidence to understand it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "House steward Edda Frost offers tea in a soft, measured voice, even when the windows sigh with frost. She keeps the old stories at the house where you and your friends are staying.",
+      "wants": "She wants the gathering to feel welcoming and hopes everyone will take time to listen before the night grows late.",
+      "look": {
+        "kind": "human",
+        "primary": "#415C67",
+        "secondary": "#DDD1BE",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "The missing friend’s neighbour and amateur bell-ringer",
+      "personality": "Loyal, energetic, and nervous around silence.",
+      "speechStyle": "Talks in cheerful bursts and fills pauses with little “ding!” noises.",
+      "knowledge": "From Day 2, Tamsin remembers the missing friend had been fascinated by the globe’s tiny house and had gone to look closely at it. On Day 3, Tamsin recognises their three-tap message as a request to be found, not a warning to stay away.",
+      "secret": "Tamsin borrowed the house’s small handbell and forgot to return it; it has nothing to do with the spell.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Tamsin Reed is the missing friend’s neighbour and an amateur bell-ringer who fills a quiet pause with a cheerful “ding!” You first got to know Tamsin from around the village.",
+      "wants": "This Christmas, Tamsin wants the neighbourhood close-knit and hopes no friend has to face a worrying silence alone.",
+      "look": {
+        "kind": "human",
+        "primary": "#59866D",
+        "secondary": "#E7C9A1",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Prankster",
+    "pranks": [
+      "Swap two harmless labels on the cocoa tins, then leave a note: “The cinnamon has been promoted.”",
+      "Place a tiny paper crown on the most serious-looking snowman in town.",
+      "Make the group’s footprints appear to lead in a neat circle around a single, entirely innocent pinecone.",
+      "Tie a bright ribbon around a lantern and claim it has been “knighted for bravery.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Little House in the Glass",
+      "zone": "cottage",
+      "locationName": "The Frost-Darkened Parlour",
+      "ambience": "night",
+      "event": "The parlour windows have gone white with frost, though the fire is warm enough to toast your socks. On the mantel, a snow globe shows this very room in miniature: the chairs, the crooked garland, even the mug ring on the table—but one friend is missing from the tiny gathering. When you look up, the same friend is gone from the real room, leaving their cocoa steaming beside an empty chair.",
+      "goal": "Examine the miniature parlour, decipher the globe-maker’s verse, and find out what the empty place inside the globe means.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Parlour Details Out of Place",
+          "kind": "hidden",
+          "story": "The tiny room inside the globe is almost exact, except several objects have no match in the real parlour. Nettle watches from the mantel with the expression of a cat who has known this all along.",
+          "instructions": "Search the cluttered room and find the five named miniature details. The details are listed below; tap each one as you spot it.",
+          "winText": "Find all five miniature details: the brass key, green mitten, silver bell, red ribbon and pinecone.",
+          "scale2": "For 2 players, highlight one object and give extra search time.",
+          "scale6": "For 6 players, split into teams and search separate sides of the parlour; add three extra harmless clutter objects.",
+          "meterReward": 8,
+          "why": "The miniature room is nearly an exact copy, so spotting its out-of-place details may show what the globe is trying to tell you.",
+          "data": {
+            "room": "Frost-darkened parlour: frost-laced windows, a sagging garland, half-knit socks by the hearth, cocoa steam, and a mantel crowded with keepsakes.",
+            "items": [
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "green mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "silver bell",
+                "asset": "bell"
+              },
+              {
+                "name": "red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "blue mug",
+                "asset": "mug"
+              },
+              {
+                "name": "paper star",
+                "asset": "star"
+              },
+              {
+                "name": "old book",
+                "asset": "book"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Globe-Maker’s Verse",
+          "kind": "riddle",
+          "story": "A folded scrap is tucked beneath the globe’s felt base. Its ink curls into a rhyme, and the last line has been smudged by a thumbprint shaped like a tiny crescent.",
+          "instructions": "Read the riddle and type the thing it describes. Try the plain answer; the accepted alternatives include common ways of saying it.",
+          "winText": "Name the likeness the verse describes.",
+          "scale2": "For 2 players, reveal the first line again and allow a second guess.",
+          "scale6": "For 6 players, let everyone offer one guess before the group locks in its answer.",
+          "meterReward": 7,
+          "why": "A rhyme tucked beneath the globe’s felt base may give you the first useful word for understanding its strange likeness.",
+          "data": {
+            "riddle": "I copy your smile, yet I have no face. I stay in the glass when you leave your place. What am I?",
+            "answer": "reflection",
+            "accept": [
+              "reflection",
+              "a reflection",
+              "mirror image",
+              "image",
+              "your reflection"
+            ],
+            "hint": "It is the likeness you see in a mirror or window."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Count the Little Guests",
+          "kind": "count",
+          "story": "Inside the globe, tiny figures huddle beneath the miniature garland. One spot is conspicuously empty, though the snow keeps swirling as if someone has just stepped out of frame.",
+          "instructions": "Count the tiny toy-soldier figures in the globe and ignore the candle decoys. Enter the number of toy-soldiers you can see.",
+          "winText": "Enter the exact number of toy-soldiers inside the globe.",
+          "scale2": "For 2 players, space the figures farther apart and allow another look.",
+          "scale6": "For 6 players, have players count different corners of the globe in parallel before comparing.",
+          "meterReward": 6,
+          "why": "Counting the tiny guests makes the empty place in the globe impossible to dismiss as a trick of the swirling snow.",
+          "data": {
+            "asset": "toy-soldier",
+            "decoy": "candle",
+            "question": "How many toy-soldiers are inside the globe?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "The missing friend has not vanished into the snow. Their likeness is still in the globe, and the globe-maker’s verse warns that a reflection can hold a person when they step towards it.",
+      "twist": "At midnight, the globe gives a soft glassy chime. By morning, the missing friend’s cocoa is still warm—but a new line of frost has appeared inside the globe, curling around the tiny front door.",
+      "vote": {
+        "question": "What should the group do before the market opens?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask the antique-glass seller about the globe",
+            "outcome": "You leave a careful note for Mara and earn her trust by treating the globe gently.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the frost on the tiny door",
+            "outcome": "You compare the frost pattern with the real house and uncover a faint mark on the globe’s base.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Give the globe a stern talking-to",
+            "outcome": "The globe fogs up like a sulky window; someone’s reflection makes a rude little bow.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Message Beneath the Market Glass",
+      "zone": "market",
+      "locationName": "The Shuttered Christmas Market",
+      "ambience": "fog",
+      "event": "The market’s stalls are shuttered, their striped awnings bowed beneath new snow and their lanterns swaying in the fog. The missing friend’s bootprints end at Mara Vell’s antique-glass stall, where a fresh thumbprint glimmers beneath a pane of frosted glass. Under it, scratched backward, is a warning: “Do not break what is holding them.”",
+      "recap": "A friend vanished from the house, leaving warm cocoa and a frost-ringed chair. The globe’s verse pointed towards a reflection, and at midnight a new frost line curled around the tiny door.",
+      "goal": "Follow the market’s frost trail, read the warning beneath the glass, and learn what the globe can safely tell you.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Fragments and Stalls",
+          "kind": "match",
+          "story": "The strange shards on Mara’s counter catch little coloured reflections from nearby stalls. Each shard belongs with one kind of market good, and the matches reveal how the globe was assembled.",
+          "instructions": "Drag each glass fragment to the stall item it uniquely resembles. Match every fragment to its connected good.",
+          "winText": "Match all six shards to the stall goods they resemble.",
+          "scale2": "For 2 players, show four pairs first, then reveal the remaining two.",
+          "scale6": "For 6 players, split into three pairs of players and match two pairs each before checking together.",
+          "meterReward": 8,
+          "why": "The coloured fragments and familiar stall goods may help you understand how the market’s glass relates to the globe.",
+          "data": {
+            "theme": "Market glass and familiar stall goods",
+            "pairs": [
+              {
+                "a": "Clear shard",
+                "b": "Glass lantern"
+              },
+              {
+                "a": "Blue shard",
+                "b": "Blue scarf"
+              },
+              {
+                "a": "Red shard",
+                "b": "Red ribbon"
+              },
+              {
+                "a": "Green shard",
+                "b": "Green mitten"
+              },
+              {
+                "a": "Silver shard",
+                "b": "Silver bell"
+              },
+              {
+                "a": "Amber shard",
+                "b": "Amber candle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Scratched Glass Warning",
+          "kind": "cipher",
+          "story": "Beneath the scratched warning, a second line is written in a maker’s code. Its letters seem to run backward, as if they are trying to return to the other side.",
+          "instructions": "Decode the scrambled message using the hint. Type the recovered words exactly or with ordinary spaces.",
+          "winText": "Decode the maker’s hidden line.",
+          "scale2": "For 2 players, give the hint immediately and let them decode one word at a time.",
+          "scale6": "For 6 players, split the words among three pairs and combine the answers.",
+          "meterReward": 9,
+          "why": "The scratched letters run backward, and reading them may clarify what the warning beneath the glass means.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "FRIEND SAFE INSIDE",
+            "hint": "Each word is spelled backward, but the words stay in their order; the message says where the friend is, not what has happened to them."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Paths Through the Fog",
+          "kind": "route",
+          "story": "A map on the stall counter shows the market paths under a dusting of snow. The old route begins at Mara’s stall and follows the globe’s first trail of frost.",
+          "instructions": "Rotate or slide the tiles to link Mara’s antique stall to the old house where the globe first stirred.",
+          "winText": "Connect the antique stall to the old house by a continuous path.",
+          "scale2": "For 2 players, use a 4-by-4 board and leave the start path fixed.",
+          "scale6": "For 6 players, use a 6-by-6 board and have two teams build routes from opposite ends.",
+          "meterReward": 8,
+          "why": "A continuous route from the antique stall through the fog can connect the market to the house where the globe first stirred.",
+          "data": {
+            "gridSize": 5,
+            "from": "Mara’s antique stall",
+            "to": "The old house"
+          }
+        }
+      ],
+      "clue": "The decoded warning says the missing friend is safe inside. Mara confirms the globe was made from paired pieces of glass, and the frost trail began where its magic first stirred: the old house.",
+      "twist": "A gust rattles the stall shutters, and a faint three-tap sound comes from the globe. In its snowy miniature, the missing friend presses a palm to the glass—then points towards the frozen lake.",
+      "vote": {
+        "question": "How should you respond to the three taps?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tap three times back",
+            "outcome": "A little snow spiral forms a clear path from the tiny house to the tiny lake.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to inspect the glass",
+            "outcome": "Mara spots an old maker’s mark beneath the rim and promises to share what she knows.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Shake the globe as hard as you can",
+            "outcome": "A blizzard-sized swirl fills the glass. Nothing breaks, but everyone gets a faceful of snow glitter.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Three Taps Under the Ice",
+      "zone": "lake",
+      "locationName": "The Frozen Lake at Dusk",
+      "ambience": "dusk",
+      "event": "At dusk, the frozen lake lies smooth as dark blue glass, with lanterns swaying along the shore and their reflections trembling beneath the ice. You hold the globe above the snow and give it the gentlest shake; the tiny snowfall inside gathers into three bright dots, then taps against the glass in a patient rhythm. A familiar face appears in the miniature, bundled in the missing friend’s scarf, and mouths: “I’m all right.”",
+      "recap": "At the shuttered market, a backward warning and the frost trail drew you back towards the old house. Then three taps sounded from the globe, and its tiny figure pointed towards the frozen lake.",
+      "goal": "Listen to the taps, piece together your friend’s message, and send a reassuring answer through the snow.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Friend’s Chime Pattern",
+          "kind": "sequence",
+          "story": "The message continues as a pattern of taps against the inside of the globe. The chimes on the lake shore answer, one note at a time.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in order. Each round adds a note.",
+          "winText": "Repeat the chime sequence correctly through five rounds.",
+          "scale2": "For 2 players, start with a two-note pattern and allow one replay per round.",
+          "scale6": "For 6 players, divide the chimes among three pairs and shorten the replay pause between rounds.",
+          "meterReward": 12,
+          "why": "The taps from inside the globe form a pattern that the chimes along the lake shore can help you hear clearly.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Order the Snow-Message",
+          "kind": "sort",
+          "story": "The friend’s words arrive as separate phrases, each written in a swirl of snow. Put the events in the order they happened, and the message becomes a clear account.",
+          "instructions": "Order: the house at night, the reflection drawing them close, the glass enclosing them, the taps asking for help.",
+          "winText": "Place all four snow-message fragments in the order the friend describes.",
+          "scale2": "For 2 players, reveal the first fragment in place and allow one extra reorder.",
+          "scale6": "For 6 players, give each pair a set of fragments and compare the three proposed orders.",
+          "meterReward": 8,
+          "why": "Putting the snowy phrases in order will help the group understand the message your friend is trying to send.",
+          "data": {
+            "prompt": "Order these events from earliest to latest: the friend sees the tiny house, leans towards the globe, finds the glass closed around them, then taps for help.",
+            "items": [
+              "I saw our house.",
+              "I leaned towards the globe.",
+              "The glass closed around me.",
+              "I tapped for help."
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "A Message Through the Snow",
+          "kind": "pitch",
+          "story": "The friend watches from the tiny shore, waiting for a sign that the others have not given up. Words spoken together make the snow inside the globe glow a little brighter.",
+          "instructions": "Write a message of 10+ words: reassure the friend, say you’re coming, include a detail only their friends would know.",
+          "winText": "Write a warm message of 10 or more words that offers reassurance and promises to bring everyone home.",
+          "scale2": "For 2 players, allow 8 words and provide the opening: “We’re here…”",
+          "scale6": "For 6 players, have each pair contribute one line, then combine the lines into one message.",
+          "meterReward": 10,
+          "why": "A familiar, comforting message can show your friend that you’re together and still working to bring them home.",
+          "data": {
+            "prompt": "Send your friend a comforting message through the swirling snow.",
+            "criteria": "The message reassures the friend, promises the group is working to bring everyone home, and includes a specific shared detail such as cocoa, the crooked garland, or their familiar scarf.",
+            "minWords": 10
+          }
+        }
+      ],
+      "clue": "The friend’s message confirms they are safe, and explains how they were taken: they leaned towards the globe’s miniature reflection, and the glass closed around them. The three taps are a deliberate signal, not a curse threatening to spread.",
+      "twist": "The snow settles into a perfect little image of the observatory tower, upside down on the lake’s surface. In the tower window, a mirror flashes once—and a silver key glints beneath a drift outside.",
+      "vote": {
+        "question": "What should the group prepare for the observatory?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring lanterns and the globe",
+            "outcome": "The lanterns’ warm reflections reveal a safe path up the tower stairs.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Orin about the old mirror",
+            "outcome": "Orin admits he has been polishing it and remembers that it once faced the lake.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Bring a very large towel for the globe",
+            "outcome": "It is an excellent towel, but the globe does not appear cold enough to need it.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Upside-Down Crossing",
+      "zone": "tower",
+      "locationName": "The Abandoned Observatory Tower",
+      "ambience": "night",
+      "event": "The observatory door creaks open on a stairwell that smells of cold stone, candle wax and old oranges. At the top, a cracked mirror shows the globe’s tiny world upside down; whenever you move, the reflection seems to move a heartbeat later. Orin whispers, “A most suspicious circumstance,” while Nettle immediately sits on the map.",
+      "recap": "At the lake, your friend confirmed they were all right and sent a message through the snow. The tiny scene then pointed towards the observatory, where a mirror flashed and a silver key glinted beneath a drift.",
+      "goal": "Explore the tower, find the reflected route, and prepare the mirror for a careful crossing.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Corridors in the Mirror",
+          "kind": "maze",
+          "story": "The mirror’s reflected corridors shift whenever someone looks away. Somewhere inside is the friend’s reflected path back to the observatory window.",
+          "instructions": "Walk the maze to the mirror’s reflected window, picking open corridors as you go.",
+          "winText": "Reach the reflected observatory window at the end of the maze.",
+          "scale2": "For 2 players, use a 7-by-7 maze and show the first safe turn.",
+          "scale6": "For 6 players, use an 11-by-11 maze and split into two teams racing from the start.",
+          "meterReward": 10,
+          "why": "The mirror’s shifting corridors may reveal a route between the tiny world and the observatory window.",
+          "data": {
+            "size": 9,
+            "goalName": "Reflected observatory window",
+            "goalAsset": "mirror"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Silver Key Drift",
+          "kind": "dig",
+          "story": "Nettle’s whiskers twitch towards a deep drift beneath the observatory window. Something silver gives a faint wink from under the snow.",
+          "instructions": "Tap snow tiles on the grid to uncover the silver key. Avoid the hidden icy patches; the key is buried among the drifts.",
+          "winText": "Find the silver key beneath the snow without exhausting the search.",
+          "scale2": "For 2 players, use a 5-by-5 grid with fewer icy patches.",
+          "scale6": "For 6 players, use a 7-by-7 grid and assign separate search zones to each pair.",
+          "meterReward": 10,
+          "why": "A silver glint beneath the observatory snow makes the drift worth searching before you approach the mirror.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "The silver mirror key",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Polish for a Passage",
+          "kind": "mix",
+          "story": "A faded instruction card is tucked behind the mirror frame, its edges soft with age. The words are plain enough, but a few ingredients on the nearby shelf are clearly meant to distract.",
+          "instructions": "Pick exactly three ingredients and leave the tempting extras alone.",
+          "winText": "Select the soft cloth, candle wax and snow.",
+          "scale2": "For 2 players, mark one decoy with a subtle warm glow and allow an extra choice.",
+          "scale6": "For 6 players, split into pairs; each pair chooses one ingredient and explains the clue supporting it.",
+          "meterReward": 9,
+          "why": "The faded instructions and tempting extras make it important to choose a gentle, suitable polish for the mirror.",
+          "data": {
+            "prompt": "The mirror instructions say: “Polish with a soft cloth, seal with candle wax, and finish with a pinch of snow.” Choose those three, and no others.",
+            "clue": "The faded instruction names the three ingredients directly: soft cloth, candle wax, and snow. The mirror needs gentle polishing, not a spell or a forceful scrub.",
+            "ingredients": [
+              {
+                "name": "Soft cloth",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "Candle wax",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "A pinch of clean snow",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "Peppermint syrup",
+                "asset": "potion",
+                "correct": false
+              },
+              {
+                "name": "A silver bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "A cracked glass shard",
+                "asset": "shard",
+                "correct": false
+              },
+              {
+                "name": "A warm mug of cocoa",
+                "asset": "mug",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The mirror’s old instructions explain the crossing: use the silver key to align the two mirrors, then polish gently with cloth, candle wax and snow. The spell is a reflection-trap—not a curse that harms its occupants—and the friend’s messages prove the way home is openable.",
+      "twist": "The polished mirror brightens, showing the friend inside the globe and, behind them, the faint silhouettes of other friends who were caught in the same reflection when the glass closed. The silver key turns by itself a quarter-turn, then stops, waiting for everyone to be there.",
+      "vote": {
+        "question": "How should you prepare to open the crossing tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring every friend to the festival hall",
+            "outcome": "The mirror responds to the group’s shared reflection; everyone’s place is ready for the return.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Carry the globe carefully and keep it upright",
+            "outcome": "A steady hand keeps the snow inside calm and the trapped friends’ silhouettes clear.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Try to turn the key with a spoon",
+            "outcome": "The spoon bends in a manner everyone agrees is impressive but unhelpful.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Every Reflection Home",
+      "zone": "hall",
+      "locationName": "The Ruined Festival Hall",
+      "ambience": "aurora",
+      "event": "The festival hall’s rafters are draped in old garlands, and its cracked windows catch a ribbon of green aurora above the village. You set the snow globe before the great mirror, turn the silver key, and see every missing friend gathered safely inside the tiny house. Their faces press close to the glass as the gathered friends outside begin the old winter chant.",
+      "recap": "At the observatory, you found instructions for aligning and gently polishing the mirrors. The globe showed more friends inside, and its key turned partway before waiting for everyone to gather.",
+      "goal": "Bring your friends together at the great mirror and steady the crossing so everyone can come home safely.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Steady the Great Mirror",
+          "kind": "rhythm",
+          "story": "The mirror shivers as the two worlds draw close; the old winter chant gives its glass a beat to follow. Lantern flames tremble in time, and the globe’s snow begins to settle.",
+          "instructions": "Tap along with the named chant’s beat. Keep the group’s taps steady through all 12 beats so the mirror remains aligned.",
+          "winText": "Hit at least 9 of the 12 beats of “Home by Candlelight.”",
+          "scale2": "For 2 players, use 8 beats and accept 6 accurate taps.",
+          "scale6": "For 6 players, divide the 12 beats into three four-beat sections and assign each pair a section.",
+          "meterReward": 12,
+          "why": "The old winter chant gives the shivering mirror a beat to follow as the two reflected worlds draw close.",
+          "data": {
+            "song": "Home by Candlelight",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One Last False Claim",
+          "kind": "fib",
+          "story": "As the key turns, each witness offers one final memory of the globe. One claim contradicts what you learned about the friend’s three taps and the carefully aligned mirrors.",
+          "instructions": "Read the three statements and identify the one lie using the clues from earlier days. Exactly one statement is false.",
+          "winText": "Choose the one claim that the mirror instructions and the friend’s messages disprove.",
+          "scale2": "For 2 players, show the clue about the silver key and mirror instructions beside the statements.",
+          "scale6": "For 6 players, have each pair defend a different statement before the group votes on the lie.",
+          "meterReward": 10,
+          "why": "One witness’s claim conflicts with the messages and mirror instructions you’ve gathered, so the group must weigh the evidence carefully.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Vell",
+                "statement": "The globe is made from paired glass, and its maker’s mark belongs near the mirror.",
+                "isLie": false
+              },
+              {
+                "name": "Pippa Wick",
+                "statement": "Warm light and friendly voices help the glass show its crossing.",
+                "isLie": false
+              },
+              {
+                "name": "Orin Bellweather",
+                "statement": "The globe can only be opened by breaking it; the silver key and mirror do nothing.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Orin’s statement is false. Mara identified the paired glass, the observatory instructions describe aligning and polishing the mirrors, and the messages from inside show the friend is safe. Breaking the globe is unnecessary; the silver key opens a gentle crossing."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Draw the Homecoming",
+          "kind": "sketch",
+          "story": "The crossing opens in a shimmer of turquoise light, and the missing friends step out into the hall with snowflakes in their hair and no worse for wear. Before the globe’s last spark fades, the group sketches the moment they want to remember.",
+          "instructions": "Draw the friends reunited round the snow globe with all three details.",
+          "winText": "Create a drawing showing everyone reunited, with the silver key, cocoa mug and a friend emerging from the reflection.",
+          "scale2": "For 2 players, draw the three details together on one shared canvas; no need to depict every face.",
+          "scale6": "For 6 players, assign a detail to each pair and combine the three sections into one group scene.",
+          "meterReward": 10,
+          "why": "Sketching the homecoming gives the gathered friends a keepsake of the moment the crossing brings everyone together.",
+          "data": {
+            "subject": "The friends’ Christmas homecoming in the festival hall",
+            "features": [
+              "The friends are reunited and safely together",
+              "The silver mirror key is visible",
+              "A warm cocoa mug is visible",
+              "One friend is shown emerging from or reflected through the snow globe"
+            ]
+          }
+        }
+      ],
+      "clue": "The final evidence settles the mystery: the globe caught the missing friend when they leaned towards their own reflection, then held the others shown in its miniature world. The paired mirror, silver key and gentle polish open a safe passage; the friends step home together.",
+      "twist": "The globe gives one last, cheerful chime and becomes an ordinary snow globe—though the tiny version of the hall now contains one extra miniature cocoa mug. The restored friends are safe, the aurora shines above the windows, and Pippa declares the slightly lopsided garland “wick-edly festive.”",
+      "vote": {
+        "question": "How should the friends celebrate their homecoming?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold the Christmas party in the hall",
+            "outcome": "Everyone shares cocoa, sings the old chant and hangs the globe safely beside the window.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Make a toast to the observatory cat",
+            "outcome": "Nettle receives a ribbon, a warm cushion and far more applause than anyone expected.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Crown the snow globe as guest of honour",
+            "outcome": "The globe gets a paper crown. It looks smug, but nobody can prove it is.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends align the observatory mirror with the snow globe and turn the silver key together. The reflection opens like a door, and every missing friend steps safely into the festival hall. With cocoa steaming and the old winter chant ringing beneath the aurora, the group celebrates Christmas together.",
+    "softLoseText": "The crossing does not open fully tonight, but the friends inside the globe remain safe, warm and able to answer through the snow. Everyone gathers around the hall’s lanterns, shares cocoa, and promises to try again together at first light; the party is smaller than planned, but no one is left alone."
+  },
+  "rewards": [
+    "Glass-Snow Sleighbell: a turquoise-lit bell charm for the player’s pack.",
+    "Gloamglass Scarf: a deep-blue scarf patterned with tiny reflected stars.",
+    "Mirror-Friend Emote: players briefly appear as one another’s reflections, then bow.",
+    "Lantern Hall Decoration: a swaying aurora lantern for the shared home."
+  ]
+}

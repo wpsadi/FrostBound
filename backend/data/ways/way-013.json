@@ -1,0 +1,802 @@
+{
+  "id": 13,
+  "title": "The Winterglow Test Flight",
+  "theme": "light",
+  "tagline": "When a beloved reindeer’s nose dims before Christmas, six friends follow the clues, brew a remedy, and bring the valley’s brightest little beacon back to life.",
+  "setting": {
+    "name": "Hearthpine Valley",
+    "description": "A snug mountain village where friends gather for Christmas, lanterns sway over snowy lanes, and an ordinary herd of reindeer lives in a warm stable beneath the pines. Each year, the friends help their gentle reindeer companion Rowan lead a cheerful test flight around the valley’s star-shaped beacon—not for presents, but to light the way to their shared Christmas gathering."
+  },
+  "hook": "On the first evening of the Christmas week, Rowan’s famous ruby nose flickers like a candle in a draft, then fades to a faint pink glow. The friends search his stable, consult a reindeer doctor, and discover that a rare winter berry may be the missing spark. But the remedy needs careful hands, a little courage, and the whole group’s help. On Christmas Eve, they’ll guide Rowan on a test flight and see whether friendship can outshine even the longest winter night.",
+  "premise": {
+    "who": "You and your friends gather in Hearthpine Valley each Christmas to help Rowan lead a cheerful test flight around the star-shaped beacon. When his ruby nose flickers to a shy pink dot, your usual cocoa-and-lantern evening takes on a little extra purpose.",
+    "stakes": "If Rowan can’t manage the test flight, the valley’s familiar Christmas beacon loop may be quieter and dimmer than usual. More importantly, your gentle reindeer friend is counting on the group to help him feel ready.",
+    "goal": "Across five days, search Rowan’s stable, consult the doctor, forage for the right berries and prepare a gentle remedy. Then help Rowan attempt his Christmas Eve test flight, with friends close by and lanterns lighting the way."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9C7D5",
+    "accent": "#B83A3A",
+    "glow": "#FFC857"
+  },
+  "meter": {
+    "name": "Valley Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glow Clue",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-keeper",
+      "name": "Lantern Keeper",
+      "ability": "Once per day, call on your steady lantern-light for one free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like noticing details and helping the group get unstuck.",
+      "storyRole": "You’re the Lantern Keeper, the friend who notices the small details others miss and keeps a steady light handy. That calm eye can help the group find its way through a puzzling stable or snowy path."
+    },
+    {
+      "id": "stable-storykeeper",
+      "name": "Stable Storykeeper",
+      "ability": "Once per day, ask three extra questions of an NPC and hear what they know.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy chatting with characters and comparing stories.",
+      "storyRole": "You’re the Stable Storykeeper, the friend who gets people talking and remembers the useful bits of a story. Your easy questions help the group compare what its neighbours know."
+    },
+    {
+      "id": "cocoa-captain",
+      "name": "Cocoa Captain",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Valley Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who like keeping the group’s spirits up.",
+      "storyRole": "You’re the Cocoa Captain, the friend who knows a warm mug and a kind word can rescue a chilly mood. Keeping spirits cosy matters when Rowan and the group need patient, careful help."
+    },
+    {
+      "id": "clue-collector",
+      "name": "Clue Collector",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like recording details and organising evidence.",
+      "storyRole": "You’re the Clue Collector, the friend who saves the tiny details before they vanish beneath a mitten or a drift of snow. Your notes help everyone keep the shared investigation tidy."
+    },
+    {
+      "id": "jingle-jumper",
+      "name": "Jingle Jumper",
+      "ability": "Once per day, double the Valley Cheer reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy timing, patterns, and musical challenges.",
+      "storyRole": "You’re the Jingle Jumper, the friend who hears a pattern in the bells and can get a group tapping together. That knack suits a valley where a steady rhythm helps make the test flight feel familiar."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Once per day, gain 20% more time on a timed activity and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching carefully and exploring every corner.",
+      "storyRole": "You’re the Snowpath Scout, the friend who checks the corners, follows the safe trail, and spots what’s tucked away. Careful exploring is just the thing for snowy lanes and woodland patches."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "rowan",
+      "name": "Rowan",
+      "title": "The Valley’s Winterglow Reindeer",
+      "personality": "Gentle, curious, and very fond of having his ears scratched; determined not to fuss over his dim nose.",
+      "speechStyle": "Soft snorts and thoughtful pauses; says “well, now” when surprised.",
+      "knowledge": "His nose began flickering after he sniffed around a lantern on the stable’s east wall. He remembers no pain, only a strange tiredness.",
+      "secret": "He has been secretly practising a tiny bow for the Christmas gathering and worries he will disappoint his friends if the glow does not return.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Rowan is the valley’s gentle reindeer companion, happiest when someone scratches behind his ears; you and your friends know him from the stable and its annual Christmas test flight.",
+      "wants": "He wants to be ready for the Christmas gathering and hopes the group won’t fuss too much over him.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8B5A3C",
+        "secondary": "#F2E2C4",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    },
+    {
+      "id": "dr-brindle-moss",
+      "name": "Dr. Brindle Moss",
+      "title": "Reindeer Doctor",
+      "personality": "Brisk but kind, with a soft spot for nervous patients and terrible puns.",
+      "speechStyle": "Clipped clinic notes that turn into puns: “A little rest is the best prescription—no ifs, ands, or antlers.”",
+      "knowledge": "Rowan is healthy, but his winterglow is low. The old remedy calls for spark berries, clear springwater, and one toasted ember-peel; it must be mixed gently.",
+      "secret": "She once mislabelled a jar of ordinary berries and has been double-checking every label ever since.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At Juniper Square Clinic, Dr. Brindle Moss checks reindeer with brisk kindness and notes that somehow end in antler puns; your friends come to her for Rowan’s care.",
+      "wants": "She wants Rowan comfortable and the Christmas remedy prepared with care, without any guesswork.",
+      "look": {
+        "kind": "human",
+        "primary": "#477A6B",
+        "secondary": "#E7D8B5",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-pennywhistle",
+      "name": "Pip Pennywhistle",
+      "title": "Lantern-Mender",
+      "personality": "Inventive, easily distracted, and delighted by anything that jingles.",
+      "speechStyle": "Fast, bright chatter with frequent “ta-da!” flourishes.",
+      "knowledge": "The east-wall lantern is a harmless festival lantern, but its coloured glass can make Rowan’s nose look dimmer from certain angles. Pip saw fresh berry juice on its brass hook.",
+      "secret": "Pip borrowed Rowan’s red scarf as a lantern polish cloth and returned it washed, folded, and slightly too small.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Pennywhistle is the lantern-mender whose quick chatter often ends in a triumphant “ta-da!”; you and your friends know Pip from the valley’s festival lanterns.",
+      "wants": "Pip wants the valley’s lanterns looking their best for Christmas, with every little repair in order.",
+      "look": {
+        "kind": "human",
+        "primary": "#D69A38",
+        "secondary": "#6B4934",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mara-pinewhistle",
+      "name": "Mara Pinewhistle",
+      "title": "Forest Forager",
+      "personality": "Patient, practical, and quietly amused by everyone’s muddy boots.",
+      "speechStyle": "Measured sentences, often ending with “and that is how the forest tells you.”",
+      "knowledge": "Spark berries grow in a sheltered patch beside the split pine. Their leaves curl silver-side-up, unlike the pale, ordinary snowberries nearby.",
+      "secret": "She has been leaving little berry bundles for the village birds, but insists they are “strictly a bird-sized snack.”",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Patient Forest Forager Mara Pinewhistle knows the woodland paths and finds humour in muddy boots; you and your friends turn to her when the forest’s berries matter.",
+      "wants": "She wants the friends to forage thoughtfully and leave the winter forest and its small visitors undisturbed.",
+      "look": {
+        "kind": "elf",
+        "primary": "#4C7650",
+        "secondary": "#C9B18B",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "tavi-bellweather",
+      "name": "Tavi Bellweather",
+      "title": "Stable Hand and Sleigh-Ride Wagon Driver",
+      "personality": "Cheerful, clumsy, and deeply loyal to Rowan; always has hay in one pocket.",
+      "speechStyle": "Warm rambling, with “honestly!” and occasional accidental rhymes.",
+      "knowledge": "The stable clock shows Rowan was well before the lantern was moved; he noticed a trail of berry juice leading from the forest basket to the lantern hook.",
+      "secret": "Tavi has been practising the test-flight route with a toy wagon and keeps crashing it into the same harmless hay bale.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Tavi Bellweather is Rowan’s cheerful stable hand and sleigh-ride wagon driver, with hay in one pocket and the occasional “honestly!”; you and your friends share the stable’s bustle with him.",
+      "wants": "He wants Rowan to feel supported and the Christmas test flight to go smoothly—even if a toy wagon has other plans.",
+      "look": {
+        "kind": "human",
+        "primary": "#9B594A",
+        "secondary": "#E7D3A6",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "auntie-lumen",
+      "name": "Auntie Lumen",
+      "title": "Keeper of the Star Beacon",
+      "personality": "A warm, sharp-eyed elder who remembers every Christmas gathering and every misplaced mitten.",
+      "speechStyle": "Gentle questions, vivid comparisons, and a laugh like a kettle beginning to sing.",
+      "knowledge": "The beacon’s glow is steady; it does not power Rowan’s nose. The remedy is an old village comfort tonic, not magic that can be forced.",
+      "secret": "She has hidden a little knitted nose-warmer for Rowan in the beacon shed, but worries he’ll mistake it for a muzzle.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Auntie Lumen keeps the Star Beacon and remembers every Christmas gathering—and every misplaced mitten; you and your friends know her as a warm, sharp-eyed guide to the valley.",
+      "wants": "She wants the friends to make the Christmas gathering bright and welcoming, with everyone looking out for one another.",
+      "look": {
+        "kind": "human",
+        "primary": "#795B88",
+        "secondary": "#F0D9B4",
+        "accessory": "glasses"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jinglefoot Friend",
+    "pranks": [
+      "Secretly swaps two harmless decorations on the shared board, then leaves a tiny paper arrow pointing to the mistake.",
+      "Adds a squeaky toy sound to one lantern when it sways, then pretends to be just as startled as everyone else.",
+      "Leaves a trail of mitten-shaped snow prints that ends at a cocoa mug with a note reading “excellent detective work.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Flicker in the Stable",
+      "zone": "cottage",
+      "locationName": "Rowan’s Cedarbeam Stable",
+      "ambience": "dusk",
+      "event": "Snow taps the stable windows while cocoa steams on the feed-room shelf, and lanterns sway gently from the rafters. Rowan’s nose gives a bright ruby blink, then dwindles to a shy pink dot; the whole stable goes quiet except for one bell giving a nervous little ding. Tavi drops a brush into the hay and announces, “Honestly, that was the brush’s idea.”",
+      "goal": "Search Rowan’s stable, settle his nerves, and work out what to check next.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Stable’s Small Clues",
+          "kind": "hidden",
+          "story": "Search the warm, cluttered stable for six things that help the friends work out when Rowan’s nose first began flickering. Dusty hoofprints, a crooked lantern, and hay caught in a scarf all have a story to tell.",
+          "instructions": "Find the six named objects in the room. Each one adds a detail to the shared board.",
+          "winText": "Find at least five objects and add their details to the clue board.",
+          "scale2": "For two players, highlight one object at the start and allow extra search time.",
+          "scale6": "For six players, split into two search teams and add a few harmless visual clutter props; keep the same six target objects.",
+          "meterReward": 10,
+          "why": "The stable’s familiar clutter may help the friends establish when Rowan’s nose first began to flicker.",
+          "data": {
+            "room": "A cedar-beamed reindeer stable with frosted windows, hay bales, a brass lantern hook, and a shelf of cocoa mugs.",
+            "items": [
+              {
+                "name": "East-wall lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "Stable bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Rowan’s scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "Feed-room note",
+                "asset": "note"
+              },
+              {
+                "name": "Pinecone by the stall",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Old stable clock",
+                "asset": "clock"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Steady the Little Pulse",
+          "kind": "sequence",
+          "story": "Rowan’s nose brightens for a moment whenever the stable bells ring in a familiar pattern. Tavi offers to play the pattern, though he insists the bells “started it.”",
+          "instructions": "Listen to the stable bells’ growing sequence, then repeat it in order to help Rowan steady his breathing.",
+          "winText": "Repeat all three growing bell patterns correctly.",
+          "scale2": "For two players, use shorter patterns and give a longer pause before each repeat.",
+          "scale6": "For six players, split into two teams and let each team take turns repeating a round; shorten the response timer slightly.",
+          "meterReward": 12,
+          "why": "A steady bell pattern gives Rowan something familiar to follow while the friends keep him calm.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Lantern’s Note",
+          "kind": "cipher",
+          "story": "A folded note tucked behind the stable lantern has smudged letters and one tiny spark-shaped hole. It looks as if someone wanted the friends to look a little closer before blaming the reindeer.",
+          "instructions": "Each word is written back to front. Read every word from its last letter, then enter the message.",
+          "winText": "Decode the note hidden behind the lantern.",
+          "scale2": "For two players, reveal the first word after one minute.",
+          "scale6": "For six players, have each player decode a section aloud before the group submits the full message.",
+          "meterReward": 10,
+          "why": "The note by the stable lantern points the friends towards a sensible next question.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CHECK THE LANTERN",
+            "hint": "The words are in the right order and none of the letters is changed; each word is simply spelled backwards."
+          }
+        }
+      ],
+      "clue": "Rowan was well before the lantern was moved. Pip noticed berry juice on its brass hook, and the lantern’s coloured glass can make a ruby glow look faint from the stable aisle.",
+      "twist": "The friends turn the lantern towards the frosted window, and Rowan’s nose looks brighter at once—though it still flickers. Beneath the hook is a tiny smear of red berry juice. A breeze lifts the stable note, revealing the words: “Ask the doctor what winterglow needs.”",
+      "vote": {
+        "question": "What should the friends do before tomorrow’s visit to the doctor?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pack Rowan’s favourite hay biscuit",
+            "outcome": "Rowan accepts it with a dignified crunch and the group heads to bed feeling prepared.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Polish every lantern in the stable",
+            "outcome": "The rafters sparkle like a tiny festival, though Pip admits one lantern is now “a little too polished.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold a long guessing contest about the berry smear",
+            "outcome": "The guesses grow increasingly silly; Tavi insists it is “definitely jam from a very small pie.”",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Doctor’s Bright Idea",
+      "zone": "market",
+      "locationName": "Juniper Square Clinic",
+      "ambience": "morning",
+      "event": "By morning, frost feathers the market-stall awnings and the clinic’s round windows glow gold. Dr. Brindle listens to Rowan’s heartbeat, checks his eyes, and declares him perfectly healthy—then makes a pun about antlers that earns one patient blink. “His glow is tired,” she says, “and tired glows need a proper recipe.”",
+      "recap": "Rowan’s nose flickered in the stable, and a note pointed the friends towards the lantern. They found a berry smear nearby and decided to ask the doctor what Rowan’s winterglow needs.",
+      "goal": "Reach the clinic and learn how to help Rowan gently and safely.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Clear Trail to the Clinic",
+          "kind": "route",
+          "story": "Snow has softened the lane between the stable and the doctor’s clinic, but the little trail markers still show the safe way through Juniper Square. Connect the start and destination before the market bell rings.",
+          "instructions": "Rotate or slide tiles to make one unbroken route from Rowan’s stable to the clinic.",
+          "winText": "Connect the stable entrance to the clinic door.",
+          "scale2": "For two players, start with more tiles already aligned and allow extra time.",
+          "scale6": "For six players, split into two route teams and compare solutions before choosing one; use a shorter timer.",
+          "meterReward": 12,
+          "why": "A clear route through Juniper Square gets the friends and Rowan to the clinic without losing time in the market lanes.",
+          "data": {
+            "gridSize": 4,
+            "from": "Rowan’s stable gate",
+            "to": "Dr. Brindle’s clinic door"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Doctor’s Notes, No Guesswork",
+          "kind": "quiz",
+          "story": "Dr. Brindle pins her examination notes beside a sketch of Rowan’s nose. She quizzes the friends to make sure the remedy is gentle, accurate, and not, as she puts it, “a recipe for antler soup.”",
+          "instructions": "Answer the questions using the doctor’s examination and the clues so far.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "For two players, remove one incorrect option from each question.",
+          "scale6": "For six players, split into pairs, discuss each question, and submit one shared answer; use a shorter discussion timer.",
+          "meterReward": 12,
+          "why": "Dr. Brindle’s notes help the friends separate careful care from tempting but unhelpful guesses.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did Dr. Brindle find when she examined Rowan?",
+                "options": [
+                  "A serious injury",
+                  "A healthy reindeer with a low winterglow",
+                  "A broken antler",
+                  "A fever from the snow"
+                ],
+                "answer": 1,
+                "explain": "She found Rowan healthy, but his winterglow was low."
+              },
+              {
+                "q": "What did Pip see on the lantern hook?",
+                "options": [
+                  "Blue paint",
+                  "Berry juice",
+                  "A feather",
+                  "A piece of ribbon"
+                ],
+                "answer": 1,
+                "explain": "Pip noticed fresh berry juice on the brass hook."
+              },
+              {
+                "q": "Which ingredient does the doctor say belongs in the remedy?",
+                "options": [
+                  "Spark berries",
+                  "Candy canes",
+                  "Snowflakes",
+                  "Cinnamon cookies"
+                ],
+                "answer": 0,
+                "explain": "Spark berries are the remedy’s key ingredient."
+              },
+              {
+                "q": "What is the safest way to help Rowan?",
+                "options": [
+                  "Force his nose to glow with a bright lamp",
+                  "Use the doctor’s gentle remedy and let him rest",
+                  "Make him run laps around the stable",
+                  "Cover his nose with a tight bandage"
+                ],
+                "answer": 1,
+                "explain": "The remedy is a gentle comfort tonic, and Rowan should be allowed to rest."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Doctor’s Berry Rhyme",
+          "kind": "riddle",
+          "story": "Dr. Brindle gives the friends a little rhyme to help distinguish the right berries from their pale look-alikes. She taps the last line of her notebook and says, “A good clue beats a good guess.”",
+          "instructions": "Read the rhyme and type the thing it describes. The answer is short, and the doctor’s hint points towards the plant’s appearance.",
+          "winText": "Name the forest treasure the rhyme describes.",
+          "scale2": "For two players, reveal the first letter of the answer after one attempt.",
+          "scale6": "For six players, have each pair propose an answer, then vote on the final submission.",
+          "meterReward": 10,
+          "why": "The doctor’s berry rhyme gives the friends a useful way to recognise the forest ingredient they need.",
+          "data": {
+            "riddle": "Silver leaves curl, red lights grow; / I wake where sheltered pine roots glow. / Not snow-white fruit, but warm sparks I bear— / What forest treasure waits down there?",
+            "answer": "spark berries",
+            "accept": [
+              "spark berries",
+              "spark berry",
+              "sparkberry",
+              "sparkberries",
+              "sparkberry fruit",
+              "the spark berries"
+            ],
+            "hint": "Look for the red fruit with silver-side-up leaves."
+          }
+        }
+      ],
+      "clue": "The doctor confirms that Rowan is healthy, not injured. The remedy needs spark berries, clear springwater, and one toasted ember-peel; Mara’s forest patch is the safest place to forage.",
+      "twist": "Dr. Brindle hands over a recipe card, but a cocoa drip has blurred the ingredient list. Its legible corner shows three small drawings: a red berry, a clear drop, and a curling peel beside a warm ember. Mara sends word that she will meet the friends at the split pine.",
+      "vote": {
+        "question": "How should the friends prepare for tomorrow’s forest forage?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take a basket and follow Mara’s trail markers",
+            "outcome": "Mara leaves silver-leaf signs along the safe path and promises to bring her best foraging hat.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Tavi to carry the basket on the toy wagon",
+            "outcome": "Tavi proudly volunteers; the wagon immediately rolls into a hay bale, harmlessly.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Bring every jar in the clinic “just in case”",
+            "outcome": "Dr. Brindle laughs and keeps the jars neatly on her shelf, but the friends do waste a little time selecting one.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Berries Beneath the Split Pine",
+      "zone": "forest",
+      "locationName": "Silverleaf Hollow",
+      "ambience": "afternoon",
+      "event": "The forest smells of pine sap and cold air, and snow rests on every branch like a careful dusting of sugar. Mara leads the friends to a split pine where the leaves curl silver-side-up; she points out a pale snowberry patch nearby and warns, “Pretty is not the same as useful.” Somewhere overhead, a jay scolds Tavi’s squeaky basket.",
+      "recap": "Dr. Brindle confirmed Rowan was healthy but low on winterglow and shared the remedy’s needs. Mara offered to meet the friends at the split pine, where the right berries grow.",
+      "goal": "Find the sheltered berry patch and gather the correct fruit for Rowan’s remedy.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Dig for Spark Berries",
+          "kind": "dig",
+          "story": "The best spark berries grow just below the soft snow around Silverleaf Hollow. Search the grid for the berry cache while avoiding buried ice lumps and harmless old pinecones.",
+          "instructions": "Tap snow tiles on the grid to uncover the hidden spark berry treasure. Find the stash before uncovering too many hazards.",
+          "winText": "Uncover the spark berry cache.",
+          "scale2": "For two players, reveal one safe tile at the start and reduce the hazard count.",
+          "scale6": "For six players, split into two teams that take turns choosing tiles; add a few hazards for a more lively search.",
+          "meterReward": 14,
+          "why": "The friends need to find the spark berry cache beneath the snow before they can prepare the remedy.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "berry",
+            "treasureName": "Spark berry cache",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Tracks to the Sheltered Patch",
+          "kind": "match",
+          "story": "Mara finds several tracks crossing the hollow and explains that the forest’s regular visitors know where the berry patches stay sheltered from wind. Match each track clue to the animal that left it.",
+          "instructions": "Drag each track clue onto its animal to reveal which way they head towards the sheltered patch.",
+          "winText": "Match all four tracks to their animals.",
+          "scale2": "For two players, reveal one completed pair and allow extra time.",
+          "scale6": "For six players, split into two teams and let each team solve two pairs before checking together.",
+          "meterReward": 12,
+          "why": "Matching the woodland tracks helps the friends understand how the forest’s visitors move towards shelter.",
+          "data": {
+            "theme": "Forest tracks and winter animals",
+            "pairs": [
+              {
+                "a": "Small split-hoof tracks",
+                "b": "Deer"
+              },
+              {
+                "a": "Round pawprints with claw marks",
+                "b": "Fox"
+              },
+              {
+                "a": "Three-toed bird tracks",
+                "b": "Jay"
+              },
+              {
+                "a": "Tiny paired hops",
+                "b": "Hare"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Red Sparks, Pale Snowberries",
+          "kind": "count",
+          "story": "In the sheltered patch, bright spark berries hide among pale snowberries and red leaf tips. Count only the berries that match Mara’s description: red fruit with silver leaves.",
+          "instructions": "Count the spark berries in the scene; ignore pale snowberries and red leaves. Submit the number you see.",
+          "winText": "Count the spark berries correctly.",
+          "scale2": "For two players, separate the scene into two halves and allow a zoom-in.",
+          "scale6": "For six players, have three players count each half independently, then compare answers.",
+          "meterReward": 12,
+          "why": "Careful counting keeps pale look-alikes from being mistaken for the berries the recipe calls for.",
+          "data": {
+            "asset": "berry",
+            "decoy": "snowflake",
+            "question": "How many bright spark berries are in the patch?",
+            "answer": 9
+          }
+        }
+      ],
+      "clue": "The friends find nine spark berries in the sheltered patch. The safe remedy also needs clear springwater and one toasted ember-peel; ordinary snowberries are pale and must not be used.",
+      "twist": "A gust scatters the basket’s paper labels, but Mara catches the recipe card before it lands in the snow. The three ingredients remain clear: spark berries, clear springwater, and toasted ember-peel. Rowan’s little note arrives with the final line: “Mix gently, then let the tonic rest.”",
+      "vote": {
+        "question": "What should the friends do with the berries tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Store them in a cool, dry basket and leave the recipe visible",
+            "outcome": "Mara tucks the berries into a pine-lined basket and pins the recipe beside it.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Rowan sniff the basket from a comfortable distance",
+            "outcome": "Rowan gives the berries an approving sniff, then sneezes one pine needle onto Tavi’s hat.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Decorate the basket with every spare ribbon",
+            "outcome": "The basket looks spectacular but takes a while to untangle from its own festive bow.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Recipe for Winterglow",
+      "zone": "cottage",
+      "locationName": "The Hearthside Remedy Kitchen",
+      "ambience": "dusk",
+      "event": "The friends gather around the cottage kitchen, where frost rims the windows and the copper kettle hums over a cosy hearth. Dr. Brindle lays out the ingredients, while Pip tries to label a spoon “MEDICINE” and accidentally labels the spoon’s shadow instead. Rowan waits nearby with a soft blanket over his shoulders, nose glowing faintly like a coal beneath ash.",
+      "recap": "At Silverleaf Hollow, the friends found spark berries among pale snowberries and kept the recipe safe from the wind. Rowan’s note reminded them to mix the tonic gently and let it rest.",
+      "goal": "Prepare the remedy carefully and give Rowan the encouragement he needs for tomorrow.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Gentle Glow Tonic",
+          "kind": "mix",
+          "story": "The recipe is easy to spoil with tempting extras, so Dr. Brindle reads the clue aloud twice. Choose only the ingredients named in the remedy and leave the festive distractions for the table.",
+          "instructions": "Pick spark berries, clear springwater and one toasted ember-peel. Skip the cinnamon, snowberry and sugar decoys.",
+          "winText": "Choose exactly spark berries, clear springwater, and toasted ember-peel.",
+          "scale2": "For two players, mark the ingredient names with their first letters and allow extra time.",
+          "scale6": "For six players, split into two groups to select ingredients independently, then compare before confirming.",
+          "meterReward": 16,
+          "why": "Choosing only the recipe’s ingredients keeps the friends’ remedy faithful to Dr. Brindle’s careful instructions.",
+          "data": {
+            "prompt": "Dr. Brindle’s remedy calls for red spark berries, clear springwater, and one peel toasted beside an ember. No sweetener, snowberry, or extra spice is needed.",
+            "clue": "Use only the three ingredients named in the remedy: spark berries, clear springwater, and toasted ember-peel.",
+            "ingredients": [
+              {
+                "name": "Spark berries",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Clear springwater",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Toasted ember-peel",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Pale snowberries",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Cinnamon stick",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Sugar dust",
+                "asset": "snowflake",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Doctor’s Mixing Steps",
+          "kind": "sort",
+          "story": "Dr. Brindle’s handwritten instructions have been copied onto four recipe cards, but the cards have been shuffled. Put them in the order she describes so the remedy stays gentle and clear.",
+          "instructions": "Arrange the four recipe cards from first to last using Dr. Brindle’s rules in the prompt.",
+          "winText": "Put all four mixing steps in Dr. Brindle’s order.",
+          "scale2": "For two players, keep the first step fixed and ask them to order the remaining three.",
+          "scale6": "For six players, assign one step to each player and let the group negotiate the sequence; use a shorter timer.",
+          "meterReward": 12,
+          "why": "Putting the mixing steps in order gives the tonic the gentle preparation Rowan needs.",
+          "data": {
+            "prompt": "Dr. Brindle’s rules: spark berries must only ever go into water that is already warm; the toasted peel goes in after the berries, so their juice can soak it; and nothing at all is added once the tonic is resting.",
+            "items": [
+              "Warm the clear springwater",
+              "Crush in the spark berries",
+              "Stir in the toasted ember-peel",
+              "Let the tonic rest"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Toast for Rowan",
+          "kind": "pitch",
+          "story": "While the tonic cools, the friends gather beside Rowan’s stall and prepare a little toast for their patient companion. Auntie Lumen says the best words are the ones that sound like the people saying them.",
+          "instructions": "Write a toast that cheers Rowan on, mentions friendship and celebrates his Christmas test flight.",
+          "winText": "Write a warm toast of at least 10 words that encourages Rowan, mentions friendship, and celebrates the flight.",
+          "scale2": "For two players, allow a shared draft and give a prompt starter: “Rowan, we’re with you…”",
+          "scale6": "For six players, have each pair contribute one line and combine the lines into one toast.",
+          "meterReward": 10,
+          "why": "A warm toast lets the friends show Rowan he has their support before the test flight.",
+          "data": {
+            "prompt": "Raise a glass to Rowan before his Christmas Eve test flight.",
+            "criteria": "The toast warmly encourages Rowan, mentions the friends’ friendship or support, and celebrates his upcoming test flight; keep it kind and festive.",
+            "minWords": 10
+          }
+        }
+      ],
+      "clue": "The correct remedy is exactly spark berries, clear springwater, and toasted ember-peel, in that order: warm water, crush in berries, stir in peel, and let the tonic rest. No extra ingredient is needed.",
+      "twist": "The tonic glows a soft, steady gold in the mug—not a flash, not a fireworks show. Rowan sniffs it, takes a small sip, and gives a pleased little huff; his nose brightens from pink to warm red. Dr. Brindle says to let him rest overnight and try the test flight only when he feels ready.",
+      "vote": {
+        "question": "How should the group celebrate the first steady glow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give Rowan a quiet, cosy evening and save the big cheer for tomorrow",
+            "outcome": "Rowan settles beneath his blanket while the friends decorate the test-flight route quietly.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Sing the test-flight chant softly by the kitchen hearth",
+            "outcome": "The chant is gentle enough not to tire Rowan, and Tavi remembers all the words for once.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Start a full-volume kitchen parade",
+            "outcome": "The parade lasts about twelve seconds before Dr. Brindle reminds everyone that the patient is resting.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Brightest Little Beacon",
+      "zone": "lake",
+      "locationName": "Frostglass Lake Test Route",
+      "ambience": "aurora",
+      "event": "Christmas Eve arrives beneath a green aurora, and the frozen lake shines like a mirror dusted with stars. Rowan’s nose glows a confident ruby as the friends gather beside the sled-ride wagon, cocoa mugs steaming between mittened hands. Auntie Lumen lifts the test-route lantern and says, “Tonight, the valley follows your light—and we follow one another.”",
+      "recap": "The friends prepared the tonic with spark berries, clear springwater, and toasted ember-peel, then let it rest. Rowan’s nose brightened, and Dr. Brindle asked him to rest overnight before trying the route.",
+      "goal": "Help Rowan complete his Christmas Eve test flight and celebrate together beneath the beacon.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Tap the Test-Flight Chant",
+          "kind": "rhythm",
+          "story": "The friends’ familiar chant helps Rowan keep an even pace as he circles the safe route. His nose pulses in time with the beat, brightening whenever everyone taps together.",
+          "instructions": "Tap along to the chant’s steady beat. You need 12 of the 16 beats together.",
+          "winText": "Tap at least 12 beats in time with the chant.",
+          "scale2": "For two players, reduce the target to 10 successful beats and allow a slower practice count.",
+          "scale6": "For six players, split into two rhythm teams that alternate beats; keep the original target and shorten the count-in.",
+          "meterReward": 16,
+          "why": "The familiar chant gives Rowan a steady pace as the friends take the test route together.",
+          "data": {
+            "song": "Rowan’s Ruby Round",
+            "beats": 16,
+            "required": 12,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Guide Rowan to the Beacon",
+          "kind": "maze",
+          "story": "The safe test route winds between snowbanks and lantern markers before reaching the star beacon on the far side of the lake. Guide Rowan gently; this is a cheerful practice flight, not a race.",
+          "instructions": "Walk the snowy maze to the glowing star beacon, avoiding the marked snowdrifts.",
+          "winText": "Reach the star beacon at the end of the maze.",
+          "scale2": "For two players, use a shorter route and reveal one safe turn.",
+          "scale6": "For six players, divide navigation into two teams that call out turns together; add a few extra maze bends and use a shorter timer.",
+          "meterReward": 14,
+          "why": "Guiding Rowan along the safe snowy route brings the group to the star beacon for his flight.",
+          "data": {
+            "size": 9,
+            "goalName": "Star Beacon",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Draw the Winterglow",
+          "kind": "sketch",
+          "story": "At the beacon, Rowan pauses beside the friends while the aurora ripples overhead and the lake lanterns sway in the breeze. Capture the moment: the glow is back, and so is his proud little bow.",
+          "instructions": "Draw Rowan’s nose shining during his Christmas Eve test flight: a ruby glow, a happy face and the snowy star beacon.",
+          "winText": "Draw Rowan with a bright ruby nose, a joyful expression, and the star beacon visible.",
+          "scale2": "For two players, keep the same three features and allow a longer drawing time.",
+          "scale6": "For six players, make a shared mural with each pair responsible for one feature; use a shorter drawing timer.",
+          "meterReward": 12,
+          "why": "Drawing the moment at the beacon lets the friends celebrate Rowan’s glow and the effort they shared.",
+          "data": {
+            "subject": "Rowan the reindeer shining brightly on his Christmas Eve test flight",
+            "features": [
+              "A bright ruby-red nose with a visible warm glow",
+              "Rowan looking happy, confident, or proud",
+              "A snowy star beacon or festive test-flight setting"
+            ]
+          }
+        }
+      ],
+      "clue": "The tonic restores Rowan’s steady winterglow, and the test-flight chant helps him keep an even pace. The lantern glass had made his nose look dimmer from one angle, but the berry juice on its hook showed that the real remedy was needed too.",
+      "twist": "Rowan completes the route with a clean loop around the beacon, his bright nose painting a ruby streak across the snow. The friends cheer, Tavi’s toy wagon stays upright for once, and Auntie Lumen hangs the knitted nose-warmer on a nearby hook—where Rowan can choose it himself. Then everyone heads to the hall for Christmas: the light is back, the mystery is solved, and the party is waiting.",
+      "vote": {
+        "question": "How should the friends open their Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Rowan lead the first lantern loop around the lake",
+            "outcome": "Rowan sets a gentle pace while every friend carries a lantern, turning the route into a glowing ribbon.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Share cocoa and give Rowan the first toast",
+            "outcome": "The mugs clink, Rowan gets a carrot-shaped biscuit, and the toast makes even Dr. Brindle smile.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Ask Tavi to demonstrate the toy wagon’s “perfect” parking",
+            "outcome": "The wagon rolls gently into the hay bale again, earning a standing ovation and a small laugh from Rowan.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Valley Cheer, the friends finish Rowan’s test flight beneath the aurora, and his ruby nose shines steadily across the snowy lake. They celebrate Christmas together in the village hall, sharing cocoa, stories, and a very small, very proud bow from Rowan.",
+    "softLoseText": "If the group ends below 70 Valley Cheer, Rowan still completes a short, gentle loop with the friends beside him and his nose glowing softly. The Christmas gathering goes ahead by lanternlight, and everyone agrees that a steady glow—and showing up for one another—is more than enough."
+  },
+  "rewards": [
+    "Winterglow Lantern Trail cosmetic",
+    "Ruby Nose sparkle effect for Rowan",
+    "Silverleaf Forager scarf",
+    "Hearthside Cocoa emote",
+    "A framed group portrait beneath the star beacon"
+  ]
+}

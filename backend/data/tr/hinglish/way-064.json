@@ -1,0 +1,1247 @@
+{
+ "id": 64,
+ "lang": "hinglish",
+ "at": 1797762472779,
+ "fields": {
+  "title": {
+   "h": "48459b78bb6f",
+   "t": "Naqaab Wali Masquerade Ball"
+  },
+  "tagline": {
+   "h": "ba396797a2ce",
+   "t": "Paanch raatein, ek gayab hota crown, aur ek waltz jo har kadam yaad rakhta hai."
+  },
+  "setting.description": {
+   "h": "03905099f3fc",
+   "t": "Sardiyon ke Bellweather gaon ke upar ek candlelit manor, jahan khidkiyon par paale ke pankh ban jaate hain, teal lanterns hawa ke jhonkon mein jhoolte hain, aur dost har Christmas ek masked ball ke liye jama hote hain. Iska purana clock tower ek be-zarar jaadu ko rok kar rakh sakta hai—but sirf paanchvi raat ki aadhi raat tak."
+  },
+  "hook": {
+   "h": "039d59f0631c",
+   "t": "Gloamglass Manor mein, tumhare doston ne Christmas masquerade ki taiyaari mein kai hafte laga diye hain: cheeni mein lipte naashpaati, tedhi-medhi pine ki maala, aur gift swap jiske rules kisi ko yaad nahi. Phir host ka khandaani star-crown apne velvet takiye se gayab ho jaata hai, aur paanch mehmaanon par jaadu ka asar milta hai—porcelain ki moortiyon jaise jam gaye, aaine mein gayab, ya apni kursiyon par gehri neend mein. Manor ki ghadi paanchvi aadhi raat tak ulta gin rahi hai, jab jaadu dheela padega, lekin gayab crown hi uska sahaara ho sakta hai. Costume clues follow karo, dance-floor ke alibis suljhao, aur aakhri waltz se pehle shararat karne waale chor ka naqaab utaaro. Sab theek ho jaayenge; sawaal yeh hai ki Christmas daawat waqt par shuru hogi ya sabke tablecloth pehne hue."
+  },
+  "premise.who": {
+   "h": "7335d98e4e2f",
+   "t": "Tum aur tumhare doston ne candlelit Gloamglass Manor mein Christmas masquerade ki taiyaari mein kai hafte laga diye hain, paale se saje Bellweather gaon ke upar. Jab star-crown gayab ho jaata hai aur mehmaanon par jaadu ka asar hota hai, tumhari party ki planning ek dostana, dhundhli si mystery ban jaati hai."
+  },
+  "premise.stakes": {
+   "h": "37652061e327",
+   "t": "Agar tum paanchvi aadhi raat se pehle mystery nahi suljha paaye, toh jaadu mehmaanon ko phansa kar rakh sakta hai aur Christmas daawat khaali table se shuru ho sakti hai—and koi tablecloth pehne hue."
+  },
+  "premise.goal": {
+   "h": "92011f3ae8b4",
+   "t": "Paanch dinon mein, costume clues follow karo, dance-floor ki kahaaniyan milao, aur manor ke jaadu ki guthhi suljhao. Gayab khandaani cheezein waapas laao aur saath milkar jashn manane ke liye waqt par mehmaanon ko azaad karao."
+  },
+  "meter.name": {
+   "h": "e9a6fc7066c3",
+   "t": "Chulhe ki roshni"
+  },
+  "tokenName": {
+   "h": "2fed5ec7ff41",
+   "t": "Chamakte Clues"
+  },
+  "roles.0.name": {
+   "h": "bd86baf67dd7",
+   "t": "Lantern padhne waala"
+  },
+  "roles.0.ability": {
+   "h": "64efa6594c48",
+   "t": "Roz ek baar, manor ki roshni se kisi bhi puzzle par ek muft hint dikhaane ko kaho."
+  },
+  "roles.0.bestFor": {
+   "h": "afbcc23209e4",
+   "t": "Aise dost jinhe puzzle dhundhla padne par thoda sa ishara pasand aaye."
+  },
+  "roles.0.storyRole": {
+   "h": "d7fd14ab1109",
+   "t": "Tum woh dost ho jo puzzle ki dhundh chhaane par kisi kaam ki chamak ke liye manor ki teal roshni par nazar rakhta hai. Sahi waqt par hint dene ki tumhari samajh group ko candlelit mystery mein aage badhne mein madad kar sakti hai."
+  },
+  "roles.1.name": {
+   "h": "105889556fdf",
+   "t": "Baithak ka Jaasoos"
+  },
+  "roles.1.ability": {
+   "h": "61a06aaf0604",
+   "t": "Roz ek baar, NPC se teen extra sawaal poochho."
+  },
+  "roles.1.bestFor": {
+   "h": "e7a7b4e34508",
+   "t": "Aise players jinhe kahaaniyan milana aur bolne ke andaaz pakadna pasand ho."
+  },
+  "roles.1.storyRole": {
+   "h": "b05334e53cce",
+   "t": "Tum woh dost ho jo ek kahaani aur doosri ke beech ke chhote farq sun leta hai. Naqaabon aur saleeqedaar bartav se bhari masquerade mein, sawaal poochhne ki tumhari kala group ko bayaan milane mein madad karti hai."
+  },
+  "roles.2.name": {
+   "h": "401e2883f86a",
+   "t": "Chulhe ka Rakhwaala"
+  },
+  "roles.2.ability": {
+   "h": "d02692fd9054",
+   "t": "Roz ek baar, cozy cocoa break lekar 10 Chulhe ki Roshni waapas paao."
+  },
+  "roles.2.bestFor": {
+   "h": "c1f3afe5a429",
+   "t": "Woh dost jise yaad rehta hai ki saans lene ke baad sab behtar solve karte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "5d55b64c51a8",
+   "t": "Tum woh dost ho jo dekh leta hai jab sabka cheer kam ho raha ho, sirf clues nahi. Garma-garam cocoa ke liye rukne ki tumhari samajh us manor mein kaam aati hai jahan ghadi chalti rehti hai aur kamre thande hote jaate hain."
+  },
+  "roles.3.name": {
+   "h": "1b58c8b86f7b",
+   "t": "Yaadon ka Rakhwaala"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "b788ba5480a5",
+   "t": "Aise players jinhe saboot aisi jagah rakhna pasand ho jahan poora group dekh sake."
+  },
+  "roles.3.storyRole": {
+   "h": "a95d782ca4aa",
+   "t": "Tum woh dost ho jo woh chhoti baatein sambhaal kar rakhta hai jo doosre bhool sakte hain: ek jumla, ek sketch, paale mein ek chamak. Group ki khojon ko saath rakhne se paanch vyast dinon tak mystery saaf rehti hai."
+  },
+  "roles.4.name": {
+   "h": "e9639158c422",
+   "t": "Waltz Shuru Karne Waala"
+  },
+  "roles.4.ability": {
+   "h": "ab12d5e5e1df",
+   "t": "Sequence, rhythm, ya catch activities se milne waali Chulhe ki Roshni ka inaam dugna karo."
+  },
+  "roles.4.bestFor": {
+   "h": "9bb6bfecc193",
+   "t": "Jinki timing tez ho aur kaan surile hon, aise dost."
+  },
+  "roles.4.storyRole": {
+   "h": "313a309af278",
+   "t": "Tum woh dost ho jiska kaan tez hai aur rhythm ki achhi samajh hai, jo kamre mein sabko ek saath kadam milwa sakta hai. Tumhari kala har us jagah kaam aati hai jahan manor ka waltz ya ghantiyan sabse taal pakadne ko kehti hain."
+  },
+  "roles.5.name": {
+   "h": "be72a888e83a",
+   "t": "Paale ka Scout"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed activities mein 20% zyada waqt aur ek extra hidden-item highlight paao."
+  },
+  "roles.5.bestFor": {
+   "h": "9b655f1c56ce",
+   "t": "Aise players jo barf aur tinsel ke neeche chhoti cheezein dekh lete hain."
+  },
+  "roles.5.storyRole": {
+   "h": "11f97841e473",
+   "t": "Tum woh dost ho jo barf, tinsel aur ballroom ke bikhre samaan ke neeche chhupi cheezein dekh leta hai. Is dhundhli Christmas mystery mein, chhoti baaton par tumhara sabr group ko zaroori cheez ke aur kareeb la sakta hai."
+  },
+  "npcs.0.title": {
+   "h": "72993e534300",
+   "t": "Gloamglass Manor ka Host"
+  },
+  "npcs.0.personality": {
+   "h": "1844cac8b968",
+   "t": "Meherbaan, baareeki par dhyaan dene waali, aur chupke se naatakiya; mushkil ke beech bhi tedhe place cards theek karti hai."
+  },
+  "npcs.0.speechStyle": {
+   "h": "10f95750b61e",
+   "t": "Nafeez jumle, phir ek sookhi si chhoti baat: “Mushkil koi bahaana nahi ki napkins tedhe hon.”"
+  },
+  "npcs.0.bio": {
+   "h": "ba0acef52864",
+   "t": "Mirelle Voss Gloamglass Manor mein Christmas ball host karti hai, jahan woh tumhara saleeqedaar apnapan se swagat karti hai aur tedhe place cards chupchaap seedhe karti hai—even jab kamra shor-sharaabe se bhara ho."
+  },
+  "npcs.0.wants": {
+   "h": "9ad778f9c54d",
+   "t": "Woh chahti hai ki jashn khoobsurat aur apnapan bhara lage, har mehmaan aaraam se ho aur har napkin bilkul seedhi rakhi ho."
+  },
+  "npcs.1.title": {
+   "h": "e91e638ec87b",
+   "t": "Costume Stall ki Dekhbhaal Karne Waali"
+  },
+  "npcs.1.personality": {
+   "h": "99cf53b7a9d4",
+   "t": "Khushmizaaj, taank-jhaank karne waali, aur dhaage ka ek sira bhi bina tippani kiye nahi chhod sakti."
+  },
+  "npcs.1.speechStyle": {
+   "h": "08713fcb9ef1",
+   "t": "Tez aur bright, beech-beech mein “sui mein dhaaga!” ki excited awaazein."
+  },
+  "npcs.1.bio": {
+   "h": "2f65b4926108",
+   "t": "The Moonlit Masquerade Market mein, costume-stall keeper Pip Purl ki bright baatein, tez haath, aur aisi nazar hai jo kisi bhi nikle hue dhaage ko miss nahi karti; tum usse velvet hoods aur masks ke beech milte ho."
+  },
+  "npcs.1.wants": {
+   "h": "7c2c5eababee",
+   "t": "Woh chahti hai ki Christmas ball ke liye market ke costume stalls chamakte rahein—aur umeed karti hai ki koi idhar-udhar nikle hem ko koi bada scandal na samajh le."
+  },
+  "npcs.2.title": {
+   "h": "a052377ea0f0",
+   "t": "Clockmaker aur Tower ki Keeper"
+  },
+  "npcs.2.personality": {
+   "h": "eef20d4ef062",
+   "t": "Baarikiyon ki pakki, hoshiyaar, aur chhote gears ki bahut shaukeen; clocks ko chabi dete waqt unse maafi maangti hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "f4d74dd0d3c4",
+   "t": "Sateek observations aur dheeme se “tick, tick, bilkul sahi.”"
+  },
+  "npcs.2.bio": {
+   "h": "f5fd04e4a726",
+   "t": "Orren Quill, Gloamglass Manor ke clock tower ki dekhbhaal karta hai; tum use chhote gears aur dhyaan se ki ja rahi adjustments ke beech pa sakte ho; clocks ko chabi dete waqt woh unse maafi tak maangta hai."
+  },
+  "npcs.2.wants": {
+   "h": "d6cf81efda01",
+   "t": "Woh chahta hai ki Christmas ki raunak ke dauraan tower clock sahi time batata rahe, aur chimes ka maza kharaab karne wali ek bhi cheekh na ho."
+  },
+  "npcs.3.title": {
+   "h": "797390c496c0",
+   "t": "Costume Singer aur Skating Champion"
+  },
+  "npcs.3.personality": {
+   "h": "d1a63193f448",
+   "t": "Dramatic, dil kholkar dene wali, aur aam khabron ko chorus mein badalne ki koshish karti rehti hai."
+  },
+  "npcs.3.speechStyle": {
+   "h": "ef59578c735d",
+   "t": "Jumlon ke aakhri kuch shabd gaakar kehti hai, chahe kisi ne kaha bhi na ho."
+  },
+  "npcs.3.bio": {
+   "h": "60a0e610030a",
+   "t": "Costume singer aur skating champion Sable Finch tumhare saath The Mirror-Skating Pavilion mein milti hai, aur aam baaton ko chhote gaaye hue finales mein badal deti hai—chahe us pal chorus ki zaroorat ho ya na ho."
+  },
+  "npcs.3.wants": {
+   "h": "04525022bf1a",
+   "t": "Woh chahti hai ki Christmas ball mein music, skating, aur itni achhi cheer ho ki sab dance floor par aa jaayein."
+  },
+  "npcs.4.title": {
+   "h": "68acdd954cd8",
+   "t": "Manor Groundskeeper ka Moth-Eared Hound"
+  },
+  "npcs.4.personality": {
+   "h": "d76ab44a3801",
+   "t": "Naram-dil, sanjeeda, aur garam pastries se aasani se dhyaan bhatak jaata hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "cdf6271f7279",
+   "t": "Zyaadatar apni naak se awaazein nikaal kar baat karta hai; na jaane kaise uski naak par hamesha pine ki sui hoti hai."
+  },
+  "npcs.4.bio": {
+   "h": "a06efdbb5594",
+   "t": "Moss, manor groundskeeper ka moth-eared hound, grounds par dheere-dheere chalta hai aur tumhare saath clearing mein aata hai; woh naram-dil aur sanjeeda hai, lekin garam pastries uski sabse serious naak wali awaaz ko bhi beech mein rok sakti hain."
+  },
+  "npcs.4.wants": {
+   "h": "471bc7bbe319",
+   "t": "Woh manor mein sukoon bhara Christmas, jaanchne ke liye barf ka ek cozy kona, aur—kismat achhi hui toh—ek biscuit chahta hai."
+  },
+  "trickster.name": {
+   "h": "e713f0f8602f",
+   "t": "Milansaar Bhoot"
+  },
+  "trickster.pranks.0": {
+   "h": "9faf618f3aba",
+   "t": "Ek player ke cocoa mug par chhota sa kaagaz ka crown chhodta hai, phir kehta hai ki mug ko promotion mil gaya hai."
+  },
+  "trickster.pranks.1": {
+   "h": "e6c86f7f5a35",
+   "t": "Ek nuksaan na pahunchane wala feather ek clue display se doosre par le jaata hai aur note chhodta hai: “Isse behtar nazara chahiye tha.”"
+  },
+  "trickster.pranks.2": {
+   "h": "d7ec92406f1d",
+   "t": "Jab bhi koi “shakki” kehta hai, manor ke toy soldier se salute karwaata hai."
+  },
+  "trickster.pranks.3": {
+   "h": "4544aa260d75",
+   "t": "Do ek jaise cushions ki jagah badal deta hai aur kehta hai ki unhone “gossip se bachne ke liye apni seats badal li hain.”"
+  },
+  "days.0.title": {
+   "h": "18030a92c982",
+   "t": "Khaali Velvet Cushion"
+  },
+  "days.0.locationName": {
+   "h": "d6e655c50ab3",
+   "t": "The Ballroom of a Thousand Candleflames"
+  },
+  "days.0.event": {
+   "h": "d74c8d5bea8c",
+   "t": "Christmas masquerade frost se dhake chandeliers ke neeche shuru hota hai, aur candlelight ballroom ki khidkiyon ko kaale aainon jaisa bana deti hai. Host Mirelle Voss khandaani star-crown ke display cushion se velvet cover uthati hai—aur wahan sirf ek saaf gol dhansaav, ek kaala feather, aur glitter ka ek nishaan paati hai. Kahin upar, clock ek baar chimes karti hai—bahut naraaz hokar."
+  },
+  "days.0.goal": {
+   "h": "9f1e29e55794",
+   "t": "Candlelight wale ballroom ko dhyaan se dekho aur manor ki clock dobara chimes karne se pehle pehle clues ikattha karo."
+  },
+  "days.0.clue": {
+   "h": "7f9d369228e5",
+   "t": "Feather kaala hai aur uske kinaare par silver thread laga hai; note kehta hai ki waltz raaz chhupaata hai. Portrait mein aath silver masks nazar aate hain, lekin pehla dance khatam hone se pehle crown gaayab ho gaya."
+  },
+  "days.0.twist": {
+   "h": "dd25190a3114",
+   "t": "Mirror alcove mein ek lehar si daud jaati hai. Uske sheeshe ke andar teen masked dancers nazar aate hain, bilkul sthir, jabki asli dancers ballroom mein kahin nahi hain. Unke reflections phanse hue hain, unhe nuksaan nahi hua, aur clock ulti disha mein tick karne lagti hai."
+  },
+  "days.0.vote.question": {
+   "h": "8c901238b81c",
+   "t": "Clock ki agli chime se pehle group ko kya karna chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "61478e0f47cc",
+   "t": "Mirelle se ballroom ko secure karne aur jagah ko jaisa hai waisa sambhaalne ko kaho"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "6fb8cedfeb4a",
+   "t": "Group shaanti se feather, cushion, aur mirror alcove ko mark karta hai, kisi ke unhe chhedne se pehle."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "431071497a40",
+   "t": "Sabko ek saath talaash mein bhejo"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "2c46ce83d793",
+   "t": "Talaash poore josh se hoti hai; koi ek joota, ek tart, aur koi kaam ka saboot laaye bina laut aata hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "a4730dc6c7da",
+   "t": "Tick-tick ki awaaz ke peeche tower ki taraf jao"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "b4cec20cc333",
+   "t": "Nishaan ek band stairwell tak pahunchta hai, lekin Orren ki winding key uske baahar padi hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "16e83899bce5",
+   "t": "Ballroom ka Bacha-Khucha Samaan"
+  },
+  "days.0.activities.0.story": {
+   "h": "80f2982b7539",
+   "t": "Mehmaan ghabra kar idhar-udhar chale gaye hain, aur ballroom masks, ribbons, aur party ke bikhre samaan se bhara hua hai. Dhyaan se dhoondo: chor ne candlelight wale is bikhre kamre mein ek se zyada nishaan chhode hain."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "bf132fe2e877",
+   "t": "Kamre mein chhupi 7 listed cheezon mein se kam se kam 5 dhoondo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "6bd93e35e9dd",
+   "t": "List mein se kam se kam paanch cheezein dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "3eb32e004ed8",
+   "t": "Ek extra hint highlight dikhao aur search timer badha do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "c53489c663b1",
+   "t": "Do teams banao jo ballroom ke opposite sides par search karein; timer chhota kar do."
+  },
+  "days.0.activities.0.why": {
+   "h": "574419fcd7d1",
+   "t": "Ballroom mein masks aur party ke samaan ka dher bikhra pada hai, aur dhyaan se search karne par crown ke gayab hone ki kuch details bach sakti hain."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "3269c2d6a9f2",
+   "t": "The Ballroom of a Thousand Candleflames: sunehre chairs, pighli candle ki boondein, tedhi pine ki mala, aur ek mirror alcove."
+  },
+  "days.0.activities.1.title": {
+   "h": "6d1a5a36af1d",
+   "t": "Cushion ke Neeche Ek Note"
+  },
+  "days.0.activities.1.story": {
+   "h": "88c9a2e1d005",
+   "t": "Ek muda hua note crown ke khaali cushion ke neeche chhupaya gaya tha, uski ink manor ki ajeeb frost se chaandi jaisi ho gayi thi. Lagta hai yeh message un logon ke liye hai jo ise padhne jitne chalaak hain."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "e2f4bbf1f81a",
+   "t": "Hint ke clue ka use karke uljhe hue message ko decode karo. Group tab jeetega jab woh bilkul sahi plaintext enter karega."
+  },
+  "days.0.activities.1.winText": {
+   "h": "80c3e88f4ae9",
+   "t": "Cushion ke neeche wala note decode karo."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "9d9c63e72885",
+   "t": "Pair ko hint turant do aur ek extra try karne do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "b476bcd670fb",
+   "t": "Group ke dono halves ko alag-alag decode karne do, phir answers compare karo."
+  },
+  "days.0.activities.1.why": {
+   "h": "01c202c99a49",
+   "t": "Khaali cushion ke neeche ek muda hua note pada hai, aur uski chaandi jaisi ink shayad ball ke jashn mein chhupe raaz ki taraf ishara kare."
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "ed46682874be",
+   "t": "Har word ko ulta padho; spaces pehle se sahi jagah par hain."
+  },
+  "days.0.activities.2.title": {
+   "h": "c1ee952d2cd8",
+   "t": "Portrait mein Chaandi"
+  },
+  "days.0.activities.2.story": {
+   "h": "2fb4ea44b2bd",
+   "t": "Ball ke guests ka ek portrait mantel ke paas tika hua hai. Uske chaandi ke masks sirf tab chamakte hain jab firelight timtimaati hai, painted candle sconces ke beech aadhe chhupe hue."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "d930c73fb72f",
+   "t": "Portrait mein chaandi ke masks gino; candle sconces ko ignore karo. Group bilkul sahi number enter karke jeetega."
+  },
+  "days.0.activities.2.winText": {
+   "h": "1c1e39cf9c22",
+   "t": "Chaandi ke masks ka bilkul sahi number enter karo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "6ed03495ba9e",
+   "t": "Portrait ko bada karke dikhao aur pair ko dekhne ka extra time do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "28b208980ae2",
+   "t": "Portrait ko chhe sections mein baanto aur har player ki ginti jod do."
+  },
+  "days.0.activities.2.why": {
+   "h": "e616f5a5f41a",
+   "t": "Chaandi ke masks firelight ko kaale masks se alag tarah pakadte hain. Ballroom se compare karo."
+  },
+  "days.0.activities.2.data.question": {
+   "h": "693c58b01e60",
+   "t": "Portrait mein kitne chaandi ke masks hain?"
+  },
+  "days.1.title": {
+   "h": "dd3459c99d91",
+   "t": "Frost Mein Dhaage"
+  },
+  "days.1.locationName": {
+   "h": "d868c0643ac6",
+   "t": "The Moonlit Masquerade Market"
+  },
+  "days.1.event": {
+   "h": "0245ec3f479a",
+   "t": "Dhund gaon ke costume stalls ke beech ghoomti hai, velvet hoods par moti si jamti hai aur har lantern ke halo ko ek chhota sa chaand bana deti hai. Pip Purl ka kehna hai ki missing crown ne “bahut badtameez fashion trail” chhodi hai, phir use pata chalta hai ki chaandi ke ribbons mein se ek galat mannequin ke gird bandha hai. Market ke jame hue fountain se ek sargoshi aati hai: “Saathi dhoondo, haath dhoondo.”"
+  },
+  "days.1.recap": {
+   "h": "87cdd8afa6ca",
+   "t": "Ball mein star-crown apne cushion se gayab tha, peeche ek feather, glitter aur muda hua note chhodkar; clock ulta chalne lagi, jab teen guests mirror mein gaayab ho gaye. Group pehle clues lekar dhundhle market mein pahuncha, jahan costumes aur aane ka waqt us raat ki kahaaniyon ko suljhane mein madad kar sakte hain."
+  },
+  "days.1.goal": {
+   "h": "50ceab50295c",
+   "t": "Fashion trail ka matlab samajhne se pehle market ke costume details, aane ka order aur paheli compare karo."
+  },
+  "days.1.clue": {
+   "h": "7dc70b94b815",
+   "t": "Pip ke stall ledger se pakka hota hai ki usne raven-hood costume mein badlaav kiya tha aur gehri hood maangi thi. Lekin Pip 7:10 par aayi thi, crown display tayyar hone se pehle, aur Sable kehti hai ki pehle verse ke dauraan Pip ne uske saath dance kiya tha."
+  },
+  "days.1.twist": {
+   "h": "bc3aa0d76684",
+   "t": "Market fountain par frost raven ki shape mein khil uthti hai. Paani ke reflection mein Pip ka mask dikhta hai—magar use pehne hue shakhs ke paas Orren ka brass cufflink hai. Reflection aankh maarta hai, phir fountain poori tarah jam jaata hai."
+  },
+  "days.1.vote.question": {
+   "h": "f6bd991dad02",
+   "t": "Dost Pip ke shakki costume trail ko kaise dekhein?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "319f0abfd0c7",
+   "t": "Pip se alteration ledger dikhane ko kaho"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "2705071bd01b",
+   "t": "Pip ledger kholti hai, ink ke daag par kudkudati hai, aur clasp ka ek kaam ka sketch dikhati hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "b60be3a7d5eb",
+   "t": "Poore market ke saamne Pip par ilzaam lagao"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "ed7f74edffa9",
+   "t": "Pip naatak ke saath jhukti hai aur bheed ko “limited edition accusation scarf” bechti hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "a44e53585f77",
+   "t": "Faisla karne se pehle costume ke tukde compare karo"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "a78a2763543c",
+   "t": "Group alag karta hai ki kya Pip ke stall ka hai aur kya sach mein ball mein pehna gaya tha."
+  },
+  "days.1.activities.0.title": {
+   "h": "eea9aa312835",
+   "t": "Costume ke Tukde aur Unke Maalik"
+  },
+  "days.1.activities.0.story": {
+   "h": "3d1886095a41",
+   "t": "Pip costume ke tukdon ko ball ke guests ke sketches ke paas sajaati hai. Har tukde ka ek pakka match hai: ek khaas colour, accessory, ya pehchaani hui detail."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "40b04a20180b",
+   "t": "Pair list ka use karke har tukde ko us guest tak drag karo jisse woh uniquely match karta hai. Group tab jeetega jab chhe ke chhe pairs match ho jaayenge."
+  },
+  "days.1.activities.0.winText": {
+   "h": "1b4d7c061776",
+   "t": "Har costume detail ko uske pehenne waale se match karo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "4570305feed0",
+   "t": "Ek poora kiya hua example dikhao aur pair ko galat match kiya hua pair dobara try karne do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "e1cd468bfe37",
+   "t": "Chhe pairs ko players ke teen pairs mein baanto, phir sab milkar check karo."
+  },
+  "days.1.activities.0.why": {
+   "h": "841d7b53a776",
+   "t": "Costume ke tukdon ko pehchaani hui details se match karne par group ko market ki handiwork aur ball mein guests ne jo pehna tha, unmein farq samajhne mein madad mil sakti hai."
+  },
+  "days.1.activities.0.data.theme": {
+   "h": "b5844f1eeea0",
+   "t": "Masquerade costume ke clues"
+  },
+  "days.1.activities.0.data.pairs.0.a": {
+   "h": "9ad4d24e2399",
+   "t": "Kaala feather"
+  },
+  "days.1.activities.0.data.pairs.0.b": {
+   "h": "0c5fbb967aa2",
+   "t": "Raven hood"
+  },
+  "days.1.activities.0.data.pairs.1.a": {
+   "h": "a2f37b14088b",
+   "t": "Silver ribbon"
+  },
+  "days.1.activities.0.data.pairs.1.b": {
+   "h": "4794d081dc58",
+   "t": "Mirelle’s lilac sleeve"
+  },
+  "days.1.activities.0.data.pairs.2.a": {
+   "h": "fbaace47e8b6",
+   "t": "Brass gear cufflink"
+  },
+  "days.1.activities.0.data.pairs.2.b": {
+   "h": "c8685d1094c6",
+   "t": "Orren’s clockwork coat"
+  },
+  "days.1.activities.0.data.pairs.3.a": {
+   "h": "b3de503517b5",
+   "t": "Green skating badge"
+  },
+  "days.1.activities.0.data.pairs.3.b": {
+   "h": "e0eaaea852bd",
+   "t": "Sable’s dance shoes"
+  },
+  "days.1.activities.0.data.pairs.4.a": {
+   "h": "6afe783c09e8",
+   "t": "Ginger biscuit ka tukda"
+  },
+  "days.1.activities.0.data.pairs.4.b": {
+   "h": "3fd199f31cc4",
+   "t": "Moss’s muzzle"
+  },
+  "days.1.activities.0.data.pairs.5.a": {
+   "h": "934b7fc337ba",
+   "t": "Blue thimble"
+  },
+  "days.1.activities.0.data.pairs.5.b": {
+   "h": "5340ff8cdd62",
+   "t": "Pip’s apron pocket"
+  },
+  "days.1.activities.1.title": {
+   "h": "af7efdf67df0",
+   "t": "Ghanti se Pehle Kaun Aaya?"
+  },
+  "days.1.activities.1.story": {
+   "h": "e8c88b1a37a8",
+   "t": "Ek market runner ko steaming cocoa stall se guests ke aane ka time yaad hai. Order ek geele card par likha hai, par sahi rule simple hai: clues ko sabse pehle se sabse aakhir tak lagao."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "5c4dfca32fc2",
+   "t": "Har item par chhape time ka use karke arrival clues ko sabse pehle se sabse aakhir tak lagao."
+  },
+  "days.1.activities.1.winText": {
+   "h": "98e9617766f2",
+   "t": "Chhape hue arrival times ke hisaab se paanchon guests ko order mein lagao."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "fd2eb7b754d1",
+   "t": "Times ko dikhte rehne do aur pehli koshish se ek item hata do."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "086858b18795",
+   "t": "Alag-alag halves ko order karne ke liye do groups mein baanto, phir timelines ko jod do."
+  },
+  "days.1.activities.1.why": {
+   "h": "e6afdf93d705",
+   "t": "Cocoa stall ke arrival times ek shared timeline dete hain, jisse dost apne badhte hue accounts ka muqabla kar sakte hain."
+  },
+  "days.1.activities.1.data.prompt": {
+   "h": "7317a4ea4a25",
+   "t": "Har clue par chhape time ka use karke arrival clues ko sabse pehle se sabse aakhir tak lagao."
+  },
+  "days.1.activities.2.title": {
+   "h": "f69262e452a5",
+   "t": "Vendor ki Raven Paheli"
+  },
+  "days.1.activities.2.story": {
+   "h": "c032dcd4996c",
+   "t": "Ek purani vendor masks ke rack ke upar se jhaankti hai, jahan ek raven clasp lantern ki roshni mein chamak raha hai. Woh ek paheli deti hai, badle mein bas itna vaada chahti hai ki koi uski billi par price tag nahi lagayega."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "800164140e31",
+   "t": "Paheli ka jawab type karo. Clasp ke owner ka naam batane wala koi bhi accepted jawab dene par group jeetega."
+  },
+  "days.1.activities.2.winText": {
+   "h": "612a1aa3d4ca",
+   "t": "Raven clasp ke owner ka naam batao."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "877739454b01",
+   "t": "Pehle guess ke baad hint do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "81dc2e317fbc",
+   "t": "Sabko apna guess dene do, phir group ka ek final jawab chuno."
+  },
+  "days.1.activities.2.why": {
+   "h": "d8d7d4cd2633",
+   "t": "Vendor ki raven paheli group ko ek aisi costume detail ki taraf le jaati hai jo market ke raaste mein kaam aayegi."
+  },
+  "days.1.activities.2.data.riddle": {
+   "h": "00471a39feb0",
+   "t": "Main pankhon ke milne ki jagah andhera si doon, / Silai aur neat masks ka sauda karoon. / Mere apron mein chhupa hai neela thimble— / Tumhare haathon kiski raven clasp silti hai?"
+  },
+  "days.1.activities.2.data.hint": {
+   "h": "3c6d9560a35c",
+   "t": "Owner costume stalls ka tez bolne wala dekhbhaal karne wala hai."
+  },
+  "days.2.title": {
+   "h": "2c3bde0aeb37",
+   "t": "Woh Dance Jisne Koi Nishaan Nahi Chhoda"
+  },
+  "days.2.locationName": {
+   "h": "f6d3e6038f07",
+   "t": "The Mirror-Skating Pavilion"
+  },
+  "days.2.event": {
+   "h": "beb969c4278a",
+   "t": "Barfili jheel ek ribbon jaisi aurora ke neeche teal chamakti hai, aur pavilion ke chamakte boards un dancers ko dikhate hain jo abhi tak apne mirrors se lautkar nahi aaye. Sable mitten se waltz ke raaste nishaan karti hai, aur barf har kadam ka jawab halki, kaanch jaisi ghanti se deti hai. Crown display ke sabse kareeb se guzarta raasta mirror alcove ko paar karta hai—ballroom ke darwaazon ko nahi."
+  },
+  "days.2.recap": {
+   "h": "0482a4042345",
+   "t": "Market mein costume ke tukdon aur arrival times ne ball ki group wali tasveer ko aur saaf kiya, aur raven paheli ne follow karne ke liye ek aur dhaaga diya. Ek jami hui fountain ki parchai ne market mein fusfusaahat chhodi, aur dost apne sawaal lekar pavilion gaye, jahan Sable ko dance yaad hai."
+  },
+  "days.2.goal": {
+   "h": "dab02c8cf761",
+   "t": "Pavilion mein dancers ke raaston ka pata lagao aur mirrors ki taraf jaane wale paths ko samajhne ke liye group ki yaadon ka use karo."
+  },
+  "days.2.clue": {
+   "h": "d44549f12a8c",
+   "t": "Ghaayab powder do ek-doosre par chadhe tracks dikhata hai: ek dancer clock-tower ki seedhiyon se mirror alcove ki taraf aaya, jabki doosra pine clearing ki taraf gaya. Orren ko crown ka three-beat charm aata tha, lekin doosre nishaan soft costume shoes ke the, uske metal-toed clockmaker boots ke nahi."
+  },
+  "days.2.twist": {
+   "h": "ecc232424685",
+   "t": "Ek mirror patli jheel ki barf ki tarah chatakne lagta hai. Sable ki reflection bahar aati hai, jhukkar salaam karti hai, aur door ke pines ki taraf ishara karke teal chingariyon mein ghul jaati hai. Sable khud pavilion ki bench par mehfooz hai, ek udhaar ke cloak ke neeche so rahi hai."
+  },
+  "days.2.vote.question": {
+   "h": "ed5485100709",
+   "t": "Group ko agla kaunsa trail follow karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "903c4c5e9dd1",
+   "t": "Soft-shoe ke nishaan pines ki taraf follow karo"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "5cfa1219e437",
+   "t": "Lake se dark clearing ki taraf powder ka trail jaari hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "5f5095b58953",
+   "t": "Clock tools ke liye Orren ke tower ko search karo"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "630efba6b885",
+   "t": "Group ko ek squeaky gear aur ek note milta hai jo Orren ko usme oil daalne ki yaad dilata hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "4003890ff773",
+   "t": "Dramatic chorus gaa kar Sable ko jagane ki koshish karo"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "3dc1f3524374",
+   "t": "Sable abhi bhi enchanted hai, lekin ab sabko ek bahut hi silly skating song ka chorus pata hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "ebe5d6163399",
+   "t": "Pavilion ke Paar ke Raaste"
+  },
+  "days.2.activities.0.story": {
+   "h": "ee001fdb468c",
+   "t": "Dancers ke yaad kiye hue raaste pavilion ke frosted floor par khurche hue hain. Ballroom Door se Mirror Alcove tak tiles ko dobara jodo, taaki crown ke paas se guzra hua raasta trace ho sake."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "15d06ad4f328",
+   "t": "Tiles ko ghumao ya slide karo, taaki Ballroom Door ko Mirror Alcove se jod sako."
+  },
+  "days.2.activities.0.winText": {
+   "h": "0ceb45b66870",
+   "t": "Ballroom Door ko Mirror Alcove se ek lagataar raaste ke zariye jodo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "f63848a06912",
+   "t": "4-by-4 board use karo aur starting tile pehle se rakh do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "ee3659454300",
+   "t": "5-by-5 board use karo aur tile adjustments ko group mein baant lo."
+  },
+  "days.2.activities.0.why": {
+   "h": "e7b5173b6398",
+   "t": "Frosted floor ballroom door aur mirror alcove ke beech ka raasta sambhaal kar rakhta hai, jisse group dancers ke guzre hue raaste ko dobara trace kar sakta hai."
+  },
+  "days.2.activities.0.data.from": {
+   "h": "15f053d5ec17",
+   "t": "Ballroom Door"
+  },
+  "days.2.activities.0.data.to": {
+   "h": "57f1f6ec2516",
+   "t": "Mirror Alcove"
+  },
+  "days.2.activities.1.title": {
+   "h": "183c3f0d8779",
+   "t": "Masquerade Ki Yaadein"
+  },
+  "days.2.activities.1.story": {
+   "h": "27832faa9bc0",
+   "t": "Jab aurora unke masks ko green rang se saja rahi hai, Sable aur Mirelle notes compare karte hain. Costume clues aur pehle se bataye gaye partners ke baare mein sawaalon ke jawaab do; har jawaab se options aur kam honge."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "f6c697a2cffe",
+   "t": "Har sawaal ke liye ek jawaab chuno. Group paanch mein se kam se kam chaar sawaalon ke sahi jawaab dekar pass hota hai."
+  },
+  "days.2.activities.1.winText": {
+   "h": "451cf0ebd04c",
+   "t": "Kam se kam chaar sawaalon ke sahi jawaab do."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "17f4b11a2605",
+   "t": "Paanch ki jagah chaar sawaal use karo aur har jawaab se pehle discussion ki ijazat do."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "faeb82b46f8f",
+   "t": "Do teams mein baanto, phir jawaab lock karne se pehle compare karo."
+  },
+  "days.2.activities.1.why": {
+   "h": "50fe7c532a4d",
+   "t": "Costume aur dance ki details ko saath mein review karne se dost apni badhti hui kahaaniyon ko sahi rakh paate hain."
+  },
+  "days.2.activities.1.data.questions.0.q": {
+   "h": "9c835a92c63c",
+   "t": "Kis costume par raven clasp tha?"
+  },
+  "days.2.activities.1.data.questions.0.options.0": {
+   "h": "56e9ed61408f",
+   "t": "Pip ka badla hua raven hood"
+  },
+  "days.2.activities.1.data.questions.0.options.1": {
+   "h": "4794d081dc58",
+   "t": "Mirelle ki lilac sleeve"
+  },
+  "days.2.activities.1.data.questions.0.options.2": {
+   "h": "bc84ea57c837",
+   "t": "Sable ke skating shoes"
+  },
+  "days.2.activities.1.data.questions.0.options.3": {
+   "h": "ae5a4ad25bd2",
+   "t": "Moss ka red muffler"
+  },
+  "days.2.activities.1.data.questions.0.explain": {
+   "h": "c099d2efd90b",
+   "t": "Pip ka stall ledger aur vendor ki paheli uski alteration ko raven hood se jodte hain."
+  },
+  "days.2.activities.1.data.questions.1.q": {
+   "h": "1a28c78d69dd",
+   "t": "Pehle verse ke dauraan Pip ke saath kisne dance kiya?"
+  },
+  "days.2.activities.1.data.questions.1.options.0": {
+   "h": "631180ac6d94",
+   "t": "Orren"
+  },
+  "days.2.activities.1.data.questions.1.options.1": {
+   "h": "82f1a7403075",
+   "t": "Sable"
+  },
+  "days.2.activities.1.data.questions.1.options.2": {
+   "h": "6a6466809c8a",
+   "t": "Mirelle"
+  },
+  "days.2.activities.1.data.questions.1.options.3": {
+   "h": "752fbb365785",
+   "t": "Moss"
+  },
+  "days.2.activities.1.data.questions.1.explain": {
+   "h": "2c53ffddf1e4",
+   "t": "Sable ne kaha ki usne pehle verse ke dauraan Pip ke saath dance kiya tha."
+  },
+  "days.2.activities.1.data.questions.2.q": {
+   "h": "be2ddb822e53",
+   "t": "Cushion ke neeche wale note par kya likha tha?"
+  },
+  "days.2.activities.1.data.questions.2.options.0": {
+   "h": "3e7913005f12",
+   "t": "THE CLOCK FORGOT CHRISTMAS"
+  },
+  "days.2.activities.1.data.questions.2.options.1": {
+   "h": "36b65856d282",
+   "t": "THE WALTZ HIDES SECRETS"
+  },
+  "days.2.activities.1.data.questions.2.options.2": {
+   "h": "bd1662fd03f9",
+   "t": "THE RAVEN OWNS THE CROWN"
+  },
+  "days.2.activities.1.data.questions.2.options.3": {
+   "h": "1078d2fc2b7a",
+   "t": "THE MIRROR KNOWS YOUR NAME"
+  },
+  "days.2.activities.1.data.questions.2.explain": {
+   "h": "98705c0ffe92",
+   "t": "Decode kiye gaye note par THE WALTZ HIDES SECRETS likha tha."
+  },
+  "days.2.activities.1.data.questions.3.q": {
+   "h": "232b791a7a90",
+   "t": "Ballroom se aane wale trail par kya nishaan tha?"
+  },
+  "days.2.activities.1.data.questions.3.options.0": {
+   "h": "0a610421f7f6",
+   "t": "Safed feathers"
+  },
+  "days.2.activities.1.data.questions.3.options.1": {
+   "h": "5e25bd1184ff",
+   "t": "Kaale feathers"
+  },
+  "days.2.activities.1.data.questions.3.options.2": {
+   "h": "d0122bd254ce",
+   "t": "Laal berries"
+  },
+  "days.2.activities.1.data.questions.3.options.3": {
+   "h": "ff59c042abae",
+   "t": "Chandi ki bells"
+  },
+  "days.2.activities.1.data.questions.3.explain": {
+   "h": "a0deb8d49349",
+   "t": "Cushion ke paas mila feather aur Moss ne jo raasta bataya, woh kaala tha."
+  },
+  "days.2.activities.1.data.questions.4.q": {
+   "h": "f26fb57bcbda",
+   "t": "Kaunse guest ko clock ka teen-beat enchantment pata hai?"
+  },
+  "days.2.activities.1.data.questions.4.options.0": {
+   "h": "9b0d5ac39f0a",
+   "t": "Pip"
+  },
+  "days.2.activities.1.data.questions.4.options.1": {
+   "h": "752fbb365785",
+   "t": "Moss"
+  },
+  "days.2.activities.1.data.questions.4.options.2": {
+   "h": "631180ac6d94",
+   "t": "Orren"
+  },
+  "days.2.activities.1.data.questions.4.options.3": {
+   "h": "82f1a7403075",
+   "t": "Sable"
+  },
+  "days.2.activities.1.data.questions.4.explain": {
+   "h": "d466d5fa8fd6",
+   "t": "Orren clockmaker hai aur usne samjhaya ki crown ka enchantment teen-beat waltz par kaise react karta hai."
+  },
+  "days.2.activities.2.title": {
+   "h": "5f1adf36c9fa",
+   "t": "Chhipe Footprints ke Liye Powder"
+  },
+  "days.2.activities.2.story": {
+   "h": "f4110005b71e",
+   "t": "Skating pavilion par halki si chamak chhaayi hai, par aam snow se pata nahi chalta ki wahan se kaun guzra. Sable ko ek purana stage trick yaad hai: chhutki bhar silver dust, bilkul sahi ingredients ke saath milane par, invisible tracks dikha degi."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "b51f1bb2a2eb",
+   "t": "Clue mein jin teen ingredients ke naam hain, unhe chuno. Koi decoy nahi."
+  },
+  "days.2.activities.2.winText": {
+   "h": "840303dfa82c",
+   "t": "Purani recipe mein bataye gaye bilkul teen ingredients chuno."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "84a8f76b0b95",
+   "t": "Ek decoy hatao aur chunte waqt ingredient clue dikhao."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "671d7434bfee",
+   "t": "Players se baari-baari ingredients nominate karwao; group ko teen par sehmat hona hoga."
+  },
+  "days.2.activities.2.why": {
+   "h": "31385222603e",
+   "t": "Agar aam snow tracks chhupa deti hai, toh pavilion ka purana stage trick dikha sakta hai ki dancer kahan se guzra."
+  },
+  "days.2.activities.2.data.prompt": {
+   "h": "2cca20af99f2",
+   "t": "Footprint powder ke liye teen ingredients chuno."
+  },
+  "days.2.activities.2.data.clue": {
+   "h": "3ef657891415",
+   "t": "Purani recipe mein ek frozen ingredient, ek reflective ingredient aur black feather ki ash chahiye. Ismein flowers, sugar ya clock oil nahi lagta."
+  },
+  "days.3.title": {
+   "h": "9ef49ef6b398",
+   "t": "Doosra Yaadgaar"
+  },
+  "days.3.locationName": {
+   "h": "9667858e9fb8",
+   "t": "The Black-Pine Lantern Clearing"
+  },
+  "days.3.event": {
+   "h": "b3b76346773e",
+   "t": "Forest clearing neeli dhundh mein lipti hai, aur pine ki shaakhein sthir hain phir bhi lanterns jhool rahe hain. Doosra yaadgaar—Christmas waltz ki aguwaai ke liye bani chandi ki music-box key—apne locked case se gayab hai; paas ki snow par taaze kaale feathers bikhre hain. Moss aage-aage chalta hai, phir snowbank par baith jaata hai, bilkul aise hound ki tarah jisne case suljha liya ho aur ab biscuit chahta ho."
+  },
+  "days.3.recap": {
+   "h": "ef1b7894704e",
+   "t": "Pavilion mein, doston ne mirror alcove ki taraf jaane wala raasta trace kiya aur dekha ki powder ek-doosre par chadhe tracks bhi dikha sakta hai, jinmein pine trees ki taraf jaate soft-shoe prints bhi the. Sable ka reflection usi taraf ishara kar raha tha, isse pehle ki woh udhaar ke cloak ke neeche surakshit roop se so gayi."
+  },
+  "days.3.goal": {
+   "h": "77c8fd31b99e",
+   "t": "Missing yaadgaar dhoondhne aur masked figure ke raaste ke baare mein details ikatthi karne ke liye lantern clearing khojo."
+  },
+  "days.3.clue": {
+   "h": "2ea6f45ed9e9",
+   "t": "Music-box key ko chandi ki ribbon ki ek patti mein lapeta gaya tha, jo Pip ke costume mein kiye gaye badlaav se milti thi. Iske khokhle handle ke andar ek note hai: “Teen beats, phir mirror khulta hai.” Powder chor ke soft shoes ko wapas manor ki taraf jaate hue dikhata hai, aur Moss ki naak par bhi wahi black feather ash lagi hai."
+  },
+  "days.3.twist": {
+   "h": "eb5df986dfa1",
+   "t": "Manor ka doosra yaadgaar gayab ho gaya hai, par missing guests ke reflections ab mirror glass ke peeche halki roshni de rahe hain. Tower se ek awaaz kehti hai, “Aadhi raat ko masks sab yaad karenge.” Spell kamzor pad raha hai; phanse hue sab log abhi bhi safe hain aur kal unhe wapas laaya ja sakta hai."
+  },
+  "days.3.vote.question": {
+   "h": "dd86e188581a",
+   "t": "Aakhri raat ke liye sabse achha plan kya hai?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "1eb37aca8cd4",
+   "t": "Key aur saboot clock tower tak le jao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "0b53440a8d74",
+   "t": "Orren mechanism taiyaar karta hai, aur Mirelle unmasking ke liye har guest ko ikattha karti hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "5fb758e61388",
+   "t": "Chaal ke taur par ek harmless feather trail bichhao"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "d95b7fed0c75",
+   "t": "Group feathers ka ek chakkar bichhata hai; Moss uske peeche do baar jaata hai aur khud se khush lagta hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "c9f6ff726cda",
+   "t": "Clearing mein bahut jaldi party rakho"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "4f481179448e",
+   "t": "Cocoa laajawaab hai, par key ke bina clock countdown karne se mana karti hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "ed7c2dac5741",
+   "t": "Fusfusati Snow Mein Khojo"
+  },
+  "days.3.activities.0.story": {
+   "h": "e27b9c92427c",
+   "t": "Missing music-box key ko clearing mein le jaaya gaya tha, jahan naazuk enchanted ice patches powder ke neeche chamak rahe hain. Snow tiles ko dhyaan se khojo aur chatakne waale khatron se door raho."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "55e10c9ab535",
+   "t": "Dabi hui key dhoondhne ke liye snow tiles par tap karo. Teen brittle-ice hazards aur tum out."
+  },
+  "days.3.activities.0.winText": {
+   "h": "37ada9a9ba64",
+   "t": "Chandi ki music-box key dhoondh nikaalo."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "b53db3033e57",
+   "t": "5-by-5 grid use karo, jismein hazards kam hon aur do free safe taps milen."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "85fc20d6e132",
+   "t": "7-by-7 grid use karo aur do players ko ek saath search karne do."
+  },
+  "days.3.activities.0.why": {
+   "h": "f4e124655216",
+   "t": "Gum hui music-box key clearing tak le jaayi gayi thi, jahan enchanted ice ke beech phusphusati snow mein dhyaan se dhoondhna worth it hai."
+  },
+  "days.3.activities.0.data.treasureName": {
+   "h": "633a14101c47",
+   "t": "silver music-box key"
+  },
+  "days.3.activities.1.title": {
+   "h": "46e5d34a44e5",
+   "t": "Baarish mein udte feathers"
+  },
+  "days.3.activities.1.story": {
+   "h": "9ae78baac24b",
+   "t": "Hawa feathers ko udaa kar hawa mein le jaati hai, jahan black feathers trail se match karte hain aur white feathers dhoondhne waalon ko confuse karne ke liye bikher diye gaye hain. Flurry thamne se pehle sirf dark feathers pakdo."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "ac3863bb17aa",
+   "t": "Girne wale black feathers pakdo aur white feathers se bacho. Group 60 seconds ke andar 12 black feathers pakad kar jeetega."
+  },
+  "days.3.activities.1.winText": {
+   "h": "1174dc2d5ecd",
+   "t": "White decoys collect kiye bina 12 black feathers pakdo."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "f90295f8825a",
+   "t": "Timer badhao aur white decoys ki ginti kam karo."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "229b058aa7be",
+   "t": "Do catch teams mein split ho jao aur timer chhota karo."
+  },
+  "days.3.activities.1.why": {
+   "h": "9b4db9237d45",
+   "t": "Dark feathers ko pale decoys se alag karne se group ko trail follow karne mein help mil sakti hai, bina flurry ko trail samjhe."
+  },
+  "days.3.activities.2.title": {
+   "h": "f6e278b74f22",
+   "t": "Pines ke beech Figure ka sketch banao"
+  },
+  "days.3.activities.2.story": {
+   "h": "05d3ac1e0c90",
+   "t": "Ek lantern keeper ne waltz ke dauraan masked figure ko chupke se jaate hue dekha. Group clues ki details se us nazare ko phir se banata hai, jabki fog har tree ko insaan banane ki poori koshish karti hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "a8cf084f7205",
+   "t": "Figure draw karo. Listed features mein se kam se kam teen include karo."
+  },
+  "days.3.activities.2.winText": {
+   "h": "7c1dacdc1464",
+   "t": "Ek masked figure draw karo jiske paas deep dark cloak, raven clasp, aur black feather ho."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "be3f4ecf09a1",
+   "t": "Ek simple silhouette guide dikhao aur pair ko drawing ke liye zyada time do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "0e87c58a04a8",
+   "t": "Har player ko shared drawing mein ek feature add karne do."
+  },
+  "days.3.activities.2.why": {
+   "h": "83c5ba0ea58f",
+   "t": "Lantern keeper ki jhalak ko phir se banane se dost pines ke beech dekhi gayi figure ki ek shared tasveer bana paate hain."
+  },
+  "days.3.activities.2.data.subject": {
+   "h": "b7885d8594cc",
+   "t": "Waltz chhodkar pine clearing jaate hue dekhi gayi masked figure"
+  },
+  "days.3.activities.2.data.features.0": {
+   "h": "6811b057d59d",
+   "t": "deep dark cloak"
+  },
+  "days.3.activities.2.data.features.1": {
+   "h": "c8cc6bfb5c76",
+   "t": "raven clasp"
+  },
+  "days.3.activities.2.data.features.2": {
+   "h": "43f5816ae256",
+   "t": "black feather"
+  },
+  "days.3.activities.2.data.features.3": {
+   "h": "107a86777665",
+   "t": "silver-trimmed mask"
+  },
+  "days.3.activities.2.data.features.4": {
+   "h": "f51dffdb684e",
+   "t": "soft costume shoes"
+  },
+  "days.4.title": {
+   "h": "98ee393e78a0",
+   "t": "Aadhi raat, bina mask ke"
+  },
+  "days.4.locationName": {
+   "h": "35ba8744369d",
+   "t": "The Clock Tower’s Midnight Gallery"
+  },
+  "days.4.event": {
+   "h": "a9f4718b4e50",
+   "t": "Paanchvi midnight par, har guest tower ke glass dome ke neeche jama hota hai, jahan frost sheeshon par chhote stars likh deti hai. Dost silver key ko clock mein fit karte hain, aur pehchaani hui three-beat waltz gears mein goonj uthti hai; ek-ek karke, reflections mirrors se bahar kadam rakhte hain aur enchanted guests jaagkar, angdaai lekar poochte hain ki kya kisi ne unke liye tart bachaya hai. Aakhir mein masked figure group ki taraf mudti hai."
+  },
+  "days.4.recap": {
+   "h": "6f4ff473b33e",
+   "t": "Clearing mein group ko music-box key aur three-beat waltz ki taraf ishara karta note mila; powder se pata chala ki soft shoes manor ki taraf laut rahe the. Spell kamzor padte hi, dost apne saboot lekar paanchvi midnight ke liye clock tower pahunche."
+  },
+  "days.4.goal": {
+   "h": "0fc9019744cf",
+   "t": "Feast se pehle mystery suljhane ke liye waltz, tower ki chimes, aur jama kiye gaye bayaan use karo."
+  },
+  "days.4.clue": {
+   "h": "b88426664998",
+   "t": "Aakhri saboot aapas mein jud jaate hain: pehla note waltz ki taraf ishara karta hai, raven hood ko Pip ne badla tha, tracks soft-shod the, aur Orren ka alibi Sable ki dance memory se match nahi karta. Orren apna jurm maan leta hai, crown aur music-box key lauta deta hai, aur mystery ka hissa banane ke liye clock se maafi maangta hai."
+  },
+  "days.4.twist": {
+   "h": "134289d41eaf",
+   "t": "Crown ki aakhri chamak mirror gallery par fail jaati hai. Har enchanted guest bilkul theek-thaak azaad ho jaata hai; ab mirrors mein sirf aam reflections dikhte hain, jisme Moss bhi hai, jiski naak par biscuit tika hua hai. Clock ke baarah bajte hain, aur masquerade cocoa, music, aur bina plan ke gift swap ke saath Christmas feast ban jaata hai."
+  },
+  "days.4.vote.question": {
+   "h": "837a6bb9bf49",
+   "t": "Suljhi hui mystery ka jashn dost kaise manayein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "bf6851762ff3",
+   "t": "Orren ko samjhaane ke liye bulao, phir feast mein uska phir se welcome karo"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "b7ba9885a91c",
+   "t": "Orren maafi maangta hai, guests use maaf kar dete hain, aur sulah ke liye clock ko ek sajawati biscuit milta hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "d0344c5592c7",
+   "t": "Chor ko woh mazedaar extra crown pehnao"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "d48d87045b92",
+   "t": "Pehle dance ke liye Orren apne glasses ke upar Mirelle ka brass party crown pehenta hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "1f9f008208f0",
+   "t": "Sabke masks utaar kar waltz phir se karo"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "66f3150313f7",
+   "t": "Bachaye gaye guests dance ki shuruaat karte hain, aur kisi ko yeh guess nahi karna padta ki kisne kiske shoe par kadam rakha."
+  },
+  "days.4.activities.0.title": {
+   "h": "7799d32305a2",
+   "t": "Midnight tak Teen Beats"
+  },
+  "days.4.activities.0.story": {
+   "h": "5577f14b9b6a",
+   "t": "Group us waltz ko yaad karta hai jisne mirror spell khola tha, jab Orren clock ko wind karta hai. Final clue saamne laane ke liye uske steady three-beat rhythm par saath mein tap karna hoga."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "70ad0f9cae25",
+   "t": "Naam wali waltz ki beat par tap karo; group tab jeetega jab 12 mein se kam se kam 10 beats sahi waqt par padenge. Rhythm steady three-beat measure hai."
+  },
+  "days.4.activities.0.winText": {
+   "h": "55d687978328",
+   "t": "Waltz ke saath waqt par 12 mein se kam se kam 10 beats tap karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "d11fffc6e639",
+   "t": "Aath beats use karo aur tempo dheema rakho."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "440467722241",
+   "t": "Do groups banao, har group mein teen beats hon, phir sab saath mein perform karo."
+  },
+  "days.4.activities.0.why": {
+   "h": "6178f9696aac",
+   "t": "Clock ka jaadu ek waltz se juda hai, isliye gallery ka aakhri clue tabhi milega jab dost milkar uski steady beat dhoondh lenge."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "ab10d706359e",
+   "t": "Glasshouse Christmas Waltz"
+  },
+  "days.4.activities.1.title": {
+   "h": "2f1ff4866710",
+   "t": "Tower ki Chime Pattern"
+  },
+  "days.4.activities.1.story": {
+   "h": "da2bcfb55a7f",
+   "t": "Aakhri gallery ke darwaaze paanch chamakti chimes ke sequence se band hain. Orren baari-baari se har player ko nod karta hai, jaise gears attendance le rahe hon."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "707494b5310d",
+   "t": "Badhti hui chime pattern suno aur usse sahi order mein dohrao. Saare paanch rounds poore karke group jeetega."
+  },
+  "days.4.activities.1.winText": {
+   "h": "b81c2db6f433",
+   "t": "Saare paanch rounds mein chime pattern dohrao."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "88a8eb1cdc51",
+   "t": "Chaar rounds use karo aur do-chime pattern se shuru karo."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "27f54ff11003",
+   "t": "Players ko baari-baari se har round dohrane do, phir poora group final pattern confirm kare."
+  },
+  "days.4.activities.1.why": {
+   "h": "d7304ef47eba",
+   "t": "Chamakti chimes gallery ke darwaazon ko band rakhti hain, aur unki pattern tower ki dhyaan se nibhayi jaane waali midnight rasam ka hissa hai."
+  },
+  "days.4.activities.2.title": {
+   "h": "beccc7c331d4",
+   "t": "Ek Bahana Jhootha Hai"
+  },
+  "days.4.activities.2.story": {
+   "h": "6271c506c993",
+   "t": "Clock midnight par ruk jaati hai aur guests apne masks utaar dete hain. Mirelle unke bayaan clues ke paas rakh deti hai: sirf ek daawa dance-partner ke evidence, halki jooton ki chaap aur gum hui chaabi se takraata hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "b8942ee4eed1",
+   "t": "Chaar bayaan padho aur ek hi jhooth pehchaano; reveal batata hai ki evidence usse kaise saabit karta hai."
+  },
+  "days.4.activities.2.winText": {
+   "h": "bc3ae44642a3",
+   "t": "Us ek guest ka naam batao jiska bayaan evidence se takraata hai."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "a289a786c462",
+   "t": "Chunav karne se pehle dance-partner clue ko bayaan ke paas dikhao."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "c2a83401f346",
+   "t": "Har player ya pair ko ek bayaan do, phir ek hi contradiction par vote karo."
+  },
+  "days.4.activities.2.why": {
+   "h": "f541e01a2f0f",
+   "t": "Guests ke bayaan ko group ke pehle waale dance aur footprint clues se compare karke pata lag sakta hai ki kaunsi baat fit nahi baithti."
+  },
+  "days.4.activities.2.data.suspects.0.statement": {
+   "h": "82d54913a3dd",
+   "t": "Main pehle verse ke baad ballroom mein hi ruka tha aur maine kabhi gehra hood nahi pehna."
+  },
+  "days.4.activities.2.data.suspects.1.statement": {
+   "h": "b8d88a214223",
+   "t": "Pehle verse ke dauraan Sable ne mere saath dance kiya tha, aur market mein mere raven hood mein badlaav kiya gaya tha."
+  },
+  "days.4.activities.2.data.suspects.2.statement": {
+   "h": "a615bfd33ad4",
+   "t": "Maine cloak ko mirror alcove ki taraf jaate dekha, phir baad mein pines ki taraf."
+  },
+  "days.4.activities.2.data.suspects.3.statement": {
+   "h": "7145f34602cb",
+   "t": "Pehle verse ke dauraan maine Sable ke saath dance kiya tha, aur clearing mein mere boots ki halki chaap padi thi."
+  },
+  "days.4.activities.2.data.reveal": {
+   "h": "e62ea7e54832",
+   "t": "Sable confirm karti hai ki pehle verse ke dauraan usne Orren ke saath nahi, Pip ke saath dance kiya tha. Clearing ki chaap soft costume shoes ki thi, Orren ke metal-toed boots ki nahi. Orren ne chupke se Pip ka gehra raven hood udhaar liya, crown aur music-box key ko mirror mein kheenchne ke liye three-beat clock charm ka use kiya, aur yeh saabit karne ke liye chori ka naatak kiya ki manor ka puraana jaadu ab bhi theek kiya ja sakta hai. Uska dono yaadgaar apne paas rakhne ka kabhi iraada nahi tha; dost clues suljha lein, uske baad woh unhe lautane waala tha. Uske nek iraade waale raaz ne guests ke reflections ko phansa diya, lekin doston ka waltz aur silver key sabko surakshit azaad kar dete hain."
+  },
+  "finale.winText": {
+   "h": "de261a03819c",
+   "t": "70 ya usse zyada Hearthlight aur kam se kam 9 Glimmer Clues ke saath, dost crown aur music-box key ko theek karte hain, har guest ko mirror ke jaadu se azaad karte hain, aur tower ke chamakte glass dome ke neeche Christmas feast shuru karte hain."
+  },
+  "finale.softLoseText": {
+   "h": "85fde0590641",
+   "t": "Agar Hearthlight ya clues kam pad jaayein, toh clock phir bhi midnight par har guest ko azaad kar deti hai, lekin dost feast par der se pahunchte hain. Crown music box ke paas surakshit milta hai, cocoa thanda ho chuka hota hai, aur Moss ko na jaane kaise honorary toastmaster chun liya jaata hai."
+  },
+  "rewards.0": {
+   "h": "1e53238dfb3e",
+   "t": "Raven-Clasp Masquerade Mask"
+  },
+  "rewards.1": {
+   "h": "20580a9cb009",
+   "t": "Teal Aurora Lantern Trail"
+  },
+  "rewards.2": {
+   "h": "a873942a7b71",
+   "t": "Clockwork Waltz Emote"
+  },
+  "rewards.3": {
+   "h": "91618d4aa2ff",
+   "t": "Moss ke Biscuit-Nose Portrait Frame"
+  },
+  "rewards.4": {
+   "h": "6e1a9c8c605b",
+   "t": "Gloamglass Frost-Glass Ballroom Decoration"
+  }
+ }
+}

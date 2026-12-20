@@ -1,0 +1,794 @@
+{
+  "id": 91,
+  "title": "The Storm-Bound Ship",
+  "theme": "dark",
+  "tagline": "A shipful of gifts, a storm full of whispers, and someone very small with a very large secret.",
+  "setting": {
+    "name": "The Bellwether",
+    "description": "A broad, warmly timbered Christmas ship trapped in a moonlit frozen sea. Candlelit cabins creak around a cargo hold stacked with gift crates; frost feathers the portholes, lanterns swing like sleepy fireflies, and the crow’s nest groans above a sea that has turned to glass."
+  },
+  "hook": "On the night the friends’ Christmas ship, the Bellwether, is due to reach the harbour, a blue storm folds around it like a closing curtain. The warning bell rings a pattern no one aboard remembers, and the bridge log is sealed in a skin of ice. Then the crew begin vanishing from their cabins—leaving only warm mugs, neatly folded scarves, and bootprints that stop at solid walls. Someone small is moving through the ship, and the storm seems to be listening.",
+  "premise": {
+    "who": "You and your friends are aboard the Bellwether, a Christmas ship carrying gifts towards the harbour. When a blue storm traps you at sea, its warning bells ring an unfamiliar pattern and the ship’s crew begins vanishing from their cabins.",
+    "stakes": "If you cannot steady the ship and restore the missing crew, the Bellwether may reach the harbour too late for the friends’ Christmas celebration. The gifts and the crew are counting on you to bring everyone safely together.",
+    "goal": "Over five days, investigate the ship’s strange clues, find a safe way through the storm, and help the missing crew return. Then bring the Bellwether and its Christmas cargo into harbour for a celebration among friends."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10172F",
+    "accent": "#6B58A6",
+    "glow": "#69F2D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "logbook-listener",
+      "name": "Logbook Listener",
+      "ability": "Once per day, ask the ship’s log for a free hint on any activity; its ink curls into a useful, if dramatic, clue.",
+      "abilityKind": "reveal",
+      "emoji": "📖",
+      "bestFor": "Players who enjoy connecting evidence.",
+      "storyRole": "You’re the friend who listens closely when a story has a missing page. Your knack for coaxing a useful clue from the ship’s log matters when the frozen bridge record and its strange bell marks need patient attention."
+    },
+    {
+      "id": "galley-diplomat",
+      "name": "Galley Diplomat",
+      "ability": "Once per day, ask three extra NPC questions; even the grumpiest sailor talks over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who love interviewing the crew.",
+      "storyRole": "You’re the group’s warm conversationalist, happiest when people can talk over cocoa. On a ship full of worried sailors, your easy questions help keep the crew sharing what they can."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who keep the group encouraged.",
+      "storyRole": "You’re the friend who notices when everyone needs a breath and a bit of comfort. Your cosy courage helps the group keep its spirits glowing through the cold, whispery days aboard ship."
+    },
+    {
+      "id": "clue-cartographer",
+      "name": "Clue Cartographer",
+      "ability": "Pin a private note or photo of any clue to the shared board so the crew can compare details.",
+      "abilityKind": "snapshot",
+      "emoji": "🗺️",
+      "bestFor": "Players who like organising evidence.",
+      "storyRole": "You’re the group’s careful organiser, the one who pins a detail before it slips from memory. With clues spread across cabins, cargo stacks, and the lookout, your shared record helps friends compare what they’ve seen."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the Hearthlight reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear for patterns.",
+      "storyRole": "You’re the friend with a good ear for a pattern and a steady hand to match it. That matters aboard the Bellwether, where warning bells and a rhythmic signal can help the crew find its bearings."
+    },
+    {
+      "id": "crow-s-nest-lookout",
+      "name": "Crow’s-Nest Lookout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🔭",
+      "bestFor": "Players who spot details under pressure.",
+      "storyRole": "You’re the sharp-eyed friend who scans a scene before the fog gets the last word. From the high lookout to cluttered cabins, your knack for spotting small details helps the group stay attentive under pressure."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-quill",
+      "name": "Mara Quill",
+      "title": "Captain of the Bellwether",
+      "personality": "Steady, protective, and secretly fond of terrible puns.",
+      "speechStyle": "Clipped orders that end in a dry little joke: “Hold fast. The ship is, technically, holding us.”",
+      "knowledge": "Knows the ship’s routes and the old warning-bell code; from Day 1, she can explain the bridge log’s ice seal.",
+      "secret": "She turned the ship slightly off course to avoid a hidden reef, and is embarrassed she did not tell the crew sooner.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Captain of the Bellwether, Mara Quill keeps her orders clipped and her terrible puns ready. Hers is the steady voice at the helm when the ship pitches and the lanterns swing.",
+      "wants": "She wants to bring the ship and its Christmas cargo safely to harbour, with her crew feeling secure along the way.",
+      "look": {
+        "kind": "human",
+        "primary": "#315B75",
+        "secondary": "#D6B9A0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pell-tallow",
+      "name": "Pell Tallow",
+      "title": "Chief Mechanic",
+      "personality": "Fidgety, ingenious, and always carrying one more tool than pockets allow.",
+      "speechStyle": "Fast, full of sound effects: “Clunk, hiss, and—aha!”",
+      "knowledge": "Knows the lower-deck passageways and the cargo lift; from Day 2, he knows the vanishing crew were not dragged or forced.",
+      "secret": "He built a tiny warming vent in the cargo hold to keep fragile gifts from freezing, without asking the captain.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Chief Mechanic Pell Tallow is rarely without one tool too many, and his explanations tend to arrive with a cheerful “clunk, hiss, and—aha!” The ship’s machinery purrs whenever he pats it.",
+      "wants": "He wants the ship’s working parts to hold up through the storm and everyone to have a safe way around the decks.",
+      "look": {
+        "kind": "human",
+        "primary": "#A85F3A",
+        "secondary": "#E1C887",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "sella-wren",
+      "name": "Sella Wren",
+      "title": "Ship’s Cook",
+      "personality": "Warm-hearted, sharp-eyed, and determined to feed even the storm.",
+      "speechStyle": "Every observation comes with a food comparison: “That footprint is thinner than my soup.”",
+      "knowledge": "Knows which crew members were in their cabins and what was left behind; from Day 1, she noticed cocoa in a cabin stayed warm after its occupant vanished.",
+      "secret": "She has been secretly baking an enormous gingerbread ship to surprise everyone at the harbour party.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Ship’s Cook Sella Wren offers cinnamon cocoa before she offers an opinion, and somehow notices everything between ladles. Her galley keeps the crew fed even in a storm.",
+      "wants": "She wants the crew to stay warm and well-fed, and the Christmas gathering at harbour to feel welcoming.",
+      "look": {
+        "kind": "human",
+        "primary": "#7D3F55",
+        "secondary": "#F1D5B5",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "ivo-lark",
+      "name": "Ivo Lark",
+      "title": "Lookout and Mapmaker",
+      "personality": "Dreamy, precise, and easily distracted by interesting clouds.",
+      "speechStyle": "Soft observations, often followed by “if the sky agrees.”",
+      "knowledge": "Knows the storm’s strange lights and the navigation beacon; from Day 4, he recognises the safe bearing in the lighthouse flashes.",
+      "secret": "He keeps a private sketchbook of cloud shapes and has drawn the storm’s spiral more than once.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Lookout and Mapmaker Ivo Lark studies the sky with dreamy precision, often adding, “if the sky agrees.” From his lookout post, he keeps a patient watch over the ship’s route.",
+      "wants": "He wants to read the weather and lights clearly enough to help the Bellwether find its way through the storm.",
+      "look": {
+        "kind": "elf",
+        "primary": "#3B7080",
+        "secondary": "#E5D9B7",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "Harbour Cat and Unofficial Inspector",
+      "personality": "Dignified, nosy, and deeply offended by closed doors.",
+      "speechStyle": "A pointed meow, a slow blink, and occasionally a paw on the exact clue everyone missed.",
+      "knowledge": "Knows the little passages behind the cargo crates; from Day 3, Nim can lead the friends to a trail marker by scent.",
+      "secret": "Nim has been stowing away in gift baskets because the ship’s rocking makes excellent naps.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Nim, the Harbour Cat and Unofficial Inspector, is dignified, nosy, and deeply offended by closed doors. The scarf-wearing shipmate patrols the decks and cargo holds, where a slow blink counts as an official report.",
+      "wants": "Nim wants warm places to nap, doors left open, and the Christmas cargo kept in proper order.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D6A264",
+        "secondary": "#F4E9D4",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "tavi-bell",
+      "name": "Tavi Bell",
+      "title": "Apprentice Toy-Mender",
+      "personality": "Quiet, careful, and more brave than they believe.",
+      "speechStyle": "A whisper that grows clearer when talking about toys: “I… I think I can fix that.”",
+      "knowledge": "Knows the tiny bootprints and a hidden service hatch; from Day 5, can explain why the vanished crew were gathered together below deck.",
+      "secret": "Tavi is the small figure behind the bootprints, not a stowaway at all. Sella’s old music-box bird had been packed into the cargo by mistake; between shifts Tavi crept into the hold to find it, mend it, and return it to her as a surprise, and used a harmless frost charm to stay hidden while searching. The charm accidentally spread through the ship and put the crew in enchanted sleep behind a mirror-like ice curtain.",
+      "knowsFromDay": 5,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Apprentice Toy-Mender Tavi Bell speaks softly, but grows clearer when talking about toys: “I… I think I can fix that.” They are happiest among the ship’s work and cargo spaces, where careful hands are welcome.",
+      "wants": "Tavi wants the ship’s toys and gifts to reach the harbour safely, and hopes to find a quiet moment for careful mending.",
+      "look": {
+        "kind": "human",
+        "primary": "#5C6B9C",
+        "secondary": "#C9E8E1",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle-Jacket Friend",
+    "pranks": [
+      "Secretly ties tiny bells to the captain’s boots; she makes it three steps before noticing the jingle.",
+      "Leaves a mitten on a mop so it looks, briefly, like a very small waving sailor.",
+      "Rearranges the cocoa mugs into a smiley face and claims the galley did it.",
+      "Adds a paper crown to Nim’s sleeping spot; Nim wears it for exactly one proud minute."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Bell in the Blue Storm",
+      "zone": "lake",
+      "locationName": "The Glasswake Deck",
+      "ambience": "blizzard",
+      "event": "The Bellwether pitches across a frozen sea as violet lightning flickers silently behind the clouds. A warning bell rings three slow notes, then two quick ones; frost races over the bridge log, sealing its clasp. Captain Mara braces against the rail, while a lantern swings above a cargo hatch and throws a shadow shaped like a child-sized sailor.",
+      "goal": "Open the frozen bridge log, connect the deck’s route, and rally the crew for the storm ahead.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Warning Bells",
+          "kind": "sequence",
+          "story": "The bridge log’s ice seal bears a pattern of tiny bell marks. Repeat the ship’s warning-bell sequence, and its clasp should loosen.",
+          "instructions": "Listen to the growing pattern played on bells and repeat it in order. Complete all rounds to open the log.",
+          "winText": "The crew repeats every bell pattern correctly and the bridge log opens.",
+          "scale2": "With two players, use a shorter opening pattern and allow a longer pause between repeats.",
+          "scale6": "With six players, split the pattern into alternating turns; add one extra round but shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "The bridge log is sealed in ice, and the warning-bell pattern may be the key to loosening its clasp.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Path Through the Ice",
+          "kind": "route",
+          "story": "The deck’s painted route tiles have frozen into a crooked maze between the helm and the cargo hatch. Captain Mara can steer only when the path connects.",
+          "instructions": "Rotate or slide the tiles to link the helm to the gift-filled cargo hatch.",
+          "winText": "A continuous open path links the helm to the cargo hatch.",
+          "scale2": "With two players, remove a few blocked tiles and give extra time to plan.",
+          "scale6": "With six players, divide the tiles into zones and have each pair solve one section before joining them.",
+          "meterReward": 12,
+          "why": "A clear route from the helm to the cargo hatch gives Captain Mara a way to steer through the frozen deck.",
+          "data": {
+            "gridSize": 4,
+            "from": "helm",
+            "to": "gift-filled cargo hatch"
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Words Against the Wind",
+          "kind": "pitch",
+          "story": "The crew’s faces are pale in the lantern light, and the storm keeps stealing the ends of their sentences. Give them a short rallying speech that promises courage without pretending the danger is gone.",
+          "instructions": "Steady the crew with a brief speech: the storm, staying together, and one hopeful next step. Be warm and honest.",
+          "winText": "The speech honestly names the danger and gives the crew a hopeful plan to face it together.",
+          "scale2": "With two players, write one shared speech and allow extra time to polish it.",
+          "scale6": "With six players, each person contributes one line; the team has a shorter time to assemble them.",
+          "meterReward": 8,
+          "why": "The crew needs honest encouragement and a hopeful next step while the storm keeps stealing their words.",
+          "data": {
+            "prompt": "Rally the crew of the Bellwether: name the danger honestly, promise that nobody faces it alone, and offer one hopeful next step.",
+            "criteria": "Acknowledge the storm without dismissing it; include a clear togetherness promise; include one practical hopeful action; sound warm and encouraging.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Inside the bridge log, the crew finds a note: “THE BELLS WARN OF A HIDDEN PASSAGE.” A second line is partly smudged: “No one is taken overboard; listen below.”",
+      "twist": "A soft thump answers from somewhere beneath the deck. By morning, the spare-cabin lantern is lit, though everyone swears it was extinguished.",
+      "vote": {
+        "question": "How should the friends spend the last calm moments before the next gust?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a warm, shared watch rota",
+            "outcome": "Everyone takes a turn with cocoa and a lantern; the crew feels safer and the watch catches small changes.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Captain Mara to tell the whole crew what she knows",
+            "outcome": "The captain admits the reef detour and wins trust, though the conversation takes precious time.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Race to the cabins and search every bunk at once",
+            "outcome": "A chaotic pillow-and-boot search ends in laughter, but the crew’s nerves fray a little.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Cabins Without Crew",
+      "zone": "cottage",
+      "locationName": "The Lanternwake Passage",
+      "ambience": "fog",
+      "event": "In the morning, two crew bunks are neatly made and empty, with warm mugs still steaming on their bedside crates. A pale fog presses against the portholes from the inside, and every few seconds a whisper travels down the corridor: “Not the door. The wall.” Sella hands out cinnamon cocoa and insists the crew drink it before they investigate anything.",
+      "recap": "The warning bells helped open the bridge log, which revealed that they signal a hidden passage. The friends steadied the crew as a thump answered from below, and by morning a spare-cabin lantern was lit.",
+      "goal": "Search the empty cabins, match their belongings, and work out how to reach the hidden passage.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Cabin Clutter",
+          "kind": "hidden",
+          "story": "The empty cabins are full of small, telling objects: a loose key, a single mitten, and a lantern left where a vanished sailor could reach them. Search carefully for the items that might explain the disappearances.",
+          "instructions": "Search the cabin scene for the named objects. Find at least four of the six before the lantern timer runs out.",
+          "winText": "The crew locates at least four listed objects in the abandoned cabins.",
+          "scale2": "With two players, highlight one object briefly and allow more search time.",
+          "scale6": "With six players, split the cabin into search zones, add extra clutter, and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "The cabins’ abandoned belongings may show what the missing sailors left behind and where their trail leads.",
+          "data": {
+            "room": "Cramped lower-deck cabins",
+            "items": [
+              {
+                "name": "brass key beside the bunk",
+                "asset": "key"
+              },
+              {
+                "name": "storm lantern under a coat",
+                "asset": "lantern"
+              },
+              {
+                "name": "single blue mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "folded duty note",
+                "asset": "note"
+              },
+              {
+                "name": "copper bell on the washstand",
+                "asset": "bell"
+              },
+              {
+                "name": "small bootprint in frost",
+                "asset": "boot"
+              }
+            ],
+            "required": 4
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Whose Things Were These?",
+          "kind": "match",
+          "story": "Pell spreads the recovered belongings across a blanket. Each item has a familiar owner or place aboard; matching them may show where the crew were heading.",
+          "instructions": "Drag each personal item to the one uniquely fitting cabin or duty station. Match all four pairs.",
+          "winText": "All four personal items are paired with the correct sailor or station.",
+          "scale2": "With two players, show one correct pair as an example and allow extra time.",
+          "scale6": "With six players, split into pairs and let each pair solve two matches before checking together.",
+          "meterReward": 8,
+          "why": "Matching each item to its owner or station helps the friends make sense of the empty bunks.",
+          "data": {
+            "theme": "Crew belongings and their unmistakable owners",
+            "pairs": [
+              {
+                "a": "Mara’s compass",
+                "b": "Captain’s bridge"
+              },
+              {
+                "a": "Pell’s gear",
+                "b": "Engine workshop"
+              },
+              {
+                "a": "Sella’s wooden spoon",
+                "b": "Galley stove"
+              },
+              {
+                "a": "Ivo’s star map",
+                "b": "Lookout platform"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Wall’s Whisper",
+          "kind": "riddle",
+          "story": "A voice whispers through the cabin wall, as if the ship itself has learned to speak. Its riddle ends with a tiny chuckle and the smell of cold apples.",
+          "instructions": "Read the riddle and type the answer. Use the hint if you need a gentle nudge.",
+          "winText": "The crew names the hidden passage’s entrance correctly.",
+          "scale2": "With two players, reveal the hint after one attempt and allow discussion before answering.",
+          "scale6": "With six players, each pair offers a guess; the team chooses one final answer.",
+          "meterReward": 8,
+          "why": "A whisper behind the cabin wall may be pointing the group towards the hidden entrance.",
+          "data": {
+            "riddle": "I have no hinge, yet I open the way; I hide in a wall where cold shadows stay. Find the place where cargo stacks lean—what am I, unseen?",
+            "answer": "hatch",
+            "accept": [
+              "hatch",
+              "a hatch",
+              "the hatch",
+              "hidden hatch",
+              "secret hatch",
+              "wall hatch",
+              "service hatch",
+              "trapdoor",
+              "trap door",
+              "hidden door",
+              "secret door",
+              "hidden panel",
+              "secret panel"
+            ],
+            "hint": "It is a small door, not a person or a key."
+          }
+        }
+      ],
+      "clue": "Pell finds no signs of a struggle. The cabins’ frost points towards the bulkhead, and a tiny line of warm paw-shaped smudges ends at a hidden hatch. Nim sniffs it, then sneezes at the cold.",
+      "twist": "A third crew member vanishes from an empty corridor—but their scarf is found folded into a perfect little bow on the hatch handle.",
+      "vote": {
+        "question": "Who should go first through the hidden hatch?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nim, with a lantern and a trail of treats",
+            "outcome": "The cat proceeds with great dignity and returns with a clear pawprint trail.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Pell, carrying his tool kit and a safety rope",
+            "outcome": "Pell checks the hatch carefully and marks the route for everyone else.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Everyone together, shoulder to shoulder",
+            "outcome": "The group squeezes through in a cheerful, awkward line; the hatch complains but holds.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Cargo-Hold Trail",
+      "zone": "cottage",
+      "locationName": "The Candlecrate Hold",
+      "ambience": "night",
+      "event": "Below deck, the cargo hold rises around the friends in towers of wrapped parcels, each ribbon stiff with frost. A tiny bootprint trail crosses the floor, disappears beneath a crate marked FRAGILE, then reappears on the other side. Somewhere in the stacks a music-box bird plays one bright note and stops, as if waiting for an answer.",
+      "recap": "The cabin trail led towards the bulkhead and a hidden hatch; the cabins showed no signs of a struggle. After a sailor vanished from an empty corridor, a neatly folded scarf on the hatch handle made the friends’ next step feel all the more important.",
+      "goal": "Follow the small trail through the cargo hold and learn what the hidden visitor is seeking.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Snow-Dusted Cargo",
+          "kind": "dig",
+          "story": "The hold’s floor is buried under fine powder blown through the hatch. A small trail marker is hidden beneath the cargo tiles, among a few harmless cold spots.",
+          "instructions": "Tap tiles on the grid to uncover the trail marker. Avoid the icy hazard tiles; find the treasure before your safe taps run out.",
+          "winText": "The friends uncover the trail marker without exhausting their safe search.",
+          "scale2": "With two players, reduce the hazards and give one extra safe tap.",
+          "scale6": "With six players, expand the search grid’s clues but keep the hazard count fixed; take turns choosing tiles.",
+          "meterReward": 12,
+          "why": "A marker buried in the snow-dusted hold could help the friends follow the trail through the cargo.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "pawprint",
+            "treasureName": "Carved wooden pawprint marker",
+            "hazards": 5
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Crate-Stack Maze",
+          "kind": "maze",
+          "story": "The bootprints lead between towering gift crates towards a low service hatch. The crates are stable, but every label seems to point in a different direction.",
+          "instructions": "Walk through the maze of cargo aisles to reach the bootprint-marked hatch. Avoid dead ends and keep the hatch in sight.",
+          "winText": "The team reaches the small hatch at the end of the cargo maze.",
+          "scale2": "With two players, use a shorter maze route and show the first turn.",
+          "scale6": "With six players, divide navigation into alternating short legs and make the timer slightly tighter.",
+          "meterReward": 12,
+          "why": "The crate aisles conceal a route to a low service hatch, so the group must keep the trail in sight.",
+          "data": {
+            "size": 9,
+            "goalName": "bootprint-marked service hatch",
+            "goalAsset": "boot"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Crate-Scratch Cipher",
+          "kind": "cipher",
+          "story": "Under a ribbon, someone has scratched a message into a crate in hurried, tiny letters. The writing smells faintly of apples and warm brass.",
+          "instructions": "Decode the scrambled message using the cipher hint. Enter the recovered words to reveal what the hidden visitor was looking for.",
+          "winText": "The team decodes the complete message and identifies the sought object.",
+          "scale2": "With two players, reveal the cipher method after one minute and allow more time to enter the answer.",
+          "scale6": "With six players, split the letters between teams, then combine the decoded words under a shorter timer.",
+          "meterReward": 12,
+          "why": "The tiny scratched message may explain the hidden visitor’s reason for searching among the gifts.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "FIND THE MUSIC BIRD",
+            "hint": "Each word has been written backward, letter by letter; read every word from its other end, keeping the words in order."
+          }
+        }
+      ],
+      "clue": "The decoded note says, “FIND THE MUSIC BIRD.” Beside it is a tiny sketch of a broken music-box bird and the words “Sella’s old repair mark.” Whoever is creeping through the hold seems to be searching for something, not stealing gifts.",
+      "twist": "A soft, overlapping snore drifts from behind a stack of parcels. Nim curls up against the crate as though guarding someone on the other side.",
+      "vote": {
+        "question": "What should the friends do with the trail marker?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pin it to the shared clue board and follow the hatch marks",
+            "outcome": "The marker makes the route easier for everyone to track, and the crew agrees to stay together.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Leave a cocoa mug and a kind note for the hidden visitor",
+            "outcome": "A brave and gentle offer; by the next morning, the mug is empty and a tiny ribbon is left behind.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Bait the hatch with a whole tin of cookies",
+            "outcome": "The cookies vanish with impressive speed, but nobody can prove whether a person or a very bold cat was responsible.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Bearing Through the Gale",
+      "zone": "tower",
+      "locationName": "The Lantern-Crown Crow’s Nest",
+      "ambience": "aurora",
+      "event": "The friends climb to the crow’s nest, where the storm has wrapped the mast in blue fire that gives no heat. Ivo’s lookout notes are pinned beneath a compass and a stray mitten, and beyond the fog a lighthouse blinks in a pattern too deliberate to be lightning. Far below, the ship’s bell answers, steady now, as if the hidden visitor is trying to help.",
+      "recap": "In the cargo hold, the friends uncovered a trail marker and decoded a note that said, “FIND THE MUSIC BIRD.” A soft overlapping snore drifted from behind the parcels, and Nim settled against the crate as if keeping watch.",
+      "goal": "Read the lookout’s notes, set a safe bearing, and help the ship signal through the gale.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Four Lights to Harbour",
+          "kind": "sort",
+          "story": "Ivo’s notes describe the lighthouse’s flashes in order, but the storm has scattered the signal markers across the navigation board. Put them in the stated sequence to identify a safe bearing.",
+          "instructions": "Drag the flashes into the order of Ivo’s notes: the sequence opens with its one long flash, and the green flash closes it.",
+          "winText": "The team orders all four flashes correctly and identifies the safe bearing.",
+          "scale2": "With two players, remove one flash marker and allow extra time to compare notes.",
+          "scale6": "With six players, assign one person to each flash and have the team agree on the final order quickly.",
+          "meterReward": 10,
+          "why": "Ivo’s scattered signal markers must be put in order so the friends can identify a bearing through the fog.",
+          "data": {
+            "prompt": "Order the lighthouse flashes as Ivo’s notes describe: the long flash opens the signal, the blue flashes come in pairs, and green always closes it.",
+            "items": [
+              "Long white flash",
+              "First short blue flash",
+              "Second short blue flash",
+              "Final green flash"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Set the Course",
+          "kind": "quiz",
+          "story": "The notes, cabin clues, and ship instruments all point towards the same route—if the crew can remember what each clue said. Answer the questions to set the compass before the fog closes in.",
+          "instructions": "Choose one answer for each question using the clues gathered aboard. Pass at least three of the four to set a safe course.",
+          "winText": "The crew answers at least three questions correctly and turns the ship towards the safe bearing.",
+          "scale2": "With two players, show the relevant clue notes beside each question and allow extra time.",
+          "scale6": "With six players, split questions among pairs; keep the discussion timer shorter.",
+          "meterReward": 12,
+          "why": "The route depends on remembering the clues gathered aboard, from the bridge log to the cargo hold.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the bridge-log note say the bells warned of?",
+                "options": [
+                  "A hidden passage",
+                  "A broken mast",
+                  "A gift swap",
+                  "A change of watch"
+                ],
+                "answer": 0,
+                "explain": "The Day 1 bridge log says the bells warn of a hidden passage."
+              },
+              {
+                "q": "What did the cabin frost point towards?",
+                "options": [
+                  "The galley stove",
+                  "The bulkhead",
+                  "The crow’s nest",
+                  "The harbour"
+                ],
+                "answer": 1,
+                "explain": "The frost trail led towards the bulkhead and the hidden hatch."
+              },
+              {
+                "q": "What was the hidden visitor seeking in the cargo hold?",
+                "options": [
+                  "The captain’s compass",
+                  "A music-box bird",
+                  "A crate of cookies",
+                  "The bridge log"
+                ],
+                "answer": 1,
+                "explain": "The decoded crate message said, “FIND THE MUSIC BIRD.”"
+              },
+              {
+                "q": "Which signal marks the last lighthouse flash in Ivo’s notes?",
+                "options": [
+                  "A short blue flash",
+                  "A long white flash",
+                  "A final green flash",
+                  "A silent dark interval"
+                ],
+                "answer": 2,
+                "explain": "The notes say long white, two short blue flashes, then final green."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Captain’s Steady Beat",
+          "kind": "rhythm",
+          "story": "The navigation beacon flickers whenever the ship shudders. Captain Mara taps a steadying chant on the rail, and the friends must keep the rhythm long enough for the lighthouse to see them.",
+          "instructions": "Tap along to Mara’s chant, “Hold fast, stay close, find the light,” to keep the beacon steady.",
+          "winText": "The team lands at least 10 taps on the chant’s 12 beats.",
+          "scale2": "With two players, require eight accurate taps and allow a slower beat.",
+          "scale6": "With six players, split the beats into turns and slightly shorten the timing window.",
+          "meterReward": 10,
+          "why": "A steady chant can keep the beacon’s signal visible while the Bellwether shudders in the gale.",
+          "data": {
+            "song": "Hold fast, stay close, find the light",
+            "beats": 12,
+            "required": 10,
+            "bpm": 92
+          }
+        }
+      ],
+      "clue": "The course is clear: the storm bends around the lighthouse bearing, and the hidden passage leads to a dry compartment below the hold. Sella recognises the repair mark in the music-box bird sketch as one she carved years ago.",
+      "twist": "The beacon answers the crew’s chant with a pulse of green light. From beneath the deck comes a faint chorus of snores—and one tiny voice whispering, “Nearly fixed.”",
+      "vote": {
+        "question": "What message should the friends send down the passage?",
+        "options": [
+          {
+            "id": "a",
+            "label": "“We know you’re trying to help. Come out when you’re ready.”",
+            "outcome": "The words travel softly through the hull; a small bell rings once in reply.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "“We’re bringing tools, cocoa, and no scolding.”",
+            "outcome": "Pell packs a tool kit, Sella packs cocoa, and Mara tries to look stern while packing a biscuit.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "“Whoever you are, return all the gift ribbons!”",
+            "outcome": "A ribbon flutters down from above and lands on the captain’s hat. The tension breaks into laughter.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Harbour of Found Friends",
+      "zone": "market",
+      "locationName": "Bellwake Christmas Market",
+      "ambience": "morning",
+      "event": "The Bellwether glides into the harbour as the storm unwinds behind it, revealing a sky full of pale gold. The friends open the dry compartment and find the missing crew asleep but safe behind a smooth, mirror-bright frost veil; beside them, Tavi holds the repaired music-box bird. When Sella recognises her old repair mark, the little apprentice admits there was never a stowaway: only Tavi, slipping below between shifts, whose harmless hiding charm spread farther than intended. The whole crew is restored, with Tavi helping, as the friends warm the compartment together.",
+      "recap": "From the crow’s nest, the friends found the lighthouse signal and a clear course through the storm. The beacon answered their chant, and a faint chorus of snores—and one tiny voice saying “Nearly fixed”—came from beneath the deck.",
+      "goal": "Welcome the crew back, confirm the Christmas cargo is complete, and celebrate together in the harbour.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "One Tall Tale",
+          "kind": "fib",
+          "story": "On the market pier, the rescued crew and Tavi each tell what happened below deck. One statement contradicts the clues the friends collected; spot the lie before the Bellwether’s party begins.",
+          "instructions": "Read all four statements and select the single lie. Use the earlier clues about the hidden passage, music-box bird, and frost veil.",
+          "winText": "The team identifies the one contradicted statement and the earlier clue that disproves it.",
+          "scale2": "With two players, show the relevant clue cards beside the statements and allow extra time.",
+          "scale6": "With six players, assign one statement to each pair to investigate, then vote on the single lie.",
+          "meterReward": 15,
+          "why": "With the crew safe and gathered at the market, comparing their stories lets the friends check what they learned aboard ship.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Quill",
+                "statement": "The bridge log warned of a hidden passage, and we followed it below deck.",
+                "isLie": false
+              },
+              {
+                "name": "Pell Tallow",
+                "statement": "The crew left no signs of being dragged or forced from their cabins.",
+                "isLie": false
+              },
+              {
+                "name": "Sella Wren",
+                "statement": "The cargo note said someone was looking for the music-box bird.",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Bell",
+                "statement": "I never touched the music-box bird or looked for it in the hold.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Tavi’s lie is caught by the decoded crate message, “FIND THE MUSIC BIRD,” and the repair mark Sella recognised. Tavi admits they crept into the hold between shifts to find and mend the bird, hid with a harmless frost charm, and accidentally let the charm spread. It put the crew into enchanted sleep behind a frost veil; everyone is now awake, safe, and ready to celebrate."
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Count the Returned Gifts",
+          "kind": "count",
+          "story": "Market stalls overflow with parcels, decoys, and ribbons that keep blowing into the cocoa. Count the real present boxes among the lookalike parcels to confirm the ship’s Christmas cargo is complete.",
+          "instructions": "Count the present boxes in the scene; ignore the candy-cane decoys. Enter the number of presents you can see.",
+          "winText": "The group’s count matches the real present boxes exactly.",
+          "scale2": "With two players, reveal the scene in two slow pans and allow a second count.",
+          "scale6": "With six players, split the scene into sections; each pair counts one section before combining totals.",
+          "meterReward": 10,
+          "why": "Counting the real present boxes confirms that the Bellwether’s Christmas cargo has made it to the harbour.",
+          "data": {
+            "asset": "present",
+            "decoy": "candycane",
+            "question": "How many present boxes are on the market stalls and dock?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Welcome-Home Bells",
+          "kind": "sequence",
+          "story": "With the crew awake and the gifts accounted for, the harbour friends ring the welcome bells. The pattern begins like the storm warning, then finishes with a bright little flourish.",
+          "instructions": "Listen to the growing sequence of harbour bells and repeat it in order. Complete all rounds to welcome the crew home.",
+          "winText": "The team repeats every joyful harbour-bell pattern correctly.",
+          "scale2": "With two players, shorten the starting sequence and allow a longer pause between turns.",
+          "scale6": "With six players, pass the pattern around so each friend repeats one section; add one round and tighten the timer slightly.",
+          "meterReward": 15,
+          "why": "The welcome-home bells give the friends and crew a joyful way to begin their Christmas celebration together.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The final truth is simple and kind: Tavi wanted to return Sella’s repaired music-box bird, not take the gifts. The frost charm hid Tavi and unintentionally enclosed the crew in a safe, enchanted sleep. Together the friends warmed the charm away, and every missing sailor came back laughing.",
+      "twist": "The repaired bird plays a cheerful tune, the crew joins in, and Nim claims the first dance by stepping directly onto the captain’s polished boot. The market lanterns sway as the Bellwether’s gifts are unloaded for the Christmas party.",
+      "vote": {
+        "question": "How should the friends welcome everyone back?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold a shared Christmas feast on the market pier",
+            "outcome": "Sella serves cinnamon cocoa and gingerbread; every friend and sailor gets a place at the table.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Tavi present the repaired music-box bird first",
+            "outcome": "Tavi offers the bird to Sella, who hugs them so tightly the bird plays three notes at once.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Start the party with the captain’s very bad storm pun",
+            "outcome": "“We made it through a rough patch!” Mara says. The groan is enormous, the laughter louder.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthlight, the friends’ steady teamwork warms the frost charm away completely. The crew is restored, the Bellwether docks safely, every gift is unloaded, and the market becomes a candlelit Christmas feast with cocoa, music, and one extremely smug harbour cat.",
+    "softLoseText": "Below 70 Hearthlight, the friends still find Tavi and restore every sleeping crew member in time. The ship docks late, so the party begins with mismatched cups, half-frosted gingerbread, and a dramatic retelling of the storm—but everyone is safe, together, and already planning next year’s voyage."
+  },
+  "rewards": [
+    "Bellwether Lantern Glow: a teal lantern aura for player avatars.",
+    "Nim’s Crown: a tiny paper crown accessory with a dignified cat-paw stamp.",
+    "Storm-Woven Scarf: a deep-blue scarf patterned with little green beacon lights."
+  ]
+}

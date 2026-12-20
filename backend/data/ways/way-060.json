@@ -1,0 +1,804 @@
+{
+  "id": 60,
+  "title": "The Last Candle",
+  "theme": "dark",
+  "tagline": "Five flames, one friendly shadow, and a Christmas party that refuses to be snuffed out.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug mountain village where friends gather each Christmas in an old festival hall. Its five Last Candles—made by generations of neighbours—keep the hall welcoming through the longest winter night. This year, the candles are surrounded by whispers, frost, and a shadow with terrible manners."
+  },
+  "hook": "On the eve of the village Christmas gathering, five ancient candles flare to life in Gloamwick’s festival hall—and a voice in the chimney whispers, “When the last flame gutters, the night keeps what it takes.” The old caretaker, Brindle Voss, insists the candles are not magic exactly; they simply remember every kindness shared beneath their light. By morning one candle has gone dark, a guest is missing, and a feather of living shadow is curled in the wax. The friends must follow the clues, find who is feeding the darkness, and bring everyone home before the Christmas party begins.",
+  "premise": {
+    "who": "You and your friends gather in Gloamwick each Christmas, when the village’s old festival hall glows by the light of five candles made by generations of neighbours. This year, their welcoming flames come with whispers, frost, and a shadow with atrocious manners.",
+    "stakes": "If the strange darkness wins, the Christmas gathering may lose its warm glow—and friends may remain enchanted or out of reach. The candles and everyone’s safe return are counting on your care.",
+    "goal": "Over five days, follow the clues from the festival hall through the market, forest, and tower. Work together to restore the candles and bring everyone safely back for Christmas."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11152E",
+    "accent": "#5B4A83",
+    "glow": "#8EF0D2"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Wickmarks",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "wick-reader",
+      "name": "Wick-Reader",
+      "ability": "Once per day, read the candle smoke for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Players who love spotting a clue in a curl of smoke.",
+      "storyRole": "You’re the friend who watches candle smoke curl and listens for what its shifting shapes might suggest. Your eye for small signs helps the group choose where to focus."
+    },
+    {
+      "id": "parlor-listener",
+      "name": "Parlour Listener",
+      "ability": "Ask three extra NPC questions per day; even a muttering teapot may have heard something.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Players who like gathering gossip and comparing stories.",
+      "storyRole": "You’re the group’s patient question-asker, ready to listen past a whisper or a kettle’s mutter. Your knack for drawing people out helps friends compare what they’ve heard."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, share a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group steady when the shadows get dramatic.",
+      "storyRole": "You’re the friend who knows when everyone needs a warm mug and a moment to breathe. Your steady kindness helps the group face a deliciously spooky night without losing heart."
+    },
+    {
+      "id": "memory-keeper",
+      "name": "Memory Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping every detail where the whole team can see it.",
+      "storyRole": "You’re the group’s keeper of useful details, jotting down a strange mark or saving a telling image before it slips from view. Your tidy notes help friends make sense of the trail together."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell-Ringer",
+      "ability": "Double the Hearthlight reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and quick hands.",
+      "storyRole": "You’re the friend with an ear for rhythm and a knack for keeping time when bells, beats, or quick hands matter. Your sense of timing helps the group stay in step."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who notice the odd thing under the odd-looking thing.",
+      "storyRole": "You’re the friend who checks the dim corner and notices what’s tucked beneath the obvious thing. Your sharp eyes are handy in fog, clutter, and flickering candlelight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "brindle-voss",
+      "name": "Brindle Voss",
+      "title": "Caretaker of the Five Candles",
+      "personality": "Fussy, kind, and secretly delighted by a well-organised cupboard.",
+      "speechStyle": "Formal little declarations; calls everyone “dear co-investigator.”",
+      "knowledge": "Knows the candle ceremony, the old warning, and which wick was kept as a spare.",
+      "secret": "He has been practising dramatic warnings in a mirror and is embarrassed that the chimney heard him.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Brindle Voss, Caretaker of the Five Candles, greets you in the festival hall with formal little declarations and a cupboard-organising air. He calls you “dear co-investigator,” as if that’s printed on the cocoa mugs.",
+      "wants": "This Christmas, Brindle wants the candle ceremony and its careful traditions to go smoothly.",
+      "look": {
+        "kind": "human",
+        "primary": "#63708B",
+        "secondary": "#E4C990",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "mara-moth",
+      "name": "Mara Moth",
+      "title": "Market Lantern-Mender",
+      "personality": "Cheerfully curious and always carrying spare thread.",
+      "speechStyle": "Quick questions, quick answers, and an occasional “oh, crumbs!”",
+      "knowledge": "Saw the gust begin in the narrow bell alley; the shadow travelled away from the hall, not into it.",
+      "secret": "She borrowed a candle snuffer to repair its bent handle and forgot to put it back.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the Shuttered Snowglobe Market, lantern-mender Mara Moth is never far from spare thread and a quick “oh, crumbs!” She knows you through the friends gathered to keep Gloamwick’s Christmas bright.",
+      "wants": "Mara wants the market lanterns to shine and the Christmas bustle to stay cheerful.",
+      "look": {
+        "kind": "elf",
+        "primary": "#B65A68",
+        "secondary": "#F1D7A3",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pipkin",
+      "name": "Pipkin",
+      "title": "Brindle’s Clockwork Mouse",
+      "personality": "Nosy, brave in short bursts, and fond of shiny buttons.",
+      "speechStyle": "Tiny squeaks followed by very confident conclusions.",
+      "knowledge": "His brass ears caught a bell pattern from the forest watch; one visitor moved in time with it.",
+      "secret": "He has been stealing buttons to decorate his little clockwork nest.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Brindle’s clockwork mouse Pipkin explores the cottage with tiny squeaks, shiny-button enthusiasm, and very confident conclusions. You meet him among the friends and familiar household bustle.",
+      "wants": "Pipkin wants to investigate everything interesting—and would be pleased if it sparkled.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#A77B54",
+        "secondary": "#9FE5D2",
+        "accessory": "none"
+      }
+    },
+    {
+      "id": "orren-pike",
+      "name": "Orren Pike",
+      "title": "Keeper of the Forest Watch",
+      "personality": "Steady and thoughtful, with a soft spot for terrible jokes.",
+      "speechStyle": "Measured pauses, then a pun he has clearly been saving.",
+      "knowledge": "The shadow flakes drifted towards the tower, carrying the scent of candle wax and clove.",
+      "secret": "He fell asleep on watch for exactly seven minutes; his friend’s snoring woke him.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Keeper of the Forest Watch, Orren Pike welcomes you to the clearing with measured pauses and a terrible joke he has clearly been saving. He knows the friends from their visit to the forest watch.",
+      "wants": "Orren wants the forest watch to stay steady and everyone to enjoy a safe Christmas night.",
+      "look": {
+        "kind": "human",
+        "primary": "#354B52",
+        "secondary": "#D3B879",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "sable-quill",
+      "name": "Sable Quill",
+      "title": "Guest Archivist",
+      "personality": "Elegant, observant, and a little too fond of secrets.",
+      "speechStyle": "Whispers even when there is nobody to overhear.",
+      "knowledge": "The Last Candles respond to warmth freely offered, not warmth taken; a stolen flame can only make a shadow.",
+      "secret": "She hid an embarrassing love poem in the cottage guestbook and keeps trying to retrieve it.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Guest Archivist Sable Quill joins you at the cottage in an elegant hood, whispering even when the room is empty. She has come for the village’s Christmas gathering and seems to know every guest.",
+      "wants": "Sable wants a quiet Christmas and hopes the stories and records in her care are treated gently.",
+      "look": {
+        "kind": "human",
+        "primary": "#44365F",
+        "secondary": "#C8EFF0",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "Village Deer-Herd Scout",
+      "personality": "Patient, watchful, and easily bribed with apple slices.",
+      "speechStyle": "Snorts, stamps, and tilts her head towards the useful thing.",
+      "knowledge": "A guest wearing a silver locket followed the shadow to the tower; Nettle saw the same locket at the hall ceremony.",
+      "secret": "She has been eating the garland berries and looks innocent about it.",
+      "knowsFromDay": 5,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Village Deer-Herd Scout Nettle keeps watch in the forest, stamping or tilting her head when something catches her eye. She is the first to notice anyone new on the village’s winter trails.",
+      "wants": "Nettle wants the herd and its snowy paths to stay peaceful; apple slices are a welcome bonus.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9B765C",
+        "secondary": "#E7D4B6",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Jester",
+    "pranks": [
+      "Replace a friend’s cocoa spoon with a tiny wooden one that is comically too short.",
+      "Make a mitten appear inside a clean, empty teapot.",
+      "Turn a trail of footprints into a perfect circle around a snowman.",
+      "Leave a note reading “I saw everything” in handwriting identical to the note-writer’s own."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Five Flames",
+      "zone": "hall",
+      "locationName": "The Velvet-Hush Festival Hall",
+      "ambience": "night",
+      "event": "Frost feathers the tall windows, and five candles glow on a stone table beneath swaying lanterns. Brindle Voss recites the old ceremony while cocoa steam curls past the carved rafters; each flame bends towards the friends as if counting them. A whisper slips down the chimney: “Keep the light together.”",
+      "goal": "Gather in the festival hall and learn how to keep the five flames together.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Caretaker’s Warning",
+          "kind": "cipher",
+          "story": "A strip of paper is tucked beneath the candle tray, its letters turned about by Brindle’s old cipher wheel.",
+          "instructions": "Decode the scrambled message using the displayed cipher. Work together and enter the complete message.",
+          "winText": "Decode Brindle’s complete warning.",
+          "scale2": "For two players, reveal one decoded letter as a starter hint.",
+          "scale6": "For six players, split the cipher into two sections and compare solutions before submitting.",
+          "meterReward": 8,
+          "why": "Brindle’s old cipher wheel holds a warning that may help the friends understand the ceremony.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "FIVE FLAMES KEEP CHRISTMAS",
+            "hint": "Brindle shifted every letter three places forward when he wrote the code, so step each letter back three to read it."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Lighting Order",
+          "kind": "sort",
+          "story": "Brindle remembers the ceremony in five increasingly fussy details, but his notes have been shuffled.",
+          "instructions": "Order the candles: window, door, table, stair, then hearth.",
+          "winText": "Put the five candles in the order Brindle described.",
+          "scale2": "For two players, show the first candle in the order.",
+          "scale6": "For six players, assign one clue detail to each teammate and assemble the full order together.",
+          "meterReward": 7,
+          "why": "The candle-lighting order is part of the hall’s tradition, and Brindle’s shuffled notes need setting straight.",
+          "data": {
+            "prompt": "Sort by the order Brindle described: window first, door second, table third, stair fourth, hearth fifth.",
+            "items": [
+              "Window candle",
+              "Door candle",
+              "Table candle",
+              "Stair candle",
+              "Hearth candle"
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Snuffers in the Clutter",
+          "kind": "hidden",
+          "story": "A draft has scattered tools among folded tablecloths, dangling garlands, and a suspicious number of gingerbread crumbs.",
+          "instructions": "Search the hall and find the five candle snuffers before anyone mistakes one for a party decoration.",
+          "winText": "Find all five candle snuffers.",
+          "scale2": "For two players, highlight one snuffer and reduce the search clutter.",
+          "scale6": "For six players, add extra clutter objects and split the hall into search teams.",
+          "meterReward": 6,
+          "why": "Finding the snuffers gives the friends a better picture of the tools scattered through the candlelit hall.",
+          "data": {
+            "room": "The festival hall, with frosted windows, a cocoa cart, garlands, and candlelit tables",
+            "items": [
+              {
+                "name": "Brass snuffer",
+                "asset": "candle"
+              },
+              {
+                "name": "Blue snuffer",
+                "asset": "candle"
+              },
+              {
+                "name": "Long-handled snuffer",
+                "asset": "candle"
+              },
+              {
+                "name": "Silver snuffer",
+                "asset": "candle"
+              },
+              {
+                "name": "Tiny travel snuffer",
+                "asset": "candle"
+              },
+              {
+                "name": "Peppermint bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Lost mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "Paper star",
+                "asset": "star"
+              }
+            ],
+            "required": 5
+          }
+        }
+      ],
+      "clue": "The warning says the five flames must be kept together. Brindle’s ledger records that all five were lit during the ceremony, but the hall’s window candle has a fresh thumbprint in its wax. Collect the first Wickmark: a soot-black curl shaped like a question mark.",
+      "twist": "As the friends leave, one flame leans sideways without a draft. In its reflection, a tall shadow seems to be standing among them—then the candle straightens, and everyone is still present.",
+      "vote": {
+        "question": "How should the friends prepare for tonight’s strange warning?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set a friendly candle-watch rota",
+            "outcome": "Everyone takes a short turn, with cocoa and blankets supplied. The flames settle into a steady glow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Brindle to repeat the ceremony",
+            "outcome": "Brindle repeats it with theatrical gusto. The candles glow brighter, though the speech lasts long enough for the cocoa to cool.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Challenge the shadow to a staring contest",
+            "outcome": "The shadow does not blink. Neither do the friends, until someone sneezes and the whole hall laughs.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Candle Goes Out",
+      "zone": "market",
+      "locationName": "The Shuttered Snowglobe Market",
+      "ambience": "fog",
+      "event": "Morning fog presses against the market stalls, beading on their striped awnings; one of the five candles has gone dark, and a ribbon of frost winds out through the open door. A candle-shaped patch of shadow darts between the stalls, leaving black feather-like flakes behind. Mara Moth points down a narrow passage between the stalls and says, “Oh, crumbs—something just went where the wind shouldn’t.”",
+      "recap": "In the Velvet-Hush Festival Hall, you learned the candle ceremony’s warning and its lighting order, then searched among the scattered hall tools. The window candle bore a fresh thumbprint, and a shadow appeared in its reflection before slipping from sight.",
+      "goal": "Trace the strange trail through the market and learn where it leads next.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Bell-Alley Riddle",
+          "kind": "riddle",
+          "story": "A stallkeeper has chalked a riddle on a shutter, beside a bell that rings though nobody touches it.",
+          "instructions": "Read the riddle and type the place it describes. Several reasonable names for the same place are accepted.",
+          "winText": "Name the place where the gust began.",
+          "scale2": "For two players, reveal the first letter of the answer.",
+          "scale6": "For six players, let each pair suggest a location, then agree on one answer.",
+          "meterReward": 8,
+          "why": "The bell-alley riddle points towards the passage where the market’s story begins to take shape.",
+          "data": {
+            "riddle": "Between bright stalls I squeeze and hide, / where bells can chatter side by side. / No cart can turn, no wide door swing— / find me where the hanging brass things sing.",
+            "answer": "bell alley",
+            "accept": [
+              "bell alley",
+              "the bell alley",
+              "narrow alley",
+              "market alley",
+              "alley",
+              "the alley",
+              "bell lane",
+              "alleyway"
+            ],
+            "hint": "Look for the passage too narrow for a cart, lined with ringing market bells."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Feathers in the Flurry",
+          "kind": "count",
+          "story": "The market snow has been swept into little drifts, but the shadow’s black flakes remain mixed among the white.",
+          "instructions": "Count the black feather-like wisps in the scene, ignoring the white snowflakes, and submit the total.",
+          "winText": "Enter the exact number of black shadow wisps.",
+          "scale2": "For two players, remove several white decoy snowflakes.",
+          "scale6": "For six players, increase the scene clutter and have teams count separate sections before comparing.",
+          "meterReward": 6,
+          "why": "Counting the dark wisps helps the friends distinguish the shadow’s trail from ordinary snow.",
+          "data": {
+            "asset": "feather",
+            "decoy": "snowflake",
+            "question": "How many black feather-like wisps are scattered among the snowflakes?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Shadow’s Market Route",
+          "kind": "route",
+          "story": "Frozen footprints and pale lines cross a map of the stalls; reconnecting the paths may show where the shadow went.",
+          "instructions": "Rotate and slide the tiles to link the candle stall to Bell Alley, then on to the forest track.",
+          "winText": "Connect the extinguished candle stall, Bell Alley, and Forest Track in that order.",
+          "scale2": "For two players, begin with the first path tile already oriented correctly.",
+          "scale6": "For six players, split the market map into two halves and join the completed routes.",
+          "meterReward": 9,
+          "why": "A connected market route gives the friends a clear path to follow together.",
+          "data": {
+            "gridSize": 4,
+            "from": "Extinguished Candle Stall",
+            "to": "Forest Track via Bell Alley"
+          }
+        }
+      ],
+      "clue": "The twelve wisps form a trail, not a burst: the gust began in Bell Alley and travelled away from the hall towards the forest. Mara remembers seeing a silver locket flash near the stall, but she could not see its wearer.",
+      "twist": "A second candle flickers low as the friends reach the market gate. Its flame holds; the fog instead gathers into a shape that gives a tiny, polite bow before slipping between the trees.",
+      "vote": {
+        "question": "What should the friends do with the trail to the forest?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark it carefully and follow together",
+            "outcome": "The friends leave a clear trail marker and promise not to split up. The fog loosens its grip on the market lane.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask every stallkeeper for a report",
+            "outcome": "The reports are useful, though one stallkeeper insists the shadow owes him for a dropped turnip.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Follow the shadow’s bow with a bow of your own",
+            "outcome": "The fog bows back, then tangles the friends’ scarves together. No harm done, but untangling takes a while.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Night Watch",
+      "zone": "forest",
+      "locationName": "The Lantern-Fern Forest Clearing",
+      "ambience": "night",
+      "event": "The friends make camp in a forest clearing where snow rests on fern fronds like lace and lanterns sway from low pine branches. Three candles remain, tucked beneath a glass shelter; beyond it, the fog moves against the wind. Orren Pike begins his watchman’s chant, and the trees answer with a faint bell-note.",
+      "recap": "At the Shuttered Snowglobe Market, you found a trail through Bell Alley towards the forest, with a silver locket glimpsed near a stall. A polite shape slipped between the trees as the remaining candles flickered.",
+      "goal": "Keep watch in the forest clearing and listen for signs of the shadow’s approach.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Orren’s Watch Chant",
+          "kind": "rhythm",
+          "story": "Orren’s steady chant keeps the candle-watchers in rhythm while the forest whispers around them.",
+          "instructions": "Tap along with the named chant on the beat. Keep time for the required beats to maintain the watch signal.",
+          "winText": "Tap accurately on at least 10 of the 12 beats.",
+          "scale2": "For two players, require 8 accurate beats and allow a slower count-in.",
+          "scale6": "For six players, split into two groups of three; each group keeps six beats, with a shorter count-in.",
+          "meterReward": 10,
+          "why": "Orren’s chant keeps the watch party together while the clearing answers in faint sounds.",
+          "data": {
+            "song": "Orren’s Steady Watch",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Embers Against the Dark",
+          "kind": "catch",
+          "story": "Tiny warm sparks drift down from the sheltered candle-glass while the shadow scatters dark glassy shards into the clearing.",
+          "instructions": "Move the catcher to gather ember sparks and avoid the dark shards; collect enough embers before the watch timer ends.",
+          "winText": "Catch 12 ember sparks without collecting the dark shards.",
+          "scale2": "For two players, use a 60-second timer and require 9 catches.",
+          "scale6": "For six players, use a 45-second timer, add more falling items, and let players take turns steering.",
+          "meterReward": 10,
+          "why": "Gathering warm embers helps the friends keep a steady light against the forest’s drifting darkness.",
+          "data": {
+            "catchItem": "ember",
+            "avoidItem": "shard",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Approach Bells",
+          "kind": "sequence",
+          "story": "Pipkin’s brass ears remember a pattern that rang whenever the shadow came near the clearing.",
+          "instructions": "Listen to the growing pattern played on watch bells, then repeat it in the same order. Keep going through every round.",
+          "winText": "Repeat the pattern correctly through all five rounds.",
+          "scale2": "For two players, use four rounds and replay each pattern once.",
+          "scale6": "For six players, assign each player a turn in the growing sequence and use a shorter pause between rounds.",
+          "meterReward": 10,
+          "why": "Repeating the approach bells lets the friends compare what they hear in the clearing.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The watch pattern ends with two quick bells and a pause—the same timing Pipkin heard from a visitor at the hall. The shadow’s trail smells of clove and candle wax, and the silver locket was seen again near the tower path. Someone is guiding the darkness rather than merely following it.",
+      "twist": "At dawn, Brindle’s cottage guestbook is found tucked beneath a pine root. One page has been torn out, but a neat line of frost spells: “THE HAND THAT FEEDS THE FLAME.”",
+      "vote": {
+        "question": "How should the watch party respond to the new clue?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Compare the bell pattern with everyone’s alibi",
+            "outcome": "The friends agree to check details before pointing fingers. The watch team feels ready for the cottage interviews.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Invite everyone to the cottage for cocoa",
+            "outcome": "The invitation is warm and sensible; Pipkin steals a biscuit and hides behind the sugar bowl.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ring the bells at the fog until it answers",
+            "outcome": "The fog answers with a very convincing “boop.” Nobody knows who made the sound, and everyone laughs anyway.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Alibis by Candlelight",
+      "zone": "cottage",
+      "locationName": "The Crooked-Eave Caretaker’s Cottage",
+      "ambience": "dusk",
+      "event": "The cottage smells of cedar, clove, and cocoa; frost rims the windows while the kettle ticks like a nervous clock. Brindle lays out the guests’ belongings beside the torn guestbook page, and the shadow’s whisper repeats from the hearth. Sable Quill’s hand flies to her bare throat when the silver locket is set on the table.",
+      "recap": "In the Lantern-Fern Forest Clearing, the watch chant and bell pattern gave you more to compare with the shadow’s trail. By dawn, Brindle’s guestbook had appeared beneath a pine root, with a page torn out and a frosty warning in its place.",
+      "goal": "Compare the guests’ accounts and belongings carefully before deciding what they mean.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Three Stories and a Slip",
+          "kind": "fib",
+          "story": "Three guests give statements about the night the candle went out. Their words must be checked against the route, scent, and bell-pattern clues.",
+          "instructions": "Compare each statement with the clues already found and identify the one that is a lie. Exactly one statement is false.",
+          "winText": "Find the one statement that the earlier clues disprove.",
+          "scale2": "For two players, highlight the earlier clue that conflicts with one statement.",
+          "scale6": "For six players, assign one statement and one clue to each small team, then discuss the contradiction.",
+          "meterReward": 12,
+          "why": "Checking the guests’ stories against clues gathered so far helps the friends sort statements from evidence.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Sable Quill",
+                "statement": "I never went near the tower after the candles were lit.",
+                "isLie": true
+              },
+              {
+                "name": "Mara Moth",
+                "statement": "I borrowed a snuffer to mend its bent handle and forgot to put it back on its hook.",
+                "isLie": false
+              },
+              {
+                "name": "Brindle Voss",
+                "statement": "The spare wick was kept in the tower lantern room, not in the hall.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Sable’s statement is the lie: Nettle saw a guest wearing Sable’s silver locket on the tower path, and the market trail led there. Mara’s missing snuffer explains the empty hook but not the extinguished candle; Brindle’s note confirms where the spare wick was stored."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Guestbook Quiz",
+          "kind": "quiz",
+          "story": "Pipkin has arranged the clues around the guestbook, but keeps turning the pages upside down.",
+          "instructions": "Answer the multiple-choice questions using the clues gathered so far. Choose one answer for each question.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "For two players, show one hint after the first incorrect answer.",
+          "scale6": "For six players, split the questions between pairs and bring the answers together.",
+          "meterReward": 10,
+          "why": "The guestbook quiz brings together details the friends have already gathered on their journey.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did the gust that extinguished the candle begin?",
+                "options": [
+                  "The bell alley",
+                  "The tower roof",
+                  "The forest stream",
+                  "The cottage pantry"
+                ],
+                "answer": 0,
+                "explain": "Mara saw the gust begin in the narrow bell alley."
+              },
+              {
+                "q": "What scent clung to the shadow flakes?",
+                "options": [
+                  "Rose and honey",
+                  "Clove and candle wax",
+                  "Peppermint and pine",
+                  "Soap and apples"
+                ],
+                "answer": 1,
+                "explain": "Orren reported the trail smelled of clove and candle wax."
+              },
+              {
+                "q": "What did the watch pattern reveal?",
+                "options": [
+                  "A visitor moved in time with the bells",
+                  "The candles were already relit",
+                  "The shadow was afraid of cocoa",
+                  "The market bells were broken"
+                ],
+                "answer": 0,
+                "explain": "Pipkin heard a visitor match the approach-bell pattern."
+              },
+              {
+                "q": "Which clue places Sable near the tower?",
+                "options": [
+                  "A red mitten",
+                  "A silver locket",
+                  "A lost cocoa spoon",
+                  "A broken market bell"
+                ],
+                "answer": 1,
+                "explain": "Nettle saw the silver locket on a guest following the trail to the tower."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Belongings and Their Owners",
+          "kind": "match",
+          "story": "Brindle spreads the guests’ belongings beside the clues; several pieces are unmistakably tied to one person.",
+          "instructions": "Drag each clue to the one guest it uniquely identifies. Use the details already shared by the guests and NPCs.",
+          "winText": "Match every guest to the clue that uniquely identifies them.",
+          "scale2": "For two players, begin with one correct pair already connected.",
+          "scale6": "For six players, let each pair solve one match and then verify the set together.",
+          "meterReward": 10,
+          "why": "Matching belongings with their owners helps the friends keep the cottage’s clues organised.",
+          "data": {
+            "theme": "Guest belongings and identifying clues",
+            "pairs": [
+              {
+                "a": "Sable Quill",
+                "b": "Silver locket seen on the tower path"
+              },
+              {
+                "a": "Mara Moth",
+                "b": "Candle snuffer with a freshly mended handle"
+              },
+              {
+                "a": "Brindle Voss",
+                "b": "Ledger noting the spare wick in the tower"
+              },
+              {
+                "a": "Orren Pike",
+                "b": "Watchman’s bell-pattern notes"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The clues point to Sable Quill: she was at the tower, her locket left the silver glint, and her statements conceal the trip. Sable admits she fed the darkness a borrowed candle flame, hoping it would show her the lost page of her own story. The shadow promised a revelation, but instead it enchanted her friends into sleep behind the tower’s mirrors.",
+      "twist": "Sable’s eyes fill with tears, and she explains that the darkness has taken the friends she meant to protect. The remaining candles gutter together; their flames can still be restored, but only if the friends bring the hidden spare wick to the tower and offer warmth freely.",
+      "vote": {
+        "question": "How should the friends treat Sable while they prepare for the tower?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite her to help make things right",
+            "outcome": "Sable accepts, hands over the locket, and promises to guide the friends through the tower. The group’s trust steadies the candlelight.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask her to explain everything over cocoa",
+            "outcome": "Sable tells the whole story, including the poem she hid in the guestbook. Brindle pretends not to have read it.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Make her wear a bell so nobody loses track of her",
+            "outcome": "Sable agrees, but the bell rings whenever she blushes. It rings a lot.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Candle",
+      "zone": "tower",
+      "locationName": "The Frostglass Lantern Room",
+      "ambience": "aurora",
+      "event": "The friends climb the old tower as aurora light ripples through its iced-in windows, turning every stair into a stripe of teal and violet. In the lantern room, Sable waits beside the enchanted friends—safe, asleep behind a veil of mirror-glass—and the final candle burns low. “I thought the dark would show me what I’d lost,” she whispers. “I forgot I could ask my friends.”",
+      "recap": "At the Crooked-Eave Caretaker’s Cottage, you compared the guests’ accounts and belongings. Sable confessed that she had fed the darkness with a borrowed flame; her friends were enchanted, and the remaining candles needed help.",
+      "goal": "Reach the lantern room, recover the spare wick, and offer the warmth that can bring everyone home.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Passage to the Lantern Room",
+          "kind": "maze",
+          "story": "The tower’s corridors have folded into a gentle maze of icy reflections, with Sable’s lantern visible at the centre.",
+          "instructions": "Walk the maze from the stairwell entrance to the lantern room. Follow the open passages and reach the goal.",
+          "winText": "Reach the lantern room at the heart of the tower.",
+          "scale2": "For two players, use a smaller, more direct maze with extra time.",
+          "scale6": "For six players, use the full maze and let teammates call directions from different viewpoints.",
+          "meterReward": 12,
+          "why": "The tower’s icy reflections make the lantern room hard to reach, where the friends need to gather.",
+          "data": {
+            "size": 9,
+            "goalName": "Lantern Room",
+            "goalAsset": "lantern"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Snow Over the Spare Wick",
+          "kind": "dig",
+          "story": "Wind has packed snow over a rooftop cache where Brindle stored the spare wick; warm light glimmers beneath one tile.",
+          "instructions": "Tap the snow tiles on the grid to uncover the hidden wick, avoiding the icy hazards. Keep track of the clues and search carefully.",
+          "winText": "Find the spare wick hidden in the rooftop snow.",
+          "scale2": "For two players, use fewer hazards and highlight a nearby tile.",
+          "scale6": "For six players, add a few hazards and divide the grid into search sections.",
+          "meterReward": 10,
+          "why": "Brindle stored a spare wick beneath rooftop snow, and finding it matters to restoring the candles.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "candle",
+            "treasureName": "The spare candle wick",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Light",
+          "kind": "pitch",
+          "story": "The spare wick is ready, but the candles will not answer a command. Sable asks the friends to tell her why the celebration is worth sharing.",
+          "instructions": "Write a toast, poem or plea welcoming Sable back, naming three+ ways friends bring warmth to Christmas.",
+          "winText": "Share a sincere festive message of at least 20 words that welcomes Sable, mentions friendship, and offers hope or kindness.",
+          "scale2": "For two players, accept a 12-word message and let both players contribute a line.",
+          "scale6": "For six players, have each player add one phrase to a shared toast; use a shorter writing timer.",
+          "meterReward": 15,
+          "why": "Sable asks the friends to share why Christmas and friendship are worth choosing over the dark.",
+          "data": {
+            "prompt": "Write a warm Christmas toast that welcomes Sable back, celebrates friendship, and gives the candles a reason to shine.",
+            "criteria": "Reward a kind welcome, at least three specific signs of friendship or shared celebration, and a hopeful promise to face the dark together. Do not require rhyme.",
+            "minWords": 20
+          }
+        }
+      ],
+      "clue": "Sable’s confession completes the mystery: she fed the darkness with a stolen flame because she wanted the enchantment to reveal a page she had hidden from herself. The friends remind her that a secret can be shared safely; together they return the spare wick, relight the candles, and call the sleepers by name.",
+      "twist": "The mirror-veil melts into harmless silver mist. Every enchanted friend wakes with a yawn, a warm blanket, and a baffled question about why the tower smells like clove; all five candles burn bright again, and Sable is welcomed back to the group.",
+      "vote": {
+        "question": "How should the friends begin the restored Christmas party?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Light the five candles together and open the feast",
+            "outcome": "Each friend lights one candle, and the hall glows with shared warmth. The party begins with a cheer and a spectacularly overfilled cocoa mug.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Sable choose the first song",
+            "outcome": "Sable chooses a gentle carol, then admits she only knows the first verse. Everyone joins in anyway.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold a candle-snuffer parade",
+            "outcome": "Brindle leads a solemn parade of snuffers that lasts fourteen steps before becoming a dance. Nobody minds.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Hearthlight at 70 or more and the needed Wickmarks gathered, the friends restore every enchanted guest, relight all five Last Candles, and welcome Sable back. Gloamwick’s Christmas gathering fills the festival hall with music, clove-scented cocoa, and a toast to friends who keep the light together.",
+    "softLoseText": "The friends still find the spare wick and free everyone safely, but the candles take longer to recover their glow. The gathering becomes a snug, lantern-lit late-night party instead: blankets on the floor, sleepy songs, and a promise to keep the five flames together next year."
+  },
+  "rewards": [
+    "Fivefold Flame lantern glow",
+    "Sable’s Silver Locket charm",
+    "Pocket Jester mitten trail",
+    "Gloamwick Aurora scarf",
+    "The Last Candle group portrait frame"
+  ]
+}

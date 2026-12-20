@@ -1,0 +1,807 @@
+{
+  "id": 30,
+  "title": "The Grumpy Weather Machine",
+  "theme": "light",
+  "tagline": "When the village’s snowmaker starts raining on Christmas, six friends and one very opinionated machine have five days to make winter behave.",
+  "setting": {
+    "name": "Bellwether Village",
+    "description": "A snug mountain village where friends gather each Christmas in the Lantern Hall for a shared feast and gift swap. Its weather machine, built by the long-retired village inventor and kept running by her still-lively apprentice, usually paints the rooftops with soft, dependable snow."
+  },
+  "hook": "The first rain arrives during Bellwether’s Christmas decorating, pattering onto the garlands and turning the market’s carefully built snow fort into a puddle with ambitions. The village weather machine has begun producing rain instead of snow—and it seems to grumble louder whenever anyone asks it to stop. The friends investigate its muddled settings, follow a trail of misplaced parts, and discover that the machine’s “sabotage” may have started with a well-meant shortcut. They have five days to repair it before the Lantern Hall celebration, and the machine has apparently reserved its strongest drizzle for the person who says “easy fix.”",
+  "premise": {
+    "who": "You and your friends gather in Bellwether Village for your Christmas feast and gift swap, only to find rain pattering on the decorations instead of snow. The village’s grumbling weather machine needs investigating before the lanterns are lit.",
+    "stakes": "If the machine stays out of sorts, Bellwether’s carefully planned snowy celebration may turn into a damp indoor affair. The friends still have cocoa and company, but the snow fort is already becoming a puddle with ambitions.",
+    "goal": "Over five days, investigate the machine, make sense of its muddled settings, and help Bellwether welcome the first good snow in time for the Christmas celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B8D5E8",
+    "accent": "#B44338",
+    "glow": "#F6C66A"
+  },
+  "meter": {
+    "name": "Village Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Weather Clue",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "weather-reader",
+      "name": "Weather Reader",
+      "ability": "Once per day, ask the machine’s old brass gauge for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🌦️",
+      "bestFor": "Players who like spotting patterns and nudging the group along.",
+      "storyRole": "You’re the friend who notices what the sky and the machine are trying to say. Your knack for spotting patterns matters when the weather settings refuse to explain themselves plainly."
+    },
+    {
+      "id": "market-mixer",
+      "name": "Market Mixer",
+      "ability": "Once per day, ask three extra NPC questions; everyone loves telling you what they heard over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy conversations, character details, and gathering rumours.",
+      "storyRole": "You’re the group’s friendly conversationalist, equally at home among market lanterns and cocoa mugs. People tend to share the small details they might otherwise forget to mention."
+    },
+    {
+      "id": "warmth-keeper",
+      "name": "Warmth Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Village Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to steady the group and keep spirits bright.",
+      "storyRole": "You’re the friend who notices when everyone needs a pause, a warm mug, or a kind word. Keeping spirits cosy matters when rain threatens the village’s Christmas plans."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like documenting details and connecting evidence.",
+      "storyRole": "You’re the group’s careful note-taker, the one who saves a detail before it gets lost under mittens or scattered papers. Your tidy record helps friends compare what they notice."
+    },
+    {
+      "id": "chime-keeper",
+      "name": "Chime Keeper",
+      "ability": "Double the meter reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy musical patterns and quick reactions.",
+      "storyRole": "You’re the friend with an ear for a beat and a quick response to a ringing note. That musical attention comes in handy around a machine that communicates in clicks and chimes."
+    },
+    {
+      "id": "scrapyard-scout",
+      "name": "Scrapyard Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching, exploring, and keeping a sharp eye out.",
+      "storyRole": "You’re the group’s sharp-eyed explorer, comfortable picking a path through clutter and snow. A good searcher matters when useful parts can hide in the most unhelpful-looking places."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-mizzle",
+      "name": "Mara Mizzle",
+      "title": "Weather-machine caretaker",
+      "personality": "A capable tinkerer who loves her machine but insists it has a personality. Carries a pencil behind each ear and forgets both are there.",
+      "speechStyle": "Practical, brisk, and fond of saying, “That’s not a leak; that’s a clue with water on it.”",
+      "knowledge": "She knows the machine was switched from snow to rain after its control labels became difficult to read. On Day 2 she can confirm the snow setting needs the cloud-maker’s frost fan working.",
+      "secret": "She polished the panel so enthusiastically that the painted labels rubbed off; embarrassed, she replaced them with temporary notes that later got scrambled.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Mara Mizzle keeps Bellwether’s weather machine ticking in the loft, where a pencil behind each ear somehow never gets used. You know her from the village’s Christmas preparations and her brisk, practical advice.",
+      "wants": "She wants the machine ready for the village’s Christmas celebration and would rather not spend it wringing out her socks.",
+      "look": {
+        "kind": "human",
+        "primary": "#547C6C",
+        "secondary": "#E6C778",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-tallow",
+      "name": "Pip Tallow",
+      "title": "Market lantern-mender",
+      "personality": "A cheerful perfectionist who measures everything, including the steam curl on his cocoa. Secretly delighted by harmless mishaps.",
+      "speechStyle": "Precise and singsong: “One, two, glow—now we know!”",
+      "knowledge": "He saw a gust blow loose panel labels towards the market, and he knows the rain setting makes a low two-note hum.",
+      "secret": "He borrowed the machine’s little brass bell to tune a lantern chime and forgot to return it until the next morning.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, lantern-mender Pip Tallow measures even the curl of steam above his cocoa. He is an old friend from Bellwether’s Christmas decorating, where his cheerful counting keeps the lanterns in line.",
+      "wants": "He wants the market lanterns glowing neatly for Christmas, with every wick and ribbon in its proper place.",
+      "look": {
+        "kind": "human",
+        "primary": "#B44338",
+        "secondary": "#E9B65F",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Scrapyard keeper",
+      "personality": "Inventive, generous, and unable to pass a broken object without naming it. Her pockets contain useful screws and one mysterious raisin.",
+      "speechStyle": "Warm and rambling: “Every part has a past, and this one had a sandwich.”",
+      "knowledge": "She knows the cloud-maker’s frost fan needs a small gear, a copper coil, and frostproof lubricant. On Day 4 she can point out where the gear is buried.",
+      "secret": "She took the old frost fan apart to clean it and carefully stored its pieces in three different tins, then forgot which tins.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Juniper Vale keeps the Tanglewood Scrapyard and gives broken objects the sort of names usually reserved for pets. Half the village’s useful odds and ends once lived in her yard, and she remembers every one of them fondly.",
+      "wants": "She hopes the scrapyard can be useful to the village this Christmas, and that her many tins stay mostly where she put them.",
+      "look": {
+        "kind": "human",
+        "primary": "#7C5B47",
+        "secondary": "#91A878",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Village post-pony",
+      "personality": "A small, patient pony who enjoys crunchy apples, warm blankets, and being treated as a valued expert.",
+      "speechStyle": "Communicates with snorts, hoof taps, and an unmistakable “hmmph” for poor logic.",
+      "knowledge": "Bramble carried a bundle of loose control labels to Mara’s tower and noticed the word SNOW had stuck to the underside of a mailbag.",
+      "secret": "He ate the corner of a harmless practice label because it smelled faintly of apple ink.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Bramble is Bellwether’s patient post-pony, happiest with a warm blanket and an apple worthy of his expert opinion. You first got to know him from the village’s deliveries and his pointed hoof-tap when someone’s logic is wobbly.",
+      "wants": "He wants a comfortable Christmas route, a fair share of crunchy apples, and to be consulted as the delivery expert he plainly is.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9B6C4A",
+        "secondary": "#F1E6D1",
+        "accessory": "scarf",
+        "species": "hoofed"
+      }
+    },
+    {
+      "id": "otti-bellweather",
+      "name": "Otti Bellweather",
+      "title": "Retired clockmaker",
+      "personality": "A patient, observant neighbour who tells long stories and remembers every tiny mechanism she has ever seen.",
+      "speechStyle": "Gentle and exact: “A dial is a promise made in degrees.”",
+      "knowledge": "She remembers the dial’s correct temperature order: deep frost, cold, crisp, then mild. Snow forms at crisp when the frost fan is running.",
+      "secret": "She made the original dial markings and used a tiny snowflake symbol for the snow position because she ran out of room for the word.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Retired clockmaker Otti Bellweather is a watchful neighbour who remembers the tiniest mechanism and can make a dial sound poetic. She is a familiar face from around Bellwether and her careful eye for how things fit together.",
+      "wants": "She wants the village to enjoy a calm Christmas, with its old mechanisms treated gently and its traditions kept bright.",
+      "look": {
+        "kind": "human",
+        "primary": "#7182A0",
+        "secondary": "#E8D8B7",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "title": "Cloud-maker automaton",
+      "personality": "A palm-sized brass helper with a puff of cloud for hair. It is sincere, fussy, and deeply offended by being called a kettle.",
+      "speechStyle": "Clicking formality: “Correction: I am a cloud-maker. Also, please stop tapping my hat.”",
+      "knowledge": "It can explain that the machine was put in rain mode when the frost fan stopped and a scrambled label was placed beside the wrong dial.",
+      "secret": "It has been repeating the word “CRISP” in its sleep because that was the last correct setting it heard.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Nix is a palm-sized brass cloud-maker automaton, fussy about manners and especially about being called a kettle. You know it from the village weather machine, where its tiny clicks are hard to mistake.",
+      "wants": "Nix wants to be treated as a proper cloud-maker and hopes its work can help make Christmas feel like itself again.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#C18D4A",
+        "secondary": "#6E8790",
+        "accessory": "none"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Borrowed Umbrella Bandit",
+    "pranks": [
+      "Quietly swaps one friend’s umbrella for a comically tiny paper parasol, then returns the real one before anyone gets properly wet.",
+      "Leaves a little puddle-shaped drawing beside the machine with the note, “I regret nothing. —The Rain.”",
+      "Adds a knitted rain bonnet to a snowman and claims it requested better weather protection."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Forecast of Drizzle",
+      "zone": "tower",
+      "locationName": "Mara’s Weather Loft",
+      "ambience": "afternoon",
+      "event": "Rain ticks against the tower windows, tracing wobbly paths through the frost while the village’s half-finished garlands sag outside. The weather machine gives a grumpy little clank and spits one neat puff of mist onto Mara’s socks. “It was snow yesterday,” she says, wringing them out. “And I would like it noted that the socks were innocent.”",
+      "goal": "Investigate the grumbling weather machine in Mara’s Weather Loft and establish what the village is dealing with.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Forecast Interrogation",
+          "kind": "quiz",
+          "story": "Mara has pinned her observations to the control-room wall, though a draft keeps lifting the corners like impatient little flags. Pip leans in to mention the low two-note hum the machine makes whenever it rains, and Mara sheepishly admits she gave the control panel a very vigorous polish last week.",
+          "instructions": "Answer the questions using scene and NPC clues.",
+          "winText": "Pass by answering at least half the questions correctly.",
+          "scale2": "Use three questions and allow a relaxed timer.",
+          "scale6": "Use five questions; split into pairs to discuss each answer before the group locks it in.",
+          "meterReward": 10,
+          "why": "Mara’s observations and the loft’s details give the friends a first shared picture of the machine’s odd behaviour.",
+          "data": {
+            "questions": [
+              {
+                "q": "What is falling on Bellwether instead of snow?",
+                "options": [
+                  "Rain",
+                  "Petals",
+                  "Cocoa",
+                  "Pine needles"
+                ],
+                "answer": 0,
+                "explain": "The opening scene and Mara both describe rain."
+              },
+              {
+                "q": "Where is the weather machine?",
+                "options": [
+                  "In the market fountain",
+                  "In Mara’s tower loft",
+                  "Under the lake",
+                  "In Lantern Hall"
+                ],
+                "answer": 1,
+                "explain": "Mara’s Weather Loft is the machine’s control room."
+              },
+              {
+                "q": "What does Pip say the rain setting makes?",
+                "options": [
+                  "A low two-note hum",
+                  "A loud whistle",
+                  "A three-beat drumroll",
+                  "A squeaky laugh"
+                ],
+                "answer": 0,
+                "explain": "Pip noticed its low, two-note hum."
+              },
+              {
+                "q": "What did Mara polish until the labels rubbed off?",
+                "options": [
+                  "The control panel",
+                  "The tower windows",
+                  "Her cocoa mug",
+                  "A brass lantern"
+                ],
+                "answer": 0,
+                "explain": "Mara’s secret is that she polished the panel too enthusiastically."
+              }
+            ],
+            "passRatio": 0.5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Count the Windowplops",
+          "kind": "count",
+          "story": "A gust rattles the loft windows, where blue raindrops and decorative snowflakes have gathered in a particularly confusing pattern. The friends need the raindrop count for Mara’s test log.",
+          "instructions": "Count the blue crystal raindrops shown in the scene and ignore the snowflakes. Submit the number of raindrops.",
+          "winText": "Win by identifying the exact number of raindrops.",
+          "scale2": "Show fewer drops and give the pair extra time to count together.",
+          "scale6": "Show a busier window; divide the panes between small teams and combine their counts.",
+          "meterReward": 8,
+          "why": "The window marks help Mara keep a careful record of the weather outside the loft.",
+          "data": {
+            "asset": "shard",
+            "decoy": "snowflake",
+            "question": "How many blue crystal raindrops are on the window?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Catch the Unmelted Flakes",
+          "kind": "catch",
+          "story": "The faulty vent coughs out a few stubborn snowflakes, which tumble through the loft before the warm rain can melt them. Catch the flakes and steer clear of the raindrops.",
+          "instructions": "Catch snowflakes as they fall and avoid the blue crystal raindrops. Reach the target number of snowflake catches before time runs out.",
+          "winText": "Catch at least 10 snowflakes without treating raindrops as collectibles.",
+          "scale2": "Use a 60-second round with a lower target of 8 catches.",
+          "scale6": "Use a 45-second round with a target of 14 catches; players can take turns controlling the catcher.",
+          "meterReward": 12,
+          "why": "A few stubborn flakes escape the faulty vent, offering a fleeting chance to see what the machine can still produce.",
+          "data": {
+            "catchItem": "snowflake",
+            "avoidItem": "shard",
+            "target": 10,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "The machine is in rain mode, and its control-panel labels have been rubbed off and scattered. The two-note hum belongs to the rain setting; Mara says the frost fan must be working for snow to form.",
+      "twist": "A gust sweeps several damp paper labels beneath the tower door. One sticks to Bramble’s mailbag, upside down: “CRISP.” Bramble snorts as if the paper has personally insulted his route.",
+      "vote": {
+        "question": "How should the friends spend tonight’s investigation time?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip to help trace the blown labels",
+            "outcome": "Pip sketches the wind’s path on a napkin, then accidentally draws a very handsome umbrella.",
+            "meterDelta": 4
+          },
+          {
+            "id": "b",
+            "label": "Dry the labels by the cocoa stove",
+            "outcome": "The labels are saved, though one now smells strongly of cinnamon.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic trial for the weather machine",
+            "outcome": "The machine is found guilty of drizzle and sentenced to one stern look.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Panel’s Paper Trail",
+      "zone": "market",
+      "locationName": "The Rain-Polished Control Room",
+      "ambience": "morning",
+      "event": "The friends return to the tower after following the damp labels through the market, past stalls where gingerbread roofs wear shiny raincoats of icing. Inside, the control panel’s brass knobs are clean enough to show everyone’s worried faces. Mara taps one; the machine answers with a sulky plink, and a loose label flutters down onto her boot.",
+      "recap": "Rain has replaced snow in Bellwether, and the friends found damp labels swept beneath the tower door, including one stuck upside down to Bramble’s mailbag. They chose to follow up on the labels, dry them, or give the machine a stern trial.",
+      "goal": "Trace the muddled control labels and make the panel’s message legible.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Tools, Notes, and One Raisin",
+          "kind": "hidden",
+          "story": "The control room is cluttered with spare screws, folded charts, and a mug that says “I am not a kettle.” Juniper swears the useful inspection tools are all here, though she cannot remember where she put them.",
+          "instructions": "Find the named tools and notes hidden in the clutter.",
+          "winText": "Find at least five of the eight listed objects—the brass key, note, compass, gear, and logbook make the best inspection kit.",
+          "scale2": "Highlight one object and let the pair search a smaller room.",
+          "scale6": "Divide the room into two search teams and add extra clutter objects.",
+          "meterReward": 12,
+          "why": "A complete inspection kit lets the friends examine the busy control room without overlooking something useful.",
+          "data": {
+            "room": "Mara’s crowded weather-control loft",
+            "items": [
+              {
+                "name": "Brass cabinet key",
+                "asset": "key"
+              },
+              {
+                "name": "Damp setting note",
+                "asset": "note"
+              },
+              {
+                "name": "Pocket compass",
+                "asset": "compass"
+              },
+              {
+                "name": "Spare machine gear",
+                "asset": "gear"
+              },
+              {
+                "name": "Old weather logbook",
+                "asset": "book"
+              },
+              {
+                "name": "Striped scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "Cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "Pinecone paperweight",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Damp Message",
+          "kind": "cipher",
+          "story": "A note from the control panel has been scrambled by wet ink, but its letters are still legible if the friends reverse the line. The message should reveal which setting the machine is currently using.",
+          "instructions": "Every word is written backwards. Reverse each word’s letters, keep the word order, and enter the result.",
+          "winText": "Decode the note to learn which setting the machine is using.",
+          "scale2": "Give the pair the hint immediately and allow unlimited attempts.",
+          "scale6": "Have two teams decode independently, then compare their answer before submitting.",
+          "meterReward": 10,
+          "why": "The panel’s wet, reversed note may clarify what the machine is currently being asked to do.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "RAIN MODE ON",
+            "hint": "Each word is written backwards, one letter at a time; flip every word but keep the word order."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Label-to-Weather Match",
+          "kind": "match",
+          "story": "Pip has recovered several loose labels from his lantern stall, but the ink has run just enough to make them look like riddles. Match each control label to the effect it should produce.",
+          "instructions": "Drag each setting label to its uniquely matching weather effect. Use the words and their ordinary meanings to make every pair.",
+          "winText": "Match all five setting labels to their effects.",
+          "scale2": "Start with one correct pair already placed and allow extra time.",
+          "scale6": "Split into two groups, each matching half the labels before checking the whole board.",
+          "meterReward": 12,
+          "why": "Matching the labels to their weather effects gives the friends a clearer way to read the panel.",
+          "data": {
+            "theme": "Weather-control labels and their effects",
+            "pairs": [
+              {
+                "a": "SNOW",
+                "b": "Soft flakes fall"
+              },
+              {
+                "a": "RAIN",
+                "b": "Water patters down"
+              },
+              {
+                "a": "FOG",
+                "b": "Mist hides the rooftops"
+              },
+              {
+                "a": "WIND",
+                "b": "Banners flap and sway"
+              },
+              {
+                "a": "SUN",
+                "b": "Clouds part for daylight"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The panel’s scrambled note confirms the machine is set to RAIN. Its frost fan is not turning; the correct snow control is marked with the old snowflake symbol, not the rain label.",
+      "twist": "Nix, the cloud-maker automaton, clicks awake in a cupboard and announces, “I am not a kettle.” Its tiny fan gives one feeble puff, and a single snowflake lands on its brass hat.",
+      "vote": {
+        "question": "What should the group do with the recovered panel labels?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Copy them carefully into the weather log",
+            "outcome": "Mara’s new chart is legible, waterproof, and decorated with a tiny frowning cloud.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Bramble to carry them to Otti",
+            "outcome": "Bramble delivers the labels perfectly and accepts an apple as his very reasonable fee.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let the machine pick its own label",
+            "outcome": "It chooses “MILD,” which nobody asked for, and emits a smug little click.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Dial Remembers",
+      "zone": "lake",
+      "locationName": "Frostglass Testing Rink",
+      "ambience": "dusk",
+      "event": "Otti brings the original dial chart to the frozen lake, where its brass markings gleam beneath a blue dusk sky. The machine’s test chimes drift down from the tower, each note shivering across the ice. “The setting is not lost,” Otti says. “It is merely being announced in a language of bells.”",
+      "recap": "The friends returned to the control room, where a scrambled note and loose labels helped them investigate the panel. Nix clicked awake from a cupboard with a feeble puff of its tiny fan.",
+      "goal": "Use Otti’s dial chart and Nix’s chimes to understand the machine’s temperature settings.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Chimes for Crisp Weather",
+          "kind": "sequence",
+          "story": "Nix plays a growing pattern of bright notes from its tiny brass chest, as if conducting a very small orchestra. The friends must repeat each pattern to help the old dial remember its sequence.",
+          "instructions": "Listen to the chime pattern and repeat it in the same order. Each round adds notes; complete the requested rounds to succeed.",
+          "winText": "Repeat the growing chime sequence for all four rounds.",
+          "scale2": "Use three rounds and a starting pattern of two notes.",
+          "scale6": "Use five rounds; players can take turns repeating sections aloud before entering the sequence.",
+          "meterReward": 14,
+          "why": "Repeating Nix’s notes gives the friends a way to listen closely to the machine’s little signals.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Order the Temperature Dial",
+          "kind": "sort",
+          "story": "Otti explains that the dial was designed to move from deepest frost towards mild air. Put the four settings in that stated temperature order to find the snow-making position.",
+          "instructions": "Arrange the settings from lowest temperature to highest, using Otti’s explanation. The correct order is supplied by the rule in the prompt.",
+          "winText": "Place the four settings from coldest to mildest.",
+          "scale2": "Show only the four settings and give the pair unlimited time.",
+          "scale6": "Have each small team arrange a duplicate set, then compare the orders.",
+          "meterReward": 10,
+          "why": "Otti’s temperature order helps the group read the dial as its maker intended.",
+          "data": {
+            "prompt": "Order these dial settings from lowest temperature to highest: DEEP FROST, COLD, CRISP, MILD.",
+            "items": [
+              "DEEP FROST",
+              "COLD",
+              "CRISP",
+              "MILD"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Snowflake Riddle",
+          "kind": "riddle",
+          "story": "The old dial’s snowflake mark is almost hidden beneath years of polish. Otti offers a riddle to remind the friends which temperature setting makes soft snow when the frost fan turns.",
+          "instructions": "Read the riddle and type the setting it describes. A short answer is enough.",
+          "winText": "Name the setting that makes soft snow.",
+          "scale2": "Reveal the gentle hint before the pair submits an answer.",
+          "scale6": "Let players suggest answers together, then enter one shared response.",
+          "meterReward": 12,
+          "why": "The riddle turns the old snowflake marking into a clue the friends can reason through together.",
+          "data": {
+            "riddle": "I’m not the deepest bite of frost, nor mild enough for rain; between the cold and softer air, I dress the hills in grain. What setting am I?",
+            "answer": "crisp",
+            "accept": [
+              "crisp",
+              "the crisp setting",
+              "crisp setting"
+            ],
+            "hint": "Look back at the dial order you just sorted: snow needs a setting that is chilly, but not the coldest."
+          }
+        }
+      ],
+      "clue": "The snow setting is CRISP: third in the temperature order, between COLD and MILD. The old snowflake symbol marks that position, but the frost fan must be repaired before the machine can make snow.",
+      "twist": "Nix chirps “CRISP” in its sleep, then wakes and insists it was “performing a diagnostic.” Juniper admits the fan was cleaned but its gear may have been misplaced among the scrapyard tins.",
+      "vote": {
+        "question": "Where should the friends look first for the cloud-maker’s missing parts?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Search Juniper’s scrapyard methodically",
+            "outcome": "Juniper lays out labelled tins and promises not to name the screws this time.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Otti to redraw the dial chart",
+            "outcome": "Otti makes a beautiful chart and adds a tiny umbrella beside RAIN.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Try turning every knob at once",
+            "outcome": "The machine produces a damp puff and a noise like a disappointed trombone.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Parts in the Snow",
+      "zone": "forest",
+      "locationName": "Juniper’s Tanglewood Scrapyard",
+      "ambience": "blizzard",
+      "event": "The friends reach Juniper’s scrapyard as a playful blizzard dusts the crooked sheds and turns every heap into a lumpy white hill. Wind chimes made from old spoons clatter overhead, and a sign reads, “If it wiggles, it probably needs oil.” Juniper produces three tins, a wrench, and the mysterious raisin; the missing gear is not in any of them.",
+      "recap": "At the frozen rink, Otti brought the original dial chart, and the friends worked through its order and a snowflake riddle. Juniper said the cloud-maker’s gear might be lost among the scrapyard tins.",
+      "goal": "Search Juniper’s snowy scrapyard and gather what the cloud-maker needs for a careful repair.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "A Path Through the Yard",
+          "kind": "route",
+          "story": "The scrapyard’s lanes have been buried under fresh snow, but a chain of movable path tiles can reconnect the entrance to the cloud-maker parts shed. Juniper swears the route is simple, “if you ignore the shed that keeps moving.”",
+          "instructions": "Rotate or slide the tiles to link the scrapyard entrance to the parts shed.",
+          "winText": "Connect the entrance to the parts shed with an unbroken path.",
+          "scale2": "Use a 4-by-4 board and start with two helpful tiles already aligned.",
+          "scale6": "Use a 5-by-5 board; divide tile decisions among teams and allow a shorter shared timer.",
+          "meterReward": 14,
+          "why": "Finding a route through the buried lanes gets the friends to the parts shed amid Juniper’s crowded yard.",
+          "data": {
+            "gridSize": 4,
+            "from": "Scrapyard entrance",
+            "to": "Cloud-maker parts shed"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Buried Gear",
+          "kind": "dig",
+          "story": "A tinny clink beneath the snow suggests the missing fan gear is nearby. The friends must dig carefully around harmless scrap hazards, including a bucket that always lands upside down.",
+          "instructions": "Tap tiles on the snow grid to uncover the named treasure. Avoid hazards while searching; the group succeeds when it finds the gear.",
+          "winText": "Find the small brass gear before running out of safe searches.",
+          "scale2": "Use fewer hazards and give the pair extra searches.",
+          "scale6": "Use a larger grid and divide the search area into six assigned sections.",
+          "meterReward": 16,
+          "why": "The faint clink beneath the snow gives the group a reason to search carefully through the yard.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "gear",
+            "treasureName": "The frost-fan gear",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Mix the Frostproof Fix",
+          "kind": "mix",
+          "story": "Juniper has gathered tempting odds and ends on a workbench dusted with snow. Her note says the fan needs a metal part that carries current, a metal part that turns, and lubricant that stays slippery in frost.",
+          "instructions": "Match Juniper’s clue: a current-carrying metal coil, a turning metal gear, frostproof lubricant. Leave the decoys.",
+          "winText": "Select the copper coil, brass gear, and frostproof lubricant.",
+          "scale2": "Show only five options and leave the clue visible while choosing.",
+          "scale6": "Split the options among two teams; each team must agree on the items before the group submits.",
+          "meterReward": 15,
+          "why": "Juniper’s workbench clue asks the friends to distinguish useful repair supplies from tempting odds and ends.",
+          "data": {
+            "prompt": "Choose the three parts Juniper describes: a metal part that carries current, a metal part that turns, and lubricant that stays slippery in frost.",
+            "clue": "Copper carries current; the brass gear turns the fan; frostproof lubricant stays slick in freezing air.",
+            "ingredients": [
+              {
+                "name": "Copper coil",
+                "asset": "gear",
+                "correct": true
+              },
+              {
+                "name": "Brass gear",
+                "asset": "gear",
+                "correct": true
+              },
+              {
+                "name": "Frostproof lubricant",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Paper streamer",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "Warm candle wax",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Peppermint candy",
+                "asset": "candycane",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The cloud-maker’s frost fan is repaired with the brass gear, copper coil, and frostproof lubricant. With the fan turning again, the machine can make snow when its dial is set to CRISP.",
+      "twist": "Nix spins its newly repaired fan and sends a perfect little spiral of snow onto Juniper’s head. Juniper bows. The mysterious raisin rolls off the bench and is immediately claimed by Bramble.",
+      "vote": {
+        "question": "How should the group prepare the restored machine for its first full run?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use Mara’s written checklist and test each part",
+            "outcome": "Every bolt is checked, and Mara lets the friends sign the log in different coloured pencils.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Nix run a careful practice cycle",
+            "outcome": "Nix produces three flakes and declares the performance “technically elegant.”",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Decorate the machine before testing it",
+            "outcome": "The machine looks festive, but a ribbon briefly gets mistaken for a fan belt.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The First Good Snow",
+      "zone": "hall",
+      "locationName": "Lantern Hall and the Snowflake Switch",
+      "ambience": "aurora",
+      "event": "The repaired machine stands ready beside Lantern Hall, its brass pipes polished and its frost fan turning with a soft, steady whirr. Friends gather beneath swaying lanterns while cocoa steam curls past the frosted windows; outside, the first real flakes wait in the violet aurora. Nix clears its throat with a dignified click. “Please enjoy the forecast. I made it myself.”",
+      "recap": "The friends searched Juniper’s Tanglewood Scrapyard through fresh snow, following its lanes and checking beneath the drifts. Juniper brought out a workbench full of odds and ends while the group prepared to help the weather machine.",
+      "goal": "Prepare the machine for a cheerful first snowfall and gather with your friends for Christmas.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Snow-Day Chant",
+          "kind": "rhythm",
+          "story": "The friends sing the village’s old snow-day chant to synchronise the repaired machine, tapping the beat on mittened knees and cocoa mugs. Even Mara joins in, though she insists the mug percussion was “an engineering choice.”",
+          "instructions": "Tap along with the named chant’s beat as it plays. Hit at least the required number of beats to synchronise the machine.",
+          "winText": "Tap accurately on at least 10 of the 12 beats.",
+          "scale2": "Use 8 beats at a slower tempo of 80 BPM.",
+          "scale6": "Use 14 beats at 110 BPM; players can tap in rotating pairs while the others keep the chant.",
+          "meterReward": 18,
+          "why": "The village’s snow-day chant gives the friends a shared rhythm as they ready the machine for its run.",
+          "data": {
+            "song": "Bellwether Snow-Day Chant",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Through the Machine Room",
+          "kind": "maze",
+          "story": "The synchronisation lever sits in the middle of a twisty machine room, past snug pipe corridors and a nook full of neatly stacked mittens. Guide the friends through the maze to reach the glowing snowflake switch.",
+          "instructions": "Navigate the pipe-corridor maze from the entrance to the glowing switch that starts the snowfall.",
+          "winText": "Reach the snowflake switch at the centre of the machine room.",
+          "scale2": "Use a smaller maze with a clear route marker at each turn.",
+          "scale6": "Use a larger maze and have teammates call directions together while one player leads.",
+          "meterReward": 16,
+          "why": "The winding machine room separates the friends from the switch that starts the snowfall.",
+          "data": {
+            "size": 9,
+            "goalName": "Glowing snowflake switch",
+            "goalAsset": "snowflake"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to the Snow",
+          "kind": "pitch",
+          "story": "With the switch ready, the friends gather beneath the hall’s lanterns to offer the machine a proper send-off. Nix requests a toast that mentions its excellent fan and, if possible, its non-kettle status.",
+          "instructions": "Toast the restored snowfall and the friends who fixed the machine. Make it warm, specific and cheerful.",
+          "winText": "Submit a toast of at least 12 words that celebrates teamwork and the first good snow.",
+          "scale2": "Allow the pair to write a shorter toast of at least 8 words together.",
+          "scale6": "Invite each player to contribute one line, then combine the lines into one group toast.",
+          "meterReward": 20,
+          "why": "A warm toast lets the friends celebrate their teamwork and welcome the snow together.",
+          "data": {
+            "prompt": "Write a Christmas toast for the friends, the repaired weather machine, and the first good snowfall.",
+            "criteria": "Celebrate friendship and teamwork; mention the returning snow or repaired machine; keep the tone warm, festive, and kind.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The mystery is solved: no one deliberately sabotaged the weather. Mara’s over-polished panel lost its labels, the rain label drifted into the wrong place, and the cloud-maker’s misplaced frost-fan gear stopped snow production. The correct setting is CRISP, with the repaired fan running.",
+      "twist": "The snowflake switch clicks. Outside, soft snow begins to fall over the village, frosting the market roofs and turning the lake silver. Nix receives a tiny knitted scarf, Bramble gets the first apple from the feast table, and Mara raises a mug: “To our machine—may it remain a machine, and not become a kettle.”",
+      "vote": {
+        "question": "What should the friends do first as the snow begins?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open the hall doors and welcome everyone to the snow-day feast",
+            "outcome": "Lantern light spills onto the snow, and the whole village gathers for music, cocoa, and the gift swap.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Build the world’s smallest snow fort beside Nix",
+            "outcome": "Nix inspects its tiny fort and declares it “structurally ambitious.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask the machine for one dramatic final drizzle",
+            "outcome": "It refuses with a grumpy clank, then releases a harmless puff of mist that fogs one window.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends set the dial to CRISP, restore the frost fan, and bring Bellwether its first proper snowfall. Lantern Hall fills with music, cocoa, and a joyful Christmas celebration among friends.",
+    "softLoseText": "The machine is repaired, but the snow arrives late and a little patchy. The friends carry the celebration indoors anyway, string lanterns across the windows, trade warm stories, and promise to build the snow fort tomorrow."
+  },
+  "rewards": [
+    "Grumpy Cloud automaton shoulder companion",
+    "Brass-and-pine weather-tech scarf",
+    "Snow-Day Lantern Hall photo frame"
+  ]
+}

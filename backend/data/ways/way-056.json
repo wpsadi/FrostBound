@@ -1,0 +1,805 @@
+{
+  "id": 56,
+  "title": "The Shadow Elf",
+  "theme": "dark",
+  "tagline": "A candlelit mystery about being seen, being remembered, and making room at the table.",
+  "setting": {
+    "name": "Gloamglass Village",
+    "description": "A tucked-away mountain village where frost feathers the windowpanes, lanterns swing over narrow lanes, and friends gather each winter to celebrate Christmas. In the old workshop lives Pip Thimblewick, an apprentice toymaker whose shadow has just walked away without him."
+  },
+  "hook": "On the first night of the Christmas gathering, Pip’s shadow peels itself from the workshop wall and skitters through the candlelight, leaving a trail of soot and mysteriously untied ribbons. By morning, the village’s toys are jumbled and broken, and several very ordinary footprints make the friends look suspicious. The shadow isn’t trying to ruin Christmas: it is desperately trying to make someone remember the stories it shared with Pip. You have five days to uncover the truth, reunite them, and bring the lantern ceremony to life.",
+  "premise": {
+    "who": "You and your friends are gathering in Gloamglass Village to celebrate Christmas among frost-feathered windows, swinging lanterns and the warm clutter of Pip Thimblewick’s workshop. When Pip’s shadow slips off the wall, your cosy visit becomes a candlelit village mystery.",
+    "stakes": "If you fail, the Christmas lantern ceremony may lack its full glow, and Pip’s old stories may stay unheard. The toys and the gathering still matter—but so does making sure nobody feels left out.",
+    "goal": "Over five days, follow the village’s puzzling signs, learn what the shadow is asking for and help Pip make room for it again. Then bring the friends together for a Christmas lantern ceremony."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#101A38",
+    "accent": "#63749F",
+    "glow": "#8CFFE0"
+  },
+  "meter": {
+    "name": "Gathering Glow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, ask for a free hint on any activity; your lantern briefly reveals the shape of the answer.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy solving clues and spotting patterns.",
+      "storyRole": "You’re the group’s lantern reader, happiest when a puzzling pattern gives up one more little piece of itself. Here, a steady glow can help make the workshop’s strange signs feel less daunting."
+    },
+    {
+      "id": "parlour-listener",
+      "name": "Parlour Listener",
+      "ability": "Ask three extra NPC questions each day; even the quietest whisper seems to find your ears.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Players who like chatting with the village and comparing stories.",
+      "storyRole": "You’re the group’s parlour listener, the friend who catches a soft remark beneath the clink of cups. In a village full of whispers and half-told tales, that knack helps everyone’s voice find a place."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Gathering Glow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group encouraged and steady.",
+      "storyRole": "You’re the group’s cocoa keeper, ready with a warm pause when the fog and fretfulness start to creep in. Your calm makes it easier for friends to keep going together."
+    },
+    {
+      "id": "memory-binder",
+      "name": "Memory Binder",
+      "ability": "Pin a private note or photo of any clue to the shared board, so nobody loses a detail in the fog.",
+      "abilityKind": "snapshot",
+      "emoji": "📖",
+      "bestFor": "Players who enjoy collecting clues and keeping the team organised.",
+      "storyRole": "You’re the group’s memory binder, the friend who keeps a careful record while the rest chase the next clue. In a tale about stories and being remembered, your notes help the group hold on to what matters."
+    },
+    {
+      "id": "bell-keeper",
+      "name": "Bell Keeper",
+      "ability": "Double your meter reward on sequence, rhythm, or catch activities; your timing rings true.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear for patterns and beats.",
+      "storyRole": "You’re the group’s bell keeper, with an ear for a beat and a knack for getting friends to move in step. That matters in a village where bells, rhythms and good timing accompany the Christmas bustle."
+    },
+    {
+      "id": "glimmer-scout",
+      "name": "Glimmer Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🔦",
+      "bestFor": "Players who love exploring busy scenes and finding small details.",
+      "storyRole": "You’re the group’s glimmer scout, drawn to the corner of a busy room where a small detail catches the candlelight. Your watchful eye suits a mystery tucked among toys, fog and lanterns."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pip-thimblewick",
+      "name": "Pip Thimblewick",
+      "title": "Apprentice Toymaker",
+      "personality": "Kind, fretful, and much braver when he has a screwdriver in hand.",
+      "speechStyle": "Speaks quickly, then apologises to the nearest object: “Oh! Pardon, little hinge.”",
+      "knowledge": "His shadow slipped away while he was mending a toy beside the hearth. It always liked his stories and used to copy his gestures.",
+      "secret": "He stopped telling their shared bedtime stories aloud after becoming embarrassed by how much he talked to his shadow.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "A kind, fretful apprentice toymaker, Pip keeps a screwdriver close and apologises to hinges when they squeak. You’re gathered with him in his hearthlit workshop for Christmas.",
+      "wants": "He wants the village’s toys ready for the gathering and hopes the Christmas celebration can feel warm and welcoming.",
+      "look": {
+        "kind": "elf",
+        "primary": "#426D67",
+        "secondary": "#E3B987",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Market Stall Keeper",
+      "personality": "A brisk, big-hearted fixer who pretends not to fuss over anyone.",
+      "speechStyle": "Ends most advice with “There, that’ll do,” even when it very much will not.",
+      "knowledge": "She saw someone enter the toy stall before it opened and noticed damp, narrow footprints near the doorway.",
+      "secret": "She quietly keeps a ledger of which neighbour borrows her cinnamon and forgets to return the jar.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the shuttered toy stalls, brisk Market Stall Keeper Mara Bellweather offers practical help with a scarf-fussing air, then adds, “There, that’ll do.” You meet her among the village’s market folk.",
+      "wants": "She wants the market in good order for Christmas and worries that the village’s holiday bustle will outpace its preparations.",
+      "look": {
+        "kind": "human",
+        "primary": "#8B4A55",
+        "secondary": "#E9C9A0",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Clock-Tower Caretaker",
+      "personality": "A solemn old raven who is secretly delighted by puzzles and shiny buttons.",
+      "speechStyle": "Uses grand announcements for ordinary things: “The kettle, alas, is empty.”",
+      "knowledge": "A brass shutter key is needed to aim the tower’s lantern beam. The shadow hides where the beam can touch the wall.",
+      "secret": "He has been collecting buttons to make a tiny button crown for his nest.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "The Clock-Tower Caretaker is a solemn old raven who gives grand announcements about ordinary things—even an empty kettle. You can speak with Bramble at the tower during the friends’ Christmas search.",
+      "wants": "Bramble wants the clock tower kept in order and hopes its workings won’t be disrupted by the holiday commotion.",
+      "look": {
+        "kind": "animal",
+        "primary": "#29344F",
+        "secondary": "#A9D9D3",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Forest Storykeeper",
+      "personality": "Patient, observant, and fond of making every practical task sound like a legend.",
+      "speechStyle": "Speaks in gentle riddles, then gives the plain answer if you ask twice.",
+      "knowledge": "The shadow admits it wants someone to remember the old stories it shared with Pip, not merely to be chased or feared.",
+      "secret": "She has been writing down the village’s silly winter mishaps so they can be retold at future gatherings.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Patient Forest Storykeeper Juniper Vale makes practical tasks sound like legends, then gives the plain answer if you ask twice. She welcomes the friends into her moonlit clearing during their Christmas adventure.",
+      "wants": "She wants the village’s stories to have a place in the Christmas gathering and hopes everyone will feel welcome to share.",
+      "look": {
+        "kind": "elf",
+        "primary": "#466B55",
+        "secondary": "#B5C9D8",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "tallow-reed",
+      "name": "Tallow Reed",
+      "title": "Festival Hall Lamplighter",
+      "personality": "A careful, soft-spoken maker who knows every lantern by its creak.",
+      "speechStyle": "Counts quietly under his breath: “One wick, two wick, oh dear, three.”",
+      "knowledge": "For the reunion ceremony, the shadow needs a steady candle, a silver bell, and a ribbon that can be tied between friends.",
+      "secret": "He has been practising a dramatic entrance with a lantern and a bedsheet; the bedsheet keeps catching on his hat.",
+      "knowsFromDay": 5,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Festival Hall Lamplighter Tallow Reed speaks softly and counts his wicks under his breath: “One wick, two wick, oh dear, three.” You find him among the lanterns as the friends prepare for Christmas.",
+      "wants": "He wants the festival hall’s lanterns ready for the celebration and worries that every flame should be tended just right.",
+      "look": {
+        "kind": "human",
+        "primary": "#435878",
+        "secondary": "#E7C56F",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Soot-Socked Friend",
+    "pranks": [
+      "When nobody is looking, tie two friends’ scarf ends into a gentle bow and leave a note saying, “The scarves have made up.”",
+      "Place a tiny paper crown on the cocoa pot and declare it “Baron Hot-Chocolate, Keeper of Steam.”",
+      "Turn one mitten inside out and tuck a candy cane into it as a surprise sceptre.",
+      "Arrange three wooden toys as if they are holding a very serious committee meeting."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Shadow Slips Away",
+      "zone": "cottage",
+      "locationName": "Pip’s Hearthlit Workshop",
+      "ambience": "night",
+      "event": "Frost scribbles fern shapes across the workshop windows, and cocoa steam curls around a forest of half-painted toys. Pip reaches for his shadow to demonstrate a new dance step—but the silhouette bows, gives a tiny wave, and darts beneath the workbench. A bell rings once from somewhere inside the wall, and every wooden toy turns to face the door.",
+      "goal": "Search Pip’s Hearthlit Workshop for signs of the runaway shadow and listen closely to what the workshop’s bells and soot may tell you.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Workshop Signs in the Soot",
+          "kind": "hidden",
+          "story": "The hearth has gone cold at its edges, and soot feathers drift between the scattered tools. Find the little signs the shadow left while making its hurried escape.",
+          "instructions": "Search the cluttered 3D workshop for the named objects and signs. Find at least 7 of the 9 listed items to complete the search.",
+          "winText": "Win by finding at least seven of the nine listed objects.",
+          "scale2": "With two players, the workshop clutter is reduced and the search timer is longer.",
+          "scale6": "With six players, split into two search teams; more clutter appears, but each team gets a shared highlight.",
+          "meterReward": 8,
+          "why": "The workshop has been left in disarray, and the scattered signs may help the friends understand how the shadow slipped away.",
+          "data": {
+            "room": "Pip’s workshop, with a soot-ringed hearth, swaying candle hooks, a rocking wooden horse, and frost-veined windows.",
+            "items": [
+              {
+                "name": "soot-marked feather",
+                "asset": "feather"
+              },
+              {
+                "name": "snapped spool",
+                "asset": "ribbon"
+              },
+              {
+                "name": "brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "half-hidden key",
+                "asset": "key"
+              },
+              {
+                "name": "upside-down mug",
+                "asset": "mug"
+              },
+              {
+                "name": "little candle",
+                "asset": "candle"
+              },
+              {
+                "name": "wooden train",
+                "asset": "train"
+              },
+              {
+                "name": "silver button",
+                "asset": "button"
+              },
+              {
+                "name": "crumpled note",
+                "asset": "note"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Soot-Script Warning",
+          "kind": "cipher",
+          "story": "A streak of soot on the window looks like letters written by a hand that had never held chalk. Pip recognises the shadow’s crooked capitals, though he insists it has always been a show-off.",
+          "instructions": "Decode the scrambled message using the cipher hint. The answer is a short phrase in the shadow’s own words.",
+          "winText": "Win by decoding the shadow’s complete soot message.",
+          "scale2": "With two players, the hint also reveals how many words are in the message.",
+          "scale6": "With six players, split the phrase into two halves and compare decoding ideas before submitting.",
+          "meterReward": 7,
+          "why": "A crooked soot message offers the group a chance to hear the shadow’s own words rather than guess at its intentions.",
+          "data": {
+            "cipherType": "symbols",
+            "plaintext": "I DANCE WHEN YOU LOOK AWAY",
+            "hint": "Each soot-mark stands for one letter; the first word is a single letter."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Workshop Bell Pattern",
+          "kind": "sequence",
+          "story": "Pip heard a string of bell notes just before the shadow fled. The old handbell still glimmers on the bench, as if it is eager to tell the story again.",
+          "instructions": "Listen to the growing sequence played on bells, then repeat it in the same order. Complete all five rounds to win.",
+          "winText": "Win by correctly repeating the bell pattern through all five rounds.",
+          "scale2": "With two players, the pattern starts shorter and each sequence plays twice.",
+          "scale6": "With six players, take turns repeating rounds; the starting sequence is shorter but rounds advance faster.",
+          "meterReward": 8,
+          "why": "Pip heard a bell pattern before the shadow fled, and repeating it may bring back a detail from that strange moment.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "Memory Shard 1: The shadow’s message reads, “I DANCE WHEN YOU LOOK AWAY.” Its signs are mischievous, not destructive: the feather, spool, and bell were moved, not ruined. Pip remembers telling the shadow stories beside the hearth.",
+      "twist": "A toy soldier marches across the workbench by itself, stops at Pip’s cocoa, and salutes the mug. At dawn, soot footprints point towards the market stalls—and one ordinary bootprint trails behind them.",
+      "vote": {
+        "question": "How should the friends respond to the shadow’s first message?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leave a warm lantern and invite it to talk",
+            "outcome": "The friends set a lantern by the workshop window. Its glow steadies, and the shadow’s footprints pause beside it.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the soot trail together",
+            "outcome": "The group follows the marks to the lane, where someone has drawn a smiling face in the soot.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask Pip to perform the shadow’s dance",
+            "outcome": "Pip attempts a dramatic spin, knocks over a plush sheep, and bows to it apologetically.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Toys Point Fingers",
+      "zone": "market",
+      "locationName": "The Shuttered Toy Stalls",
+      "ambience": "fog",
+      "event": "Fog beads on the market awnings, and the little brass bells over each shutter tremble though there is no wind. Inside the toy stall, wind-up soldiers march in a circle around a broken music box. Someone has left the friends’ muddy bootprints in the dust—though half of them swear they have never been in the stall.",
+      "recap": "At Pip’s workshop, you searched the soot-strewn clutter, decoded a warning and listened to a bell pattern. The shadow’s footprints pointed towards the market, where ordinary bootprints made the friends look suspicious.",
+      "goal": "Examine the shuttered toy stalls, compare the toys and their marks, and sort the market’s competing accounts.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Soldiers Among the Dolls",
+          "kind": "count",
+          "story": "Mara has lined up the toys for an inventory, but the market fog has made every painted face look a little suspicious. Count the wind-up soldiers among the wooden dolls before the shutters open.",
+          "instructions": "Count only the wind-up toy soldiers, ignoring the nutcracker doll decoys. Submit the total number of soldiers you see.",
+          "winText": "Win by entering the exact number of wind-up soldiers.",
+          "scale2": "With two players, fewer decoy dolls appear and the scene stays still longer.",
+          "scale6": "With six players, divide the scene into sections; the toy display reshuffles sooner.",
+          "meterReward": 6,
+          "why": "The wind-up soldiers circling the dolls make the stall feel unsettled, and a careful count gives the friends a clearer picture of the scene.",
+          "data": {
+            "asset": "toy-soldier",
+            "decoy": "nutcracker",
+            "question": "How many wind-up toy soldiers are in the stall?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Marks on the Toy Bench",
+          "kind": "match",
+          "story": "Four damaged toys sit beneath a lamp that smells of warm brass and old dust. Mara says every tool leaves a different signature, and she is very particular about signatures.",
+          "instructions": "Drag each damaged toy to the unique tool mark that matches it. Each mark is paired with the toy whose damage it could make.",
+          "winText": "Win by matching all four toys to their distinct tool marks.",
+          "scale2": "With two players, the matches are shown in two pairs at a time.",
+          "scale6": "With six players, split into pairs and race to match separate sets before checking answers together.",
+          "meterReward": 8,
+          "why": "The damaged toys and tool marks may help distinguish careless rummaging from deliberate harm.",
+          "data": {
+            "theme": "Toy damage and the tools that made it",
+            "pairs": [
+              {
+                "a": "Split music-box hinge",
+                "b": "Flathead screwdriver nick"
+              },
+              {
+                "a": "Frayed teddy seam",
+                "b": "Curved needle puncture"
+              },
+              {
+                "a": "Scratched train wheel",
+                "b": "Three-tooth gear scrape"
+              },
+              {
+                "a": "Torn toy-soldier coat",
+                "b": "Small scissors cut"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Three Market Stories",
+          "kind": "fib",
+          "story": "Mara, Bramble the tower caretaker, and Tallow each give an account of the shuttered stall. Their words are polite, but their eyes keep flicking towards the muddy prints.",
+          "instructions": "Spot the one lie: it clashes with the muddy footprints Mara found going into the ‘closed’ shop.",
+          "winText": "Win by identifying the witness who falsely claims nobody entered the shop.",
+          "scale2": "With two players, the muddy prints are highlighted and statements can be reviewed without a timer.",
+          "scale6": "With six players, each player gets one witness to question before the group chooses.",
+          "meterReward": 9,
+          "why": "Three accounts of the market disagree, so the friends need to weigh each story against what they can see.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "I opened my spice stall before sunrise, and I saw wet prints cross the toy-shop threshold.",
+                "isLie": false
+              },
+              {
+                "name": "Tallow Reed",
+                "statement": "I was trimming lantern wicks in the hall; the market bells were still when I passed the square.",
+                "isLie": false
+              },
+              {
+                "name": "Bramble",
+                "statement": "The toy shop was closed all night. Nobody entered it, and there were no muddy prints.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Bramble is lying: Mara’s earlier account and the visible wet footprints prove someone entered the shop. Bramble was watching from the tower roof and mistook the shadow’s mischief for a break-in; he hid that he had been there because he was collecting a shiny button."
+          }
+        }
+      ],
+      "clue": "Memory Shard 2: The toys were tampered with by something small enough to reach the bench without opening the front shutter. The muddy bootprints are real, but they do not match the shadow’s narrow soot prints. The damage looks like clumsy rummaging, not sabotage.",
+      "twist": "The repaired music box plays one soft note by itself. On its lid, a line of frost spells: “UP WHERE THE LIGHT TURNS.” A brass key is missing from the clock tower’s lantern chamber.",
+      "vote": {
+        "question": "What should the group do about the misleading bootprints?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Compare everyone’s boots calmly",
+            "outcome": "The friends discover several muddy soles from the same market lane. The prints are confusing, but not proof of anyone’s guilt.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Bramble to guide them to the tower",
+            "outcome": "Bramble makes a solemn announcement, then leads them directly into a hanging bell rope.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Put every boot in a lineup",
+            "outcome": "The boots are lined up for inspection; one is wearing a tiny paper moustache by the end.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "A Beam in the Tower",
+      "zone": "tower",
+      "locationName": "The Clocktower Lantern Chamber",
+      "ambience": "aurora",
+      "event": "The clocktower groans in the blue-green aurora, its gears ticking like someone whispering through a wall. Mirrors crowd the lantern chamber, each reflecting a different slice of the empty room. Then a shadow moves in a mirror where no one stands—and taps twice from behind the glass.",
+      "recap": "At the market, the friends counted soldiers, compared damage and listened to three accounts. The bootprints proved confusing rather than conclusive; then the music box sounded a note, a frosty message pointed upward, and a brass tower key was found to be missing.",
+      "goal": "Explore the Clocktower Lantern Chamber and find a way to bring its wandering beam to bear on the shadow’s trail.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Turn the Mirror Path",
+          "kind": "route",
+          "story": "A lantern beam shines in through the tower window, but a maze of mirror tiles sends its reflection in the wrong direction. Guide the light through the chamber to the shadow’s hiding place.",
+          "instructions": "Rotate the mirror tiles so the window’s light reaches the shadow’s hiding place.",
+          "winText": "Win by connecting the window beam to the shadow’s nook.",
+          "scale2": "With two players, the grid has fewer branching tiles and the beam’s next direction is previewed.",
+          "scale6": "With six players, split the grid into zones; more mirror tiles are added, but players can rotate tiles simultaneously.",
+          "meterReward": 10,
+          "why": "The mirrors scatter the tower’s lantern beam, and guiding its reflection may reveal where the shadow is waiting.",
+          "data": {
+            "gridSize": 5,
+            "from": "Clocktower window",
+            "to": "Shadow’s mirror nook"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Brass Shutter Key",
+          "kind": "dig",
+          "story": "The tower’s outer ledge is buried under fine, wind-packed snow. Somewhere beneath it lies the brass shutter key, while brittle ice patches crackle like thin glass.",
+          "instructions": "Tap snow tiles on the 6-by-6 ledge grid to find the brass key. Avoid the brittle ice patches and uncover the treasure to win.",
+          "winText": "Win by uncovering the brass shutter key.",
+          "scale2": "With two players, the key’s tile gives a faint glimmer after a few taps and fewer ice hazards appear.",
+          "scale6": "With six players, divide the grid into search sectors; extra ice patches appear, but each player can clear a tile quickly.",
+          "meterReward": 10,
+          "why": "The tower’s lantern shutter needs its brass key, and the snowy outer ledge is the place to search.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Brass Shutter Key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Shadow’s Riddle",
+          "kind": "riddle",
+          "story": "The shutter opens, and the lantern beam catches the runaway against a whitewashed wall. It stretches its arms like a theatre performer and speaks in a voice that sounds like Pip’s, only softer.",
+          "instructions": "Read the rhyming riddle and type the answer. Think about what changes around you as the sun sinks.",
+          "winText": "Win by naming what the riddle describes.",
+          "scale2": "With two players, the riddle can be replayed and the hint is slightly more direct.",
+          "scale6": "With six players, everyone may submit a guess once before the group chooses a final answer.",
+          "meterReward": 9,
+          "why": "The shadow has a riddle to offer, and answering it may help the friends understand what they are facing.",
+          "data": {
+            "riddle": "I stretch at dusk when daylight grows low,\nI copy your steps wherever you go.\nYet in a dark room I’m nowhere to be—\nWhat follows your shape but is not truly free?",
+            "answer": "shadow",
+            "accept": [
+              "shadow",
+              "a shadow",
+              "shadows",
+              "silhouette"
+            ],
+            "hint": "It is the dark shape that copies your outline."
+          }
+        }
+      ],
+      "clue": "Memory Shard 3: The shadow is not a separate creature that arrived from outside. It is Pip’s own shadow, and it can speak in his voice. When asked why it ran, it answers only: “Ask him what we used to tell each other.”",
+      "twist": "The lantern beam holds the shadow in place for a breath, then it slips free and leaves a tiny picture on the wall: Pip and a smaller shadow sharing a book. The aurora fades, and the shadow vanishes into the forest path.",
+      "vote": {
+        "question": "How should the group approach the shadow after learning it is Pip’s?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give Pip space to remember their stories",
+            "outcome": "Pip sits beside the darkened lantern and begins recalling the first story they shared.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Invite it to the clearing with gentle lights",
+            "outcome": "The friends leave lanterns along the path, each with a little paper star tied to its handle.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Try to trap it in a bigger mirror",
+            "outcome": "The mirror reflects everyone’s concerned faces—and one very surprised hat.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Stories in the Clearing",
+      "zone": "forest",
+      "locationName": "Juniper’s Moonlit Clearing",
+      "ambience": "dusk",
+      "event": "The clearing smells of pine sap and cold apples, and a ring of lanterns glows beneath the snow-laden branches. The shadow appears beside Pip, longer than the tallest fir, but it does not run. “I was here for every story,” it says, “and then he stopped telling them.” Pip lowers his eyes; Juniper quietly offers him a warm mitten.",
+      "recap": "In the tower, you guided a beam through the mirrors, searched the snowy ledge and answered the shadow’s riddle. You learned it was Pip’s own shadow; after leaving a picture of them sharing a book, it vanished along the forest path.",
+      "goal": "Gather beneath the pines, piece together the shadow’s remembered moments, and make a promise that gives it a welcome place in the Christmas gathering.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "What the Shadow Tried to Keep",
+          "kind": "quiz",
+          "story": "Juniper has gathered the scattered clues beneath a pine bough, and the shadow watches from the edge of the lantern ring. Answer what the friends have learned about the memories it wants to protect.",
+          "instructions": "Answer using clues from the workshop, market, tower and clearing.",
+          "winText": "Win by answering at least three of the four questions correctly.",
+          "scale2": "With two players, each question can be reviewed together and the pass threshold is reduced to two correct answers.",
+          "scale6": "With six players, split into two teams; each team answers half the questions, then compare before locking in.",
+          "meterReward": 10,
+          "why": "Juniper has gathered the clues, and reviewing them together helps the friends understand what the shadow has been trying to protect.",
+          "data": {
+            "questions": [
+              {
+                "q": "What message did the shadow leave in the workshop?",
+                "options": [
+                  "I dance when you look away",
+                  "The tower has no bell",
+                  "The market is closed",
+                  "Bring me a new hat"
+                ],
+                "answer": 0,
+                "explain": "The soot-script warning decoded to “I DANCE WHEN YOU LOOK AWAY.”"
+              },
+              {
+                "q": "What did the market’s bootprints prove?",
+                "options": [
+                  "Pip broke every toy",
+                  "The shadow had large boots",
+                  "Someone entered the shop, but the prints did not identify the shadow",
+                  "The market was empty all night"
+                ],
+                "answer": 2,
+                "explain": "The prints were real, but separate from the shadow’s narrow soot marks."
+              },
+              {
+                "q": "What answer did the shadow give to its riddle?",
+                "options": [
+                  "A mirror",
+                  "A shadow",
+                  "A candle",
+                  "A raven"
+                ],
+                "answer": 1,
+                "explain": "The riddle described a shadow that follows a person and vanishes in darkness."
+              },
+              {
+                "q": "Why did the shadow run away?",
+                "options": [
+                  "It wanted to steal the festival lanterns",
+                  "It was frightened of the tower gears",
+                  "It wanted Pip to be punished",
+                  "It feared the stories they shared would be forgotten"
+                ],
+                "answer": 3,
+                "explain": "The shadow confessed it wanted the memories it shared with Pip to be remembered."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Shadow’s Remembered Moments",
+          "kind": "sort",
+          "story": "Pip remembers the beginning now: the first little silhouette on a sunny wall, then years of copied gestures and shared stories. Put those moments in order, from the first day beside Pip to the lonely escape.",
+          "instructions": "Drag the moments into order: first meeting, first shared story, years copying Pip’s gestures, Pip stops telling stories, the shadow escapes.",
+          "winText": "Win by placing all five remembered moments in the stated order.",
+          "scale2": "With two players, the first and last moments are pinned in place as anchors.",
+          "scale6": "With six players, each player orders one section, then the group joins the sections into one timeline.",
+          "meterReward": 8,
+          "why": "Putting Pip and the shadow’s shared moments in order helps the group listen to their story with care.",
+          "data": {
+            "prompt": "Order the shadow’s remembered moments from earliest to latest: first day beside Pip, first shared story, years of copying Pip, Pip stops telling stories, shadow escapes.",
+            "items": [
+              "A little shadow first appears beside Pip",
+              "Pip tells the shadow their first story",
+              "The shadow copies Pip’s gestures for years",
+              "Pip grows embarrassed and stops telling stories aloud",
+              "The shadow slips away from the workshop wall"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Promise Under the Pines",
+          "kind": "pitch",
+          "story": "The shadow listens from the edge of the lantern ring, its outline trembling like a candle flame in a draft. Pip wants to make a promise that sounds like him—not like a formal speech copied from a book.",
+          "instructions": "Write a promise of 12+ words: how you’ll keep the shadow’s stories alive, and a kind invite to Christmas.",
+          "winText": "Win when the group writes a warm, specific promise that mentions remembering or sharing stories and welcomes the shadow back.",
+          "scale2": "With two players, a promise of at least 8 words is enough; players may take extra time to revise it.",
+          "scale6": "With six players, each person contributes one phrase, then the group combines them into a single promise.",
+          "meterReward": 10,
+          "why": "The shadow is listening, and a promise from Pip and the friends can show that its stories have a place among them.",
+          "data": {
+            "prompt": "Write a promise to the shadow explaining how the friends and Pip will keep their stories remembered.",
+            "criteria": "Score for warmth, a clear promise to retell or record shared stories, an invitation that treats the shadow as Pip’s friend, and a specific festive detail such as lanterns, cocoa, or the gift swap.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Memory Shard 4: The shadow ran away because it feared being forgotten, not because it wanted to hurt anyone. Pip promises to tell their stories again, and the friends agree to write them into Juniper’s village storybook. The shadow says it will come back if the lantern ceremony gives it a place beside Pip.",
+      "twist": "The shadow reaches towards Pip, but the moon slips behind a cloud and the outline fades. A gentle gust rattles the lanterns, spelling out a final request in their swinging light: “Bring the song, the candle, the bell, and our ribbon.”",
+      "vote": {
+        "question": "What promise should the friends make part of tomorrow’s ceremony?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Add the shadow’s stories to the shared storybook",
+            "outcome": "Juniper opens a fresh page and gives Pip the first line to write.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Give the shadow a place in the group portrait",
+            "outcome": "The friends practice a pose that leaves a neat, shadow-shaped space beside Pip.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give every lantern a silly nickname",
+            "outcome": "The lanterns acquire names like “Sir Flickerbottom” and “Dame Wobblewick.”",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Lanterns Bring Us Together",
+      "zone": "hall",
+      "locationName": "Gloamglass Festival Hall",
+      "ambience": "aurora",
+      "event": "The festival hall glows with candlelight, paper stars, and garlands that sway whenever someone opens the door. Friends crowd around tables of ginger biscuits and steaming cocoa while Pip holds one end of a red ribbon. As the reunion chant begins, his shadow appears at the far end of the hall—then steps forward, side by side with him.",
+      "recap": "In Juniper’s clearing, the friends reviewed the clues and arranged the shadow’s memories. Pip promised to tell their stories again, and the group agreed to write them down; a request for a song, candle, bell and ribbon came in the lanternlight.",
+      "goal": "Prepare the ceremony in Gloamglass Festival Hall and guide its lantern to Pip and the waiting shadow.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Reunion Chant",
+          "kind": "rhythm",
+          "story": "Tallow’s lantern-keepers begin their steady chant, a gentle beat meant to help Pip and his shadow find the same step again. The hall’s old floorboards keep time with a friendly creak.",
+          "instructions": "Tap in time with the chant for 12 beats. Keep your taps on the beat and reach at least 9 accurate taps to complete the reunion rhythm.",
+          "winText": "Win by tapping accurately on at least 9 of the 12 beats.",
+          "scale2": "With two players, the chant is slower and offers a longer timing window.",
+          "scale6": "With six players, divide the beats into alternating turns; the chant is slightly faster but each player taps fewer beats.",
+          "meterReward": 12,
+          "why": "A steady chant can help Pip and his shadow find the same step as they come together again.",
+          "data": {
+            "song": "Lanterns Near and Lanterns Far",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Three Things for the Ceremony",
+          "kind": "mix",
+          "story": "Tallow lays out a tray of curious ceremony supplies, including several very tempting decorations. The shadow has left a last clear clue: “One flame to shine, one ring to call, one tie to join.”",
+          "instructions": "Pick the items the clue names: a candle for the flame, a silver bell to ring, a ribbon to join.",
+          "winText": "Win by selecting exactly the three items the clue calls for, and no decoys.",
+          "scale2": "With two players, the decoys are separated from the correct ingredients by extra space on the tray.",
+          "scale6": "With six players, split the tray into sections and each player may nominate one ingredient before the group locks its choices.",
+          "meterReward": 10,
+          "why": "The ceremony needs a few simple objects chosen with care, each suited to the shadow’s request.",
+          "data": {
+            "prompt": "Choose the three ceremony ingredients: one flame to shine, one ring to call, and one tie to join.",
+            "clue": "A candle gives the flame, a silver bell rings, and a ribbon ties two friends together. The star, ornament, and wreath are decorations only.",
+            "ingredients": [
+              {
+                "name": "Candle",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Silver bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Red ribbon",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "Paper star",
+                "asset": "star",
+                "correct": false
+              },
+              {
+                "name": "Glass ornament",
+                "asset": "ornament",
+                "correct": false
+              },
+              {
+                "name": "Pine wreath",
+                "asset": "wreath",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Lead the Lantern Home",
+          "kind": "maze",
+          "story": "The hall’s lantern light pools across a maze of curtain screens, toy shelves, and garlands. Guide the ceremonial lantern through the winding route until it reaches Pip and the waiting shadow.",
+          "instructions": "Walk the lantern through the 9-by-9 maze to reach Pip’s waiting shadow. Follow the open paths and avoid dead ends until the lantern arrives.",
+          "winText": "Win by guiding the lantern to Pip’s waiting shadow at the end of the maze.",
+          "scale2": "With two players, the maze has fewer dead ends and a trail of faint stars marks the first turns.",
+          "scale6": "With six players, players can take control in turns at each junction; the maze gains a few extra loops but has a shared map.",
+          "meterReward": 14,
+          "why": "The lantern must find its way through the hall to Pip and the waiting shadow, bringing the gathering’s welcome with it.",
+          "data": {
+            "size": 9,
+            "goalName": "Pip and his waiting shadow",
+            "goalAsset": "lantern"
+          }
+        }
+      ],
+      "clue": "Memory Shard 5: Pip and the shadow reunite as the lantern reaches them. Pip tells their first shared story aloud, then adds a new ending with everyone’s help. Juniper writes it into the village storybook, and the shadow stretches across the page like an eager reader leaning closer.",
+      "twist": "The shadow and Pip bow together, perfectly in step. Every lantern in the hall brightens, though Tallow insists the effect is “entirely due to proper wick maintenance.” The group settles into Christmas supper, with the shadow included in the portrait and a tiny paper crown resting on the cocoa pot.",
+      "vote": {
+        "question": "How should the friends celebrate the reunion?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tell one story each around the lanterns",
+            "outcome": "The group fills the new storybook with funny memories, including the tale of Baron Hot-Chocolate’s paper crown.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Make a shared Christmas portrait with the shadow",
+            "outcome": "Everyone squeezes into the portrait, leaving plenty of room for two perfectly matched silhouettes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold a toy-soldier dance contest",
+            "outcome": "The soldiers march in circles; one gets dizzy and is gently seated beside the biscuits.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends’ Gathering Glow reaches 70 or more, and the lantern ceremony succeeds. Pip and his shadow are reunited, every toy is repaired, and the village celebrates Christmas with warm food, a shared storybook, and a place in the portrait for everyone.",
+    "softLoseText": "The ceremony still reunites Pip and his shadow, but the Gathering Glow is too low for the hall’s lanterns to shine at full brightness. The friends celebrate in a close, candlelit circle instead, promising to keep the stories together next winter; the toys are safe, the cocoa is warm, and nobody is left out."
+  },
+  "rewards": [
+    "Soot-Spark Lantern: a small teal lantern skin that leaves a harmless sparkle trail.",
+    "Shadow-Step Emote: Pip and the player perform a perfectly synchronised bow.",
+    "Gloamglass Storybook: a shared lobby decoration filled with the clues collected on the adventure.",
+    "Paper Crown for Cocoa: a tiny wearable crown inspired by the running gag."
+  ]
+}

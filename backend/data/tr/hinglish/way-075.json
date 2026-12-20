@@ -1,0 +1,1195 @@
+{
+ "id": 75,
+ "lang": "hinglish",
+ "at": 1797764487719,
+ "fields": {
+  "title": {
+   "h": "a0d45f3a86cc",
+   "t": "The Lantern Thief"
+  },
+  "tagline": {
+   "h": "ced9c640e44d",
+   "t": "Daawat mein abhi paanch raatein baaki hain. Ek dara hua saaya gaon ki roshni chura le gaya hai—aur dost ko pata lagana hoga ki kyun."
+  },
+  "setting.description": {
+   "h": "e6ac9eb26736",
+   "t": "Slate ki chhaton, barf se lade pine ke pedon aur tedhi-medhi galiyon wala ek cozy pahadi gaon. Cottage ki khidkiyon par paale ke pankh jame hain; har shutter ke paas cocoa ki bhaap uthti hai. Har shaam, dost purane Lantern Hall mein Christmas daawat ke liye jama hote hain, jahan peetal ke hooks aur sadaabahaar maalaen taiyaar hain—but gali ke lantern ek-ek karke gaayab ho rahe hain."
+  },
+  "hook": {
+   "h": "541de0a11e25",
+   "t": "Christmas ki mehfil ki pehli raat, Gloamwick ka har lantern bujh jaata hai, bas ek ko chhodkar. Ek chhoti si aakriti square ke paar lapakti hai, churaayi hui roshni liye, aur barf mein fusfusahat aise phailti hai jaise uske neeche kuch bol raha ho. Subah tak, ajeeb saaya-creatures cottage ki khidkiyon se chipak jaate hain, aur gaon waalon ke lantern gaayab hote rehte hain. Dost halki si chamak ka peecha karte hue jami hui jheel ke neeche ek gufa tak pahunchte hain—aur jaan lete hain ki chor shayad dushman se zyada ek aisa jeev hai jo andhere mein chhoot jaane se dara hua hai."
+  },
+  "premise.who": {
+   "h": "287c68dedd54",
+   "t": "Tum aur tumhare dost Christmas ke liye Gloamwick mein jama hue ho, cocoa aur purane Lantern Hall ki sadaabahaar maalaon ke neeche daawat ke liye taiyaar. Jab gaon ki roshni gaayab hone lagti hai, tumhari cozy mulaqat dhundhli galiyon aur paale se dhaki gufaaon mein paanch-raat ki talaash ban jaati hai."
+  },
+  "premise.stakes": {
+   "h": "7521ce4cfb8f",
+   "t": "Lantern ke bina, Gloamwick ki Christmas galiyan andheri ho jaati hain aur gaon waale saath mein jashn manane ko lekar bahut bechain hain. Dost ko daraaye bina, saaya-daar mehmaanon ko ghar jaisa mehsoos karane ka tareeka dhoondhna hoga."
+  },
+  "premise.goal": {
+   "h": "8a3beab5dc2b",
+   "t": "Paanch din tak, blackout square se jami hui jheel ke neeche ki gufaaon tak nishaan ka peecha karo, clues jama karo aur samjho ki gaayab roshniyon ka kya matlab hai. Phir Gloamwick ko ek aur roshan, meherbaan Christmas ke liye jagah banane mein madad karo."
+  },
+  "meter.name": {
+   "h": "bd925dd2c8a6",
+   "t": "Chulhe ki chamak"
+  },
+  "tokenName": {
+   "h": "3c67f50bde14",
+   "t": "Chamak ke tukde"
+  },
+  "roles.0.name": {
+   "h": "1b74c85bf6d4",
+   "t": "Fusfusahat sunne waala"
+  },
+  "roles.0.ability": {
+   "h": "07e130f21fb1",
+   "t": "Har din ek baar, kisi bhi puzzle ke baare mein ek free hint suno, jaise paala khud hi kuch zyada madadgaar ban gaya ho."
+  },
+  "roles.0.bestFor": {
+   "h": "d04ce899e65d",
+   "t": "Woh players jinhe clues aur raaz suljhana pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "0c0cb516117d",
+   "t": "Tum woh dost ho jo barf ke phoolon ke beech ki khamoshi notice karta hai aur jab paala kuch budbudaata lage toh dhyaan se sunta hai. Gloamwick ka raasta khamosh clues se bhara ho, tab tumhari yeh khaasiyat kaam aati hai."
+  },
+  "roles.1.name": {
+   "h": "e304c5c62814",
+   "t": "Padosiyon se gapshap karne waala"
+  },
+  "roles.1.ability": {
+   "h": "6dc80b4b5823",
+   "t": "Har din NPCs se teen extra sawaal poochho; woh us din tak jo kuch jaante hain, uske mutaabik jawaab denge."
+  },
+  "roles.1.bestFor": {
+   "h": "c38f6a7fda81",
+   "t": "Woh players jinhe gaon ke yaadgaar rehne waalon se milna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "d26935ed093e",
+   "t": "Tum group ke khushmizaaj sawaal poochhne waale ho, jo garma-garam mug ke saath ghabraaye padosi ko aaraam se baat karwa sakta hai. Jab gaon ke har rehne waale ke paas kahaani ka ek hissa ho, tab tumhari yeh khaasiyat kaam aati hai."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa sambhaalne waala"
+  },
+  "roles.2.ability": {
+   "h": "a1ddca5fd772",
+   "t": "Har din ek baar, aaraam bhara, hausla dene waala break saath manao aur 10 chulhe ki chamak haasil karo."
+  },
+  "roles.2.bestFor": {
+   "h": "54fd0ff31641",
+   "t": "Woh players jo mushkil challenge ke baad group ko sambhalna chahte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "73ce69be7406",
+   "t": "Tum woh dost ho jo yaad rakhta hai ki bahadur dil cocoa aur ek achhe break se behtar chalte hain. Jab thandi gufaaen aur mushkil pal group ka josh thanda karne lagen, tab tumhari yeh khaasiyat kaam aati hai."
+  },
+  "roles.3.name": {
+   "h": "5b69e01e3235",
+   "t": "Clues jama karne waala"
+  },
+  "roles.3.ability": {
+   "h": "6ec559065b1e",
+   "t": "Kisi bhi clue ka private note ya photo sabke saath waale board par pin karo, taaki sab use phir se dekh saken."
+  },
+  "roles.3.bestFor": {
+   "h": "ae13ff45f15c",
+   "t": "Woh players jinhe team ke saboot tarteeb se rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "b10955b4d274",
+   "t": "Tum group ke notes aur photos sambhaalne waale, dhyaan rakhte ho ki kaam ki baat barf mein gaayab na ho jaaye. Jab raasta stalls se aaine tak ghoomta hua jaata hai, tab tumhari yeh khaasiyat kaam aati hai."
+  },
+  "roles.4.name": {
+   "h": "cb15bc510529",
+   "t": "Ghanti ka champion"
+  },
+  "roles.4.ability": {
+   "h": "27cd562a6353",
+   "t": "Har din ek sequence ya rhythm puzzle se milne waala chulhe ki chamak ka reward dugna karo."
+  },
+  "roles.4.bestFor": {
+   "h": "d6e7eee96d73",
+   "t": "Woh players jinhe timing aur yaad-dasht ke challenges pasand hain."
+  },
+  "roles.4.storyRole": {
+   "h": "659c7e969347",
+   "t": "Tum woh dost ho jiske kaan melody par pakki pakad rakhte hain, chahe Christmas ki ghanti zara shararti ho jaaye. Jab adventure group se dhyaan se sunne aur taal pakde rakhne ko kahe, tab tumhari yeh khaasiyat kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "dedc8a86180e",
+   "t": "Gloam ka scout"
+  },
+  "roles.5.ability": {
+   "h": "2698ebd538e8",
+   "t": "Timed puzzles mein 20% zyada waqt aur har din ek extra chhupe-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "061b99473a07",
+   "t": "Woh players jinhe bikhre hue scenes dhoondhna aur tezi se aage badhna pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "cd40549131b9",
+   "t": "Tum tez nazar waale musafir ho, jo bikhri cheezon ke beech chamak dekh leta hai aur dhundh mein aage badhta rehta hai. Jab talaash bheed-bhaad waale stalls aur ghoomte raaston tak pahunche, tab tumhari yeh khaasiyat kaam aati hai."
+  },
+  "npcs.0.title": {
+   "h": "6a1ba4aba433",
+   "t": "Market ki ghantiyan theek karne waali"
+  },
+  "npcs.0.personality": {
+   "h": "f7980c8650cf",
+   "t": "Dramatic, dil ki garam, aur pakka yakeen ki har problem ko ek jingle chahiye."
+  },
+  "npcs.0.speechStyle": {
+   "h": "c772fbac46bc",
+   "t": "Jumlon ke aakhir ko gaakar bolti hai; kehti hai “Ek dhun sach bata deti hai!”"
+  },
+  "npcs.0.bio": {
+   "h": "4dcd20310eaa",
+   "t": "Market mein, Marnie Bellweather har fikr ko grand entry deti hai aur apne jumlon ke aakhir gaakar bolti hai. Tum Christmas ke liye saje stalls ke paas, dil ki garam Market ki ghantiyan theek karne waali se milte ho."
+  },
+  "npcs.0.wants": {
+   "h": "6c93182592cb",
+   "t": "Woh chahti hai ki gaon ke Christmas mein ek dhang ki dhun ho—aur uski pareshaniyan itni besuri na hon toh aur bhi achha."
+  },
+  "npcs.1.title": {
+   "h": "6fb67860a0da",
+   "t": "Cottage ki candle banaane waala"
+  },
+  "npcs.1.personality": {
+   "h": "a0e3859e9891",
+   "t": "Bahut dhyaan rakhne waala aur chhoti-chhoti baaton ka pakka, par koi uske labels ki tareef kare toh bada pyaara."
+  },
+  "npcs.1.speechStyle": {
+   "h": "ba77fd6a4bf4",
+   "t": "Saaf-suthri lists mein baat karta hai aur apne hi andaazon ko sudhaarta hai."
+  },
+  "npcs.1.bio": {
+   "h": "3b89a9c0a6e5",
+   "t": "Tovin Wick apni Cottage Candle-Maker wali zindagi ko saaf-suthri lists mein rakhta hai, aur kabhi-kabhi kisi aur se pehle apne hi andaazon ko sudhaar leta hai. Uski band khidkiyon wali cottage mein beeswax aur cozy chhoti-chhoti cheezon ki khushboo aati hai."
+  },
+  "npcs.1.wants": {
+   "h": "0ada1d127c9c",
+   "t": "Usse umeed hai ki Christmas ke dauraan Gloam Lane garamjoshi bhari aur sabka swagat karne wali bani rahegi, aur har chhoti taiyaari sahi jagah par hogi."
+  },
+  "npcs.2.title": {
+   "h": "e4ef8451bc4d",
+   "t": "Surangon ka deewana Pine Marten"
+  },
+  "npcs.2.personality": {
+   "h": "09f34914b418",
+   "t": "Jigyasu, tez, aur buttons ke aise collection par bahut garv hai jo lagbhag ek jaise hain."
+  },
+  "npcs.2.speechStyle": {
+   "h": "d90bd68fed98",
+   "t": "Tez chhote-chhote bursts mein bolta hai aur aakhir mein kehta hai “shayad!”"
+  },
+  "npcs.2.bio": {
+   "h": "78acaa245c07",
+   "t": "Pip Sootwhisk ek tez, jigyasu Pine Marten hai jo chhote bursts mein chat karta hai aur apni baat “shayad!” kehkar khatam karta hai. Har barfili raah uske liye ek expedition hai aur har pocket ho sakti hai snack rakhne ki jagah."
+  },
+  "npcs.2.wants": {
+   "h": "7ce51499a916",
+   "t": "Woh chahta hai ki Christmas adventure mein dher saari cheezein dhoondhne ko hon—aur use umeed hai ki jungle usse ek achha snack miss nahi karwayega."
+  },
+  "npcs.3.title": {
+   "h": "38585ac126fb",
+   "t": "Gufa ke Aaine ka Rakhwala"
+  },
+  "npcs.3.personality": {
+   "h": "87ba4fb52b36",
+   "t": "Sabr wala, dhyaan se dekhne wala, aur jawaab dene ke bajaye sawaal poochhna pasand karta hai."
+  },
+  "npcs.3.speechStyle": {
+   "h": "407b2531e6c3",
+   "t": "Naram, shayrana andaaz; aksar kehti hai “Do baar dekho.”"
+  },
+  "npcs.3.bio": {
+   "h": "46fbbda8eef8",
+   "t": "Sabr wali Cave-Mirror Keeper Edda Frostglass jaldi jawaab dene ke bajaye sawaal poochhna pasand karti hai aur sabko narmi se yaad dilati hai, “Do baar dekho.” Jheel ke neeche chamakte aainon ne use yeh sikhaya hai."
+  },
+  "npcs.3.wants": {
+   "h": "46f2a84cccc6",
+   "t": "Woh chahti hai ki gufa ke aks saaf-saaf dekhe jaayen aur dost jo bhi paate hain, uske saath thoda waqt lein."
+  },
+  "npcs.4.title": {
+   "h": "444921832205",
+   "t": "Buzurg Lantern-Rakhwala"
+  },
+  "npcs.4.personality": {
+   "h": "8084fb575689",
+   "t": "Naramdil, bhulakkad, aur bejaan cheezon ke liye chai banane ki aadat."
+  },
+  "npcs.4.speechStyle": {
+   "h": "bf484442bac5",
+   "t": "Lanterns se fusfusa kar baat karta hai aur sabko “pyaari roshni” kehta hai."
+  },
+  "npcs.4.bio": {
+   "h": "1cf4f7d5c997",
+   "t": "Buzurg Lantern-Keeper Orrin Wisp lanterns se fusfusa kar baat karta hai aur logon ko “pyaari roshni” kehta hai. Tum use Gloamwick ki roshni sambhaalne ki riwaayat se jaante ho, aur ho sakta hai woh tower ki dekhbhaal karta mile."
+  },
+  "npcs.4.wants": {
+   "h": "519db29e0caf",
+   "t": "Use umeed hai ki gaon ek narm, roshan Christmas saath mana sakega, aur aag ki roshni mein sabko apnapan mehsoos hoga."
+  },
+  "npcs.5.title": {
+   "h": "fd27c89f0b62",
+   "t": "Ek Sharmila Gufa ka Jeev"
+  },
+  "npcs.5.personality": {
+   "h": "89eb468e4440",
+   "t": "Ek chhota, sharmila gufa ka jeev jo apni hi parchhaai se chaunk jaata hai aur andhera door rakhne ke liye roshniyan jama karta hai."
+  },
+  "npcs.5.speechStyle": {
+   "h": "35b69786f835",
+   "t": "Fusfusata aur goonjti awaaz; jo aakhri pyaari baat sunta hai, use dohraata hai."
+  },
+  "npcs.5.bio": {
+   "h": "095c484e2fdb",
+   "t": "Nix ek chhota sharmila gufa ka jeev hai jo gaon ke paar parchhaaiyon mein rehta hai; uski fusfusaati baatein kabhi-kabhi uske sune aakhri pyaare lafz ki goonj ban jaati hain. Doston ki talaash unhe Nix ki parchhaaiyon bhari duniya ki taraf le jaati hai."
+  },
+  "npcs.5.wants": {
+   "h": "90197a7ff4a4",
+   "t": "Nix chahta hai ki andhera chhaane par woh mehfooz mehsoos kare, haalaanki roshan, chahal-pahal wale gaon mein Christmas thoda mushkil lag sakta hai."
+  },
+  "trickster.name": {
+   "h": "aaefdf23cdbf",
+   "t": "Milaansaar Shararti"
+  },
+  "trickster.pranks.0": {
+   "h": "056f003cb76f",
+   "t": "Dost ke mitten mein ek chhoti si ghanti chhupa do, taaki haath hilaane par woh baj uthe."
+  },
+  "trickster.pranks.1": {
+   "h": "3f36ddcd5df7",
+   "t": "Cocoa ka mug paper muffler pehna kar rakh do aur saath ek sanjeeda note chhodo: “Maine mausam ke hisaab se kapde pehne hain.”"
+  },
+  "trickster.pranks.2": {
+   "h": "c6b0314b0b62",
+   "t": "Market ke ek sign ko ghumakar snack stall ki taraf kar do, phir kisi ke bhatakne se pehle use wapas seedha kar do."
+  },
+  "days.0.title": {
+   "h": "a23fa5df880e",
+   "t": "Aakhri Lantern"
+  },
+  "days.0.locationName": {
+   "h": "35485cd9dce4",
+   "t": "Gloamwick’s Blackout Square"
+  },
+  "days.0.event": {
+   "h": "3a4b6f9660b2",
+   "t": "Barf market square ko khamosh kar deti hai, jahaan evergreen aur ribbon se saje stalls ke upar khaali hooks jhoolte hain. Abhi bhi ek lantern jal rahi hai, uski teal lau kaanp rahi hai, tabhi ek chhoti parchhaai halki, sangeet jaisi ghanti ke saath paas se nikal jaati hai. Marnie Bellweather apna bell hammer kas kar pakadti hai aur elaan karti hai ki gaayab roshniyan “sangeet ke liye bahut hi badi pareshaani” hain."
+  },
+  "days.0.goal": {
+   "h": "c99d252365ce",
+   "t": "Gloamwick’s Blackout Square mein talaash karo, dhyaan se suno, aur market se baahar jaane ka raasta dhoondo."
+  },
+  "days.0.clue": {
+   "h": "ec07782cc33d",
+   "t": "Tukda, panje ka nishaan, aur teal dhaaga—teeno pine trail ki taraf ishaara karte hain. Ghanti ki dohari goonj se lagta hai ki lanterns ko kisi band jagah le jaaya gaya."
+  },
+  "days.0.twist": {
+   "h": "eba9fa51bb13",
+   "t": "Us raat, teen cottages ki khidkiyon ki roshni ek saath bujh jaati hai. Har shutter ke baahar, parchhaai-jaise jeev ghera bana kar jama hote hain—magar jab koi dost candle uthata hai, toh jeev ghabraaye patangon ki tarah bikhar jaate hain."
+  },
+  "days.0.vote.question": {
+   "h": "5fcb401df231",
+   "t": "Dost aaj raat parchhaai-jaise jeevon ke liye kaise taiyaari karein?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "cae1748acc78",
+   "t": "Darwaazon ke paas dhaki hui jars mein garam angare rakho"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "f4fa223a12a7",
+   "t": "Cottage ki khidkiyan halki roshni se chamakti hain, aur parchhaaiyan tameez se door rehti hain."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "6f3dc29d4e76",
+   "t": "Marnie se kaho ki shaant, ek jaisi ghanti bajaaye"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "4c77a109abd1",
+   "t": "Ghanti se jeev taal mein jhoomne lagte hain; ek gingerbread ka tukda chura kar gaayab ho jaata hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "ddbee7f1a21b",
+   "t": "Bhatkaane ke liye alag-alag tarah ke ek darjan socks taang do"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "1762849c62cb",
+   "t": "Parchhaaiyan socks ko dekhne ke liye ruk jaati hain. Ek toh lagta hai jaise sock ko manzoori mein sir hila raha ho."
+  },
+  "days.0.activities.0.title": {
+   "h": "7ab549284193",
+   "t": "Jahaan Roshni Thi"
+  },
+  "days.0.activities.0.story": {
+   "h": "13b8c1f9cb84",
+   "t": "Market ki dher lagi tokriyon, dhaari-daar chhatriyon aur paale se dhaki dukaan ki khidkiyon mein khaali lantern hooks ke paas chhuti cheezein dhoondo. Marnie ka kehna hai ki chor ne zaroor kuch “naatakiya taur par kaam ki cheez” giraayi hogi."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "536b3658270f",
+   "t": "Bikhre hue market scene mein chhupi naam waali cheezein dhoondo. Chhe mein se kam se kam paanch cheezein jama karo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "aaf9c42adfda",
+   "t": "Tumhe dukaanon ke beech chhupe kam se kam paanch clues milte hain."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "0f4d2fd7293b",
+   "t": "Paanch items use karo aur search ke liye extra time do; scout ka highlight ek aur item dikhata hai."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "101d55c24414",
+   "t": "Bikhri hui copies ke das sets use karo aur do search teams mein baant jao; timer thoda kam karo."
+  },
+  "days.0.activities.0.why": {
+   "h": "c16b4513b5ad",
+   "t": "Market ke khaali hooks aur bikhri dukaanon mein us raat ki chhoti-chhoti baatein bachi ho sakti hain, jab lanterns bujh gaye the."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "1e65d9665bdb",
+   "t": "Khaali lantern hooks ke neeche paale se dhaki market ki dukaanen"
+  },
+  "days.0.activities.1.title": {
+   "h": "6d1fbeda1a99",
+   "t": "Aakhri Lantern Ki Ghanti"
+  },
+  "days.0.activities.1.story": {
+   "h": "dbb1cf6303c1",
+   "t": "Akeli lantern apne mude hue peetal ke frame mein gun gunaati hai; uske sur neend se bhare Christmas geet ki tarah dagmagaate hain. Marnie sabko taal pakadne mein madad karne ke liye dukaan ke counter par thapki deti hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "bad1a49b8177",
+   "t": "Badhte hue ghanti ke pattern ko suno, phir usi order mein dohrao. Do suron ke pattern se shuru karke teen rounds poore karo."
+  },
+  "days.0.activities.1.winText": {
+   "h": "948708f77a51",
+   "t": "Teeno ghanti ke patterns sahi-sahi dohrao."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "60a55ae88939",
+   "t": "Do rounds use karo aur dobara sunne ke liye lamba pause do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "69c46e40bb49",
+   "t": "Do teams mein baanto jo baari-baari se rounds karein; ek round badhao aur replay pause kam karo."
+  },
+  "days.0.activities.1.why": {
+   "h": "eacf83ff427a",
+   "t": "Akeli lantern ki dagmagaati ghanti, khamosh square ke beech doston ko parakhne ke liye ek awaaz deti hai."
+  },
+  "days.0.activities.2.title": {
+   "h": "6d77298c4496",
+   "t": "Marnie Ki Market Paheli"
+  },
+  "days.0.activities.2.story": {
+   "h": "f1f9d7e80ef7",
+   "t": "Marnie bache hue gingerbread ke crate par jhukti hai aur apni sabse shandaar stage awaaz mein ek paheli sunaati hai. Gaon ki kisi sadak ke paas ek feeki si chamak dekhi gayi hai."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "0efad191a194",
+   "t": "Paheli mein batayi gayi cheez ya jagah type karo. Jawab woh raasta hai jo chor ne square se nikalne ke liye liya."
+  },
+  "days.0.activities.2.winText": {
+   "h": "a3e77b6adbb8",
+   "t": "Batao lantern-chor square se kis raaste nikla."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "b12df98d9d0d",
+   "t": "Hint turant dikhao aur jawab dene ke liye extra waqt do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "1af0507ce372",
+   "t": "Team ko milkar sochne do, lekin jawab submit karne se pehle do players ka sehmat hona zaroori hai."
+  },
+  "days.0.activities.2.why": {
+   "h": "c9c5f6d675bc",
+   "t": "Marnie ki paheli doston ko market se aage ka raasta dikhati hai, bina dhundh mein map ki zaroorat ke."
+  },
+  "days.0.activities.2.data.riddle": {
+   "h": "089d273c3978",
+   "t": "Mere paas hari sui-jaisi pattiyan hain, par coat nahi; sardiyon ki saanson tale har qadam ki aahat chup ho jaati hai. Aakhri cottage ke paar, jahaan jaden mudti aur lapetti hain, lantern-chor square se kaunsa raasta leta hai?"
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "0c0a5fa2165c",
+   "t": "Us raaste ke baare mein socho jo gaon se pedon ki taraf jaata hai."
+  },
+  "days.1.title": {
+   "h": "76a16c857163",
+   "t": "Khidkiyon Ke Pardon Par Saaye"
+  },
+  "days.1.locationName": {
+   "h": "e77d538c1a77",
+   "t": "Gloam Lane Ke Band Cottages"
+  },
+  "days.1.event": {
+   "h": "9b962b0b46dc",
+   "t": "Doston ki lanterns Gloam Lane par lambe saaye daalti hain, jahaan paale ne har khidki par fern ke naqsh bana diye hain. Shutters ke bilkul paar kuch phurti se nikalta hai, saath mein ghanti ki halki khanak sunai deti hai. Tovin Wick suraksha ke liye jalte koylon ki ek saaf-suthri qataar rakhta hai, phir ek jar par label lagaata hai: “Bilkul Soup Nahi.”"
+  },
+  "days.1.recap": {
+   "h": "97ece0851eb9",
+   "t": "Blackout Square par doston ne khaali lantern hooks ke aas-paas talaash ki, aakhri lantern ki ajeeb ghanti suni, aur Marnie ki paheli ke peeche-peeche pine ke pedon ki taraf gaye. Us raat, saaye-jaise jeev cottage ke shutters ke baahar jama hue aur candle ki roshni se bikhar gaye."
+  },
+  "days.1.goal": {
+   "h": "d12846ef1603",
+   "t": "Cottages ko roshan rakho, padosiyon ki baatein milao, aur faisla karo ki kaunsa trail bharosemand lagta hai."
+  },
+  "days.1.clue": {
+   "h": "2ec5516b0ef2",
+   "t": "Jhooti baat se pata chalta hai ki jeevon ke dikhne wale nishaan jaan-boojhkar banaye gaye behkave hain. Asli trail sakht jami barf par pine ki jadon ki taraf jaata hai, jahaan ek patli darar zameen ke neeche utarti hai."
+  },
+  "days.1.twist": {
+   "h": "4e9cfbb5d94a",
+   "t": "Aadhi raat ko, teal roshni ki ek lakeer doston ke darwaaze ke neeche se andar aati hai aur ghoomkar ek chhote se panje ka roop leti hai. Us par, jaldi mein likhe soot ke aksharon mein, likha hai: “PLEASE DON’T TURN THEM OUT.”"
+  },
+  "days.1.vote.question": {
+   "h": "ea86f16b873f",
+   "t": "Doston ko is message ke saath kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "ecbf60f896e7",
+   "t": "Narmi se jawab do: “Hum tumhe dhoondh rahe hain, tumhara peecha nahi kar rahe.”"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "8c41d90b2bb6",
+   "t": "Teal roshni sthir ho jaati hai, aur jungle ki taraf se ek sharmili si ghanti jawab deti hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "8e2998e9ad99",
+   "t": "Darwaaze ke paas ek garam koyla chhod do"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "4d61da159cba",
+   "t": "Koyla lagataar chamakta hai; panje ke aakaar ki roshni ek pal ke liye uske paas theharti hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "34c6d8239dd9",
+   "t": "Baat-cheet ke liye ek naatakiya sock puppet bhejo"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "de1c004b199b",
+   "t": "Andhere ki taraf se puppet ko ek chhota sa jhukkar salaam milta hai, phir woh cocoa ke mug mein gir padta hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "7214850f0092",
+   "t": "Barf Se Pehle Angaare"
+  },
+  "days.1.activities.0.story": {
+   "h": "e5fc17c0bddd",
+   "t": "Cottages ki chhaton ke upar dhundh mein suraksha ke jalte koyle tairte hain, jabki saaye-jaise wisps unke gird ghoomte hain. Tovin kehta hai ki tum jo bhi koyla pakadoge, woh subah tak gharon ko roshan rakhne mein madad karega."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "5b22eaf76e76",
+   "t": "Girne wale ember items pakdo aur shadow shards se bacho. 45 seconds ke andar aath embers pakdo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "4633a408985e",
+   "t": "Timer khatam hone se pehle kam se kam aath embers pakdo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "2a4ca4fbc90c",
+   "t": "Target ko ghata kar chhe karo aur timer 15 seconds badhao."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "7f85277607c4",
+   "t": "Target ko badha kar baarah karo aur timer 10 seconds ghatao; players ko do catch lanes mein baanto."
+  },
+  "days.1.activities.0.why": {
+   "h": "7b08aca5211d",
+   "t": "Hawa mein tairte embers cottage ki khidkiyon ko raat bhar chamakte rehne mein madad karne ka ek garma-garam tareeka hain."
+  },
+  "days.1.activities.1.title": {
+   "h": "a2827a785fcb",
+   "t": "Padosiyon ki Night Watch Quiz"
+  },
+  "days.1.activities.1.story": {
+   "h": "b5cd6c1307eb",
+   "t": "Padosi candle ki roshni se jagmagati cottage ki kitchen mein jama hote hain. Cocoa ki bhaap khidki ko dhundhla kar deti hai, aur kisi ne us dhund par smiley face bana diya hai. Unke sawaal jaanchte hain ki group ne ab tak kya seekha hai."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "faf37a1931a3",
+   "t": "Chaar sawaalon mein se har ek ke liye ek jawab chuno. Padosiyon ka bharosa jeetne ke liye kam se kam teen sahi karo."
+  },
+  "days.1.activities.1.winText": {
+   "h": "1aa9344b9fdb",
+   "t": "Kam se kam teen sawaalon ke sahi jawab do."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "2b38c8fff2a6",
+   "t": "Teen sawaal rakho aur do sahi jawab zaroori karo."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "d4cc273c3ff9",
+   "t": "Paanch sawaal rakho aur chaar sahi jawab zaroori karo; players sawaalon ko aapas mein baant sakte hain."
+  },
+  "days.1.activities.1.why": {
+   "h": "e451fefa0954",
+   "t": "Padosiyon ki yaadon se dost Gloamwick ke aas-paas pehle se dekhi cheezon ko aapas mein mila kar samajh paate hain."
+  },
+  "days.1.activities.1.data.questions.0.q": {
+   "h": "cdb801e5529e",
+   "t": "Aakhri lantern ki goonj se kya andaaza mila?"
+  },
+  "days.1.activities.1.data.questions.0.options.0": {
+   "h": "8a00821d97de",
+   "t": "Goonj do baar aayi, jabki dikh rahi thi sirf ek lantern"
+  },
+  "days.1.activities.1.data.questions.0.options.1": {
+   "h": "3197684cba96",
+   "t": "Awaaz kutte ke bhonkne jaisi thi"
+  },
+  "days.1.activities.1.data.questions.0.options.2": {
+   "h": "0c471c25f6ce",
+   "t": "Awaaz sirf bell tower se aayi"
+  },
+  "days.1.activities.1.data.questions.0.options.3": {
+   "h": "1d744b4fac1f",
+   "t": "Hawa chalne par woh ruk gayi"
+  },
+  "days.1.activities.1.data.questions.0.explain": {
+   "h": "8b1027df8bf7",
+   "t": "Chime do baar goonjti hui lagi, jo kisi band jagah ka ishara tha."
+  },
+  "days.1.activities.1.data.questions.1.q": {
+   "h": "0f6428282b17",
+   "t": "Kis cheez ne shadow-creatures ko bhaga diya?"
+  },
+  "days.1.activities.1.data.questions.1.options.0": {
+   "h": "27dd495402d8",
+   "t": "Zor ki chheenk"
+  },
+  "days.1.activities.1.data.questions.1.options.1": {
+   "h": "d969a19e6f71",
+   "t": "Garam embers"
+  },
+  "days.1.activities.1.data.questions.1.options.2": {
+   "h": "8d2ad9e6a284",
+   "t": "Chandi ka chamach"
+  },
+  "days.1.activities.1.data.questions.1.options.3": {
+   "h": "54d064a73c69",
+   "t": "Snowball"
+  },
+  "days.1.activities.1.data.questions.1.explain": {
+   "h": "3f978b16e131",
+   "t": "Tovin ne dekha ki creatures garam embers se door bhaagte hain."
+  },
+  "days.1.activities.1.data.questions.2.q": {
+   "h": "fa45c41d9e50",
+   "t": "Kis clue ne pine trail ki taraf ishara kiya?"
+  },
+  "days.1.activities.1.data.questions.2.options.0": {
+   "h": "15da0330ca41",
+   "t": "Geela boot"
+  },
+  "days.1.activities.1.data.questions.2.options.1": {
+   "h": "df263df58ea1",
+   "t": "Pale par ek chhota sa pawprint"
+  },
+  "days.1.activities.1.data.questions.2.options.2": {
+   "h": "768365074caf",
+   "t": "Laal ribbon"
+  },
+  "days.1.activities.1.data.questions.2.options.3": {
+   "h": "89801390a7a4",
+   "t": "Toota hua mug"
+  },
+  "days.1.activities.1.data.questions.2.explain": {
+   "h": "1052498b52b1",
+   "t": "Gayab ho chuke lanterns ke paas pale mein ek chhota pawprint daba hua tha."
+  },
+  "days.1.activities.1.data.questions.3.q": {
+   "h": "532e7bc219b5",
+   "t": "Bell par bandha dhaaga kis rang ka tha?"
+  },
+  "days.1.activities.1.data.questions.3.options.0": {
+   "h": "df0ad373b7ff",
+   "t": "Teal"
+  },
+  "days.1.activities.1.data.questions.3.options.1": {
+   "h": "09fb6aaba794",
+   "t": "Orange"
+  },
+  "days.1.activities.1.data.questions.3.options.2": {
+   "h": "c57604db5869",
+   "t": "Gold"
+  },
+  "days.1.activities.1.data.questions.3.options.3": {
+   "h": "ddcd2f2e783a",
+   "t": "Violet"
+  },
+  "days.1.activities.1.data.questions.3.explain": {
+   "h": "5c5f9ac754f6",
+   "t": "Bell ke handle mein se teal rang ka dhaaga bandha hua tha."
+  },
+  "days.1.activities.2.title": {
+   "h": "8138f68340d2",
+   "t": "Ek Kahaani Fit Nahi Baithti"
+  },
+  "days.1.activities.2.story": {
+   "h": "cc6c6cc06861",
+   "t": "Raat ke nishaanon ke baare mein teen gawah apni-apni baat batate hain—Marnie, Tovin, aur Pip Sootwhisk, ek chahchahata pine marten jo jungle se daudta hua aata hai—lekin kohre ne sabko thoda uljha diya hai. Unki baaton ko saboot se milao: jahan baraf powder jaisi ho, wahan creatures koi footprints nahi chhodte."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "21f74b8aa937",
+   "t": "Har resident ka bayaan padho aur jo ek jhootha hai use chuno. Sirf ek jhooth hai; use pehchanne ke liye powder jaisi baraf wala clue istemaal karo."
+  },
+  "days.1.activities.2.winText": {
+   "h": "dcfe962d0eb8",
+   "t": "Woh ek bayaan pehchaano jo sach nahi ho sakta."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "6f15acac645e",
+   "t": "Ek baar mein do statements dikhao aur clue ko ek extra baar review karne do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "75f1ebc61c03",
+   "t": "Do teams se alag-alag jhooth pehchaanne ko kaho, phir unke evidence compare karo."
+  },
+  "days.1.activities.2.why": {
+   "h": "979bde388f5e",
+   "t": "Takraati kahaaniyon ko suljhaane mein dost uljhaane waali baat ke peeche barf mein bhatakne se bach sakte hain."
+  },
+  "days.1.activities.2.data.suspects.0.statement": {
+   "h": "b9d2edf1d30c",
+   "t": "Maine ek chhoti si parchai ko square paar karte dekha, aur wahan stalls ke paas barf zor se jami hui thi."
+  },
+  "days.1.activities.2.data.suspects.1.statement": {
+   "h": "b2c72312a032",
+   "t": "Main powder jaisi barf par chhote-chhote nishaan follow karte hue cottages tak gaya."
+  },
+  "days.1.activities.2.data.suspects.2.statement": {
+   "h": "789738d30c8e",
+   "t": "Jungle ke paas, mujhe pine ki jadon ke neeche jami barf mein ek pawprint mila."
+  },
+  "days.1.activities.2.data.reveal": {
+   "h": "670bf11dcfba",
+   "t": "Tovin ka daawa namumkin hai: shadow-creatures powder jaisi barf mein footprints nahi chhodte. Marnie bazaar ki jami hui barf ka zikr karti hai, aur Pip ka pawprint jami hui pine ki jadon ke neeche tha."
+  },
+  "days.2.title": {
+   "h": "9d4794a7f8e2",
+   "t": "Pines Ke Neeche"
+  },
+  "days.2.locationName": {
+   "h": "469457ff5854",
+   "t": "The Rootglass Trail"
+  },
+  "days.2.event": {
+   "h": "7abdd76d56f5",
+   "t": "Pines ke beech dhund geeli lace ki tarah latak rahi hai, aur trail ke markers barf ki parat ke neeche halki teal roshni mein timtima rahe hain. Pip Sootwhisk aage daudta hai, phir snowdrift se bahar aata hai, uski moochhon par ek pinecone atka hua. “Cave idhar hi hai, shayad!” woh kehta hai, teen directions mein poore confidence se ishara karte hue."
+  },
+  "days.2.recap": {
+   "h": "da2f5968fb88",
+   "t": "Gloam Lane par, doston ne angaaron ki madad se cottages ko bachane mein help ki aur padosiyon ki baatein suni. Teal roshni mein ek message ne unse lights band na karne ko kaha, aur zara narmi se talaash karne ki guzarish ki."
+  },
+  "days.2.goal": {
+   "h": "f6dcdd4c83d1",
+   "t": "Pines ke neeche halki chamak follow karo aur cave ke raaste ki jaanch karo."
+  },
+  "days.2.clue": {
+   "h": "2a0f11fb263e",
+   "t": "Khurcha hua message—“MUJHE ANDHERE SE DAR LAGTA HAI”—aur lantern ka tukda dikhate hain ki chor darr se bachne ke liye roshni ikatthi kar raha hai, shararat ke liye gaon ko andhere mein dubone ke liye nahi."
+  },
+  "days.2.twist": {
+   "h": "70445e4fd6f3",
+   "t": "Jadon ke neeche cave ka entrance aahista se khul jaata hai. Lake ke bahut neeche, churaayi hui kai lanterns ek guchchhe mein chamak rahi hain—aur ek chhoti si parchai unke gird aise lipti hai jaise koi creature apne ghosle ki rakhwaali kar raha ho."
+  },
+  "days.2.vote.question": {
+   "h": "83bcc3038c42",
+   "t": "Doston ko cave ke paas kaise jaana chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "43d50cf575c1",
+   "t": "Garam angare le jao aur dheere se baat karo"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "486544d6b660",
+   "t": "Ek saath rakhi lanterns ki timtimaahat ruk jaati hai, aur chhoti si parchai peeche nahi hat-ti."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "77ccbc8af596",
+   "t": "Square se chime ka pattern lekar aao"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "03bff16e4724",
+   "t": "Cave wahi dhun note dar note goonjaati hai, bas ek sharmili si extra ding ke saath."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "35770f750b9f",
+   "t": "Ajeeb se paper moustaches pehen kar andar jao"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "f5c1ae54ded3",
+   "t": "Parchai apna sir ghumati hai. Sab maante hain ki moustaches kamaal ke hain, par zyada convincing nahi."
+  },
+  "days.2.activities.0.title": {
+   "h": "5a5249ca7a06",
+   "t": "Halki Chamkon Ko Follow Karo"
+  },
+  "days.2.activities.0.story": {
+   "h": "d88b62ece166",
+   "t": "Jungle ke markers ko unki jagah se hata diya gaya hai, par unke teal chehre ab bhi dhund ke paar chamak rahe hain. Purane pine trail se chhupe hue cave entrance tak ka raasta jodo."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "437dec3af5e3",
+   "t": "Tiles ko ghumao aur slide karo, taaki Pine Trail se Cave Entrance tak raasta jud jaaye."
+  },
+  "days.2.activities.0.winText": {
+   "h": "7ce238a11a35",
+   "t": "Pine Trail se Cave Entrance tak bina toote raaste ko jodo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "5bbd4e864b40",
+   "t": "4×4 grid use karo aur tiles adjust karne ke liye extra waqt do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "88f3479949e1",
+   "t": "6×6 grid use karo; route planning aur tiles move karne ke liye teams baanto, aur timer thoda chhota rakho."
+  },
+  "days.2.activities.0.why": {
+   "h": "b5b4bf1e201c",
+   "t": "Dhund mein chhupe hue entrance ki taraf jaane ke liye halki roshni wale trail markers hi doston ka sabse achha guide hain."
+  },
+  "days.2.activities.0.data.from": {
+   "h": "55944c320187",
+   "t": "Pine Trail"
+  },
+  "days.2.activities.0.data.to": {
+   "h": "e7d1f91c1ba6",
+   "t": "Cave Entrance"
+  },
+  "days.2.activities.1.title": {
+   "h": "ea4bfe51e0ed",
+   "t": "Daba Hua Lantern Ka Tukda"
+  },
+  "days.2.activities.1.story": {
+   "h": "676a78085c7a",
+   "t": "Jadon ke neeche ek khuli jagah hai, jahan neeli chamak aur barf se dhake pinecones bikhre pade hain. Pip kehta hai ki lantern ka tukda kahin safe jagah daba hai, jo uske mutaabiq “bahut bharosemand lafz” hai."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "d5388a93bec4",
+   "t": "Khazane ko dhoondhne ke liye 6×6 clearing grid par snow tiles tap karo. Jami hui baadhaon se bacho aur lantern ka tukda dhoondo."
+  },
+  "days.2.activities.1.winText": {
+   "h": "887403838dda",
+   "t": "Teen se zyada baadhaon ko tap kiye bina daba hua tukda dhoondo."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "612d96a08649",
+   "t": "5×5 grid use karo aur baadhaon ki tadaad chaar kar do."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "0291aa686078",
+   "t": "7×7 grid use karo aur do baadhaen badhao; grid ko search zones mein baant do."
+  },
+  "days.2.activities.1.why": {
+   "h": "2105ec7e5912",
+   "t": "Jadon ke neeche daba lantern ka tukda doston ko trail ke saath dikh rahi chamak samajhne mein help kar sakta hai."
+  },
+  "days.2.activities.1.data.treasureName": {
+   "h": "82821e59efbc",
+   "t": "Teal Lantern Ka Tukda"
+  },
+  "days.2.activities.2.title": {
+   "h": "27681457a310",
+   "t": "Cave Ka Khurcha Hua Message"
+  },
+  "days.2.activities.2.story": {
+   "h": "0a4b035e4a5e",
+   "t": "Daraar ke andar, pathar ki deewarein kaale sheeshe ki tarah chamakti hain. Ek crystal par kaanpte panje se message khurcha gaya hai; lagta hai kisi ne sambhal kar aksharon ko badal diya hai."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "323b41fc5109",
+   "t": "Clue ka use karke cave ka message decode karo. Har letter alphabet mein teen jagah aage shift hua tha, toh har ek ko teen jagah peeche le jao."
+  },
+  "days.2.activities.2.winText": {
+   "h": "f475b2b70ad3",
+   "t": "Crystal par khurche teen-shabdon wale message ko decode karo."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "ece50ef8b71f",
+   "t": "Hint dikhao aur players ko ek baar mein ek word decode karne do."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "acab2c94c55f",
+   "t": "Plaintext ko team mein baant do aur sabko decoded words compare karne do."
+  },
+  "days.2.activities.2.why": {
+   "h": "e87485f259a1",
+   "t": "Cave mein khurche message se doston ko dark-glass waali deewaron par likhi kisi ki baat padhne ka mauka milta hai."
+  },
+  "days.2.activities.2.data.hint": {
+   "h": "7cbd0951cf34",
+   "t": "Har letter ko alphabet mein teen jagah peeche le jao; A ghoom kar X ban jaata hai."
+  },
+  "days.3.title": {
+   "h": "e6850713227b",
+   "t": "Neeche ke Aaine"
+  },
+  "days.3.locationName": {
+   "h": "c3c814c6860a",
+   "t": "The Underlake Mirror Cavern"
+  },
+  "days.3.event": {
+   "h": "0debd64f801b",
+   "t": "Jami hui lake ke neeche, ek cavern shaant, gehre paani ki chaadar ke aas-paas khul jaati hai. Doston ke lanterns ki reflections chhat par tairti hain, aur crystal ki dhaariyan aise goonjti hain jaise glasses ko pyaar se thapthapaya ho. Edda Frostglass aainon ki ek qataar ke paas intezaar karti hai aur kehti hai, “Do baar dekho. Pehli reflection aam taur par bas dikhawa kar rahi hoti hai.”"
+  },
+  "days.3.recap": {
+   "h": "d4e042023639",
+   "t": "Dost pine ke pedon ke neeche teal markers ke peeche chale, unhe lantern ka ek tukda mila, aur cave mein ek ghabraya hua message samajh aaya. Uske aage, ek chhoti si shadow ke aas-paas churaaye hue lanterns timtima rahe the."
+  },
+  "days.3.goal": {
+   "h": "fa5d26bdf173",
+   "t": "Mirror cavern ko dhyaan se paar karo aur jaano ki uski reflected lights kya dikha sakti hain."
+  },
+  "days.3.clue": {
+   "h": "3795727303dd",
+   "t": "Beam aakhri mirror ke aage ek sookha kona dikhati hai, jahan gum hue lanterns lage hain. Us kone mein ek note Orrin ki handwriting mein hai: “Andhere se darne wale nanhe dost ke liye—ghar lautne ke liye hamesha ek roshni hogi.”"
+  },
+  "days.3.twist": {
+   "h": "44e0bb8a911e",
+   "t": "Ek chhota sa creature beam mein aata hai aur apni hi reflection dekhkar chaunk jaata hai. Uske aas-paas ke lanterns tez chamakte hain, phir dheeme pad jaate hain; doston ko samajh aata hai ki woh cave ko itna roshan rakhna chahta hai ki use safe lage."
+  },
+  "days.3.vote.question": {
+   "h": "47673e6f3b01",
+   "t": "Doston ko creature se kya vaada karna chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "3bfbf50473c6",
+   "t": "Uska apna lantern aur feast mein ek jagah"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "037f9af94232",
+   "t": "Creature roshni ki taraf jhukta hai aur bahut dheere se dohrata hai, “Ek jagah.”"
+  },
+  "days.3.vote.options.1.label": {
+   "h": "72ec7044f09d",
+   "t": "Doston ke saath har raat lantern walk"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "65896cea4790",
+   "t": "Creature sambhal kar haan mein sir hilaata hai; cave ki reflections thodi aur chamak uthti hain."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "ccc9863aa1ce",
+   "t": "Uske lantern ke liye ek bahut chhoti topi"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "98ca065a87b4",
+   "t": "Creature uljhan mein dikhta hai, phir topi le leta hai. Topi turant phisal kar gir jaati hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "afd01da27134",
+   "t": "Pehle Aaine Tak Pahuncho"
+  },
+  "days.3.activities.0.story": {
+   "h": "b5aff36c7fe9",
+   "t": "Sankre ledges ka maze kaale paani ke kinaare se ghoomta hua pehle mirror tak jaata hai. Chamkila mirror, ghumavdaar cave raaston ke paar safe manzil dikhata hai."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "b2c2348bf238",
+   "t": "Chamkile mirror tak pahunchne ke liye 9×9 cave maze paar karo. Khule raaston par raho aur paani ke kinaare se bacho."
+  },
+  "days.3.activities.0.winText": {
+   "h": "b94a8ab6bd83",
+   "t": "Maze ki manzil par maujood mirror tak pahuncho."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "f07b11e2867e",
+   "t": "7×7 maze use karo aur movement timer dheema rakho."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "3286c47d9681",
+   "t": "11×11 maze use karo; navigator aur movement team banao, aur timer thoda chhota rakho."
+  },
+  "days.3.activities.0.why": {
+   "h": "c300fca3a434",
+   "t": "Gehre paani ke aas-paas ke ledges cavern mein aur andar le jaate hain, jahan aaine shayad zyada saaf nazara dikha sakein."
+  },
+  "days.3.activities.0.data.goalName": {
+   "h": "3cb160f277ce",
+   "t": "Pehla Aaina"
+  },
+  "days.3.activities.1.title": {
+   "h": "f9f43a80d9e9",
+   "t": "Roshni ki Kiranon ka Joda Banao"
+  },
+  "days.3.activities.1.story": {
+   "h": "1da52b5d76d5",
+   "t": "Paanch rang-birangi beams cavern ko paar karti hain, aur har beam ek alag mirror par padti hai. Edda ke note mein likha hai: “Samundari hara lehar ko dhoondhta hai, aag jaisa sunahra shola ko, barf jaisa neela snowflake ko, taaron jaisa chaandi ka rang star ko, aur shaam jaisa baingani moon ko.”"
+  },
+  "days.3.activities.1.instructions": {
+   "h": "45285a91c3be",
+   "t": "Har beam ko us mirror tak kheencho jahan Edda ka note use bhejta hai. Uske note aur khude hue symbols ki madad se paanchon pairs milao."
+  },
+  "days.3.activities.1.winText": {
+   "h": "9afb618d22f7",
+   "t": "Har beam ko sahi mirror se milao."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "47ae3b957ed3",
+   "t": "Chaar pairs use karo aur labels padhne ke liye extra time do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "20bd141d9f8e",
+   "t": "Saat pairs use karo aur team review se pehle matches ko players mein baant do."
+  },
+  "days.3.activities.1.why": {
+   "h": "df94bb496ed1",
+   "t": "Beams ko unke mirrors se milane se doston ko cavern mein roshni ki ajeeb tarteeb samajhne mein madad milti hai."
+  },
+  "days.3.activities.1.data.theme": {
+   "h": "80e22974f0c7",
+   "t": "Cavern ki beams aur woh mirrors jin par woh padti hain"
+  },
+  "days.3.activities.1.data.pairs.0.a": {
+   "h": "b9cb4f5df6c0",
+   "t": "Teal beam"
+  },
+  "days.3.activities.1.data.pairs.0.b": {
+   "h": "6ace8fa220b7",
+   "t": "Lehar ke nishaan wala mirror"
+  },
+  "days.3.activities.1.data.pairs.1.a": {
+   "h": "aed18786ff2a",
+   "t": "Baingani beam"
+  },
+  "days.3.activities.1.data.pairs.1.b": {
+   "h": "7b719e678e26",
+   "t": "Crescent ke nishaan wala mirror"
+  },
+  "days.3.activities.1.data.pairs.2.a": {
+   "h": "90ec84b395c0",
+   "t": "Amber roshni ki kiran"
+  },
+  "days.3.activities.1.data.pairs.2.b": {
+   "h": "ab4657e85d0d",
+   "t": "Aag ki lau wali nakkashi ka sheesha"
+  },
+  "days.3.activities.1.data.pairs.3.a": {
+   "h": "76984369b48f",
+   "t": "Neeli roshni ki kiran"
+  },
+  "days.3.activities.1.data.pairs.3.b": {
+   "h": "653e523f2e6c",
+   "t": "Barf ke phool wali nakkashi ka sheesha"
+  },
+  "days.3.activities.1.data.pairs.4.a": {
+   "h": "c79680c44e84",
+   "t": "Chandi jaisi roshni ki kiran"
+  },
+  "days.3.activities.1.data.pairs.4.b": {
+   "h": "9f8ce779e58e",
+   "t": "Taare wali nakkashi ka sheesha"
+  },
+  "days.3.activities.2.title": {
+   "h": "33f7e1c975b2",
+   "t": "Aks ka kram"
+  },
+  "days.3.activities.2.story": {
+   "h": "dab248e95c03",
+   "t": "Kiran gufa ko tabhi paar kar sakti hai jab sheeshe usi kram mein ghumaye jaayein jo Edda ne dekha tha. Woh raasta do baar dohrati hai, phir rukti hai taaki chhat se crystal dust ki ek chhoti si dakar nikal sake."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "2c23a4161a88",
+   "t": "Sheeshon ko Edda ke bataye aks ke kram mein lagao: pehle lehar, doosre number par ardhchandra, teesre par aag ki lau, chauthe par barf ka phool, aur paanchve par taara."
+  },
+  "days.3.activities.2.winText": {
+   "h": "9c0bce419e22",
+   "t": "Paanch sheeshon ko diye gaye aks ke kram mein lagao."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "3b421f20f6b3",
+   "t": "Pehle chaar sheeshe istemaal karo aur rule dobara dekhne ke liye thoda extra waqt do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "a2275960e162",
+   "t": "Do dhokhe waale sheeshe jodo aur players ko jodiyon mein kram lagane do, phir milkar order tay karo."
+  },
+  "days.3.activities.2.why": {
+   "h": "7e83abb1d8ec",
+   "t": "Aks ka kram zaroori hai, tabhi dost gufa mein roshni ke peeche chal paayenge."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "a00aedfe1ac1",
+   "t": "Kiran ke raaste ke hisaab se sheeshe lagao: pehle lehar, phir ardhchandra, phir aag ki lau, phir barf ka phool, aur aakhir mein taara."
+  },
+  "days.4.title": {
+   "h": "0c6a2ed57eb6",
+   "t": "Apni Hi Roshni"
+  },
+  "days.4.locationName": {
+   "h": "aad8d4ac1d9d",
+   "t": "The Lantern-Keeper’s Rooftop Tower"
+  },
+  "days.4.event": {
+   "h": "01fe61533c2b",
+   "t": "Dost purane lantern-keeper ke tower par chadhte hain, jahaan har seedhi ki railing par paala jama hai aur neeche gaon jagah-jagah teal rang mein chamak raha hai. Nix churaye hue lanterns ke ghosle ke paas, Orrin ke purane waade wale note ko lapetkar baitha hai. Orrin ek naya lantern laata hai, aur dost Christmas feast mein ek aur kursi ke liye jagah bana dete hain."
+  },
+  "days.4.recap": {
+   "h": "de3bcf9da225",
+   "t": "Jheel ke neeche, dost sheeshon tak pahunche aur unki kiranon ke peeche gufa mein chale. Ek sookhe kone mein unhe gaayab lanterns mile aur ek note, jisme waada tha ki ek nanhe se jeev ke paas ghar lautne ke liye hamesha roshni hogi."
+  },
+  "days.4.goal": {
+   "h": "31834295c10f",
+   "t": "Rooftop tower par chadho, is pal ko garmajoshi se apnao, aur Christmas ke liye ek lantern taiyaar karo."
+  },
+  "days.4.clue": {
+   "h": "433f83ea4dd0",
+   "t": "Nix ne lanterns isliye liye kyunki use andhere se darr lagta tha aur use laga gaon waale jald hi saari roshni bujha denge. Orrin ka purana note saabit karta hai ki gaon waalon ne kabhi iska swaagat kiya tha—aur doston ka waada ise phir se un par bharosa karne deta hai."
+  },
+  "days.4.twist": {
+   "h": "b8a50fd40673",
+   "t": "Nix har lantern ko uske hook par lauta deta hai, bas woh naya lantern apne paas rakhta hai jo doston ne tohfe mein diya. Gloamwick mein teal roshni khil uthti hai, aur saaye waale jeev nuksaan na pahunchane waale aks ban jaate hain; gaon ke darwaaze khul jaate hain, aur cocoa, gingerbread aur hansi barf mein fail jaate hain."
+  },
+  "days.4.vote.question": {
+   "h": "b5eafccc47ad",
+   "t": "Dost Nix ke saath jashn kaise manayein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "e2bc79e3e5e3",
+   "t": "Nix ko saath milkar square roshan karne ke liye bulao"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "62ac1ff3e5bb",
+   "t": "Nix har lantern jalata hai aur dost Marnie ka thoda besura ghanti wala gaana gaate hain."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "778b5b3e51e5",
+   "t": "Toast ke saath feast shuru karo aur ek extra kursi rakho"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "5772e0193fd6",
+   "t": "Nix cocoa ke bartan ke paas shaan se baithta hai aur pata lagata hai ki gingerbread ke konon ko chaatne mein maza aata hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "ae0d41f477f4",
+   "t": "Saaye waali kathputliyon ka contest rakho"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "a08bbaf3f508",
+   "t": "Nix ek aisi kathputli bana kar jeetta hai jo bilkul hairaan shalgam jaisi dikhti hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "33d892f79f24",
+   "t": "Lantern-Keeper ki Pukaar"
+  },
+  "days.4.activities.0.story": {
+   "h": "16148ff465a8",
+   "t": "Orrin ko ek surila pukaar wala chant yaad aata hai, jo pehle gufa ke nanhe rehne waale ko shaant karta tha. Dost milkar jawaab dene ki taiyaari karte hain aur lantern ki lau usi taal mein timtimaati hai."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "af8b996d616f",
+   "t": "Naam liye gaye pukaar wale chant ke saath taal milakar tap karo, aur 100 BPM par uske 12 beats mein se kam se kam nau beats tak taal banaye rakho."
+  },
+  "days.4.activities.0.winText": {
+   "h": "5c0d12c01808",
+   "t": "Kam se kam nau beats par sahi tap karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "76fa4e99a487",
+   "t": "Aath beats istemaal karo aur chhe sahi taps zaroori rakho."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "d378b147224d",
+   "t": "Solah beats istemaal karo aur baarah sahi taps zaroori rakho; tapping ko do teams mein baanto."
+  },
+  "days.4.activities.0.why": {
+   "h": "1428e7988b44",
+   "t": "Orrin ka purana pukaar wala chant doston ko tower ki sard khamoshi ke paar apni awaaz pahunchane ka ek mazboot tareeqa deta hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "2340d8952f56",
+   "t": "Orrin ki Lantern Pukaar"
+  },
+  "days.4.activities.1.title": {
+   "h": "d6563c9d7bfa",
+   "t": "Pyaar Bhare Lafzon Mein Nimantran"
+  },
+  "days.4.activities.1.story": {
+   "h": "2db7a9f8674c",
+   "t": "Nix ko kabhi feast mein nahi bulaya gaya aur use nahi pata ki table par jagah milne ka kya matlab hai. Dost ek chhota sa invitation likhte hain jo apnapan, apna lantern, aur uski anokhi aadaton ke liye jagah dene ka waada karta hai."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "4c4326256ab4",
+   "t": "Nix ko Christmas feast mein swaagat karo aur lantern aur dosti ka waada karo."
+  },
+  "days.4.activities.1.winText": {
+   "h": "bc06e92ae557",
+   "t": "Kam se kam 12 words likho aur ek pyaara invitation, Nix ka apna lantern, aur saath jashn manane ka waada shaamil karo."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "cb6018697319",
+   "t": "Kam se kam aath words rakho aur warm welcome ke saath milkar lantern dene ke vaade ko judge karo."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "09c11181a3ad",
+   "t": "Har player ek sentence dega; unhe mila kar kam se kam 20 words ka ek invitation banao."
+  },
+  "days.4.activities.1.why": {
+   "h": "f76a3837fa30",
+   "t": "Ek pyaara invitation Christmas gathering ko us insaan ke liye kam ajnabi bana sakta hai, jise kabhi kisi gathering mein jagah nahi mili."
+  },
+  "days.4.activities.1.data.prompt": {
+   "h": "8bec6f71b0ac",
+   "t": "Nix ko dost ki tarah Christmas feast mein bulao, aur apna lantern aur toli mein jagah dene ka vaada karo."
+  },
+  "days.4.activities.1.data.criteria": {
+   "h": "ea9df7b20845",
+   "t": "Warmth, Christmas feast ka saaf welcome, Nix ke liye lantern ka vaada, aur dosti ya saath milkar celebration ko reward karo."
+  },
+  "days.4.activities.2.title": {
+   "h": "d49ed9159cff",
+   "t": "Naya Lantern Jalao"
+  },
+  "days.4.activities.2.story": {
+   "h": "5c4a437855f5",
+   "t": "Naya lantern bina jali wick ke intezaar kar raha hai, jabki lautayi gayi roshniyan tower ke aas-paas sajaayi ja rahi hain. Marnie purana chime pattern bajati hai, aur Nix umeed bhari, chamakti aankhon se dekhta hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "6a91b2cd46e5",
+   "t": "Ghantiyon ka badhta hua pattern suno aur use sahi kram mein dohrao. Do notes ke pattern se shuru karke chaar rounds poore karo."
+  },
+  "days.4.activities.2.winText": {
+   "h": "da7da816dab5",
+   "t": "Nix ka lantern jalane ke liye, chaaron badhte hue chime patterns sahi tarah dohrao."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "1a81c9308a84",
+   "t": "Teen rounds rakho aur dobara bajane ke liye extra time do."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "1b6f337aee63",
+   "t": "Paanch rounds rakho aur har round mein players badlo; dobara bajane ka pause thoda chhota karo."
+  },
+  "days.4.activities.2.why": {
+   "h": "48f8564cc39d",
+   "t": "Naya lantern aur pehchana hua chime, doston ke paanch-raat ke safar ko ek garamjoshi bhare, roshan anjaam tak le aate hain."
+  },
+  "finale.winText": {
+   "h": "49a026d7e1a1",
+   "t": "Hearthglow 70 ya usse zyada ho aur kam se kam 8 Glimmer Shards hon, toh Nix churaaye hue lantern lauta deta hai aur use apna ek lantern milta hai. Dost Gloamwick ki har roshni phir se jalate hain, Nix ko Christmas feast mein bulaate hain, aur teal lanterns ki garam roshni wali chhat ke neeche jashn manaate hain."
+  },
+  "finale.softLoseText": {
+   "h": "05c0e329c30d",
+   "t": "Agar dost apna goal poora na bhi kar paayen, tab bhi unke clues aur kindness Nix tak pahunchte hain. Orrin lantern ek-ek karke lautane mein madad karta hai, aur gaon waale chhoti si candlelit feast rakhte hain, jabki dost vaada karte hain ki jab tak har parchhai dostana na lage, woh Nix ke saath rahenge."
+  },
+  "rewards.0": {
+   "h": "3585aa86c6c5",
+   "t": "Teal Lantern Trail: toli ke liye ek naram, chamakta footprint effect."
+  },
+  "rewards.1": {
+   "h": "ed5cc422e0ac",
+   "t": "Gloamwick Cocoa Cape: bhaap nikalte mug ke shape wali embroidery se saja gehre neele rang ka cape."
+  },
+  "rewards.2": {
+   "h": "d8022c3113ed",
+   "t": "Nix ka Chhota Lantern: shoulder par rehne wala cosmetic companion, jo doston ke ikattha hone par aur tez chamakta hai."
+  }
+ }
+}

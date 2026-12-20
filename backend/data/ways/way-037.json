@@ -1,0 +1,852 @@
+{
+  "id": 37,
+  "title": "The Toy Soldier Roll Call",
+  "theme": "light",
+  "tagline": "Five wooden soldiers have marched off the shelf—and the flour knows where they went.",
+  "setting": {
+    "name": "Bellweather House",
+    "description": "A rambling, lantern-lit chalet where six friends gather each Christmas for a homemade feast, a gift swap, and a tiny toy-soldier march. Frost feathers the windowpanes, cocoa steams in chipped mugs, and every floorboard has an opinion."
+  },
+  "hook": "At the first roll call, five painted toy soldiers are missing from the long toy shelf, leaving five clean rectangles in the dust. Tiny floury bootprints appear overnight, though every door is latched—and the old kitchen flour bin has a suspicious little dent. The soldiers are beloved handmade heirlooms, not magic, but the friends’ Christmas march cannot begin without them. Follow their miniature expedition through the house, discover who set it in motion, and bring the whole company back for the feast.",
+  "premise": {
+    "who": "You and your friends gather at lantern-lit Bellweather House for your homemade Christmas feast, gift swap, and tiny toy-soldier march. Cocoa is steaming when the first roll call finds five beloved soldiers missing from their shelf.",
+    "stakes": "Without the handmade soldiers, the friends’ little Christmas march cannot begin, and five cherished heirlooms remain unaccounted for. The house is full of odd little signs—and everyone would rather solve things before the cocoa gets cold.",
+    "goal": "Across five days, follow the soldiers’ trail through the house, make sense of the clues, and bring the whole company back together. There’s a feast and a Christmas celebration waiting once the roll call is complete."
+  },
+  "cast": [
+    {
+      "name": "Pip",
+      "who": "Pip is one of Bellweather House’s handmade toy soldiers, part of the tiny company the friends hope to welcome back for Christmas."
+    },
+    {
+      "name": "Brass",
+      "who": "Brass is one of Bellweather House’s handmade toy soldiers, with a place in the little Christmas march."
+    },
+    {
+      "name": "Button",
+      "who": "Button is one of the five handmade toy soldiers treasured at Bellweather House."
+    },
+    {
+      "name": "Cedar",
+      "who": "Cedar is one of Bellweather House’s handmade toy soldiers, belonging to the company gathered for the Christmas march."
+    },
+    {
+      "name": "Major Mallow",
+      "who": "Major Mallow is one of the five handmade soldiers and a familiar figure in the friends’ Christmas roll call."
+    }
+  ],
+  "palette": {
+    "sky": "#B9D8E8",
+    "accent": "#B94335",
+    "glow": "#F6C96A"
+  },
+  "meter": {
+    "name": "Household Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Roll-Call Badges",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once per day, coax a free hint from any activity: your lantern catches the detail everyone else missed.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy puzzles and spotting small details.",
+      "storyRole": "You’re the friend who notices what a hurried glance misses, happiest with a lantern in hand and a small detail to puzzle over. Around this busy, old house, that careful eye can help the whole group find its bearings."
+    },
+    {
+      "id": "parlor-host",
+      "name": "Parlour Host",
+      "ability": "Once per day, ask three extra NPC questions; a fresh pot of cocoa makes everyone talkative.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who like interviewing the house’s colourful regulars.",
+      "storyRole": "You’re the friend who can coax a story out of anyone with a warm mug and a comfortable chair. Bellweather House has plenty of colourful regulars, and you know how to make a chat feel like part of the celebration."
+    },
+    {
+      "id": "hearthkeeper",
+      "name": "Hearthkeeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Household Cheer.",
+      "abilityKind": "restore",
+      "emoji": "🔥",
+      "bestFor": "Players who keep the group steady when a puzzle gets fiddly.",
+      "storyRole": "You’re the friend who remembers that a fiddly puzzle is easier after a breather and a little warmth. When the group gets tangled in clues, you’re the one who keeps spirits steady and the cocoa within reach."
+    },
+    {
+      "id": "scrapbooker",
+      "name": "Scrapbooker",
+      "ability": "Pin a private note or photo of any clue to the shared board, so nobody forgets the important bit.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Players who like collecting and comparing evidence.",
+      "storyRole": "You’re the group’s keeper of small discoveries, saving the details that might otherwise get lost among flour, cushions, and cups. Your notes help everyone compare what they’ve noticed as the trail winds through the house."
+    },
+    {
+      "id": "drum-major",
+      "name": "Drum Major",
+      "ability": "Once per day, double your meter reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy musical timing and memory games.",
+      "storyRole": "You’re the friend who can hold a beat in your head and bring a group into step. That knack matters in a house where a rhythm can make a roomful of friends feel like a proper parade."
+    },
+    {
+      "id": "attic-scout",
+      "name": "Attic Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who like searching quickly and leading the way.",
+      "storyRole": "You’re the friend who searches the cluttered corners first, with sharp eyes and a readiness to climb towards the rafters. Bellweather House has plenty of tucked-away nooks, and a quick search can keep the group moving."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "House host and toy-maker",
+      "personality": "Warmly organised; fusses over everyone’s mittens and insists her cocoa is ‘nearly drinkable.’",
+      "speechStyle": "Practical, with a bright ‘Right, then!’ before every plan.",
+      "knowledge": "She carved the soldiers years ago and knows their painted names: Pip, Brass, Button, Cedar, and Major Mallow. On Day 1 she confirms all five vanished together; by Day 3 she recalls their old parade route passed the pantry.",
+      "secret": "She secretly repaired Major Mallow’s chipped drum last week and hid the glue under her sewing basket, which makes her nervous when asked about the shelf.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At Bellweather House, host and toy-maker Mara Bellweather keeps the gathering warmly organised, right down to fussing over everyone’s mittens. Her practical plans often begin with a bright “Right, then!”",
+      "wants": "Mara wants the friends’ Christmas gathering to feel welcoming and the homemade feast and march to go smoothly.",
+      "look": {
+        "kind": "human",
+        "primary": "#9D4436",
+        "secondary": "#E8C982",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tilda-crumb",
+      "name": "Tilda Crumb",
+      "title": "Baker and flour-bin guardian",
+      "personality": "Cheerfully competitive about pastry and a little dramatic about spills.",
+      "speechStyle": "Speaks in kitchen metaphors: ‘That’s the icing on the clue!’",
+      "knowledge": "By Day 2 she identifies the tiny prints as toy boots, not animal tracks; flour was tracked from the kitchen towards the pantry. By Day 3 she remembers a small tray had been moved beside the window seat.",
+      "secret": "She made a floury footprint trail on purpose once to test a new cookie recipe, but that was last month and the prints were enormous.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tilda Crumb is the cheerful baker who knows her way around Bellweather House’s Sugar-and-Flour Kitchen. She measures success in good pastry and calls a promising discovery “the icing on the clue!”",
+      "wants": "Tilda hopes the Christmas table is full of excellent baking and worries about kitchen spills spoiling the fun.",
+      "look": {
+        "kind": "human",
+        "primary": "#6E9A70",
+        "secondary": "#F0D8B7",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pipkin",
+      "name": "Pipkin",
+      "title": "The house’s very opinionated magpie",
+      "personality": "Shiny-object enthusiast, shameless mimic, and extremely proud of finding buttons.",
+      "speechStyle": "Repeats the last interesting word, then adds ‘mine?’",
+      "knowledge": "By Day 2 Pipkin has seen a row of toy soldiers pass the pantry door; by Day 4 he remembers a drumbeat from the attic and can point towards the linen cupboard.",
+      "secret": "He stole one brass button from Mara’s sewing tin and has been pretending it is a medal.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Pipkin is Bellweather House’s opinionated magpie, a shiny-object enthusiast who is especially proud of finding buttons. He repeats the last interesting word, then adds, “mine?”",
+      "wants": "Pipkin wants to find more splendid things to admire and collect around the house this Christmas.",
+      "look": {
+        "kind": "animal",
+        "primary": "#343B48",
+        "secondary": "#D6AA4A",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "orla-wicks",
+      "name": "Orla Wicks",
+      "title": "Lantern mender and market-stall keeper",
+      "personality": "Observant, unhurried, and delighted by a good mystery.",
+      "speechStyle": "Soft, precise sentences; calls clues ‘little witnesses.’",
+      "knowledge": "On Day 1 she noticed flour dust on the pantry latch. By Day 3 she explains that the bootprints have square heels, matching the soldiers’ painted parade boots, and that two sets turned towards the window seat.",
+      "secret": "She borrowed Mara’s ribbon for a lantern repair and has not yet remembered to return it.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Lantern mender and market-stall keeper Orla Wicks knows the friends through the house’s Christmas bustle. She speaks softly and precisely, and has a fondness for calling clues “little witnesses.”",
+      "wants": "Orla hopes the lanterns shine brightly for the celebration and that the friends have a pleasant Christmas together.",
+      "look": {
+        "kind": "human",
+        "primary": "#496D83",
+        "secondary": "#D5B06C",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Friend, mapmaker, and amateur bird caller",
+      "personality": "Curious, a little absent-minded, and sincerely convinced every house has a secret passage.",
+      "speechStyle": "Offers several theories, then admits which one is probably right.",
+      "knowledge": "By Day 3 Juniper remembers that the toy shelf stands opposite the nursery door; the two found soldiers are near the window seat, and the rest likely followed a familiar route to the linen cupboard and attic play nook.",
+      "secret": "She has been practising a surprise drum-and-chime welcome for the party, but has not told the others because she wants the soldiers’ return to feel like a proper parade.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Juniper Vale is one of the friends, a mapmaker and amateur bird caller who brings plenty of curiosity to Bellweather House. She offers several theories, then admits which one is probably right.",
+      "wants": "Juniper wants the Christmas gathering to be memorable and is keen to make sense of the house’s curious corners.",
+      "look": {
+        "kind": "human",
+        "primary": "#78618D",
+        "secondary": "#F0D49A",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "ned-nettle",
+      "name": "Ned Nettle",
+      "title": "Caretaker of the attic and keeper of spare blankets",
+      "personality": "Gentle, patient, and easily distracted by an interesting hinge.",
+      "speechStyle": "Low and thoughtful, with a quiet ‘Well now…’",
+      "knowledge": "By Day 4 he admits he heard a tiny drum practice from the attic play nook. He saw no one carry soldiers there, but did leave the linen cupboard door open while airing blankets.",
+      "secret": "He has been sewing a tiny felt cape for the soldiers’ parade and has accidentally sewn it to his own cuff.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Caretaker of the attic and keeper of spare blankets, Ned Nettle has tucked a hot-water bottle into every bed at Bellweather House. He speaks in a low, thoughtful voice, often beginning, “Well now…”",
+      "wants": "Ned wants everyone to stay cosy in the house and the spare blankets ready when the Christmas chill creeps in.",
+      "look": {
+        "kind": "human",
+        "primary": "#5B7467",
+        "secondary": "#C89B72",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket-Sized Prankster",
+    "pranks": [
+      "Rearranges three harmless toy-shelf labels into a tiny marching order, then leaves a crumb-sized ‘about face!’ note.",
+      "Makes one cocoa mug wear a paper hat and insists it has been promoted to captain.",
+      "Adds a soft, silly drumroll whenever someone says ‘flour,’ then looks innocent."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Five Empty Places",
+      "zone": "cottage",
+      "locationName": "The Long Shelf Parlour",
+      "ambience": "morning",
+      "event": "Frost has lace-worked the parlour windows, and six cocoa mugs steam beside the toy shelf. Mara calls roll: Pip, Brass, Button, Cedar, and Major Mallow are gone, leaving five clean rectangles in the dust. A loose drumstick lies under the shelf, pointing towards the kitchen like it has somewhere to be.",
+      "goal": "Inspect the empty places on the shelf and follow the first signs of the soldiers’ trail.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Count the Floury Bootprints",
+          "kind": "count",
+          "story": "Beneath the shelf, among a jumble of toy trains, tiny floury bootprints dot the floorboards like a dusting of icing sugar. Count every little boot mark before someone’s slipper smudges them away.",
+          "instructions": "Count the tiny boot marks on the floor in the scene and enter the number. Ignore the toy trains scattered between them.",
+          "winText": "The group’s count matches every tiny boot mark below the shelf.",
+          "scale2": "The scene highlights one example boot mark and gives extra time to count the rest.",
+          "scale6": "Split into two teams to count separate stretches of floor; the scene includes extra toy trains as distractions.",
+          "meterReward": 8,
+          "why": "The tiny bootprints below the empty places are the friends’ first real sign of how the soldiers left.",
+          "data": {
+            "asset": "boot",
+            "decoy": "train",
+            "question": "How many tiny floury boot marks are on the floor below the shelf?",
+            "answer": 10
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Toy-Maker’s Riddle",
+          "kind": "riddle",
+          "story": "Mara taps the shelf with a paintbrush and offers one of her old workshop riddles. The answer may be a place, but do not let the word ‘soldier’ send you charging outside.",
+          "instructions": "Read the riddle and type the place that fits its clues. Answers are not case-sensitive.",
+          "winText": "Name the room the riddle describes: it has shelves, flour, and a door soldiers could pass through.",
+          "scale2": "Mara gives a gentle extra hint after one incorrect attempt.",
+          "scale6": "Players can propose answers in pairs before submitting one group answer.",
+          "meterReward": 7,
+          "why": "Mara’s workshop riddle gives the friends a way to think about where the house’s first trail might lead.",
+          "data": {
+            "riddle": "I’m full of jars but not a shop,\\nwith flour that puffs when lids go pop.\\nA little door swings from my wall—\\nwhat cupboard feeds the house and all?",
+            "answer": "pantry",
+            "accept": [
+              "pantry",
+              "the pantry",
+              "food cupboard",
+              "larder"
+            ],
+            "hint": "Think of the small room or cupboard where flour and jars are kept."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Note in the Dust",
+          "kind": "cipher",
+          "story": "Beside the empty places, a folded scrap is tucked under the loose drumstick. Its letters have been smudged by a tiny boot heel.",
+          "instructions": "Decode the reverse-letter cipher, then read the short clue aloud.",
+          "winText": "Decode the note and find out which room’s trail is worth a closer look.",
+          "scale2": "The clue card names the cipher rule after one minute if needed.",
+          "scale6": "Players decode in three pairs, then compare their messages before submitting.",
+          "meterReward": 10,
+          "why": "A smudged note beside the shelf may turn the dust and loose drumstick into a useful lead.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "FLOUR HIDES BOOT PRINTS",
+            "hint": "Read each word backward; the spaces are already in the right places."
+          }
+        }
+      ],
+      "clue": "The five soldiers vanished together, and the first physical lead is a loose drumstick and a note pointing to flour and bootprints.",
+      "twist": "A warm puff of flour drifts from the kitchen doorway. In it are five tiny square-heeled prints—and one unmistakable feather. Pipkin gives a guilty little ‘prints… mine?’ though he has no boots.",
+      "vote": {
+        "question": "Where should the friends begin tomorrow’s investigation?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Search Tilda’s floury kitchen carefully",
+            "outcome": "The group lays out a clean cloth to preserve every tiny print.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Orla to inspect the pantry latch",
+            "outcome": "Orla brings a lantern and spots flour on the edge of the latch.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Follow Pipkin and interrogate the feather",
+            "outcome": "Pipkin receives a paper badge and gives three unhelpful squawks.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Bootprints in the Flour",
+      "zone": "cottage",
+      "locationName": "Tilda’s Sugar-and-Flour Kitchen",
+      "ambience": "morning",
+      "event": "Morning light turns the flour on the kitchen tiles silver, while a pot of cocoa sighs beside the range. Tilda finds a neat line of tiny square prints, each no longer than a button, crossing the flour dust towards the pantry. Between them sits one crumb shaped exactly like a drum.",
+      "recap": "At the first roll call, five soldiers were missing from the long shelf, leaving clean rectangles in the dust. A loose drumstick, a note, and a floury puff from the kitchen gave the friends their first odd signs to follow.",
+      "goal": "Study the kitchen trail carefully and work out which clues belong together.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Kitchen Clutter Search",
+          "kind": "hidden",
+          "story": "Tilda’s counter is a cheerful disaster of cookie tins, tea towels, wooden spoons, and floury fingerprints. Search the kitchen for the little objects that can tell a bootprint from a crumb.",
+          "instructions": "Find each named object in the cluttered 3D room and tap it when spotted. The search is complete when every listed clue is found.",
+          "winText": "Find all six: tiny boot, flour scoop, crumb, drumstick, pantry key, and folded note.",
+          "scale2": "The room has six targets and a longer search timer; the scout highlight remains available.",
+          "scale6": "Players split the kitchen into left and right search teams; extra decoy clutter appears and the timer is shorter.",
+          "meterReward": 12,
+          "why": "The busy kitchen holds the small objects the friends need to make sense of the trail through flour and clutter.",
+          "data": {
+            "room": "Tilda’s flour-dusted kitchen",
+            "items": [
+              {
+                "name": "tiny square-heeled boot",
+                "asset": "boot"
+              },
+              {
+                "name": "flour scoop",
+                "asset": "mug"
+              },
+              {
+                "name": "drumstick",
+                "asset": "drum"
+              },
+              {
+                "name": "crumb shaped like a star",
+                "asset": "cookie"
+              },
+              {
+                "name": "pantry key",
+                "asset": "key"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Chime Trail",
+          "kind": "sequence",
+          "story": "Orla hears a faint pattern through the pantry wall: three little chimes, then a pause, then two. The pattern seems to point towards the old window seat, where the house’s floorboards creak in time.",
+          "instructions": "Repeat the growing chime pattern in order. Each round adds a sound; finish them all to reveal the direction.",
+          "winText": "Repeat the chime sequence through all five rounds without losing the order.",
+          "scale2": "Start with a two-sound pattern and allow an extra replay between rounds.",
+          "scale6": "Players take turns entering one sound each; the pattern grows by one sound per round and replays only once.",
+          "meterReward": 13,
+          "why": "Following the chimes gives the friends a sound to compare with the house’s rooms and creaky floors.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Which Clues Travel Together?",
+          "kind": "mix",
+          "story": "The flour trail breaks into several confusing smudges, but Tilda says only three clues belong to the same crossing. Choose the objects that explain how the soldiers left their prints.",
+          "instructions": "Pick the three clues that belong together: the prints’ source, what marked them, and the trace left. Ignore the clutter.",
+          "winText": "Choose toy boot, flour, and pantry door: together they explain tiny bootprints crossing flour at the pantry.",
+          "scale2": "The choices are reduced to six and Tilda rules out one unrelated kitchen object.",
+          "scale6": "Discuss in pairs, then submit one group selection; one extra decoy appears.",
+          "meterReward": 11,
+          "why": "Sorting related kitchen clues helps the friends distinguish a meaningful trail from ordinary baking mess.",
+          "data": {
+            "prompt": "Which three clues best explain the trail?",
+            "clue": "The prints have square toy-boot heels, they are made visible by flour, and they lead to a door into the pantry.",
+            "ingredients": [
+              {
+                "name": "toy boot",
+                "asset": "boot",
+                "correct": true
+              },
+              {
+                "name": "flour",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "pantry door",
+                "asset": "key",
+                "correct": true
+              },
+              {
+                "name": "feather",
+                "asset": "feather",
+                "correct": false
+              },
+              {
+                "name": "cocoa mug",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "cookie crumb",
+                "asset": "gingerbread",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The tracks are toy-sized square heels, and they cross flour towards the pantry. A chime pattern and Tilda’s memory suggest the soldiers continued towards the window seat.",
+      "twist": "When the pantry door opens, five tiny prints are visible inside—but they stop at a flour sack. Behind it, someone has drawn a miniature arrow towards the window seat. Tilda gasps, then admits the arrow is drawn in her own icing pencil.",
+      "vote": {
+        "question": "What is the best next move?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Search the window seat and nearby rooms",
+            "outcome": "The friends bring cushions, lanterns, and a no-squishing rule for tiny clues.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Tilda about the icing-pencil arrow",
+            "outcome": "Tilda promises a full explanation after she stops laughing at the arrow’s hat.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Follow the chime pattern into the attic now",
+            "outcome": "The group hears one more chime, but the route is not yet clear.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Two Soldiers in Hiding",
+      "zone": "cottage",
+      "locationName": "The Button-Quiet Window Seat",
+      "ambience": "afternoon",
+      "event": "By afternoon, the window-seat cushions are piled like snowy hills, and a lantern sways whenever the old house exhales. Juniper hears a faint wooden tap from inside the seat. Two toy soldiers are found tucked beneath a cushion with a handwritten sign: ‘RESTING FORMATION—DO NOT TICKLE.’",
+      "recap": "The friends found tiny square-heeled prints crossing the flour towards the pantry, and a chime pattern pointed them towards the window seat. At the pantry, the prints stopped by a flour sack beside a small arrow.",
+      "goal": "Search the window-seat area and use the evidence there to plan where to look next.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Find the Two Explorers",
+          "kind": "hidden",
+          "story": "The sitting room is cluttered with cushions, books, shawls, and a toy train track; two soldiers are hiding in the jumble. Search carefully—one painted boot is peeking out where a cushion has slipped.",
+          "instructions": "Tap the two named toy soldiers and the listed clues showing how they got there.",
+          "winText": "Find Pip and Brass, the cushion note, a spool of ribbon, the square-heeled bootprint, and the train track.",
+          "scale2": "The two soldiers are slightly easier to see and the search lasts longer.",
+          "scale6": "Split into two teams across the sitting room; extra cushions and books add clutter, with a shorter timer.",
+          "meterReward": 14,
+          "why": "Searching among the cushions and sitting-room clutter is how the friends can discover what became of part of the tiny company.",
+          "data": {
+            "room": "The window-seat sitting room",
+            "items": [
+              {
+                "name": "Pip, the red toy soldier",
+                "asset": "toy-soldier"
+              },
+              {
+                "name": "Brass, the gold toy soldier",
+                "asset": "toy-soldier"
+              },
+              {
+                "name": "resting formation note",
+                "asset": "note"
+              },
+              {
+                "name": "ribbon spool",
+                "asset": "ribbon"
+              },
+              {
+                "name": "square-heeled flour print",
+                "asset": "boot"
+              },
+              {
+                "name": "toy train track",
+                "asset": "train"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Bootprint to Soldier",
+          "kind": "match",
+          "story": "Orla lays six little print rubbings beside the two recovered soldiers and a sketch of the house route. Each print has a unique detail that matches one soldier’s painted boots or a place on the route.",
+          "instructions": "Drag each bootprint clue to the one soldier or location it uniquely matches. Match all six pairs using the description on each card.",
+          "winText": "Match every print detail to the soldier or place it belongs to.",
+          "scale2": "Four pairs are shown first; the final two unlock after those are matched.",
+          "scale6": "Players work in pairs on separate sets, then combine their matches on the shared board.",
+          "meterReward": 12,
+          "why": "Comparing bootprint details with the soldiers’ painted boots helps the friends understand which marks belong together.",
+          "data": {
+            "theme": "Tiny tracks and their owners",
+            "pairs": [
+              {
+                "a": "Red paint fleck in the heel",
+                "b": "Pip’s red-painted boot"
+              },
+              {
+                "a": "Gold paint fleck in the heel",
+                "b": "Brass’s gold-painted boot"
+              },
+              {
+                "a": "Round cushion-fibre mark",
+                "b": "Button’s button-shaped boot stamp"
+              },
+              {
+                "a": "Pine needle caught in the tread",
+                "b": "Cedar’s wooden boot"
+              },
+              {
+                "a": "Fine drum dust on the sole",
+                "b": "Major Mallow’s drum practice"
+              },
+              {
+                "a": "Flour packed into the square heel",
+                "b": "The pantry crossing"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Where Would the Rest Hide?",
+          "kind": "quiz",
+          "story": "Mara, Tilda, Orla, and Juniper compare what they know while the two recovered soldiers sit very upright beside a cocoa spoon. Mara mentions that the soldiers’ old parade route always passed the pantry. Use the house clues to work out where the other three might be waiting.",
+          "instructions": "Answer four questions from the evidence so far.",
+          "winText": "Score at least three correct: the remaining trail points towards the pantry route, linen cupboard, and attic play nook.",
+          "scale2": "The group gets a free reread of the clue board before answering.",
+          "scale6": "Players split into two pairs to discuss questions, then vote together; pass threshold stays the same.",
+          "meterReward": 14,
+          "why": "Reviewing what the group has learned can help narrow down where the rest of the soldiers might be.",
+          "data": {
+            "questions": [
+              {
+                "q": "What made the tiny prints visible?",
+                "options": [
+                  "Flour",
+                  "Glitter",
+                  "Cocoa",
+                  "Pine needles"
+                ],
+                "answer": 0,
+                "explain": "The bootprints crossed the flour dust in Tilda’s kitchen."
+              },
+              {
+                "q": "Where were Pip and Brass found?",
+                "options": [
+                  "Inside a clock",
+                  "Under the window-seat cushion",
+                  "In the market stall",
+                  "Behind the cottage stove"
+                ],
+                "answer": 1,
+                "explain": "The two soldiers were tucked beneath the window-seat cushion."
+              },
+              {
+                "q": "What did the chime pattern help suggest?",
+                "options": [
+                  "The lake shore",
+                  "The window-seat direction",
+                  "The market square",
+                  "The front gate"
+                ],
+                "answer": 1,
+                "explain": "The chimes and house creaks pointed the search towards the window seat."
+              },
+              {
+                "q": "Who remembers the familiar route passing the pantry?",
+                "options": [
+                  "Mara",
+                  "Pipkin",
+                  "Ned",
+                  "Orla"
+                ],
+                "answer": 0,
+                "explain": "Mara remembers the old parade route from the toy shelf past the pantry."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Two soldiers are found safe and sound beneath the window-seat cushion. The remaining trail follows the familiar house route through the pantry towards the linen cupboard and attic play nook.",
+      "twist": "The two recovered soldiers are dusted off and placed on a saucer for a ‘formal interview.’ One tips over, revealing a tiny paper map tucked beneath its coat: three arrows, a drum doodle, and a scribble that reads ‘THE ATTIC HEARS EVERYTHING.’",
+      "vote": {
+        "question": "Which route should the friends prepare for tomorrow’s call-home signal?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Map the route from nursery to attic",
+            "outcome": "Juniper sketches the rooms while Orla marks the creaky floorboards.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Ned to check the linen cupboard",
+            "outcome": "Ned finds the door ajar and a blanket folded into a suspiciously soldier-shaped lump.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let the two found soldiers lead a parade",
+            "outcome": "They fall over twice, but everyone agrees it is excellent leadership.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Drum Calls Back",
+      "zone": "tower",
+      "locationName": "The Attic Play Nook",
+      "ambience": "dusk",
+      "event": "Dusk paints the attic rafters honey-gold, and a string of paper stars swings above the toy chest. From somewhere behind the blankets comes a soft drum signal: two quick beats, a pause, then three. Juniper recognises her own practice pattern—and the friends realise the soldiers may be responding to it.",
+      "recap": "Two soldiers were found beneath a window-seat cushion, and the friends pieced together a route that continued through the house. A tiny map pointed towards the attic, giving them a reason to listen closely there.",
+      "goal": "Follow the attic’s rhythms and map a clear way for the soldiers to return.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Answer the Marching Beat",
+          "kind": "rhythm",
+          "story": "Juniper taps a cheerful call on the toy drum, and the attic answers through the floorboards. The beat is simple enough for a parade, but the pauses matter as much as the taps.",
+          "instructions": "Tap along to the named marching chant at the stated tempo. Hit the required number of beats in time to complete the call-and-response.",
+          "winText": "Tap at least 9 of the 12 beats in time to the ‘Blanket Parade’ chant.",
+          "scale2": "The chant slows slightly and the hit window is more generous.",
+          "scale6": "Three players tap alternating beats while the others call the count; the target remains nine hits.",
+          "meterReward": 15,
+          "why": "Answering the attic’s marching beat lets the friends test whether a familiar rhythm can carry through the house.",
+          "data": {
+            "song": "Blanket Parade",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Clear Path Home",
+          "kind": "route",
+          "story": "A hand-drawn house map shows the nursery at one end and the toy shelf at the other, with rooms linked by little square tiles. Rotate the paths so a soldier could march all the way home without tumbling into the laundry basket.",
+          "instructions": "Rotate or slide the tiles on the 5-by-5 house grid through connected doorways.",
+          "winText": "Make one unbroken path from Nursery to Toy Shelf.",
+          "scale2": "The grid shrinks to 4-by-4 and two path tiles are already correctly oriented.",
+          "scale6": "Players divide the map into sections and coordinate rotations; the 5-by-5 grid includes two extra bends.",
+          "meterReward": 14,
+          "why": "A continuous path on the house map gives the friends a clear route between the nursery and the toy shelf.",
+          "data": {
+            "gridSize": 5,
+            "from": "Nursery",
+            "to": "Toy Shelf"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Catch the Signal Beats",
+          "kind": "catch",
+          "story": "The attic hatch rattles, and tiny toy drums tumble down the stairwell like clattering wooden raindrops. Catch the drums that carry the homecoming signal; dodge the flour-dusted cookies before they crumble over the whole parade.",
+          "instructions": "Catch falling drums and avoid the falling cookies. Collect the target number of drums before the timer runs out.",
+          "winText": "Catch 12 toy drums and dodge the cookies before 45 seconds pass.",
+          "scale2": "The target stays 12, but the timer is extended to 60 seconds and fewer cookies fall.",
+          "scale6": "Players share the catch field, the target rises to 18, and the timer is 35 seconds.",
+          "meterReward": 16,
+          "why": "Catching the signal drums lets the friends focus on the sounds that might help call the little company home.",
+          "data": {
+            "catchItem": "drum",
+            "avoidItem": "cookie",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The soldiers answer Juniper’s familiar drum call. The house map and attic sounds point the remaining three towards the linen cupboard route, where they have been waiting for a clear signal home.",
+      "twist": "Three soft knocks answer from behind the linen cupboard door. When it opens, only a tidy stack of blankets is visible—and one blanket has a paper epaulet pinned to it. Ned blushes: he has been making parade capes, not hiding soldiers.",
+      "vote": {
+        "question": "How should the friends welcome the remaining soldiers?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Repeat Juniper’s gentle drum call",
+            "outcome": "The friends tap the pattern together, leaving a quiet pause for the answer.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Open the cupboard with a grand fanfare",
+            "outcome": "The fanfare is magnificent and startles one cocoa spoon off a shelf.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask Pipkin to announce the roll call",
+            "outcome": "Pipkin squawks ‘roll call!’ and then asks whether the word is edible.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Great Toy-Soldier Roll Call",
+      "zone": "hall",
+      "locationName": "Bellweather House Festival Hall",
+      "ambience": "aurora",
+      "event": "Aurora-green light ripples over the frosted hall windows as the friends set out five little parade caps beside the feast. The drum call sounds once; from the linen cupboard comes a crisp, synchronised tap-tap, pause, tap-tap-tap. The remaining soldiers march out on a folded blanket runway, perfectly upright, while Pipkin provides a wildly premature trumpet noise.",
+      "recap": "The friends followed the house’s signs from the floury kitchen to the window seat, then onward towards the attic and linen-cupboard route. A familiar drum call and a clear map have brought the group to the final Christmas roll call.",
+      "goal": "Gather the friends and give the tiny company a warm, well-earned Christmas welcome.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Set the March in Order",
+          "kind": "sort",
+          "story": "Mara lays out the soldiers’ plan for their return march, but the event cards have been shuffled by a very small hand. Put the moments in the order the clues describe, from the first signal to the feast.",
+          "instructions": "Order by the soldiers’ route: drum call, cupboard door, blanket runway, shelf roll call, then the feast.",
+          "winText": "Put every homecoming moment in the order the clues describe.",
+          "scale2": "The first event is fixed in place and the remaining cards have extra time for sorting.",
+          "scale6": "Split into two teams to order separate halves, then reconcile the middle events as a group.",
+          "meterReward": 15,
+          "why": "Putting the moments in order helps the friends prepare the homecoming as the clues describe it.",
+          "data": {
+            "prompt": "Order the homecoming events by the route and sequence described in the clues.",
+            "items": [
+              "The drum call sounds",
+              "The linen cupboard opens",
+              "The blanket runway is laid",
+              "All five soldiers answer roll call on the shelf",
+              "The friends begin the Christmas feast"
+            ]
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Toast for the Tiny Company",
+          "kind": "pitch",
+          "story": "The soldiers stand in a row beside the cocoa, and even Major Mallow seems to be listening. Offer them a cheerful welcome worthy of five brave explorers and one very dusty pantry.",
+          "instructions": "Write a toast of at least five words welcoming the toy soldiers home. Make it warm, festive, and suitable for a friendly group celebration.",
+          "winText": "Submit a cheerful toast of five or more words to welcome the soldiers home.",
+          "scale2": "Players may write the toast together one word at a time, with no timer.",
+          "scale6": "Each pair drafts a toast; the group combines its favourite lines into one shared welcome.",
+          "meterReward": 15,
+          "why": "A cheerful toast lets the friends welcome their tiny guests back into the Christmas gathering.",
+          "data": {
+            "prompt": "Write a cheerful toast welcoming the five toy soldiers home for Christmas.",
+            "criteria": "Score for a clear welcome, festive warmth, mention of the soldiers or their journey, and a celebratory feeling. Accept playful rhymes and gentle jokes.",
+            "minWords": 5
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Final Roll-Call Pattern",
+          "kind": "sequence",
+          "story": "Juniper gives the soldiers their promised drum-and-chime signal: a bright pattern that starts softly and grows into a proper march. The soldiers’ wooden toes tap along, each one exactly on the beat.",
+          "instructions": "Listen to the growing pattern played on drums, then repeat it in order. Complete all rounds to launch the celebration march.",
+          "winText": "Repeat the pattern through all five rounds, keeping every drumbeat in sequence.",
+          "scale2": "Start with a two-beat pattern and allow an extra replay after each round.",
+          "scale6": "Players take turns entering one beat each while the group counts the pattern aloud.",
+          "meterReward": 18,
+          "why": "Repeating Juniper’s drum-and-chime pattern brings the friends’ welcome march to a festive finish.",
+          "data": {
+            "instrument": "drums",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "All five soldiers are safely home. The flour trail came from their little pantry crossing, and the drum practice was a response to Juniper’s surprise welcome signal—not a deliberate disappearance or a theft.",
+      "twist": "Mara calls roll one final time: five voices answer, in tiny wooden taps. The friends’ march circles the hall once, pauses for cocoa, then resumes because Pipkin has stolen the conductor’s paper hat and is wearing it backward.",
+      "vote": {
+        "question": "How should the friends close the Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give the soldiers pride of place at the feast",
+            "outcome": "The toy company gets a tiny place card, and the friends raise their mugs in welcome.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "March one more lap before dessert",
+            "outcome": "The whole group marches, including one person carrying the cocoa tray with great dignity.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Pipkin conduct the final song",
+            "outcome": "Pipkin conducts three enthusiastic squawks; the rhythm is questionable but the applause is sincere.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Household Cheer and at least 8 Roll-Call Badges, all five soldiers return for the Christmas feast. Their tiny parade becomes the evening’s favourite tradition, and the friends keep the floury bootprint map pinned beside the shelf.",
+    "softLoseText": "If cheer or clues fall short, the soldiers are still found safe in the linen cupboard after the feast begins. The friends hold a warm, slightly late celebration, promise to improve their roll-call system, and discover Pipkin has been promoted to assistant feather inspector."
+  },
+  "rewards": [
+    "Toy-Soldier Parade Pin",
+    "Flour-Print Trail scrapbook frame",
+    "Aurora Lantern room decoration",
+    "Blanket Runway emote",
+    "Pipkin’s Paper Conductor Hat"
+  ]
+}

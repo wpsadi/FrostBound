@@ -1,0 +1,786 @@
+{
+  "id": 20,
+  "title": "Frostbound: The Ice Rink Cracks",
+  "theme": "light",
+  "tagline": "A bubbling spring, a suspiciously warm scarf, and one very cold skating show.",
+  "setting": {
+    "name": "Bellweather Village",
+    "description": "A snug mountain village where friends host a Christmas skating show on the old pond rink. Lanterns sway above the boards, cocoa steams in mittened hands, and the rink’s painted snowflake marks have guided generations of wobbly first skates."
+  },
+  "hook": "Bellweather’s ice rink has started blowing bubbles. The morning before the Christmas skating show, a thin crack zigzags right across the painted snowflake at centre ice, and silver bubbles come up through it as though the pond were whispering. By the afternoon there are more cracks, a damp striped scarf that’s oddly warm, and nobody at all who will admit to going near the pond after dark. You and your friends have five days to find out what’s warming the rink from underneath and get the ice back in time for the show.",
+  "premise": {
+    "who": "You and your friends are hosting a Christmas skating show in snug Bellweather Village, where lanterns sway over the old pond rink and cocoa steams in mittened hands. A crack and a string of bubbles have put the celebration on uncertain ice.",
+    "stakes": "If the warmth keeps spreading, the rink may not be safe for the Christmas show. The celebration can still be cosy, but the friends’ skating plans—and a treasured village tradition—are at risk.",
+    "goal": "Over five days, trace the warmth beneath the rink, find a safe way to divert it, and prepare the ice for the Christmas skating show. Keep your friends’ spirits up while you investigate."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D7E8",
+    "accent": "#B83A3A",
+    "glow": "#FFD27A"
+  },
+  "meter": {
+    "name": "Rinkside Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Ice Clue",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "crack-reader",
+      "name": "Crack-Reader",
+      "ability": "Once per day, ask for a free hint on any activity; your eye spots the story hidden in every fissure.",
+      "abilityKind": "reveal",
+      "emoji": "🔍",
+      "bestFor": "Players who love riddles, inspection, and connecting clues.",
+      "storyRole": "You’re the friend who spots the story hiding in every fissure. Your sharp eye helps the group turn little details on the ice into useful questions."
+    },
+    {
+      "id": "cocoa-host",
+      "name": "Cocoa Host",
+      "ability": "Ask three extra NPC questions per day; a warm mug makes even tight-lipped locals talk.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy character chats and gathering testimony.",
+      "storyRole": "You’re the group’s welcoming mug-holder, ready with cocoa and a friendly question. Your warmth helps locals feel at ease while the friends gather their thoughts."
+    },
+    {
+      "id": "warm-up-captain",
+      "name": "Warm-Up Captain",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Rinkside Cheer.",
+      "abilityKind": "restore",
+      "emoji": "🧣",
+      "bestFor": "Players who keep the group steady when a puzzle gets chilly.",
+      "storyRole": "You’re the friend who remembers that cold fingers and worried faces both need a pause. Your knack for making a break feel cosy helps everyone stay steady."
+    },
+    {
+      "id": "board-keeper",
+      "name": "Board Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like documenting details and organising evidence.",
+      "storyRole": "You’re the group’s careful note-taker, keeping the clues and snapshots where friends can find them. Your tidy eye helps the team compare details without losing track."
+    },
+    {
+      "id": "chime-skater",
+      "name": "Chime Skater",
+      "ability": "Double the meter reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and quick timing.",
+      "storyRole": "You’re the friend with an ear for a beat and a sense for timing. That knack matters when the rink, its bells, and the group’s plans need to move together."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy searching and fast-moving challenges.",
+      "storyRole": "You’re the friend who searches where the lantern light reaches and keeps an eye on the clock. Your quick attention helps the group make the most of busy moments."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bell",
+      "name": "Mara Bell",
+      "title": "Rink Keeper",
+      "personality": "Practical, proud of the pond, and secretly sentimental about every wobble-mark in its boards. Can tell you exactly whose first fall made each dent.",
+      "speechStyle": "Short sentences, followed by a brisk little “There.” Sample: “Crack. East line. Not good. Rope it off. Cocoa. There.”",
+      "knowledge": "She knows the rink’s old snowflake markings and that the first crack began beside the eastern blue line. She will point out the dent left by Tomas’s first skate, sixty years ago, and the one Ollie made last winter while trying to skate and carry a toolbox at once.",
+      "secret": "She patched a loose board with a borrowed brass hinge and is embarrassed it squeaks like a duck.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Mara Bell keeps the rink and is fiercely proud of it. She can point to any dent in the boards and tell you whose first wobble made it, and probably which year. She talks in short, brisk sentences and finishes them with a decisive “There.”",
+      "wants": "Mara wants the rink ready for the show and worries that the friends’ plans may be harder to keep on schedule than she’d like.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83A3A",
+        "secondary": "#F2D08A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-wren",
+      "name": "Pip Wren",
+      "title": "Lantern-Mender",
+      "personality": "Cheerfully fidgety and always repairing something that was not broken five minutes ago. Her pockets jingle with spare lantern parts and one emergency harmonica.",
+      "speechStyle": "Fast chatter, lots of “Oh! Also—” and jingling pockets. Sample: “Oh! Also—I fixed the gate. Was it broken? Not sure. It’s extremely fixed now, though. Oh! Also—”",
+      "knowledge": "She found fresh tracks on the shore and can identify the odd scalloped tread as a snow-cannon cart’s wheel pattern. She will chatter that Nettle has stolen four mittens this week and that Tomas keeps humming carols to his maps.",
+      "secret": "She borrowed the cart to retrieve a dropped lantern and forgot to tell anyone.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Wren mends the village lanterns, and she is very good at mending things that weren’t broken five minutes ago. Her pockets jingle with spare parts and one emergency harmonica, and every conversation with her goes, “Oh! Also—”",
+      "wants": "Pip wants the lanterns bright and the Christmas show full of sparkle, though she worries there may not be enough hours to fuss over every detail.",
+      "look": {
+        "kind": "human",
+        "primary": "#39745A",
+        "secondary": "#E9B94C",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "ollie-moss",
+      "name": "Ollie Moss",
+      "title": "Apprentice Plumber",
+      "personality": "Earnest, inventive, and prone to naming every tool as if it were a pet; his favourite pipe wrench is named after his nan and is “very reliable, like her.”",
+      "speechStyle": "Careful explanations, followed by “That’s what I call a proper pipe.” Sample: “So the water goes in here, has a little think, and comes out there. That’s what I call a proper pipe.”",
+      "knowledge": "He found warm spring water beneath the rink and recognised the mineral smell from the old hillside channel.",
+      "secret": "He tested a valve with a kettle of hot water; it made a dramatic cloud of steam but did not cause the cracks.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Ollie Moss, apprentice plumber, explains everything very carefully and has a name for almost every tool he owns. His favourite pipe wrench is named after his nan and is “very reliable, like her.” Every explanation finishes, “That’s what I call a proper pipe.”",
+      "wants": "Ollie wants to be useful to the friends and hopes the old plumbing will make sense before the Christmas show is due to begin.",
+      "look": {
+        "kind": "human",
+        "primary": "#5579A8",
+        "secondary": "#C6A47A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "Pondside Goose",
+      "personality": "A dignified goose who considers the rink her personal promenade and everyone else a guest. Judges each visitor by the colour of their mittens.",
+      "speechStyle": "Honks, pointed stares, and the occasional stolen mitten. Sample: “HONK.” (She is staring directly at your mittens. She likes the red ones.)",
+      "knowledge": "She saw a small lantern bob near the eastern bank on the night the first crack appeared.",
+      "secret": "She has hidden three mittens in her nest because she likes the colours.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Nettle, the pondside goose, treats the rink as her personal promenade and everyone else as a guest she hasn’t decided about yet. She judges you on your mittens and lets you know with one pointed honk.",
+      "wants": "Nettle wants her usual pondside comforts and a place in the Christmas bustle, preferably where she can inspect everyone’s mittens.",
+      "look": {
+        "kind": "animal",
+        "primary": "#F2F0E8",
+        "secondary": "#E1A64B",
+        "accessory": "scarf",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "tomas-vale",
+      "name": "Tomas Vale",
+      "title": "Retired Canal-Surveyor",
+      "personality": "Patient, observant, and delighted when someone asks about a map. Has been waiting about forty years for someone to ask about the village drains.",
+      "speechStyle": "Measured, with little pauses for “now, let us see.” Sample: “Now, let us see… ah. A diversion ditch nobody has thought about in forty years. Isn’t she lovely?”",
+      "knowledge": "His old survey shows a capped spring channel passing under the east side of the pond; the cap was meant to be turned towards a forest diversion ditch. He loves telling how he fell through a snowdrift into that very ditch as a boy and came out wearing a frog on his hat.",
+      "secret": "He kept the original survey folded inside a Christmas songbook because he feared it would get damp in the shed.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Tomas Vale is a retired canal surveyor, patient and observant, and never happier than when someone asks him about a map. He has been quietly hoping for about forty years that someone would ask about the village drains. He starts every answer with a thoughtful “now, let us see.”",
+      "wants": "Tomas wants his knowledge of the village’s waterways to be useful and hopes the friends will have time to hear him out.",
+      "look": {
+        "kind": "human",
+        "primary": "#6C597D",
+        "secondary": "#E6D2A4",
+        "accessory": "top-hat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Bandit",
+    "pranks": [
+      "Leaves a tiny trail of tinsel leading to a very ordinary snow shovel.",
+      "Switches two cocoa mugs so one has a marshmallow shaped like a duck.",
+      "Adds a paper crown to the rink’s warning sign, then insists it looks more official."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The First Fissure",
+      "zone": "lake",
+      "locationName": "Bellweather Pond Rink",
+      "ambience": "morning",
+      "event": "Frost feathers the rink boards, and a crooked crack cuts across the painted snowflake at centre ice. Three silver bubbles rise through it, pop, and leave the unmistakable smell of warm pennies. Mara rings the little warning bell; somewhere behind the cocoa stall, someone says, “That was not in rehearsal.”",
+      "goal": "Inspect the first fissure and gather clues around Bellweather Pond Rink.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Shed-Row Search",
+          "kind": "hidden",
+          "story": "The rink shed is a happy disaster of spare skates, ribbon, and last year’s enormous cardboard moon. Mara wants the lantern and anything else that looks out of place before the ice is inspected, including one striped scarf that is suspiciously warm and damp, as if it spent the night on the eastern bank.",
+          "instructions": "Search the cluttered room and collect the named objects. Find at least five of the six items to win.",
+          "winText": "Find at least five of the six listed objects tucked among the shed clutter.",
+          "scale2": "For two players, highlight one object and allow extra search time.",
+          "scale6": "For six players, split into two search teams and require all six objects in a shorter timer.",
+          "meterReward": 10,
+          "why": "The rink shed is packed with show supplies and clutter. Search it before inspecting the ice.",
+          "data": {
+            "room": "Rink Keeper’s Shed",
+            "items": [
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "blue lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "loose skate blade",
+                "asset": "gear"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "striped scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "pocket compass",
+                "asset": "compass"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Where the Crack Began",
+          "kind": "riddle",
+          "story": "Mara traces the fissure with a mitten, then stops at one of the painted lines, frowning. The shed note is smudged, but its little rhyme is still legible.",
+          "instructions": "Read the riddle and type the place it describes. A close synonym is accepted.",
+          "winText": "Name the spot on the rink where the crack began.",
+          "scale2": "For two players, reveal the first line of the riddle after a short pause.",
+          "scale6": "For six players, each teammate suggests one answer before the group locks in.",
+          "meterReward": 8,
+          "why": "Mara’s rhyme points the group towards the part of the rink where the first crack began.",
+          "data": {
+            "riddle": "Where skaters turn and lanterns gleam, / I mark the rink’s wide, frozen seam. / Not north or west, but where dawn’s light shines— / Find the first crack beside these lines.",
+            "answer": "east line",
+            "accept": [
+              "east line",
+              "eastern line",
+              "east side",
+              "eastern side",
+              "eastern blue line",
+              "east blue line",
+              "the eastern blue line",
+              "the east line"
+            ],
+            "hint": "Think of the direction where morning light arrives."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Fissure Count",
+          "kind": "count",
+          "story": "From the bank, the cracks look like a scattered silver web. Pip swears there are “loads,” but she also once counted one snowman as three people.",
+          "instructions": "Count the glowing fissure marks in the rink scene and enter the total. Ignore the loose ice shards.",
+          "winText": "Count every distinct glowing fissure.",
+          "scale2": "For two players, make the fissures brighter and leave the scene up longer.",
+          "scale6": "For six players, split the rink into sections and use a shorter timer.",
+          "meterReward": 8,
+          "why": "Counting the separate fissures gives the friends a clearer sense of how much of the rink needs attention.",
+          "data": {
+            "asset": "crystal",
+            "decoy": "shard",
+            "question": "How many separate glowing fissures cross the rink?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The first crack began beside the eastern blue line. Warm bubbles and a penny-like mineral smell rise through it; a lantern was seen bobbing on the eastern bank.",
+      "twist": "At dusk another fissure opens beside the same blue line. Its edges are wet rather than shattered, and a thin warm trickle is running towards the shore. Mara looks at it for a long moment and says, “That’s not ice behaving. There.”",
+      "vote": {
+        "question": "How should the friends investigate before the ice gets worse?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Inspect the eastern bank together",
+            "outcome": "The group finds fresh marks in the snow and agrees to bring a lantern tomorrow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to close the whole rink tonight",
+            "outcome": "The rink is safely roped off, though the sudden announcement disappoints the eager skaters.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Hold a tiny crack-naming ceremony",
+            "outcome": "Pip solemnly knights one fissure with a cocoa spoon. Everyone laughs, but the ceremony slows the inspection.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Warm Water Below",
+      "zone": "lake",
+      "locationName": "The Eastern Bank and Blue Line",
+      "ambience": "fog",
+      "event": "A pearly fog hugs the pond, and every lantern halo doubles in the mist. Under the snow by the eastern bank, the ground feels warm enough to soften a mitten; a narrow runnel threads towards the rink. Tomas arrives with a rolled survey map and a face that says he has been waiting years to be asked about pipes.",
+      "recap": "Bellweather’s rink started blowing bubbles that smelled of warm pennies. The friends turned out the shed, which gave up a lantern and a strangely warm striped scarf, worked out from Mara’s rhyme where the crack began and counted every glowing fissure. At dusk a warm trickle came out of the newest crack and ran off towards the shore.",
+      "goal": "Investigate the eastern bank and learn what is bringing warmth beneath the ice.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Dig for the Spring Sample",
+          "kind": "dig",
+          "story": "The bank is dusted with fresh snow, hiding the shallow places where warm water has softened the crust. Ollie marks a safe patch and asks the group to find the sample bottle buried nearby.",
+          "instructions": "Tap snow tiles on the grid to uncover the spring-water treasure while avoiding hidden hazards. Find the treasure to win.",
+          "winText": "Uncover the spring-water sample bottle.",
+          "scale2": "For two players, use fewer hazards and reveal one safe tile.",
+          "scale6": "For six players, use the full grid and assign each teammate a row to search.",
+          "meterReward": 12,
+          "why": "Finding a spring-water sample gives the friends something concrete to examine as they follow the warmth along the bank.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "potion",
+            "treasureName": "Spring-water sample bottle",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Warmth Beneath the Ice",
+          "kind": "quiz",
+          "story": "Ollie lines up the sample, the survey map, and a very offended kettle. The clues point to a natural spring channel, not a fire or a hidden heater.",
+          "instructions": "Answer the four inspection questions using the clues found so far. Choose one answer for each; pass at least three to win.",
+          "winText": "Answer at least three of the four inspection questions correctly.",
+          "scale2": "For two players, show the relevant clue beside each question and allow another attempt.",
+          "scale6": "For six players, divide into pairs and let each pair answer two questions before comparing.",
+          "meterReward": 12,
+          "why": "The sample and Tomas’s survey can help the group make sense of the warmth beneath the rink.",
+          "data": {
+            "questions": [
+              {
+                "q": "What is rising through the cracks?",
+                "options": [
+                  "Warm spring water",
+                  "Cocoa",
+                  "Lamp oil",
+                  "Melted candle wax"
+                ],
+                "answer": 0,
+                "explain": "The water is warm, bubbly, and smells of minerals."
+              },
+              {
+                "q": "Where did the first crack appear?",
+                "options": [
+                  "By the western gate",
+                  "At the eastern blue line",
+                  "Under the stage",
+                  "Beside the market"
+                ],
+                "answer": 1,
+                "explain": "The first fissure began at the eastern blue line."
+              },
+              {
+                "q": "What does the water smell like?",
+                "options": [
+                  "Peppermint",
+                  "Pine smoke",
+                  "Warm pennies",
+                  "Orange peel"
+                ],
+                "answer": 2,
+                "explain": "Mara noticed a penny-like mineral smell."
+              },
+              {
+                "q": "What does Tomas’s old survey show beneath the pond?",
+                "options": [
+                  "A sealed spring channel",
+                  "A forgotten tunnel to the market",
+                  "A buried bell tower",
+                  "A second skating rink"
+                ],
+                "answer": 0,
+                "explain": "The survey marks a capped spring channel beneath the east side."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Match the Evidence",
+          "kind": "match",
+          "story": "The group lays out the day’s evidence on a dry board, with mugs carefully kept away from the map. Each clue belongs to the place where it was found.",
+          "instructions": "Drag each evidence item to its matching discovery location. Match all four pairs to win.",
+          "winText": "Match all four pieces of evidence to the places they were found.",
+          "scale2": "For two players, reveal one completed pair as an example.",
+          "scale6": "For six players, make two teams race to complete different halves of the board.",
+          "meterReward": 10,
+          "why": "Matching each discovery to its location helps the friends keep the growing collection of evidence straight.",
+          "data": {
+            "theme": "Evidence and discovery places",
+            "pairs": [
+              {
+                "a": "Bubbly mineral water",
+                "b": "Eastern blue-line crack"
+              },
+              {
+                "a": "Warm softened snow",
+                "b": "Eastern bank"
+              },
+              {
+                "a": "Old spring-channel survey",
+                "b": "Tomas’s map tube"
+              },
+              {
+                "a": "Scalloped cart tracks",
+                "b": "Shore path"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The warmth comes from a spring channel beneath the eastern side of the rink. Tomas’s old survey shows it was meant to be capped and diverted towards a forest ditch; the scalloped tracks on the bank come from a snow-cannon cart on a lantern errand, not from anything that caused the leak.",
+      "twist": "A test shows the spring is flowing harder than yesterday. Ollie finds a handwheel beneath a timber cover and says the old channel can still be redirected—if the correct valves are opened in order.",
+      "vote": {
+        "question": "What should the group do before attempting the valve work?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use Tomas’s survey to mark the diversion route",
+            "outcome": "Tomas lays the map flat beneath a lantern and marks the forest ditch in blue pencil.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to explain the cart tracks",
+            "outcome": "Pip admits borrowing the snow-cannon cart for a lantern; the tracks are cleared up, if not her blush.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Nettle inspect the handwheel",
+            "outcome": "Nettle honks at it, steals a glove, and contributes no useful plumbing advice.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Turn the Warmth Away",
+      "zone": "forest",
+      "locationName": "Pine-Ditch Valve House",
+      "ambience": "afternoon",
+      "event": "The survey leads through snowy pines to a squat valve house whose roof wears a cap of fresh powder. Inside, the pipes tick softly, and a faded chime diagram hangs beside three handwheels. Ollie recognises the old marks and whispers, “Right, team—let’s not accidentally give the pond a hot bath.”",
+      "recap": "In the fog on the eastern bank the friends dug up a spring-water sample, quizzed a very offended kettle and matched each clue to where it had been found. Tomas’s old survey showed a forgotten spring channel, and Ollie found a handwheel that might still steer it away.",
+      "goal": "Use the valve house clues to route the spring safely towards the forest ditch.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Route the Spring",
+          "kind": "route",
+          "story": "The inlet pipe must connect to the forest diversion ditch, not the rink branch. The valve-house diagram shows the safe path through the old channel.",
+          "instructions": "Rotate or slide the path tiles to connect the spring inlet to the forest ditch. Complete the route to win.",
+          "winText": "Connect the spring inlet to the forest diversion ditch while keeping the rink branch disconnected.",
+          "scale2": "For two players, start with one corner tile already oriented correctly and allow more moves.",
+          "scale6": "For six players, split into two teams; each team routes a section, then join the paths.",
+          "meterReward": 14,
+          "why": "The valve-house route needs to send the spring away from the rink and towards the forest diversion ditch.",
+          "data": {
+            "gridSize": 5,
+            "from": "Spring inlet",
+            "to": "Forest diversion ditch"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Redirecting Mixture",
+          "kind": "mix",
+          "story": "A chalk note in the valve house says, “Keep it cool, keep it clear, keep it out of the pond.” The right tools are on Ollie’s bench, mixed with several things that would make the whole job much less sensible.",
+          "instructions": "Choose the two things that would actually let the crew find and turn the diversion valve. Select both correct items to win.",
+          "winText": "Select exactly the two useful items; avoid the tempting but irrelevant objects.",
+          "scale2": "For two players, highlight one correct item after a short pause.",
+          "scale6": "For six players, each teammate argues for one choice, then the group submits two.",
+          "meterReward": 10,
+          "why": "The friends need the right planning aid and tool to work out how to redirect the water.",
+          "data": {
+            "prompt": "Choose the two things that let you find and turn the correct diversion valve.",
+            "clue": "Tomas’s survey marks the forest ditch, and the brass key from Mara’s shed fits the old handwheel lock. Cocoa, ribbon, and a lantern cannot redirect water.",
+            "ingredients": [
+              {
+                "name": "Tomas’s survey map",
+                "asset": "map",
+                "correct": true
+              },
+              {
+                "name": "Brass valve key",
+                "asset": "key",
+                "correct": true
+              },
+              {
+                "name": "Cocoa thermos",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "Red show ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "Decorative lantern",
+                "asset": "lantern",
+                "correct": false
+              },
+              {
+                "name": "Pinecone for luck",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Valve Chime Sequence",
+          "kind": "sequence",
+          "story": "Three little chimes hang over the handwheels: low, middle, high. Tomas says the old crews used their pattern as a reminder of which valve to open first.",
+          "instructions": "Listen to the growing chime pattern and repeat it in order. Complete three rounds to win.",
+          "winText": "Repeat the chime sequence correctly through all three rounds.",
+          "scale2": "For two players, use two rounds and replay each pattern once.",
+          "scale6": "For six players, let each teammate take a turn repeating one round, with a shorter replay pause.",
+          "meterReward": 14,
+          "why": "The chime pattern offers the valve-house crew a reminder of the order for the handwheels.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The safe route is from the spring inlet through the locked handwheel and out to the forest diversion ditch. The valve order is marked by the three-chime pattern: low, middle, high.",
+      "twist": "The handwheel turns with a groan and the warm flow changes direction. For the first time, the crack stops widening—but the rink is still too soft for skating, and the snow cover has gone thin.",
+      "vote": {
+        "question": "How should the friends prepare the rink for refreezing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the snow cannon to the rink at dawn",
+            "outcome": "Mara reserves the cannon and lays out snow baskets for a careful, even covering.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask the market to save clean snow for the rink",
+            "outcome": "Pip organises a cheerful snow collection with more ribbons than strictly required.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Test the ice with a dramatic group stomp",
+            "outcome": "The group does one tiny stomp on the shore; everyone agrees this is not a scientific method.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Blanket of Snow",
+      "zone": "market",
+      "locationName": "Lantern Row Snow-Cannon Yard",
+      "ambience": "blizzard",
+      "event": "A brisk flurry turns the market square into a swirl of scarves, snow baskets, and flying paper labels. Pip has polished the snow cannon until it shines like a wedding cake, while Mara insists it is a machine, not a centrepiece. The diverted spring runs quietly towards the forest, but the rink needs an even layer of fresh snow to seal and chill its surface.",
+      "recap": "Out in the pines, at the old valve house, the friends routed the spring towards the forest ditch, picked the right tools from Ollie’s bench and chimed the valves open low, middle, high. The handwheel turned with a groan and the cracks stopped spreading, but the rink was still too soft to skate on.",
+      "goal": "Prepare an even layer of clean snow to help the rink chill and seal.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Snow-Cannon Catch",
+          "kind": "catch",
+          "story": "Fresh snow tumbles from the market’s powder chute while warm droplets drift up from the last damp equipment. The cannon needs snow, not splashy spring water.",
+          "instructions": "Catch falling snowflakes and avoid warm-water droplets for 45 seconds. Catch at least 12 snowflakes to win.",
+          "winText": "Catch 12 snowflakes without collecting warm-water droplets.",
+          "scale2": "For two players, use a slower fall speed and a longer timer.",
+          "scale6": "For six players, split into two catcher teams and increase the snowball target to 18.",
+          "meterReward": 14,
+          "why": "The snow cannon needs a supply of clean snow while the crew keeps warm water out of the load.",
+          "data": {
+            "catchItem": "snowflake",
+            "avoidItem": "potion",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Prepare the Cannon",
+          "kind": "sort",
+          "story": "Mara makes the crew rehearse the snow-cannon setup on a chalkboard before anyone touches the real levers. Her rules: nothing goes in the hopper until the snow is gathered, nobody aims an empty cannon, and nobody smooths a cover that hasn’t been fired yet.",
+          "instructions": "Put the five preparations in working order, from collecting snow to finishing the rink cover, following Mara’s chalkboard rules.",
+          "winText": "Complete all five preparation steps in the described order.",
+          "scale2": "For two players, show the next step’s icon after a few seconds.",
+          "scale6": "For six players, assign one step to each teammate and arrange them together.",
+          "meterReward": 10,
+          "why": "A careful preparation order helps the friends plan an even covering for the rink.",
+          "data": {
+            "prompt": "Order the steps from collecting snow to finishing the rink cover.",
+            "items": [
+              "Gather clean snow",
+              "Load the cannon hopper",
+              "Aim towards the rink",
+              "Fire an even snow curtain",
+              "Smooth the cover across the ice"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Aim the Cooling Blast",
+          "kind": "cipher",
+          "story": "A folded instruction card is tucked under the cannon’s brass sight. Its letters have been scrambled by a damp mitten, but the short message is still readable once decoded.",
+          "instructions": "Decode the message using the cipher hint. Type the words in their original order.",
+          "winText": "Decode the full instruction.",
+          "scale2": "For two players, reveal one decoded letter after a short pause.",
+          "scale6": "For six players, split the cipher into two halves and combine the answers.",
+          "meterReward": 12,
+          "why": "The instruction card’s message helps the crew decide where to begin the cooling work.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "AIM EAST BANK",
+            "hint": "Read each word backward; the message tells the crew where the final cooling blast should begin."
+          }
+        }
+      ],
+      "clue": "The snow cannon must aim from the eastern bank and spread an even cover across the rink. With the spring diverted, clean snow will help the surface freeze without trapping warm water underneath.",
+      "twist": "The cannon lays a bright white blanket over the pond. At twilight, the cracks fade to hairlines beneath the snow; Mara taps the boards twice and announces that the ice will be ready for a careful show tomorrow.",
+      "vote": {
+        "question": "What should the friends add to the final rink preparations?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark a safe skating route with lanterns",
+            "outcome": "Warm lantern light traces the show’s path without touching the ice.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Invite the whole village to bring cocoa",
+            "outcome": "The cocoa queue becomes longer than the skating line, which everyone agrees is excellent.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Give the snow cannon a victory name",
+            "outcome": "Pip christens it “The Powder Puff”; the cannon seems pleased, though it remains a cannon.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Show Goes On",
+      "zone": "hall",
+      "locationName": "Bellweather Winter Celebration Hall and Rink",
+      "ambience": "aurora",
+      "event": "Green and gold aurora ribbons ripple above the rink, and lanterns sway along the boards. The surface gleams smooth beneath its fresh snow blanket; the eastern fissure is sealed, the spring is safely diverted, and every friend has a place in the skating line. Nettle wears a borrowed scarf like a parade sash, while Pip insists the snow cannon deserves a front-row seat.",
+      "recap": "In a whirling market blizzard the friends caught clean snow for the cannon, rehearsed Mara’s five-step setup, and decoded the aiming card. The cannon laid a bright white blanket over the pond, the cracks faded to hairlines, and Mara tapped the boards twice: ready, carefully, for tomorrow.",
+      "goal": "Welcome the village and bring your Christmas skating show to life.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Rinkside Chant",
+          "kind": "rhythm",
+          "story": "Before the first glide, the friends lead the crowd in a simple chant to keep their skating turns together. The rink bells answer from the boards, bright as little stars.",
+          "instructions": "Tap along with the beat of the chant “Lanterns Glow, Friends Glide.” Hit at least 10 of the 12 beats to win.",
+          "winText": "Tap in time with at least 10 beats.",
+          "scale2": "For two players, slow the beat and allow one extra practice listen.",
+          "scale6": "For six players, split into two groups that alternate beats and use a slightly faster tempo.",
+          "meterReward": 12,
+          "why": "A shared chant helps the friends and crowd find a lively rhythm before the skating begins.",
+          "data": {
+            "song": "Lanterns Glow, Friends Glide",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Lantern Emblem",
+          "kind": "sketch",
+          "story": "The performers want a bright emblem to carry at the head of the skating line. Tomas suggests drawing a lantern with a star-shaped glow, while Nettle attempts to inspect the pencils with her beak.",
+          "instructions": "Draw a lantern emblem for the skating show. The judge looks for a lantern body, a handle, a warm glow or rays, and a star detail.",
+          "winText": "Create a clear lantern emblem with a handle, glowing light, and a star.",
+          "scale2": "For two players, allow a few extra seconds and show a simple lantern silhouette guide.",
+          "scale6": "For six players, draw in pairs and combine the best details into one shared emblem.",
+          "meterReward": 10,
+          "why": "The performers need a bright emblem to carry at the head of their skating line.",
+          "data": {
+            "subject": "A bright lantern emblem for the skating performers",
+            "features": [
+              "lantern body",
+              "visible handle",
+              "glowing rays or warm light",
+              "star detail"
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Welcome Toast",
+          "kind": "pitch",
+          "story": "The village gathers in the hall, where wool socks steam gently near the stove and the windows sparkle with frost. The friends take the stage to welcome everyone to the Christmas skating show.",
+          "instructions": "Write a cheerful toast welcoming the town to the show. Mention friendship and the repaired rink, in at least 12 words.",
+          "winText": "Deliver a warm toast that welcomes the crowd and celebrates the friends’ teamwork.",
+          "scale2": "For two players, let each person contribute one sentence to a shared toast.",
+          "scale6": "For six players, have each teammate add one short line before the group reads it aloud.",
+          "meterReward": 15,
+          "why": "A warm welcome gives the friends a chance to celebrate the Christmas show together with the village.",
+          "data": {
+            "prompt": "Welcome the town to the Christmas skating show and celebrate the friends who helped save the rink.",
+            "criteria": "The toast warmly welcomes the town, mentions friendship or teamwork, and celebrates the skating show or repaired rink.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The mystery is solved: the cracks came from a shifted natural spring channel beneath the eastern rink. Nobody sabotaged the ice; the old diversion valve had simply failed to guide the warm water away. The friends’ careful rerouting and snow-cannon blanket made the rink safe again.",
+      "twist": "The show opens with a wobble, then a graceful turn, then an unexpected goose-shaped glide from Nettle. And now the striped scarf makes sense: it’s Pip’s. She dropped it on the bank during her lantern errand, right above the warm spring, and that was why it was so warm and damp in the shed. Nettle had pinched it, of course. Pip lets her keep it. The crowd cheers as the friends circle under the aurora, and the snow cannon lets off a dignified little puff of leftover powder from its seat by the boards.",
+      "vote": {
+        "question": "How should the friends close the celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Skate one final group circle",
+            "outcome": "Everyone joins hands for a slow, lantern-lit lap around the rink.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Raise cocoa mugs to the repair crew",
+            "outcome": "Mara makes a toast, Ollie names the mugs, and Pip gives the snow cannon a marshmallow.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Give Nettle the first encore bow",
+            "outcome": "Nettle honks, bows by accident, and receives the loudest applause of the evening.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the spring safely diverted, the rink frozen again and Rinkside Cheer at 70 or higher, the friends skate beneath the aurora. Tomas finally gets asked about the village drains and talks for twenty happy minutes. The Christmas skating show becomes a village tradition, and Nettle keeps the scarf.",
+    "softLoseText": "The rink is safe, but the ice needs one more night, so the show becomes a cosy lantern-lit gathering on the shore: cocoa, skates on dry ground, and Pip playing the emergency harmonica. Everyone promises to try again once the ice has had one more freeze."
+  },
+  "rewards": [
+    "Lantern-Glow Skate Trail cosmetic",
+    "Pip’s Powder Puff snow-cannon badge",
+    "Nettle’s Striped Scarf avatar accessory",
+    "Bellweather Friends-on-Ice group photo frame"
+  ]
+}

@@ -1,0 +1,21 @@
+# Dev Postgres for Frostbound. Usage: POSTGRES_PASSWORD=... docker compose up -d
+# Then backend/.env: DATABASE_URL=postgres://frostbound:${POSTGRES_PASSWORD}@127.0.0.1:5433/frostbound
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    mem_limit: 384m
+    ports: ["127.0.0.1:5433:5432"]
+    environment:
+      POSTGRES_USER: frostbound
+      POSTGRES_DB: frostbound
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=30", "-c", "work_mem=4MB", "-c", "fsync=on", "-c", "maintenance_work_mem=32MB", "-c", "effective_cache_size=256MB"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U frostbound -d frostbound"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+volumes:
+  pgdata:

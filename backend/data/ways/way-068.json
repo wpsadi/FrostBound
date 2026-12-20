@@ -1,0 +1,807 @@
+{
+  "id": 68,
+  "title": "The Hollow Beneath Hearthlake",
+  "theme": "dark",
+  "tagline": "A name was buried in the ice. Your friends will bring it back into the light.",
+  "setting": {
+    "name": "Hearthlake Gathering",
+    "description": "A close-knit circle of friends meets each winter at Hearthlake, where a timber lodge overlooks a frozen lake and an old clock tower. Beneath the lake lies a sealed prison from the town’s forgotten past; its candlelit feast hall is where the friends plan to celebrate Christmas together."
+  },
+  "hook": "On the first night of the friends’ Christmas gathering, a bell rings beneath the frozen lake—though the old prison below it has been sealed for centuries. Frost crawls up the lodge windows, and five familiar faces vanish from the portrait on the prison’s door, leaving one name visible: Elian Voss. The friends discover that Elian was wrongly imprisoned long ago, and that the old enchantment is stirring again. They have five days to uncover the truth, open the cell, and bring Elian back before their Christmas feast becomes a very chilly vigil.",
+  "premise": {
+    "who": "You and your friends gather at Hearthlake each winter to celebrate Christmas in a timber lodge beside a frozen lake, with the old clock tower watching over your candlelit feast. On your first night, a bell answers from beneath the ice.",
+    "stakes": "If the old enchantment tightens again, Elian’s name may stay buried and your Christmas gathering could have one very chilly empty chair. No one is lost forever, but the truth—and a friend’s welcome home—hang in the balance.",
+    "goal": "Over five days, follow the bell’s trail, uncover what happened to Elian, and open the sealed prison. Then restore the record and bring everyone together for the Christmas feast."
+  },
+  "cast": [
+    {
+      "name": "Elian Voss",
+      "who": "A name left visible on the prison door, Elian is the person at the heart of the friends’ search—kept safe in an enchanted winter sleep beneath the lake all this time— and the old story waiting to be set right."
+    }
+  ],
+  "palette": {
+    "sky": "#10152E",
+    "accent": "#7665B5",
+    "glow": "#65E6D0"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once each day, read the frost’s faint impressions for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who enjoy spotting details and nudging a stuck team.",
+      "storyRole": "You’re the friend who notices what candlelight nearly misses: a frost curl, a faint impression, a detail everyone else stepped past. That patient eye matters when the old enchantment leaves the smallest signs."
+    },
+    {
+      "id": "tea-room-listener",
+      "name": "Tea-Room Listener",
+      "ability": "Once each day, ask three extra questions of the local characters.",
+      "abilityKind": "chatter",
+      "emoji": "🫖",
+      "bestFor": "Friends who like talking to everyone and collecting small truths.",
+      "storyRole": "You’re the friend who can make a quiet conversation feel like a warm seat by the hearth. Your knack for asking one more thoughtful question helps the group get to know the people around Hearthlake."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once each day, share a cosy cocoa break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who want to keep the group’s spirits high.",
+      "storyRole": "You’re the friend who knows that cocoa, a pause, and a kind word can steady a room full of worried faces. Keeping spirits warm matters when the lake fog turns every whisper dramatic."
+    },
+    {
+      "id": "keepsake-keeper",
+      "name": "Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Friends who like organising evidence and comparing details.",
+      "storyRole": "You’re the group’s careful collector, saving the little details that might otherwise vanish into snow or hurried conversation. Your notes help everyone keep the same story in view."
+    },
+    {
+      "id": "bell-keeper",
+      "name": "Bell Keeper",
+      "ability": "Double the Hearthglow reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends who love timing, patterns, and a little showmanship.",
+      "storyRole": "You’re the friend who hears the pattern hiding inside a jingle and is always ready to lead the next beat. That showmanship is handy around old bells, lively feet, and a hall full of friends."
+    },
+    {
+      "id": "trail-scout",
+      "name": "Trail Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Friends who enjoy searching quickly and noticing what others miss.",
+      "storyRole": "You’re the friend who spots the useful path through drifts, clutter, and a forest full of suspiciously similar pine trees. Your quick eye helps the group search without leaving anyone behind."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-quill",
+      "name": "Mara Quill",
+      "title": "Clock-Tower Archivist",
+      "personality": "Patient, wry, and secretly delighted by a well-organised shelf.",
+      "speechStyle": "Precise sentences; often says, “Let the record show…”",
+      "knowledge": "Knows the tower ledgers and can explain the old arrest timeline.",
+      "secret": "She has been quietly correcting the archive’s dates for years, afraid the town would dismiss her as fussy.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Precise as a ruler laid across a page, Mara Quill keeps the Clock-Tower records and meets the friends among shelves of cold paper and lamplight. “Let the record show,” she says, even about tea.",
+      "wants": "This Christmas, Mara wants the old records treated carefully and the town’s story told with care.",
+      "look": {
+        "kind": "human",
+        "primary": "#324B75",
+        "secondary": "#D5C8A0",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tovin-bramble",
+      "name": "Tovin Bramble",
+      "title": "Retired Trail Warden",
+      "personality": "Boisterous, tender-hearted, and prone to telling a story twice if it has a good ending.",
+      "speechStyle": "“By my boots!” and lots of cheerful asides.",
+      "knowledge": "Remembers the old trail and the arrest party’s route.",
+      "secret": "He once lost his own boots in a snowdrift and blamed a pinecone; he is embarrassed that the story became local folklore.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Tovin Bramble, the retired Trail Warden, knows the friends through Hearthlake’s winter trails; his stories often arrive with a cheerful “By my boots!” and an encore.",
+      "wants": "He hopes the old trails stay safe and that this Christmas brings a good ending worth telling twice.",
+      "look": {
+        "kind": "human",
+        "primary": "#456B55",
+        "secondary": "#C77D5B",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "title": "Market Bellmaker",
+      "personality": "Inventive, theatrical, and a little too fond of testing prototypes indoors.",
+      "speechStyle": "Rhymes when excited; ends explanations with “Ta-da-ish!”",
+      "knowledge": "Recognises the prison’s old bell-signals and their sequence.",
+      "secret": "They made a tiny bell that rings whenever someone tells a fib. It rings at inconvenient times, including during dinner.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the shuttered market, Nix makes bells and turns any explanation into a small performance, sometimes ending with “Ta-da-ish!” The friends can count on a tune, and possibly a prototype.",
+      "wants": "Nix wants their bells to bring a little wonder to Christmas without startling anyone’s cocoa out of its cup.",
+      "look": {
+        "kind": "elf",
+        "primary": "#705CA6",
+        "secondary": "#A7E8D7",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "auntie-vela-sorn",
+      "name": "Auntie Vela Sorn",
+      "title": "Keeper of the Hearthlake Guesthouse",
+      "personality": "Warm, practical, and impossible to surprise with a missing mitten.",
+      "speechStyle": "Softly commanding; calls everyone “dear heart.”",
+      "knowledge": "Knows which families kept the old prison keys and which Christmas traditions were altered afterward.",
+      "secret": "She has been saving the best cinnamon rolls for a surprise welcome-back feast, and keeps denying it with powdered sugar on her sleeve.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Auntie Vela Sorn runs the Hearthlake Guesthouse and welcomes the friends with a practical eye for cold hands and missing mittens. She calls everyone “dear heart.”",
+      "wants": "She wants every guest warm, well-fed, and comfortably settled for the Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#8B4D52",
+        "secondary": "#F2D5A5",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Clock-Tower Magpie",
+      "personality": "Nosy, clever, and very proud of shiny things that are not necessarily his.",
+      "speechStyle": "Repeats the last interesting word, then adds “mine?”",
+      "knowledge": "Saw someone carrying a crooked staff near the lake years ago; remembers a silver brooch and a cloak with a torn hem.",
+      "secret": "He has collected exactly seven teaspoons from the guesthouse and insists this is an important archive.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Pip is the Clock-Tower Magpie, a clever, nosy bird the friends know around the tower. He repeats the most interesting word, then asks “mine?” with bright-eyed confidence.",
+      "wants": "Pip would like Christmas to include plenty of shiny things and, ideally, a few teaspoons nobody is using.",
+      "look": {
+        "kind": "animal",
+        "primary": "#30343D",
+        "secondary": "#9DDAD2",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "Descendant of the Old Magistrate",
+      "personality": "Guarded, conscientious, and more afraid of family shame than he admits.",
+      "speechStyle": "Formal at first; slips into plain, earnest speech when pressed.",
+      "knowledge": "Knows his ancestor signed Elian’s conviction, but has been taught the case was settled fairly.",
+      "secret": "He has the original silver-brooch clasp and hid it, believing it connected his family to the injustice.",
+      "knowsFromDay": 4,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Oren Vale is a descendant of the Old Magistrate, and the friends meet him among the market’s shuttered stalls. He begins formally, though earnest plain speech soon peeks through.",
+      "wants": "This Christmas, Oren worries about his family’s place in the town’s history and wants to find a thoughtful way forward.",
+      "look": {
+        "kind": "human",
+        "primary": "#51466F",
+        "secondary": "#B9C7D8",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jinglefoot Friend",
+    "pranks": [
+      "Leaves a trail of tiny paper snowflakes leading to the cocoa tin, then claims the tin was “clearly following them.”",
+      "Switches one friend’s portrait with a drawing of a very dignified potato wearing a scarf.",
+      "Hides a bell inside a cushion so it gives a polite jingle whenever someone sits down."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Bell Under the Ice",
+      "zone": "lake",
+      "locationName": "The Blueglass Prison",
+      "ambience": "fog",
+      "event": "At dusk, the friends’ lanterns turn the lake fog turquoise, and a bell answers from somewhere below the ice. Frost feathers across the prison’s old entrance as five faces fade from its stone door, leaving only the name ELIAN VOSS. From beneath the lake comes a soft, unmistakable knock—three taps, a pause, then one more.",
+      "goal": "Follow the bell beneath the lake and explore the Blueglass Prison entrance.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Passage of Turning Ice",
+          "kind": "route",
+          "story": "A narrow entrance has opened in the lake ice, revealing a passage whose frozen floor is made of sliding, turning stone tiles. The barred cell lies below, and the way down is blocked until the passage connects.",
+          "instructions": "Rotate or slide the tiles to link the lake entrance to the cell door.",
+          "winText": "Connect the entrance to the cell door with an unbroken path.",
+          "scale2": "With two players, use a shorter route and allow extra tile adjustments.",
+          "scale6": "With six players, split into small teams to plan sections, then finish one shared route together.",
+          "meterReward": 10,
+          "why": "The turning ice passage is the only way from the lake entrance towards the prison cell.",
+          "data": {
+            "gridSize": 5,
+            "from": "lake entrance",
+            "to": "barred cell"
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Things Left in the Cell",
+          "kind": "hidden",
+          "story": "The chamber is dim, with blue frost on the ceiling and a lantern swinging though there is no wind. Search carefully: someone was held here, and their belongings may still be tucked beneath the ice dust.",
+          "instructions": "Search the cell for the named signs and highlight each one before the lantern’s glow fades.",
+          "winText": "Find at least five of the seven hidden signs.",
+          "scale2": "With two players, reveal one extra object highlight and allow more search time.",
+          "scale6": "With six players, divide the chamber into search areas and add extra clutter objects.",
+          "meterReward": 8,
+          "why": "The dim cell may still hold traces of the person once kept there.",
+          "data": {
+            "room": "A small ice cell: frost-rimed bars, a cracked bench, drifting snow, and a lantern swinging above a frozen drain.",
+            "items": [
+              {
+                "name": "rusted shackle key",
+                "asset": "key"
+              },
+              {
+                "name": "cell key",
+                "asset": "key"
+              },
+              {
+                "name": "nameplate",
+                "asset": "tag"
+              },
+              {
+                "name": "swinging lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "torn scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "frosted book",
+                "asset": "book"
+              },
+              {
+                "name": "broken bell",
+                "asset": "bell"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Guard’s Last Riddle",
+          "kind": "riddle",
+          "story": "A voice in the old guard’s empty post speaks through a dusting of frost. The lock’s iron teeth quiver as if they are listening too.",
+          "instructions": "Read the rhyming riddle and type the object that answers it. A gentle hint is available if you need a nudge.",
+          "winText": "Name the object that turns the frost-sealed lock.",
+          "scale2": "With two players, the hint appears sooner and you may try again without a penalty.",
+          "scale6": "With six players, discuss guesses as a group; each player can offer one answer before the hint appears.",
+          "meterReward": 8,
+          "why": "The guard’s frostbound riddle offers a way to learn what opens the old lock.",
+          "data": {
+            "riddle": "I have teeth but never bite, / I turn a lock from wrong to right. / I’m small enough for one hand’s sway— / What opens stone and bars the way?",
+            "answer": "key",
+            "accept": [
+              "key",
+              "the key",
+              "keys",
+              "a key"
+            ],
+            "hint": "Think of a small metal object that fits a lock."
+          }
+        }
+      ],
+      "clue": "The cell’s nameplate reads ELIAN VOSS. A notch on the key matches a mark on the prison door, and the four-tap knock answers from inside. Collect 2 Memory Shards.",
+      "twist": "When the friends leave, the lake fog briefly forms a tall figure with a crooked staff and a silver glint at its chest. It bows, then dissolves into harmless snowflakes. One prison bell gives a tiny, apologetic jingle.",
+      "vote": {
+        "question": "What should the friends do with the cell key tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it with the group",
+            "outcome": "The key is wrapped in a shared scarf and placed beside the cocoa kettle.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Give it to Mara for safekeeping",
+            "outcome": "Mara logs the key carefully, then labels the box “Not a teaspoon.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Try the key in every lock at once",
+            "outcome": "The friends cause a harmless chorus of clanks and discover three cupboards full of mittens.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Ink Beneath the Dust",
+      "zone": "tower",
+      "locationName": "The Clock-Tower Records Room",
+      "ambience": "night",
+      "event": "The clock tower’s dusty records room smells of cold paper, lamp oil, and the cinnamon roll Mara swears she is not eating. A ledger opens by itself to a page dated centuries ago, its ink rearranging into a message whenever the clock strikes. Mara taps the margin and says, “Let the record show: this page was never meant to be forgotten.”",
+      "recap": "A bell rang beneath the frozen lake, and the prison door left Elian Voss’s name visible. The friends reached the cell and began following the signs left behind there.",
+      "goal": "Examine the Clock-Tower records and test the old conviction against the dates.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Ledger in Winter Code",
+          "kind": "cipher",
+          "story": "The ledger’s message has been scrambled by an old letter-shifting charm. Its meaning may name the person the records tried to erase.",
+          "instructions": "Decode the message with the cipher hint (a simple letter scramble). Enter it in uppercase.",
+          "winText": "Decode the ledger’s three-word message.",
+          "scale2": "With two players, provide the hint immediately and allow extra attempts.",
+          "scale6": "With six players, split into decoding pairs and compare solutions before submitting.",
+          "meterReward": 12,
+          "why": "The ledger’s winter code may reveal what the town’s records say about Elian.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "ELIAN WAS FRAMED",
+            "hint": "Each letter has been shifted three places forward; move each coded letter three places back."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Warden’s Timeline",
+          "kind": "sort",
+          "story": "Loose entries flutter around the room like pale moths, refusing to settle until the events are put in order. The rule is simple: follow the dates from earliest to latest.",
+          "instructions": "Drag the ledger entries into order using the dates and the stated rule.",
+          "winText": "Place the dated entries from earliest to latest.",
+          "scale2": "With two players, show the dates more clearly and allow extra time.",
+          "scale6": "With six players, assign one or two entries to each player, then assemble the full timeline.",
+          "meterReward": 8,
+          "why": "Putting the dated entries in order lets the friends see how the case unfolded.",
+          "data": {
+            "prompt": "Put these entries in date order, earliest to latest. Where two entries share a winter, remember the key had to go missing before anyone could be accused of taking it.",
+            "items": [
+              "Winter 214: Elian repairs the tower bell.",
+              "Winter 215: The prison key is reported missing.",
+              "Winter 215: Elian is accused before the key is found.",
+              "Winter 216: A later note records the key in Magistrate Vale’s desk."
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "A Case Against the Case",
+          "kind": "quiz",
+          "story": "Mara reads aloud from the ledger while the friends gather around a table whose legs are all different lengths. The records give enough facts to test the old conviction—but not enough to excuse it.",
+          "instructions": "Answer using the ledger and the archivist’s clues.",
+          "winText": "Answer at least 3 of 4 questions correctly.",
+          "scale2": "With two players, provide one optional reread of the relevant record before each answer.",
+          "scale6": "With six players, discuss each question as a group and keep one shared answer sheet.",
+          "meterReward": 10,
+          "why": "The archivist’s records give the group a chance to question the old case carefully.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did Elian repair before the accusation?",
+                "options": [
+                  "The tower bell",
+                  "A market stall",
+                  "A lake boat",
+                  "The prison bars"
+                ],
+                "answer": 0,
+                "explain": "The ledger says Elian repaired the tower bell in Winter 214."
+              },
+              {
+                "q": "When was the key recorded in Magistrate Vale’s desk?",
+                "options": [
+                  "Before Elian was accused",
+                  "After Elian was accused",
+                  "Before Elian repaired the bell",
+                  "The record gives no date"
+                ],
+                "answer": 1,
+                "explain": "The later note places it in the desk in Winter 216, after the accusation in Winter 215."
+              },
+              {
+                "q": "What makes the accusation suspicious?",
+                "options": [
+                  "The key was already found",
+                  "Elian was accused before the missing key was found",
+                  "The tower bell never rang",
+                  "The ledger has no dates"
+                ],
+                "answer": 1,
+                "explain": "The ledger says Elian was accused before the key was found."
+              },
+              {
+                "q": "Who wrote the note that placed the key in the desk?",
+                "options": [
+                  "Elian",
+                  "Mara",
+                  "Magistrate Vale",
+                  "The records do not say"
+                ],
+                "answer": 3,
+                "explain": "The note records the key’s location but does not name its writer."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The records establish that Elian was accused before the missing key was found. A later entry places that key in Magistrate Vale’s desk. Collect 2 Memory Shards; total 4.",
+      "twist": "At midnight, the clock rings once without moving its hands. A figure appears in its polished face: a person in a crooked-cloak silhouette, holding a staff. Pip squawks “Shiny!” at the silver flash on its chest, then steals a spoon from Mara’s tea tray.",
+      "vote": {
+        "question": "Should the friends make the accusation public now?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Wait for physical evidence",
+            "outcome": "Mara marks the next page “Evidence first,” and the group keeps the ledger safe.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Oren privately about his family records",
+            "outcome": "Oren agrees to talk tomorrow, though he arrives with a very defensive scarf.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Announce that the clock face is haunted",
+            "outcome": "The town fills the tower with lanterns and snacks, which is comforting but not especially conclusive.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Trail Remembers",
+      "zone": "forest",
+      "locationName": "Moonlit Warden’s Clearing",
+      "ambience": "aurora",
+      "event": "Green aurora ribbons ripple above the old trail, lighting snow-dusted pine needles like tiny glass combs. Tovin recognises the clearing where the arrest party stopped; the snow here has kept a strange, unmelting patch for centuries. Beneath it, something gives a small metallic clink—as if the past has just dropped a spoon.",
+      "recap": "In the tower, a ledger message and its dated entries cast doubt on the old conviction. At midnight, a strange figure appeared in the clock’s polished face, while Pip took an interest in Mara’s tea tray.",
+      "goal": "Search the old trail and gather details that can be compared with the records.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Dig Up the Missing Evidence",
+          "kind": "dig",
+          "story": "The old trail is buried under fresh powder, but several marked patches glow faintly beneath the aurora. Tovin insists the oddest-looking snowdrift is “almost certainly a pinecone,” which is not a useful lead.",
+          "instructions": "Tap snow tiles to find the treasure while avoiding hidden hazards. It’s under one of the safe tiles.",
+          "winText": "Find the magistrate’s silver brooch clasp.",
+          "scale2": "With two players, reduce the hazards and highlight one safe tile.",
+          "scale6": "With six players, let the team split the grid into search zones and add a few extra hazards.",
+          "meterReward": 12,
+          "why": "The clearing’s unmelting snow may conceal something connected to the old arrest.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "locket",
+            "treasureName": "silver brooch clasp",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Clues Find Their Owners",
+          "kind": "match",
+          "story": "The snow gives up a torn cloak thread, a stamped record, a crooked staff mark, and the glinting clasp. Each clue seems to point somewhere different until the friends lay them side by side.",
+          "instructions": "Drag each clue to its person or event, using the case facts and clue labels.",
+          "winText": "Match all six clues to the correct person or event.",
+          "scale2": "With two players, reveal one connection and allow more time for the remaining pairs.",
+          "scale6": "With six players, split the pairs among small groups, then review the full set together.",
+          "meterReward": 10,
+          "why": "Laying the recovered clues beside one another helps the friends see how each belongs in the story.",
+          "data": {
+            "theme": "Evidence from the old trail",
+            "pairs": [
+              {
+                "a": "Nameplate marked ELIAN VOSS",
+                "b": "The person held in the cell"
+              },
+              {
+                "a": "Key found in Magistrate Vale’s desk",
+                "b": "The prison key’s later location"
+              },
+              {
+                "a": "Accusation before the key was found",
+                "b": "A flaw in the conviction"
+              },
+              {
+                "a": "Crooked staff print",
+                "b": "The figure witnessed on the old trail"
+              },
+              {
+                "a": "Torn cloak thread",
+                "b": "The suspicious figure’s clothing"
+              },
+              {
+                "a": "Silver brooch clasp",
+                "b": "Magistrate Vale’s family seal"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Sketch the Witness Figure",
+          "kind": "sketch",
+          "story": "Tovin describes a visitor who stood at the edge of the arrest party’s lantern light. The clearing’s frost paints the description in the air, waiting for the friends to give it a face.",
+          "instructions": "Draw the suspicious figure from the witness description: distinctive cloak, crooked staff, silver brooch.",
+          "winText": "Draw a figure showing a cloak, crooked staff, and silver brooch.",
+          "scale2": "With two players, allow a longer drawing time and accept simpler shapes for the three key features.",
+          "scale6": "With six players, draw in pairs or take turns adding one feature to a shared sketch.",
+          "meterReward": 8,
+          "why": "Tovin’s memory of the trail can guide a sketch of the figure seen there.",
+          "data": {
+            "subject": "The suspicious figure seen near the old arrest trail",
+            "features": [
+              "a dark cloak with a torn hem",
+              "a crooked staff",
+              "a silver brooch on the chest",
+              "a hood or shadowed face",
+              "snowy pine clearing"
+            ]
+          }
+        }
+      ],
+      "clue": "The silver clasp bears the Vale family mark. The crooked staff and torn cloak match the witness description; the evidence points to the old magistrate, not Elian. Collect 2 Memory Shards; total 6.",
+      "twist": "A wind gust whirls the loose evidence into a snowman shape wearing a very serious expression. Tovin tips his hat; the snowman tips an icicle. Under its scarf is a note in Oren’s hand: “Please ask me before the town hears it.”",
+      "vote": {
+        "question": "How should the friends approach Oren?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite him to help examine the evidence",
+            "outcome": "The friends leave a lantern-lit seat for Oren at the market table.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Give him the proof and ask for his side",
+            "outcome": "The group plans a quiet, honest conversation over tea.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Put the snowman on trial first",
+            "outcome": "The snowman is acquitted unanimously and receives a tiny paper badge.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Heir’s Hesitation",
+      "zone": "market",
+      "locationName": "The Shuttered Lantern Market",
+      "ambience": "fog",
+      "event": "The market stalls sit shuttered beneath frost, their lanterns swaying and making every painted sign look like it is whispering. Oren waits beside a stack of unopened bunting, holding his family’s clasped hands very tightly—until he realises the clasp is a brooch and lets go. “If the record is true,” he says, “then I have to help put it right.”",
+      "recap": "The friends found physical evidence on the old trail and matched it with the case details. A snowman delivered a note asking them to speak with Oren before the town hears the story.",
+      "goal": "Speak with Oren and find a kind, evidence-based way to put things right.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One False Note",
+          "kind": "fib",
+          "story": "Four statements have been left beside the market’s old noticeboard. Three agree with the evidence; one is a fib that the friends can catch using the ledger, trail clues, and Oren’s account.",
+          "instructions": "Read each statement and identify the single lie. Exactly one is false; choose it, then review the reveal to see which clue exposes it.",
+          "winText": "Identify the one statement that contradicts the evidence.",
+          "scale2": "With two players, show the relevant earlier clue again before the choice.",
+          "scale6": "With six players, assign one statement to each small group, then decide together.",
+          "meterReward": 12,
+          "why": "Comparing the market statements with the earlier evidence helps the group separate a mistake from a reliable account.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Quill",
+                "statement": "The ledger says Elian was accused before the prison key was found.",
+                "isLie": false
+              },
+              {
+                "name": "Tovin Bramble",
+                "statement": "The witness described a crooked staff and a torn cloak.",
+                "isLie": false
+              },
+              {
+                "name": "Nix",
+                "statement": "The silver clasp carries the Vale family mark.",
+                "isLie": false
+              },
+              {
+                "name": "Oren Vale",
+                "statement": "My family record says the key was found before Elian was accused.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Oren’s statement is the lie: the Winter 215 ledger entry explicitly records the accusation before the key was found. Oren admits he repeated the family story without checking the dates."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Catch the Falling Records",
+          "kind": "catch",
+          "story": "A sudden gust shakes the market awnings, scattering evidence slips and Oren’s very overconfident handwritten notices into the air. The true records must be caught before the fog swallows them.",
+          "instructions": "Catch falling evidence scraps and avoid the misleading notices. Collect the target number of evidence items before the timer runs out.",
+          "winText": "Catch 12 evidence scraps and avoid the false notices.",
+          "scale2": "With two players, slow the fall speed and extend the timer.",
+          "scale6": "With six players, split into catching lanes, add more falling objects, and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "The market gust has scattered records that the friends need for a clear account of the case.",
+          "data": {
+            "catchItem": "scroll",
+            "avoidItem": "note",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Toast for the Truth",
+          "kind": "pitch",
+          "story": "Oren looks at the unopened market bunting and asks the friends to tell him what making things right could look like. He is not asking for a verdict on his family; he is asking for a way forward that leaves room for everyone at the feast.",
+          "instructions": "Ask Oren to help correct the record and restore Elian’s name. Judged on compassion, evidence and a hopeful next step.",
+          "winText": "Make a kind, evidence-based appeal that offers Oren a way to help.",
+          "scale2": "With two players, a short toast is enough; allow extra drafting time.",
+          "scale6": "With six players, each friend contributes a line to one shared appeal.",
+          "meterReward": 8,
+          "why": "Oren is asking how to make things right, so the friends can offer a hopeful path grounded in what they have learned.",
+          "data": {
+            "prompt": "Write a brief appeal to Oren, inviting him to help restore Elian’s name and join the Christmas feast.",
+            "criteria": "Show empathy for Oren, mention the evidence that proves the conviction was unjust, and offer a hopeful, concrete way to make things right together.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Oren admits his ancestor, Magistrate Vale, used the crooked-staff disguise to plant the missing key and frame Elian. The brooch clasp and dated ledger confirm it. Oren will help open the prison and publicly correct the record. Collect 2 Memory Shards; total 8.",
+      "twist": "The market bell rings by itself, followed by a very small jingle from inside Oren’s boot. Pip has hidden a teaspoon there. Oren laughs for the first time, and the fog over the stalls thins enough to reveal bunting already spelling WELCOME HOME.",
+      "vote": {
+        "question": "What should Oren do at the feast?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Read the corrected record aloud",
+            "outcome": "Oren agrees to name the injustice plainly and take responsibility for his family’s part.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Elian what they would prefer",
+            "outcome": "The friends decide Elian’s wishes will lead the ceremony, not the old family record.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let the teaspoon give the speech",
+            "outcome": "Pip’s teaspoon receives a solemn introduction and immediately falls off the lectern.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Door Opens Both Ways",
+      "zone": "hall",
+      "locationName": "The Hearthlake Candle Feast Hall",
+      "ambience": "aurora",
+      "event": "The friends gather in the feast hall, where candles make warm circles on the tables and cocoa steam curls around the rafters. Oren reads the corrected record while the friends ring the prison’s old release bells; beneath the lake, the frost door opens without a crack or a cry. Elian steps into the lanternlight, blinking at the feast decorations, and asks whether anyone saved them a cinnamon roll.",
+      "recap": "At the market, Oren listened as the friends compared his account with the evidence and invited him to help correct the record. The market fog thinned around bunting that already read WELCOME HOME.",
+      "goal": "Open the prison safely and welcome everyone back to the Christmas feast.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Bells for the Open Door",
+          "kind": "sequence",
+          "story": "The release ceremony needs a steady pattern of bells, growing one note at a time. Nix calls it “a very serious jingle,” which is exactly how the old prison’s enchantment describes it too.",
+          "instructions": "Listen to the growing bell pattern, then repeat it in the same order. Complete the required rounds to lift the frost seal safely.",
+          "winText": "Repeat all five growing bell patterns correctly.",
+          "scale2": "With two players, begin with a shorter pattern and allow one replay per round.",
+          "scale6": "With six players, assign each friend a turn in the growing sequence and keep the timer brisk.",
+          "meterReward": 14,
+          "why": "The old release bells need a steady pattern to accompany the opening of the prison.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Welcome-Home Chant",
+          "kind": "rhythm",
+          "story": "The hall’s floorboards creak into a cheerful beat as the freed Elian joins the friends. The chant is an old Hearthlake welcome, made for clapping hands, stamping boots, and one person who always comes in half a beat late.",
+          "instructions": "Tap along with the welcome chant’s steady beat. Keep time through the full sequence; the group needs to land at least 12 of the 16 beats.",
+          "winText": "Hit at least 12 of 16 beats.",
+          "scale2": "With two players, lower the required hits to 11 and provide a slower warm-up beat.",
+          "scale6": "With six players, let everyone take a section of the chant and keep the full tempo lively.",
+          "meterReward": 10,
+          "why": "The Hearthlake welcome chant gives the returning friend a place in the feast’s shared rhythm.",
+          "data": {
+            "song": "Elian, Come In from the Snow",
+            "beats": 16,
+            "required": 12,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Candles for Every Friend",
+          "kind": "count",
+          "story": "The table is set with candles for the friends who made it home, the friends who were missing, and the friend who has just stepped in from the cold. One candle keeps flickering as if it is trying to count along.",
+          "instructions": "Count the glowing candles in the feast hall, ignoring the decoys.",
+          "winText": "Count the glowing candles and enter the exact total.",
+          "scale2": "With two players, space the candles farther apart and reduce visual clutter.",
+          "scale6": "With six players, add more decoys and let friends count separate areas before combining totals.",
+          "meterReward": 10,
+          "why": "Setting one candle for every friend makes the feast hall ready to welcome everyone together.",
+          "data": {
+            "asset": "candle",
+            "decoy": "lantern",
+            "question": "How many glowing candles are on the tables and window ledges?",
+            "answer": 14
+          }
+        }
+      ],
+      "clue": "Elian’s name is restored to the town record, the prison is opened, and all eight Memory Shards are placed in a keepsake lantern. Elian is free, safe, and warmly welcomed among friends. Collect the final Memory Shard; total 9.",
+      "twist": "The restored prison door swings shut behind the group, then opens again from the inside—just to prove it can. Elian laughs, accepts a cinnamon roll, and discovers that the feast’s centrepiece is a snowman wearing Pip’s missing teaspoon as a crown.",
+      "vote": {
+        "question": "How should the friends celebrate Elian’s return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Elian to choose the first song",
+            "outcome": "Elian picks a gentle old welcome tune, and everyone joins in at their own comfortable volume.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Read the corrected record, then share the feast",
+            "outcome": "The group honours the truth, then passes cocoa and cinnamon rolls around the table.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Crown the teaspoon snowman as feast captain",
+            "outcome": "The snowman receives a tiny paper sash and is assigned to guard the napkins.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Hearthglow at 70 or higher, the friends open the prison, restore Elian, and correct the town record in front of a glowing, candlelit feast. Elian is welcomed home, the old enchantment settles into harmless frost, and the friends keep the silver brooch clasp as a reminder to ask questions before judging.",
+    "softLoseText": "If Hearthglow is below 70, the friends still free and restore Elian on Day 5, but the celebration starts quietly in the little guesthouse kitchen. With cocoa, warm scarves, and a promise to finish the public record together tomorrow, the night ends with Elian safe among friends and the prison bells finally silent."
+  },
+  "rewards": [
+    "Blueglass Lantern: a handheld lantern with a turquoise glow and tiny frost feathers on its shade.",
+    "Memory-Shard Pin: a silver brooch pin that catches a different aurora colour each night.",
+    "Hearthlake Feast Scarf: a soft scarf patterned with tiny bells, snowflakes, and one suspicious teaspoon."
+  ]
+}

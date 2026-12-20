@@ -1,0 +1,1203 @@
+{
+ "id": 81,
+ "lang": "hinglish",
+ "at": 1797762726062,
+ "fields": {
+  "title": {
+   "h": "1ac84e2ff4db",
+   "t": "Pine Hollow ki Witch"
+  },
+  "tagline": {
+   "h": "285401b38eb1",
+   "t": "Doston ki ek toli, ek kuch zyada hi smug lagne wala merchant, aur poore gaon ki Christmas khushi jo sheeshe mein band hai."
+  },
+  "setting.description": {
+   "h": "0a787c15e456",
+   "t": "Pahadon ka ek cozy gaon, kaale pine ke pedon aur sheeshe jaise lake ke beech chhupa hua. Thand cottage ki khidkiyon par pankh jaisi parat jama deti hai; market ke lanterns dhund mein jhoolte hain; hawa mein cinnamon, lakdi ke dhuen aur cocoa ki bhaap ghuli rehti hai. Sabse purane pine ke neeche Brindle rehti hai—practical, thodi chidhchidhi witch, jiska tedha-medha chhota ghar jitna dikhta hai usse zyada garam hai."
+  },
+  "hook": {
+   "h": "dff10c2de97b",
+   "t": "Christmas feast ki pehli raat, Pine Hollow ka har koi ek hi pal mein hansna bhool jaata hai—woh bhi joke ke beech mein. Fiddler dhun bhool jaata hai, baker apni gingerbread bhool jaati hai, aur square ke lanterns neeli roshni mein bujhne lagte hain. Sab Brindle ko dosh dete hain, jo pines ke neeche rehti hai, par eklauta nishaan west ki taraf jaata hai, aur Brindle’s hollow ki sheeshe ki bottles par gaon waalon ke naam likhe hain. Pata lagao kya liya gaya, kisne liya, aur feast khatam hone se pehle khushi ko ghar kaise laana hai."
+  },
+  "premise.who": {
+   "h": "d3a9d824efc0",
+   "t": "Tum aur tumhare dost Christmas saath mein Pine Hollow mein mana rahe ho, jo dhundhle lanterns, kaale pines aur cocoa se bhaap chhodti khidkiyon wala ek cozy pahaadi gaon hai. Jab feast ki hansi gayab ho jaati hai, tum gaon ki madad ke liye saath nikal padte ho."
+  },
+  "premise.stakes": {
+   "h": "6e4de5d56174",
+   "t": "Agar Christmas ki gayab khushi bottles mein hi band rahi, toh feast shaant reh sakta hai aur gaon ki pyaari yaadein dhundhli pad sakti hain. Sab safe hain, par Pine Hollow ko apni garmahat wapas chahiye."
+  },
+  "premise.goal": {
+   "h": "d448e1258856",
+   "t": "Paanch din tak, Bluebell Market Square se pines aur clocktower hote hue feast hall tak nishaan ka peecha karo. Memory Shards ikattha karo, gaon waalon ki kahaaniyon ka matlab samjho, aur Pine Hollow ko saath mein jashn manane mein madad karo."
+  },
+  "meter.name": {
+   "h": "e9a6fc7066c3",
+   "t": "Chulhe ki roshni"
+  },
+  "tokenName": {
+   "h": "a33773912695",
+   "t": "Memory Shards"
+  },
+  "roles.0.name": {
+   "h": "fb9bbba6455c",
+   "t": "Lantern Reader"
+  },
+  "roles.0.ability": {
+   "h": "3a632ab8d9ef",
+   "t": "Roz ek baar, apne lantern ki chamak se kisi bhi puzzle par ek free hint maango."
+  },
+  "roles.0.bestFor": {
+   "h": "fc2818e7a648",
+   "t": "Aise players jinhe puzzles pasand hain aur dhund gehri hone par halka sa ishara chahiye."
+  },
+  "roles.0.storyRole": {
+   "h": "45796aa4513a",
+   "t": "Tum woh dost ho jo puzzle wale hisse par aur zor se aankhen sikodne ke bajaye lantern us taraf kar deta hai. Pine Hollow mein tumhari shaant jigyaasa kaam aati hai, jahan dhund, neeli laptein aur aadhi-suni afwahein clue ko pakadna mushkil bana sakti hain."
+  },
+  "roles.1.name": {
+   "h": "fe9ddb139304",
+   "t": "Porch Listener"
+  },
+  "roles.1.ability": {
+   "h": "7e30661059b1",
+   "t": "Roz ek baar, gaon ke baatuni locals se teen extra sawaal poochho."
+  },
+  "roles.1.bestFor": {
+   "h": "1d45b67f13df",
+   "t": "Aise players jinhe characters ki kahaaniyan pasand hain aur gossip ikattha karna achha lagta hai."
+  },
+  "roles.1.storyRole": {
+   "h": "7db06eaf15af",
+   "t": "Tum group ke friendly porch-sitter ho, jo agla sawaal poochhne se pehle local ko apni kahaani poori karne deta hai. Baatuni padosiyon se bhare gaon mein, tumhara sabr se sunna kaam ki baaton ko festive hungame se alag kar sakta hai."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa Keeper"
+  },
+  "roles.2.ability": {
+   "h": "c81c11d876ee",
+   "t": "Roz ek baar, cozy aur himmat dene wala break lo aur 10 Chulhe ki roshni wapas pao."
+  },
+  "roles.2.bestFor": {
+   "h": "299acb52170b",
+   "t": "Aise players jo mystery spooky ho jaane par group ko sambhale rakhte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "9e5bf11f2293",
+   "t": "Tum woh dost ho jo yaad dilata hai ki garam drink aur ek pal saans lene ke baad himmat aur achhi tarah kaam karti hai. Jab nishaan spooky ho jaata hai, tum cocoa ko thanda hue bina group ko sambhale rakhne mein madad karte ho."
+  },
+  "roles.3.name": {
+   "h": "f17f5e11e05c",
+   "t": "Clue Curator"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "97b10b412603",
+   "t": "Aise players jinhe team ke saboot ko tarteeb se rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "47832b172a06",
+   "t": "Tum group ke saavdhaan scrapbooker ho, jo un chhoti baaton ko sambhaal kar rakhta hai jo baaki log dhund mein kho sakte hain. Tumhare notes aur snapshots sabko gaon ke uljhe nishaan ka sahi raasta yaad rakhne mein madad karte hain."
+  },
+  "roles.4.name": {
+   "h": "3c2707e3bac9",
+   "t": "Chime Keeper"
+  },
+  "roles.4.ability": {
+   "h": "44f77814de37",
+   "t": "Roz ek baar, sequence ya rhythm puzzle se milne wala Chulhe ki roshni ka reward dugna karo."
+  },
+  "roles.4.bestFor": {
+   "h": "92e461af02c9",
+   "t": "Aise players jinhe patterns yaad rakhna aur taal pakadna pasand hai."
+  },
+  "roles.4.storyRole": {
+   "h": "d710e38b3e8a",
+   "t": "Tum woh dost ho jo table par taal bajaata hai aur yaad rakhta hai ki agla sur kaunsa tha. Bells, clockwork aur ghar ka raasta dhoondhne mein madad maangte gaanon wale gaon ke liye yeh hunar ekdum sahi hai."
+  },
+  "roles.5.name": {
+   "h": "8557ccd43deb",
+   "t": "Pine Scout"
+  },
+  "roles.5.ability": {
+   "h": "a15550e81ea0",
+   "t": "Roz ek baar, timed puzzle mein 20% zyada waqt aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "96e9ab120f24",
+   "t": "Aise players jinki nazar tez hai aur jo khoj karna pasand karte hain."
+  },
+  "roles.5.storyRole": {
+   "h": "450d9bc6358a",
+   "t": "Tum woh tez-nazar explorer ho jo tab aadha chhupa raasta dekh leta hai jab baaki sab barf ko nihaar rahe hote hain. Pine Hollow ke andhere pines aur bheed-bhaad wale konon mein, tez nazar group ko aage badhne mein madad kar sakti hai."
+  },
+  "npcs.0.title": {
+   "h": "9739ff1edb51",
+   "t": "Pine Hollow ki Witch"
+  },
+  "npcs.0.personality": {
+   "h": "ec33426a6083",
+   "t": "Seedhi baat karti hai, dil se bahut dayalu hai, aur shukriya sunna bilkul pasand nahi; phir bhi darwaazon ke baahar biscuits rakh jaati hai. Sabse kadak thand mein woh sabse chhote pine ke naye paudhon ke liye chhote mufflers bunti hai, aur tumhare saamne is baat se inkaar karegi."
+  },
+  "npcs.0.speechStyle": {
+   "h": "fee1793f64dd",
+   "t": "Baat ke beech chhote, sookhe se waqfe; sabko “dear disaster” kehti hai. Misaal: “Baith jao, dear disaster. Toad par nahi. Toad pehle se wahaan tha.”"
+  },
+  "npcs.0.bio": {
+   "h": "085797ac79b5",
+   "t": "Practical aur thodi chidhchidhi, Brindle darwaazon ke baahar biscuits rakh jaati hai aur jab koi uska shukriya karta hai toh ansuna karne ka naatak karti hai. Sabse purane pine ke neeche uska tedha-medha ghar jitna dikhta hai usse kaafi zyada garam hai, aur koi uske baahar ke naye paudhon par chhote bune hue mufflers baandhta rehta hai."
+  },
+  "npcs.0.wants": {
+   "h": "4d04dbe06bfd",
+   "t": "Woh chahti hai ki gaon mein sukoon bhara Christmas ho, chahe sab log us baat ka itna hungama kyun na karein."
+  },
+  "npcs.1.title": {
+   "h": "1ce9ca6086a4",
+   "t": "Chamakte Samaan ka Merchant"
+  },
+  "npcs.1.personality": {
+   "h": "1bcf535401a4",
+   "t": "Dil jeetne wala, khud par fida, aur hamesha kisi aisi cheez ko chamkaata rehta hai jo pehle se hi chamak rahi ho. Saat pocket mirrors saath rakhta hai, hafte ke har din ke liye ek, aur har chamach mein apni smile check karta hai."
+  },
+  "npcs.1.speechStyle": {
+   "h": "ee42d43dc3bb",
+   "t": "Phool-jaisi sales baatein, end hoti hain “dil ke liye ekdum sasta sauda!” par. Example: “Dekhiye! Barf se ghada, chaandni se chamkaya, aur mushkil se chhua gaya—a dil ke liye ekdum sasta sauda!”"
+  },
+  "npcs.1.bio": {
+   "h": "dfad804a48c3",
+   "t": "Pell Vellum, Pine Hollow ka Chamkili Cheezon ka Saudagar, “good morning” ko bhi sales pitch bana deta hai, tumhare bolna khatam karne se pehle. Uske paas saat pocket mirrors hain, hafte ke har din ke liye ek, aur har pitch ka end hota hai “dil ke liye ekdum sasta sauda!” se."
+  },
+  "npcs.1.wants": {
+   "h": "f98ef3536c95",
+   "t": "Woh chahta hai ki uski chamkili cheezein is Christmas sabki nazar pakdein, aur use umeed hai ki gaon waale uske taste ki tareef karenge."
+  },
+  "npcs.2.title": {
+   "h": "e2afdaf1efa2",
+   "t": "Market ka Baker"
+  },
+  "npcs.2.personality": {
+   "h": "d739d67c7116",
+   "t": "Josh se bhari, taang adaane wali, aur agar kisi ne lunch kiya ya nahi toh turant fikarmand. Har recipe ko “ek chutki aur ek chinta” mein naapti hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "0e962fdde36b",
+   "t": "Pastry ke examples dekar baat karti hai; kisi bure idea ko “jala hua biscuit” kehti hai. Example: “Woh plan toh jala hua biscuit hai, jaan. Kuch khaya hai? Tum pareshaniyon wala crumpet lag rahi ho.”"
+  },
+  "npcs.2.bio": {
+   "h": "3ee8dd4191e9",
+   "t": "Market ki Baker Mara Mallow tumhara swaagat pastry wali misaal se karti hai aur turant fikar karne lagti hai ki tumne lunch kiya hai ya nahi. Uske gingerbread stall se dalchini aur gossip ki khushboo aati hai, aur woh har cheez ko “ek chutki aur ek chinta” mein naapti hai."
+  },
+  "npcs.2.wants": {
+   "h": "4ad0db0364d5",
+   "t": "Woh chahti hai ki sabko Christmas ka ek proper treat mile—aur agar koi bhooka reh jaaye toh use fikar hoti hai."
+  },
+  "npcs.3.title": {
+   "h": "b9ff3af47e65",
+   "t": "Clock theek karne wala"
+  },
+  "npcs.3.personality": {
+   "h": "6efe098f8c69",
+   "t": "Nakhreeli, pyaari, aur gears samjhane ka koi bhi bahaana milne par khush. Tower ke har cog ka naam kisi nakhreeli aunty ke naam par rakha hai aur har ek ko uske naam se bulaata hai."
+  },
+  "npcs.3.speechStyle": {
+   "h": "0a1772cb39a1",
+   "t": "Har sentence ke beech zubaan se tik-tik karta hai aur kehta hai “ek daant wala fact ek baar mein.” Example: “Tk. Ek daant wala fact ek baar mein. Bada cog Aunt Hester hai, aur Aunt Hester ko jaldi nahi karni.”"
+  },
+  "npcs.3.bio": {
+   "h": "e4ae6f1b9539",
+   "t": "Clock theek karne wala Tovin Tick gears samjhate hue sabse zyada khush hota hai, sochte waqt zubaan se tik-tik karta hai aur “ek daant wala fact ek baar mein” batata hai. Clocktower ka har cog uski kisi nakhreeli aunty ke naam par hai, aur woh har ek ko good morning kehta hai."
+  },
+  "npcs.3.wants": {
+   "h": "9ae3ce004c1a",
+   "t": "Woh chahta hai ki clocktower ki Christmas wali lay bani rahe aur use umeed hai ki kisi ko gear ka chhota sa lecture bura nahi lagega."
+  },
+  "npcs.4.title": {
+   "h": "34e9d92bfba9",
+   "t": "Pine Hollow ka owl"
+  },
+  "npcs.4.personality": {
+   "h": "658a54742e5d",
+   "t": "Dekhne mein sanjeeda owl, asal mein besharam snack chor. Usne ek samajhdaar, dheemi palak jhapakne ka tareeka kamaal ka seekh liya hai, jiska istemaal woh zyadaatar logon ka dhyaan unke sandwiches se hataane ke liye karta hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "c28926f2eb5f",
+   "t": "Chhoti hoots aur seedhi baatein, jo paas khada koi bhi translate karta hai. Example: “Hoo.” (Translation: “Ab woh crumpet mera hai.”)"
+  },
+  "npcs.4.bio": {
+   "h": "7b47e0800a3c",
+   "t": "Wick Pine Hollow ka sanjeeda dikhne wala owl hai, aur uski dheemi, samajhdaar palak jhapak zyadaatar tumhe yeh dekhne se rokne ke liye hoti hai ki tumhara sandwich gayab ho gaya hai. Jo bhi paas khada ho, use uski chhoti, seedhi hoots translate karni padti hain."
+  },
+  "npcs.4.wants": {
+   "h": "9fa2355837a3",
+   "t": "Woh chahta hai ki sardiyon ki raatein dilchasp bani rahein—aur koi bhi bina dekhbhaal wala snack bas thodi der ke liye hi bina dekhbhaal rahe."
+  },
+  "npcs.5.title": {
+   "h": "f13e1b7e93d8",
+   "t": "Feast hall ki dekhbhaal karne wali"
+  },
+  "npcs.5.personality": {
+   "h": "65cf1f43c0d2",
+   "t": "Pyaari, shaant, aur jise jaldi karwana namumkin; chai ke cup se behas suljha sakti hai. Jitne jhagde usne aaj tak khatam kiye hain, har ek ke liye uske paas ek teapot hai, aur shelf bahut badi hai."
+  },
+  "npcs.5.speechStyle": {
+   "h": "d0a14c0cdbb3",
+   "t": "Naram sawaal, phir dheere se “Bas, ho gaya.” Example: “Achha, aisa hai? Khair. Pehle chai, phir duniya ka ant. Bas, ho gaya.”"
+  },
+  "npcs.5.bio": {
+   "h": "49d0c964389a",
+   "t": "Auntie Lune feast hall ki dekhbhaal karti hai aur chai ki ketli aur pyaare se “Bas, ho gaya” kehkar koi bhi jhagda khatam kar sakti hai. Jitne jhagde usne aaj tak suljhaye hain, har ek ke liye uske paas ek teapot hai, aur shelf ko do baar sahara dena pada hai."
+  },
+  "npcs.5.wants": {
+   "h": "75a383c76022",
+   "t": "Woh chahti hai ki feast hall mein sabka swaagat ho, achhi chai ho aur table par sabke liye jagah ho."
+  },
+  "trickster.name": {
+   "h": "7e51f8fbf8b7",
+   "t": "Jingle-Sock Wala Dost"
+  },
+  "trickster.pranks.0": {
+   "h": "c15c31763bb2",
+   "t": "Chupchaap do be-zarar decorative baubles ki jagah badal deta hai, phir ek note chhodta hai jis par likha hota hai “Ornaments ne ek committee bana li hai.”"
+  },
+  "trickster.pranks.1": {
+   "h": "d3fb7f94ca01",
+   "t": "Kisi teammate ke cocoa mug par ek chhota sa kagaz ka crown rakh deta hai."
+  },
+  "trickster.pranks.2": {
+   "h": "83301c3e73a4",
+   "t": "Snowman ko mitten pehna deta hai aur kehta hai ki uska “taste bahut badhiya hai.”"
+  },
+  "days.0.title": {
+   "h": "9d05581fcec9",
+   "t": "Blue Lanterns ki Afwahein"
+  },
+  "days.0.locationName": {
+   "h": "237e0361e956",
+   "t": "Bluebell Market Square"
+  },
+  "days.0.event": {
+   "h": "3690230058a3",
+   "t": "Kohre mein market ke lanterns jhoolte hain, unki neeli lau stalls ke beech ke paani ke gaddhon mein jhalakti hai. Mara apne gingerbread ka naam bhool jaati hai, phir khaali tray ko aise dekhti hai jaise usne khud uske saath dhokha kiya ho. Pashchim wali sadak se ek baar ghanti bajti hai, haalaanki uske paas koi khada nahi hota."
+  },
+  "days.0.goal": {
+   "h": "e69f08372053",
+   "t": "Market ke facts ko afwaahon se alag karo aur feeki padti Christmas khushi ke pehle nishaan dhoondo."
+  },
+  "days.0.clue": {
+   "h": "bb1545c86bdf",
+   "t": "Market ke neele lanterns aur pashchim ki ghanti sach hain; witch par ilzaam bas afwaah hai. Ek Memory Shard par chaandi ki flask ke clasp ka halka sa nishaan hai."
+  },
+  "days.0.twist": {
+   "h": "a1ae7a6f36f2",
+   "t": "Raat hote hi, neeli chingariyon ki ek lakeer barf par pashchim ki taraf rengti hai aur pehle pine ke paas bujh jaati hai. Bheed mein koi kasam kha kar kehta hai ki woh Brindle tha. Lantern post ke upar, Wick do baar hoot karta hai, aur paas khada dost translate karta hai: “Parcel. Witch nahi.” Phir woh gingerbread ka ek aadmi chura kar ud jaata hai, khud se bahut khush."
+  },
+  "days.0.vote.question": {
+   "h": "c3dc6419191d",
+   "t": "Trail par chalne se pehle doston ko shaam kaise bitaani chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "9ed52fdfec2e",
+   "t": "Mara se kaho ki sawaalon ke liye market khula rakhe"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "100257faaa82",
+   "t": "Mara gingerbread laati hai aur neeli roshni ke baare mein ek aur detail yaad karti hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "fb23a6226a0d",
+   "t": "Pashchim ki chingariyon ka peecha saath milkar karo"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "eae285b73e9a",
+   "t": "Group ko trail ka ek safe marker milta hai, haalaanki kohre ki wajah se sab ek baar hay bale se takra kar chalte hain."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "28bc4889b0d9",
+   "t": "Snowman ke liye ek naatakiya witch trial rakho"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "3c973d304180",
+   "t": "Snowman ko beqasoor ghoshit kiya jaata hai; gaon waale hanste hain, lekin asli trail aur thanda pad jaata hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "9b943efe289d",
+   "t": "Afwaahen, Recipes aur Asliyat"
+  },
+  "days.0.activities.0.story": {
+   "h": "a876407cc296",
+   "t": "Gaon waale market ke awnings ke neeche ek-doosre ke upar bol rahe hain. Jo unhe sach mein pata hai, use alag karo usse jo dhundh ne unhe sochne par majboor kiya hai."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "0e6f4f8b8837",
+   "t": "Opening scene aur gaon waalon ki baaton ke basis par chaar sawaalon ke jawaab do."
+  },
+  "days.0.activities.0.winText": {
+   "h": "181b26af44ac",
+   "t": "Market ka pehla Memory Shard paane ke liye chaar mein se kam se kam teen sawaalon ke sahi jawaab do."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "625e376d92ca",
+   "t": "Do players ke saath, group thodi si discussion ke baad ek galat jawaab waale sawaal ko dobara try kar sakta hai."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "fc3f077429f6",
+   "t": "Chhe players ke saath, do teen-teen players waali rumour teams banao; har team do sawaalon ke jawaab de, phir apne notes compare karo."
+  },
+  "days.0.activities.0.why": {
+   "h": "9a8428557fa2",
+   "t": "Market mein alag-alag kahaaniyan ek saath chal rahi hain, toh tumhe samajhna hoga ki gaon waalon ne asal mein kya dekha aur dhundh aur fikr ne kya jod diya."
+  },
+  "days.0.activities.0.data.questions.0.q": {
+   "h": "9cee3e78c503",
+   "t": "Mara kya bhool gayi?"
+  },
+  "days.0.activities.0.data.questions.0.options.0": {
+   "h": "f420ca4b6845",
+   "t": "Uski gingerbread recipe"
+  },
+  "days.0.activities.0.data.questions.0.options.1": {
+   "h": "0b95837e97b9",
+   "t": "Market ka naam"
+  },
+  "days.0.activities.0.data.questions.0.options.2": {
+   "h": "a65759bab1e4",
+   "t": "Bread kaise bake karte hain"
+  },
+  "days.0.activities.0.data.questions.0.options.3": {
+   "h": "a7b795ee9401",
+   "t": "Woh kahan rehti hai"
+  },
+  "days.0.activities.0.data.questions.0.explain": {
+   "h": "06776fa0e088",
+   "t": "Mara apni gingerbread recipe bhool gayi."
+  },
+  "days.0.activities.0.data.questions.1.q": {
+   "h": "5dc2c752ddf0",
+   "t": "Market ke lantern ki lau kaunsa rang hai?"
+  },
+  "days.0.activities.0.data.questions.1.options.0": {
+   "h": "c57604db5869",
+   "t": "Sunehra"
+  },
+  "days.0.activities.0.data.questions.1.options.1": {
+   "h": "7d44bc449c2a",
+   "t": "Neela"
+  },
+  "days.0.activities.0.data.questions.1.options.2": {
+   "h": "933bf21afdd5",
+   "t": "Hara"
+  },
+  "days.0.activities.0.data.questions.1.options.3": {
+   "h": "cc9db3a79557",
+   "t": "Laal"
+  },
+  "days.0.activities.0.data.questions.1.explain": {
+   "h": "a712e4ecb15b",
+   "t": "Dhundh mein lau neeli hai."
+  },
+  "days.0.activities.0.data.questions.2.q": {
+   "h": "1d67cff0e7cc",
+   "t": "Ghanti ki awaaz kis disha se aayi?"
+  },
+  "days.0.activities.0.data.questions.2.options.0": {
+   "h": "9bb58b2d1b36",
+   "t": "East"
+  },
+  "days.0.activities.0.data.questions.2.options.1": {
+   "h": "6ace4497326a",
+   "t": "South"
+  },
+  "days.0.activities.0.data.questions.2.options.2": {
+   "h": "f8e45b2be26b",
+   "t": "North"
+  },
+  "days.0.activities.0.data.questions.2.options.3": {
+   "h": "dd322f2dc7c0",
+   "t": "West"
+  },
+  "days.0.activities.0.data.questions.2.explain": {
+   "h": "425abb7c04ea",
+   "t": "Ghanti west road se baji."
+  },
+  "days.0.activities.0.data.questions.3.q": {
+   "h": "cb3325670fb5",
+   "t": "Afwaah ke bajaye kis baat ko sach maana gaya hai?"
+  },
+  "days.0.activities.0.data.questions.3.options.0": {
+   "h": "ad7746e4f9c4",
+   "t": "Brindle ne har yaad le li"
+  },
+  "days.0.activities.0.data.questions.3.options.1": {
+   "h": "ff7c286382ed",
+   "t": "West road ke paas ek ghanti baji"
+  },
+  "days.0.activities.0.data.questions.3.options.2": {
+   "h": "3f91ec55783a",
+   "t": "Pell ek witch hai"
+  },
+  "days.0.activities.0.data.questions.3.options.3": {
+   "h": "20d7e1a3e4fc",
+   "t": "Gaon mein koi feast nahi hai"
+  },
+  "days.0.activities.0.data.questions.3.explain": {
+   "h": "bd63f110d333",
+   "t": "West ki taraf se aati ghanti seedhe sunai deti hai; ilzaam iska saboot nahi hain."
+  },
+  "days.0.activities.1.title": {
+   "h": "17107a6173aa",
+   "t": "Andhere Lanterns Gino"
+  },
+  "days.0.activities.1.story": {
+   "h": "4d84eacb772e",
+   "t": "Market ke lantern bujh gaye hain, aur stall waalon ne kam hui roshni ki bharpaai ke liye candles rakh di hain. Candles ke beech lanterns gino, taaki pata chale square ki kitni roshni kam ho gayi hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "a9cb07fd7838",
+   "t": "Stall display ko dekho aur sirf lanterns gino; candles ko chhod do. Activity poori karne ke liye apni ginti enter karo."
+  },
+  "days.0.activities.1.winText": {
+   "h": "f6779225b0e2",
+   "t": "Memory Shard dhoondhne ke liye lanterns ki sahi ginti enter karo; woh lantern stand ke neeche chhupa hai."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "50dfea61afc9",
+   "t": "Do players ke saath, lantern apni jagah par rehte hain aur scene mein ginne ke liye extra time milta hai."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "f1fc8d177a0f",
+   "t": "Chhe players ke saath, display ko chhe sections mein baanto aur chhota shared timer use karo."
+  },
+  "days.0.activities.1.why": {
+   "h": "1d27f1ec7c9b",
+   "t": "Lanterns ki ajeeb si maddham roshni se square ki gum hui chamak saaf dikhti hai, isse pehle ki kisi ko pata chale iska matlab kya hai."
+  },
+  "days.0.activities.1.data.question": {
+   "h": "f31eae42cd2c",
+   "t": "Market display par kitne lanterns hain?"
+  },
+  "days.0.activities.2.title": {
+   "h": "480cf4da33f1",
+   "t": "West Ki Taraf Se Aaya Sandesh"
+  },
+  "days.0.activities.2.story": {
+   "h": "c7c502c1de62",
+   "t": "Market ke ek stall ke neeche, ek note par aise letters khurche hue hain jo lagbhag pehchaan mein aate hain. Message chhota hai, jaise likhne waale ko jaldi mein jaana pada ho."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "79631b2e95e3",
+   "t": "Hint ka use karke uljhe hue message ko decode karo, phir bilkul wahi words enter karo. Decode kiya hua sentence agle investigate karne waali jagah ki taraf ishara karta hai."
+  },
+  "days.0.activities.2.winText": {
+   "h": "82c6d889305b",
+   "t": "Churayi hui khushi kahan gayi, yeh jaanne ke liye message decode karo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "956c94c400b4",
+   "t": "Do players ke saath, hint cipher ki direction aur uska type dono batata hai."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "e597c4ae085c",
+   "t": "Chhe players ke saath, pairs mein bant jao aur submit karne se pehle decoded words compare karo."
+  },
+  "days.0.activities.2.why": {
+   "h": "29a76346e63c",
+   "t": "Stall ke neeche chhoda gaya jaldi mein likha note, doston ko trail ke agle hissa ki taraf le ja sakta hai."
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "4bcb149d43b4",
+   "t": "Har letter alphabet mein teen jagah aage shift hua hai; use teen jagah peeche shift karo."
+  },
+  "days.1.title": {
+   "h": "a65626e18ff0",
+   "t": "Pine ke Neeche Bottles"
+  },
+  "days.1.locationName": {
+   "h": "4bef0765149c",
+   "t": "Brindle’s Lantern-Hollow"
+  },
+  "days.1.event": {
+   "h": "74917d9ddd09",
+   "t": "Pine ki shaakhein upar aapas mein judkar chaand ko ek pheeke sikke jaisa bana deti hain. Brindle ka tedha darwaaza kisi ke knock karne se pehle hi khul jaata hai; andar, shelves par bottles dheere-dheere chamakti hain, har ek par kisi gaon waale ka naam likha hai. “Yaadon ko peena mat,” woh kehti hai, “jab tak tumhe turnip banne ki yaad nahi karni.”"
+  },
+  "days.1.recap": {
+   "h": "8435440112d3",
+   "t": "Bluebell Market Square hansna hi bhool gaya. Doston ne gossip ko sach se alag kiya, bujh chuki lanterns gini aur jaldi mein likha ek note decode kiya: khushi west ki taraf gayi. Neeli chingariyon ki ek lakeer pines ki taraf rengti chali gayi, aur ullu Wick ne hoot karke bataya ki bheed ne galat witch ko pakda hai."
+  },
+  "days.1.goal": {
+   "h": "d20a32f36f45",
+   "t": "Brindle ke lantern-lit hollow ko explore karo aur jaan lo ki label lagi bottles ka kya matlab hai."
+  },
+  "days.1.clue": {
+   "h": "d7668f1624d4",
+   "t": "Label lagi bottles mein gaon waalon ki Christmas ki yaadein hain. Brindle kehti hai ki usne unhe tabhi liya jab kisi ne unhe chura-chura kar nikaalna shuru kiya; chaandi ka clasp Pell ke sajawati parcels waale clasp jaisa lagta hai."
+  },
+  "days.1.twist": {
+   "h": "7cd9a3b30246",
+   "t": "Brindle maanti hai ki usne bottles ka raaz chhupaya, kahin chor ko pata na chal jaaye. Tab kone mein rakhi, PELL label waali bottle shelf par sabse zyada chamakdar neeli roshni deti hai. Witch use neeche utaarti hai, kaafi der tak use ghoorti hai aur bahut dheere se kehti hai, “Achha. Yeh bilkul theek nahi hai.”"
+  },
+  "days.1.vote.question": {
+   "h": "33452a0d31e0",
+   "t": "Aaj raat group ko bottled yaadon ka kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "abe20b1daf0c",
+   "t": "Unhe seal karke rakho aur Brindle se labels samjhane ko kaho"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "031305c8ba19",
+   "t": "Brindle group ko batati hai ki yaadein safe hain aur apne workroom ki ek key deti hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "4747d8fa8a4b",
+   "t": "Ek bottle gaon le jaakar jaanch ke liye do"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "88f046980238",
+   "t": "Mitten mein bottle dheere se gungunati hai; sab maante hain ki use le jaane ka yeh best plan nahi tha."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "6b28be2732a7",
+   "t": "Saari bottles ek saath kholo"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "56b0d2c0a3e6",
+   "t": "Pehle se yaad carols ka ek be-a zarar chorus hollow mein goonj uthta hai, aur sab aakhri verse bhool jaate hain."
+  },
+  "days.1.activities.0.title": {
+   "h": "96c1ecf2ffba",
+   "t": "Hollow ke Naam"
+  },
+  "days.1.activities.0.story": {
+   "h": "4f8e1b1e9560",
+   "t": "Brindle ka hollow jars, mufflers, pinecones aur kuch zyada hi saaf-suthre lagte cobwebs se bhara hai. Chhat ki lakdiyon se latke chhote charms ko chhede bina label lagi bottles dhoondo."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "81cf0cb2f494",
+   "t": "Room mein naam waale objects dhoondo, jinmein memory bottles aur Brindle ke bataaye hue items bhi shaamil hain. Har object dikhte hi us par tap karo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "7eaceeb25c41",
+   "t": "Shelf ke peeche chhupe Memory Shard ko dhoondhne ke liye, list mein diye das objects mein se kam se kam aath dhoondo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "af0fb3678581",
+   "t": "Do players ke saath, ek extra object highlight karo aur search ke liye zyada waqt do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "1ef1e97f9380",
+   "t": "Chhe players ke saath, teen pairs mein bant jao. Har pair hollow ke alag aadhe hisse mein search kare; timer thoda chhota rakho."
+  },
+  "days.1.activities.0.why": {
+   "h": "0ebc476ad289",
+   "t": "Bheed-bhaari shelves ke beech raasta dhoondhne se tum latakte charms mein uljhe bina hollow ko check kar sakte ho."
+  },
+  "days.1.activities.0.data.room": {
+   "h": "516f4805cc8e",
+   "t": "Brindle ka bheed-bhaara, lantern-lit hollow, jisme bottles ki shelves, ek rocking chair, sukhayi hui herbs aur chhote tarashe hue birds hain."
+  },
+  "days.1.activities.1.title": {
+   "h": "a34bb67f5512",
+   "t": "Woh Bottle Jo Shraap Nahi Hai"
+  },
+  "days.1.activities.1.story": {
+   "h": "bafac57446a0",
+   "t": "Brindle apne ek tedhe naakhun se glass par rhyme ki taal bajati hai. Woh kehti hai ki jawab se us bottle ka pata chalega jisme clue hai, shraap nahi."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "9d8ac6f638db",
+   "t": "Rhyme padho aur jawab type karo. Agar thodi madad chahiye toh hint use karo; simple words ke kai forms accept kiye jaate hain."
+  },
+  "days.1.activities.1.winText": {
+   "h": "932b94c770f4",
+   "t": "Jisme flame ho par woh jale nahi, uska naam batao aur Brindle tumhe clue waali bottle check karne degi."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "3e0182f94c45",
+   "t": "Do players ke saath, Brindle aakhri line ek baar phir bolti hai."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "8ab09a440cd2",
+   "t": "Chhe players ke saath, har pair ko ek jawab suggest karne do, phir milkar chuno."
+  },
+  "days.1.activities.1.why": {
+   "h": "4131a3ad46ad",
+   "t": "Brindle ki rhyme ek pehchaani hui cheez ki taraf ishara karti hai, jo group ko bottle waale clue tak sambhal kar pahunchne mein madad karti hai."
+  },
+  "days.1.activities.1.data.riddle": {
+   "h": "f2ef532818b0",
+   "t": "Mera munh hai, par main bolta nahi, / Udaas raaton mein flame ko thaamta sahi. / Sardi ke darwaaze ke paas chamakta hoon main— / Handle ho ya na ho, batao main kya hoon?"
+  },
+  "days.1.activities.1.data.hint": {
+   "h": "4c090fca6824",
+   "t": "Yeh un cheezon mein se ek hai jo market square mein gini gayi thi, aur yeh roshni lekar chalti hai."
+  },
+  "days.1.activities.2.title": {
+   "h": "fb5bb35503e4",
+   "t": "Memory Bottles, Pehchaane Chehre"
+  },
+  "days.1.activities.2.story": {
+   "h": "2e881fb8e4aa",
+   "t": "Brindle ki bottles ke labels mein aadhi-adhuri yaad ke scenes jhilmilate hain. Har naam waali bottle ko us insaan se match karo jiski khoi hui Christmas ki yaad usmein hai."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "e3ead26551a5",
+   "t": "Har memory bottle ko us ek gaon waale par drag karo jiska woh zikr karti hai. Market ki details aur bottle ke labels dekho."
+  },
+  "days.1.activities.2.winText": {
+   "h": "56208cd9b6e8",
+   "t": "Chaaron sahi pairs banao, taaki pata chale bottles mein memories hain, curses nahi."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "72965fbb2d35",
+   "t": "Do players ke saath, har sahi match ke baad board se ek pair hatao."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "ccaec65a84bd",
+   "t": "Chhe players ke saath, teen pairs mein baanto aur har pair ko check karne se pehle ek ya do matches solve karne do."
+  },
+  "days.1.activities.2.why": {
+   "h": "ad6ec8e76459",
+   "t": "Labels ko pehchane hue gaon waalon se match karne par pata chal sakta hai ki bottles mein kis tarah ki memories hain."
+  },
+  "days.1.activities.2.data.theme": {
+   "h": "b92eef9aeca0",
+   "t": "Gaon waalon ki Christmas memories, surakshit bottles mein"
+  },
+  "days.1.activities.2.data.pairs.0.a": {
+   "h": "9303129de630",
+   "t": "MARA — khidki ki chaukhat par thandi hoti gingerbread ki khushboo"
+  },
+  "days.1.activities.2.data.pairs.0.b": {
+   "h": "2223a7fb8caf",
+   "t": "Mara Mallow"
+  },
+  "days.1.activities.2.data.pairs.1.a": {
+   "h": "36c384239873",
+   "t": "TOVIN — uski repair ki hui pehli clock, snowfall ke beech tik-tik karti hui"
+  },
+  "days.1.activities.2.data.pairs.1.b": {
+   "h": "06a5aeb82f42",
+   "t": "Tovin Tick"
+  },
+  "days.1.activities.2.data.pairs.2.a": {
+   "h": "2be70eb8d191",
+   "t": "AUNTIE LUNE — feast ki table, jahan har kursi par koi baitha hai"
+  },
+  "days.1.activities.2.data.pairs.2.b": {
+   "h": "8b3dc342fed4",
+   "t": "Auntie Lune"
+  },
+  "days.1.activities.2.data.pairs.3.a": {
+   "h": "3a2792650944",
+   "t": "PELL — market mein becha hua pehla silver bauble"
+  },
+  "days.1.activities.2.data.pairs.3.b": {
+   "h": "b360a967f5e8",
+   "t": "Pell Vellum"
+  },
+  "days.2.title": {
+   "h": "2b0ae10c956d",
+   "t": "Witch ka Workroom"
+  },
+  "days.2.locationName": {
+   "h": "a849bb37fed5",
+   "t": "Brindle’s Emberglass Workroom"
+  },
+  "days.2.event": {
+   "h": "79dd1aa5ca94",
+   "t": "Brindle ke workroom mein, candle ki lau ek aisi almari ki taraf jhukti hai jismein handle nahi hai. Potion ke labels memories ke ek raaste ka zikr karte hain—pehle market, phir clock, phir feast—and Brindle ki handwriting aakhir ke paas aur zyada bechain lagti hai. “Main unhe bujhne se bacha rahi thi,” woh kehti hai, aur pehli baar koi joke nahi karti."
+  },
+  "days.2.recap": {
+   "h": "8ffd59e210d9",
+   "t": "Pine ke pedon ke neeche, Brindle ka tedha darwaza kisi ke knock karne se pehle hi khul gaya. Andar, bottles ki shelves gaon waalon ki khoi hui Christmas memories se chamak rahi thi, aur har ek par label laga tha. Usne kaha woh unhe safe rakh rahi thi, apne paas nahi. PELL label wali ek bottle, baaki sabse zyada chamak rahi thi."
+  },
+  "days.2.goal": {
+   "h": "3161a38ec1c3",
+   "t": "Workroom ke notes follow karo aur memories ko disturb kiye bina uski chhupi almari kholo."
+  },
+  "days.2.clue": {
+   "h": "595c91676d51",
+   "t": "Labels chori ka order batate hain: Pell ne silver bauble dikhaya, lanterns neela ho gaye, Brindle ne dhundhli hoti memories ko bottle mein band kiya, phir ghanti west mein baji. Almari ka message hai: “PELL KI FLASK KHUSHI SUKHA DETI HAI; BRINDLE NE BAAKI SABKO BACHAKAR RAKHA.”"
+  },
+  "days.2.twist": {
+   "h": "7140942db9f6",
+   "t": "Almari khul jaati hai aur kamre ki har candle ek hi waqt mein west ki taraf jhuk jaati hai, jaise phool suraj ki taraf mudte hain. Brindle aakhir Mara ki tokri se gingerbread biscuit le leti hai, zor dekar kehti hai ki woh bas use “saboot ke liye” pakad rahi hai, aur phir saboot kha jaati hai."
+  },
+  "days.2.vote.question": {
+   "h": "648d3b3f6c80",
+   "t": "Dost workroom ke saboot ka kya karein?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "1f9c99710f77",
+   "t": "Almari ka message sabke saath clock tower le jao"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "398b4c5d25f3",
+   "t": "Brindle group ko ek charm deti hai jo tower ke dhundhle raaston ko dikhne layak bana deta hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "7bdea4836e4d",
+   "t": "Tovin se kaho ki pehle clock tower ka route check kare"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "ba7a4393d580",
+   "t": "Tovin ek map aur gears ke baare mein teen bekaar si explanations laata hai—aur teeno kaam ki nikalti hain."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "3f78d177d302",
+   "t": "Saboot Pell ke liye pinecone ke neeche chhod do"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "1353c9c7599f",
+   "t": "Ek squirrel use pehle dhoond leta hai aur promotion milne par bahut khush lagta hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "92df7a54abb7",
+   "t": "Memory Trail"
+  },
+  "days.2.activities.0.story": {
+   "h": "299d97b11731",
+   "t": "Brindle ke notes batate hain ki memories kis order mein li gayi thi. Label lage moments ko us order mein rakho, taaki pata chale chor agla kahan gaya."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "163c38e6c11e",
+   "t": "Chaar memory labels ko pehli ghatna se aakhri tak, prompt mein Brindle ke notes ke mutabik diye gaye sequence mein lagao."
+  },
+  "days.2.activities.0.winText": {
+   "h": "8383059a1de6",
+   "t": "Almari ka pehla clue paane ke liye chaaron labels ko diye gaye chronological order mein rakho."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "184af5f1c19c",
+   "t": "Do players ke saath, labels par chhote time markers hain, jisse order compare karna aasaan hota hai."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "3ad10ef3f37b",
+   "t": "Chhe players ke saath, teen-teen ki do teams banao; har team aadhe labels ko order kare, phir dono aadhe mila do."
+  },
+  "days.2.activities.0.why": {
+   "h": "40da15504b08",
+   "t": "Yaad kiye gaye moments ko order mein rakhne se tum samajh sakte ho ki ajeeb ghatnayein kaise hui."
+  },
+  "days.2.activities.0.data.prompt": {
+   "h": "7a180ae63e21",
+   "t": "In moments ko sabse pehle se sabse aakhri tak lagao: pehle Pell ne market mein apna silver bauble dikhaya; phir market ke lanterns neele ho gaye; uske baad Brindle ne dhundhli hoti memories ko bottle mein band kiya; aakhir mein west ki taraf wali ghanti baji. Items ko bilkul isi order mein lagao."
+  },
+  "days.2.activities.1.title": {
+   "h": "1b831d5a4bbf",
+   "t": "Ek Safe-Reveal Mixture"
+  },
+  "days.2.activities.1.story": {
+   "h": "63eb813c7781",
+   "t": "Ek note kehta hai ki almari tabhi khulegi jab bottle mein band sach ko aaraam se saamne laaya jaaye. Brindle ne kuch tempting ingredients rakh chhode hain, jinmein ek jar bhi hai jis par woh “bilkul soup nahi” likhti hai."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "1de89b2dd93d",
+   "t": "Sirf wahi chuno jo Brindle ke note mein likha hai: ek pine sprig, ek candle ember, aur ek snowflake. Decoys ko chhod do."
+  },
+  "days.2.activities.1.winText": {
+   "h": "701c97134ce9",
+   "t": "Potion ke andar seal kiya hua message dikhane ke liye note mein diye gaye teen ingredients chuno."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "9e5048ea9765",
+   "t": "Do players ke saath, decoys ko ek doosre se zyada door rakha jaata hai aur clue ek baar repeat hota hai."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "73a24c4c69a9",
+   "t": "Chhe players ke saath, har pair ko check karne ke liye do ya teen options do, phir bilkul sahi teen ingredients par agree karo."
+  },
+  "days.2.activities.1.why": {
+   "h": "2d5485f0a392",
+   "t": "Cupboard ke liye dhyaan se mixture banana hai, aur aaraam se choose karne se workroom ka raaz gadbad nahi banta."
+  },
+  "days.2.activities.1.data.prompt": {
+   "h": "636765ebdae4",
+   "t": "Potion mein band sach ko safely saamne laane ke liye note mein diye gaye teen ingredients choose karo."
+  },
+  "days.2.activities.1.data.clue": {
+   "h": "6141f606e33b",
+   "t": "“Raaste ke liye pine ki ek tahni, garmahat ke liye candle ki ek chingaari, aur khamoshi ke liye ek snowflake. Na sugar, na silver, na berries.”"
+  },
+  "days.2.activities.2.title": {
+   "h": "221398a0f4f8",
+   "t": "Cupboard ka Candle Song"
+  },
+  "days.2.activities.2.story": {
+   "h": "f7f14d77f3b0",
+   "t": "Chhupe hue cupboard par koi lock nahi hai, bas candle ke paanch sockets hain aur us dhun ki yaad hai jo Brindle ki maa gungunaya karti thi. Lights ko bilkul waise hi follow karo; cupboard pattern sunta hai, password nahi."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "b40adc0f5668",
+   "t": "Candle ka pattern dekho, phir use repeat karo. Shuruaat do lights se hoti hai aur har round mein badhti jaati hai."
+  },
+  "days.2.activities.2.winText": {
+   "h": "3a65c5808cb9",
+   "t": "Cupboard kholne aur Brindle ka proof saamne laane ke liye, badhte hue candle patterns ke paanchon rounds sahi repeat karo."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "595551a474e7",
+   "t": "Do players ke saath, chhote pattern se shuru karo aur har attempt se pehle dobara play karne do."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "adf9d19db309",
+   "t": "Chhe players ke saath, pattern ko baari-baari pass karo taaki har player ek round repeat kare; turns ke beech timer chhota rakho."
+  },
+  "days.2.activities.2.why": {
+   "h": "dd06bd9096e5",
+   "t": "Candles ko ek dhun yaad hai, aur uska pattern match karne se bina handle wala cupboard khul sakta hai."
+  },
+  "days.3.title": {
+   "h": "31a3abbdfcfc",
+   "t": "Merchant ka Loft"
+  },
+  "days.3.locationName": {
+   "h": "33dffa93f0a9",
+   "t": "The Blueglass Clocktower Loft"
+  },
+  "days.3.event": {
+   "h": "d2d68a83d2dd",
+   "t": "Clock tower kohre ke upar uthta hai, uski har khidki neend bhari aankh ki tarah blink karti hai. Pell ke private loft mein, baubles se bhari shelves par chhoti neeli lights hain jo carols ke pehchaane hue tukde fusfusati hain. Pell ki smile chamakti rehti hai, par uske haath mein silver flask kaanp raha hai."
+  },
+  "days.3.recap": {
+   "h": "13fbdd63abf7",
+   "t": "Brindle ke workroom mein doston ne yaadon ke nishaan sahi order mein lagaye, sach dikhane wala ek halka potion milaya aur cupboard ko uski maa ka candle song sunaya. Andar ke note mein seedha culprit ka naam tha, har candle west ki taraf jhuki, aur aakhir witch ne biscuit kha hi liya."
+  },
+  "days.3.goal": {
+   "h": "8f98a5a72a93",
+   "t": "Clocktower mein raasta dhoondo, ek doosre se takrati kahaaniyon ka muqabla karo, aur girti hui baubles ko safe rakho."
+  },
+  "days.3.clue": {
+   "h": "55d1936dfffc",
+   "t": "Pell ka flask hi chori ka source hai. Brindle ne khushi nahi churaayi; lantern neeli hone ke baad usne naam-waali yaadon ko sambhaal kar rakha. Wapas mili baubles unki yaadein lauta sakti hain, par sirf tab jab gaon wale milkar unka phir se swagat karein."
+  },
+  "days.3.twist": {
+   "h": "5b3d939c316d",
+   "t": "Pell maanta hai ki woh “hamesha rehne wali cheer” bechna chahta tha, aur kehta hai ki use sach mein laga yaadein pine ki suiyon ki tarah phir se ugti hain. Brindle usse kehti hai, “Jazbaat aise kaam nahi karte, mere pyaare museebat ke saudagar,” bauble ki dhool ke liye uske haath mein jhaadu deti hai, aur phir ek pal baad, chupchaap usse uske naam wali bottle pakda deti hai."
+  },
+  "days.3.vote.question": {
+   "h": "6a3c96a995ce",
+   "t": "Jab yaadein ikatthi ki ja rahi hain, Pell ke saath kya hona chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "ec6e15a461c3",
+   "t": "Pell se har bauble feast hall tak le jaane mein madad karwao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "682718664f76",
+   "t": "Pell unhe dhyaan se le jaata hai; har kadam par uske chamkile jootey cheen-cheen karte hain."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "8ea80c1d9e1f",
+   "t": "Pell se poore gaon ke saamne maafi mangwao"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "a81fe96fd7f8",
+   "t": "Uski pehli maafi sales pitch jaisi lagti hai; doosri waali sachchi hoti hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "0cb3111e4188",
+   "t": "Raaste ke liye Pell ko bauble ki topi pehnao"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "b66a32c47c07",
+   "t": "Topi bahut badi aur bilkul harmless hai, aur thodi der ke liye town ki sabse popular cheez ban jaati hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "feb22495681e",
+   "t": "Storeroom Ka Raasta"
+  },
+  "days.3.activities.0.story": {
+   "h": "0138ce0090cd",
+   "t": "Purane tower ke ghoomte raaste Pell ke locked storeroom tak jaate hain. Tiles par dhundhle route marks hain, aur gear ke shape wali ek khidki kuch pal ke liye sahi raasta dikhati hai."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "eee5554bd7a0",
+   "t": "Tiles ko ghumao ya slide karo, taaki Market Stair se storeroom ke darwaaze tak raasta jud jaaye."
+  },
+  "days.3.activities.0.winText": {
+   "h": "6189ece64d9e",
+   "t": "Chori hui baubles tak pahunchne ke liye Market Stair ko Pell’s Storeroom se jodo."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "dd3a0085f267",
+   "t": "Do players ke saath, chhota 4×4 route layout use karo aur tiles chalaane ke liye zyada waqt do."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "91207e75fc5f",
+   "t": "Chhe players ke saath, alag-alag route halves plan karne ke liye do teams banao; ek chhota shared timer use karo."
+  },
+  "days.3.activities.0.why": {
+   "h": "e4ecc0445ece",
+   "t": "Purane tower ke ghoomte-tedhe raaste, doston aur unke zaroori storeroom ke beech aade aa rahe hain."
+  },
+  "days.3.activities.0.data.from": {
+   "h": "14742cf663c9",
+   "t": "Market Stair"
+  },
+  "days.3.activities.0.data.to": {
+   "h": "a36bc00255fa",
+   "t": "Pell’s Storeroom"
+  },
+  "days.3.activities.1.title": {
+   "h": "c2e0a95c7402",
+   "t": "Ek Kahaani Sab Par Fit Nahi Hoti"
+  },
+  "days.3.activities.1.story": {
+   "h": "970f44d7afd0",
+   "t": "Pell aur gaon waale alag-alag explanations dete hain, jabki baubles churaayi hui yaadein fusfusati hain. Har statement ko pehle mile clues se compare karo aur ek jhootha claim dhoondo."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "74de10c1c98b",
+   "t": "Chaaron statements padho aur ek hi jhooth pehchaano. Jhooth neeli lanterns, bottles aur workroom ke message se match nahi karta."
+  },
+  "days.3.activities.1.winText": {
+   "h": "7e33854aaaa5",
+   "t": "Ek jhootha statement pehchaano, taaki gayab khushi ka sach saamne aa sake."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "5bcdc0d7690b",
+   "t": "Do players ke saath, choice lock hone se pehle ek pehla clue dikhao."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "2417220dc961",
+   "t": "Chhe players ke saath, har pair ek statement ko evaluate karta hai aur apna verdict group ko samjhata hai."
+  },
+  "days.3.activities.1.why": {
+   "h": "2d571839745d",
+   "t": "Har statement ko group ne ab tak jo seekha hai uske saath check karne se pata chal sakta hai ki kaunsi baat fit nahi hoti."
+  },
+  "days.3.activities.1.data.suspects.0.statement": {
+   "h": "1831aed3f11b",
+   "t": "“Woh neeli roshniyan bas lantern ke aam reflections hain; kisi ne kabhi khushi ko bottle mein nahi bhara.”"
+  },
+  "days.3.activities.1.data.suspects.1.statement": {
+   "h": "64089647c4d4",
+   "t": "“Lantern neele hone ke baad maine yaadein bottle mein bhar di, taaki woh dheere-dheere mit na jaayein.”"
+  },
+  "days.3.activities.1.data.suspects.2.statement": {
+   "h": "8e29d2182c56",
+   "t": "“Maine Pell ko is tower mein chaandi ki flask le jaate dekha.”"
+  },
+  "days.3.activities.1.data.suspects.3.statement": {
+   "h": "f249f879ef38",
+   "t": "“Meri label lagi bottle mein khidki ki chaukhat par thanda hota gingerbread banane ki yaad thi.”"
+  },
+  "days.3.activities.1.data.reveal": {
+   "h": "b4fb87f87dac",
+   "t": "Pell ka daawa hi akela jhooth hai: neele lantern, naam lagi bottles aur cupboard ka message, sab confirm karte hain ki khushi bottle mein bhari gayi thi. Siphoning shuru hone ke baad Brindle ne yaadein sambhaal kar rakhi; Tovin ne Pell ko flask ke saath dekha; Mara ki bottle uski khoyi hui yaad se match hui."
+  },
+  "days.3.activities.2.title": {
+   "h": "4159740b92fd",
+   "t": "Baubles ki Daud"
+  },
+  "days.3.activities.2.story": {
+   "h": "7acdc48682c0",
+   "t": "Pell ke haath se flask chhoot jaati hai, aur uske baubles loft ki khuli seedhiyon se chamakte hue, bina nuksaan ke neeche ludhak jaate hain. Churaye gaye ornaments ko dhund mein uchhalne se pehle pakdo, par unke peeche ludhak kar aate aam trinkets se bachkar raho."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "99adcca3a6e6",
+   "t": "Gir rahe churaye baubles pakdo aur decoy trinkets se bacho. Time khatam hone se pehle pakadne ka target number poora karo."
+  },
+  "days.3.activities.2.winText": {
+   "h": "2f98c800a3d9",
+   "t": "Feast ke liye yaadein surakshit rakhne ke liye decoys uthaye bina 12 churaye baubles pakdo."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "e1714d556686",
+   "t": "Do players ke saath, girne ki speed dheemi rakho aur timer lamba karo."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "11442f4e6e6b",
+   "t": "Chhe players ke saath, alag lanes par teen-teen ki do teams banao aur timer chhota karo."
+  },
+  "days.3.activities.2.why": {
+   "h": "1edb14b25285",
+   "t": "Baubles dhund ki taraf uchhal rahe hain, isliye keemti ornaments pakadne se yaadein saath bani rehti hain."
+  },
+  "days.4.title": {
+   "h": "0468ee0fe8da",
+   "t": "Feast Mein Ek Jagah"
+  },
+  "days.4.locationName": {
+   "h": "393f2b0023c5",
+   "t": "The Hearthglow Feast Hall"
+  },
+  "days.4.event": {
+   "h": "77fecb70d869",
+   "t": "Dost mile hue baubles ko andar le jaate hain, aur hall ki khidkiyan hare aur baingani rang mein chamak rahi hain. Brindle darwaaze par khadi hai, uske hood par barf jami hai, aur gaon waalon ki yaadein garmahat bhari chhoti-chhoti jhalakiyon mein lautne lagti hain: ek gaana, ek recipe, table ke paar thaama hua haath. Auntie Lune ek aur jagah laga deti hai, aur koi yeh dikhawa nahi karta ki yeh galti se hua."
+  },
+  "days.4.recap": {
+   "h": "d4e3743ccd43",
+   "t": "Clocktower mein oonchai par, doston ne ghoomte raaston mein rasta banaya, woh ek kahaani pakdi jo fit nahi hoti thi, aur ludhakte baubles se bhari seedhiyon ke peeche daud pade. Pell ne sach maan liya, Brindle ne use jhaadu pakda diya, phir use woh cheez di jiski usne umeed nahi ki thi: uske naam wali bottle."
+  },
+  "days.4.goal": {
+   "h": "9d500e2c24c6",
+   "t": "Gaon ko feast hall mein ikattha karo aur sabki madad karo, taaki woh milkar Christmas ki lauti hui khushi ka swagat karein."
+  },
+  "days.4.clue": {
+   "h": "09a800594958",
+   "t": "Aakhri Memory Shard mile hue baubles mein fit ho jaata hai. Saath milkar woh gaon ki Christmas khushi lauta dete hain—kisi ki milkiyat ban kar nahi, balki un yaadon ke roop mein jo dost baantte hain."
+  },
+  "days.4.twist": {
+   "h": "784710f24fa5",
+   "t": "Pell apne hi naam ki label lagi bottle kholta hai, aur sab dekhte hain ki woh sabse zyada kyun chamak rahi thi. Usmein uski pehli Christmas ki yaad hai: ek chhota ladka apni gran ke market stall par ek tin ka star ek penny aur ek hug ke badle bech raha hai. Usne woh yaad saalon pehle kisi ko de di thi, aur tab se woh ehsaas dobara khareedne ki koshish kar raha hai. Brindle apni kursi par baithti hai, Pell bina kahe cocoa mugs dho deta hai, Wick Pell ka marshmallow chura leta hai, aur har lantern phir se sunehri jalta hai."
+  },
+  "days.4.vote.question": {
+   "h": "3cd73ad3eaf5",
+   "t": "Feast shuru karne ke liye doston ko kya karna chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "60e032c241ef",
+   "t": "Cocoa cups uthao aur welcome chant saath gaao"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "73ff9f19d0fd",
+   "t": "Hall awaazon se bhar jaata hai; Pell bhi doosri koshish mein sahi sur pakad leta hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "577879f065cf",
+   "t": "Brindle ko gingerbread ka pehla slice do"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "eba5874c05bc",
+   "t": "Woh kehti hai ki curses check kar rahi hai, phir doosra slice maang leti hai. Mara aankh maarti hai: yeh uske ‘ajeeb batches’ mein se hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "86bc6e88409c",
+   "t": "Wick ko feast decorations ka official judge banne do"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "02c9f3fec432",
+   "t": "Wick har wreath ko shak bhari nazar deta hai aur ek ribbon chura leta hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "2034b14ae018",
+   "t": "Swagat, Swagat, Witch of Pine Hollow"
+  },
+  "days.4.activities.0.story": {
+   "h": "a96e87def296",
+   "t": "Gaon ka welcome chant bhula diya gaya hai, lekin feast ke musicians ko uski beat phir mil jaati hai. Rhythm pakad kar rakho, jab Brindle lauti hui yaadon ke saath hall paar karti hai."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "99ec23e92d3f",
+   "t": "Naam wale chant ke saath beat par tap karo. Welcome music ko saath banaye rakhne ke liye 14 beats mein se kam se kam 11 sahi karo."
+  },
+  "days.4.activities.0.winText": {
+   "h": "591bb5b3b1bf",
+   "t": "Brindle ka swagat karne aur lauti hui khushi ko hall mein surakshit jagah dilane ke liye 11 ya usse zyada beats sahi karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "8ee75a160023",
+   "t": "Do players ke saath, zaroori hits 9 karo aur chant thoda dheema chalao."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "08049142c8fd",
+   "t": "Chhe players ke saath, beats ko teen pairs mein baanto aur timer thoda chhota rakho."
+  },
+  "days.4.activities.0.why": {
+   "h": "f752b753cd5b",
+   "t": "Saath milkar welcome chant gaane se Brindle ko hall mein jagah milti hai aur gaon ko phir se festive awaaz milti hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "92807cd11f9f",
+   "t": "Brindle Supper Par Aati Hai"
+  },
+  "days.4.activities.1.title": {
+   "h": "c4e3fbdf6e3c",
+   "t": "Barf Mein Aakhri Yaad"
+  },
+  "days.4.activities.1.story": {
+   "h": "f9cf9248951c",
+   "t": "Khushi ka ek nanha token baubles ki tokri se fisal kar hall ke baahar barf mein gir gaya hai. Naram barf mein dhoondo, isse pehle ki woh lantern ki roshni mein pighal jaaye."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "c2fbad00232d",
+   "t": "Chhupe star ko dhoondhne ke liye grid par snow tiles tap karo. Barfili decoy patches se bacho aur search ka daayra chhota karne ke liye clue ka istemaal karo."
+  },
+  "days.4.activities.1.winText": {
+   "h": "775cdfde6d6d",
+   "t": "Aakhri yaad uske maalik ko lautane ke liye barf ke neeche star dhoondo."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "22377c001ea2",
+   "t": "Do players ke saath, kam hazards aur extra time wali 5×5 grid use karo."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "b5345feb831e",
+   "t": "Chhe players ke saath, poori grid use karo, par har pair ko alag section search karne do, phir results combine karo."
+  },
+  "days.4.activities.1.why": {
+   "h": "49d1f374ef0e",
+   "t": "Ek aakhri khushi token baraf mein kho gaya hai, aur jab tak woh mil nahi jaata, feast poori nahi hoti."
+  },
+  "days.4.activities.1.data.treasureName": {
+   "h": "f4944ea3c2e8",
+   "t": "Aakhri khushi token, ek chhota sa sitara jo sabki saath wali hansi yaad rakhta hai"
+  },
+  "days.4.activities.2.title": {
+   "h": "bab911dce3c7",
+   "t": "Brindle ke Naam Ek Toast"
+  },
+  "days.4.activities.2.story": {
+   "h": "92ef5933e912",
+   "t": "Auntie Lune pehle dostoon ko cocoa ka cup deti hain, phir chupchaap Brindle ke liye aag ke paas jagah chhod deti hain. Kisi ko gaon waalon ko manana hoga ki witch feast mein honi chahiye—suspect bankar nahi, dost bankar."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "c8a629b8fab4",
+   "t": "12 ya usse zyada words ka toast likho: Brindle ka swagat karo, ek clue batao jisne saabit kiya ki usne yaadon ki hifazat ki, aur sabko jashn manane ke liye bulao."
+  },
+  "days.4.activities.2.winText": {
+   "h": "95204ecede79",
+   "t": "Ek garmajoshi bhara toast do jo Brindle ka swagat kare, uski achhi niyat ka saboot bataye, aur gaon waalon ko feast mein saath aane ka bulawa de."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "a4c0e86d896b",
+   "t": "Do players ke saath, har insaan shared toast mein ek sentence de; AI judge poori speech ko check karega."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "8f7788a4e05b",
+   "t": "Chhe players ke saath, teen pairs se chhoti lines likhwao, phir unhe mila kar kam se kam 12 words ka ek toast banao."
+  },
+  "days.4.activities.2.why": {
+   "h": "ad00d7e739e2",
+   "t": "Ek garmajoshi bhara toast Brindle ka dost bankar swagat kar sakta hai aur poore gaon ko jashn mein shaamil hone ke liye bula sakta hai."
+  },
+  "days.4.activities.2.data.prompt": {
+   "h": "719d5d76de5a",
+   "t": "Brindle ka gaon ki feast mein swagat karte hue ek festive toast do."
+  },
+  "days.4.activities.2.data.criteria": {
+   "h": "3b3a6fb7e46d",
+   "t": "Toast pyaar se Brindle ka swagat karta hai, is baat ka saboot deta hai ki usne yaadein churane ke bajaye sambhaal kar rakhi (jaise label lagi bottles ya almari par likha message), aur group ko saath jashn manane ke liye bulata hai. Khaas, meherbaan aur halki si mazedaar details ke liye reward do."
+  },
+  "finale.winText": {
+   "h": "ddc086714b99",
+   "t": "70 ya usse zyada Hearthlight ke saath, dost saari yaadein lauta dete hain aur neeli lanterns ek-ek karke sunehri ho jaati hain, jaise koi square mein chalte hue unhe jala raha ho. Brindle us kursi par baithti hai jo Auntie Lune ne saalon se uske liye sambhaal kar rakhi hai. Pell apna sabse badhiya bauble ek penny aur hug ke badle de deta hai, aur Pine Hollow phir se hans padta hai—sab saath, ek joke ke beech, aurora ke neeche."
+  },
+  "finale.softLoseText": {
+   "h": "2f94ca2eb663",
+   "t": "Dost phir bhi saari yaadein lauta dete hain, par sabka swagat karne mein thoda aur waqt lagta hai. Feast der se shuru hoti hai, cocoa thanda pad jaata hai, aur Brindle kehti hai ki dhakkedaar gingerbread “hairaan karne jitna asardaar” hai. Sab safe hain, jahan maafi banti thi wahan maafi mil gayi hai, aur Christmas ke liye saath hain; agle saal Auntie Lune kursi pehle hi bahar rakhne ka iraada karti hain."
+  },
+  "rewards.0": {
+   "h": "535358165242",
+   "t": "Blueglass Memory Lantern: ek lantern skin jo players ke saath khade hone par teal chamakti hai."
+  },
+  "rewards.1": {
+   "h": "9d8fc8b425e2",
+   "t": "Brindle’s Hood Pin: ek chhota sa pinecone charm jiska beech candle ki tarah chamakta hai."
+  },
+  "rewards.2": {
+   "h": "944fc021edfb",
+   "t": "Pine Hollow Feast Scarf: gehre baingani rang ka muffler, jismein sunehre sitare bune hain."
+  },
+  "rewards.3": {
+   "h": "435802732172",
+   "t": "Wick’s Ribbon: ek tedha-medha laal ribbon jo kabhi-kabhi apne aap lehrata hai."
+  }
+ }
+}

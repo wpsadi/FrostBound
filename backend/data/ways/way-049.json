@@ -1,0 +1,801 @@
+{
+  "id": 49,
+  "title": "The Christmas Tree Farm Shuffle",
+  "theme": "light",
+  "tagline": "Six friends, twenty-four mixed-up trees, and one tag-swapping mystery—time to get the whole village growing in the same direction.",
+  "setting": {
+    "name": "Pinebell Tree Farm",
+    "description": "A hillside farm above the village, where snow gathers in the furrows and every fir wears a little paper reservation tag. The farm’s old measuring shed smells of sap, cinnamon, and damp mittens; at dusk, its lanterns swing like sleepy fireflies."
+  },
+  "hook": "On the morning the reserved trees are due to leave Pinebell Farm, every row label points to the wrong trees. The reservation ledger has vanished, and half the tags have gone missing—leaving families at the market arguing cheerfully over who ordered the “short, round one with the wonky branch.” Someone has been swapping tags, but the clues suggest a muddle born of a good intention, not malice. You have five days to match every tree to its family and light the village tree together.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Pinebell, a hillside village where every fir wears a paper reservation tag and the farm’s lanterns swing above snow-filled furrows. When the rows point to the wrong trees, your shared knack for puzzles makes you the natural team to help.",
+    "stakes": "If the mix-up lasts, families may not get the trees they chose, and the village’s tree-lighting could feel more like a queue for the wrong fir than a celebration. Everyone still deserves a warm welcome and a place beneath the lights.",
+    "goal": "Over five days, sort out the tree reservations, help the village get its trees ready, and bring everyone together for the Christmas tree-lighting. There’s plenty to puzzle over—and, ideally, enough cocoa to keep the clues from freezing."
+  },
+  "cast": [
+    {
+      "name": "Vales",
+      "who": "The Vale family are neighbours whose Christmas tree-lighting plans matter to the friends’ effort to make the celebration welcoming for everyone."
+    }
+  ],
+  "palette": {
+    "sky": "#B9D7E5",
+    "accent": "#B83A35",
+    "glow": "#F4C95D"
+  },
+  "meter": {
+    "name": "Village Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Fir Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "the-tag-reader",
+      "name": "The Tag Reader",
+      "ability": "Once each day, your sharp eye spots one free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏷️",
+      "bestFor": "Friends who like solving puzzles by noticing small details.",
+      "storyRole": "You’re the friend who spots the tiny detail everyone else skates past, whether it’s a crooked tag or a suspiciously specific tree description. That sharp eye matters when a whole farm’s labels have stopped telling the truth."
+    },
+    {
+      "id": "the-market-friend",
+      "name": "The Market Friend",
+      "ability": "Ask three extra NPC questions each day; everyone loves a friendly listener.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy chatting and collecting local gossip.",
+      "storyRole": "You’re the group’s warm listener, good at making a market conversation feel like chatting over cocoa rather than conducting an interview. That knack helps you gather the everyday details needed to get Pinebell’s tree plans straight."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once each day, share a cosy cocoa break to restore 10 Village Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that a warm pause can fix a lot.",
+      "storyRole": "You’re the friend who knows a puzzle goes better when everyone has warmed their hands first. A well-timed cocoa pause keeps the group’s spirits cosy while the village’s Christmas preparations get complicated."
+    },
+    {
+      "id": "the-clue-collector",
+      "name": "The Clue Collector",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping the group’s discoveries organised.",
+      "storyRole": "You’re the group’s keeper of useful little details, happiest when the notes and sketches are somewhere everyone can find them. That habit helps friends compare what they learn as they sort out the tree reservations."
+    },
+    {
+      "id": "the-chime-captain",
+      "name": "The Chime Captain",
+      "ability": "Double your Village Cheer reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear, quick hands, or both.",
+      "storyRole": "You’re the friend with an ear for a steady beat and a talent for getting everyone to join in. That comes in handy when Pinebell’s tree-lighting needs a little rhythm, timing, and shared cheer."
+    },
+    {
+      "id": "the-row-scout",
+      "name": "The Row Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who like searching every corner before anyone leaves.",
+      "storyRole": "You’re the friend who checks one more corner before declaring a search finished, preferably with mittens still on. That patient eye matters among snowy rows, cluttered sheds, and the little details a hurried group might miss."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellpine",
+      "name": "Mara Bellpine",
+      "title": "Farmhand and measuring-chart keeper",
+      "personality": "Practical, kind, and secretly delighted by a good puzzle; carries a pencil behind each ear.",
+      "speechStyle": "Short sentences. “Measure twice. Cocoa once.”",
+      "knowledge": "Knows the trees were shifted after the measuring chart went missing, and that the ledger was last seen near the shed.",
+      "secret": "She moved three trees to keep their tops from scraping the farm’s low lantern wire, then forgot to update her chalk marks.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "At the farm, Mara Bellpine keeps the measuring charts and carries a pencil behind each ear; her practical directions tend to come in tidy little sentences. She knows you through the Pinebell farm mix-up.",
+      "wants": "Mara wants the trees and their reservations sorted before families arrive, with the farm’s measuring charts making sense again.",
+      "look": {
+        "kind": "human",
+        "primary": "#55734A",
+        "secondary": "#C7A36A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-thimble",
+      "name": "Pip Thimble",
+      "title": "Market tag-repairer",
+      "personality": "An enthusiastic tinkerer who collects buttons and gives every tool a nickname.",
+      "speechStyle": "Fast, with cheerful asides. “There’s a snag—good! Snags are clues.”",
+      "knowledge": "The spare tags are hidden at the market; the tag ties were cut cleanly, not torn.",
+      "secret": "Pip has been making decorative star-shaped tags for the festival and accidentally mixed a few into the reservation pile.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Thimble repairs tags at the market stall, where button collections and cheerfully nicknamed tools make even a paper scrap feel important. You meet Pip as the friends come to sort out the market’s reservation tags.",
+      "wants": "Pip wants the market’s tags in good order so families can find the trees they’re looking forward to.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83A35",
+        "secondary": "#E5C76B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "ollie-oatcake",
+      "name": "Ollie Oatcake",
+      "title": "Baker and market-stall neighbour",
+      "personality": "Warm-hearted, theatrical, and always carrying a biscuit for “emergency morale.”",
+      "speechStyle": "Everything is a toast. “To crumbs, and the truth beneath them!”",
+      "knowledge": "Saw someone carry a roll of ribbon from the farm towards the market, and knows the tag box was near the star display.",
+      "secret": "He borrowed a ribbon to tie a cake box and insists his floury fingerprints are “a culinary alibi.”",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Ollie Oatcake bakes beside the market stall and keeps an emergency biscuit handy; somehow, every conversation becomes a toast. He knows you through the village market and its tree plans.",
+      "wants": "Ollie hopes everyone gets a tree to celebrate with—and that there are enough biscuits to support morale.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B3D2B",
+        "secondary": "#F1D19A",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "tansy-firwhistle",
+      "name": "Tansy Firwhistle",
+      "title": "Village mapmaker",
+      "personality": "Patient and observant; makes maps of places other people don’t think to map, such as the best snowbanks.",
+      "speechStyle": "Thoughtful pauses. “Let’s place that fact on the map.”",
+      "knowledge": "The families’ notes describe tree height and branch shape precisely enough to identify each tree.",
+      "secret": "She has a tiny unofficial map of every good sledding slope, including one she promised not to tell the mayor about.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Tansy Firwhistle makes maps of places others overlook, including the best snowbanks, and pauses thoughtfully before placing a fact. She helps the friends connect family tree descriptions with the village’s plans.",
+      "wants": "Tansy wants the family descriptions and tree details laid out clearly enough for everyone to find the right match.",
+      "look": {
+        "kind": "elf",
+        "primary": "#386B55",
+        "secondary": "#D8B98A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "Farm’s curious pony",
+      "personality": "Gentle, nosy, and an expert at finding snacks in pockets.",
+      "speechStyle": "Soft whickers; her thoughts are translated by Mara as “That smells like oats.”",
+      "knowledge": "Saw a friend tuck a ledger under a loose shed floorboard after the ribbon spool rolled away.",
+      "secret": "Juniper nibbled the corner of a paper tag, but spat it out into the hay. It is still readable.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Juniper is the farm’s gentle, nosy pony, famous for locating pocket snacks and offering a soft whicker when one seems promising. You and your friends know her from Pinebell Tree Farm.",
+      "wants": "Juniper would like the farm to stay cosy, the company to be pleasant, and any unattended snacks to be investigated.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8A5A3B",
+        "secondary": "#E8D3B4",
+        "accessory": "scarf",
+        "species": "hoofed"
+      }
+    },
+    {
+      "id": "bea-lumen",
+      "name": "Bea Lumen",
+      "title": "Festival hall caretaker",
+      "personality": "Grand, generous, and determined that every gathering have one more lantern than strictly necessary.",
+      "speechStyle": "Ceremonial flourishes. “Friends, the hall is ready—almost aggressively ready.”",
+      "knowledge": "The final helper statements can be checked against the measuring chart, missing-tag count, and delivery notes.",
+      "secret": "She has been practising a surprise group countdown and keeps accidentally cueing it when someone says “tree.”",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Bea Lumen cares for the festival hall and believes every gathering needs one more lantern; her grand announcements make even an almost-ready room sound magnificent. She knows the friends through the hall’s Christmas preparations.",
+      "wants": "Bea wants the festival hall ready to welcome the village for a cheerful Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#E0B84F",
+        "secondary": "#4D7252",
+        "accessory": "crown"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Jester",
+    "pranks": [
+      "Leaves a tiny paper crown on the cocoa mug of whoever says “obviously.”",
+      "Ties one harmless bell to the shed broom so it jingles whenever someone sweeps.",
+      "Puts a pinecone in a mitten with a note: “Your hand has grown a little forest.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Rows That Lied",
+      "zone": "forest",
+      "locationName": "Lanternfurrow Tree Farm",
+      "ambience": "morning",
+      "event": "Snow pearls cling to the fir branches, and the measuring shed window is feathered with frost. Mara lifts a row sign marked “Tall and Narrow” to reveal a row of short, round trees; Juniper the pony sneezes into a wreath and looks deeply pleased with herself. Every reservation marker is muddled, and the old ledger is nowhere in sight.",
+      "goal": "Untangle the farm’s row labels and get the reservation details back on solid ground.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Tallest to Smallest",
+          "kind": "sort",
+          "story": "Mara has chalked height marks on a row of sample trees, but the little signs got knocked into a snowbank. Put the trees back in order to spot which row labels no longer make sense.",
+          "instructions": "Drag the listed trees into order from shortest to tallest, using the heights in their names.",
+          "winText": "Arrange all five trees from shortest to tallest.",
+          "scale2": "With two players, use the five trees and give the team extra time to compare their heights.",
+          "scale6": "With six players, split into two tree-measuring teams; each team checks part of the line before you confirm the full order.",
+          "meterReward": 8,
+          "why": "The farm’s sample trees can show which height signs no longer fit their rows.",
+          "data": {
+            "prompt": "Order these trees from shortest to tallest by the height written in each name.",
+            "items": [
+              "4-foot Fir",
+              "5-foot Fir",
+              "6-foot Fir",
+              "7-foot Fir",
+              "8-foot Fir"
+            ]
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Shed-Sweep Search",
+          "kind": "hidden",
+          "story": "The farm shed is a cosy avalanche of twine, mugs, pine needles, and things Mara swears were neatly stacked yesterday. Search the clutter for the items that might help trace the reservation mix-up.",
+          "instructions": "Find the named objects hidden around the 3D shed. You need to locate at least five of the seven listed items.",
+          "winText": "Find at least five of the seven listed items.",
+          "scale2": "With two players, highlight one extra object and allow more search time.",
+          "scale6": "With six players, divide the shed into zones and shorten the timer so everyone searches at once.",
+          "meterReward": 10,
+          "why": "The shed’s jumble may hold the everyday tools and notes that help make sense of the reservation mix-up.",
+          "data": {
+            "room": "Mara’s cluttered measuring shed",
+            "items": [
+              {
+                "name": "measuring tape",
+                "asset": "ribbon"
+              },
+              {
+                "name": "spare ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "ledger note",
+                "asset": "note"
+              },
+              {
+                "name": "reservation tag",
+                "asset": "tag"
+              },
+              {
+                "name": "shed lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Farmhand’s Note",
+          "kind": "cipher",
+          "story": "A note is tucked beneath the shed’s wobbly cocoa table, written in Mara’s square, practical handwriting. It points towards the last place the reservation ledger was seen.",
+          "instructions": "Decode the scrambled message using the cipher hint. Enter the plaintext words to reveal the location.",
+          "winText": "Decode Mara’s note to learn where the ledger was last seen.",
+          "scale2": "With two players, offer the hint immediately and allow extra time.",
+          "scale6": "With six players, split into small decoding pairs and give the team a shorter shared timer.",
+          "meterReward": 12,
+          "why": "Mara’s note points the friends towards where the missing ledger was last seen.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CHECK UNDER SHED",
+            "hint": "Each letter has been shifted three places forward in the alphabet (A became D); shift every letter three places back to read the note."
+          }
+        }
+      ],
+      "clue": "Under a loose floorboard, the group finds the reservation ledger and a note: “I moved the ribbon-marked trees to keep their tops clear of the lantern wire. I meant to put every tag back.” The note is unsigned; its ribbon is the same green as the farm’s tying twine. Add 2 Fir Clues.",
+      "twist": "A gust flips the shed door open and the ledger pages flutter into the snow. Juniper calmly pins them with her nose, then accepts a pinecone as a fee. One ledger page is missing: the family descriptions are still needed to match the trees.",
+      "vote": {
+        "question": "How should the friends spend the last light of the day?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Copy the ledger together by the stove",
+            "outcome": "The group makes a clean shared copy before the ink can freeze.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to recount every tree from memory",
+            "outcome": "Mara tries, but her tree count includes Juniper and one very convincing shrub.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Follow the ribbon trail through the rows",
+            "outcome": "A useful walk turns into a harmless, giggly loop around the same spruce.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Tags at the Market",
+      "zone": "market",
+      "locationName": "Bellwether Market Tag-Repair Stall",
+      "ambience": "afternoon",
+      "event": "At the market, cinnamon steam curls over the tag-repair stall while families compare sketches of their reserved trees. Half the paper tags are missing, and Pip Thimble has arranged the remaining ones by “vibe,” which is not a system anyone else can verify. The ledger’s surviving notes give the first clear clues about which trees still need names.",
+      "recap": "At Pinebell Tree Farm, the row labels didn’t match the trees, and the friends searched the cosy, cluttered shed for useful notes. They found the reservation ledger under a loose floorboard, but a page describing the families’ trees was missing.",
+      "goal": "Use the surviving ledger details and market conversations to sort out which reservations still need their tags.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Ledger Questions",
+          "kind": "quiz",
+          "story": "Tansy reads the recovered ledger aloud while families describe their trees: twelve trees were reserved, the Bells asked for a short, round fir for their low-ceilinged cottage, and the Lo family’s tree has a split top “like a fork in the road.” Half of the reserved-tree tags are missing, and Mara, a little pink, admits the unsigned shed note was hers. Ollie offers a biscuit for every correct answer and then eats one by accident.",
+          "instructions": "Choose one of four answers for each question using the ledger facts and market clues. Pass at least three of the four questions.",
+          "winText": "Answer at least three of the four ledger questions correctly.",
+          "scale2": "With two players, reveal one extra clue from Tansy and allow more time per question.",
+          "scale6": "With six players, split into two quiz teams; use a shorter timer and compare answers before submitting.",
+          "meterReward": 10,
+          "why": "The surviving ledger details and family descriptions help narrow down which reservations still need names.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which tree did the Bell family reserve?",
+                "options": [
+                  "The tallest broad fir",
+                  "A short, round fir",
+                  "A narrow middle-height fir",
+                  "A tree with a split top"
+                ],
+                "answer": 1,
+                "explain": "The ledger says the Bells wanted a short, round tree for their low-ceiling cottage."
+              },
+              {
+                "q": "What was distinctive about the Lo family’s tree?",
+                "options": [
+                  "Its branches spiral",
+                  "It has a split top",
+                  "It is the tallest tree",
+                  "It has a crooked trunk"
+                ],
+                "answer": 1,
+                "explain": "Their note describes a split top, like a fork in the road."
+              },
+              {
+                "q": "How many reservation tags are missing?",
+                "options": [
+                  "Four",
+                  "Five",
+                  "Six",
+                  "Seven"
+                ],
+                "answer": 2,
+                "explain": "Half of the twelve reserved-tree tags are missing: six."
+              },
+              {
+                "q": "What did Mara say she moved the ribbon-marked trees away from?",
+                "options": [
+                  "The icy pond",
+                  "The low lantern wire",
+                  "The market stalls",
+                  "The sled route"
+                ],
+                "answer": 1,
+                "explain": "Mara moved them so their tops would not scrape the low lantern wire."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Spare-Tag Riddle",
+          "kind": "riddle",
+          "story": "Ollie knows where Pip hid the box of spare tags, but he insists the answer must be earned with a riddle—and a dramatic pause. The stall awnings flap overhead while a bell tinkles every time the wind changes its mind.",
+          "instructions": "Read the riddle and type a short answer; a word or two is enough.",
+          "winText": "Name what the riddle describes to learn where the spare tags are.",
+          "scale2": "With two players, show Ollie’s gentle hint at the start and give extra typing time.",
+          "scale6": "With six players, have everyone suggest an answer before submitting the group’s choice.",
+          "meterReward": 8,
+          "why": "Finding the spare tags could help the market make sense of the labels families are missing.",
+          "data": {
+            "riddle": "I shine above, yet I am not the sun; I crown a fir when the decorating is done. What am I?",
+            "answer": "star",
+            "accept": [
+              "star",
+              "the star",
+              "tree star",
+              "star topper",
+              "star ornament",
+              "tree topper",
+              "topper"
+            ],
+            "hint": "Look at the very top of a decorated tree."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Stars in the Display",
+          "kind": "count",
+          "story": "Pip has set out a crowded display of his shiny star-shaped festival tags among round glass baubles, with one star-shaped biscuit Ollie is guarding. Count the glowing star tags so none of Pip’s decorations get mixed into the reservation pile again.",
+          "instructions": "Count only the glowing star tags, not the round baubles. Enter the exact number.",
+          "winText": "The group’s count matches the real star tags in the display.",
+          "scale2": "With two players, briefly pulse the glowing tags and allow a longer count timer.",
+          "scale6": "With six players, split the display into left and right halves and use a shorter timer.",
+          "meterReward": 10,
+          "why": "Knowing how many decorative star tags Pip made helps the friends keep them apart from the real reservation tags.",
+          "data": {
+            "asset": "star",
+            "decoy": "ornament",
+            "question": "How many glowing star tags are in the display?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The ledger confirms twelve reserved trees and six missing tags. Ollie saw a green ribbon spool carried from the farm towards the market, but Pip says the ribbon was used to tie a box—not to mark trees. Add 2 Fir Clues.",
+      "twist": "Pip discovers that one of the “missing” tags is stuck to the bottom of Ollie’s biscuit tin. Ollie claims it was a very small biscuit; the tag is now officially not edible.",
+      "vote": {
+        "question": "What should the friends do with the six blank reservations?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make temporary tags from sturdy card",
+            "outcome": "Families can identify their trees while the originals are tracked down.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask every family to draw their tree",
+            "outcome": "The sketches help, though one family draws a tree wearing a hat.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let Pip name the trees by vibe",
+            "outcome": "Pip’s “excellent vibes” system produces three “Tall Fellow” tags.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Clearing of Clues",
+      "zone": "forest",
+      "locationName": "Pinebell Farm Tall-Tree Clearing",
+      "ambience": "dusk",
+      "event": "The clearing glows amber beneath lanterns, and the trees stand like a quiet audience waiting for their names. Families hold up their sketches while Tansy lays out height notes and branch-shape clues on a picnic blanket. Somewhere in the measuring shed is the chart that will settle the last close matches.",
+      "recap": "At the market, the ledger confirmed twelve reserved trees and six missing tags; Ollie had also seen a green ribbon spool travel from the farm towards the stalls. Pip’s spare-tag box and a star-filled display gave the friends more to check before matching the families’ trees.",
+      "goal": "Match each family’s description to a tree and recover a clear picture of the farm’s measurements.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Match the Families",
+          "kind": "match",
+          "story": "Each family has described one distinctive tree; match the clue to the tree that fits it. Tansy warns that “nice and festive” is not a useful shape description, however much Ollie insists it is.",
+          "instructions": "Drag each family clue to its uniquely matching tree. Use both height and shape; every tree has exactly one match.",
+          "winText": "Match the Bell, Lo, Reed, Vale, and Moss families to their described trees.",
+          "scale2": "With two players, show the five tree profiles together and allow extra matching time.",
+          "scale6": "With six players, split the five matches between teams, then review the full set together.",
+          "meterReward": 12,
+          "why": "Families’ height and branch-shape descriptions can turn a clearing full of similar firs into recognisable choices.",
+          "data": {
+            "theme": "Pinebell family reservations",
+            "pairs": [
+              {
+                "a": "Bell family: short, round, 4-foot fir",
+                "b": "Round 4-foot fir"
+              },
+              {
+                "a": "Lo family: 6-foot fir with a split top",
+                "b": "Fork-topped 6-foot fir"
+              },
+              {
+                "a": "Reed family: tallest, narrow 8-foot fir",
+                "b": "Narrow 8-foot fir"
+              },
+              {
+                "a": "Vale family: 5-foot fir with one crooked branch",
+                "b": "Crooked-branch 5-foot fir"
+              },
+              {
+                "a": "Moss family: broad 7-foot fir with low branches",
+                "b": "Broad 7-foot fir"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Chime-Chart Lock",
+          "kind": "sequence",
+          "story": "Mara rigged a tiny chime lock on the chart cabinet so the measuring chart would stay dry and safe. The wind nudges its chimes into a familiar pattern; Juniper listens, ears perked, and tries not to eat the ribbon hanging nearby.",
+          "instructions": "Listen to the growing pattern of chimes and repeat it in the same order. Complete four rounds, starting with two chimes.",
+          "winText": "Repeat the chime pattern successfully through four rounds.",
+          "scale2": "With two players, start with a shorter pattern and allow a second listen each round.",
+          "scale6": "With six players, let players take turns repeating a round and shorten the response timer.",
+          "meterReward": 12,
+          "why": "The chime lock protects the measuring chart that can settle close questions about the trees.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Sketch the Split-Top Fir",
+          "kind": "sketch",
+          "story": "A recovered reservation note describes the Lo family’s tree, but the paper is smudged by melted snow. Draw the tree’s unmistakable outline so the families can spot it in the clearing.",
+          "instructions": "Draw a fir with the listed features; the judge checks for each visible feature. The tree should have a clear, recognizable silhouette.",
+          "winText": "Draw a middle-height fir with a clearly split top and layered boughs.",
+          "scale2": "With two players, show a simple silhouette guide and allow extra drawing time.",
+          "scale6": "With six players, divide the features among the team and combine ideas in one drawing.",
+          "meterReward": 10,
+          "why": "A clear drawing of the split-top fir helps families recognise the tree described in their reservation notes.",
+          "data": {
+            "subject": "The Lo family’s reserved fir",
+            "features": [
+              "middle-height evergreen silhouette",
+              "two distinct top leaders forming a split top",
+              "a sturdy straight trunk",
+              "visible layered boughs"
+            ]
+          }
+        }
+      ],
+      "clue": "The measuring chart confirms the five family matches. Its back bears a note: “I switched the tags so the low branches would not scratch the smaller children at the lighting. I planned to sort them back before anyone noticed.” The handwriting is not Mara’s. Add 2 Fir Clues.",
+      "twist": "A pinecone rolls from the chart cabinet and stops beside Pip’s boot. Pip swears it is “a completely ordinary pinecone,” then admits it has a little paper crown on it. The Jingle Jester has been busy, but the tag swap is no prank of theirs.",
+      "vote": {
+        "question": "How should the friends handle the next round of tree sorting?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use the chart and let families verify their matches",
+            "outcome": "Families confirm the five profiles, and nobody has to rely on “vibes.”",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Let the tallest friend make every match",
+            "outcome": "The tallest friend does a fine job, after standing on a crate to prove a point.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Follow the crowned pinecone for advice",
+            "outcome": "It leads to the cocoa table, which is excellent advice but not a tree plan.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Sled Route",
+      "zone": "lake",
+      "locationName": "Mirrorbell Frozen-Lake Crossing",
+      "ambience": "aurora",
+      "event": "Green and gold aurora ribbons shimmer above the frozen lake, and the delivery sleds are lined up with their runners wrapped in red cloth. The families’ trees are matched at last, but the safest route home crosses a maze of marked ice paths and lantern posts. Bea’s hall toast has made a nervous family smile; now the friends need to get every tree there in time.",
+      "recap": "In the clearing, the friends matched family descriptions to trees and confirmed the matches against the measuring chart. A note on the chart explained that tags had been switched to help smaller children reach safe branches, but its writer remained unidentified.",
+      "goal": "Get the matched trees safely towards the village and help the Vales feel welcome at the celebration.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Open the Sled Route",
+          "kind": "route",
+          "story": "The ice-path tiles have turned in the night, leaving the sled team with a jumbled route from Pinebell Farm to the marked homes. Rotate and slide the tiles until the safe path connects the start and destination.",
+          "instructions": "Rotate or slide the tiles to link Pinebell Farm to Bellwether Homes.",
+          "winText": "Create a connected route from Pinebell Farm to Bellwether Homes.",
+          "scale2": "With two players, use fewer path tiles and allow more time for each move.",
+          "scale6": "With six players, split into route-planning pairs and shorten the shared timer.",
+          "meterReward": 15,
+          "why": "A safe route gives the matched trees a way to travel from Pinebell Farm to their village homes.",
+          "data": {
+            "gridSize": 4,
+            "from": "Pinebell Farm",
+            "to": "Bellwether Homes"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Lantern Catch",
+          "kind": "catch",
+          "story": "A passing gust sends spare lanterns tumbling from the sled racks, while big flakes of snow swirl down the slope beside them. Catch the lanterns to relight the way and leave the snowflakes to settle.",
+          "instructions": "Catch lanterns, dodge snowflakes. You have 45 seconds.",
+          "winText": "Catch 12 lanterns in 45 seconds without collecting snowflakes.",
+          "scale2": "With two players, give the team extra time and a slower fall speed.",
+          "scale6": "With six players, split into catcher pairs, add more falling objects, and shorten the timer.",
+          "meterReward": 12,
+          "why": "The delivery path needs enough lantern light for the sleds to travel safely across the crossing.",
+          "data": {
+            "catchItem": "lantern",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Toast for the Vales",
+          "kind": "pitch",
+          "story": "The Vale family is nervous about joining the crowded tree-lighting, so Bea asks the friends to write a warm invitation that makes the celebration sound like it belongs to everyone. The hall’s lanterns sway overhead, ready for a good line and a little laughter.",
+          "instructions": "In 12+ words: warmth, friendship, Christmas cheer, and a pressure-free welcome for the Vales.",
+          "winText": "Write a welcoming toast that mentions friends, the tree-lighting, and an easy way to join in.",
+          "scale2": "With two players, offer a starter phrase and allow more time to write.",
+          "scale6": "With six players, each player contributes one phrase, then the group submits the toast together.",
+          "meterReward": 10,
+          "why": "A warm, no-pressure invitation helps the Vales picture themselves sharing the Christmas tree-lighting with the village.",
+          "data": {
+            "prompt": "Invite the Vale family to join the village tree-lighting.",
+            "criteria": "Warm, friendly tone; clearly invites the family to the Christmas tree-lighting; emphasises that friends can celebrate together without pressure; includes one vivid festive detail or playful touch.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The route notes show all five matched trees delivered safely. A final tag, found tucked in the sled harness, has the same neat green ribbon knot as the ledger note. The helper who tied it knew the family delivery order and wanted the smaller children to have trees with safe, reachable branches. Add 2 Fir Clues.",
+      "twist": "The Vales accept the invitation and bring a tin of star-shaped biscuits. Juniper is assigned the official job of “not eating the decorations,” a title she takes with grave dignity.",
+      "vote": {
+        "question": "What should the friends prepare first at the hall?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set out family name tags beside each tree",
+            "outcome": "Every family can find its own tree without a last-minute shuffle.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Hang extra lanterns along the entry path",
+            "outcome": "The entrance glows beautifully, though Bea adds three more lanterns anyway.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give Juniper the ribbon spool to hold",
+            "outcome": "Juniper holds it very carefully and walks off with the spool still tied to her scarf.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Great Tree-Light",
+      "zone": "hall",
+      "locationName": "Bellwether Festival Hall",
+      "ambience": "night",
+      "event": "The festival hall is dressed in pine garlands, warm lanterns, and enough paper stars to make the ceiling look like it has caught a very polite case of glitter. All the families’ trees stand in their proper places, but the helpers’ statements reveal one last question: who switched the reservation tags, and why? The friends compare the clues, set the record straight, and gather everyone for the countdown.",
+      "recap": "At Mirrorbell Frozen-Lake Crossing, the friends prepared a route for the matched trees and invited the Vales to the tree-lighting. The Vales accepted and brought star-shaped biscuits, while the group got ready to welcome everyone at the hall.",
+      "goal": "Bring the helpers’ statements and the friends’ clues together, then gather everyone for the tree-lighting.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Lighting-Night Countdown",
+          "kind": "rhythm",
+          "story": "Bea leads the hall in its cheerful lighting-night chant, and the great tree waits for the final beat. Ollie claims his biscuit tin can keep time; it cannot, but the beat is very catchy.",
+          "instructions": "Tap to the beat of “Fir Friends, Shine Bright”.",
+          "winText": "Tap accurately on at least 9 of the 12 beats.",
+          "scale2": "With two players, use a slower beat and allow a practice bar.",
+          "scale6": "With six players, split into two rhythm teams, use a shorter timer, and let each team cue half the chant.",
+          "meterReward": 15,
+          "why": "A shared countdown gives the hall a lively way to begin its Christmas tree-lighting.",
+          "data": {
+            "song": "Fir Friends, Shine Bright",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Lantern to the Star",
+          "kind": "maze",
+          "story": "A tiny lantern must weave through the hall’s decoration maze to reach the grand tree’s topper. Its glow catches on ribbons and glass ornaments, making the path look like a little river of gold.",
+          "instructions": "Guide the lantern through the maze to the tree star. Avoid dead ends and reach the marked goal.",
+          "winText": "Reach the grand tree’s star with the lantern.",
+          "scale2": "With two players, use a smaller maze and give the team extra time.",
+          "scale6": "With six players, have players call directions in turns and shorten the timer.",
+          "meterReward": 12,
+          "why": "Guiding the lantern to the tree’s star helps bring the hall’s decorations and gathering into focus.",
+          "data": {
+            "size": 9,
+            "goalName": "Grand Tree Star",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Tag-Swapper, Three Statements",
+          "kind": "fib",
+          "story": "The helpers each make a statement about the tag shuffle, and the friends compare them with the ledger, chart, and delivery notes. One statement is false; the clues make the truth easier to spot than a pine tree in a hat.",
+          "instructions": "Read all three statements. Exactly one helper lies about the tag swap; use the clues from all five days.",
+          "winText": "Identify the one helper whose statement contradicts the clues.",
+          "scale2": "With two players, show the relevant clue recap before voting on the lie.",
+          "scale6": "With six players, let each player defend one statement, then agree on the single lie.",
+          "meterReward": 15,
+          "why": "Comparing the helpers’ statements with the clues gives the friends a chance to settle the reservation mix-up fairly.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellpine",
+                "statement": "I never moved a single tree this week—every fir is exactly where it was planted.",
+                "isLie": true
+              },
+              {
+                "name": "Pip Thimble",
+                "statement": "I made decorative star tags, but the ledger and chart were already missing before I made them.",
+                "isLie": false
+              },
+              {
+                "name": "Bea Lumen",
+                "statement": "I switched the tags so families with smaller children would get trees with reachable branches, planning to put them back after deliveries.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Mara’s claim is the lie: her own shed note admitted she moved trees away from the low lantern wire—she just never switched any tags. Bea admits she swapped the reservation tags to give families with small children trees with lower, safer branches, then hid the ledger beneath the shed floorboard so she could use it to put everything right. Pip’s decorative tags made the mix-up look worse. Bea apologises, the families forgive her, and the friends restore every reservation tag together."
+          }
+        }
+      ],
+      "clue": "The friends lay out the complete case: Mara moved trees away from the lantern wire but did not swap tags; Pip made decorative tags that confused the pile; Bea switched the reservation tags to give families with small children easier-to-reach branches, then tucked the ledger away so she could correct everything before anyone was embarrassed. Bea owns up, and the group forgives her. Add the final Fir Clue.",
+      "twist": "The great tree lights in a warm golden shimmer. Juniper’s paper-crowned pinecone is placed at the very bottom as the “honorary first ornament,” and Ollie gives a toast that is mostly crumbs. By the last chorus, every family is laughing beneath the branches.",
+      "vote": {
+        "question": "What should the friends do to start the celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite every family to light one branch together",
+            "outcome": "The whole hall joins the countdown, and the tree shines as a shared welcome.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Let Bea give the ceremonial opening",
+            "outcome": "Bea delivers a lovely welcome with only two accidental countdown rehearsals.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Ask Ollie to toast the star-shaped biscuits",
+            "outcome": "Ollie’s toast is heartfelt, and the biscuits are immediately less star-shaped.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The reservation tags are back where they belong, every family has the tree they chose, and Bea has apologised and been welcomed back into the circle. Friends and neighbours light the hall’s great tree together, while lanterns glow against the frosted windows and cocoa steam curls above the crowd. Pinebell’s Christmas celebration begins beneath a forest of familiar branches.",
+    "softLoseText": "The friends do not solve every tag before the first song, but every family finds a lovely tree and nobody is left out. They light the hall together, then spend a cosy extra evening sorting the last labels over cocoa and star-shaped biscuits."
+  },
+  "rewards": [
+    "Pinebell Fir-Finder scarf cosmetic",
+    "Golden Lantern Trail effect",
+    "Paper-Crowned Pinecone companion pin",
+    "Fir Friends, Shine Bright emote"
+  ]
+}

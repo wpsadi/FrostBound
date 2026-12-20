@@ -1,0 +1,824 @@
+{
+  "id": 86,
+  "title": "The Bells That Ring at Midnight",
+  "theme": "dark",
+  "tagline": "Five nights, one impossible bell, and a village full of memories waiting to come home.",
+  "setting": {
+    "name": "Gloambridge",
+    "description": "A snug village tucked between a black-pine forest and a frozen lake. Its old stone church leans over the square, stained-glass windows frosted at the edges; paper stars sway above shuttered Christmas stalls, and every cottage smells faintly of cinnamon, woodsmoke, and someone’s overboiled cocoa."
+  },
+  "hook": "At midnight, the deserted church bell rings by itself—and every candle in Gloambridge gutters blue. By morning, one villager can no longer remember the first Christmas they celebrated with their friends; after the next toll, another happy memory slips away. The friends find traces of a hidden bell-ringer’s journal and a spell that can be undone, if they learn its true pattern before the fifth midnight. Nobody is harmed, but the village’s Christmas gathering may be the quietest one it has ever known.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Gloambridge, a snug village of cinnamon-scented cottages, shuttered stalls, and a church leaning over the square. When its empty tower rings at midnight and the candles gutter blue, your gathering becomes a search for what the bell is taking.",
+    "stakes": "Each midnight toll makes another villager forget a happy Christmas memory shared with friends. If the spell continues, Gloambridge’s festive gathering may have plenty of cocoa and very little to remember it by.",
+    "goal": "Over five days, follow the bell’s trail through church, market, loft, pines, and lake. Gather the clues and memories you need to make Christmas feel like home again."
+  },
+  "cast": [
+    {
+      "name": "Orin Vale",
+      "who": "Orin Vale was an old bell-ringer whose name appears in the story of Gloambridge’s bells."
+    }
+  ],
+  "palette": {
+    "sky": "#10192F",
+    "accent": "#4D5C9A",
+    "glow": "#7FFFE0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once each day, ask for a free hint on any activity; your lantern briefly illuminates the detail everyone missed.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like connecting clues.",
+      "storyRole": "You’re the friend who brings a steady glow to Gloambridge’s dim corners. When a detail hides in candlelight or confusion, your knack helps the group look again."
+    },
+    {
+      "id": "square-side-listener",
+      "name": "Square-Side Listener",
+      "ability": "Ask three extra NPC questions each day; you know how to make a nervous person feel heard.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Curious players who enjoy talking to villagers.",
+      "storyRole": "You’re the group’s patient neighbour, good at making a worried villager feel heard beneath the market awnings. That gentle touch matters when every account may help make sense of the night."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group steady.",
+      "storyRole": "You’re the friend who knows that courage sometimes arrives in a warm mug. When the church draughts and midnight worries wear everyone down, you help the group find its cosy footing."
+    },
+    {
+      "id": "keepsake-curator",
+      "name": "Keepsake Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board; your memory box never loses a detail.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Organisers and careful clue collectors.",
+      "storyRole": "You’re the careful keeper of the group’s little details, from a scrap of a note to a clue glimpsed between snowflakes. In a village where memories matter, your tidy record is a comfort."
+    },
+    {
+      "id": "chimekeeper",
+      "name": "Chimekeeper",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities; you can hear a beat hiding inside a hush.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who love timing and patterns.",
+      "storyRole": "You’re the friend who can hear rhythm in a hush and notice when a pattern feels out of place. Around Gloambridge’s bells and chimes, that ear can help the group stay in step."
+    },
+    {
+      "id": "attic-scout",
+      "name": "Attic Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight; you always spot the oddly clean footprint.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Explorers and sharp-eyed searchers.",
+      "storyRole": "You’re the group’s sharp-eyed explorer, happiest among odd corners, old beams, and promising clutter. The church loft is full of things that reward a patient search."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-wren",
+      "name": "Mara Wren",
+      "title": "Church Sexton",
+      "personality": "Meticulous, kind, and quietly alarmed; labels her mittens left and right.",
+      "speechStyle": "Measured sentences, followed by a small, decisive “There.”",
+      "knowledge": "Keeps the church keys and knows the bell was locked away before the first midnight toll. On Day 1 she recalls the tower’s dust was disturbed, not the vestry door.",
+      "secret": "She has been sneaking into the church to polish the old brass handrail because it comforts her; the fresh polish makes her look suspicious.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mara Wren, the church sexton, keeps the Candle-Blue Church orderly and its keys close; she labels her mittens left and right, just in case either gets ideas.",
+      "wants": "This Christmas, she wants the church and its visitors to feel safe, welcoming, and properly minded.",
+      "look": {
+        "kind": "human",
+        "primary": "#596B91",
+        "secondary": "#D8E2EE",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tavi-bellweather",
+      "name": "Tavi Bellweather",
+      "title": "Clock-and-Chime Repairer",
+      "personality": "Brilliant, theatrical, and prone to apologising to objects after bumping into them.",
+      "speechStyle": "Fast, tinkly phrases; calls every mechanism “a little marvel.”",
+      "knowledge": "On Day 2, explains that the bell’s echo sounded backward at the end of each toll, like a song being rewound.",
+      "secret": "Tavi secretly borrowed a tuning fork from the tower to fix a market clock, and forgot to return it until this morning.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Clock-and-chime repairer Tavi Bellweather is at home among Gloambridge’s ticking things; after bumping an object, Tavi is apt to apologise to it as a little marvel.",
+      "wants": "Tavi hopes to keep the village’s clocks and chimes in good order for Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#9C5D8E",
+        "secondary": "#D8B66A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-rowan",
+      "name": "Pip Rowan",
+      "title": "Stallholder and Jam-Maker",
+      "personality": "Cheerful, practical, and suspicious of anyone who says they are “just browsing.”",
+      "speechStyle": "Talks in tasty comparisons: “That theory’s half-baked, love.”",
+      "knowledge": "On Day 2, remembers the first memory lost was Nella’s first shared Christmas supper; the second was Bram’s snow-lantern walk with his friends.",
+      "secret": "Pip planted a fake peppermint trail to lure customers to the jam stall. It ended at the church wall by coincidence.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the Christmas market, stallholder and jam-maker Pip Rowan serves cheerful practicality with every jar—and eyes anyone who claims they’re “just browsing.”",
+      "wants": "Pip wants the market to be lively and the winter preserves to earn their place on every festive table.",
+      "look": {
+        "kind": "human",
+        "primary": "#B65B4E",
+        "secondary": "#E8C994",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nella-frost",
+      "name": "Nella Frost",
+      "title": "Choir Leader",
+      "personality": "Warm, brave, and incapable of humming quietly.",
+      "speechStyle": "Sings the last few words of ordinary sentences.",
+      "knowledge": "On Day 3, remembers that old bell-ringer Orin Vale wrote a warning in his loft journal: the bells steal joy when rung in the wrong order.",
+      "secret": "Nella has been practising a surprise carol in the vestry and left music slips there.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Nella Frost leads Gloambridge’s choir and brings a warm, brave heart to the gathering; even ordinary remarks tend to end in a little humming.",
+      "wants": "This Christmas, she wants the village to sing together and make room for every voice.",
+      "look": {
+        "kind": "human",
+        "primary": "#438778",
+        "secondary": "#F0E6D4",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "bram-tallow",
+      "name": "Bram Tallow",
+      "title": "Retired Bell-Ringer",
+      "personality": "Gentle, absent-minded, and fond of telling stories to the weather.",
+      "speechStyle": "Long pauses and soft asides: “Well, now, the snow remembers.”",
+      "knowledge": "On Day 3, reveals Orin’s journal describes a reversal: three clear notes, a pause, then two clear notes. The bell’s curse was intended as a protective enchantment, but its pattern was copied backward.",
+      "secret": "He has been sleeping in the church’s spare room to keep the draft off his knees, and never told Mara.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Retired bell-ringer Bram Tallow knows the church and its old ways; he pauses to confide in the weather, since, as he says, “the snow remembers.”",
+      "wants": "Bram hopes the village can enjoy a gentle, companionable Christmas, with old stories welcome beside the cocoa.",
+      "look": {
+        "kind": "human",
+        "primary": "#647B93",
+        "secondary": "#C9A879",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "thimble",
+      "name": "Thimble",
+      "title": "The Church Mouse",
+      "personality": "Bold, inquisitive, and much too proud of tiny crumbs.",
+      "speechStyle": "Squeaks emphatically; translations appear as short, confident captions.",
+      "knowledge": "On Day 4, points out that the old journal’s cleansing charm calls for pine, clear water, and a candle flame—never metal or sweets.",
+      "secret": "Thimble has been hoarding shiny buttons under the vestry step. None came from the tower.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Thimble, the church mouse, is bold enough to inspect visitors’ crumbs and proud enough to treat each one as a proper prize.",
+      "wants": "Thimble wants a cosy Christmas in the church, with interesting company and crumbs worthy of the occasion.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8C827A",
+        "secondary": "#E6D9C5",
+        "accessory": "scarf",
+        "species": "rodent"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Velvet Moth",
+    "pranks": [
+      "Quietly swaps two cocoa mugs, then leaves a tiny paper moustache on the one that got moved.",
+      "Hangs a mitten from the church doorknob like a very small, very woolly warning flag.",
+      "Makes a soft ‘boo!’ from inside an empty stocking, then offers everyone a biscuit."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The First Toll",
+      "zone": "hall",
+      "locationName": "The Candle-Blue Church",
+      "ambience": "night",
+      "event": "At midnight, the bell tolls from the empty tower: one low note, though the bell-rope hangs motionless. Blue fire shivers in the windows, and the carved angels cast long, bell-shaped shadows across the pews. Outside, cocoa steam curls above the square—then freezes in the air for one breath.",
+      "goal": "Investigate the Candle-Blue Church and establish what happened when the empty tower rang.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Angels in the Aisle",
+          "kind": "count",
+          "story": "The candlelight throws a jumble of shadows onto the plaster around the carved angels; some have taken the shape of bells, others of little stars. Mara squints at the ceiling and insists she saw “at least several bells, but not an alarming several.”",
+          "instructions": "Count the bell-shaped shadows, ignoring the star-shaped ones. Enter the number you see in the displayed scene.",
+          "winText": "Count the bell-shaped shadows correctly.",
+          "scale2": "With two players, the scene stays on screen longer.",
+          "scale6": "With six players, split into pairs to count separate sections of the scene.",
+          "meterReward": 8,
+          "why": "The carved angels’ shadows may offer the first glimpse of how the strange bell has changed the church.",
+          "data": {
+            "asset": "bell",
+            "decoy": "star",
+            "question": "How many bell-shaped shadows are there?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Sexton’s Riddle",
+          "kind": "riddle",
+          "story": "Mara finds a line scratched into the lectern, in handwriting older than the church’s creakiest pew. “It speaks without a mouth,” she reads, “and wakes the village at midnight.”",
+          "instructions": "Type the answer to the riddle. The wording points to one familiar object rather than a person or creature.",
+          "winText": "Name the object the lectern riddle describes.",
+          "scale2": "With two players, Mara offers the gentle hint after one wrong guess.",
+          "scale6": "With six players, take turns proposing answers before the group submits one.",
+          "meterReward": 7,
+          "why": "Mara’s old-fashioned riddle gives the group a way to focus its attention on the church’s most unsettling sound.",
+          "data": {
+            "riddle": "I have no mouth, yet I can shout; no feet, yet wake each sleeper out. What am I?",
+            "answer": "bell",
+            "accept": [
+              "bell",
+              "the bell",
+              "church bell",
+              "a bell",
+              "bells"
+            ],
+            "hint": "It hangs high in a tower and rings."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Vestry’s Uninvited Guest",
+          "kind": "hidden",
+          "story": "A draft lifts the vestry curtains, though every window is latched. Among the candles, hymnbooks, and damp wool, five objects suggest someone has slipped towards the tower in secret.",
+          "instructions": "Search the vestry and tap the listed clues. Other festive-looking objects are decoys.",
+          "winText": "Find any five of the seven objects that suggest a secret entry.",
+          "scale2": "With two players, highlight one clue after a short search and allow more time.",
+          "scale6": "With six players, divide the room into three search pairs; there are extra decoys.",
+          "meterReward": 10,
+          "why": "A searching look through the vestry may show how someone—or something—could have moved about the church.",
+          "data": {
+            "room": "A cramped vestry with frost-webbed windows, leaning hymnbooks, a steaming kettle, and a curtain that stirs though the air is still.",
+            "items": [
+              {
+                "name": "A brass key dusted with tower soot",
+                "asset": "key"
+              },
+              {
+                "name": "A fresh blue candle stub",
+                "asset": "candle"
+              },
+              {
+                "name": "A narrow boot print in flour",
+                "asset": "boot"
+              },
+              {
+                "name": "A torn page corner",
+                "asset": "book"
+              },
+              {
+                "name": "A tuning fork",
+                "asset": "bell"
+              },
+              {
+                "name": "A gingerbread crumb",
+                "asset": "cookie"
+              },
+              {
+                "name": "A red mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        }
+      ],
+      "clue": "Collect the first Memory Shard: the bell rang without anyone pulling the rope. The clean tower dust, soot-marked key, and tuning fork show that someone—or something—has been working above the church.",
+      "twist": "Nella suddenly cannot remember the first Christmas supper she shared with her friends. She remembers the smell of cinnamon, but not who sat beside her.",
+      "vote": {
+        "question": "How should the friends investigate before the next midnight toll?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to keep watch at the locked tower door",
+            "outcome": "Mara sets out a folding chair, two lanterns, and a thermos. The group keeps the mystery warm and orderly.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the tower together now",
+            "outcome": "The friends climb the first stair before the church clock gives a very pointed creak. They learn little, but courage travels in a pack.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold a cocoa-and-questions circle in the vestry",
+            "outcome": "Everyone gets cocoa; one mug contains a cinnamon stick shaped uncannily like a question mark.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Fading Keepsakes",
+      "zone": "market",
+      "locationName": "The Hushed Christmas Market",
+      "ambience": "fog",
+      "event": "Fog rolls into the square and beads on the shuttered stalls, where paper garlands droop like sleepy eyebrows. At the next midnight toll, Bram forgets the snow-lantern walk he took with his friends; he still knows how to make a lantern, but not why that particular night mattered. Pip swears the bell’s echo ended backward, and a jar of jam gives a tiny, nervous pop.",
+      "recap": "At the Candle-Blue Church, the bell rang while its rope hung motionless, and the friends found signs of activity in the vestry. Nella then lost the memory of her first Christmas supper with friends.",
+      "goal": "Gather the market’s accounts and keepsakes to understand what the tolls are taking.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Keepsakes for Vanishing Memories",
+          "kind": "match",
+          "story": "Nella and Bram can describe the shape of their lost memories, though the warm feeling is slipping away. Pip lays out their keepsakes and asks the friends to match each memory to what would remind them of it.",
+          "instructions": "Drag memories to keepsakes: Nella’s supper, recipe book; Bram’s lantern walk, paper lantern; carol, music note; Pip’s market, market tag.",
+          "winText": "Match all four memories to their keepsakes.",
+          "scale2": "With two players, show three pairs first and add the fourth after a successful match.",
+          "scale6": "With six players, split into two teams; each team matches two pairs, then compare.",
+          "meterReward": 10,
+          "why": "Matching keepsakes to memories helps Nella and Bram hold close the shape of what has begun to fade.",
+          "data": {
+            "theme": "Lost happy Christmas memories and the keepsakes that call them back",
+            "pairs": [
+              {
+                "a": "Nella: first supper shared with friends",
+                "b": "Cinnamon recipe book"
+              },
+              {
+                "a": "Bram: walking with friends under snow lanterns",
+                "b": "Paper lantern"
+              },
+              {
+                "a": "Nella: first carol sung with the village choir",
+                "b": "Music note"
+              },
+              {
+                "a": "Pip: opening the first winter-market stall",
+                "b": "Market tag"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Three Accounts, One Wrong Note",
+          "kind": "fib",
+          "story": "Three villagers recount the last toll while fog whispers around the market awnings. One account contradicts the church’s evidence: the bell-rope was still, and the vestry’s flour held a narrow boot print.",
+          "instructions": "Find the one account earlier clues contradict. The others may slip on small details but never contradict evidence.",
+          "winText": "Identify the one account that the church’s evidence proves false.",
+          "scale2": "With two players, show the still-rope clue beside the statements.",
+          "scale6": "With six players, assign one account to each pair and compare evidence before voting.",
+          "meterReward": 11,
+          "why": "Comparing the villagers’ recollections with what the friends have already seen can sharpen the picture of the toll.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Wren",
+                "statement": "The tower rope hung still when the bell rang; I was at the church door.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Rowan",
+                "statement": "I heard the final echo run backward, and saw a narrow boot print in spilled flour.",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Bellweather",
+                "statement": "The rope swung hard enough to strike the wall; I saw it from the square.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Tavi’s statement is false: on Day 1, the rope was seen hanging motionless during the toll. Tavi borrowed a tuning fork and is hiding that innocent errand, but the lie makes the repairer seem suspicious."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "What the Village Remembers",
+          "kind": "quiz",
+          "story": "The friends ask the market-goers to reconstruct what the bell has taken. Each answer is pinned to a stall shutter, beside a small lantern that keeps fog from frosting the paper.",
+          "instructions": "Answer four questions using the villagers’ accounts and the day’s clues.",
+          "winText": "Get at least three of four questions correct.",
+          "scale2": "With two players, the group may ask Pip for one reminder before answering.",
+          "scale6": "With six players, split into teams; each team answers two questions, then combine answers.",
+          "meterReward": 10,
+          "why": "The market’s shared recollections help the group keep track of which Christmas moments have slipped away.",
+          "data": {
+            "questions": [
+              {
+                "q": "Whose memory was lost after the first midnight toll?",
+                "options": [
+                  "Nella’s first shared Christmas supper",
+                  "Bram’s snow-lantern walk",
+                  "Pip’s first market morning",
+                  "Tavi’s first clock repair"
+                ],
+                "answer": 0,
+                "explain": "Nella lost the memory of her first Christmas supper with friends."
+              },
+              {
+                "q": "Whose memory was lost after the next toll?",
+                "options": [
+                  "Mara’s first church service",
+                  "Bram’s snow-lantern walk with friends",
+                  "Pip’s jam recipe",
+                  "Tavi’s first carol"
+                ],
+                "answer": 1,
+                "explain": "Bram could no longer recall the shared lantern walk."
+              },
+              {
+                "q": "What did the last echo do?",
+                "options": [
+                  "It grew louder",
+                  "It stopped halfway",
+                  "It rang backward",
+                  "It became a birdcall"
+                ],
+                "answer": 2,
+                "explain": "Pip and Tavi both mention the backward-sounding echo."
+              },
+              {
+                "q": "What was still when the bell rang?",
+                "options": [
+                  "The church clock",
+                  "The bell-rope",
+                  "The market lanterns",
+                  "The choir book"
+                ],
+                "answer": 1,
+                "explain": "The rope hung motionless, proving it did not pull the bell."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Collect two Memory Shards: the bell’s last echo runs backward, and each toll removes a cherished shared memory. The rope never moves. Someone is using a mechanism or enchantment, not pulling the bell by hand.",
+      "twist": "At midnight, a third villager forgets the friends’ annual carol-and-cookie evening. Pip insists the cookies remain excellent, which is comforting but not, strictly speaking, the point.",
+      "vote": {
+        "question": "What should the friends do with Tavi’s suspicious borrowed tuning fork?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Tavi to bring it to the tower tomorrow",
+            "outcome": "Tavi agrees, then apologises to the fork for the “unfairly dramatic circumstances.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Keep the fork safely with Mara",
+            "outcome": "Mara labels it EVIDENCE, then adds a smaller label reading DO NOT LOSE EVIDENCE.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Pip examine it over jam and biscuits",
+            "outcome": "Pip declares it “very pointy, not very spreadable,” and offers everyone a biscuit.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Loft Above the Bells",
+      "zone": "tower",
+      "locationName": "The Bell-Ringer’s Loft",
+      "ambience": "night",
+      "event": "The friends climb the spiral tower stairs, where every third step squeaks in a different key. At the top, frost has crept across the tiny loft window in the shape of a music staff; a hidden journal lies beneath a fallen bell clapper. Far below, the village lights flicker as if the whole square is holding its breath.",
+      "recap": "At the Hushed Christmas Market, the friends matched keepsakes to fading memories and heard that the bell’s last echo seemed to run backward. Bram also forgot a snow-lantern walk with friends.",
+      "goal": "Explore the Bell-Ringer’s Loft and learn what its old journal can tell you.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Path Through the Tangled Loft",
+          "kind": "route",
+          "story": "A toppled shelf, scattered tiles, and a coil of old rope block the cramped loft. Bram points to the stair door and a brass journal clasp barely visible beneath a beam.",
+          "instructions": "Rotate or slide the floor tiles to link the stair door to the hidden journal.",
+          "winText": "Connect the stair door to the journal’s tile.",
+          "scale2": "With two players, the path has fewer turns and the starting layout is partly aligned.",
+          "scale6": "With six players, split into three pairs to plan separate sections; the layout has extra turns.",
+          "meterReward": 11,
+          "why": "Finding a way through the cramped loft brings the friends closer to the journal tucked among its old bell-ringing clutter.",
+          "data": {
+            "gridSize": 5,
+            "from": "Stair door",
+            "to": "Hidden journal"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Journal’s Warning",
+          "kind": "cipher",
+          "story": "The journal’s cover smells of old cedar and cold iron. Its warning has been scrambled by a simple letter trick, but the message is plain once the frost on the page is rubbed away.",
+          "instructions": "Decode the Caesar cipher: letters were shifted three forward, so shift each back three.",
+          "winText": "Decode the journal’s four-word warning.",
+          "scale2": "With two players, reveal one decoded letter after a short attempt.",
+          "scale6": "With six players, divide the message into short words and decode them together.",
+          "meterReward": 12,
+          "why": "The journal’s scrambled warning may explain why the bells’ tolls are so troubling.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "THE BELLS STEAL JOY",
+            "hint": "Move each coded letter three places backward in the alphabet; the warning names what the tolls take."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Brass Key Beneath the Drift",
+          "kind": "dig",
+          "story": "Wind has blown snow through a crack in the loft window, piling drifts between the floorboards. The journal’s brass key is buried there, along with a few sharp, harmless shards from a cracked lantern pane.",
+          "instructions": "Tap the snow tiles on the grid to uncover the brass key. Avoid the broken-glass hazards; finding the key completes the search.",
+          "winText": "Find the brass key without tapping a hazard.",
+          "scale2": "With two players, reduce the hazards to three and reveal one safe tile.",
+          "scale6": "With six players, use the full hazard count; each pair gets a turn choosing tiles.",
+          "meterReward": 10,
+          "why": "Searching the loft’s snowdrift may uncover something needed to read or handle the journal.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Orin Vale’s brass journal key",
+            "hazards": 6
+          }
+        }
+      ],
+      "clue": "Collect two Memory Shards: Orin Vale’s journal says the bells steal joy when their pattern is wrong. To reverse the spell, ring three clear notes, pause, then two clear notes; the journal calls this the “welcome home” cadence.",
+      "twist": "A hidden panel opens behind the bell frame. Inside is a page with Orin’s name and a pressed pine sprig; the handwriting is his, but the ink is only a few years old. Orin is not the culprit—his protective spell was copied backward.",
+      "vote": {
+        "question": "How should the friends prepare to reverse the bell’s pattern?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Practise the cadence in the forest clearing",
+            "outcome": "Nella marks five beats in the snow and conducts the group with a pine twig.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Bram to read the journal aloud tonight",
+            "outcome": "Bram does, very softly, and pauses to apologise to the page for turning it too quickly.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Carry the journal straight to the frozen lake",
+            "outcome": "The book gets safely wrapped in three scarves; one is Pip’s, and it smells like jam.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Reversal in the Pines",
+      "zone": "forest",
+      "locationName": "The Chimekeeper’s Clearing",
+      "ambience": "aurora",
+      "event": "Aurora ribbons ripple above the pines, turning every snowflake green-blue for a moment before it disappears. In the clearing where Orin practised, old chimes hang from branches and click softly in the wind; the journal’s pages lift as though eager to be read. The friends must rebuild the correct cadence and prepare a cleansing charm before the fifth midnight.",
+      "recap": "In the Bell-Ringer’s Loft, the friends found Orin Vale’s journal and learned that a wrong bell pattern could steal joy. Its pages point to a way of setting the notes right.",
+      "goal": "Use the journal’s guidance in the pines to prepare for the final midnight toll.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Orin’s Five-Note Cadence",
+          "kind": "sequence",
+          "story": "The branches hold a set of coloured chimes, each with its own clear voice. Nella hums the journal’s “welcome home” cadence: three notes, a pause, then two notes.",
+          "instructions": "Repeat the growing pattern on the matching chimes. It starts with two notes and grows each round.",
+          "winText": "Repeat every growing chime pattern correctly through five rounds.",
+          "scale2": "With two players, begin with a one-note sequence and give a little more replay time.",
+          "scale6": "With six players, split into teams of three; each team repeats alternating rounds, with a shorter replay window.",
+          "meterReward": 14,
+          "why": "Practising with the clearing’s chimes helps the friends get familiar with the cadence described in the journal.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Music Slips in Their True Order",
+          "kind": "sort",
+          "story": "A gust scatters five marked slips from Orin’s journal across the snow. Their markings are a clear instruction, not a secret cipher: read them in the order of the five notes in the “welcome home” cadence.",
+          "instructions": "Drag the slips into chime order. Journal rule: three clear notes, a pause, then two clear notes. Use the note labels.",
+          "winText": "Order all five slips to match the journal’s cadence, first chime to final chime.",
+          "scale2": "With two players, show the three-note opening already in order.",
+          "scale6": "With six players, assign one note to each friend and agree on the five-note sequence.",
+          "meterReward": 10,
+          "why": "Putting the journal’s music slips in order gives the group a clear guide to the notes it must remember.",
+          "data": {
+            "prompt": "Arrange the slips in the order the journal records the cleansing cadence: three clear notes, a pause, then two clear notes. The note names are marked on each slip.",
+            "items": [
+              "Pine note — first clear chime",
+              "Glass note — second clear chime",
+              "Silver note — third clear chime",
+              "Amber note — first chime after the pause",
+              "Blue note — final chime"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Clearing Charm",
+          "kind": "mix",
+          "story": "The journal’s final page lists three simple ingredients for a cleansing charm. The other items in Thimble’s offering basket are tempting, shiny, or suspiciously edible.",
+          "instructions": "Choose the items for pine, clear water and a candle flame. Skip the decoys.",
+          "winText": "Select pine sprig, clear lake water, and a candle flame.",
+          "scale2": "With two players, remove one decoy and underline the three ingredients in the clue.",
+          "scale6": "With six players, each pair selects one ingredient and explains the clue that supports it.",
+          "meterReward": 12,
+          "why": "Preparing the charm in the clearing brings the friends closer to being ready for the lake.",
+          "data": {
+            "prompt": "Prepare Orin’s cleansing charm using exactly three things named in the journal.",
+            "clue": "“A living pine sprig, clear water, and a steady candle flame will turn the wrong note home. Leave metal, sweets, and stones untouched.”",
+            "ingredients": [
+              {
+                "name": "Pine sprig",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Clear lake water",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Candle flame",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Tuning fork",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Peppermint sweet",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Blue crystal",
+                "asset": "crystal",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Collect two Memory Shards: the reversal requires the five-note cadence—three clear chimes, a pause, two clear chimes—and the charm needs a pine sprig, clear water, and candle flame. The backward copy is the source of the curse.",
+      "twist": "The five chimes ring by themselves in the correct order, then fall silent. Across the lake, every forgotten memory flickers as a tiny blue light—and the dark bell gives one impatient, almost embarrassed clunk.",
+      "vote": {
+        "question": "Where should the friends gather for the final ringing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "At the frozen lake, where everyone can hear together",
+            "outcome": "The village lights lanterns along the shore; even the fog leaves a clear lane to the ice.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "In the church, beside the bell frame",
+            "outcome": "Mara sets out the journal and wraps the bell-rope in a very stern length of ribbon.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "In the market, among the keepsakes",
+            "outcome": "Pip brings jam buns and labels them “emotional support pastry.”",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Midnight Welcome Home",
+      "zone": "lake",
+      "locationName": "The Memory-Lit Lake",
+      "ambience": "night",
+      "event": "All Gloambridge gathers on the frozen lake, where lanterns sway from the shore and frost sparkles like sugar on a dark-blue cake. The friends set the pine sprig, clear water, and candle flame beside the recovered journal, then ring the welcome-home cadence as the midnight bell begins to toll. This time its echo travels forward, warm and bright, and every blue memory-light begins to descend.",
+      "recap": "At the Chimekeeper’s Clearing, the friends rebuilt the journal’s cadence and prepared a cleansing charm. Five chimes then rang by themselves, and blue memory-lights appeared across the lake.",
+      "goal": "Gather Gloambridge at the lake and welcome its Christmas memories home.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "A Carol for the Echo",
+          "kind": "rhythm",
+          "story": "Nella leads the village in the little carol she practised secretly, giving the bell’s echo a joyful path to follow. The lake ice hums beneath the group like a very large, very polite drum.",
+          "instructions": "Tap along to “Welcome Home, Gloambridge”: 12 beats at 96 BPM. Carry the reversed chime across the lake.",
+          "winText": "Tap at least 9 of the 12 beats.",
+          "scale2": "With two players, keep the 12 beats but allow a wider timing window.",
+          "scale6": "With six players, split into two groups who alternate beats; shorten the timing window slightly.",
+          "meterReward": 14,
+          "why": "Nella’s carol gives the echo a song to follow as the village gathers for its midnight welcome.",
+          "data": {
+            "song": "Welcome Home, Gloambridge",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Toast for Remembering",
+          "kind": "pitch",
+          "story": "With the bell now ringing true, friends gather shoulder to shoulder beneath the lanterns. Bram raises a mug, forgets what he was about to say, then grins and starts over.",
+          "instructions": "Write a kind, specific toast welcoming the villagers’ happy memories back, with warmth and hope.",
+          "winText": "Write a welcoming toast of at least 12 words that celebrates friends, returned memories, and Christmas together.",
+          "scale2": "With two players, each writes one sentence and combines them into a toast.",
+          "scale6": "With six players, each friend contributes a phrase; keep the final toast under 60 words.",
+          "meterReward": 12,
+          "why": "A toast gives everyone a chance to welcome cherished moments and celebrate Christmas together.",
+          "data": {
+            "prompt": "Write a toast welcoming the happy memories home as the bells ring true.",
+            "criteria": "At least 12 words; warmly welcomes returned memories, celebrates friendship and Christmas together, and sounds hopeful. Specific details such as lanterns, cocoa, or the lake improve the toast.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Catch the Memory-Lights",
+          "kind": "catch",
+          "story": "The joyful bells release hundreds of tiny lights, each holding a remembered laugh, shared meal, or lopsided snow lantern. Dark echoes tumble after them like harmless smouldering embers; catch the lights and let the echoes drift past.",
+          "instructions": "Catch falling memory-lights and avoid the dark ember echoes. Reach 18 catches before 60 seconds run out.",
+          "winText": "Catch 18 memory-lights without collecting the dark echoes.",
+          "scale2": "With two players, lower the target to 12 catches and extend the timer to 75 seconds.",
+          "scale6": "With six players, each pair covers a lane; keep the 18-catch target but shorten the timer to 50 seconds.",
+          "meterReward": 15,
+          "why": "Catching the bright memory-lights helps the gathering welcome back what the village has been missing.",
+          "data": {
+            "catchItem": "star",
+            "avoidItem": "ember",
+            "target": 18,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "The final Memory Shard completes the evidence: Orin Vale’s protective charm was accidentally copied backward, making each midnight toll steal a cherished memory. The friends have restored the proper cadence and cleansed the bell; no villager is lost or harmed.",
+      "twist": "The joyful carol rings across the lake, and every memory returns in a rush: Nella remembers the supper, Bram the lantern walk, and the whole village remembers exactly who burned the first batch of Christmas biscuits. Pip claims the second batch was “intentionally rustic.”",
+      "vote": {
+        "question": "How should Gloambridge celebrate its memories coming home?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A village carol and a potluck on the lakeshore",
+            "outcome": "Lanterns sway, mugs steam, and everyone sings the chorus too loudly. The bell answers with five bright notes.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "A cosy keepsake-and-story circle",
+            "outcome": "Each friend brings a keepsake and one story; Thimble contributes a button and receives enormous applause.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "A silly snow-lantern parade around the lake",
+            "outcome": "The lanterns wobble, the cocoa sloshes, and Bram’s lantern has a moustache drawn on it. Nobody admits who did it.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthlight, the welcome-home cadence carries cleanly across Gloambridge. Every vanished happy memory returns, the bell’s blue dread becomes a soft sea-green glow, and the friends’ Christmas gathering fills the lake with carols, steaming cocoa, and stories nobody wants to forget again.",
+    "softLoseText": "Below 70 Hearthlight, the cadence still works—but the bell gives one last stubborn, sleepy note before settling. Everyone is restored on Day 5; the party is quieter, the cocoa is stronger, and the friends promise to tell the returning memories to each other until they all stick."
+  },
+  "rewards": [
+    "The Sea-Glass Bell glow for the church tower",
+    "A frost-stitched Keepsake Curator scarf",
+    "The Welcome Home carol emote",
+    "A tiny Thimble button pin",
+    "The Candle-Blue Church lantern trail"
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "id": 18,
+  "title": "The Missing Mistletoe",
+  "theme": "light",
+  "tagline": "A town-wide greenery mystery, one squirrel-sized secret, and a Christmas party that refuses to wait.",
+  "setting": {
+    "name": "Pinewhistle",
+    "description": "A snug mountain town where friends gather each Christmas beneath a lantern-strung clock tower. Frost feathers the cottage windows, market stalls smell of orange peel and pine, and every year the friends hang mistletoe together before the town party."
+  },
+  "hook": "On the morning of the annual decorating day, every sprig of mistletoe in Pinewhistle has vanished—not just from the town square, but from doorways, wreaths, and even the mayor’s very serious hat. A trail of leaves hints at the greenhouse, while three residents insist they know nothing and one squirrel keeps loudly denying questions nobody has asked. The friends must follow the clues, grow a replacement sprig, and discover where the original greenery went before the Christmas party begins. The answer is smaller, fluffier, and much more reasonable than a town-wide conspiracy.",
+  "premise": {
+    "who": "You and your friends gather in Pinewhistle each Christmas to hang mistletoe together before the town party. This year, the town’s greenery has vanished, and the lantern-lit decorating day starts with cocoa, bare hooks, and questions.",
+    "stakes": "If you fail, Pinewhistle’s doorways and party display may have to make do with plain garlands and a fresh cutting. The celebration will still come, but the town’s favourite tradition deserves its greenery back.",
+    "goal": "Over five days, follow the town-wide trail, learn what happened to the missing mistletoe, and prepare a replacement sprig. Help Pinewhistle get ready to celebrate together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B8D5E8",
+    "accent": "#B83B35",
+    "glow": "#F6C96B"
+  },
+  "meter": {
+    "name": "Pinewhistle Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Leaf Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-leaf-reader",
+      "name": "The Leaf Reader",
+      "ability": "Once per day, ask the greenhouse’s old field journal for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🍃",
+      "bestFor": "Friends who enjoy spotting tiny details and keeping the clue board tidy.",
+      "storyRole": "You're the friend who notices the small things others step past, then keeps the group’s clue board neat enough to read. That careful eye matters when a trail of leaves begins to tell its own story."
+    },
+    {
+      "id": "the-town-crier",
+      "name": "The Town Crier",
+      "ability": "Once per day, ask three extra NPC questions; nobody in Pinewhistle can resist a good conversation.",
+      "abilityKind": "chatter",
+      "emoji": "📣",
+      "bestFor": "Players who like interviewing characters and comparing stories.",
+      "storyRole": "You're the group’s cheerful question-asker, the one who can turn a quick hello into a full account over roasted nuts. Your knack for conversation helps Pinewhistle’s residents feel heard as the search unfolds."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Pinewhistle Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who want a gentle boost when the group’s energy dips.",
+      "storyRole": "You're the friend who knows when everyone needs to put down the clues and pick up a warm mug. Keeping spirits cosy matters when Christmas preparations and a town-wide mystery compete for attention."
+    },
+    {
+      "id": "the-frost-photographer",
+      "name": "The Frost Photographer",
+      "ability": "Pin a private note or photo of any clue to the shared board once per day.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like documenting clues and catching visual patterns.",
+      "storyRole": "You're the group’s visual note-taker, ready to save a useful detail before it gets lost beneath a mitten or a mug. Your eye for patterns helps the friends compare what they find around town."
+    },
+    {
+      "id": "the-bell-ringer",
+      "name": "The Bell Ringer",
+      "ability": "Double the meter reward for one sequence, rhythm, or catch activity each day.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with quick ears and a knack for keeping a beat.",
+      "storyRole": "You're the friend who keeps a steady beat, whether the sound comes from a tower bell or a decorating song. That sense of rhythm helps the group move in step while Pinewhistle gets party-ready."
+    },
+    {
+      "id": "the-snowpath-scout",
+      "name": "The Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra highlighted hidden item each day.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who love exploring cluttered rooms and following trails.",
+      "storyRole": "You're the group’s keen explorer, happiest when a cluttered room or snowy path has something tucked just out of sight. Your patience and sharp eyes help the friends search Pinewhistle thoroughly."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Town Decorator",
+      "personality": "Warm, organised, and slightly dramatic about crooked garlands.",
+      "speechStyle": "Speaks in brisk lists, then sighs, “A bow can tell when it’s been rushed.”",
+      "knowledge": "She saw leaf-shaped marks on the town hall sill on Day 1, and can identify the leaves as coming from the old greenhouse vine on Day 2.",
+      "secret": "She borrowed one sprig last week to test a new wreath, then returned it; she is embarrassed because she forgot to write it in her ledger.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "At Lanternlight Town Hall, Mara Bellweather keeps the decorating crew on schedule with brisk lists and a sigh for every crooked garland. You know her as Pinewhistle’s town decorator and guardian of a well-tied bow.",
+      "wants": "Mara wants the town’s Christmas decorations to look splendid and properly finished before the party.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83B35",
+        "secondary": "#E8C976",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tilda-sprig",
+      "name": "Tilda Sprig",
+      "title": "Greenhouse Keeper",
+      "personality": "Patient, curious, and devoted to plants with difficult personalities.",
+      "speechStyle": "Uses gentle plant metaphors: “Let’s not rush the roots, dear.”",
+      "knowledge": "The fallen leaves match the mature mistletoe vine she grows in the greenhouse, which supplied the town’s sprigs. A squirrel has been seen carrying leaves towards the forest edge.",
+      "secret": "She has been secretly cultivating a replacement sprig in a warmed propagation tray.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tilda Sprig tends Pinewhistle’s warm glasshouse, speaking gently as if every plant might need a little encouragement. You can find her among the winter greenery, patiently minding plants with difficult personalities.",
+      "wants": "Tilda hopes the town’s plants stay healthy through the cold and can be part of a lovely Christmas display.",
+      "look": {
+        "kind": "human",
+        "primary": "#527B55",
+        "secondary": "#E8D7B1",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "The Forest Squirrel",
+      "personality": "Proud, busy, and very particular about nut storage.",
+      "speechStyle": "Chitters in short declarations: “Mine? No. Possibly. Define ‘mine.’”",
+      "knowledge": "He collected loose leaves and sprigs while preparing a winter nest, but will trade the original mistletoe for a fair offering of nuts.",
+      "secret": "The mistletoe is tucked into his dry, leafy winter stash in a hollow beneath a pine root. He took it because it made his nest smell like the greenhouse.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Bramble is a proud squirrel with a scarf, a busy schedule, and strong opinions about nut storage. Around the forest paths, he answers questions in crisp little declarations—sometimes before anyone has asked.",
+      "wants": "Bramble wants a quiet winter, a well-stocked larder, and a little respect for his forest paths.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9B653A",
+        "secondary": "#F0D3A1",
+        "accessory": "scarf",
+        "species": "rodent"
+      }
+    },
+    {
+      "id": "ollie-nettle",
+      "name": "Ollie Nettle",
+      "title": "Market Nut Roaster",
+      "personality": "Generous, theatrical, and certain every problem improves with roasted chestnuts.",
+      "speechStyle": "Calls everyone “my dear winter genius” and narrates his own stirring.",
+      "knowledge": "He noticed little pawprints near the market’s leaf pile and has a basket of hazelnuts suitable for a friendly trade.",
+      "secret": "He used a mistletoe leaf as a bookmark in his recipe book, but it is an ordinary market leaf, not one of the missing sprigs.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, Ollie Nettle stirs his nut-roasting pan like it deserves a dramatic introduction, calling customers “my dear winter genius.” He is Pinewhistle’s generous source of warm, fragrant market treats.",
+      "wants": "Ollie wants everyone to have something tasty to enjoy while the Christmas preparations are underway.",
+      "look": {
+        "kind": "human",
+        "primary": "#D07A3D",
+        "secondary": "#5D4337",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip-lark",
+      "name": "Pip Lark",
+      "title": "Clock-Tower Bell Ringer",
+      "personality": "Cheerful, forgetful, and always humming one bar ahead of the song.",
+      "speechStyle": "Talks in cheerful rhythms: “Ding, ding, clue incoming!”",
+      "knowledge": "He heard rustling near the forest path at dusk and can confirm the tower’s clock was chiming normally when the greenery disappeared.",
+      "secret": "He has been practising a surprise bell arrangement for the party and accidentally taught it to a flock of sparrows.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Pip Lark keeps the clock-tower bells ringing and is usually humming one bar ahead of the song. His is the cheerful voice above the town, ready with a rhythmic “Ding, ding, clue incoming!”",
+      "wants": "Pip hopes the tower’s bells help bring everyone together for a joyful Christmas party.",
+      "look": {
+        "kind": "human",
+        "primary": "#526C9B",
+        "secondary": "#E6C55B",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Forest Trail Guide",
+      "personality": "Observant, calm, and amused by dramatic theories.",
+      "speechStyle": "Says “Look low, look kindly” whenever someone searches the treetops.",
+      "knowledge": "A small trail of greenhouse leaves leads from town towards the pine-root hollows, and the pawprints beside them are squirrel-sized.",
+      "secret": "She has been leaving acorns along the trail to help a shy squirrel find food during the cold snap.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Juniper Vale guides people along Pinewhistle’s forest trails, calm-eyed and amused when theories grow taller than the pines. She reminds searchers to “Look low, look kindly,” which is sound advice for snow and conversation alike.",
+      "wants": "Juniper wants people to travel the winter paths safely and enjoy the forest without disturbing its quiet.",
+      "look": {
+        "kind": "elf",
+        "primary": "#6B8A55",
+        "secondary": "#C9A66B",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle-Jester",
+    "pranks": [
+      "Moves one cocoa mug a few inches every time the group looks away, leaving a tiny paper note that says, “It wanted a better view.”",
+      "Adds a harmless felt moustache to the town square snowman and insists it is the new official face of Pinewhistle.",
+      "Ties a loose ribbon around a lantern so it sways like it is dancing whenever the wind blows."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Town Without Mistletoe",
+      "zone": "hall",
+      "locationName": "Lanternlight Town Hall",
+      "ambience": "morning",
+      "event": "Morning sun glows through the town hall’s frosted panes, turning the empty mistletoe hooks into little silver stars. Cocoa steams beside a stack of lopsided wreaths, and Mara Bellweather stands beneath the doorway with a clipboard and a very bare hat. “Every sprig is gone,” she announces; somewhere outside, a squirrel gives one suspiciously loud sneeze.",
+      "goal": "Search Lanternlight Town Hall and gather the first clues about the vanished mistletoe.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Count the Empty Hooks",
+          "kind": "count",
+          "story": "The town-square display has a little pinecone tied beneath every hook, one for each missing sprig, but the spare wreaths piled on the side table make counting at a glance surprisingly tricky.",
+          "instructions": "Count the pinecones marking the empty mistletoe hooks and enter the number. Ignore the wreaths.",
+          "winText": "Count every empty hook exactly.",
+          "scale2": "For 2 players, show the display for extra time and highlight the hook rows one at a time.",
+          "scale6": "For 6 players, split into two counting teams and compare answers before submitting.",
+          "meterReward": 8,
+          "why": "Counting the bare hooks shows the friends exactly how much greenery Pinewhistle is missing.",
+          "data": {
+            "asset": "pinecone",
+            "decoy": "wreath",
+            "question": "How many empty mistletoe hooks, each marked by a pinecone, are on the town-square display?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Hall’s Little Leftovers",
+          "kind": "hidden",
+          "story": "The empty hooks are only the beginning: the hall is cluttered with ribbon, mugs, baubles, and the tiny traces left behind by hurried visitors.",
+          "instructions": "Tap the named objects in the hall. The leaf, pawprint, ribbon, nut and greenhouse tag matter most.",
+          "winText": "Find at least five of the seven listed objects hidden among the decorations.",
+          "scale2": "For 2 players, reveal one clue outline at a time and allow a longer search timer.",
+          "scale6": "For 6 players, divide the hall into three search zones and require all five clues before the timer ends.",
+          "meterReward": 10,
+          "why": "The hall’s small leftovers may help the friends piece together what happened during the hurried decorating.",
+          "data": {
+            "room": "A warmly decorated town hall with frosted windows, stacked gift boxes, a cocoa table, swaying lanterns, and a garland ladder.",
+            "items": [
+              {
+                "name": "A pale mistletoe leaf",
+                "asset": "berry"
+              },
+              {
+                "name": "A tiny pawprint stamped in flour",
+                "asset": "pawprint"
+              },
+              {
+                "name": "A red ribbon caught on a chair",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A hazelnut tucked beside a mug",
+                "asset": "acorn"
+              },
+              {
+                "name": "A greenhouse inventory tag",
+                "asset": "tag"
+              },
+              {
+                "name": "A striped candy cane",
+                "asset": "candycane"
+              },
+              {
+                "name": "A brass bell",
+                "asset": "bell"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Leafy Visitor",
+          "kind": "riddle",
+          "story": "A rhyme has been scribbled on the back of the greenhouse tag, with a little doodle of whiskers in the margin.",
+          "instructions": "Read the riddle and type the creature that best fits the clues. Answers may be entered with or without “a” or “the.”",
+          "winText": "Name the creature the rhyme describes.",
+          "scale2": "For 2 players, show the gentle hint after one missed guess.",
+          "scale6": "For 6 players, let each player submit one guess before the group chooses.",
+          "meterReward": 8,
+          "why": "The greenhouse tag’s little rhyme points the group towards the sort of visitor they should keep in mind.",
+          "data": {
+            "riddle": "I tuck away treats when the cold winds blow, / I leap through the branches and hide what I know. / With a twitching tail and a nut-sized grin, / Who might have carried the greenery in?",
+            "answer": "squirrel",
+            "accept": [
+              "squirrel",
+              "a squirrel",
+              "the squirrel",
+              "squirrels"
+            ],
+            "hint": "Think of a small tree-climbing animal that stores nuts for winter."
+          }
+        }
+      ],
+      "clue": "A greenhouse tag, a loose leaf, a hazelnut, and tiny pawprints point towards a small visitor rather than a person hauling a whole town’s greenery.",
+      "twist": "That night, frost blooms across the town hall window in the shape of a bushy tail. Beneath it, a fresh green leaf rests on the sill, pointing towards the market road.",
+      "vote": {
+        "question": "How should the friends begin the search tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the leaf marks to the greenhouse",
+            "outcome": "The group pins the greenhouse tag and leaf to the board, making tomorrow’s trail easier to read.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to check her decorating ledger",
+            "outcome": "Mara checks every page twice and discovers a very small note in the margin.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Question the snowman about the moustache",
+            "outcome": "The snowman offers no testimony, but the felt moustache gets a formal place in the evidence display.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Leaves to the Greenhouse",
+      "zone": "market",
+      "locationName": "The Glassbell Greenhouse",
+      "ambience": "afternoon",
+      "event": "The market stalls wear caps of snow, and their lanterns rock gently above baskets of orange peel and roasted nuts. A scattered line of pale leaves leads past Tilda Sprig’s greenhouse, where warm glass fogs at the edges. Tilda wipes a circle clear with her sleeve and says, “Well, those leaves certainly know where they’re going.”",
+      "recap": "At the hall, you counted the empty display hooks, searched among the decorations, and found a tag, leaf, hazelnut, and tiny pawprints. A riddle suggested a small visitor; now a fresh leaf trail points towards the greenhouse.",
+      "goal": "Follow the leaf trail through the market and learn what kind of greenery it leads to.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Message in Fallen Leaves",
+          "kind": "cipher",
+          "story": "The leaves have been arranged in a little code on the greenhouse step, as if someone wanted the trail followed but not shouted across the whole market.",
+          "instructions": "Decode the short message using the stated cipher. The answer is the destination named by the leaves.",
+          "winText": "Decode the destination the leaves are pointing to.",
+          "scale2": "For 2 players, reveal the cipher hint earlier and allow more time to arrange the letters.",
+          "scale6": "For 6 players, split into teams; each team decodes the same message and compares results.",
+          "meterReward": 10,
+          "why": "The message on the greenhouse step gives the friends a direction to follow without broadcasting it across the market.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "GO TO GLASSHOUSE",
+            "hint": "Each letter has been shifted three places forward in the alphabet; shift it three places back."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Connect the Leaf Trail",
+          "kind": "route",
+          "story": "Fresh leaves have blown over the market path and into a little route puzzle laid across a frosted map board.",
+          "instructions": "Rotate or slide tiles to link Town Square to the Glasshouse Gate. The trail may bend but not break.",
+          "winText": "Connect Town Square to Glasshouse Gate with a continuous path.",
+          "scale2": "For 2 players, use a 4-by-4 board with fewer dead ends and a longer timer.",
+          "scale6": "For 6 players, use a 5-by-5 board and let two teams solve separate halves before joining them.",
+          "meterReward": 12,
+          "why": "Tracing the route across the frosted map helps the group follow the leaves from the square to the greenhouse.",
+          "data": {
+            "gridSize": 5,
+            "from": "Town Square",
+            "to": "Glasshouse Gate"
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Whose Leaves Are These?",
+          "kind": "match",
+          "story": "Tilda sets out leaf rubbings from the greenhouse plants, each with a tiny label. The trail leaves have broad oval shapes and a distinctive pale stripe.",
+          "instructions": "Match each plant to its uniquely described leaf rubbing. Use the labels and leaf traits to make every pair.",
+          "winText": "Match all six leaf types correctly.",
+          "scale2": "For 2 players, start with four pairs and reveal the plant descriptions one at a time.",
+          "scale6": "For 6 players, split into two teams and add two extra leaf pairs.",
+          "meterReward": 10,
+          "why": "Matching the trail leaves to the greenhouse plants helps identify which greenery belongs to the mystery.",
+          "data": {
+            "theme": "Greenhouse plants and their distinctive leaves",
+            "pairs": [
+              {
+                "a": "Mistletoe",
+                "b": "Broad oval leaf with a pale stripe"
+              },
+              {
+                "a": "Ivy",
+                "b": "Three-pointed climbing leaf"
+              },
+              {
+                "a": "Fern",
+                "b": "Feathery leaf divided into many narrow leaflets"
+              },
+              {
+                "a": "Rosemary",
+                "b": "Thin needle-like leaf with a woody scent"
+              },
+              {
+                "a": "Clover",
+                "b": "Three rounded leaflets on one stem"
+              },
+              {
+                "a": "Bay",
+                "b": "Smooth-edged, long oval leaf"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The trail leaves are mistletoe from Tilda’s greenhouse vine. Juniper saw squirrel-sized pawprints beside them, heading towards the pine-root hollows.",
+      "twist": "A little bell rings from inside the greenhouse, though nobody is near it. Tilda finds one more leaf on the sill and smiles: “It’s not lost, exactly. It’s being taken somewhere.”",
+      "vote": {
+        "question": "What should the group do with the greenhouse lead?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Tilda to help grow a replacement sprig",
+            "outcome": "Tilda prepares her propagation tray and promises the group a fresh cutting if they follow her timing notes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the pawprints towards the forest",
+            "outcome": "Juniper marks the route to the hollow trees, though she recommends bringing nuts as a peace offering.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Make a leaf-shaped wanted poster",
+            "outcome": "The poster is charming, but a passing squirrel chews one corner before anyone can read it.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "A Sprig, By the Clock",
+      "zone": "cottage",
+      "locationName": "Tilda’s Warmglass Conservatory",
+      "ambience": "morning",
+      "event": "Inside the conservatory, droplets bead on glass panes while the winter garden breathes out a soft, earthy warmth. Tilda has set three chimes beside a tray of cuttings and a handwritten schedule, its corners weighted with acorns. “Plants are excellent listeners,” she says, “but dreadful at being hurried.”",
+      "recap": "At the Glassbell Greenhouse, the group decoded a message, traced the leaf route, and compared plant leaves. Tilda connected the trail to her mistletoe vine, while Juniper’s account of squirrel-sized pawprints pointed towards the forest hollows.",
+      "goal": "Help Tilda care for a fresh cutting and get it ready to join Pinewhistle’s decorations.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Chimes for a New Sprig",
+          "kind": "sequence",
+          "story": "Tilda’s watering timer plays a little pattern of greenhouse chimes to show the intervals between watering.",
+          "instructions": "Listen to the growing pattern and repeat it in the same order. The pattern uses chimes and plays for three rounds.",
+          "winText": "Repeat all three chime patterns correctly.",
+          "scale2": "For 2 players, begin with two sounds and replay each pattern once before answering.",
+          "scale6": "For 6 players, form two teams that alternate repeating the pattern; use a shorter pause between rounds.",
+          "meterReward": 12,
+          "why": "Following the watering timer’s chimes helps the friends keep the new cutting’s care in time.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Growing Schedule",
+          "kind": "sort",
+          "story": "Tilda left a note about the sprig’s care, but she wrote it as grumbly advice rather than a tidy list.",
+          "instructions": "Drag the four growing steps into the only order that obeys every line of Tilda’s note.",
+          "winText": "Put all four care steps in the order Tilda’s note describes.",
+          "scale2": "For 2 players, keep the first and last steps fixed and let players place the middle two.",
+          "scale6": "For 6 players, give each team a shuffled copy of the steps and compare completed orders.",
+          "meterReward": 10,
+          "why": "Tilda’s care schedule gives the group a sensible order for tending the new sprig.",
+          "data": {
+            "prompt": "Tilda’s note: “Never water hard, bare ground—make the bed first. Light only once the drink has soaked in. And don’t go looking for growth until it has had its day in the light.”",
+            "items": [
+              "Prepare the soil",
+              "Water the cutting",
+              "Give it a full day of bright light",
+              "Check for new growth"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "A Good Bed for Mistletoe",
+          "kind": "mix",
+          "story": "The propagation tray is ready, but the fresh cutting needs just the right combination of soil, water, and light.",
+          "instructions": "Choose one soil, one water and one light that all fit Tilda’s note; each has a tempting wrong twin.",
+          "winText": "Choose exactly the three conditions that fit Tilda’s note.",
+          "scale2": "For 2 players, remove one decoy ingredient and show Tilda’s clue beside the choices.",
+          "scale6": "For 6 players, split into teams and require each team to agree on the three ingredients.",
+          "meterReward": 12,
+          "why": "Choosing the right conditions gives the fresh cutting a cosy start in its propagation tray.",
+          "data": {
+            "prompt": "Choose the three things Tilda says a new cutting needs.",
+            "clue": "Her note reads: “Roots must breathe. A sip, never a flood. Bright, but nothing that could scorch a leaf.”",
+            "ingredients": [
+              {
+                "name": "Loose bark-and-moss mix",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "A thimbleful of rainwater",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "A frosted window seat",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "A boot-deep puddle",
+                "asset": "boot",
+                "correct": false
+              },
+              {
+                "name": "A hot candle flame",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Packed clay, pressed down hard",
+                "asset": "crystal",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The greenhouse leaves match the trail, and the trail’s pawprints point towards a squirrel’s winter storage. Tilda’s schedule gives the group a new sprig for the town decorations.",
+      "twist": "By dusk, a tiny green shoot has appeared in the warm tray. A fresh nut rolls under the conservatory door, followed by a note in crooked handwriting: “I like the smell. Do not be weird about this.”",
+      "vote": {
+        "question": "How should the group prepare for tomorrow’s search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pack a fair basket of hazelnuts for a trade",
+            "outcome": "Ollie roasts a small batch and ties them into a cheerful red bundle.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Bring the greenhouse clue board to the forest",
+            "outcome": "Juniper copies the clues onto a weatherproof card, neatly tucked into her satchel.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Build a very polite squirrel-sized podium",
+            "outcome": "The podium is adorable. Bramble uses it to sit on the basket instead.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Winter Stash",
+      "zone": "forest",
+      "locationName": "Acorn Hollow Trail",
+      "ambience": "fog",
+      "event": "Soft fog threads between the pines, blurring their lanterns into warm gold dots. At the base of an old tree, the snow has been brushed aside into a tidy little doorway, and a line of leaves disappears beneath the roots. Bramble pops up wearing a hazelnut like a hat: “Before anyone asks, I have no idea why you’re all looking at my house.”",
+      "recap": "In Tilda’s conservatory, the friends followed the chimes and care notes to nurture a new cutting. By dusk, a tiny shoot had appeared, and a crooked note from someone who “liked the smell” suggested the culprit was small, furry, and close by.",
+      "goal": "Search the snowy hollow, compare the residents’ claims with the clues, and prepare for a friendly exchange.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Search the Snowy Stash",
+          "kind": "dig",
+          "story": "The hollow is packed with harmless winter keepsakes: nuts, feathers, pinecones, and a few stolen-looking bits of decoration.",
+          "instructions": "Tap snowy tiles to find the hidden mistletoe bundle. Avoid the noisy decoy spots.",
+          "winText": "Find the mistletoe bundle hidden in the stash.",
+          "scale2": "For 2 players, use a 5-by-5 grid with fewer hazards and reveal one warm tile.",
+          "scale6": "For 6 players, use a 7-by-7 grid and split the tiles into search sectors.",
+          "meterReward": 15,
+          "why": "Searching the winter keepsakes may reveal what became of the greenery the town has been missing.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "wreath",
+            "treasureName": "The missing mistletoe bundle",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Claim Doesn’t Fit",
+          "kind": "fib",
+          "story": "Bramble, Ollie, and Mara each explain where they were when the sprigs vanished. The trail and earlier clues make one claim impossible.",
+          "instructions": "Find the one lie. Clues: the leaves came from Tilda’s greenhouse, the pawprints were squirrel-sized, the trail led to the forest hollow.",
+          "winText": "Choose the one statement that clashes with the clues; the reveal explains the conflict.",
+          "scale2": "For 2 players, show the earlier clue cards beside the statements.",
+          "scale6": "For 6 players, assign each statement to a pair and have the pairs present their evidence.",
+          "meterReward": 15,
+          "why": "Comparing the residents’ accounts with the group’s earlier findings tests which claims fit the trail.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "I saw the greenhouse tag in the hall, but I never carried the missing sprigs away.",
+                "isLie": false
+              },
+              {
+                "name": "Ollie Nettle",
+                "statement": "I found one loose leaf by my stall, but the pawprints were far too small for my boots.",
+                "isLie": false
+              },
+              {
+                "name": "Bramble",
+                "statement": "I have never seen a greenhouse leaf, and I have no hollow beneath the pine roots.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Bramble’s claim conflicts with the greenhouse leaf trail ending at the pine-root hollow, and he has just popped out of that very hollow. He did collect the mistletoe for his winter stash; he meant no harm and is willing to trade."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Clues in the Snow",
+          "kind": "quiz",
+          "story": "Juniper lays out the group’s clue cards on a flat stump, while Bramble pretends not to listen and very clearly listens.",
+          "instructions": "Answer the questions using the clues so far.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "For 2 players, keep the clue cards visible and allow one retry.",
+          "scale6": "For 6 players, have two teams answer independently and compare their reasoning.",
+          "meterReward": 12,
+          "why": "Reviewing the gathered clues helps everyone make sense of the forest search together.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did the missing leaves originally grow?",
+                "options": [
+                  "In Tilda’s greenhouse",
+                  "Beside the frozen lake",
+                  "Inside the clock tower",
+                  "In Ollie’s oven"
+                ],
+                "answer": 0,
+                "explain": "The leaf shapes matched Tilda’s mistletoe vine in the greenhouse."
+              },
+              {
+                "q": "What clue pointed towards a small animal?",
+                "options": [
+                  "A brass bell",
+                  "Squirrel-sized pawprints",
+                  "A torn party invitation",
+                  "A trail of candle wax"
+                ],
+                "answer": 1,
+                "explain": "Juniper and the town hall search both found tiny pawprints."
+              },
+              {
+                "q": "Where was the trail heading?",
+                "options": [
+                  "The market bakery",
+                  "The frozen lake",
+                  "A pine-root hollow",
+                  "The clock face"
+                ],
+                "answer": 2,
+                "explain": "The leaf trail led from town towards the forest’s hollow trees."
+              },
+              {
+                "q": "What would Bramble accept for the mistletoe?",
+                "options": [
+                  "A polished button",
+                  "A cup of hot cocoa",
+                  "A basket of fair-trade nuts",
+                  "A new clock"
+                ],
+                "answer": 2,
+                "explain": "Ollie prepared hazelnuts for a friendly trade, and Bramble values winter stores."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Bramble’s winter stash contains the missing mistletoe. He gathered the greenhouse sprigs for his nest because they smelled lovely, and he is happy to trade them back for nuts.",
+      "twist": "Bramble reveals the original bundle, tucked beside a pinecone cushion and one stolen ribbon. The sprigs are still fresh; he has been keeping them cool and dry, though he insists this was “just excellent squirrel housekeeping.”",
+      "vote": {
+        "question": "What should the friends offer Bramble for the mistletoe?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A generous basket of hazelnuts",
+            "outcome": "Bramble considers the offer, taps each nut twice, and agrees to meet the group at the hall party.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "A smaller basket plus a promise of more food in winter",
+            "outcome": "Bramble accepts and appoints Juniper “official acorn-route supervisor.”",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "A tiny ribbon sash naming him Forest Mayor",
+            "outcome": "Bramble wears it proudly, but still asks where the nuts are.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Mistletoe, Returned",
+      "zone": "hall",
+      "locationName": "The Lantern Hall Christmas Party",
+      "ambience": "aurora",
+      "event": "Aurora light ripples beyond the frosted hall windows as friends gather beneath swaying lanterns and fresh pine garlands. Bramble arrives hugging the mistletoe bundle, a single ribbon still tangled around it, and eyes the hazelnut basket with enormous dignity. Mara waits to hang the original sprigs back above the doorways, Tilda’s new cutting waits for its place on the town-square display, and the first party song warms up before anyone has finished the cocoa.",
+      "recap": "At Acorn Hollow Trail, the friends searched Bramble’s winter stash, compared the residents’ claims, and reviewed the clues. The missing bundle turned up fresh, and a fair offer of winter food is ready to help bring it back to town.",
+      "goal": "Welcome the greenery back, finish Pinewhistle’s display, and celebrate Christmas together.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Decorating Chant",
+          "kind": "rhythm",
+          "story": "Pip leads a cheerful chant while the group hangs lights, wreaths, and the recovered greenery around the hall.",
+          "instructions": "Tap along with the beat of “Hang the Green, Ring the Bell.” Hit at least ten of the twelve beats to keep the decorating crew in time.",
+          "winText": "Tap accurately on at least 10 beats.",
+          "scale2": "For 2 players, slow the chant and allow one extra beat of timing forgiveness.",
+          "scale6": "For 6 players, split into two tapping teams and raise the tempo slightly while keeping all twelve beats.",
+          "meterReward": 15,
+          "why": "Pip’s decorating chant helps the friends keep their lights, garlands, and greenery in time.",
+          "data": {
+            "song": "Hang the Green, Ring the Bell",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Friendly Nut Bargain",
+          "kind": "pitch",
+          "story": "Bramble sits atop the hazelnut basket, listening carefully while the friends make their case for returning the mistletoe to town.",
+          "instructions": "Write a friendly offer of at least 12 words that thanks Bramble, offers fair winter food, and promises to leave his nest undisturbed.",
+          "winText": "Make a kind, fair bargain that includes thanks, food, and respect for Bramble’s home.",
+          "scale2": "For 2 players, let both players contribute to one short offer and use a lower minimum of 8 words.",
+          "scale6": "For 6 players, each pair drafts a line and the group combines the best parts into one offer.",
+          "meterReward": 15,
+          "why": "A warm, fair offer gives the friends a friendly way to settle the mistletoe exchange.",
+          "data": {
+            "prompt": "Write a friendly bargain to Bramble for the mistletoe.",
+            "criteria": "The offer should thank Bramble, offer fair winter food such as hazelnuts, and promise to respect his nest. Keep the tone warm and playful.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Draw Pinewhistle’s New Display",
+          "kind": "sketch",
+          "story": "The hall is ready for its final flourish: recovered mistletoe, a new greenhouse sprig, and enough lights to make the snow outside look like it is applauding.",
+          "instructions": "Draw the new display: the returned mistletoe, bright lights, a garland and a little basket of nuts for Bramble.",
+          "winText": "Create a festive display showing all four requested details.",
+          "scale2": "For 2 players, ask for three of the four features and provide a longer drawing timer.",
+          "scale6": "For 6 players, let each player draw one feature on a shared canvas before the group adds final decorations.",
+          "meterReward": 15,
+          "why": "Drawing the finished display lets the group bring the returned greenery and the new sprig into one festive picture.",
+          "data": {
+            "subject": "Pinewhistle’s Christmas party display with returned mistletoe",
+            "features": [
+              "A sprig of mistletoe hanging above a doorway",
+              "Bright holiday lights",
+              "A pine garland or wreath",
+              "A small basket of hazelnuts for Bramble"
+            ]
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Bramble collected the mistletoe for his winter nest, not to spoil the celebration. The town receives the original greenery back, and Tilda’s new sprig gives Pinewhistle an extra flourish.",
+      "twist": "Bramble makes a ceremonial nut trade, then asks for the ribbon from his stash to be returned as his “official mayoral sash.” The friends redecorate the town together, and the party carries on beneath the recovered mistletoe—alongside a sign reading, “Please do not store the decorations in your nest.”",
+      "vote": {
+        "question": "What should become Pinewhistle’s new decorating tradition?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set aside a little winter-food basket for the forest animals",
+            "outcome": "Juniper marks a safe feeding spot away from the trail, and Bramble offers to supervise the acorns.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Give Bramble the honorary title of Mistletoe Steward",
+            "outcome": "Bramble accepts the title, though he immediately tries to take the sign home.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hang a tiny mistletoe sprig above the cocoa table",
+            "outcome": "Everyone agrees the cocoa table deserves festive decor too; the mugs get moved out of the splash zone.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Pinewhistle Cheer and at least 9 Leaf Clues, the friends solve the mystery, trade fairly with Bramble, and restore the town’s mistletoe in time for the Christmas party. Lanterns glow across the square, the new greenhouse sprig joins the display, and Bramble attends wearing his ribbon sash and guarding the nut basket.",
+    "softLoseText": "If the group finishes below 70 Cheer or has fewer than 9 Leaf Clues, the party still goes ahead—just with a few more pine garlands and Tilda’s fresh sprig standing in for the missing greenery until the friends complete the friendly trade. Bramble returns the original mistletoe before the last song, and Pinewhistle celebrates a little later, a little messier, and just as warmly."
+  },
+  "rewards": [
+    "Lantern Hall Glow — a warm gold lighting style for shared spaces.",
+    "Bramble’s Ribbon Sash — a harmless, jaunty accessory for a companion.",
+    "Glassbell Greenhouse Pot — a decorative planter with tiny frosted leaves.",
+    "Pinewhistle Mistletoe Garland — a festive wall decoration for the group hub."
+  ]
+}

@@ -1,0 +1,823 @@
+{
+  "id": 36,
+  "title": "The Chimney Key and the Crow’s Bright Bargain",
+  "theme": "light",
+  "tagline": "One vanished key, five days of snowy sleuthing, and a very particular crow with an eye for sparkle.",
+  "setting": {
+    "name": "Hearthglow Village",
+    "description": "A snug mountain village where friends gather for Christmas beneath pine-green garlands and warm windowlight. Their old brass chimney key opens the practice chimneys used for the village’s annual gift swap; it is a beloved tradition, not magic, and absolutely no one is allowed to use it to test whether a chimney is wide enough for a person."
+  },
+  "hook": "The hook is still swinging. That’s the first thing Mara notices: the old brass chimney key has vanished, and its hook is rocking gently, as if whoever took it left a heartbeat ago. There’s soot on the back step, a practice route that has been quietly shuffled, and one glossy gap in a certain crow’s famous collection of shiny things. Five snowy days, a village full of people who were “just having a look”, and a gift swap that can’t start without that key.",
+  "premise": {
+    "who": "You and your friends have gathered in Hearthglow Village for Christmas, where garlands glow in the windows and the annual gift swap depends on a very old brass chimney key. When its hook is found empty, your playful chimney-route demonstration is suddenly more than a bit of festive fun.",
+    "stakes": "Without the key, the village’s practice-route tradition—and the friends’ demonstration before the gift swap—could be left hanging. The celebration can still be warm, but a missing piece would make it a little less complete.",
+    "goal": "Over five days, follow the route from workshop to market, rooftops, and old pine, gathering the pieces needed to settle the mystery fairly. Help the village’s Christmas gathering get back on track without turning anyone’s home into a rummage sale."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#C9D9E6",
+    "accent": "#B83A35",
+    "glow": "#F4C96B"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-hearth-listener",
+      "name": "The Hearth Listener",
+      "ability": "Once per day, hear a free hint on any activity, as the fire seems to whisper the useful bit.",
+      "abilityKind": "reveal",
+      "emoji": "🔥",
+      "bestFor": "Players who like a gentle nudge when a puzzle gets chilly.",
+      "storyRole": "You’re the friend who settles nearest the fire and listens for the useful part beneath the crackle. When a puzzle feels chilly, your knack helps the group find a gentle nudge without losing its cosy momentum."
+    },
+    {
+      "id": "the-market-mingle",
+      "name": "The Market Mingle",
+      "ability": "Ask three extra NPC questions per day; you always seem to catch someone just as they’re about to share a detail.",
+      "abilityKind": "chatter",
+      "emoji": "🧣",
+      "bestFor": "Players who enjoy chatting and following character clues.",
+      "storyRole": "You’re the friend who can turn a stroll past the bun cart into a conversation before the cocoa cools. Your easy chatter matters in a village where each stop and story may help the group find its way."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group cheerful when a search gets tangled.",
+      "storyRole": "You’re the friend who remembers that brave sleuthing goes better with a warm mug and a pause to breathe. When the search tangles, your cosy breaks help everyone keep their spirits up."
+    },
+    {
+      "id": "the-keepsake-keeper",
+      "name": "The Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, so nobody loses the important detail under a drift of snow.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like collecting evidence and comparing it later.",
+      "storyRole": "You’re the friend who saves the little details before they get buried under mittens, snow, or someone’s enthusiastic retelling. Your notes and pictures help the group compare what it notices along the route."
+    },
+    {
+      "id": "the-jingle-jumper",
+      "name": "The Jingle Jumper",
+      "ability": "Double the Hearthwarmth reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear, quick timing, or an enthusiasm for jingling.",
+      "storyRole": "You’re the friend who hears a beat in a bell, a tap on a stall rail, or a pattern in the room’s cheerful racket. That ear for rhythm helps when the village’s route and ornaments call for close listening."
+    },
+    {
+      "id": "the-snowpath-scout",
+      "name": "The Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who notice tiny details and like to explore every corner.",
+      "storyRole": "You’re the friend who spots the small things at the edge of the lanternlight and enjoys exploring every corner. Your careful eye matters in a tale that winds through cluttered rooms, snowy paths, and rooftops."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Workshop Host and Keeper of the Key",
+      "personality": "Warm, brisk, and determined to keep the gathering on schedule; secretly sentimental about every old tradition. Keeps a list of her lists pinned behind the workshop door.",
+      "speechStyle": "Practical little numbered lists, followed by “Right, then!” Sample: “Right, then! One: cocoa. Two: find the key. Three: nobody puts their head up a chimney. Four: more cocoa.”",
+      "knowledge": "The key was on its hook before the practice demonstration. Mara remembers polishing it after breakfast, then leaving the workshop door open while she carried cocoa outside. She will happily gossip that Pip once ‘upgraded’ her rolling pin with wheels, and that Orrin refuses to sing at any gathering but hums when he thinks nobody is listening.",
+      "secret": "She hid a cracked mug behind the flour tin because she broke it during decorating and feels silly about it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Bellweather runs the candlelit workshop and the village’s Christmas schedule, and greets the friends with a numbered list and a brisk “Right, then!” Pinned behind her door is a list of all her other lists. It has a second page.",
+      "wants": "She wants the Christmas preparations to stay on schedule and the village traditions to feel properly cared for.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83A35",
+        "secondary": "#E7C37A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thimble",
+      "name": "Pip Thimble",
+      "title": "Apprentice Toy-Mender",
+      "personality": "Quick, curious, and forever making tiny improvements nobody asked for. Fitted the workshop’s toy train with a brass horn that plays one single, very proud note.",
+      "speechStyle": "Speaks in fast bursts and calls every clever idea “a small upgrade.” Sample: “Small upgrade! I gave the kettle a whistle. It already had a whistle. Now it has two. Harmony!”",
+      "knowledge": "Pip saw a fresh soot smear beside the workshop’s back step, and a trail of tiny prints heading towards the market. He will tell anyone that the prints were “far too neat for a cat and far too small for a burglar, unless it’s a very small, very tidy burglar.”",
+      "secret": "Pip borrowed the soot brush to clean a toy train and put it back in the wrong drawer.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Pip Thimble is the apprentice toy-mender, and every conversation with him comes with “a small upgrade.” The workshop’s toy train now has a brass horn that plays one very proud note, and nobody asked for that either.",
+      "wants": "Pip hopes to make something clever and useful for the gathering, preferably before anyone asks for a second revision.",
+      "look": {
+        "kind": "human",
+        "primary": "#3E7650",
+        "secondary": "#E7D9C0",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nella-rye",
+      "name": "Nella Rye",
+      "title": "Chant Leader at the Market",
+      "personality": "Cheerful, observant, and incapable of passing a stall without complimenting its sign. Accidentally rhymes when excited and is constantly mortified by it.",
+      "speechStyle": "Rhymes when excited, then apologises for rhyming, then accidentally rhymes the apology. Sample: “The bun cart’s sign is simply divine—oh, sorry, that happens all the time. Oh no. Again.”",
+      "knowledge": "The practice route stopped at three marked places: the lantern stall, the bun cart, and the clock-post. The last marker pointed uphill. She also knows the bun seller has been secretly entering his tongs in the village percussion contest for three years running.",
+      "secret": "She has been clapping along on the offbeat all week and hopes nobody noticed.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Nella Rye leads the market chant and knows every stall by its sign. She can’t walk past one without paying it a compliment, which tends to come out in rhyme, and then she apologises in rhyme as well.",
+      "wants": "She wants the market’s Christmas route to be lively, easy to follow, and accompanied by a chant people can actually keep time to.",
+      "look": {
+        "kind": "human",
+        "primary": "#D7953C",
+        "secondary": "#6A9A68",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "orrin-slate",
+      "name": "Orrin Slate",
+      "title": "Rooftop Weather-Reader",
+      "personality": "Patient, fussy about ladders, and quietly delighted by a well-made map. Has given each of his ladders a name and will introduce you before you climb.",
+      "speechStyle": "Measured observations, with a soft “noted” after every fact. Sample: “Wind from the north-east; light snow by four. Noted. Please hold the ladder by its sensible end.”",
+      "knowledge": "The last route marker was the number four, on Chimney Three. From the roofs, Orrin saw a crow carry something brass-coloured towards the pines. He has also noted, in a very serious notebook, that Clink visits the bun cart at exactly ten past eleven every day.",
+      "secret": "He has been measuring snowdrifts for a very serious chart that is mostly an excuse to avoid singing.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orrin Slate reads the weather from the rooftops and is quietly thrilled by a well-made map. Every one of his ladders has a name, he will introduce you to the one you’re about to climb, and he follows each observation with a soft “noted.”",
+      "wants": "He wants the rooftop walk to stay safe and orderly, with every ladder and marker in its proper place.",
+      "look": {
+        "kind": "human",
+        "primary": "#586B83",
+        "secondary": "#D5DDE5",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper-quill",
+      "name": "Juniper Quill",
+      "title": "Forest Path-Guide",
+      "personality": "Thoughtful, fond of birds, and always carrying a pocketful of useful string. Once untangled a heron from a kite and still gets a nod from it every spring.",
+      "speechStyle": "Gentle questions and bird comparisons. Sample: “What would a magpie notice? The shiny bit. What would a wren notice? The crumbs. Let’s be wrens for a moment.”",
+      "knowledge": "The crow keeps a stash beneath its nest. It favours bright, round things, especially warm-coloured ornaments; it does not steal every shiny thing it sees. She adds that crows are fair traders at heart: they often leave a little something behind when they take something, “like a receipt, only more confusing.”",
+      "secret": "Juniper has been leaving unsalted seed cakes for the crow and is embarrassed to admit the bird has started expecting them.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Juniper Quill guides the forest paths with a pocket full of useful string and a gentle question for every puzzle. She once untangled a heron from a runaway kite, and the heron still nods to her every spring.",
+      "wants": "Juniper hopes the forest stays peaceful through the Christmas bustle and that its feathered residents are treated with care.",
+      "look": {
+        "kind": "human",
+        "primary": "#657B4B",
+        "secondary": "#C9A77D",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "clink",
+      "name": "Clink",
+      "title": "The Crow of the Old Pine",
+      "personality": "Proud, clever, and fascinated by anything that catches the light. Admires its own reflection in shop windows and pretends it is inspecting the displays.",
+      "speechStyle": "Short caws, theatrical head tilts, and an occasional stolen button presented like a medal. Sample: “Caw.” (Tilts head. Tilts it the other way. Lays a button at your feet with tremendous ceremony.)",
+      "knowledge": "Clink snatched the brass chimney key from the open workshop while Mara carried cocoa outside, rested with it on the market clock-post, then carried it over the roofs to the nest. It left a little numbered brass tag on the workshop mat as payment, which is a crow’s idea of a fair receipt. The key is safe in the collection; Clink likes it, but will trade for a bauble with the right colours.",
+      "secret": "Clink has a soft spot for bright red-and-gold ornaments, though it would never admit to having a favourite.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Clink is the Crow of the Old Pine, a proud bird with theatrical head tilts and a habit of stopping at shop windows to admire, ahem, the displays. If Clink likes you, you may be awarded a stolen button with great ceremony.",
+      "wants": "Clink wants bright, eye-catching things to admire and a little recognition for its excellent taste.",
+      "look": {
+        "kind": "animal",
+        "primary": "#252B30",
+        "secondary": "#7D8990",
+        "accessory": "none",
+        "species": "bird"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jolly Jinglebug",
+    "pranks": [
+      "Moves a small bell from one garland to another, leaving a note that says, “It wanted a change of scenery.”",
+      "Puts a paper crown on the cocoa kettle, then claims it has been promoted to head of steam.",
+      "Arranges three mittens in a tiny audience facing the workshop’s toy train."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Hook",
+      "zone": "cottage",
+      "locationName": "Mara’s Candlelit Workshop",
+      "ambience": "morning",
+      "event": "Frost feathers the workshop windows while cocoa steam curls past a row of wooden toys. Mara reaches for the old brass chimney key and finds only its empty hook swinging gently, though nobody is near it. “Right, then!” she says, already reaching for a notebook; “we solve this before the gift swap, and nobody tests the chimneys with their head.”",
+      "goal": "Search Mara’s Candlelit Workshop and establish what the friends know about the empty hook.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Workshop Clutter Search",
+          "kind": "hidden",
+          "story": "The workbench is a cheerful disaster of ribbon curls, half-painted trains, and flour-dusted cookie tins. Search the room for the objects that show what happened just before the key went missing.",
+          "instructions": "Find the named objects in the workshop clutter, including the route note and soot brush.",
+          "winText": "Find at least six of the eight listed objects, including the route note and the soot brush.",
+          "scale2": "Search for five objects instead of six and give the pair extra time between highlights.",
+          "scale6": "Split into two search teams; add two extra clutter objects and shorten the search timer slightly.",
+          "meterReward": 10,
+          "why": "The ribbon-strewn workbench and frosted back step hold the everyday details that can anchor the friends’ first account of the missing key.",
+          "data": {
+            "room": "Mara’s workshop: a narrow room with frost-rimmed panes, copper cookie cutters, a creaking rocking horse, and a soot-darkened back step.",
+            "items": [
+              {
+                "name": "Practice route note",
+                "asset": "note"
+              },
+              {
+                "name": "Soot brush",
+                "asset": "feather"
+              },
+              {
+                "name": "Brass hook tag",
+                "asset": "tag"
+              },
+              {
+                "name": "Red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Warm mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Small bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Cookie tin",
+                "asset": "cookie"
+              },
+              {
+                "name": "Toy train",
+                "asset": "train"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Route Note Cipher",
+          "kind": "cipher",
+          "story": "A second note is tucked beneath a mug, its letters scrambled by a damp ring of cocoa. The message should point the friends towards the place Mara last remembers using the key.",
+          "instructions": "Decode the scrambled message using the cipher hint, then enter the plaintext. The decoded words are the next lead.",
+          "winText": "Decode the full message to find the next lead.",
+          "scale2": "Show a gentle extra hint after one wrong attempt and allow more time.",
+          "scale6": "Let two teams decode in parallel, but require the whole group to agree on the answer.",
+          "meterReward": 8,
+          "why": "A cocoa-ringed note may tell the friends where to look next, so nobody has to guess where the workshop story leads.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CHECK THE PRACTICE ROUTE",
+            "hint": "Every letter has been shifted three places forward in the alphabet; shift each letter back three places to read the note (F becomes C)."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "What Happened Before the Hook Went Empty?",
+          "kind": "quiz",
+          "story": "Mara’s account and the workshop finds make a tidy little timeline—if the friends can separate what they know from what they merely suspect. A warm quiz is much more comfortable than climbing a chimney.",
+          "instructions": "Answer four questions using the workshop search and shared clues.",
+          "winText": "Get three or more answers right and establish that the key was last seen before the practice route began.",
+          "scale2": "Use three questions and allow the pair to discuss each answer without a timer.",
+          "scale6": "Use all four questions; split into two teams and compare answers before locking them in.",
+          "meterReward": 8,
+          "why": "Putting the workshop events in order helps the friends separate what was seen from what is only suspected.",
+          "data": {
+            "questions": [
+              {
+                "q": "What was missing from its hook?",
+                "options": [
+                  "The brass chimney key",
+                  "A wooden train",
+                  "A red scarf",
+                  "The cocoa kettle"
+                ],
+                "answer": 0,
+                "explain": "Mara found the chimney key’s hook empty."
+              },
+              {
+                "q": "Which object pointed towards the next lead?",
+                "options": [
+                  "A recipe card",
+                  "The practice route note",
+                  "A weather chart",
+                  "A toy catalogue"
+                ],
+                "answer": 1,
+                "explain": "The note’s message says to check the practice route."
+              },
+              {
+                "q": "Where did Pip notice a soot smear?",
+                "options": [
+                  "By the back step",
+                  "On the clock-post",
+                  "Under the market bun cart",
+                  "At the lake shore"
+                ],
+                "answer": 0,
+                "explain": "Pip reports the fresh soot beside the workshop’s back step."
+              },
+              {
+                "q": "What was Mara doing after polishing the key?",
+                "options": [
+                  "She carried cocoa outside",
+                  "She climbed to the tower",
+                  "She sold ornaments",
+                  "She planted pinecones"
+                ],
+                "answer": 0,
+                "explain": "Mara remembers leaving the door open while carrying cocoa outside."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Glimmer Clue 1: The key was still on its hook before the practice route. A soot smear and tiny prints lead from the workshop’s back step towards the market.",
+      "twist": "Overnight a little brass tag turns up on the workshop mat, stamped with a neat number 1. Beside it, swept into the soot, is a tiny mark shaped like a feather. Mara swears it wasn’t there at bedtime, and she checks her list for bedtime to prove it.",
+      "vote": {
+        "question": "Where should the friends begin tomorrow’s search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the route into the market",
+            "outcome": "The group prepares a map and asks Nella to walk the practice stops with them.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Recheck every workshop drawer",
+            "outcome": "The careful recheck finds a misplaced spool of ribbon, which is useful to someone but not to the key.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Ask Clink whether it has seen anything",
+            "outcome": "Clink gives a grand, innocent caw and steals a paper bow from the vote board.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Three Market Stops",
+      "zone": "market",
+      "locationName": "Lantern Square and the Bun Cart Row",
+      "ambience": "afternoon",
+      "event": "The market stalls wear pine garlands, and every lantern sways in the same lively breeze. Nella claps out the practice chant while warm buns fog the glass of the clock-post kiosk. “Lantern, bun, then clock—see? A rhyme! I’m sorry; it happens.”",
+      "recap": "Mara’s hook was empty and still swinging. The friends turned the workshop over, decoded a cocoa-ringed note that sent them to the practice route, and followed soot and tiny tidy prints off the back step. Overnight a brass tag stamped “1” appeared on the mat, as if someone had left a receipt.",
+      "goal": "Trace the practice route through the market’s three stops and learn where its markers lead next.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Stitch the Practice Route",
+          "kind": "route",
+          "story": "The market’s chalk route has been rubbed into separate pieces by boots and slushy wheels. Join the starting point to the marked practice stops by turning and sliding the path tiles into a continuous route.",
+          "instructions": "Rotate or slide tiles to link the workshop gate to the three market stops in order, ending at the clock-post.",
+          "winText": "Connect the workshop gate through Lantern Stall, Bun Cart, and Clock-Post, in that order.",
+          "scale2": "Use a 4-by-4 board and leave the first connecting tile already aligned.",
+          "scale6": "Use a 6-by-6 board; split the group into route-planning and tile-moving teams with a shorter timer.",
+          "meterReward": 12,
+          "why": "Joining the scuffed chalk route shows how the practice group moved between the market’s familiar stops.",
+          "data": {
+            "gridSize": 5,
+            "from": "Workshop Gate",
+            "to": "Clock-Post"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Nella’s Route Chant",
+          "kind": "rhythm",
+          "story": "Nella’s market children tap a bright little chant on bells and stall rails, keeping time with the route’s three stops. The beat is jaunty, though the bun seller keeps tapping his tongs on the offbeat.",
+          "instructions": "Tap to Nella’s chant. Follow the steady bell pulse, not the bun seller’s enthusiastic tongs.",
+          "winText": "Land at least 10 of the 12 beats on time.",
+          "scale2": "Use eight beats and a slower pulse with a wider timing window.",
+          "scale6": "Keep all 12 beats; let players divide them into two six-beat sections and use a slightly shorter response window.",
+          "meterReward": 10,
+          "why": "Nella’s chant keeps the stops in a memorable rhythm, with the bun seller’s tongs adding their own questionable percussion.",
+          "data": {
+            "song": "Lantern, Bun, Clock",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Match the Market Markers",
+          "kind": "match",
+          "story": "Four little clues have been pinned to Nella’s route board, but the chalk drawings have drifted away from their labels. Match each clue to the place where the practice group paused.",
+          "instructions": "Drag each clue to its uniquely described market stop. Match all four pairs correctly to reveal which stop came last.",
+          "winText": "Match all four clues to the market places where the practice group paused.",
+          "scale2": "Use three pairs, removing the Rooftop Steps pair, and allow unlimited discussion.",
+          "scale6": "Use six pairs by adding two harmless decoys; divide the pairs between players before checking together.",
+          "meterReward": 8,
+          "why": "Matching each clue to its market place helps the friends read the route board before the trail climbs away from the stalls.",
+          "data": {
+            "theme": "Practice route markers and their market places",
+            "pairs": [
+              {
+                "a": "A glass lantern with a green ribbon",
+                "b": "Lantern Stall"
+              },
+              {
+                "a": "A cinnamon smell and a warm paper wrapper",
+                "b": "Bun Cart"
+              },
+              {
+                "a": "A chalk circle beneath a ticking face",
+                "b": "Clock-Post"
+              },
+              {
+                "a": "A numbered arrow pointing above the eaves",
+                "b": "Rooftop Steps"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Glimmer Clues 2–3: Nella confirms the route’s stops were Lantern Stall, Bun Cart, then Clock-Post. The final marker points uphill, and the soot trail continues towards the roofs.",
+      "twist": "The clock-post’s little brass pointer has been turned towards the forest instead of the tower. When Nella straightens it, a single dark feather slips from behind the face.",
+      "vote": {
+        "question": "Which lead should the group follow first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Climb to the rooftop route",
+            "outcome": "Orrin brings his safe ladder and marks a clear path across the roof walkways.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question every stallholder again",
+            "outcome": "The stallholders answer in a chorus of cheerful contradictions, but share a fresh pot of tea.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Follow the feather straight to the woods",
+            "outcome": "The group gets a useful direction, though they arrive with cold ears and a feather stuck to somebody’s hat.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Above the Eaves",
+      "zone": "tower",
+      "locationName": "The Rooftop Lantern Walk",
+      "ambience": "dusk",
+      "event": "The village roofs glow amber beneath a pale blue dusk, their chimneys wearing neat caps of snow. Orrin has tied bright safety ribbons along the walkway and marked each stop with a number; even the lanterns seem to sway more cautiously up here. “Noted,” he says, as a soot-dark feather drifts past his map.",
+      "recap": "In the market the friends stitched the chalk route back together, kept time with Nella’s chant (and the bun seller’s rogue tongs) and matched the stops to their markers. Behind the clock-post’s pointer, which had been turned to face the forest, a single dark feather was waiting.",
+      "goal": "Follow the numbered rooftop markers and check how the practice route ends above the eaves.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Maze of the Last Chimney",
+          "kind": "maze",
+          "story": "Snowy roof passages loop between chimneys, dormers, and safely railed walkways. Follow the numbered markers through the rooftop maze to reach the last chimney on the practice route.",
+          "instructions": "Walk from the entrance to the final chimney. Avoid blocked roof sections; follow the numbered signs.",
+          "winText": "Reach Chimney Three, the last marked practice stop.",
+          "scale2": "Use a smaller 7-by-7 maze and show one extra route marker.",
+          "scale6": "Use a 9-by-9 maze with two teams exploring separate branches; set a shorter shared timer.",
+          "meterReward": 12,
+          "why": "The safely marked rooftop maze lets the friends retrace the route without turning a snowy roof into a shortcut.",
+          "data": {
+            "size": 9,
+            "goalName": "Chimney Three",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Count the Brass Glints",
+          "kind": "count",
+          "story": "From the lantern walk, Orrin points out little brass keys glinting in the snow between the route chimneys—old spares and fallen trinkets, all catching the light. Lanterns sway among them, so careful counting matters.",
+          "instructions": "Count only the little brass keys glinting on the roofs. Ignore the lanterns.",
+          "winText": "Count every brass key glint, tracing a trail from the clock-post side of the roofs towards the pines.",
+          "scale2": "Show fewer lanterns and make the brass glints brighter.",
+          "scale6": "Add extra lookalike lanterns and give the group less time to count.",
+          "meterReward": 8,
+          "why": "Counting the brass glints shows that something shiny crossed the roofs, not along the practice route.",
+          "data": {
+            "asset": "key",
+            "decoy": "lantern",
+            "question": "How many little brass keys can you spot glinting on the roofs (ignore the lanterns)?",
+            "answer": 7
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Order the Rooftop Markers",
+          "kind": "sort",
+          "story": "Orrin has collected the route markers, but a gust has scattered them across his map table. Put the rooftops in the order the numbered signs show, from the first practice stop to the last.",
+          "instructions": "Order the rooftop markers by their printed numbers, not by height or distance.",
+          "winText": "Put all four markers in their numbered route order.",
+          "scale2": "Use three markers, leaving out the intermediate Bun Cart stop, and allow extra time.",
+          "scale6": "Use six markers by adding two numbered decoys; ask the group to sort together under a shorter timer.",
+          "meterReward": 8,
+          "why": "Putting the scattered markers in order gives the friends a shared map of the route from market to chimney.",
+          "data": {
+            "prompt": "Put the places in the order of their numbered route markers, from 1 to 4.",
+            "items": [
+              "1 — Lantern Stall",
+              "2 — Bun Cart",
+              "3 — Clock-Post",
+              "4 — Chimney Three"
+            ]
+          }
+        }
+      ],
+      "clue": "Glimmer Clues 4–5: The final route stop is Chimney Three, but the key was not at any rooftop stop. Orrin saw a crow carrying something brass-coloured away from the clock-post towards the old pine.",
+      "twist": "A small brass scrape is found on the outer rail, beside a feather and one round red-gold thread. The friends realise the key likely crossed the roofs in a bird’s beak, not a person’s pocket.",
+      "vote": {
+        "question": "How should the group approach the old pine tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring a respectful offering and ask Juniper for guidance",
+            "outcome": "Juniper agrees to lead the group and reminds everyone that a crow’s nest is a home, not a rummage sale.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the snow below the nest carefully",
+            "outcome": "The group prepares soft brushes and a marked search area so nothing is trampled.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Build a loud shiny decoy",
+            "outcome": "The plan attracts three curious sparrows and one very unimpressed crow.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Old Pine’s Collection",
+      "zone": "forest",
+      "locationName": "Snowglade Beneath the Crow’s Nest",
+      "ambience": "afternoon",
+      "event": "The forest is hushed except for snow slipping from pine boughs and a far-off jingle from town. Beneath Clink’s nest, the snow holds a shallow scatter of buttons, berries, and one unmistakably brass-coloured scrape. Juniper offers a seed cake; Clink accepts it, then places a pebble on top as if reviewing the service.",
+      "recap": "Up among the snowy chimneys the friends walked Orrin’s numbered route to its end at Chimney Three and found no key there. Seven brass glints made a trail across the roofs, and Orrin had seen a crow flying off towards the old pine with something brass in its beak.",
+      "goal": "Search gently beneath the old pine, compare the accounts, and identify what the friends should recognise there.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Brush Away the Nest Drift",
+          "kind": "dig",
+          "story": "A drift beneath the old pine hides the spot where Clink dropped a shiny trinket. The friends search gently, keeping well clear of the nest and brushing snow from one tile at a time.",
+          "instructions": "Tap the snow tiles in the grid to uncover the brass-coloured trinket. Avoid the marked root snags; they are harmless but may cost a turn.",
+          "winText": "Uncover the brass button hidden in the snow patch.",
+          "scale2": "Use a 5-by-5 grid with fewer root snags and one highlighted safe tile.",
+          "scale6": "Use a 7-by-7 grid with more root snags; split the grid into search zones and shorten the turn timer.",
+          "meterReward": 12,
+          "why": "Brushing snow away tile by tile lets the friends examine the ground beneath the nest without disturbing the tree above.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "button",
+            "treasureName": "Brass Nest Button",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "The woodland witnesses each remember a piece of the crow’s visit. One account conflicts with the route clues and Clink’s known habit of collecting bright objects.",
+          "instructions": "Read all four statements. Exactly one is false; the earlier clues expose it.",
+          "winText": "Choose the one claim that clashes with what was seen of the crow’s flight.",
+          "scale2": "Use three statements and keep the false claim’s contradiction especially clear.",
+          "scale6": "Use five statements, including one extra true witness, and ask players to explain their choice before revealing it.",
+          "meterReward": 10,
+          "why": "Comparing the woodland accounts with earlier route details helps the friends keep a tidy line between evidence and mistaken memory.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Juniper",
+                "statement": "Clink favours bright, round things, and the red-gold thread suggests an ornament caught against the key.",
+                "isLie": false
+              },
+              {
+                "name": "Mara",
+                "statement": "The brass key was last seen before the practice route, not after it.",
+                "isLie": false
+              },
+              {
+                "name": "Pip",
+                "statement": "The soot trail went from the market clock-post towards the rooftops.",
+                "isLie": false
+              },
+              {
+                "name": "Orrin",
+                "statement": "I saw the crow carry the brass object towards the lake, away from the old pine.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Orrin’s claim is the only false one: yesterday he reported seeing the crow fly towards the pines. The route evidence places the object at the clock-post before the crow carried it away."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Sketch the Chimney Key",
+          "kind": "sketch",
+          "story": "Juniper describes the key’s shape so the friends will recognise it among Clink’s treasures without disturbing the nest. The description is precise, though Juniper insists the key “has the posture of a very confident fish.”",
+          "instructions": "Draw the chimney key from the description. The judge looks for a long brass shaft, a round bow, two teeth, and a small red-gold ribbon loop.",
+          "winText": "Include at least three of the four described features in a recognisable key sketch.",
+          "scale2": "Judge for two of the four features and give the pair extra drawing time.",
+          "scale6": "Have players sketch in pairs, then vote on the drawing that best includes all four features under a shorter timer.",
+          "meterReward": 8,
+          "why": "Sketching the key from a careful description prepares the friends to recognise it without rummaging through the nest.",
+          "data": {
+            "subject": "The old brass chimney key with its caught ribbon",
+            "features": [
+              "Long straight brass shaft",
+              "Large round bow or handle at one end",
+              "Two short teeth near the opposite end",
+              "Small red-gold ribbon loop caught through the bow"
+            ]
+          }
+        }
+      ],
+      "clue": "Glimmer Clues 6–7: Clink carried the key to the old pine and keeps it in the shiny collection. The red-gold thread came from an ornament caught in the key’s handle; Clink has not damaged it.",
+      "twist": "Clink drops a bright button at the edge of the search patch, then watches the friends admire it. A red-and-gold bauble from the market stalls makes Clink pause mid-caw and tilt its head twice.",
+      "vote": {
+        "question": "What should the friends offer Clink for the key?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A red-and-gold bauble, offered openly",
+            "outcome": "Juniper says this matches Clink’s known favourite, and the group prepares a fair trade.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "A handful of plain buttons",
+            "outcome": "Clink accepts one button, inspects it, and drops it into a puddle with dramatic disappointment.",
+            "meterDelta": -1
+          },
+          {
+            "id": "c",
+            "label": "A whole tray of assorted ornaments",
+            "outcome": "Clink is delighted by the selection, but the friends have made choosing one take all afternoon.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Brightest Bargain",
+      "zone": "market",
+      "locationName": "Lantern Square’s Bauble Stall",
+      "ambience": "aurora",
+      "event": "The aurora ripples green and gold above Lantern Square as friends string the final garland and set mugs of cocoa steaming on the stall counter. Clink perches on the sign, pretending not to watch the red-and-gold baubles; the old key glints safely on the sign beside its claws. “A fair trade, a clear promise, and then the party,” Mara says, and for once everyone agrees before the kettle whistles.",
+      "recap": "Under the old pine the friends brushed away the drift with great care, caught out the one witness whose story didn’t fit, and drew the key so they would know it on sight. Clink is keeping it. When a red-and-gold bauble went past, the crow forgot what it was cawing about.",
+      "goal": "Earn Clink’s trust, prepare a considerate offer, and make a fair appeal for the key.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Clink’s Ornament Echo",
+          "kind": "sequence",
+          "story": "Clink taps a growing pattern on hanging ornaments, testing whether the friends can pay attention as well as they can sparkle. The little bird looks extremely pleased whenever someone listens closely.",
+          "instructions": "Watch and repeat the growing sequence of ornament chimes. Complete all three rounds, repeating each pattern in the same order.",
+          "winText": "Repeat all three patterns correctly to earn Clink’s trust.",
+          "scale2": "Use two rounds starting with a two-chime pattern and slow the playback slightly.",
+          "scale6": "Use four rounds starting with a three-chime pattern; players can take turns repeating sections, with a shorter response window.",
+          "meterReward": 12,
+          "why": "Clink’s ornament pattern gives the friends a chance to show they can pay attention as carefully as the crow does.",
+          "data": {
+            "instrument": "ornaments",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Choose Clink’s Favourite Baubles",
+          "kind": "mix",
+          "story": "Juniper remembers Clink’s exact preference: warm red, golden, and round enough to catch the light. The stall offers several tempting ornaments, but only the baubles matching the clue belong in the trade basket.",
+          "instructions": "Pick a red bauble, a gold bauble and a round ornament. Leave out the blue, green and plain wooden decoys.",
+          "winText": "Fill the trade basket with exactly the baubles that match Clink’s known taste, and nothing else.",
+          "scale2": "Offer four choices with two correct baubles and one extra gentle hint.",
+          "scale6": "Offer eight choices with the same three correct baubles and more tempting decoys; split selections between players before confirming.",
+          "meterReward": 10,
+          "why": "Selecting baubles that suit Clink’s tastes helps the friends shape an offer that feels thoughtful rather than random.",
+          "data": {
+            "prompt": "Build a fair trade basket from Clink’s favourite baubles.",
+            "clue": "Juniper’s clue: Clink favours a warm red colour, a golden colour, and a round ornament that flashes brightly in the lanternlight. Choose those three and no others.",
+            "ingredients": [
+              {
+                "name": "Round red glass bauble",
+                "asset": "ornament",
+                "correct": true
+              },
+              {
+                "name": "Gold round bauble",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Round red-gold bauble",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Blue snowflake ornament",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Green pinecone ornament",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Plain wooden button",
+                "asset": "button",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to a Fair Trade",
+          "kind": "pitch",
+          "story": "The key is within sight, but the friends want Clink to feel like a willing partner in the rescue, not a target of a trick. They compose a cheerful little appeal that promises the bauble is a gift and the key will be returned safely to its hook.",
+          "instructions": "In 15+ words: thank Clink, offer the bauble fairly, and explain the key is for the village’s practice-route tradition.",
+          "winText": "Earn a passing score by being kind, mentioning the bauble and key, and making a clear promise to return the key safely.",
+          "scale2": "Require at least 8 words and judge generously for the three key ideas.",
+          "scale6": "Have each player contribute one line, then combine them into a group appeal with at least 20 words.",
+          "meterReward": 12,
+          "why": "A kind, clear toast lets the friends explain why the village needs the key while treating Clink as a willing partner.",
+          "data": {
+            "prompt": "Write a cheerful appeal to Clink for a fair bauble-for-key trade.",
+            "criteria": "The appeal is friendly and respectful; clearly offers a bauble; explains the key is needed for the village’s Christmas practice-route tradition; promises the key will be returned safely; includes at least one vivid or funny detail.",
+            "minWords": 15
+          }
+        }
+      ],
+      "clue": "Glimmer Clues 8–9: The evidence is complete: Clink took the key from the open workshop, paused on the market clock-post, carried it over the roofs to the pine, and kept it among the shiny treasures. The red-and-gold bauble is the fair trade Clink has been waiting for.",
+      "twist": "Clink accepts the bauble, looks the friends over for a long moment, and taps the brass key into an open palm. Then it sets a second little brass tag beside it, stamped “2”. Suddenly the tag on the workshop mat makes sense. That was Clink’s receipt for taking the key, and this one is the receipt for giving it back. In the crow’s mind it was never stealing, only very confusing trading. The key goes back on its hook, every lantern in the market comes on, and Clink wears the bauble’s ribbon like a sash for the rest of the evening.",
+      "vote": {
+        "question": "How should the friends celebrate the solved mystery?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Begin the gift swap and invite Clink to the lantern feast",
+            "outcome": "The friends start the swap, save a high perch for Clink, and let the key rest safely on its hook.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Give a short rooftop route demonstration first",
+            "outcome": "The numbered route runs smoothly, and Orrin awards the group an imaginary certificate for sensible ladder use.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold a contest for the loudest ornament jingle",
+            "outcome": "The jingle is magnificent; the cocoa kettle is mildly startled and wears a paper crown again.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the key back on its hook and the trade fairly made, Hearthglow Village starts its gift swap under the lanterns and slow-falling snow. Clink has the highest perch and the shiniest sash. Mara crosses the last item off her list, and the friends tell the story of the crow who paid for everything in brass tags until the cocoa runs out.",
+    "softLoseText": "The mystery is solved, but the last garland takes longer than expected and the practice-route demonstration waits until morning. Nobody minds. The friends gather round the cocoa, Clink keeps the gifted bauble, and Mara’s list for tomorrow begins: “One: demonstration. Two: thank the crow.”"
+  },
+  "rewards": [
+    "Crow’s Red-Gold Ribbon: a festive accessory for a backpack or scarf.",
+    "Hearthglow Lantern Trail: warm gold footsteps that sparkle softly in snow.",
+    "Brass-Key Keepsake: a decorative key charm for the shared home board.",
+    "Clink’s Button Badge: a tiny crow badge with a very proud expression.",
+    "Cocoa Steam Emote: raise a mug and make a little cloud shaped like a heart."
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "id": 25,
+  "title": "The Hidden Advent Doors",
+  "theme": "light",
+  "tagline": "Twenty-four little doors. One enormous surprise. Absolutely no patience from the town's baker.",
+  "setting": {
+    "name": "Bellweather",
+    "description": "A snow-bright mountain village where friends gather each Christmas at the Lantern Hall. This year, a towering advent calendar has appeared in its old clockwork alcove: carved pine doors, brass numerals, and a trail of cinnamon-scented clues. Its final door promises something for everyone—but every latch is sealed."
+  },
+  "hook": "On the first morning of the village’s five-day Christmas gathering, a calendar taller than a cottage is found standing in Lantern Hall, though nobody remembers carrying it in. All twenty-four doors are sealed, and a ribbon tied to the last one reads: “Open together, or not at all.” The friends discover that its clues were made by several townsfolk—and someone has hidden the final key to keep the surprise safe until the whole village is ready. By Christmas Eve, they must solve the calendar’s trail, open its last door, and share whatever waits inside.",
+  "premise": {
+    "who": "You and your friends are gathered in Bellweather for five days of Christmas cheer at Lantern Hall when a snow-dusted advent calendar appears, twenty-four sealed doors standing taller than a cottage. Its ribbon says “Open together, or not at all”—a festive invitation with unusually firm boundaries.",
+    "stakes": "If the group cannot open the last door by Christmas Eve, Bellweather’s shared surprise must wait, and the town’s big gathering will have a mystery-shaped gap in its centre. The clues promise a treat for everyone, not a prize for one.",
+    "goal": "Across five days, follow the calendar’s trail through Bellweather, gather its clues, and open the final door together. Keep the cocoa warm and the whole town in mind."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B8D8E8",
+    "accent": "#B84A3A",
+    "glow": "#FFD47A"
+  },
+  "meter": {
+    "name": "Hall Warmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Advent Clue",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, ask for a free hint on any activity; your lantern picks out one useful detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who love spotting the small detail everyone else missed.",
+      "storyRole": "You’re the friend who notices the small detail hiding in the candlelight, while everyone else is admiring the glow. Your sharp eye matters when the calendar’s clues are tucked among familiar things."
+    },
+    {
+      "id": "market-mixer",
+      "name": "Market Mixer",
+      "ability": "Ask three extra NPC questions per day; you know how to turn a quick hello into a whole story.",
+      "abilityKind": "chatter",
+      "emoji": "🧣",
+      "bestFor": "Players who enjoy talking to everyone and connecting their accounts.",
+      "storyRole": "You’re the group’s cheerful conversationalist, able to turn a quick greeting into a proper story over market smells and steaming cups. Your knack helps the friends hear how Bellweather’s townsfolk see the Christmas puzzle."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy break to add 10 Hall Warmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group cheerful when a puzzle gets fiddly.",
+      "storyRole": "You’re the friend who knows a tricky moment calls for a warm mug and a little breathing room. Keeping spirits up matters when cold fingers and fiddly clues threaten to spoil the cosy mood."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping evidence tidy for later.",
+      "storyRole": "You’re the group’s keeper of useful scraps, making sure a good detail doesn’t vanish beneath mittens, cookie crumbs, or someone’s enthusiastic notes. Your tidy record helps friends compare what they have found."
+    },
+    {
+      "id": "chime-caller",
+      "name": "Chime Caller",
+      "ability": "Double the meter reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and a steady tapping finger.",
+      "storyRole": "You’re the friend with a steady tapping finger and an ear for a pattern, whether it comes from bells or a song. Your rhythm helps the group answer the calendar’s musical invitations together."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% extra time on timed activities and one additional hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who love exploring every corner of a scene.",
+      "storyRole": "You’re the group’s explorer, happiest checking every snowy corner and looking twice where a path bends. Your patience matters when the calendar’s trail leads beyond the warm hall."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bell",
+      "name": "Mara Bell",
+      "title": "Calendar Carver",
+      "personality": "Proud, warm-hearted, and secretly delighted when someone notices her workmanship.",
+      "speechStyle": "Precise, with a tiny tap of her pencil after each important point: “Measure twice. Then admire once.”",
+      "knowledge": "She carved the calendar but did not install its hidden doors. She knows its hinges are numbered in pairs, and that a little paper map was tucked behind a middle panel.",
+      "secret": "She carved a tiny crooked star into the frame as a signature and has been pretending it was an accident.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mara Bell, the Calendar Carver, measures every detail twice and gives her pencil a tiny tap before making a point. You know her from Bellweather’s Christmas gatherings and find her among the warm shavings of her carving workshop.",
+      "wants": "She wants the calendar’s careful workmanship to be appreciated and the Christmas gathering to feel welcoming to everyone.",
+      "look": {
+        "kind": "human",
+        "primary": "#496B49",
+        "secondary": "#B84A3A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-pumpernickel",
+      "name": "Pip Pumpernickel",
+      "title": "Baker of the Market Oven",
+      "personality": "Dramatic about pastry, generous with samples, and offended by lukewarm cocoa.",
+      "speechStyle": "Speaks in delicious comparisons: “That clue is as plain as an uniced bun!”",
+      "knowledge": "The first little door’s treat is spiced star cookies. The recipe calls for cinnamon and orange peel; Pip has been testing batches and leaving crumbs everywhere.",
+      "secret": "Pip has hidden a tray of slightly lopsided cookies to avoid being asked to judge the village bake-off.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market oven, Pip Pumpernickel speaks of pastry in grand delicious comparisons and keeps samples close at hand. Pip is an old friend from Bellweather’s bustling Christmas market, where lukewarm cocoa is treated as a personal insult.",
+      "wants": "Pip wants the market treats to earn proper admiration and worries that nobody will appreciate a cookie unless it is still warm.",
+      "look": {
+        "kind": "human",
+        "primary": "#D27B45",
+        "secondary": "#F0D8B5",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Keeper of the Candle Loft",
+      "personality": "Practical, kind, and fond of making plans with far too many labels.",
+      "speechStyle": "Uses tidy lists and ends with: “There. Even the snow can follow that.”",
+      "knowledge": "The map uses candle marks to show the route from the hidden door to a key tucked beneath the north stair in the snowy yard. The marked rooms are listed on the map clues.",
+      "secret": "Juniper borrowed a brass key-shaped cookie cutter and forgot to return it.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Juniper Vale keeps the Candle Loft in tidy order, with labels ready for nearly every occasion. You first got to know Juniper through the village’s Christmas preparations; even a snowy day seems to have a list and a place to be.",
+      "wants": "Juniper wants the Christmas preparations to run smoothly and hopes the gathering stays cosy rather than chaotic.",
+      "look": {
+        "kind": "elf",
+        "primary": "#5C7A58",
+        "secondary": "#E6C77A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "ollie-wren",
+      "name": "Ollie Wren",
+      "title": "Lantern Hall Caretaker",
+      "personality": "Absent-minded, observant, and always one warm mitten away from being fully prepared.",
+      "speechStyle": "Begins with “Now, where was I?” and then remembers the crucial thing.",
+      "knowledge": "He saw the calendar’s door emblems match objects around town. He also noticed four events happened in order: hall lights were lit, the market bell rang, the lake lanterns were hung, and the first snowflake landed on the calendar.",
+      "secret": "He has been using one of the calendar’s empty boxes to store his spare mittens.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Lantern Hall’s caretaker, Ollie Wren, often starts with “Now, where was I?” before remembering the important bit. He is a familiar face from your Christmas visits to the hall, where a warm mitten is never far from useful.",
+      "wants": "Ollie wants Lantern Hall ready for everyone’s Christmas gathering, though keeping track of all his mittens remains a seasonal challenge.",
+      "look": {
+        "kind": "human",
+        "primary": "#52667A",
+        "secondary": "#D9E1E8",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "tansy",
+      "name": "Tansy",
+      "title": "Sled-Dog Courier",
+      "personality": "An eager, friendly dog who considers every parcel an invitation to help.",
+      "speechStyle": "Communicates in barks, tail thumps, and very pointed nose nudges.",
+      "knowledge": "Tansy carried a folded map to the hall and knows it smelled of pine wax. She can lead the group back to the snowy yard where the calendar’s trail begins.",
+      "secret": "She once delivered a mitten to the fishmonger and a fish to the mitten-maker. Both were returned, eventually.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Tansy is Bellweather’s eager sled-dog courier, a friendly helper whose nose nudges can be more persuasive than a bell. She is an old friend from the village’s Christmas deliveries and snowy paths.",
+      "wants": "Tansy wants every parcel to reach the right person and hopes the Christmas bustle includes plenty of chances to help.",
+      "look": {
+        "kind": "animal",
+        "primary": "#B98258",
+        "secondary": "#F3E7D6",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "rook-thimble",
+      "name": "Rook Thimble",
+      "title": "Clockmaker and Amateur Number Poet",
+      "personality": "Inventive, easily distracted, and convinced every number has a personality.",
+      "speechStyle": "Rhymes without warning: “A pair in the snow makes a code that will glow!”",
+      "knowledge": "The middle doors open with a number code. Two number tokens appear in each of the three marked piles; the group must count them and use the quiz clues to confirm the total.",
+      "secret": "Rook wrote a poem about the number seven and cannot remember where he put it.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Rook Thimble, the clockmaker and amateur number poet, sees personalities in numbers and may rhyme before anyone is ready. You first got to know him from Bellweather’s Christmas gatherings and can usually find him near a clock or a pencil.",
+      "wants": "Rook wants the village’s numbers to behave themselves long enough for a bit of festive verse.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#8B9A9C",
+        "secondary": "#C99B4A",
+        "accessory": "top-hat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Juggler",
+    "pranks": [
+      "Swap two harmless paper labels on the clue board, then giggle when the group notices the labels are upside down.",
+      "Leave a tiny mitten beside each NPC’s footprints and insist the mittens are “following the evidence.”",
+      "Add a ribbon bow to the cocoa urn and claim it has been promoted to “assistant host.”",
+      "Make a cheerful bell sound whenever someone says “key,” then pretend not to know why."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Calendar Arrives",
+      "zone": "hall",
+      "locationName": "Lantern Hall’s Candlelit Alcove",
+      "ambience": "morning",
+      "event": "Frost feathers the tall hall windows while cocoa steam curls above a table of cinnamon buns. A wooden calendar stands in the old alcove, its twenty-four little doors sealed with gold wax and its carved pine frame still dusted with snow. A ribbon on the final door reads, “Open together, or not at all,” and somewhere inside the calendar comes one very polite, very mysterious chime.",
+      "goal": "Search Lantern Hall’s candlelit alcove and follow the calendar’s first clues.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Workshop Scramble",
+          "kind": "hidden",
+          "story": "Mara’s candlelit carving room is a cheerful muddle of wood shavings, warm wax, and unfinished ornaments. Three tiny symbols are hidden among the tools, and together they point to where the calendar first appeared.",
+          "instructions": "Find and mark the named objects in the room. Three finds reveal the three calendar symbols.",
+          "winText": "Find the carved star, the brass bell, and the pinecone; the symbols point back to Lantern Hall’s old alcove.",
+          "scale2": "For 2 players, highlight one object after 30 seconds and allow a longer search timer.",
+          "scale6": "For 6 players, split into two teams with separate room sections and a shorter timer.",
+          "meterReward": 10,
+          "why": "Mara’s cosy carving workshop holds details that point back to where the towering calendar first appeared.",
+          "data": {
+            "room": "Mara’s warm carving workshop, with frosted panes, curls of pine shavings, wax drips, and lanterns swaying overhead.",
+            "items": [
+              {
+                "name": "carved star",
+                "asset": "star"
+              },
+              {
+                "name": "brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "red mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "small candle",
+                "asset": "candle"
+              },
+              {
+                "name": "green ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "wooden train",
+                "asset": "train"
+              },
+              {
+                "name": "gingerbread cookie",
+                "asset": "gingerbread"
+              }
+            ],
+            "required": 3
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Emblems Around Town",
+          "kind": "match",
+          "story": "The calendar’s little brass emblems resemble things that can be found around Bellweather. Ollie remembers seeing each one somewhere on his rounds, though he cannot remember where he put his spare mitten.",
+          "instructions": "Drag each calendar emblem to the unique town object with the same shape or mark. Match all four pairs.",
+          "winText": "Match every emblem to the town object that bears its mark.",
+          "scale2": "For 2 players, show one correct pair as an example and allow extra time.",
+          "scale6": "For 6 players, split into pairs and race to solve separate halves before checking together.",
+          "meterReward": 9,
+          "why": "Matching the calendar’s emblems to familiar Bellweather objects shows how its doors connect to the town.",
+          "data": {
+            "theme": "Calendar emblems and the town objects that bear the same mark",
+            "pairs": [
+              {
+                "a": "bell emblem",
+                "b": "market bell"
+              },
+              {
+                "a": "star emblem",
+                "b": "hall star lantern"
+              },
+              {
+                "a": "pinecone emblem",
+                "b": "forest trail marker"
+              },
+              {
+                "a": "candle emblem",
+                "b": "tower candle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Chimes on the Doors",
+          "kind": "sequence",
+          "story": "As the first evening lanterns sway, a line of calendar doors glows one after another. Each glow is answered by a note from the old hall chimes, as if the calendar is trying to teach the group a tune.",
+          "instructions": "Listen to the growing chime pattern and repeat it in the same order. Complete three rounds, beginning with two notes.",
+          "winText": "Repeat all three growing chime patterns correctly to make the calendar’s first seam glow.",
+          "scale2": "For 2 players, begin with a slower playback and allow one replay per round.",
+          "scale6": "For 6 players, take turns calling and repeating the pattern; the group gets one shared retry.",
+          "meterReward": 12,
+          "why": "The old hall chimes echo the calendar’s glowing doors, and learning their pattern may wake its first seam.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The calendar was placed in Lantern Hall’s old alcove. Its emblems point to a bell, a star lantern, a pinecone marker, and a candle. A note behind the frame says: “Begin with the door that promises a treat.”",
+      "twist": "One tiny door clicks open by itself, releasing a curl of cinnamon-scented air and a paper scrap reading, “Tomorrow: bring a good riddle and a clean plate.” Pip immediately claims the calendar has excellent taste.",
+      "vote": {
+        "question": "Where should the friends search first for the clue to the calendar’s first treat?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip at the market oven",
+            "outcome": "Pip shares a warm cookie and admits the calendar’s first door smells strongly of cinnamon.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow Tansy’s pine-scented trail",
+            "outcome": "Tansy trots the group to the forest marker; a pinecone emblem confirms the trail is relevant.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Interrogate the calendar",
+            "outcome": "The group asks the wooden doors questions. They remain politely silent, but Ollie laughs so hard he drops his mittens.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The First Treat",
+      "zone": "market",
+      "locationName": "Pumpernickel’s Snowy Oven Stall",
+      "ambience": "afternoon",
+      "event": "The market stalls wear white caps of snow, and every lantern swings gently in the crisp wind. Pip has arranged a plate of star cookies beside the calendar’s first opened door, but the door’s riddle is still tucked inside its wax seal. “No answers until you earn the crumbs,” Pip declares, while quietly moving the biggest cookie out of sight.",
+      "recap": "A towering calendar appeared in Lantern Hall, and its emblems pointed to familiar places around Bellweather. The first little door opened with a cinnamon-scented hint to bring a good riddle and a clean plate.",
+      "goal": "Solve the first door’s treat clues and make sense of the moments surrounding the calendar’s arrival.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Door’s Sweet Riddle",
+          "kind": "riddle",
+          "story": "A paper riddle waits behind the first little door, with a faint orange scent clinging to the fold. Pip swears the answer is “obvious,” which is usually Pip’s way of making a puzzle less obvious.",
+          "instructions": "Read the rhyme and type the name of the treat it describes. A gentle hint is available if the group gets stuck.",
+          "winText": "Name the treat to open the first door and claim it.",
+          "scale2": "For 2 players, reveal the hint after one wrong guess and allow a second attempt.",
+          "scale6": "For 6 players, have everyone offer one guess, then submit a shared final answer.",
+          "meterReward": 9,
+          "why": "The first door’s folded rhyme guards the name of the treat promised to the Christmas gathering.",
+          "data": {
+            "riddle": "I wear five bright points, yet never shine at night; I’m crisp with spice and dusted just right. Break me in two and you’ll hear a small crack—what treat hides behind this little door’s back?",
+            "answer": "star cookies",
+            "accept": [
+              "star cookie",
+              "star cookies",
+              "cookie",
+              "cookies"
+            ],
+            "hint": "It is a baked treat shaped like the star on a winter night."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Town’s Four Clues",
+          "kind": "sort",
+          "story": "Ollie remembers the calendar’s arrival in four little moments, but he tells the story in a muddle while searching his pockets for a mitten. Put the moments in the order they happened and the first door’s inner latch will settle.",
+          "instructions": "Order the events as Ollie said: hall lights lit, market bell rang, lake lanterns hung, first snowflake landed on the calendar.",
+          "winText": "Set the events in the order Ollie recalls.",
+          "scale2": "For 2 players, show the first event already placed and allow extra time.",
+          "scale6": "For 6 players, divide the four clues between teams; each team places its portion before the group checks the sequence.",
+          "meterReward": 8,
+          "why": "Putting Ollie’s muddled recollection in order helps the friends understand the calendar’s arrival.",
+          "data": {
+            "prompt": "Place the events in the order Ollie recalls them: the hall lights were lit; the market bell rang; lake lanterns were hung; the first snowflake landed on the calendar.",
+            "items": [
+              "The hall lights were lit",
+              "The market bell rang",
+              "Lake lanterns were hung",
+              "The first snowflake landed on the calendar"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "A Recipe for the Door",
+          "kind": "mix",
+          "story": "The paper tucked into the first door promises a tray of star cookies for everyone nearby. Pip has laid out tempting ingredients, including a jar labelled “Definitely Not Pepper,” and insists the group follow the clue exactly.",
+          "instructions": "Choose the two ingredients named in the clue to make the promised treat. Select both correct ingredients and leave the decoys behind.",
+          "winText": "Choose only the ingredients the recipe names.",
+          "scale2": "For 2 players, remove one decoy and display the clue beside the ingredient tray.",
+          "scale6": "For 6 players, split into teams to choose ingredients independently, then submit the shared choice.",
+          "meterReward": 10,
+          "why": "Following the door’s recipe clue lets the group prepare the promised treat without falling for the tempting decoys.",
+          "data": {
+            "prompt": "The door’s recipe says: “Stir in warm cinnamon and the bright peel of an orange; nothing more is needed for a star that tastes like winter sunshine.”",
+            "clue": "The recipe names cinnamon and orange peel, and says nothing else is needed.",
+            "ingredients": [
+              {
+                "name": "cinnamon",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "orange peel",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "mint leaves",
+                "asset": "feather",
+                "correct": false
+              },
+              {
+                "name": "pine needles",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "pepper",
+                "asset": "rune",
+                "correct": false
+              },
+              {
+                "name": "candied ginger",
+                "asset": "candycane",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The first door holds a star-cookie recipe calling for cinnamon and orange peel. A note on its hinge says the calendar’s four first events happened in this order: hall lights, market bell, lake lanterns, first snowflake.",
+      "twist": "When Pip opens the oven, one cookie has a perfect little key shape pressed into its icing. Nobody admits to making it. Pip pockets it “for quality control,” then returns it when six pairs of eyes stare.",
+      "vote": {
+        "question": "How should the group use the first door’s cookie recipe?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bake a shared tray for the hall",
+            "outcome": "Pip bakes a tray for the gathering, and the market smells like cinnamon for the rest of the afternoon.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Save a cookie for each clue-giver",
+            "outcome": "Ollie, Mara, and Juniper each receive a cookie and offer another scrap of calendar gossip.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Build a cookie tower",
+            "outcome": "The tower lasts seven seconds before leaning into Pip’s apron; Pip calls it “a delicious structural lesson.”",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Numbers in the Middle",
+      "zone": "tower",
+      "locationName": "The Clockmaker’s Number Loft",
+      "ambience": "dusk",
+      "event": "Blue dusk settles over Bellweather, and frost scribbles branching patterns across the tower windows. Rook has spread number tokens across a workbench, beside three middle doors marked with little pairs. He taps a pencil on the table and announces that the calendar “does not count on its fingers, because it has none.”",
+      "recap": "The first door yielded a star-cookie riddle and a recipe calling for cinnamon and orange peel. Ollie’s recollection also gave the friends an ordered trail of four events from the hall lights to the first snowflake.",
+      "goal": "Decode the middle-door clues and confirm the number pattern they describe.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Number-Shift Note",
+          "kind": "cipher",
+          "story": "A small message is tucked into the first open door, its letters shifted out of place like numbers on a badly wound clock. Rook says the answer is simple, then immediately forgets which direction is simple.",
+          "instructions": "Each letter moved three forward (A became D). Move each one back three to read it.",
+          "winText": "Decode the number-shift note.",
+          "scale2": "For 2 players, display the alphabet strip and reveal the first decoded letter.",
+          "scale6": "For 6 players, split the message into sections and decode them together before submitting the whole phrase.",
+          "meterReward": 12,
+          "why": "The shifted note tucked into a door gives the group a message about how the calendar’s middle latches work.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "OPEN TWO PAIRS",
+            "hint": "The code has moved every letter three places forward; step three places back (D becomes A) to read it."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Count the Number Tokens",
+          "kind": "count",
+          "story": "Three trays are scattered with bright numbered tokens and pale snowflakes. The snowflakes are a decoy, but Rook has labelled every token pile with a different doodle, including one that looks suspiciously like a sleepy turnip.",
+          "instructions": "Count the glowing number tokens, ignoring the snowflake decoys. Enter the total number of tokens across all three trays.",
+          "winText": "Count every glowing number token across the three trays.",
+          "scale2": "For 2 players, show the trays one at a time and allow an extra counting pass.",
+          "scale6": "For 6 players, assign one tray to each pair and combine the three counts before time runs out.",
+          "meterReward": 9,
+          "why": "Rook’s trays mix bright number tokens with snowflake decoys, so a careful count matters to the door clues.",
+          "data": {
+            "asset": "rune",
+            "decoy": "snowflake",
+            "question": "How many glowing number tokens are there in all three trays?",
+            "answer": 6
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Confirm the Middle-Door Code",
+          "kind": "quiz",
+          "story": "The number tokens have to agree with the clues before the middle doors will open. Rook has prepared a quick check, and Juniper has brought a neat little list because Rook’s numbers tend to wander off.",
+          "instructions": "Answer the four questions using the calendar clues and the number-token count. The group passes with at least three correct answers.",
+          "winText": "Answer at least three questions correctly to confirm the middle-door code.",
+          "scale2": "For 2 players, reduce the pass requirement to two correct answers out of four.",
+          "scale6": "For 6 players, split into two teams and require the teams to agree on each answer before submission.",
+          "meterReward": 13,
+          "why": "The calendar’s middle-door code needs to agree with both the decoded note and the counted tokens.",
+          "data": {
+            "questions": [
+              {
+                "q": "How many number tokens were counted in the three trays?",
+                "options": [
+                  "Four",
+                  "Six",
+                  "Eight",
+                  "Ten"
+                ],
+                "answer": 1,
+                "explain": "There are six glowing tokens; the snowflakes do not count."
+              },
+              {
+                "q": "How many pairs does the decoded note tell the group to open?",
+                "options": [
+                  "One pair",
+                  "Three pairs",
+                  "Two pairs",
+                  "Four pairs"
+                ],
+                "answer": 2,
+                "explain": "The decoded message reads “OPEN TWO PAIRS.”"
+              },
+              {
+                "q": "How many doors are in two pairs?",
+                "options": [
+                  "Four",
+                  "Two",
+                  "Six",
+                  "Eight"
+                ],
+                "answer": 0,
+                "explain": "A pair has two doors, so two pairs have four."
+              },
+              {
+                "q": "Which calendar mark points towards the tower candle?",
+                "options": [
+                  "The bell",
+                  "The pinecone",
+                  "The star",
+                  "The candle"
+                ],
+                "answer": 3,
+                "explain": "The candle emblem matches the candle in the tower."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The number-shift note decodes to “OPEN TWO PAIRS.” Six glowing tokens confirm the count, and the middle latches mark four doors. A thin paper map edge is visible behind one of those doors.",
+      "twist": "Four middle doors swing open together, revealing a folded map and a tiny note that reads, “Please do not use this as a napkin.” Rook admits he has already used it as a napkin once, but only on a corner.",
+      "vote": {
+        "question": "What should the group do with the newly revealed map?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take it to Juniper in the candle loft",
+            "outcome": "Juniper identifies the candle marks and starts a careful route list.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to inspect its folds",
+            "outcome": "Mara confirms the paper was folded around a small key-shaped space, not used as a napkin.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let Rook guess what it says",
+            "outcome": "Rook gives three increasingly poetic guesses; one rhymes with “turnip,” but none are useful.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Map Behind the Door",
+      "zone": "forest",
+      "locationName": "The Snowy Yard and Candlepath",
+      "ambience": "fog",
+      "event": "Low winter fog curls between the firs behind Lantern Hall, and the little path lanterns sway like they are whispering. Juniper spreads the map over a warm stone, where four candle marks lead from the hidden door, through the hall and the tower, and out to a patch of snow beneath the north stair. The final mark is smudged, as if someone tried to erase it with a mitten.",
+      "recap": "A number-shift note read “OPEN TWO PAIRS,” and six glowing tokens helped confirm the middle latches. Four doors opened together to reveal a folded map and a note warning Rook not to use it as a napkin.",
+      "goal": "Trace the map’s candlepath through the snowy yard and locate the key’s hiding place.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Trace the Candlepath",
+          "kind": "route",
+          "story": "The map’s candle marks form a route through the calendar’s hidden spaces. Juniper points out that the path starts at the hidden door and ends at the snowy yard’s north stair.",
+          "instructions": "Rotate or slide tiles to link “Hidden Door” to “North Stair” through the candle-marked rooms.",
+          "winText": "Connect Hidden Door → Hall Nook → Candle Loft → North Stair.",
+          "scale2": "For 2 players, begin with the first path tile fixed and give the group extra moves.",
+          "scale6": "For 6 players, split into two teams to solve separate halves of the route before joining them.",
+          "meterReward": 13,
+          "why": "The candle-marked route on the map leads from a hidden door through the calendar’s spaces to the snowy yard.",
+          "data": {
+            "gridSize": 5,
+            "from": "Hidden Door",
+            "to": "North Stair"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw the Map’s Mark",
+          "kind": "sketch",
+          "story": "The last candle mark is smudged, but Juniper remembers that the key’s hiding place is marked by a symbol shaped like a simple winter plant. The fog beads on the paper while the group tries to draw it from her description.",
+          "instructions": "Draw an evergreen sprig: one short stem, three pairs of pointed needles, one cone beneath.",
+          "winText": "Draw a recognizable pine sprig with a stem, three pairs of needles, and a pinecone.",
+          "scale2": "For 2 players, display Juniper’s verbal description again and allow a longer drawing time.",
+          "scale6": "For 6 players, each player contributes one feature to a shared sketch.",
+          "meterReward": 10,
+          "why": "Juniper’s description of the smudged map mark gives the friends a clearer way to read its final direction.",
+          "data": {
+            "subject": "A simple evergreen sprig map symbol",
+            "features": [
+              "One short central stem",
+              "Three pairs of pointed pine needles",
+              "A small pinecone beneath the stem"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Find the Final Key",
+          "kind": "dig",
+          "story": "The map’s pine sprig points to a drift beneath the north stair. Snow has gathered around stones, cones, and oddly lumpy patches, while Juniper warns the group not to mistake frozen puddles for treasure.",
+          "instructions": "Tap snow tiles on the grid to uncover the small brass key. Avoid the frozen-trap tiles and use the map’s pine sprig as your guide.",
+          "winText": "Uncover the brass key before triggering too many frozen traps.",
+          "scale2": "For 2 players, reduce the number of hazards and reveal one safe tile.",
+          "scale6": "For 6 players, split the grid into sections and let each pair search a section before combining results.",
+          "meterReward": 16,
+          "why": "Following the map’s final mark beneath the north stair brings the group to the place they need to search.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "brass advent key",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The map route ends beneath Lantern Hall’s north stair. The smudged symbol is an evergreen sprig, and the brass key found there fits the final calendar door.",
+      "twist": "The key is tied to a note in Mara’s handwriting: “For everyone, not one person. Please do not lose this one; I made the bow myself.” The key’s bow is carved with a tiny crooked star.",
+      "vote": {
+        "question": "Who should hold the final key until the last door is ready?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it on the shared clue board",
+            "outcome": "The key is pinned beneath everyone’s notes, where the whole group can see it.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to keep it in the hall alcove",
+            "outcome": "Mara secures it in a small wooden box beside the calendar and checks the latch twice.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Tansy carry it",
+            "outcome": "Tansy accepts the key solemnly, then tries to carry it in her mouth; the group chooses a safer ribbon pouch.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Door",
+      "zone": "hall",
+      "locationName": "Lantern Hall’s Grand Calendar",
+      "ambience": "aurora",
+      "event": "On Christmas Eve, green and rose light ripples over Bellweather’s snowy rooftops. Friends crowd Lantern Hall as the last three challenges make the calendar glow from its roots to its highest carved star; cocoa steam mingles with pine and orange, and the old floorboards creak under happy boots. Mara finally admits the calendar is her work, but the surprise behind the last door belongs to the whole town.",
+      "recap": "Juniper’s map led the group through the candlepath to a snowy patch beneath the north stair. There they found a brass key tied to a note asking that it be kept for everyone.",
+      "goal": "Bring the whole gathering together, open the last door, and welcome everyone to share the surprise.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Advent Song",
+          "kind": "rhythm",
+          "story": "Ollie leads the village in a simple Advent song while the calendar’s lights pulse along with each beat. Even Rook knows the chorus, although he insists on adding a rhyme about turnips.",
+          "instructions": "Tap with the beat of “Lanterns in the Window.” The group needs to hit at least 10 of the 12 beats to make the final door shine.",
+          "winText": "Tap accurately on at least 10 beats.",
+          "scale2": "For 2 players, slow the tempo and allow one practice run.",
+          "scale6": "For 6 players, split into two tapping teams; the combined group needs 10 accurate beats.",
+          "meterReward": 14,
+          "why": "Ollie’s village song gives the calendar a shared rhythm as everyone gathers for the final door.",
+          "data": {
+            "song": "Lanterns in the Window",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Through the Calendar Maze",
+          "kind": "maze",
+          "story": "The final door opens just enough to reveal a glowing maze inside the calendar’s wooden frame. The brass key floats along its paths like a tiny lantern, looking for the last door’s lock.",
+          "instructions": "Guide the key along the glowing route to the final door before the maze lights fade.",
+          "winText": "Guide the brass key to the final calendar door.",
+          "scale2": "For 2 players, use a smaller maze and give extra time at each junction.",
+          "scale6": "For 6 players, take turns steering; the group has fewer moves but may confer.",
+          "meterReward": 15,
+          "why": "The glowing maze stands between the brass key and the last calendar door, so the friends must guide it together.",
+          "data": {
+            "size": 9,
+            "goalName": "final advent door",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for Everyone",
+          "kind": "pitch",
+          "story": "The last latch waits for a promise that the surprise will be shared. The friends gather beneath swaying lanterns, and Pip sets down a plate of star cookies just out of Rook’s reach.",
+          "instructions": "Write a festive toast inviting the whole town to share the surprise gift. Mention Christmas, friendship and sharing.",
+          "winText": "Create a warm toast of at least 12 words that welcomes the whole town and celebrates sharing together.",
+          "scale2": "For 2 players, combine both players’ lines into one toast and allow extra planning time.",
+          "scale6": "For 6 players, each player contributes one phrase before the group submits the finished toast.",
+          "meterReward": 18,
+          "why": "The final latch calls for a promise that the Christmas surprise will be welcomed and shared by everyone.",
+          "data": {
+            "prompt": "Write a Christmas toast inviting all of Bellweather to share the surprise behind the last door.",
+            "criteria": "Warm and festive tone; mentions Christmas or the holiday gathering; welcomes the town or everyone; celebrates friendship or sharing.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The key fits. The final door opens only after the group’s shared song, careful journey, and welcoming toast.",
+      "twist": "Behind the last door is a rolled-up invitation, a little golden bell, and a drawing of a new heated glasshouse full of citrus trees, cocoa shrubs, and winter flowers. Mara explains that the town has been secretly building it together: the calendar was meant to reveal the surprise only when everyone had helped open it.",
+      "vote": {
+        "question": "How should Bellweather celebrate the surprise glasshouse?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open it to the whole town for a Christmas feast",
+            "outcome": "The glasshouse doors swing wide, warm light spills into the snow, and everyone shares cookies, cocoa, and the first orange harvest.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Let each friend choose one plant to tend",
+            "outcome": "Every friend claims a little corner of the glasshouse, and the town makes a rota with far too many decorative stickers.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Ring the tiny bell and improvise a parade",
+            "outcome": "A cheerful, slightly crooked parade winds from the hall to the glasshouse, led by Tansy and one confused wheelbarrow.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The brass key turns, the last door opens, and the friends reveal Bellweather’s new community glasshouse: a warm, glowing place filled with citrus trees, winter flowers, cocoa plants, and room for everyone to gather. The village celebrates Christmas beneath the glass roof while the aurora shimmers above it. The calendar’s final message reads: “The best surprise is the one we open together.”",
+    "softLoseText": "The final latch stays stubborn a little longer, but the group still gathers in Lantern Hall with star cookies, cocoa, and the map spread across the table. Mara reveals the glasshouse surprise anyway: it will open once the last clues are solved together. Nobody misses the celebration; they simply get one more excuse to meet tomorrow."
+  },
+  "rewards": [
+    "Crooked Star Calendar Frame: a warm wooden back decoration with a tiny carved signature star.",
+    "Lantern Hall Cocoa Mug: a steaming mug cosmetic that leaves a cinnamon-scented sparkle trail.",
+    "Evergreen Sprig Pin: a small green lapel decoration inspired by the map symbol.",
+    "Advent Key Charm: a brass key accessory with a red ribbon bow.",
+    "Glasshouse Aurora Cape: a soft snowy cape that shimmers in green and rose light."
+  ]
+}

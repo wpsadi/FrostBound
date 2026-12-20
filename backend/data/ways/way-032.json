@@ -1,0 +1,785 @@
+{
+  "id": 32,
+  "title": "The Candy Cane Stripe Mystery",
+  "theme": "light",
+  "tagline": "A town full of bare white candy canes, one baffled stripe machine, and five days to bring the peppermint-red back.",
+  "setting": {
+    "name": "Hearthglow",
+    "description": "A snug winter town tucked between pine woods and peppermint hills, where friends gather each Christmas for a lantern-lit fair and a communal candy-cane handout. Its bakery windows frost at the corners, its market lanterns sway in the snow, and the old candy works smell permanently of sugar, warm metal, and somebody's slightly burnt cocoa."
+  },
+  "hook": "On the morning of Hearthglow’s Christmas fair, every candy cane in town has gone plain white—not broken, not stolen, just mysteriously stripe-less. The old stripe machine at the candy works is empty, and a trail of peppermint crumbs leads towards its locked calibration room. As friends investigate, they discover that the red dye was deliberately set aside, not ruined: someone wanted the machine fixed properly before the town used it again. Can you find the dye, coax the machine back into rhythm, and hand out a fresh batch before the fair’s final lantern is lit?",
+  "premise": {
+    "who": "You and your friends gather in Hearthglow for Christmas, ready to share the town’s lantern-lit fair and its communal candy-cane handout. Instead, you find every cane plain white and the old stripe machine baffled and empty.",
+    "stakes": "If you run short on time, the fair may have to make do with plain white canes and a smaller striped batch. The lanterns, cocoa, and good company will still be there—but Hearthglow is hoping for its familiar peppermint-red.",
+    "goal": "Over five days, follow the town’s trail, understand what the stripe machine needs, and gather the ingredients and know-how to get it ready. Help Hearthglow prepare for the Christmas fair and its candy-cane handout."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9CBE0",
+    "accent": "#B83B36",
+    "glow": "#FFD27A"
+  },
+  "meter": {
+    "name": "Fair Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Stripe Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "peppermint-sleuth",
+      "name": "Peppermint Sleuth",
+      "ability": "Once each day, ask the machine’s brass inspection lens to reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy spotting the tiny detail everyone else missed.",
+      "storyRole": "You’re the friend who spots the tiny detail others skate past, whether it’s a mark on a machine or a clue tucked under a sugar jar. That sharp eye helps the group make sense of a very stripe-less Christmas."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Once each day, make three extra NPC questions; even the most bashful baker will usually answer after a friendly hello.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who like talking to townsfolk and comparing stories.",
+      "storyRole": "You’re the friendly voice in the group, ready with a hello and a question for any townsfolk you meet. Your easy chat helps your friends compare what they hear around Hearthglow."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, share a cosy cocoa break to restore 10 Fair Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who remember that a warm drink can improve any investigation.",
+      "storyRole": "You’re the friend who knows that every investigation goes better with a warm mug and a pause to breathe. Your cocoa breaks keep spirits up as the fair draws closer."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so the whole group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like organising evidence and keeping the group on the same page.",
+      "storyRole": "You’re the group’s tidy-minded note taker, saving the details everyone will want to revisit. In a town full of busy counters and workshop diagrams, a clear shared record matters."
+    },
+    {
+      "id": "beat-baker",
+      "name": "Beat Baker",
+      "ability": "Double the Fair Cheer reward from one sequence, rhythm, or catch activity each day.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players with a good ear, quick taps, or a knack for catching things.",
+      "storyRole": "You’re the friend who taps along to the kettle, the chimes, and just about anything with a rhythm. That knack helps when the candy works needs its timing back."
+    },
+    {
+      "id": "hill-scout",
+      "name": "Hill Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who notice paths, patterns, and small objects tucked into busy scenes.",
+      "storyRole": "You’re the path-finder who notices tucked-away objects and the safest way through a busy scene. Your careful eye is handy from the bakery’s clutter to the snowy hill trails."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pippa-crumb",
+      "name": "Pippa Crumb",
+      "title": "Bakery owner",
+      "personality": "Warm, practical, and incapable of letting a pastry look lonely.",
+      "speechStyle": "Calls everyone 'sweet pea' and punctuates serious statements with a floury little clap.",
+      "knowledge": "She saw a small, careful trail of red sugar leading from the bakery towards the candy works. She knows the stripe machine must be recalibrated before any dye will hold.",
+      "secret": "She secretly made a batch of unstriped candy canes as stirring sticks for cocoa, and is embarrassed that the pile looks suspiciously large.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pippa Crumb runs the bakery where your friends gather on the first morning; she calls everyone “sweet pea” and punctuates serious thoughts with a floury little clap.",
+      "wants": "She wants Hearthglow’s Christmas fair to have plenty of warm treats and a handout that makes the town smile.",
+      "look": {
+        "kind": "human",
+        "primary": "#E5B69A",
+        "secondary": "#F5E8D2",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "moss-bellweather",
+      "name": "Moss Bellweather",
+      "title": "Candy-works mechanic",
+      "personality": "Inventive, absent-minded, and genuinely fond of machines that make a satisfying clunk.",
+      "speechStyle": "Says 'well, that's a useful clunk' whenever anything falls over.",
+      "knowledge": "The stripe machine's dye reservoir was removed intact. Its calibration needs a four-part swirl sequence, and the machine's numbered diagrams explain the order.",
+      "secret": "Moss took the reservoir out after noticing a cracked seal. He meant to repair it, but forgot to leave a note and caused the whole mystery.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At the old candy works, mechanic Moss Bellweather greets your friends with a thoughtful look at every clunk and a fondness for machines that answer back.",
+      "wants": "He wants the candy works ready for the fair and its machinery running as neatly as a well-timed tune.",
+      "look": {
+        "kind": "human",
+        "primary": "#697F68",
+        "secondary": "#C59A63",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tansy-twist",
+      "name": "Tansy Twist",
+      "title": "Fairground ribbon dancer",
+      "personality": "Dramatic in the cheerful way of someone who considers a gust of wind an entrance cue.",
+      "speechStyle": "Speaks in grand flourishes, then whispers the punchline.",
+      "knowledge": "She noticed that the bare candy canes were carried towards the factory, not away from it. She also heard three chimes and a pause from inside the works.",
+      "secret": "She borrowed red ribbons for a dance and left a few scraps near the candy works, making it look as if she had taken the dye.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Fairground ribbon dancer Tansy Twist knows your friends through Hearthglow’s Christmas celebrations; even a gust of wind earns a grand entrance, followed by a whispered punchline.",
+      "wants": "She hopes her ribbon dance brings a little sparkle and laughter to the fair.",
+      "look": {
+        "kind": "elf",
+        "primary": "#D48373",
+        "secondary": "#F2D4A8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "Peppermint-hill marmot",
+      "personality": "Cheerfully territorial about a very small collection of shiny buttons.",
+      "speechStyle": "Answers with a chirp, a paw gesture, and an occasional emphatic 'yip!'",
+      "knowledge": "The hill guardians will share dye if it is made from peppermint leaves, frostberries, and clean spring water. They dislike waste and love a good, sincere explanation.",
+      "secret": "Nim has been moving shiny buttons from the trail markers into a tiny den. They are not connected to the missing dye.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nim is a peppermint-hill marmot your friends meet on the snowy paths, quick with a chirp, a paw gesture, and an emphatic “yip!”",
+      "wants": "Nim wants the hill’s natural treasures treated kindly and its small shiny-button collection left in peace.",
+      "look": {
+        "kind": "animal",
+        "primary": "#A98265",
+        "secondary": "#E9D2A8",
+        "accessory": "beanie",
+        "species": "rodent"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Fair lantern keeper",
+      "personality": "Quietly observant and delighted by useful lists.",
+      "speechStyle": "Begins most sentences with 'For the record…' and keeps a pencil behind one ear.",
+      "knowledge": "She saw Moss carry the brass dye reservoir towards the works on the first morning. She also knows the fair’s final chant has twelve beats, with the strongest taps on every second count.",
+      "secret": "Juniper has been saving a crooked lantern for the fair’s 'most charmingly wonky' prize.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Fair lantern keeper Juniper Vale knows your friends through Hearthglow’s holiday preparations; she keeps a pencil behind one ear and starts many a thought with “For the record…”",
+      "wants": "She wants the fair’s lanterns lit safely and its many little preparations kept in order.",
+      "look": {
+        "kind": "human",
+        "primary": "#657D9A",
+        "secondary": "#E7DDBD",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Moustache Phantom",
+    "pranks": [
+      "Quietly places a tiny paper moustache on the machine’s brass inspection lens; it comes off easily and everyone gets a free clue from the lens anyway.",
+      "Swaps the labels on two mugs, then reveals the cocoa was identical and adds marshmallows to both.",
+      "Leaves a trail of peppermint-scented footprints that ends at a note reading: 'You have been expertly followed by your own boots.'"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Great Whitening",
+      "zone": "market",
+      "locationName": "Pippa’s Frosted Bakery",
+      "ambience": "morning",
+      "event": "Pippa swings open the bakery doors, and a curl of warm cinnamon air meets a street full of people holding completely white candy canes. Frost feathers the windowpanes; even the tiny display cane on the counter has lost its stripes, while a kettle whistles like it knows something. Pippa pats a floury hand to her apron and says, “Sweet peas, this is either a mystery or the plainest Christmas ever.”",
+      "goal": "Search Pippa’s Frosted Bakery and follow the clues that can guide your friends towards the candy works.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Crumbs, Ribbons, and Bare Canes",
+          "kind": "hidden",
+          "story": "Pippa’s bakery is busy with cooling trays, cocoa mugs, and suspiciously many candy-cane-shaped stirring sticks. Search the clutter for the objects that point towards the candy works.",
+          "instructions": "Find the named objects hidden around the bakery room. The search is complete when the group locates at least five clues.",
+          "winText": "You find the red-sugar trail, a factory tag, and a note reminding someone to check the dye seal.",
+          "scale2": "For two players, highlight one object at a time and allow extra search time.",
+          "scale6": "For six players, split into two teams and add four extra clutter objects to the room.",
+          "meterReward": 10,
+          "why": "The bakery’s trays, mugs, and clutter may hold the first useful signs of what happened to Hearthglow’s candy canes.",
+          "data": {
+            "room": "Pippa’s bakery: frosted front windows, a steaming cocoa counter, flour-dusted shelves, and a wobbling stack of cooling trays.",
+            "items": [
+              {
+                "name": "Factory delivery tag",
+                "asset": "tag"
+              },
+              {
+                "name": "Peppermint ribbon scrap",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Folded note about a cracked seal",
+                "asset": "note"
+              },
+              {
+                "name": "Plain white candy cane",
+                "asset": "candycane"
+              },
+              {
+                "name": "Red sugar dusting tin",
+                "asset": "potion"
+              },
+              {
+                "name": "Cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "Gingerbread display figure",
+                "asset": "gingerbread"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Peppermint Pointer",
+          "kind": "riddle",
+          "story": "A peppermint-shaped riddle is tucked under the bakery’s sugar jar. Pippa insists it is not hers, while flour on the paper strongly disagrees.",
+          "instructions": "Read the riddle and type the object that points towards the place the stripe-less canes were carried.",
+          "winText": "Name the thing that shows where the canes were carried, then follow it.",
+          "scale2": "For two players, Pippa gives the nudge that the answer is something you can read or follow.",
+          "scale6": "For six players, each player suggests one answer before the group locks in its choice.",
+          "meterReward": 8,
+          "why": "Solving the sugar-jar riddle helps the group decide which lead can point the way onward.",
+          "data": {
+            "riddle": "I wear no feet, yet show the way; / I ride with goods both night and day. / Read my name and follow through— / what am I, with a number too?",
+            "answer": "tag",
+            "accept": [
+              "tag",
+              "delivery tag",
+              "factory tag",
+              "the tag"
+            ],
+            "hint": "It is attached to a parcel and tells you where that parcel belongs."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Note in the Sugar Tin",
+          "kind": "cipher",
+          "story": "Beside a bare candy cane, the group finds a message written in tidy block letters on the back of a sugar inventory card. The bakery clock ticks loudly enough to make every letter feel like a clue.",
+          "instructions": "Decode the scrambled message using the cipher hint, then read it aloud to the group.",
+          "winText": "The decoded note turns out to be an instruction pointing to a repair—not a theft.",
+          "scale2": "For two players, reveal the cipher’s first decoded letter.",
+          "scale6": "For six players, let pairs solve separate halves of the message before comparing.",
+          "meterReward": 10,
+          "why": "The message on the sugar card may clarify what needs attention before the stripe machine can be trusted.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CHECK THE SEAL",
+            "hint": "Each coded letter has been shifted three places forward in the alphabet; move it three places back."
+          }
+        }
+      ],
+      "clue": "The red stripes were not scraped off the candy canes. A delivery tag and red-sugar crumbs lead to the candy works, while the note says to check the stripe machine’s seal.",
+      "twist": "That evening, Tansy discovers a few red ribbon scraps caught in her dance basket. She swears they came from costume practice, but the scraps are the same shade as the missing stripes.",
+      "vote": {
+        "question": "What should the group do before the candy works closes for the night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the factory tag at first light",
+            "outcome": "The group pins the tag to the shared board and agrees to start at the works.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tansy about the red ribbon scraps",
+            "outcome": "Tansy performs a dramatic ribbon inspection and promises to explain more tomorrow.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Declare the bakery’s cocoa guilty",
+            "outcome": "Pippa serves the cocoa a stern warning and gives everyone an extra marshmallow.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Empty Reservoir",
+      "zone": "cottage",
+      "locationName": "The Old Candy Works",
+      "ambience": "afternoon",
+      "event": "The candy works squats beside the snowy lane, its round windows fogged from the warm copper vats inside. In the central room, the stripe machine stands open: clean gears, an empty slot where the dye reservoir should sit, and one loose screw wearing a little red-sugar cap. Moss turns the crank once; it gives a dry click and he nods. “Well, that's a useful clunk. It tells us the clunk is missing.”",
+      "recap": "At Pippa’s bakery, your friends found leads pointing towards the candy works and a note urging someone to check the seal. That evening, red ribbon scraps appeared in Tansy’s dance basket, leaving another question for the group.",
+      "goal": "Investigate the open stripe machine and work out what the candy works needs next.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "What Does the Machine Need?",
+          "kind": "quiz",
+          "story": "Moss has drawn a quiz on the workshop chalkboard, though one answer has been smudged by a very enthusiastic mitten. Use the notes, the first day’s clues, and what the townsfolk have told you.",
+          "instructions": "Answer the factory questions by choosing one of four options for each. Pass at least half to earn the machine’s parts list.",
+          "winText": "You identify the missing reservoir, the cracked seal, and the need to recalibrate before adding dye.",
+          "scale2": "For two players, show the relevant clue note beside each question.",
+          "scale6": "For six players, split into small teams; each team answers a different question, then compare.",
+          "meterReward": 12,
+          "why": "Putting the bakery clues beside the workshop notes helps your friends understand the machine’s needs.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the bakery note say to check?",
+                "options": [
+                  "The dye seal",
+                  "The clock hands",
+                  "The cocoa recipe",
+                  "The front door latch"
+                ],
+                "answer": 0,
+                "explain": "The note found in the sugar tin said, “CHECK THE SEAL.”"
+              },
+              {
+                "q": "What was missing from the open stripe machine?",
+                "options": [
+                  "The crank handle",
+                  "The dye reservoir",
+                  "The brass bell",
+                  "The candy cane mould"
+                ],
+                "answer": 1,
+                "explain": "The machine’s clean gears were present, but the reservoir was empty and gone."
+              },
+              {
+                "q": "What should happen before fresh dye is poured in?",
+                "options": [
+                  "The machine should be recalibrated",
+                  "The windows should be opened",
+                  "The canes should be painted by hand",
+                  "The market lanterns should be counted"
+                ],
+                "answer": 0,
+                "explain": "Moss explains the stripe machine needs its swirl calibration before it can hold dye."
+              },
+              {
+                "q": "Where did the trail of red sugar point?",
+                "options": [
+                  "To the frozen lake",
+                  "To the candy works",
+                  "To the fair hall",
+                  "To the forest gate"
+                ],
+                "answer": 1,
+                "explain": "The factory delivery tag and red-sugar trail led to the candy works."
+              }
+            ],
+            "passRatio": 0.5
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Through the Factory Floor",
+          "kind": "route",
+          "story": "The stripe machine sits behind a maze of humming pipes and neatly stacked tins. Moss has chalked the entrance and the machine’s location onto the floor, but the safest walkway is jumbled.",
+          "instructions": "Rotate or slide the tiles to link the factory entrance to the stripe machine.",
+          "winText": "The completed walkway reaches the machine without crossing the hot-vat warning tiles.",
+          "scale2": "For two players, use a smaller four-by-four tile layout and allow extra moves.",
+          "scale6": "For six players, divide the board into two halves and have teams connect their sections before joining the route.",
+          "meterReward": 12,
+          "why": "A safe route through the busy factory floor brings the group to the machine without risking the hot vats.",
+          "data": {
+            "gridSize": 5,
+            "from": "Factory entrance",
+            "to": "Stripe machine"
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Peppermint Catch",
+          "kind": "catch",
+          "story": "A jammed hopper spits peppermint candies into the air while plain sugar drops tumble after them. The candies clatter like tiny marbles; Moss insists this is “almost how it’s supposed to work.”",
+          "instructions": "Catch the falling peppermint candies and avoid the plain sugar drops. Gather at least 12 peppermint candies before time runs out.",
+          "winText": "The group catches enough peppermint pieces to test the machine’s feed and leaves the plain sugar for later.",
+          "scale2": "For two players, slow the fall slightly and allow 15 extra seconds.",
+          "scale6": "For six players, split into two catching teams and shorten the round by 10 seconds.",
+          "meterReward": 12,
+          "why": "The peppermint feed needs testing, and a busy hopper is a lively way to see what the works can handle.",
+          "data": {
+            "catchItem": "candycane",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "The reservoir is missing, but its seal is cracked and the machine must be recalibrated before dye can be poured in. Moss admits he removed the reservoir to protect it, though he forgot to leave a note.",
+      "twist": "Moss produces the reservoir from beneath a knitted cover in his cottage workshop. It is intact, but the cracked seal will need fresh peppermint dye and a proper calibration before it can be fitted back in.",
+      "vote": {
+        "question": "How should the group prepare the machine for repair?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Calibrate it before fitting the reservoir",
+            "outcome": "Moss marks the correct assembly order on the chalkboard.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Moss to demonstrate the safe crank",
+            "outcome": "The crank turns once, the machine makes a musical squeak, and Moss beams.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Try to fill the empty slot with cocoa",
+            "outcome": "The group learns that cocoa is delicious but not a machine part.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Four Swirls",
+      "zone": "tower",
+      "locationName": "The Candy Works Calibration Loft",
+      "ambience": "dusk",
+      "event": "At dusk, the calibration loft glows amber through its round high windows, and frost makes the glass look like lace. Four copper chimes hang above the stripe machine, each marked with a different swirl; when the wind nudges them, they ring in a pattern Moss recognises. “That’s the machine’s old tune,” he says, “though it used to have better manners.”",
+      "recap": "At the candy works, your friends found the reservoir missing and learned the machine needs care before fresh dye can go in. Moss later produced the reservoir, while its cracked seal still needed attention.",
+      "goal": "Use the loft’s chimes, diagrams, and machine parts to put the calibration plan in order.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Calibration Chimes",
+          "kind": "sequence",
+          "story": "The machine’s markings match four little chimes, and the old tune is the key to waking its swirl gears. The pattern begins simply, then grows by one chime each round.",
+          "instructions": "Listen to the growing chime pattern and repeat it in the same order. Complete four rounds, starting with two chimes.",
+          "winText": "The chimes answer with a steady four-note flourish, and the swirl gears turn freely.",
+          "scale2": "For two players, play three rounds and keep the starting pattern to two notes.",
+          "scale6": "For six players, each player takes a turn repeating one round; play five rounds.",
+          "meterReward": 14,
+          "why": "The chime pattern carries the tune the machine’s swirl gears need to follow.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Numbered Swirl Steps",
+          "kind": "sort",
+          "story": "Moss finds the calibration diagrams under a dusting of flour and a small, apologetic note from himself. Each diagram is numbered; the numbers tell the exact order in which the machine’s swirl steps must be set.",
+          "instructions": "Drag the swirl diagrams into the order shown by their calibration numbers, from the first step to the last.",
+          "winText": "The diagrams line up as steps one through four, and the machine’s rhythm no longer skips.",
+          "scale2": "For two players, show the numbered corner of each diagram more clearly.",
+          "scale6": "For six players, split into teams; each team orders two diagrams, then join the halves.",
+          "meterReward": 10,
+          "why": "Putting the numbered diagrams in order gives the group a clear calibration sequence to work from.",
+          "data": {
+            "prompt": "Put the numbered calibration steps in ascending order, from step 1 to step 4.",
+            "items": [
+              "Step 1: small inward curl",
+              "Step 2: rising double curl",
+              "Step 3: crossing spiral",
+              "Step 4: wide outward sweep"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Parts of a Perfect Stripe",
+          "kind": "match",
+          "story": "The machine has four pieces that look decorative until you notice how precisely each one fits a particular swirl mark. Moss lays them out on a velvet cloth, then warns everyone not to pair the brass gear with his lunch tin again.",
+          "instructions": "Match each machine part to the unique swirl-pattern clue that describes its job.",
+          "winText": "The gear, guide, seal, and feed wheel all find their correct partners, completing the calibration plan.",
+          "scale2": "For two players, reveal one correct match as an example.",
+          "scale6": "For six players, give each pair of players one part to investigate before the group matches all four.",
+          "meterReward": 12,
+          "why": "Matching each part to its job helps your friends understand how the stripe machine fits together.",
+          "data": {
+            "theme": "Machine parts and their distinct calibration functions",
+            "pairs": [
+              {
+                "a": "Brass gear",
+                "b": "Crossing spiral: transfers the turning motion"
+              },
+              {
+                "a": "Guide comb",
+                "b": "Wide outward sweep: keeps each stripe evenly spaced"
+              },
+              {
+                "a": "Rubber seal",
+                "b": "Small inward curl: stops dye leaking at the reservoir"
+              },
+              {
+                "a": "Feed wheel",
+                "b": "Rising double curl: rolls the candy cane through two stripe passes"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The machine’s four numbered diagrams, repeated chime pattern, and matched parts reveal the proper calibration order. The missing reservoir was removed to protect its cracked seal, not to hide or spoil the dye.",
+      "twist": "Juniper finds a clean, empty dye jar at the edge of the workshop and remembers seeing Moss carry the reservoir away. The jar bears an old mark for Peppermint Hills: the dye ingredients come from there, and its guardians lend them only with permission.",
+      "vote": {
+        "question": "What should the group do about the missing dye?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask the hill guardians for a fresh batch",
+            "outcome": "Juniper marks the safest lantern path towards Peppermint Hills.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Bring the cracked seal to Moss for repair",
+            "outcome": "Moss wraps it carefully and promises to fit it after calibration.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Shake the empty jar until dye appears",
+            "outcome": "The jar makes a satisfying clink and remains impressively empty.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Hills Share Their Colour",
+      "zone": "forest",
+      "locationName": "Peppermint Hills",
+      "ambience": "aurora",
+      "event": "The path climbs through peppermint-scented pines, where snow sits in soft caps on the branches and lanterns sway from blue twine. At the hilltop, frostberries glimmer beneath the aurora, and a spring bubbles beside a stand of peppermint leaves. Nim chirps from a snowbank, then points sternly at a sign: “Take only what you need—and ask nicely.”",
+      "recap": "In the calibration loft, your friends used the chimes, numbered diagrams, and machine parts to understand the swirl order. Juniper then pointed them towards Peppermint Hills, where the dye ingredients might be found with permission.",
+      "goal": "Find a clean jar, prepare the hill’s dye ingredients, and make a respectful request to the guardians.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dye Jar Dig",
+          "kind": "dig",
+          "story": "The hill guardians have buried clean jars beneath the snow to keep them cool. Frosty ridges glitter under the aurora, but a few hard ice patches make careless digging a very cold business.",
+          "instructions": "Tap the snow tiles on the grid to uncover the dye jar treasure while avoiding icy hazards. Find the marked jar to finish.",
+          "winText": "You uncover a clean glass dye jar tucked safely beneath the snow.",
+          "scale2": "For two players, reduce the grid to five by five and reveal one safe neighbouring tile.",
+          "scale6": "For six players, use a seven-by-seven grid and let two teams dig in separate sections.",
+          "meterReward": 14,
+          "why": "The group needs a clean container to bring hill ingredients safely back towards Hearthglow.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "potion",
+            "treasureName": "Clear peppermint-dye jar",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Red Dye Recipe",
+          "kind": "mix",
+          "story": "Nim’s clue is scratched into a smooth stone beside the bubbling spring. The right ingredients are growing within arm’s reach, while a few tempting berries and shiny objects have no business in a dye pot.",
+          "instructions": "Choose the ingredients named by the clue to make vivid red peppermint dye. Select all and only the ingredients the clue describes.",
+          "winText": "Peppermint leaves, frostberries, and clean spring water make a bright, berry-red dye.",
+          "scale2": "For two players, remove one decoy ingredient.",
+          "scale6": "For six players, have each pair choose one ingredient and explain its choice before submitting.",
+          "meterReward": 14,
+          "why": "Choosing the right local ingredients lets your friends prepare dye suited to the town’s candy canes.",
+          "data": {
+            "prompt": "The hill-stone says: “For a red that holds, use mint leaves for the cool scent, frostberries for the colour, and clear water from the spring to carry both.”",
+            "clue": "Choose the three named ingredients: mint leaves, frostberries, and spring water.",
+            "ingredients": [
+              {
+                "name": "Peppermint leaves",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Frostberries",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Clear spring water",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Pine needles",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Red ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "A shiny button",
+                "asset": "button",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Toast to the Hill Guardians",
+          "kind": "pitch",
+          "story": "The guardians gather beneath a lantern-strung pine, listening with their paws tucked into warm mittens. Nim says they will share enough dye for the town if the group can make a cheerful, respectful case for taking only what is needed.",
+          "instructions": "In 12+ words: thank the guardians, say the dye is for the town fair, and promise to take only what you need.",
+          "winText": "Your warm appeal earns a nod, a fresh jar of dye, and a tiny approving chirp from Nim.",
+          "scale2": "For two players, allow a shared sentence and a little extra writing time.",
+          "scale6": "For six players, each player contributes one phrase to a group appeal.",
+          "meterReward": 14,
+          "why": "The guardians’ permission matters because the hill’s resources are shared with care, not simply gathered.",
+          "data": {
+            "prompt": "Write a cheerful appeal asking the Peppermint Hills guardians to share dye for Hearthglow’s Christmas fair.",
+            "criteria": "Score positively for gratitude to the guardians, a clear reason the town needs the dye, a promise to take only what is needed, and a cheerful, friendly tone.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The dye is made from peppermint leaves, frostberries, and clean spring water. The guardians share enough for the fair after the group asks respectfully, and the jar is now ready for the calibrated machine.",
+      "twist": "A gust sends the lanterns bobbing and the fresh dye jar wobbling towards a snowdrift. Nim catches it with both paws and delivers a tiny lecture about lids; the jar is safe, but the group will need a steady beat to run the machine tomorrow.",
+      "vote": {
+        "question": "How should the group carry the dye back to town?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep the jar sealed and travel by lantern path",
+            "outcome": "The dye arrives safely, and the guardians lend the group a spare lantern.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Have Moss carry it with both hands",
+            "outcome": "Moss solemnly holds the jar like a very small, very important orchestra.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Put the jar in Nim’s button den",
+            "outcome": "Nim chirps indignantly and relocates exactly one button.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Stripe Returns",
+      "zone": "hall",
+      "locationName": "Hearthglow Christmas Fair",
+      "ambience": "night",
+      "event": "Snow dusts the fair’s striped awnings as friends fill the hall with lanternlight, music, and the smell of hot cocoa. Moss fits the repaired seal, the group pours in the bright peppermint dye, and the machine begins to turn in time with the town’s chant. Red spirals bloom over fresh white candy canes, and Pippa declares the first one “too beautiful to stir anything—except, perhaps, more cocoa.”",
+      "recap": "On Peppermint Hills, your friends found the dye ingredients and asked the guardians to share enough for the fair. A wobbling jar made the trip back feel especially worth handling with care.",
+      "goal": "Bring the fair together around the stripe machine and prepare a cheerful final candy-cane display.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Fairground Candy Chant",
+          "kind": "rhythm",
+          "story": "The restored stripe machine stamps each candy cane to the rhythm of the fair’s chant, while townsfolk clap along and lanterns bob overhead. Keep the taps steady so the red stripes land cleanly.",
+          "instructions": "Tap along with the named chant and hit at least 10 of its 12 beats. The strongest beats fall on every second count.",
+          "winText": "The machine stamps a neat, bright spiral onto the fresh batch as the fair joins the chant.",
+          "scale2": "For two players, slow the chant slightly and require eight successful taps.",
+          "scale6": "For six players, split the chant into two tapping teams and keep the original tempo.",
+          "meterReward": 18,
+          "why": "The fair’s chant gives the machine and its helpers a lively rhythm to work to.",
+          "data": {
+            "song": "Red and white, the good friends meet; peppermint turns on the beat!",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Cane Through the Fair",
+          "kind": "maze",
+          "story": "One freshly striped candy cane rolls gently off the display tray and down the fairground’s little service maze. It is in no danger—just determined to reach the handout table before the children notice.",
+          "instructions": "Guide the candy cane along the open paths of the fairground maze to the townsfolk’s handout table.",
+          "winText": "The striped cane reaches the handout table, where Pippa adds it to the town’s fresh batch.",
+          "scale2": "For two players, use a smaller maze with fewer turns.",
+          "scale6": "For six players, let each player control one section of the route before joining the paths.",
+          "meterReward": 16,
+          "why": "Guiding a fresh cane through the fair helps connect the workshop’s work with the waiting townsfolk.",
+          "data": {
+            "size": 9,
+            "goalName": "Christmas fair handout table",
+            "goalAsset": "candycane"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Fair’s Final Candy Cane",
+          "kind": "sketch",
+          "story": "The last cane is saved for the fair’s final display, where everyone can add one small flourish to its design. The artist’s table is dusted in sugar, and a little jar of red dye catches the lanternlight.",
+          "instructions": "Draw a candy cane with a clear white base and bright red spiral stripes. Include at least three visible stripe bands and a curved hook.",
+          "winText": "Your cheerful striped cane completes the display, and the town begins handing the fresh batch to friends and neighbours.",
+          "scale2": "For two players, draw one shared cane together.",
+          "scale6": "For six players, each player adds one feature to a shared final design.",
+          "meterReward": 16,
+          "why": "The last display cane gives the group a chance to add its own festive flourish to the fair.",
+          "data": {
+            "subject": "A freshly striped peppermint candy cane",
+            "features": [
+              "Recognizable curved candy-cane hook",
+              "White candy base",
+              "Bright red spiral stripes",
+              "At least three distinct stripe bands",
+              "Cheerful Christmas-fair decoration or presentation"
+            ]
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Moss removed the dye reservoir to protect its cracked seal, then forgot to leave a note. With the machine recalibrated and fresh dye made from the hill guardians’ ingredients, the stripes return just in time for the fair.",
+      "twist": "The first fresh candy cane is handed to Moss, who gives it a thoughtful look and says, “Well, that’s a useful stripe.” Pippa immediately confiscates it as a cocoa stirrer, and the whole hall laughs as the friends begin passing out the rest.",
+      "vote": {
+        "question": "How should the group celebrate the restored candy-cane batch?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hand out canes to everyone at the fair",
+            "outcome": "Friends and neighbours share the fresh batch beneath the swaying lanterns.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Save one cane for the workshop display",
+            "outcome": "The first striped cane is placed in a little glass case beside the machine.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Use every cane as a cocoa stirrer",
+            "outcome": "The cocoa becomes deliciously pepperminty, though the display table is suddenly empty.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Fair Cheer at 70 or higher and at least 9 Stripe Clues, the machine stamps bright red spirals onto a fresh batch of candy canes. The friends carry them into the lantern-lit Christmas fair, where every neighbour gets one and Moss’s repaired machine earns a standing ovation—plus one very small, very sticky bow.",
+    "softLoseText": "The group runs short on time, so Pippa and the friends hand out the plain white canes alongside a few freshly striped ones. Everyone still gets cocoa, the hill guardians promise another dye jar next year, and Moss pins a very large note to the machine: “WRITE DOWN WHERE THE RESERVOIR IS.”"
+  },
+  "rewards": [
+    "Peppermint Sleuth scarf",
+    "Lantern-lit candy-cane display for the shared cottage",
+    "‘Useful Clunk’ workshop emote",
+    "Hearthglow Fair group portrait frame"
+  ]
+}

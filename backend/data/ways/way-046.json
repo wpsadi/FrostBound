@@ -1,0 +1,866 @@
+{
+  "id": 46,
+  "title": "The Gift-Wrap Pattern Code",
+  "theme": "light",
+  "tagline": "A ribbon, a riddle, and one very sneaky room are all that stand between your friends and the brightest Christmas party in Bramblewick.",
+  "setting": {
+    "name": "Bramblewick’s Hearthlight Christmas",
+    "description": "A snug mountain village where friends gather each Christmas to cook, decorate, swap gifts, and make the long winter evening glow. The chalet’s wrapping room smells of orange peel and pine resin; market lanterns sway above snow-dusted stalls; and an old workshop—quiet since its last toymaker retired—sits beyond a fir-lined trail."
+  },
+  "hook": "On the morning of the village gift swap, every parcel in the chalet’s wrapping room bears the same strange pattern: three little rays, a looping ribbon, and a lantern that nobody remembers drawing. The marks seem to move from gift to gift whenever the lamplight flickers, and the friends discover that the pattern is not decoration at all—it is a message, folded into the wrapping itself. Someone has been preparing a surprise in the old workshop, but the key is missing and the message has been scattered across five days of festive bustle. Decode it, find the hidden room, and get the party ready before the guests arrive.",
+  "premise": {
+    "who": "You and your friends are gathered in Bramblewick for your cosy Christmas gift swap, where cocoa steams, lanterns sway over the market, and every parcel has acquired a very peculiar pattern.",
+    "stakes": "If you run short on time, the makers’ welcome may be less polished and the ribbons more tangled—but the friends’ Christmas celebration will still go on. The surprise deserves a little care, and the guests are due soon.",
+    "goal": "Over five days, follow the wrapping pattern through the village, gather its scattered message, and prepare a warm Christmas welcome for the makers."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D5E8",
+    "accent": "#B83A32",
+    "glow": "#F4C75E"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Pattern Shards",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lamplight-listener",
+      "name": "Lamplight Listener",
+      "ability": "Once per day, ask for a free hint on any activity; your lantern seems to notice the important detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy spotting the story’s small, meaningful clues.",
+      "storyRole": "You’re the friend who notices how lamplight catches a detail everyone else walked past. Your knack for looking closely matters when a pattern is trying to say something."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Ask three extra NPC questions per day; everyone loves a good chat over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "🧣",
+      "bestFor": "Players who like learning what the villagers know—and what they are trying not to say.",
+      "storyRole": "You’re the group’s easy conversationalist, equally ready for a market chat or a cocoa refill. Your friendly questions help the friends get to know the people around Bramblewick."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group cheerful when a puzzle gets fiddly.",
+      "storyRole": "You’re the friend who remembers that a puzzle goes better after a warm drink and a steadying word. When Christmas bustle gets fiddly, you help the group keep its cheer."
+    },
+    {
+      "id": "keepsake-curator",
+      "name": "Keepsake Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so the group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like collecting details and connecting clues across days.",
+      "storyRole": "You’re the group’s collector of little details, from a curious mark to a perfectly timed photograph. Your tidy notes help everyone return to a clue when the trail gets busy."
+    },
+    {
+      "id": "chime-champion",
+      "name": "Chime Champion",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy music, timing, and memory challenges.",
+      "storyRole": "You’re the friend who taps a mug, catches a rhythm, and somehow knows when the next beat is coming. That musical ear is welcome wherever the village’s chimes join the Christmas fun."
+    },
+    {
+      "id": "trail-scout",
+      "name": "Trail Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching carefully and keeping an eye on the clock.",
+      "storyRole": "You’re the friend who spots the promising path and checks under the next snow-laden branch. Your careful eye helps the group explore Bramblewick without losing track of time or small details."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Chalet Host and Gift-Swap Organiser",
+      "personality": "Generous, brisk, and determined to make every guest feel included; keeps straightening ribbons even while talking.",
+      "speechStyle": "Warmly bossy, with a cheerful “Right, then!” before plans.",
+      "knowledge": "She found the first marked parcel and knows the pattern was not on the paper when she finished wrapping it. On Day 2, she recalls that the marks appeared only on gifts wrapped with the old gold-edged paper.",
+      "secret": "She has been saving a particularly lumpy knitted scarf as a gift for her friend Juniper and worries everyone will recognise it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At the chalet, Mara Bellweather keeps ribbons straight even while she talks, and a cheerful “Right, then!” means a plan is already taking shape. She’s your host and the gift-swap organiser.",
+      "wants": "She wants every guest to feel included and the Christmas gift swap to run smoothly, even if a few parcels need one last tidy bow.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83A32",
+        "secondary": "#F2C66D",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-tallow",
+      "name": "Pip Tallow",
+      "title": "Market Parcel Seller",
+      "personality": "Fast-talking, theatrical, and fond of making a tiny sale sound like a grand adventure.",
+      "speechStyle": "Rhymes by accident, then insists it was deliberate; says “marvellous margins!”",
+      "knowledge": "Notices that the rays, loops, and lantern marks recur in exactly the same order on several parcels. From Day 2, he remembers seeing a gold-edged roll of paper carried towards the clock tower.",
+      "secret": "He has been secretly making a paper crown for his stall’s sleepy cat, and the crown is much too small for any human head.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Tallow turns a market parcel sale into a grand little performance, then claims any accidental rhyme was deliberate. You’ll find this fast-talking seller among the lantern-lit stalls.",
+      "wants": "He hopes to make his parcel stall the market’s most memorable stop, preferably without letting a slow afternoon spoil his sales patter.",
+      "look": {
+        "kind": "human",
+        "primary": "#477A55",
+        "secondary": "#E7B94E",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "tamsin-quill",
+      "name": "Tamsin Quill",
+      "title": "Keeper of the Clock-Tower Attic",
+      "personality": "Precise, inventive, and delighted by anything that clicks, folds, or has a useful label.",
+      "speechStyle": "Speaks in neat lists and gives objects sensible names like “Drawer Two, Left.”",
+      "knowledge": "The attic holds an old chart of the three-ray lantern emblem and a symbol key. From Day 3, she can confirm that the coded line points to the old workshop, not to a person.",
+      "secret": "She has been winding the tower clock a minute slow so the market bell never interrupts her afternoon tea.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "In the clock-tower attic, Tamsin Quill labels things with the practical precision of “Drawer Two, Left.” She keeps the space and its curious old contents, and can help the friends make sense of a busy day.",
+      "wants": "She wants the attic kept in good order and its useful things treated with care, even when Christmas bustle sends everyone searching.",
+      "look": {
+        "kind": "human",
+        "primary": "#536A9A",
+        "secondary": "#D7DCE8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper-moss",
+      "name": "Juniper Moss",
+      "title": "Forest Forager and Lantern-Maker",
+      "personality": "Patient, curious, and happy to stop mid-sentence to admire a mushroom wearing snow.",
+      "speechStyle": "Soft, observant, and full of gentle questions; calls everyone “dear twig.”",
+      "knowledge": "The message’s materials are a pinecone, a crystal, and a ribbon: the three things that make the old workshop’s lantern shine. From Day 4, she knows the key was tucked beneath the marked snowdrift by the fir stump.",
+      "secret": "She has been practising a surprise lantern display for the party, but one lantern keeps making a duck-shaped shadow.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Juniper Moss forages in the fir-shadowed woods and makes lanterns; she might pause mid-sentence to admire a mushroom in a snow hat. She knows the friends through Bramblewick’s Christmas preparations.",
+      "wants": "She hopes the village will have a beautiful, welcoming glow for Christmas—and that her lantern-making adds a little wonder to it.",
+      "look": {
+        "kind": "elf",
+        "primary": "#547A53",
+        "secondary": "#E8C77A",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "Market Cat and Unofficial Parcel Inspector",
+      "personality": "Proud, sleepy, and convinced that any open box is a throne.",
+      "speechStyle": "Communicates in dramatic meows, slow blinks, and the occasional paw on an important clue.",
+      "knowledge": "Nim sat on the gold-edged wrapping paper before it was used and can lead the friends to a loose paper scrap caught in a market crate. From Day 2, the scrap shows the rays always come before the ribbon loop.",
+      "secret": "Nim has been stealing warm mittens to make a nest beneath the cocoa stall.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Nim, the market cat, considers any open box a throne and communicates in slow blinks, dramatic meows, and the occasional important paw. Several stallholders have given up and simply leave a box out for her.",
+      "wants": "Nim wants a comfortable perch near the Christmas bustle, with warm company and no shortage of interesting boxes to inspect.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C28A5C",
+        "secondary": "#F1E2CA",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "Retired Workshop Carpenter",
+      "personality": "Gentle, practical, and prone to making a tool out of whatever is nearest.",
+      "speechStyle": "Unhurried, with a fond “Well now” and helpful comparisons to bread or furniture.",
+      "knowledge": "The old workshop’s concealed passage opens only when its lantern emblem is lit; its door is hidden behind a movable shelf. From Day 4, he knows the missing key has a blue thread tied through its bow.",
+      "secret": "He has been making a tiny wooden stool for Nim, who has not yet agreed to sit on it.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Retired workshop carpenter Oren Vale can make a tool from whatever is nearest, and his fond “Well now” often comes with a comparison to bread or furniture. The old workshop still smells of his pine shavings.",
+      "wants": "He wants the old workshop to be useful to the village again and hopes this Christmas brings people together around it.",
+      "look": {
+        "kind": "human",
+        "primary": "#79624F",
+        "secondary": "#9DB9A0",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Ribbon Rascal",
+    "pranks": [
+      "Ties a harmless ribbon bow around the cocoa ladle, making it look like it is dressed for the party.",
+      "Leaves a paper snowflake in a friend’s pocket with the note “You look festive from behind.”",
+      "Turns a few parcel tags upside down, then leaves a helpful arrow pointing the right way.",
+      "Puts a tiny paper crown on Nim while the cat naps, then denies everything with suspicious innocence."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Wrapping-Room Riddle",
+      "zone": "cottage",
+      "locationName": "Mara’s Lamplit Wrapping Room",
+      "ambience": "morning",
+      "event": "Frost feathers the chalet windows while the kettle huffs cinnamon steam into the rafters. On the long table, freshly wrapped gifts glimmer beneath a green-shaded lamp: every one bears a neat little lantern, ribbon loop, and three rays. Mara swears she did not draw them; Nim sits on the scissors like a furry official seal.",
+      "goal": "Search Mara’s wrapping room and compare the parcel patterns to discover what the strange marks might be saying.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Five Marked Parcels",
+          "kind": "hidden",
+          "story": "Paper scraps, cookie crumbs, and curling ribbons clutter the wrapping room. Find the five parcels that carry the same three-ray lantern pattern hidden among the Christmas bustle.",
+          "instructions": "Search the room for the named objects and select the five marked presents.",
+          "winText": "Find all five marked presents before the ribbon spool rolls under the cupboard.",
+          "scale2": "Show fewer decoy objects and allow extra search time.",
+          "scale6": "Add more room clutter and decoys, but let players split into teams; use a shorter timer.",
+          "meterReward": 10,
+          "why": "Finding the marked parcels shows the friends which gifts carry the unusual pattern amid the room’s festive clutter.",
+          "data": {
+            "room": "A cosy wrapping room with frost-laced windows, a steaming cocoa mug, a tilted stack of gift boxes, pine sprigs, and ribbon curls caught beneath the table.",
+            "items": [
+              {
+                "name": "Marked parcel one",
+                "asset": "present"
+              },
+              {
+                "name": "Marked parcel two",
+                "asset": "present"
+              },
+              {
+                "name": "Marked parcel three",
+                "asset": "present"
+              },
+              {
+                "name": "Marked parcel four",
+                "asset": "present"
+              },
+              {
+                "name": "Marked parcel five",
+                "asset": "present"
+              },
+              {
+                "name": "Loose gold ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Cinnamon cookie",
+                "asset": "cookie"
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Pattern to Parcel Tag",
+          "kind": "match",
+          "story": "Mara’s tags have been shuffled into a bright little blizzard across the table. Match each unusual wrapping pattern to the one tag with the same colours and shapes.",
+          "instructions": "Drag each pattern to its tag: count the rays, check the ribbon-loop colour, match the lantern shape.",
+          "winText": "Match all six patterns to their correct tags.",
+          "scale2": "Use four pairs and give players extra time to compare details.",
+          "scale6": "Use eight pairs, split the matching work among players, and shorten the timer.",
+          "meterReward": 8,
+          "why": "Matching patterns to tags helps the friends compare the emblem’s details without confusing one bright parcel for another.",
+          "data": {
+            "theme": "Gift-wrap pattern details and matching parcel tags",
+            "pairs": [
+              {
+                "a": "Three gold rays, red lantern, green loop",
+                "b": "Tag: three gold rays, red lantern, green loop"
+              },
+              {
+                "a": "Two silver rays, blue lantern, red loop",
+                "b": "Tag: two silver rays, blue lantern, red loop"
+              },
+              {
+                "a": "One green ray, gold lantern, blue loop",
+                "b": "Tag: one green ray, gold lantern, blue loop"
+              },
+              {
+                "a": "Three red rays, green lantern, gold loop",
+                "b": "Tag: three red rays, green lantern, gold loop"
+              },
+              {
+                "a": "Two gold rays, green lantern, silver loop",
+                "b": "Tag: two gold rays, green lantern, silver loop"
+              },
+              {
+                "a": "One blue ray, red lantern, green loop",
+                "b": "Tag: one blue ray, red lantern, green loop"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Shining Paper",
+          "kind": "riddle",
+          "story": "A note is tucked beneath the ribbon spool, written in a jaunty hand that seems to enjoy rhyming. Its riddle asks what can glow on paper without being a star.",
+          "instructions": "Type the answer to the rhyme. It’s a familiar object, not a person or place.",
+          "winText": "Name the glowing object the rhyme describes.",
+          "scale2": "Reveal the gentle hint sooner and allow a second guess.",
+          "scale6": "Let the group confer, but require one shared final answer.",
+          "meterReward": 7,
+          "why": "The little rhyme offers a first way to think about the glowing shape on the wrapping paper.",
+          "data": {
+            "riddle": "I hold a little sun at night, I wear a handle, glass, and light. Draw me on paper, warm and small—what am I, glowing on the wall?",
+            "answer": "lantern",
+            "accept": [
+              "lantern",
+              "a lantern",
+              "the lantern",
+              "lamp",
+              "paper lantern"
+            ],
+            "hint": "It is something a person might carry along a dark path."
+          }
+        }
+      ],
+      "clue": "The marked gifts all show the same emblem: three rays above a lantern, with a ribbon loop below. On the reverse of one tag is a tiny note: “Count the snowflakes; the pattern has a path.” Add 3 Pattern Shards.",
+      "twist": "A gust sneaks through the cracked window and lifts every loose ribbon into a small, festive tornado. When the last curl lands, a gold-edged strip of wrapping paper is missing—and Nim is asleep on the empty ribbon spool.",
+      "vote": {
+        "question": "Where should the friends investigate first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Pip’s parcel trail to the market",
+            "outcome": "The group asks Pip to keep an eye out for gold-edged paper among his stalls.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Check the clock-tower attic for old pattern charts",
+            "outcome": "Tamsin agrees to open the attic at first light and bring a spare lantern.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Stay in the wrapping room and catalogue every tag",
+            "outcome": "The friends make a tidy tag board, though Nim immediately lies across it.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Market’s Repeating Marks",
+      "zone": "market",
+      "locationName": "Bramblewick’s Lantern-Lit Market Square",
+      "ambience": "afternoon",
+      "event": "Snow squeaks beneath boots as the market wakes up: the bell-ringer sells chestnuts, the cocoa stall steams, and Pip’s parcels sway from strings like brightly coloured fish. The same lantern-and-ribbon mark appears on a trail of wrapping scraps, each pinned beneath a different stall sign. Nim follows the scraps with the grave focus of a cat who has found a box.",
+      "recap": "In Mara’s wrapping room, you found the repeated lantern emblem and a note urging you to count the snowflakes. When loose ribbons swirled away, a strip of gold-edged paper was missing.",
+      "goal": "Follow the market’s scattered marks and learn how the repeated shapes fit together.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Connect the Gift Stall to Pip",
+          "kind": "route",
+          "story": "The marked-paper trail winds through stalls and narrow lanes, but the market’s path tiles have been turned every which way by hurried shoppers. Help the friends rotate or slide the tiles until there is a continuous path from the gift stall to Pip’s parcel counter.",
+          "instructions": "Rotate or slide the tiles to link the gift stall to Pip’s counter.",
+          "winText": "Create an unbroken market path from the gift stall to Pip’s counter.",
+          "scale2": "Use a 4-by-4 layout with fewer blocked tiles and extra time.",
+          "scale6": "Use a 6-by-6 layout; teams solve separate sections before checking the full route.",
+          "meterReward": 12,
+          "why": "Connecting the gift stall to Pip’s counter lets the friends follow the paper trail through the busy market.",
+          "data": {
+            "gridSize": 5,
+            "from": "the gift stall",
+            "to": "Pip’s parcel counter"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Snowflakes in Order",
+          "kind": "sort",
+          "story": "Pip has stacked sample parcels from the smallest to the most snowflakes, but a gust has toppled the display. Sort the parcels by the number of snowflakes printed on each, from fewest to most.",
+          "instructions": "Order the parcels by the number in each name, smallest first.",
+          "winText": "Place all the parcels in order from fewest snowflakes to most.",
+          "scale2": "Use four parcels, numbered one through four, and allow more time.",
+          "scale6": "Use six parcels and a shorter timer; players can each sort a portion before combining them.",
+          "meterReward": 8,
+          "why": "Putting the snowflake parcels in order gives the friends a clearer way to compare the marks they keep finding.",
+          "data": {
+            "prompt": "Order the parcels from fewest snowflakes to most snowflakes; the number of snowflakes is stated in each item’s name.",
+            "items": [
+              "Parcel with 1 snowflake",
+              "Parcel with 2 snowflakes",
+              "Parcel with 3 snowflakes",
+              "Parcel with 4 snowflakes",
+              "Parcel with 5 snowflakes",
+              "Parcel with 6 snowflakes"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "What the Marks Mean",
+          "kind": "quiz",
+          "story": "Pip produces a little notebook of market observations, while Mara and Tamsin add what they know. Pip’s notes say the rays, ribbon loop, and lantern recur in exactly the same order on every scrap—and that he saw a roll of gold-edged paper being carried towards the clock tower. The questions point to a surprising conclusion: these are not random decorations, but repeated marks in a deliberate code.",
+          "instructions": "Answer using the market clues and what the friends have learned.",
+          "winText": "Answer at least four of the five questions correctly.",
+          "scale2": "Use three questions and pass with two correct answers.",
+          "scale6": "Use all five questions; players may discuss, but the timer is shorter.",
+          "meterReward": 10,
+          "why": "Pip’s notebook and the friends’ observations help distinguish a deliberate pattern from ordinary market decoration.",
+          "data": {
+            "questions": [
+              {
+                "q": "What shape repeats on the marked parcels?",
+                "options": [
+                  "A lantern with three rays",
+                  "A snowman with a blue hat",
+                  "A bell with four ribbons",
+                  "A pinecone with six dots"
+                ],
+                "answer": 0,
+                "explain": "The marked parcels all show a lantern, three rays, and a ribbon loop."
+              },
+              {
+                "q": "What makes the snowflake parcel sort solvable?",
+                "options": [
+                  "The paper colours are different",
+                  "Each parcel’s snowflake count is stated",
+                  "Pip remembers the wrapping order",
+                  "The bells ring in number order"
+                ],
+                "answer": 1,
+                "explain": "The parcel names give the number of snowflakes, so the order is explicit."
+              },
+              {
+                "q": "What does Pip notice about the marks?",
+                "options": [
+                  "They change colour at noon",
+                  "They recur in the same order",
+                  "They are all upside down",
+                  "They appear only on tiny gifts"
+                ],
+                "answer": 1,
+                "explain": "Pip noticed that the rays, loop, and lantern recur in exactly the same order."
+              },
+              {
+                "q": "Where was the gold-edged wrapping paper seen going?",
+                "options": [
+                  "To the lake",
+                  "To the clock tower",
+                  "To the bakery",
+                  "Into the forest pond"
+                ],
+                "answer": 1,
+                "explain": "Pip remembers seeing it carried towards the clock tower."
+              },
+              {
+                "q": "What is the most likely purpose of the repeated marks?",
+                "options": [
+                  "A price label",
+                  "A code",
+                  "A recipe stain",
+                  "A cat’s paw decoration"
+                ],
+                "answer": 1,
+                "explain": "The marks recur systematically, and the notebook hints they carry a message."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        }
+      ],
+      "clue": "The gold-edged paper scraps repeat in the same order: three rays, ribbon loop, lantern. Their order is deliberate, and Tamsin says the attic chart can translate the symbols. Add 2 Pattern Shards.",
+      "twist": "Pip discovers a strip of paper tucked in his hatband. It reads, “NOT A PRICE. NOT A PRANK. READ THE LIGHT.” He looks around the market and says, “Aha! A prank with no price tag—my most confusing kind of sale.”",
+      "vote": {
+        "question": "How should the friends get access to the pattern chart?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Tamsin to open the attic at dawn",
+            "outcome": "Tamsin agrees, provided everyone puts the chart back in its labelled drawer.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the wrapping-paper trail to the tower immediately",
+            "outcome": "The group makes a quick snowy dash and arrives with cold noses and excellent momentum.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Invite Pip to distract the market crowd while the group investigates",
+            "outcome": "Pip performs an improvised parcel rhyme; the crowd applauds, though he forgets the last line.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Attic’s First Line",
+      "zone": "tower",
+      "locationName": "The Clock Tower’s Lantern-Lit Attic",
+      "ambience": "dusk",
+      "event": "The tower stairs spiral past frosted clock faces, each tick sounding like a spoon tapping a mug. In the attic, lantern light catches a chart covered in the same symbols as the wrapping paper; a loose corner flutters whenever the clock strikes. Tamsin finds the symbol key, and beneath it, a line of coded marks waits to be read.",
+      "recap": "At the market, the friends followed the scraps, sorted the snowflake parcels, and learned the marks repeat in a deliberate order. A note in Pip’s hatband pointed you towards the clock tower and its old chart.",
+      "goal": "Use the attic chart to read the next part of the wrapping pattern and confirm its emblem.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Decode the First Line",
+          "kind": "cipher",
+          "story": "The symbol key turns each strange mark into a letter, revealing the first line of the message hidden in the gift wrap. Solve the encoded line to learn where the friends should go next.",
+          "instructions": "Use the attic’s symbol key. It shows most letters; work out the rest from word lengths and the hint.",
+          "winText": "Decode the attic’s first coded line.",
+          "scale2": "Show the symbol key clearly and allow extra decoding time.",
+          "scale6": "Divide the words among teams; use less time, but permit a quick shared final check.",
+          "meterReward": 15,
+          "why": "Decoding the first line turns the attic’s symbols into directions the friends can follow.",
+          "data": {
+            "cipherType": "symbols",
+            "plaintext": "MEET BEHIND OLD WORKSHOP",
+            "hint": "The first word asks people to gather; the second says where to stand; the last two name an old building in Bramblewick that has been quiet since its toymaker retired."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Chimes of the Emblem",
+          "kind": "sequence",
+          "story": "The chart’s three rays, ribbon loop, and lantern are also marked as a little chime pattern. Tamsin plays it once; the friends must listen carefully as the sequence grows.",
+          "instructions": "Repeat each growing chime sequence in order.",
+          "winText": "Repeat all five growing chime rounds correctly.",
+          "scale2": "Play three rounds, start with two chimes, and allow a replay after a mistake.",
+          "scale6": "Play five rounds, start with three chimes, and pass the input between players.",
+          "meterReward": 12,
+          "why": "Repeating the chime pattern gives the friends a chance to listen for how the emblem’s parts fit together.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Draw the Missing Emblem",
+          "kind": "sketch",
+          "story": "One corner of the chart has been rubbed blank, but Tamsin remembers what belongs there. Draw the emblem so the attic chart can be completed and compared with the wrapping marks.",
+          "instructions": "Draw a lantern, a ribbon loop and three rays of light.",
+          "winText": "Draw a lantern with a ribbon loop and three rays of light.",
+          "scale2": "Allow extra time and let players revise the drawing once.",
+          "scale6": "Have players contribute one feature each, then submit the shared drawing on a shorter timer.",
+          "meterReward": 8,
+          "why": "Completing the missing emblem lets the friends compare the chart with the marks on the parcels.",
+          "data": {
+            "subject": "The missing gift-wrap emblem",
+            "features": [
+              "a lantern",
+              "a ribbon loop beneath the lantern",
+              "three rays of light above the lantern"
+            ]
+          }
+        }
+      ],
+      "clue": "The first line decodes to “MEET BEHIND OLD WORKSHOP.” The emblem is confirmed as a lantern with a loop and three rays, and a second note says the lantern must be lit with three named materials. Add 3 Pattern Shards.",
+      "twist": "As the tower clock strikes, a tiny paper crown tumbles from the chart drawer. It fits Nim perfectly. Nim accepts the crown, then sits on the symbol key as if appointed its new keeper.",
+      "vote": {
+        "question": "How should the group prepare for the forest search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take Juniper’s lantern-making kit",
+            "outcome": "Juniper packs a crystal, a pinecone, and a coil of ribbon for the trail.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Oren about the old workshop passage",
+            "outcome": "Oren shares a sketch of the workshop’s back wall and promises to meet the friends there.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Bring extra cocoa and let Nim choose the route",
+            "outcome": "Nim leads the group to the cocoa stall first, where everyone receives an excellent snack and no directions.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Door Behind the Snow",
+      "zone": "forest",
+      "locationName": "The Fir-Shadow Clearing Behind the Old Workshop",
+      "ambience": "blizzard",
+      "event": "A soft blizzard sweeps the firs, turning their branches into white, lumpy umbrellas. Behind the old workshop, Juniper spots a snowdrift shaped suspiciously like a very large mitten, while Oren knocks on the wall and listens for a hollow sound. The coded message is pointing here, but the hidden room will not reveal itself until its lantern is lit.",
+      "recap": "The attic chart helped the friends decode a line directing them behind the old workshop, and the emblem’s lantern, ribbon loop, and three rays were confirmed. A note also named three materials for lighting a lantern.",
+      "goal": "Search the snowy clearing and find the way into the workshop’s concealed passage.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Find the Workshop Key",
+          "kind": "dig",
+          "story": "A loose snowdrift hides the key that opens the old workshop’s concealed entrance. Search the grid carefully: the buried icy patches are harmless but will slow the friends down.",
+          "instructions": "Tap snow tiles to find the key. Avoid the icy patches.",
+          "winText": "Uncover the brass workshop key before running out of safe searches.",
+          "scale2": "Use a 5-by-5 grid with three hazards and extra turns.",
+          "scale6": "Use a 7-by-7 grid with ten hazards; players can search different sections in parallel.",
+          "meterReward": 14,
+          "why": "Finding the workshop key gives the friends a way to explore what the coded message led them to.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "The brass workshop key with a blue thread tied through its bow",
+            "hazards": 7
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Light the Hidden-Room Lantern",
+          "kind": "mix",
+          "story": "Juniper’s note says the old lantern needs three materials to shine brightly enough to reveal the door. Choose only the ingredients named by the message; the rest are tempting workshop clutter.",
+          "instructions": "Use the clue to pick the three correct materials.",
+          "winText": "Choose exactly the three materials named in the note.",
+          "scale2": "Offer five ingredients and provide the clue in full.",
+          "scale6": "Offer eight ingredients and let the group confer before submitting.",
+          "meterReward": 12,
+          "why": "Choosing the materials named by the message lets the friends test what the hidden-room lantern needs.",
+          "data": {
+            "prompt": "Choose exactly the three materials named in the note: a pinecone to feed the lantern’s tiny flame, a crystal to focus the glow, and a ribbon to steady the wick.",
+            "clue": "The message names a pinecone, a crystal, and a ribbon.",
+            "ingredients": [
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Crystal",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Ribbon",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "Candle",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Snowflake",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Cookie",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Mug",
+                "asset": "mug",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Concealed Passage",
+          "kind": "maze",
+          "story": "The emblem lantern glows gold, and a shelf in the workshop wall swings inward with a polite little creak. Beyond it, a maze of narrow passages leads to the hidden-room door; the walls smell of cedar, beeswax, and old gingerbread.",
+          "instructions": "Walk the maze to the hidden-room door.",
+          "winText": "Reach the hidden-room door without getting turned around in the cedar passage.",
+          "scale2": "Use a 7-by-7 maze with fewer dead ends and extra time.",
+          "scale6": "Use a 15-by-15 maze; split navigation duties and use a shorter timer.",
+          "meterReward": 15,
+          "why": "Following the concealed passage brings the friends closer to the space waiting beyond the workshop wall.",
+          "data": {
+            "size": 11,
+            "goalName": "the hidden-room door",
+            "goalAsset": "key"
+          }
+        }
+      ],
+      "clue": "The hidden-room door opens with the brass key, and the lantern’s light reveals a final note: “For the friends who bring the light; gather the makers in the hall.” Add 2 Pattern Shards.",
+      "twist": "The secret room contains folded bunting, spare lanterns, and a handwritten guest list—but no party food. Oren admits he helped prepare the room, then asks everyone to keep it quiet until the makers arrive tomorrow. Nim has already found the napkin drawer.",
+      "vote": {
+        "question": "What should the friends prepare for the makers’ surprise?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Decorate the hall with lanterns and bunting",
+            "outcome": "The group hangs warm lights and saves the brightest lantern for the welcome.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Prepare cocoa, cookies, and a big sharing table",
+            "outcome": "The hall fills with cinnamon steam and a truly ambitious cookie stack.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Nim to supervise the napkins",
+            "outcome": "Nim takes the job seriously and sits on every folded napkin in sequence.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Welcome in the Hidden Hall",
+      "zone": "hall",
+      "locationName": "The Grand Festival Hall, Bright with Lanterns",
+      "ambience": "aurora",
+      "event": "The friends open the hall doors as green and gold aurora ribbons ripple beyond the high windows. The village’s makers—friends who spent the week helping with decorations, parcels, and lanterns—arrive to find their secret room transformed into a Christmas party, with cocoa, music, and every gift safely gathered. The mysterious wrapping code was a welcome plan all along: Oren, with Mara and Tamsin’s help, had hidden the room so the makers could be surprised in turn.",
+      "recap": "Behind the workshop, the friends found the key, lit the emblem lantern, and entered a hidden room stocked with party decorations. Oren asked everyone to keep the preparations quiet until the makers arrived.",
+      "goal": "Get the hall ready and welcome the makers to a bright, joyful Christmas celebration.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Makers’ Welcome Chant",
+          "kind": "rhythm",
+          "story": "The hall’s lanterns wait for a steady beat before they all glow together. The friends tap along to the makers’ cheerful welcome chant, matching its rhythm to signal that the surprise is ready.",
+          "instructions": "Tap to “Lanterns in the Hall”, an original chant at 100 beats per minute.",
+          "winText": "Tap at least 10 of the chant’s 12 beats in time.",
+          "scale2": "Require eight of twelve beats and allow extra practice time.",
+          "scale6": "Let players divide the beat sequence, require ten hits, and shorten the timer.",
+          "meterReward": 12,
+          "why": "A shared welcome chant gives the friends a cheerful way to bring the lantern-lit hall to life together.",
+          "data": {
+            "song": "Lanterns in the Hall",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Who Told the Tall Tale?",
+          "kind": "fib",
+          "story": "As everyone gathers, four helpers explain how they prepared the surprise. One claim does not fit what the friends learned: spot the single lie and let the teller explain the mix-up.",
+          "instructions": "Pick the one statement that conflicts with earlier clues. Exactly one is false.",
+          "winText": "Identify the one helper whose claim conflicts with what the friends found.",
+          "scale2": "Show the key and door clues alongside the statements and allow a second look.",
+          "scale6": "Assign one statement to each player to discuss, then make one shared choice on a shorter timer.",
+          "meterReward": 10,
+          "why": "Comparing the helpers’ accounts lets the friends clear up a mix-up before the celebration gets underway.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "I set out cocoa mugs and the welcome table before anyone arrived.",
+                "isLie": false
+              },
+              {
+                "name": "Tamsin",
+                "statement": "The attic chart showed the lantern emblem and gave us the first coded line.",
+                "isLie": false
+              },
+              {
+                "name": "Juniper",
+                "statement": "The lantern needed a pinecone, a crystal, and a ribbon to shine on the door.",
+                "isLie": false
+              },
+              {
+                "name": "Oren",
+                "statement": "The hidden-room door opened with a silver bell; we never used a key.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Oren’s claim is the lie: the friends found and used the brass workshop key, and the final door opened after the lantern was lit. Oren is not hiding a second mystery—he mixed up the silver bell he used to call the helpers with the key that opened the door."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Makers",
+          "kind": "pitch",
+          "story": "The makers have arrived, the lanterns are glowing, and the cocoa is giving off a cinnamon cloud that fogs everyone’s glasses. Share a short toast that thanks the friends who helped bring light to Christmas.",
+          "instructions": "Thank the makers and celebrate friendship at Christmas.",
+          "winText": "Submit a festive toast of at least five words that thanks the makers for bringing light to Christmas.",
+          "scale2": "Allow extra writing time and accept a simple five-word toast.",
+          "scale6": "Build one shared toast from contributions around the group, with a shorter timer.",
+          "meterReward": 10,
+          "why": "A toast gives the friends a chance to thank the makers and celebrate the welcome they have prepared.",
+          "data": {
+            "prompt": "Write a warm Christmas toast thanking the makers for bringing light to the celebration.",
+            "criteria": "The toast should be friendly and festive, mention gratitude or thanks, and celebrate the makers, friendship, or shared Christmas joy.",
+            "minWords": 5
+          }
+        }
+      ],
+      "clue": "The final clue is the party itself: the message was a welcome plan for the makers, hidden in the wrapping pattern so the surprise would stay secret. The friends have gathered every clue, found the room, and brought the whole village together.",
+      "twist": "Nim emerges wearing the tiny paper crown and carrying a napkin like a royal cape. Oren laughs and admits the duck-shaped lantern shadow was intentional; the whole hall votes that it is now the official party mascot.",
+      "vote": {
+        "question": "How should everyone begin the celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Raise a toast to the makers and their friends",
+            "outcome": "The hall answers with a cheerful clink of mugs and a chorus of “To the makers!”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Start the welcome chant and light every lantern",
+            "outcome": "The lights answer the rhythm in a golden wave from doorway to balcony.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Nim choose the first cookie",
+            "outcome": "Nim sniffs every cookie, chooses the largest, and is gently reminded that sharing is part of the party.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight and at least 8 Pattern Shards, the friends solve the pattern code, open the hidden room, and welcome the makers to a lantern-bright Christmas party. The makers laugh at the duck-shaped shadow, the cocoa keeps steaming, and the gift swap begins beneath the aurora.",
+    "softLoseText": "If the friends finish below 70 Hearthlight or collect fewer than 8 Pattern Shards, the party still happens—just a little later and with a few more tangled ribbons. The makers help finish the decorations, everyone shares warm cocoa, and the hidden-room code becomes the village’s favourite story of the evening."
+  },
+  "rewards": [
+    "Three-Ray Lantern Trail: a warm gold footstep effect for the group.",
+    "Bramblewick Gift-Wrap Set: parcel skins patterned with lanterns, looping ribbons, and tiny snowflakes.",
+    "Nim’s Royal Paper Crown: a wearable paper crown with a blinking cat-paw charm."
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+ "id": 32,
+ "lang": "hinglish",
+ "at": 1797774109572,
+ "fields": {
+  "title": {
+   "h": "ddd22a4b0a00",
+   "t": "Candy Cane ki Stripe ka Raaz"
+  },
+  "tagline": {
+   "h": "3f5293eceb26",
+   "t": "Ek shehar jahan saari candy canes bilkul safed hain, ek hairaan stripe machine, aur peppermint-red rang wapas laane ke liye paanch din."
+  },
+  "setting.description": {
+   "h": "65230b1d7ff3",
+   "t": "Pine ke jungle aur peppermint hills ke beech basa ek cozy sardi ka gaon, jahan dost har Christmas lanternon se saji fair aur sabke liye candy cane baantne ko ikattha hote hain. Bakery ki khidkiyon ke konon par pala jamta hai, market ki lanterns barf mein jhoolti hain, aur purane candy works mein hamesha cheeni, garam metal aur kisi ke thode jale hue cocoa ki khushboo aati hai."
+  },
+  "hook": {
+   "h": "1c6e763105ff",
+   "t": "Hearthglow ki Christmas fair ki subah, gaon ki har candy cane bilkul safed ho gayi hai—na tooti, na chori hui, bas rahasyamayi tareeke se bina stripes ke. Purani candy works ki stripe machine khaali hai, aur peppermint ke tukdon ka raasta uske band calibration room tak jaata hai. Jaise-jaise dost jaanch karte hain, unhe pata chalta hai ki laal rang jaanboojhkar alag rakha gaya tha, kharab nahi hua tha: koi chahta tha ki gaon ke dobara istemaal se pehle machine ko theek se fix kiya jaaye. Kya tum rang dhoondh kar, machine ko phir se sahi taal mein chala kar, fair ki aakhri lantern jalne se pehle nayi batch baant sakte ho?"
+  },
+  "premise.who": {
+   "h": "3c27c8de1e1c",
+   "t": "Tum aur tumhare dost Christmas ke liye Hearthglow mein ikattha hote ho, gaon ki lanternon se saji fair aur sabke liye candy cane baantne ke liye taiyaar. Par wahan tumhe har cane bilkul safed milti hai, aur purani stripe machine hairaan-pareshan aur khaali hai."
+  },
+  "premise.stakes": {
+   "h": "4d7e836bdec9",
+   "t": "Agar waqt kam pad gaya, toh fair ko saada safed canes aur chhoti striped batch se hi kaam chalana pad sakta hai. Lanterns, cocoa aur achhi company phir bhi hongi—par Hearthglow ko apna jaana-pehchaana peppermint-red chahiye."
+  },
+  "premise.goal": {
+   "h": "2a7cb6e904dc",
+   "t": "Paanch din tak gaon ke suraag ka peecha karo, samjho stripe machine ko kya chahiye, aur use taiyaar karne ke liye saamaan aur hunar ikattha karo. Hearthglow ko Christmas fair aur candy cane baantne ki taiyaari mein madad karo."
+  },
+  "meter.name": {
+   "h": "9c85c9990052",
+   "t": "Fair ka Cheer"
+  },
+  "tokenName": {
+   "h": "dff127ad5461",
+   "t": "Stripe ke Clues"
+  },
+  "roles.0.name": {
+   "h": "1db2cd0d7eef",
+   "t": "Peppermint Jasoos"
+  },
+  "roles.0.ability": {
+   "h": "613075ace9de",
+   "t": "Har din ek baar, machine ke peetal ke inspection lens se kisi bhi puzzle par ek free hint maango."
+  },
+  "roles.0.bestFor": {
+   "h": "66348526ddc6",
+   "t": "Un players ke liye jinhe woh chhoti si detail nazar aa jaati hai jo baaki sabse chhoot gayi."
+  },
+  "roles.0.storyRole": {
+   "h": "0211d849add7",
+   "t": "Tum woh dost ho jo doosron se chhoot jaane wali chhoti si detail pakad leta hai—chahe machine par koi nishaan ho ya cheeni ke jar ke neeche chhupa clue. Tumhari tez nazar group ko bina stripes wali Christmas samajhne mein madad karti hai."
+  },
+  "roles.1.name": {
+   "h": "2835969c9f1e",
+   "t": "Market Mein Gupshup"
+  },
+  "roles.1.ability": {
+   "h": "c9d55009f4d4",
+   "t": "Har din ek baar, NPCs se teen extra sawaal poochho; dosti se hello kehne ke baad sabse sharmila baker bhi aam taur par jawaab de deta hai."
+  },
+  "roles.1.bestFor": {
+   "h": "318c6f046132",
+   "t": "Un players ke liye jinhe gaon waalon se baat karna aur kahaaniyan milana pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "ce34dc3c2280",
+   "t": "Tum group ki woh dostana awaaz ho, jo milne wale har gaon waale ko hello kehkar sawaal poochne ko taiyaar hai. Tumhari aasaan si chat se dost Hearthglow mein suni hui baaton ka milaan kar paate hain."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa Sambhalne Wala"
+  },
+  "roles.2.ability": {
+   "h": "d6cd729d3a69",
+   "t": "Har din ek baar, cozy cocoa break share karke 10 Fair Cheer wapas pao."
+  },
+  "roles.2.bestFor": {
+   "h": "d145dfe1e764",
+   "t": "Un players ke liye jinhe yaad rehta hai ki garam drink se har jaanch behtar ho sakti hai."
+  },
+  "roles.2.storyRole": {
+   "h": "fb19ffa8f65d",
+   "t": "Tum woh dost ho jo jaanta hai ki garam mug aur saans lene ke ek chhote break se har jaanch behtar chalti hai. Fair paas aate hi tumhare cocoa breaks sabka josh banaaye rakhte hain."
+  },
+  "roles.3.name": {
+   "h": "f17f5e11e05c",
+   "t": "Clues ka Curator"
+  },
+  "roles.3.ability": {
+   "h": "f1f86d10ad4f",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo, taaki poora group use phir se dekh sake."
+  },
+  "roles.3.bestFor": {
+   "h": "29f15e8a88c7",
+   "t": "Un players ke liye jinhe saboot jamaana aur group ko ek hi baat par rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "1c509636edcb",
+   "t": "Tum group ke suthre-dimaag wale note taker ho, jo woh details sambhaal kar rakhta hai jinhe sab dobara dekhna chahenge. Busy counters aur workshop diagrams se bhare gaon mein, ek saaf shared record kaafi kaam aata hai."
+  },
+  "roles.4.name": {
+   "h": "ececcfc6f75e",
+   "t": "Taal ka Baker"
+  },
+  "roles.4.ability": {
+   "h": "5b340ca3cc69",
+   "t": "Har din ek sequence, rhythm, ya catch puzzle se milne wala Fair Cheer reward dugna karo."
+  },
+  "roles.4.bestFor": {
+   "h": "5cd68b3bf2bb",
+   "t": "Un players ke liye jinki sunne ki samajh achhi ho, ungliyan tez chalti hon, ya cheezein pakadne ka hunar ho."
+  },
+  "roles.4.storyRole": {
+   "h": "ef0bc607d168",
+   "t": "Tum woh dost ho jo kettle, chimes aur lagbhag har taal waali cheez ke saath ungliyan tap karta hai. Candy works ko apni timing wapas laane mein tumhara yeh hunar kaam aata hai."
+  },
+  "roles.5.name": {
+   "h": "d41128f26915",
+   "t": "Pahaadi Scout"
+  },
+  "roles.5.ability": {
+   "h": "2698ebd538e8",
+   "t": "Timed puzzles mein 20% zyada waqt pao aur har din ek extra hidden-item highlight."
+  },
+  "roles.5.bestFor": {
+   "h": "0400b001dfac",
+   "t": "Un players ke liye jinhe raaste, patterns aur bheed-bhaad waale scenes mein chhoti chhupi cheezein nazar aati hain."
+  },
+  "roles.5.storyRole": {
+   "h": "090b91d38be8",
+   "t": "Tum raasta dhoondhne wale ho, jo chhupi cheezon aur bheed-bhaad waale scene se nikalne ke sabse safe tareeke ko pehchaan leta hai. Bakery ke bikhre samaan se lekar barfili pahaadi pagdandiyon tak, tumhari dhyaan se dekhne waali nazar kaam aati hai."
+  },
+  "npcs.0.title": {
+   "h": "944c201aa85c",
+   "t": "Bakery ki maalik"
+  },
+  "npcs.0.personality": {
+   "h": "055587b8b2fb",
+   "t": "Pyaari, practical, aur kisi pastry ko akela dikhne dena inke bas ki baat nahi."
+  },
+  "npcs.0.speechStyle": {
+   "h": "cdd1e9f84664",
+   "t": "Sabko 'sweet pea' bulaati hain aur serious baat ke baad aate se bhari ek chhoti si taali bajaati hain."
+  },
+  "npcs.0.bio": {
+   "h": "72801160f8d4",
+   "t": "Pippa Crumb us bakery ko chalaati hain jahan tumhare dost pehli subah milte hain; woh sabko “sweet pea” bulaati hain aur serious baaton ke baad aate se bhari ek chhoti si taali bajaati hain."
+  },
+  "npcs.0.wants": {
+   "h": "558cb88d4ef2",
+   "t": "Woh chahti hain ki Hearthglow ki Christmas fair mein dher saare garam treats hon aur aisi baant ho jisse gaon muskura uthe."
+  },
+  "npcs.1.title": {
+   "h": "e6575a10eee2",
+   "t": "Candy works mechanic"
+  },
+  "npcs.1.personality": {
+   "h": "8bb77a3fca4d",
+   "t": "Naye-naye ideas sochne wale, bhulakkad, aur santosh dene wali khat-khat karne waali machines ke sachche fan."
+  },
+  "npcs.1.speechStyle": {
+   "h": "8c4cfdad0b27",
+   "t": "Kuch bhi girta hai toh kehta hai, 'wah, yeh toh kaam ka khat-pat hai'."
+  },
+  "npcs.1.bio": {
+   "h": "f9f5eb8c1d28",
+   "t": "The Old Candy Works mein, mechanic Moss Bellweather har khat-pat ko soch-bhari nazar se dekhkar aur jawaab dene wali machines ko pyaar se apne dost se milta hai."
+  },
+  "npcs.1.wants": {
+   "h": "aadf93bcfba9",
+   "t": "Woh chahta hai ki candy works fair ke liye ready ho aur uski machinery ek sahi waqt par bajti dhun ki tarah smoothly chale."
+  },
+  "npcs.2.title": {
+   "h": "ae59aa6983a0",
+   "t": "Fairground ribbon dancer"
+  },
+  "npcs.2.personality": {
+   "h": "51b5b9a54b80",
+   "t": "Us tarah khushmizaaj dramatic, jaise hawa ka jhonka bhi uske liye entry cue ho."
+  },
+  "npcs.2.speechStyle": {
+   "h": "4242754333d0",
+   "t": "Badi ada se baat karta hai, phir punchline dheere se fusfusata hai."
+  },
+  "npcs.2.bio": {
+   "h": "a909bc2b5506",
+   "t": "Fairground ribbon dancer Tansy Twist, Hearthglow ke Christmas celebrations ke zariye tumhare doston ko jaanti hai; hawa ka jhonka bhi grand entry paata hai, phir punchline dheere se fusfusayi jaati hai."
+  },
+  "npcs.2.wants": {
+   "h": "d1e58dffdc8d",
+   "t": "Use umeed hai ki uska ribbon dance fair mein thodi chamak aur hansi le aayega."
+  },
+  "npcs.3.title": {
+   "h": "a88623cde34b",
+   "t": "Peppermint Hills ka marmot"
+  },
+  "npcs.3.personality": {
+   "h": "fcff69c2dad0",
+   "t": "Apne bahut chhote se chamakte buttons ke collection ko lekar khushi-khushi apna haq jatata hai."
+  },
+  "npcs.3.speechStyle": {
+   "h": "1d8cdced97e1",
+   "t": "Chirping, panje ke ishare aur kabhi-kabhi zor se “yip!” karke jawaab deta hai."
+  },
+  "npcs.3.bio": {
+   "h": "57f3efc3840a",
+   "t": "Nim, Peppermint Hills ka marmot hai jisse tumhare dost barfili pagdandiyon par milte hain; woh chirping, panje ke ishaare aur zor se “yip!” karne mein tez hai."
+  },
+  "npcs.3.wants": {
+   "h": "c7dc0fdf5265",
+   "t": "Nim chahta hai ki pahaadi ke kudrati khazaanon ke saath pyaar se pesh aaya jaaye aur uska chhota sa chamakte buttons ka collection shaanti se chhod diya jaaye."
+  },
+  "npcs.4.title": {
+   "h": "47abc5f5d354",
+   "t": "Fair lantern keeper"
+  },
+  "npcs.4.personality": {
+   "h": "7a606b1d7eee",
+   "t": "Shaant rehkar sab kuch dhyaan se dekhti hai aur kaam ki lists se khush hoti hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "2fd3bc936594",
+   "t": "Zyaadatar jumle 'record ke liye…' se shuru karti hai aur ek kaan ke peeche pencil rakhti hai."
+  },
+  "npcs.4.bio": {
+   "h": "6f83461499f3",
+   "t": "Fair lantern keeper Juniper Vale, Hearthglow ki holiday taiyaariyon ke zariye tumhare doston ko jaanti hai; woh ek kaan ke peeche pencil rakhti hai aur apni kai baatein “record ke liye…” se shuru karti hai."
+  },
+  "npcs.4.wants": {
+   "h": "f8a66299f1f0",
+   "t": "Woh chahti hai ki fair ke lanterns surakshit tareeke se jalte rahein aur uski dher saari chhoti taiyaariyan theek se sambhali jaayen."
+  },
+  "trickster.name": {
+   "h": "949a7ae9dd02",
+   "t": "The Moustache Phantom"
+  },
+  "trickster.pranks.0": {
+   "h": "c7558474c777",
+   "t": "Machine ke peetal ke inspection lens par chupke se ek chhoti kaagaz ki mooch chipka deta hai; woh aasaani se utar jaati hai aur waise bhi sabko lens se ek free clue mil jaata hai."
+  },
+  "trickster.pranks.1": {
+   "h": "d9cd7af6534e",
+   "t": "Do mugs ke labels badal deta hai, phir batata hai ki cocoa dono mein ek jaisa tha aur dono mein marshmallows daal deta hai."
+  },
+  "trickster.pranks.2": {
+   "h": "8e2aad2f39c0",
+   "t": "Peppermint ki khushboo wale pairon ke nishaan chhodta hai, jo ek note tak jaate hain: 'Tumhara apne hi boots ne expert tareeke se peecha kiya hai.'"
+  },
+  "days.0.title": {
+   "h": "849e0004950c",
+   "t": "The Great Whitening"
+  },
+  "days.0.locationName": {
+   "h": "79ed61c72f88",
+   "t": "Pippa’s Frosted Bakery"
+  },
+  "days.0.event": {
+   "h": "c0d30c212e9b",
+   "t": "Pippa bakery ke darwaaze kholti hai, aur garam cinnamon ki hawa ki ek lehar aisi sadak se milti hai jahan log bilkul safed candy canes pakde khade hain. Khidkiyon par paale ke pankh jam gaye hain; counter par rakhi chhoti display cane ki stripes bhi gaayab hain, aur kettle aise seeti baja rahi hai jaise use kuch pata ho. Pippa apna aate se bhara haath apron par maarti hai aur kehti hai, “Arre yaar, yeh toh ya mystery hai ya phir sabse saada Christmas.”"
+  },
+  "days.0.goal": {
+   "h": "19310c2fd895",
+   "t": "Pippa’s Frosted Bakery ko dhundo aur un clues ka peecha karo jo tumhare doston ko candy works tak pahunchne mein madad kar sakte hain."
+  },
+  "days.0.clue": {
+   "h": "fbf5ae2346d7",
+   "t": "Candy canes ki laal stripes ko khurach kar nahi hataya gaya tha. Ek delivery tag aur laal sugar ke tukde candy works tak le jaate hain, aur note kehta hai ki stripe machine ki seal check karo."
+  },
+  "days.0.twist": {
+   "h": "2dc895c39e50",
+   "t": "Us shaam, Tansy ko apni dance basket mein laal ribbon ke kuch tukde atke milte hain. Woh kasam khaati hai ki ye costume practice ke hain, lekin tukdon ka rang gaayab stripes jaisa hi hai."
+  },
+  "days.0.vote.question": {
+   "h": "731dbd24ec91",
+   "t": "Raat ke liye candy works band hone se pehle group ko kya karna chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "ef1ba6dcef15",
+   "t": "Subah hote hi factory tag ka peecha karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "7c8e2b3097aa",
+   "t": "Group tag ko shared board par laga deta hai aur works se shuru karne par raazi hota hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "12d321c2df87",
+   "t": "Tansy se laal ribbon ke tukdon ke baare mein poochho"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "3dc9d75235c0",
+   "t": "Tansy dramatic ribbon inspection karti hai aur kal aur batane ka vaada karti hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "6b9691fa2d77",
+   "t": "Bakery ke cocoa ko doshi ghoshit karo"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "2aa3a5ac4c77",
+   "t": "Pippa cocoa ko sakht chetavni deti hai aur sabko ek extra marshmallow deti hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "246a551bcae0",
+   "t": "Crumbs, Ribbons, aur Bina Stripe Wali Canes"
+  },
+  "days.0.activities.0.story": {
+   "h": "80f8c74d0145",
+   "t": "Pippa ki bakery thandi hoti trays, cocoa mugs aur kuch zyaada hi candy-cane jaisi stirring sticks se bhari hai, jo shak ke ghere mein hain. Bikhre saamaan mein woh cheezein dhundo jo candy works ki taraf ishara karti hain."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "583498e514ef",
+   "t": "Bakery room mein chhupi naam-waali cheezein dhundo. Jab group ko kam se kam paanch clues mil jaayen, toh search poori ho jaayegi."
+  },
+  "days.0.activities.0.winText": {
+   "h": "87ddba3f1367",
+   "t": "Tumhe laal sugar ka trail, ek factory tag aur kisi ko dye seal check karne ki yaad dilata ek note milta hai."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "1456c12ece0e",
+   "t": "Do players ke liye, ek baar mein ek object highlight karo aur search ke liye extra waqt do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "cea76921935e",
+   "t": "Chhe players ke liye, do teams banao aur room mein chaar extra bikhri hui cheezein daalo."
+  },
+  "days.0.activities.0.why": {
+   "h": "6fc0b1045854",
+   "t": "Bakery ki trays, mugs aur bikhra samaan shayad pehle kaam ke clues chhupaye baithe hain ki Hearthglow ke candy canes ke saath kya hua."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "e54165ac8377",
+   "t": "Pippa ki bakery: frost chadhi saamne ki khidkiyan, bhaap chhodta cocoa counter, aate se dhaki shelves, aur thandi hoti trays ka ladkhadata dher."
+  },
+  "days.0.activities.1.title": {
+   "h": "82263caab362",
+   "t": "Peppermint Pointer"
+  },
+  "days.0.activities.1.story": {
+   "h": "3313c5f436f2",
+   "t": "Peppermint ke shape ki ek paheli bakery ke sugar jar ke neeche chhupi hai. Pippa zor dekar kehti hai ki yeh uski nahi, lekin kagaz par laga aata is baat se bilkul sehmat nahi hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "cf8997bb6fd7",
+   "t": "Paheli padho aur us cheez ka naam type karo jo bina stripe waale canes ko le jaane wali jagah ki taraf ishara karti hai."
+  },
+  "days.0.activities.1.winText": {
+   "h": "f4083046a70e",
+   "t": "Us cheez ka naam batao jo dikhati hai ki canes kahan le jaaye gaye, phir uske peeche jao."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "394d61e3e779",
+   "t": "Do players ke liye, Pippa hint deti hai ki jawab aisi cheez hai jise tum padh ya follow kar sakte ho."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "8b000bd7cdc2",
+   "t": "Chhe players ke liye, group apni choice final karne se pehle har player ek jawab suggest karta hai."
+  },
+  "days.0.activities.1.why": {
+   "h": "360c1103982c",
+   "t": "Sugar jar ki paheli suljhane se group ko tay karne mein madad milti hai ki kaunsa clue aage ka raasta dikha sakta hai."
+  },
+  "days.0.activities.1.data.riddle": {
+   "h": "01073022bb9a",
+   "t": "Mere pair nahi, phir bhi raah dikhaun; / raat-din samaan ke saath safar karun. / Mera naam padho aur aage badho— / main kya hoon, number ke saath bhi bolo?"
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "2cdbc2aa4174",
+   "t": "Yeh ek parcel se judi hoti hai aur batati hai ki woh parcel kahan pahunchna chahiye."
+  },
+  "days.0.activities.2.title": {
+   "h": "3f920d55e4fd",
+   "t": "Sugar Tin Mein Ek Note"
+  },
+  "days.0.activities.2.story": {
+   "h": "547b22f4a3c1",
+   "t": "Ek khaali candy cane ke paas, group ko sugar inventory card ke pichhle hisse par saaf block letters mein likha ek message milta hai. Bakery ki ghadi itni zor se tik-tik karti hai ki har akshar ek clue jaisa lagta hai."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "ba248fd0c083",
+   "t": "Cipher hint ka use karke uljhe hue message ko decode karo, phir use group ke saamne zor se padho."
+  },
+  "days.0.activities.2.winText": {
+   "h": "59940aa22437",
+   "t": "Decode kiya hua note aakhir mein ek chori nahi, balki repair ki taraf ishara karne wali hidayat nikalta hai."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "c2ee84df8728",
+   "t": "Do players ke liye, cipher ka pehla decoded letter dikhao."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "ebfc4d138025",
+   "t": "Chhe players ke liye, pairs ko message ke alag-alag aadhe hisse suljhane do, phir unke jawab compare karo."
+  },
+  "days.0.activities.2.why": {
+   "h": "ac2e12e64f0a",
+   "t": "Sugar card par likha message shayad yeh saaf kare ki stripe machine par bharosa karne se pehle kis cheez par dhyan dena hoga."
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "cee86ea08908",
+   "t": "Har coded letter alphabet mein teen jagah aage khisakaya gaya hai; use teen jagah peeche le jao."
+  },
+  "days.1.title": {
+   "h": "880ab360f75a",
+   "t": "Khaali Reservoir"
+  },
+  "days.1.locationName": {
+   "h": "c1dd228eb6d2",
+   "t": "The Old Candy Works"
+  },
+  "days.1.event": {
+   "h": "e66209bb3c04",
+   "t": "Candy works barfili gali ke paas squat kiye khadi hai, uski gol khidkiyan andar ke garam copper vats se dhundhli ho gayi hain. Beech wale room mein stripe machine khuli khadi hai: saaf gears, dye reservoir ki jagah ek khaali slot, aur ek dheela screw jisne laal sugar ki chhoti si topi pehni hai. Moss crank ko ek baar ghumata hai; sookhi si click aati hai aur woh sir hilaata hai. “Achha, yeh kaam ka clunk hai. Isse pata chalta hai ki clunk gayab hai.”"
+  },
+  "days.1.recap": {
+   "h": "4413f808fbd7",
+   "t": "Pippa ki bakery mein, tumhare doston ko candy works ki taraf ishara karte clues aur seal check karne ki hidayat deta ek note mila. Us shaam, Tansy ki dance basket mein laal ribbon ke tukde nazar aaye, jisse group ke saamne ek aur sawaal aa gaya."
+  },
+  "days.1.goal": {
+   "h": "5cda33c1cf10",
+   "t": "Khuli stripe machine ki jaanch karo aur pata lagao ki candy works ko ab aage kya chahiye."
+  },
+  "days.1.clue": {
+   "h": "223780aa306a",
+   "t": "Reservoir gayab hai, lekin uski seal mein daraar hai aur dye daalne se pehle machine ko dobara calibrate karna hoga. Moss maanta hai ki usne reservoir ko bachane ke liye nikaala tha, halanki note chhodna bhool gaya."
+  },
+  "days.1.twist": {
+   "h": "d5b5d4bbd8ac",
+   "t": "Moss apne cottage workshop mein bune hue cover ke neeche se reservoir nikaalta hai. Woh theek hai, lekin uski tooti seal ko machine mein wapas fit karne se pehle naya peppermint dye aur sahi calibration chahiye hogi."
+  },
+  "days.1.vote.question": {
+   "h": "14ebd7d3933c",
+   "t": "Group ko machine repair ke liye kaise taiyaar karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "dbce971251cf",
+   "t": "Reservoir fit karne se pehle calibration karo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "2d278603568f",
+   "t": "Moss chalkboard par sahi assembly order mark karta hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "b67d446d88df",
+   "t": "Moss se safe crank chalakar dikhane ko kaho"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "900443c62d68",
+   "t": "Crank ek baar ghoomta hai, machine musical squeak karti hai, aur Moss khushi se muskura uthta hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "76eff09dfe28",
+   "t": "Khaali slot ko cocoa se bharne ki koshish karo"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "3fe7020f5069",
+   "t": "Group ko pata chalta hai ki cocoa delicious hai, par machine ka part nahi."
+  },
+  "days.1.activities.0.title": {
+   "h": "0d71052d7449",
+   "t": "Machine Ko Kya Chahiye?"
+  },
+  "days.1.activities.0.story": {
+   "h": "85350802e463",
+   "t": "Moss ne workshop ke chalkboard par ek quiz bana rakhi hai, halanki ek jawab ko ek bahut hi joshile mitten ne mita diya hai. Notes, pehle din ke clues aur town ke logon ne tumhe jo bataya hai, unka use karo."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "7643f7679817",
+   "t": "Har factory question ke liye chaar options mein se ek chunte hue jawab do. Machine ki parts list paane ke liye kam se kam aadhe sahi jawab do."
+  },
+  "days.1.activities.0.winText": {
+   "h": "219274d80d35",
+   "t": "Tum gayab reservoir, tooti seal aur dye daalne se pehle recalibrate karne ki zaroorat pehchaan lete ho."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "7a548eaca6f5",
+   "t": "Do players ke liye, har question ke paas usse juda clue note dikhao."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "e77631f822c3",
+   "t": "Chhe players ke liye, chhoti teams banao; har team ek alag question ka jawab de, phir compare karo."
+  },
+  "days.1.activities.0.why": {
+   "h": "d5ebcc3f84d5",
+   "t": "Bakery ke clues ko workshop ke notes ke paas rakhne se tumhare dost machine ki zarooraton ko samajh paayenge."
+  },
+  "days.1.activities.0.data.questions.0.q": {
+   "h": "13b2dc1da218",
+   "t": "Bakery ke note mein kya check karne ko kaha tha?"
+  },
+  "days.1.activities.0.data.questions.0.options.0": {
+   "h": "c781dfc46a16",
+   "t": "Dye ki seal"
+  },
+  "days.1.activities.0.data.questions.0.options.1": {
+   "h": "b61e5bb8b552",
+   "t": "Clock ki suiyaan"
+  },
+  "days.1.activities.0.data.questions.0.options.2": {
+   "h": "02b108839ff1",
+   "t": "Cocoa ki recipe"
+  },
+  "days.1.activities.0.data.questions.0.options.3": {
+   "h": "cf6b410d9c2b",
+   "t": "Saamne ke darwaaze ki kundi"
+  },
+  "days.1.activities.0.data.questions.0.explain": {
+   "h": "22774a8db2c7",
+   "t": "Cheeni ke dabbe mein mila note kehta tha, “SEAL CHECK KARO.”"
+  },
+  "days.1.activities.0.data.questions.1.q": {
+   "h": "8543dc51b2a4",
+   "t": "Khuli hui stripe machine mein kya missing tha?"
+  },
+  "days.1.activities.0.data.questions.1.options.0": {
+   "h": "50dcf9c37832",
+   "t": "Crank ka handle"
+  },
+  "days.1.activities.0.data.questions.1.options.1": {
+   "h": "ec283d14e782",
+   "t": "Dye ka reservoir"
+  },
+  "days.1.activities.0.data.questions.1.options.2": {
+   "h": "0d7e90f988a5",
+   "t": "Peetal ki ghanti"
+  },
+  "days.1.activities.0.data.questions.1.options.3": {
+   "h": "a2e7eb845fa2",
+   "t": "Candy cane ka mould"
+  },
+  "days.1.activities.0.data.questions.1.explain": {
+   "h": "bb202d4e948e",
+   "t": "Machine ke saaf gears maujood the, lekin reservoir khaali tha aur gayab tha."
+  },
+  "days.1.activities.0.data.questions.2.q": {
+   "h": "ef1e573b32d3",
+   "t": "Fresh dye daalne se pehle kya hona chahiye?"
+  },
+  "days.1.activities.0.data.questions.2.options.0": {
+   "h": "837bdc5fa375",
+   "t": "Machine ko dobara calibrate karna chahiye"
+  },
+  "days.1.activities.0.data.questions.2.options.1": {
+   "h": "0705bb0d28b2",
+   "t": "Khidkiyan kholni chahiye"
+  },
+  "days.1.activities.0.data.questions.2.options.2": {
+   "h": "d35b80fc4035",
+   "t": "Candy canes ko haath se paint karna chahiye"
+  },
+  "days.1.activities.0.data.questions.2.options.3": {
+   "h": "26004c1d3f8a",
+   "t": "Market ke lanterns ginne chahiye"
+  },
+  "days.1.activities.0.data.questions.2.explain": {
+   "h": "264292931c1b",
+   "t": "Moss samjhata hai ki dye sambhaalne se pehle stripe machine ko apni swirl calibration chahiye."
+  },
+  "days.1.activities.0.data.questions.3.q": {
+   "h": "f9070a78efaf",
+   "t": "Laal cheeni ka nishaan kahan ja raha tha?"
+  },
+  "days.1.activities.0.data.questions.3.options.0": {
+   "h": "a91257454757",
+   "t": "Jami hui jheel ki taraf"
+  },
+  "days.1.activities.0.data.questions.3.options.1": {
+   "h": "ed5ab9e07109",
+   "t": "Candy works ki taraf"
+  },
+  "days.1.activities.0.data.questions.3.options.2": {
+   "h": "c6c75d753322",
+   "t": "Fair hall ki taraf"
+  },
+  "days.1.activities.0.data.questions.3.options.3": {
+   "h": "4dc14ce0c823",
+   "t": "Jungle ke gate ki taraf"
+  },
+  "days.1.activities.0.data.questions.3.explain": {
+   "h": "354bccdf5be1",
+   "t": "Factory ka delivery tag aur laal-cheeni ka nishaan candy works tak le gaye."
+  },
+  "days.1.activities.1.title": {
+   "h": "950be14f3251",
+   "t": "Factory Floor ke andar"
+  },
+  "days.1.activities.1.story": {
+   "h": "a380a2b573e7",
+   "t": "Stripe machine, gungunaate pipes aur safai se jamaaye gaye dabbon ki bhool-bhulaiya ke peeche hai. Moss ne entrance aur machine ki jagah floor par chalk se bana di hai, lekin sabse safe raasta ulta-pulta hai."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "8f6656795153",
+   "t": "Factory entrance ko stripe machine se jodne ke liye tiles ko ghumao ya slide karo."
+  },
+  "days.1.activities.1.winText": {
+   "h": "48292e302949",
+   "t": "Poora bana hua raasta, garam-vat warning tiles ko paar kiye bina machine tak pahunchta hai."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "0559d16d2a21",
+   "t": "Do players ke liye, chhota four-by-four tile layout use karo aur extra moves do."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "c663caf9d261",
+   "t": "Chhe players ke liye, board ko do hisson mein baanto aur teams se kaho ki route jodne se pehle apne sections connect karein."
+  },
+  "days.1.activities.1.why": {
+   "h": "5a7611e7aa99",
+   "t": "Busy factory floor se guzarta safe raasta group ko garam vats ka risk liye bina machine tak pahunchata hai."
+  },
+  "days.1.activities.1.data.from": {
+   "h": "e69e7674300e",
+   "t": "Factory entrance"
+  },
+  "days.1.activities.1.data.to": {
+   "h": "e5290273241c",
+   "t": "Stripe machine"
+  },
+  "days.1.activities.2.title": {
+   "h": "29d9d89e6403",
+   "t": "Peppermint Catch"
+  },
+  "days.1.activities.2.story": {
+   "h": "7401cfe42205",
+   "t": "Atka hua hopper peppermint candies ko hawa mein uchhaalta hai, aur uske peeche saade cheeni ke dane girte hain. Candies chhoti goliyon ki tarah khanakhti hain; Moss ka zor hai ki “yeh lagbhag waise hi kaam kar raha hai jaise karna chahiye.”"
+  },
+  "days.1.activities.2.instructions": {
+   "h": "9b42abcb495c",
+   "t": "Girti hui peppermint candies pakdo aur saade cheeni ke danon se bacho. Time khatam hone se pehle kam se kam 12 peppermint candies ikatthi karo."
+  },
+  "days.1.activities.2.winText": {
+   "h": "0ed3db7cc9bd",
+   "t": "Group machine ki feed test karne ke liye kaafi peppermint pieces pakad leta hai aur saadi cheeni baad ke liye chhod deta hai."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "2ee3f0042277",
+   "t": "Do players ke liye, girne ki raftaar thodi kam karo aur 15 extra seconds do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "1cdd850623ef",
+   "t": "Chhe players ke liye, do catching teams banao aur round ko 10 seconds chhota karo."
+  },
+  "days.1.activities.2.why": {
+   "h": "d0bed50cc5b8",
+   "t": "Peppermint ka feed test karna hai, aur busy hopper se dekhna ek lively tareeka hai ki works kitna handle kar sakta hai."
+  },
+  "days.2.title": {
+   "h": "81b81c981c97",
+   "t": "Chaar Swirls"
+  },
+  "days.2.locationName": {
+   "h": "12545457983f",
+   "t": "The Candy Works Calibration Loft"
+  },
+  "days.2.event": {
+   "h": "79767af686fb",
+   "t": "Shaam dhalne par, calibration loft ki gol unchi khidkiyon se amber roshni chamakti hai, aur paala sheeshe ko lace jaisa bana deta hai. Stripe machine ke upar chaar copper chimes latakti hain, har ek par alag swirl bana hai; hawa jab unhe hilaati hai, toh woh ek pattern mein bajti hain jise Moss pehchaan leta hai. “Yeh machine ki purani dhun hai,” woh kehta hai, “waise pehle iske manners behtar the.”"
+  },
+  "days.2.recap": {
+   "h": "0c411df10609",
+   "t": "Candy works mein, tumhare doston ko reservoir gayab mila aur pata chala ki naya dye daalne se pehle machine ki dekhbhaal zaroori hai. Baad mein Moss reservoir le aaya, lekin uski tooti seal par abhi bhi kaam karna baaki tha."
+  },
+  "days.2.goal": {
+   "h": "95b97feb7d76",
+   "t": "Loft ki chimes, diagrams aur machine ke parts ka use karke calibration plan ko sahi order mein lagao."
+  },
+  "days.2.clue": {
+   "h": "853ba4d7da97",
+   "t": "Machine ke chaar numbered diagrams, baar-baar bajta chime pattern, aur milte-julte parts sahi calibration order dikhate hain. Gayab reservoir ko uski tooti seal bachane ke liye nikala gaya tha, dye chhupane ya kharab karne ke liye nahi."
+  },
+  "days.2.twist": {
+   "h": "45ef1650b20e",
+   "t": "Juniper workshop ke kinaare ek saaf, khaali dye jar dhoondhti hai aur use yaad aata hai ki usne Moss ko reservoir le jaate dekha tha. Jar par Peppermint Hills ka ek purana nishaan hai: dye ki cheezein wahin se aati hain, aur wahan ke rakhwaale sirf permission milne par hi woh dete hain."
+  },
+  "days.2.vote.question": {
+   "h": "0839a79b99d4",
+   "t": "Gayab dye ke baare mein group ko kya karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "18171a5841ea",
+   "t": "Hill guardians se naya batch maango"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "bb1ea2262c33",
+   "t": "Juniper Peppermint Hills ki taraf sabse safe lantern raasta mark karti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "828b069dc35a",
+   "t": "Tooti seal repair ke liye Moss ko do"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "75a320b8c696",
+   "t": "Moss use dhyaan se lapetkar calibration ke baad fit karne ka vaada karta hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "6b7c5e1eb9db",
+   "t": "Khaali jar ko hilaao jab tak dye na aa jaaye"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "c339cb32a3d0",
+   "t": "Jar se badi satisfying khanak aati hai aur woh impressively khaali hi rehta hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "7c0bad5b5be4",
+   "t": "Calibration Chimes"
+  },
+  "days.2.activities.0.story": {
+   "h": "e212ee7b10bd",
+   "t": "Machine ke nishaan chaar chhoti chimes se match karte hain, aur purani dhun uske swirl gears ko jagane ki chaabi hai. Pattern aasaani se shuru hota hai, phir har round mein ek chime badh jaati hai."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "cb287798287a",
+   "t": "Badhta hua chime pattern suno aur use usi order mein dohrao. Chaar rounds poore karo, do chimes se shuru karke."
+  },
+  "days.2.activities.0.winText": {
+   "h": "566dbf7d0bfe",
+   "t": "Chimes ek steady chaar-note flourish ke saath jawaab deti hain, aur swirl gears aasaani se ghoomne lagte hain."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "1a8c6734f2d0",
+   "t": "Do players ke liye, teen rounds khelo aur shuruaati pattern do notes ka rakho."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "d0352f9d1af1",
+   "t": "Chhe players ke liye, har player ek round dohraane ki baari lega; paanch rounds khelo."
+  },
+  "days.2.activities.0.why": {
+   "h": "2bf8eb70b4df",
+   "t": "Chime pattern mein woh dhun hai jiske peeche machine ke swirl gears ko chalna hota hai."
+  },
+  "days.2.activities.1.title": {
+   "h": "f058d863a9f2",
+   "t": "Numbered Swirl Steps"
+  },
+  "days.2.activities.1.story": {
+   "h": "dda6381a48d7",
+   "t": "Moss calibration diagrams ko aate ki halki parat aur apne hi likhe ek chhote, maafi maangte note ke neeche dhoondhta hai. Har diagram par number hai; ye numbers batate hain ki machine ke swirl steps kis exact order mein set karne hain."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "e12bd132ee34",
+   "t": "Swirl diagrams ko unke calibration numbers ke order mein drag karo, pehle step se aakhri tak."
+  },
+  "days.2.activities.1.winText": {
+   "h": "a51dc026135d",
+   "t": "Diagrams step one se four tak line mein aa jaate hain, aur machine ki rhythm ab atakti nahi."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "6c2541153a35",
+   "t": "Do players ke liye, har diagram ka numbered kona zyada clearly dikhao."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "616a8f5a6cde",
+   "t": "Chhe players ke liye, teams mein baanto; har team do diagrams ko order kare, phir dono hisse jodo."
+  },
+  "days.2.activities.1.why": {
+   "h": "1ef71342064d",
+   "t": "Numbered diagrams ko order mein lagane se group ko kaam aane wala ek saaf calibration sequence milta hai."
+  },
+  "days.2.activities.1.data.prompt": {
+   "h": "4e49bc1a3188",
+   "t": "Numbered calibration steps ko ascending order mein lagao, step 1 se step 4 tak."
+  },
+  "days.2.activities.2.title": {
+   "h": "08819c1c0a9c",
+   "t": "Perfect Stripe ke Parts"
+  },
+  "days.2.activities.2.story": {
+   "h": "43c5b508aebc",
+   "t": "Machine ke chaar pieces pehle decorative lagte hain, jab tak tum notice nahi karte ki har piece ek khaas swirl mark mein kitni perfectly fit hota hai. Moss unhe velvet kapde par sajaata hai, phir sabko chetavani deta hai ki brass gear ko dobara uske lunch tin ke saath pair na karein."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "e6b80bd21cfd",
+   "t": "Machine ke har part ko uske kaam ka varnan karne wale unique swirl-pattern clue se match karo."
+  },
+  "days.2.activities.2.winText": {
+   "h": "037ab626e653",
+   "t": "Gear, guide, seal aur feed wheel sab apne sahi partners ke saath match ho jaate hain, aur calibration plan poora ho jaata hai."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "ce9fcb5b1abe",
+   "t": "Do players ke liye, misaal ke taur par ek sahi match dikhao."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "fc389c3c0fc6",
+   "t": "Chhe players ke liye, group ke chaaron parts match karne se pehle har player pair ko jaanchne ke liye ek part do."
+  },
+  "days.2.activities.2.why": {
+   "h": "57b1cab4638a",
+   "t": "Har part ko uske kaam se match karne par tumhare doston ko samajh aata hai ki stripe machine kaise judi hai."
+  },
+  "days.2.activities.2.data.theme": {
+   "h": "aa008c0eff65",
+   "t": "Machine ke parts aur unke alag-alag calibration functions"
+  },
+  "days.2.activities.2.data.pairs.0.a": {
+   "h": "081add2d3e5a",
+   "t": "Brass gear"
+  },
+  "days.2.activities.2.data.pairs.0.b": {
+   "h": "c43bb62b6916",
+   "t": "Crossing spiral: ghoomne ki motion aage pahunchata hai"
+  },
+  "days.2.activities.2.data.pairs.1.a": {
+   "h": "c40918bdf93d",
+   "t": "Guide comb"
+  },
+  "days.2.activities.2.data.pairs.1.b": {
+   "h": "d89e9bc00b25",
+   "t": "Bahaar ki taraf chauda sweep: har stripe ko barabar doori par rakhta hai"
+  },
+  "days.2.activities.2.data.pairs.2.a": {
+   "h": "65f80002a52b",
+   "t": "Rubber seal"
+  },
+  "days.2.activities.2.data.pairs.2.b": {
+   "h": "9b3a6bdb8d49",
+   "t": "Andar ki taraf chhota curl: reservoir par dye ko leak hone se rokta hai"
+  },
+  "days.2.activities.2.data.pairs.3.a": {
+   "h": "5a782d971d9d",
+   "t": "Feed wheel"
+  },
+  "days.2.activities.2.data.pairs.3.b": {
+   "h": "c80c511a7be8",
+   "t": "Upar uthta double curl: candy cane ko do stripe passes se roll karta hai"
+  },
+  "days.3.title": {
+   "h": "c7519f97a566",
+   "t": "Pahadi Apna Rang Baantti Hai"
+  },
+  "days.3.locationName": {
+   "h": "ec8567fea58d",
+   "t": "Peppermint Hills"
+  },
+  "days.3.event": {
+   "h": "6d7c2be69bb7",
+   "t": "Raasta peppermint ki khushboo wale pine ke pedon ke beech chadhta hai, jahan barf shaakhon par naram topiyon ki tarah jami hai aur lanterns neeli dori se jhool rahe hain. Pahadi ki choti par, aurora ke neeche frostberries chamak rahe hain, aur peppermint ke patton ke paas ek chashma bubulata hai. Nim barf ke dher se chahakta hai, phir sakhti se ek sign ki taraf ishara karta hai: “Sirf utna hi lo jitni tumhe zaroorat hai—aur pyaar se maango.”"
+  },
+  "days.3.recap": {
+   "h": "9b7d1b99faee",
+   "t": "Calibration loft mein, tumhare doston ne chimes, numbered diagrams, aur machine ke parts ka use karke swirl ka order samjha. Phir Juniper ne unhe Peppermint Hills ki taraf bheja, jahan dye ke ingredients permission lekar mil sakte the."
+  },
+  "days.3.goal": {
+   "h": "3155e3c95c9b",
+   "t": "Ek saaf jar dhoondo, pahadi ke dye ingredients taiyaar karo, aur guardians se izzat se maango."
+  },
+  "days.3.clue": {
+   "h": "ac95cdb0d9a2",
+   "t": "Dye peppermint leaves, frostberries, aur saaf spring water se banti hai. Group ke izzat se maangne ke baad guardians fair ke liye kaafi saari cheezein baantte hain, aur jar ab calibrated machine ke liye taiyaar hai."
+  },
+  "days.3.twist": {
+   "h": "d463621cf5dd",
+   "t": "Ek tez hawa se lanterns jhoolne lagte hain aur fresh dye jar ladkhadata hua snowdrift ki taraf badhta hai. Nim use apne dono panjon se pakad leta hai aur dhakkanon ke baare mein chhota sa lecture deta hai; jar safe hai, par kal machine chalane ke liye group ko ek steady beat chahiye hoga."
+  },
+  "days.3.vote.question": {
+   "h": "def431dfbb7d",
+   "t": "Group ko dye wapas town kaise le jaana chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "e8fc647d0477",
+   "t": "Jar ko band rakho aur lantern path se jao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "7e356310c22b",
+   "t": "Dye safely pahunch jaati hai, aur guardians group ko ek extra lantern dete hain."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "1e5340b12c02",
+   "t": "Moss se kaho ki woh dono haathon se uthaye"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "a5acba80c7e5",
+   "t": "Moss sanjeedgi se jar ko aise pakadta hai jaise woh ek bahut chhota, bahut zaroori orchestra ho."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "7d7e81b9c064",
+   "t": "Jar ko Nim ke button den mein rakho"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "a2a3cd632bc3",
+   "t": "Nim naraaz hokar chahakta hai aur theek ek button ko doosri jagah rakh deta hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "b46cf9d8e920",
+   "t": "Dye Jar Ki Khudai"
+  },
+  "days.3.activities.0.story": {
+   "h": "a096c729d993",
+   "t": "Pahadi ke guardians ne saaf jars ko thanda rakhne ke liye barf ke neeche daba diya hai. Aurora ke neeche barfeeli dhaariyan chamakti hain, par kuch sakht ice patches ki wajah se laparwahi se khodna bahut thanda kaam hai."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "3cc7f9309d6c",
+   "t": "Dye jar ka khazana dhoondhne ke liye grid par snow tiles tap karo aur barfeele khatron se bacho. Khatam karne ke liye nishaan wala jar dhoondo."
+  },
+  "days.3.activities.0.winText": {
+   "h": "00158fb0e3b3",
+   "t": "Tumhe barf ke neeche safely rakha hua ek saaf glass dye jar milta hai."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "5d3621e4828b",
+   "t": "Do players ke liye, grid ko paanch by paanch karo aur ek safe padosi tile reveal karo."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "c71defeb08dc",
+   "t": "Chhe players ke liye, saat-by-saat grid use karo aur do teams ko alag sections mein khodne do."
+  },
+  "days.3.activities.0.why": {
+   "h": "53486b004f73",
+   "t": "Group ko pahadi ke ingredients safely Hearthglow wapas le jaane ke liye ek saaf container chahiye."
+  },
+  "days.3.activities.0.data.treasureName": {
+   "h": "087fc67b867e",
+   "t": "Saaf red dye jar"
+  },
+  "days.3.activities.1.title": {
+   "h": "64bded27423f",
+   "t": "Red Dye Ki Recipe"
+  },
+  "days.3.activities.1.story": {
+   "h": "1a221b8c209e",
+   "t": "Nim ka clue bubulate spring ke paas ek chikne patthar par khuracha hua hai. Sahi ingredients haath badhaate hi mil jaayenge, jabki kuch lalchaane wali berries aur chamakdaar cheezon ka dye pot mein koi kaam nahi."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "ee9899b084b8",
+   "t": "Chamkeela red peppermint dye banane ke liye clue mein bataye gaye ingredients chuno. Clue mein jin ingredients ka zikr hai, sirf unhi ko select karo."
+  },
+  "days.3.activities.1.winText": {
+   "h": "18ad2c94f1f1",
+   "t": "Peppermint leaves, frostberries, aur saaf spring water se chamkeela berry-red dye banta hai."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "954844fd509a",
+   "t": "Do players ke liye, ek galat ingredient hata do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "6cf3bb83e10b",
+   "t": "Chhe players ke liye, har pair se ek ingredient chunwao aur submit karne se pehle apni choice samjhaane ko kaho."
+  },
+  "days.3.activities.1.why": {
+   "h": "546ee802c1b7",
+   "t": "Sahi local ingredients chunne se tumhare dost town ke candy canes ke liye munasib dye taiyaar kar paate hain."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "80842d250c63",
+   "t": "Pahadi ke patthar par likha hai: “Aisa red banane ke liye jo tika rahe, thandi khushboo ke liye mint leaves lo, rang ke liye frostberries, aur dono ko saath laane ke liye spring ka saaf paani.”"
+  },
+  "days.3.activities.1.data.clue": {
+   "h": "95b72a856fbb",
+   "t": "Zikr kiye gaye teen ingredients chuno: mint leaves, frostberries, aur spring water."
+  },
+  "days.3.activities.2.title": {
+   "h": "e78fda8d6264",
+   "t": "Pahadi Ke Guardians Ke Naam Ek Toast"
+  },
+  "days.3.activities.2.story": {
+   "h": "f300029c771c",
+   "t": "Guardians ek lantern se saje pine ke ped ke neeche ikattha hote hain, apne panje garam mittens mein chhupaye sunte hue. Nim kehta hai ki agar group sirf zaroorat bhar lene ki khushi bhari aur izzatdaar wajah bata sake, toh woh town ke liye kaafi dye baant denge."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "b4c7f4e35412",
+   "t": "12+ words mein: guardians ko thanks kaho, batao ki dye town fair ke liye hai, aur vaada karo ki sirf utna hi loge jitni tumhe zaroorat hai."
+  },
+  "days.3.activities.2.winText": {
+   "h": "2d0afd02124a",
+   "t": "Tumhari pyaari si request par guardians haan mein sir hilaate hain, dye ka ek naya jar dete hain, aur Nim khushi se ek chhoti si cheep karta hai."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "8504fb64d05b",
+   "t": "Do players ke liye, ek shared sentence likhne do aur thoda extra writing time do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "5e265300613c",
+   "t": "Chhe players ke liye, har player group ki request mein ek phrase add kare."
+  },
+  "days.3.activities.2.why": {
+   "h": "80755f58c413",
+   "t": "Guardians ki permission zaroori hai, kyunki pahadi ke resources sab mil-baantkar aur sambhaal ke use karte hain, bas jama nahi karte."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "3ff7ec192342",
+   "t": "Peppermint Hills ke guardians se Hearthglow Christmas Fair ke liye dye share karne ki pyaari si request likho."
+  },
+  "days.3.activities.2.data.criteria": {
+   "h": "4c2e0bcc3787",
+   "t": "Guardians ko thanks kehne, town ko dye kyun chahiye yeh saaf batane, sirf zaroorat jitna lene ka promise karne, aur cheerful, friendly tone rakhne par achhe points do."
+  },
+  "days.4.title": {
+   "h": "ed33333c1e05",
+   "t": "Stripe Wapas Aati Hai"
+  },
+  "days.4.locationName": {
+   "h": "64c99eea6b55",
+   "t": "Hearthglow Christmas Fair"
+  },
+  "days.4.event": {
+   "h": "1549b647aa80",
+   "t": "Fair ke striped awnings par barf ki halki parat jamti hai, aur dost hall ko lantern ki roshni, music aur hot cocoa ki khushboo se bhar dete hain. Moss repaired seal fit karta hai, group chamakdar peppermint dye andar daalta hai, aur machine town ke chant ke saath ghoomne lagti hai. Taazi safed candy canes par laal spirals ubhar aati hain, aur Pippa pehli wali ko “itni sundar ki isse kuch bhi stir karna gunaah hoga—shayad aur cocoa ko chhodkar” kehti hai."
+  },
+  "days.4.recap": {
+   "h": "19366081783a",
+   "t": "Peppermint Hills par tumhare doston ne dye ke ingredients dhoondhe aur guardians se fair ke liye kaafi dye share karne ko kaha. Hilta hua jar dekhkar wapas ka safar aur bhi dhyaan se sambhaalne laayak laga."
+  },
+  "days.4.goal": {
+   "h": "314da5349b7d",
+   "t": "Fair ko stripe machine ke ird-gird jama karo aur ek cheerful final candy-cane display taiyaar karo."
+  },
+  "days.4.clue": {
+   "h": "7a0265030673",
+   "t": "Mystery solve ho gayi: Moss ne dye reservoir uski cracked seal ko bachane ke liye nikaala tha, phir note chhodna bhool gaya. Machine dobara calibrate ho gayi aur pahadi ke guardians ke ingredients se taazi dye ban gayi, toh fair ke bilkul waqt par stripes wapas aa gayin."
+  },
+  "days.4.twist": {
+   "h": "fed2778d3fe6",
+   "t": "Pehli taazi candy cane Moss ko di jaati hai. Woh use dhyaan se dekhta hai aur kehta hai, “Achha, yeh stripe toh kaafi kaam ki hai.” Pippa turant use cocoa stirrer bana leti hai, aur dost baaki canes baantne lagte hain toh poora hall hans padta hai."
+  },
+  "days.4.vote.question": {
+   "h": "736f66e02941",
+   "t": "Group ko candy-cane batch wapas aane ki khushi kaise manani chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "c4090ab91cbe",
+   "t": "Fair mein sabko candy canes baanto"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "ae2eee194d36",
+   "t": "Dost aur padosi jhoolte lanterns ke neeche taaza batch mil-baantkar khaate hain."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "1dc41bac5e08",
+   "t": "Workshop display ke liye ek cane bacha lo"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "8bd688a3a687",
+   "t": "Pehli striped cane ko machine ke paas ek chhote glass case mein rakh diya jaata hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "e17bbe35aaa3",
+   "t": "Har cane ko cocoa stirrer ki tarah use karo"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "d764a764e7bb",
+   "t": "Cocoa mazedaar pepperminty ho jaata hai, lekin display table achanak khaali ho jaati hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "840e80fcf0b4",
+   "t": "Fairground Candy Chant"
+  },
+  "days.4.activities.0.story": {
+   "h": "553551c9456f",
+   "t": "Restored stripe machine fair ke chant ki taal par har candy cane par stripes chhaapti hai, townsfolk saath mein taali bajaate hain aur lantern upar jhoolte hain. Taps ko barabar rakho taaki laal stripes saaf baithein."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "d51e668feba3",
+   "t": "Naam wale chant ke saath tap karo aur uske 12 beats mein se kam se kam 10 hit karo. Sabse mazboot beats har doosri count par aate hain."
+  },
+  "days.4.activities.0.winText": {
+   "h": "9c1a51a3ea54",
+   "t": "Fair chant mein shaamil hota hai aur machine taazi batch par ek saaf, chamakdar spiral chhaap deti hai."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "ec37966a92bf",
+   "t": "Do players ke liye chant ko thoda dheema karo aur aath sahi taps zaroori rakho."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "880cd2b09380",
+   "t": "Chhe players ke liye chant ko do tapping teams mein baanto aur original tempo rakho."
+  },
+  "days.4.activities.0.why": {
+   "h": "9f2940bd369a",
+   "t": "Fair ka chant machine aur uske helpers ko kaam karne ke liye ek joshila rhythm deta hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "1139eea4125b",
+   "t": "Laal aur safed, achhe dost milte hain; peppermint beat par ghoomti hai!"
+  },
+  "days.4.activities.1.title": {
+   "h": "0c8e9c571000",
+   "t": "Fair Se Guzarti Cane"
+  },
+  "days.4.activities.1.story": {
+   "h": "ba5ec8ce6f12",
+   "t": "Ek taazi striped candy cane display tray se aaraam se ludhak kar fairground ke chhote service maze mein chali jaati hai. Use koi khatra nahi—bas bachchon ke dekhne se pehle handout table tak pahunchne ki poori zid hai."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "7e305b5257ad",
+   "t": "Candy cane ko fairground maze ke khule raaston se townsfolk ke handout table tak le jao."
+  },
+  "days.4.activities.1.winText": {
+   "h": "16e56fabda06",
+   "t": "Striped cane handout table tak pahunchti hai, jahan Pippa use town ki taazi batch mein rakh deti hai."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "fd0723b99be9",
+   "t": "Do players ke liye kam turns wala chhota maze use karo."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "73e8bd19247c",
+   "t": "Chhe players ke liye, paths jodne se pehle har player ko route ka ek section control karne do."
+  },
+  "days.4.activities.1.why": {
+   "h": "de98123aa985",
+   "t": "Taazi cane ko fair ke andar raasta dikhane se workshop ki mehnat aur intezaar karte townsfolk ke beech ka rishta judta hai."
+  },
+  "days.4.activities.1.data.goalName": {
+   "h": "6beca530d4c5",
+   "t": "Christmas fair ka handout table"
+  },
+  "days.4.activities.2.title": {
+   "h": "e4314d4b7232",
+   "t": "Fair Ki Aakhri Candy Cane"
+  },
+  "days.4.activities.2.story": {
+   "h": "aeb1255989b6",
+   "t": "Aakhri cane fair ke final display ke liye bacha kar rakhi gayi hai, jahan har koi uske design mein ek chhota sa touch add kar sakta hai. Artist ki table par sugar ki dhool jami hai, aur laal dye ka chhota jar lantern ki roshni pakad raha hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "2f544f89474b",
+   "t": "Ek candy cane banao jiska base saaf safed ho aur us par chamakdar laal spiral stripes hon. Kam se kam teen saaf dikhne wale stripe bands aur ek muda hua hook zaroor banao."
+  },
+  "days.4.activities.2.winText": {
+   "h": "1d1d30e868ac",
+   "t": "Tumhari cheerful striped cane display ko poora karti hai, aur town doston aur padosiyon ko taaza batch baantna shuru kar deta hai."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "d15fde529987",
+   "t": "Do players ke liye, milkar ek shared cane banao."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "5440ff019fdc",
+   "t": "Chhe players ke liye, har player shared final design mein ek feature add karta hai."
+  },
+  "days.4.activities.2.why": {
+   "h": "7f648696cf6a",
+   "t": "Aakhri display cane se group ko fair ke liye apna festive touch add karne ka mauka milta hai."
+  },
+  "days.4.activities.2.data.subject": {
+   "h": "e66ddd1ec005",
+   "t": "Abhi-abhi stripes wali peppermint candy cane"
+  },
+  "days.4.activities.2.data.features.0": {
+   "h": "b52a14117cb6",
+   "t": "Pehchaan mein aane wala curved candy-cane hook"
+  },
+  "days.4.activities.2.data.features.1": {
+   "h": "8fe8af7beb7b",
+   "t": "Safed candy base"
+  },
+  "days.4.activities.2.data.features.2": {
+   "h": "d044eac9cc20",
+   "t": "Chamkile laal spiral stripes"
+  },
+  "days.4.activities.2.data.features.3": {
+   "h": "d09e7b256bfc",
+   "t": "Kam se kam teen alag stripe bands"
+  },
+  "days.4.activities.2.data.features.4": {
+   "h": "aca0cd58c1a3",
+   "t": "Khushnuma Christmas-fair decor ya presentation"
+  },
+  "finale.winText": {
+   "h": "a45a3139d8d9",
+   "t": "Fair Cheer 70 ya usse zyada ho aur kam se kam 9 Stripe Clues hon, toh machine candy canes ke naye batch par chamkile laal spirals stamp karti hai. Dost unhe lantern ki roshni se jagmagate Christmas fair mein le jaate hain, jahan har padosi ko ek milti hai aur Moss ki repaired machine ko khade hokar taaliyan milti hain—saath mein ek bahut chhota, bahut chipchipa bow bhi."
+  },
+  "finale.softLoseText": {
+   "h": "28e0ca3f98a7",
+   "t": "Group ke paas waqt kam pad jaata hai, toh Pippa aur dost saada safed canes ke saath kuch abhi-abhi stripes wali canes bhi baant dete hain. Sabko phir bhi cocoa milta hai, pahadi guardians agle saal ek aur dye jar dene ka vaada karte hain, aur Moss machine par ek bahut bada note pin karta hai: “RESERVOIR KAHAN HAI, LIKH KAR RAKHO.”"
+  },
+  "rewards.0": {
+   "h": "8080ed8c6e2d",
+   "t": "Peppermint Sleuth muffler"
+  },
+  "rewards.1": {
+   "h": "407b64efcabb",
+   "t": "Shared cottage ke liye lantern ki roshni mein candy-cane display"
+  },
+  "rewards.2": {
+   "h": "d2b5549f445f",
+   "t": "‘Useful Clunk’ workshop emote"
+  },
+  "rewards.3": {
+   "h": "bfbf8452ec59",
+   "t": "Hearthglow Fair group portrait frame"
+  }
+ }
+}

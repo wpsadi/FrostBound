@@ -1,0 +1,802 @@
+{
+  "id": 45,
+  "title": "The Case of the Missing Lucky Boots",
+  "theme": "light",
+  "tagline": "A trail of prints, one very small bed, and a Christmas party in need of its host’s favourite boots.",
+  "setting": {
+    "name": "Pinebell Village",
+    "description": "A snug mountain village where friends celebrate Christmas together beneath pine garlands and lanterns. Every year, host Rowan Vale wears his old red snow boots to lead the first cheerful walk to the village feast."
+  },
+  "hook": "On the morning of the Christmas gathering, Rowan’s lucky red snow boots vanish from the cottage entryway—leaving only a square of dry floor and a suspiciously cheerful pawprint. Without them, Rowan refuses to lead the friends’ traditional boot-stomp procession to the feast. Five days remain to follow the prints, untangle a tangle of innocent secrets, and find out who has been borrowing the boots. The answer is smaller, furrier, and far more pleased with its new bed than anyone expects.",
+  "premise": {
+    "who": "You and your friends are gathered in Pinebell Village to celebrate Christmas and lead its traditional boot-stomp procession to the feast. But Rowan Vale’s lucky red boots are missing, and five days of village-wide sleuthing begin over cocoa and cinnamon rolls.",
+    "stakes": "Without Rowan’s boots, the procession that starts the friends’ Christmas feast cannot go ahead as planned. The longer the search takes, the more the village’s warm, cheerful tradition is left waiting.",
+    "goal": "Use the five days to follow the trail, compare what the villagers know, and bring the friends together for a cosy Christmas celebration. Help Rowan and the village feel ready for the procession, too."
+  },
+  "cast": [
+    {
+      "name": "Juniper",
+      "who": "Across the lane, Juniper watches Rowan’s porch from behind a frosted window, knitting so briskly her needles click like castanets."
+    }
+  ],
+  "palette": {
+    "sky": "#B9D6E8",
+    "accent": "#B94637",
+    "glow": "#F2C66D"
+  },
+  "meter": {
+    "name": "Christmas Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Trail Tokens",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-keen-eyed-friend",
+      "name": "The Keen-Eyed Friend",
+      "ability": "Once each day, spot one extra detail in any activity for free.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who love noticing the one crumb nobody else saw.",
+      "storyRole": "You’re the friend who spots the odd crumb, crooked stitch, or detail everyone else walked past. In a village trail full of prints and clutter, that careful eye can keep the group’s search on course."
+    },
+    {
+      "id": "the-friendly-gossip",
+      "name": "The Friendly Gossip",
+      "ability": "Ask three extra questions of NPCs each day.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who can coax a story out of even a shy shopkeeper.",
+      "storyRole": "You’re the group’s easy conversationalist, the one who can make a shopkeeper feel more like a neighbour than a witness. Your knack for keeping a chat warm may help the friends hear the useful parts of a busy Christmas day."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once each day, take a cosy break that restores 10 Christmas Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the whole group warm, steady, and smiling.",
+      "storyRole": "You’re the friend who notices when cold fingers and tired faces need a mug and a minute. A cosy pause keeps the group cheerful enough to follow the trail without turning the search into a snow-soaked grumble."
+    },
+    {
+      "id": "the-memory-maker",
+      "name": "The Memory Maker",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like keeping the evidence tidy and close at hand.",
+      "storyRole": "You’re the friend who saves a note, sketch, or little clue before it gets lost beneath scarves and cocoa cups. Your tidy shared record helps everyone keep the village’s winding trail straight."
+    },
+    {
+      "id": "the-rhythm-raiser",
+      "name": "The Rhythm Raiser",
+      "ability": "Double the meter reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players with quick hands and a good sense of the beat.",
+      "storyRole": "You’re the friend who can find a beat on a biscuit tin and get everyone tapping along. That cheerful sense of rhythm suits a search that ends with a Christmas procession to practise."
+    },
+    {
+      "id": "the-little-trailblazer",
+      "name": "The Little Trailblazer",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy a careful search and a brisk walk.",
+      "storyRole": "You’re the group’s careful scout, happy to check the corners and lead a brisk walk between village stops. Your steady eye and sense of direction matter when the trail weaves through Pinebell’s snow and busy lanes."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "rowan-vale",
+      "name": "Rowan Vale",
+      "title": "Christmas host and keeper of the lucky boots",
+      "personality": "Warm, theatrical, and sentimental about traditions; gets flour on his nose while baking.",
+      "speechStyle": "Makes grand announcements, then undercuts them with a sheepish chuckle.",
+      "knowledge": "The boots were on the entryway mat before the first kettle boiled. The porch latch sticks, so anyone leaving through it must lift it twice.",
+      "secret": "He has been secretly practising a new, extremely wobbly boot-stomp dance for the party.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Rowan Vale hosts Pinebell’s Christmas gathering and has welcomed you and your friends into his cinnamon-warm cottage. Flour on his nose is practically part of his grand announcements, which usually end in a sheepish chuckle.",
+      "wants": "He wants the village’s Christmas traditions to bring everyone together for a cheerful feast.",
+      "look": {
+        "kind": "human",
+        "primary": "#B94637",
+        "secondary": "#315C43",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mira-bell",
+      "name": "Mira Bell",
+      "title": "Market baker",
+      "personality": "Cheerful, sharp-eyed, and incapable of letting a pastry cool without commenting on it.",
+      "speechStyle": "Uses baking comparisons: “That story’s a little underdone.”",
+      "knowledge": "A pair of broad boot prints passed her stall, but they were not Rowan’s size. She saw no matching prints returning.",
+      "secret": "She burned the first batch of cinnamon stars and hid the evidence in her flour bin.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, baker Mira Bell greets you and your friends with bright smiles and opinions on every pastry’s proper cooling time. If a story sounds unfinished, she’ll call it “a little underdone” before offering another cinnamon star.",
+      "wants": "She wants her market treats to make the Christmas gathering delicious and is hoping every batch comes out just right.",
+      "look": {
+        "kind": "human",
+        "primary": "#E4A34A",
+        "secondary": "#7D352E",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tovin-reed",
+      "name": "Tovin Reed",
+      "title": "Village cobbler",
+      "personality": "Methodical, kind, and delighted by any excuse to discuss soles.",
+      "speechStyle": "Speaks in precise measurements and pauses to polish his spectacles.",
+      "knowledge": "The prints by the green are size eleven, with a shallow crescent nick in the left heel. Rowan’s boots have that exact nick.",
+      "secret": "He has been repairing a squeaky boot for Mira and has not told her it squeaks louder now.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pinebell’s methodical cobbler, Tovin Reed, knows the friends from around the village and is happiest when discussing soles. He pauses to polish his spectacles before delivering measurements as precise as a ruler’s edge.",
+      "wants": "He wants the village’s winter footwear to be comfortable and sturdy for the Christmas festivities.",
+      "look": {
+        "kind": "human",
+        "primary": "#527A8B",
+        "secondary": "#D6C49C",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Puppy with a talent for finding warm places",
+      "personality": "Affectionate, curious, and deeply proud of every stick, mitten, and boot he discovers.",
+      "speechStyle": "Communicates in tail thumps, tiny sneezes, and a very earnest “woof.”",
+      "knowledge": "His muddy pawprints lead from the woodshed to a nest of straw and blanket scraps. He has no idea the boots are special.",
+      "secret": "He has stashed one of Rowan’s mittens under the market bench, where it makes an excellent pillow.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip is the affectionate puppy you and your friends meet around the village, always pleased to find a stick, mitten, or particularly snug corner. His introductions come in tail thumps, tiny sneezes, and one very earnest “woof.”",
+      "wants": "He wants a warm place to curl up and is delighted whenever something soft or interesting turns up.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C58C56",
+        "secondary": "#F1D4A4",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "nell-frost",
+      "name": "Nell Frost",
+      "title": "Lantern mender and woodshed keeper",
+      "personality": "Quietly funny, practical, and always carrying a pocket full of buttons.",
+      "speechStyle": "Keeps sentences short; follows a dry observation with a tiny smile.",
+      "knowledge": "The woodshed door was left ajar on the night the boots disappeared. A folded blanket was missing from her repair basket.",
+      "secret": "She has been mending Pip’s little blanket and leaving it near the shed so he can nap out of the wind.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Lantern mender and woodshed keeper Nell Frost knows you and your friends from around Pinebell. She carries a pocketful of buttons, keeps her sentences short, and lets a tiny smile do the punchline’s work.",
+      "wants": "She wants the lanterns glowing and the village snug for its Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#56734D",
+        "secondary": "#C6B9A6",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jolly Jinglebug",
+    "pranks": [
+      "Moves one harmless mitten to the top of a lantern post, where it looks like a tiny flag.",
+      "Swaps two cocoa mugs so their painted names are on the wrong handles.",
+      "Leaves a trail of paper pawprints that ends at a very unimpressed snowman."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Boot Mat",
+      "zone": "cottage",
+      "locationName": "Rowan’s Cinnamon-Warm Entryway",
+      "ambience": "morning",
+      "event": "Frost feathers the cottage windows while cinnamon rolls cool on the sill, filling the entryway with a sweet, buttery smell. Rowan opens the door to begin the Christmas boot-stomp procession—and finds his lucky red snow boots gone, with one tiny pawprint stamped in the dust.",
+      "goal": "Search Rowan’s entryway and learn where the boot trail begins.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Entryway Search",
+          "kind": "hidden",
+          "story": "Scarves droop from pegs, a lantern sways in the draft, and the boot mat is surrounded by the usual cheerful clutter. Search carefully for the little objects that might tell where Rowan’s boots went.",
+          "instructions": "Find the five named objects hidden among the entryway clutter. The group wins when all five are highlighted.",
+          "winText": "Find the note, bell, mitten, key, and pawprint.",
+          "scale2": "For 2 players, reveal one extra object highlight and allow a slower search timer.",
+          "scale6": "For 6 players, divide the room into search zones and add three harmless clutter objects.",
+          "meterReward": 10,
+          "why": "The entryway’s jumble may hold small details that help the friends understand how the search should begin.",
+          "data": {
+            "room": "Rowan’s entryway",
+            "items": [
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "porch key",
+                "asset": "key"
+              },
+              {
+                "name": "tiny pawprint token",
+                "asset": "pawprint"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Note Under the Mat",
+          "kind": "cipher",
+          "story": "A curl of paper is wedged beneath the mat, its edges damp with melted snow. Rowan insists he did not write it, though his floury thumbprint says otherwise.",
+          "instructions": "Decode the scrambled message using the hint, then enter the plaintext. The decoded words point to where the trail begins.",
+          "winText": "Decode the note to learn where the trail begins.",
+          "scale2": "For 2 players, provide the first decoded letter and allow one extra attempt.",
+          "scale6": "For 6 players, split the ciphertext into sections and let each pair solve one section.",
+          "meterReward": 12,
+          "why": "A paper scrap under the mat gives the friends a message to decipher before they follow the trail.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CHECK THE PORCH",
+            "hint": "Each letter has been shifted three places forward; shift it three places back."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Neighbour’s Boot Riddle",
+          "kind": "riddle",
+          "story": "Across the lane, old Juniper has been watching the porch through a frosted window, knitting so quickly her needles click like tiny castanets. She offers a riddle with a wink and a crumb of gingerbread.",
+          "instructions": "Type the answer to the riddle. The answer is something that falls from the sky and keeps every print made in it.",
+          "winText": "Name what Juniper’s riddle describes.",
+          "scale2": "For 2 players, Juniper gives a gentle hint after the first guess.",
+          "scale6": "For 6 players, take one guess from each pair before discussing the final answer.",
+          "meterReward": 8,
+          "why": "Juniper’s riddle turns the snowy porch into a neighbourly first stop in the search.",
+          "data": {
+            "riddle": "I fall without feet and cover the ground; / I keep every bootprint till sunshine comes round. / What am I?",
+            "answer": "snow",
+            "accept": [
+              "snow",
+              "the snow",
+              "fresh snow",
+              "snowfall"
+            ],
+            "hint": "It is already dusting the porch and collecting the prints."
+          }
+        }
+      ],
+      "clue": "The porch snow holds a small pawprint leading away from the mat. Beside it, Rowan finds a scrap of red wool caught on the latch: the missing boots were carried out through the porch, not taken through the cottage.",
+      "twist": "A sudden gust flings the porch door open and a paper pawprint sails into Rowan’s cocoa. He fishes it out, studies it, and says, “Well. At least this one’s washable.”",
+      "vote": {
+        "question": "How should the friends begin their search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the porch prints together",
+            "outcome": "The group keeps the trail clear and gains confidence from a careful start.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Rowan to reenact the boot-stomp dance",
+            "outcome": "Rowan performs with heroic enthusiasm and almost falls into the umbrella stand.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Search every coat pocket in the cottage",
+            "outcome": "The friends find three peppermints, a button, and no boots.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Prints Through the Market",
+      "zone": "market",
+      "locationName": "Bellwether Square and the Gingerbread Lanes",
+      "ambience": "afternoon",
+      "event": "Market lanterns swing over snowy stalls, and the air smells of toasted nuts, orange peel, and Mira’s fresh cinnamon stars. Prints weave between the bakery and the green: some broad, some tiny, and one unmistakably shaped like a puppy who has just discovered a paper bag.",
+      "recap": "Rowan found his lucky boots missing from the entryway, and a tiny pawprint marked the dusty mat. A note pointed towards the porch; there, the friends found a small print leading away and red wool caught on the latch.",
+      "goal": "Compare the market prints and follow the boot trail towards the green.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Whose Prints Are These?",
+          "kind": "match",
+          "story": "Mira has marked prints in the snow with little wooden flags, but the market is busy enough to make even a bootprint look like a dance step. Match each trail to the only maker whose size and shape fit.",
+          "instructions": "Drag each print description to its unique maker. Match all five pairs to win.",
+          "winText": "Match all five prints to their makers.",
+          "scale2": "For 2 players, display two matches at a time and keep completed pairs visible.",
+          "scale6": "For 6 players, split into three pairs; each pair matches a section, then the team checks the board together.",
+          "meterReward": 12,
+          "why": "Matching the market’s different prints helps the friends distinguish one trail from the busy snow around Mira’s stall.",
+          "data": {
+            "theme": "Market snowprints and their makers",
+            "pairs": [
+              {
+                "a": "broad size-eleven tread with a crescent nick in the left heel",
+                "b": "Rowan"
+              },
+              {
+                "a": "bootprint dusted with flour",
+                "b": "Mira"
+              },
+              {
+                "a": "neat size-nine print with cobbler’s hobnails",
+                "b": "Tovin"
+              },
+              {
+                "a": "tiny double pawprints",
+                "b": "Pip"
+              },
+              {
+                "a": "narrow print with a button-shaped heel",
+                "b": "Nell"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Trail to the Green",
+          "kind": "route",
+          "story": "A string of bootprints curls around the bakery’s warming vent, crosses the square, and slips between two garland-wrapped stalls. Beyond them, the prints point towards the village green.",
+          "instructions": "Rotate or slide the tiles to link the Market Bakery to the Village Green.",
+          "winText": "Connect the Market Bakery to the Village Green.",
+          "scale2": "For 2 players, provide one correctly oriented starting tile and allow extra time.",
+          "scale6": "For 6 players, divide the grid into three sections and assign a pair to each section; use a shorter timer.",
+          "meterReward": 15,
+          "why": "The winding route through the square gives the friends a way to follow the prints towards the village green.",
+          "data": {
+            "gridSize": 4,
+            "from": "Market Bakery",
+            "to": "Village Green"
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Paper Prints in the Snow",
+          "kind": "catch",
+          "story": "Mira’s paper bootprint markers have blown into the air and are tumbling past the stall awnings. Catch the red boot markers before the white snowflake cutouts hide the route.",
+          "instructions": "Catch 12 falling boot markers and avoid the snowflakes. You have 45 seconds.",
+          "winText": "Catch 12 boot markers before time runs out.",
+          "scale2": "For 2 players, the target is 8 catches and the timer is 60 seconds.",
+          "scale6": "For 6 players, split into two teams, raise the target to 18, and shorten the timer to 35 seconds.",
+          "meterReward": 14,
+          "why": "Catching the scattered paper markers helps the friends keep their attention on the trail through the market bustle.",
+          "data": {
+            "catchItem": "boot",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The matching trail is Rowan’s: size eleven, with a crescent nick in the left heel. Those prints continue towards the green, while Pip’s pawprints turn off towards the woodshed.",
+      "twist": "A paper print sticks to Mira’s apron. She squints at it and declares it “a very convincing pastry shape,” then tries to sell it for one peppermint.",
+      "vote": {
+        "question": "Where should the group check next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Rowan’s boot trail to the green",
+            "outcome": "The friends find the prints continue towards the village hall.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to sniff out the trail",
+            "outcome": "Pip sniffs a cinnamon bun, sits down, and is praised for excellent effort.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Search the bakery’s flour bins",
+            "outcome": "Mira produces a burnt star biscuit and says it was “meant to be rustic.”",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "A Hall Full of Footprints",
+      "zone": "hall",
+      "locationName": "Pinebell Village Hall",
+      "ambience": "dusk",
+      "event": "The village hall glows amber behind its frosted windows, with coats steaming gently on pegs and a long display of snowprints laid beneath the garlands. Tovin measures each print with a ruler, while Rowan tries not to look as if his boots have just been put on trial.",
+      "recap": "At the market, the friends compared prints and saw the boot trail continue towards the green, while smaller pawprints headed towards the woodshed. A paper print landed on Mira’s apron, which she briefly considered selling as pastry.",
+      "goal": "Use the hall’s print display to check the trail’s size and direction.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Smallest to Largest",
+          "kind": "sort",
+          "story": "Tovin has made a neat row of print cards; a tiny smear of cocoa on one corner is, according to him, “not evidence.” Put the suspects’ prints in order so the size-eleven trail stands out.",
+          "instructions": "Drag the print cards into order from smallest to largest, using the size label on each card.",
+          "winText": "Order all five print cards from smallest to largest.",
+          "scale2": "For 2 players, show the smallest and largest cards as anchors and allow extra time.",
+          "scale6": "For 6 players, assign one card to each player or pair and use a shorter team timer.",
+          "meterReward": 12,
+          "why": "Putting the print cards in order helps the friends compare the different makers’ tracks in one clear row.",
+          "data": {
+            "prompt": "Order the boot sizes from smallest to largest. The size is written on each print card.",
+            "items": [
+              "Pip’s pawprint: size 3",
+              "Nell’s print: size 5",
+              "Mira’s print: size 7",
+              "Tovin’s print: size 9",
+              "Rowan’s print: size 11"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Footprint Fact Check",
+          "kind": "quiz",
+          "story": "A chalkboard quiz has appeared beside the print display, written in Tovin’s tidy handwriting. He claims the questions are “an efficient way to avoid speculation,” although he has drawn a tiny boot in the corner.",
+          "instructions": "Answer the four questions using the prints and witness clues gathered so far. Choose one answer for each question.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "For 2 players, offer one hint after each incorrect answer and set the pass ratio to 0.5.",
+          "scale6": "For 6 players, split into two quiz teams and require a quick consensus; keep the pass ratio at 0.75.",
+          "meterReward": 15,
+          "why": "Tovin’s print questions bring the friends’ observations together before they continue the search.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which print has the crescent nick in its left heel?",
+                "options": [
+                  "Mira’s",
+                  "Tovin’s",
+                  "Rowan’s",
+                  "Nell’s"
+                ],
+                "answer": 2,
+                "explain": "Tovin measured Rowan’s size-eleven print and identified the crescent nick."
+              },
+              {
+                "q": "What size are the prints that continue towards the green?",
+                "options": [
+                  "Size 5",
+                  "Size 7",
+                  "Size 9",
+                  "Size 11"
+                ],
+                "answer": 3,
+                "explain": "The trail to the green matches Rowan’s size-eleven boots."
+              },
+              {
+                "q": "Which trail turns towards the woodshed?",
+                "options": [
+                  "Pip’s pawprints",
+                  "Mira’s floury prints",
+                  "Tovin’s crescent-nicked prints",
+                  "Nell’s narrow prints"
+                ],
+                "answer": 0,
+                "explain": "Pip’s tiny pawprints leave the market trail and head towards the woodshed."
+              },
+              {
+                "q": "What did Rowan find caught on the porch latch?",
+                "options": [
+                  "A brass bell",
+                  "A scrap of red wool",
+                  "A floury thumbprint",
+                  "A paper star"
+                ],
+                "answer": 1,
+                "explain": "A scrap of red wool on the latch showed the boots were carried out through the porch."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Count the Matching Strides",
+          "kind": "count",
+          "story": "A patch of snow has been carefully carried into the hall on a tray, protected from melting by a ring of ice. Count the prints made by the one trail that matches Rowan’s size and nicked heel.",
+          "instructions": "Count only the matching size-eleven bootprints in the scene; ignore the small pawprint decoys. Enter the total.",
+          "winText": "The group’s count matches the real nicked bootprints.",
+          "scale2": "For 2 players, highlight the first matching print and show fewer decoys.",
+          "scale6": "For 6 players, split into three counting pairs and compare totals before entering an answer.",
+          "meterReward": 10,
+          "why": "Counting the matching strides helps the friends see how far the trail has carried them from the green.",
+          "data": {
+            "asset": "boot",
+            "decoy": "pawprint",
+            "question": "How many size-eleven bootprints have a crescent nick in the left heel?",
+            "answer": 9
+          }
+        }
+      ],
+      "clue": "Nine size-eleven prints with the left-heel crescent continue from the green towards the woodshed. Rowan’s boots were carried there; the smaller prints rule out Mira, Tovin, and Nell as the wearers of that trail.",
+      "twist": "Rowan demonstrates how he would carry the boots without leaving prints, immediately steps into a flour sack, and leaves two perfectly white boot-shaped smudges on the floor.",
+      "vote": {
+        "question": "What should the friends do before visiting the woodshed?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Nell about the shed and blanket",
+            "outcome": "Nell admits a folded blanket is missing and offers to help search.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tovin to measure Rowan’s boots again",
+            "outcome": "Tovin measures them twice and announces the same size with great satisfaction.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Accuse the village hall coat rack",
+            "outcome": "The coat rack remains silent and is cleared of suspicion.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Woodshed’s Cosy Secret",
+      "zone": "forest",
+      "locationName": "Lanternlit Fir Clearing",
+      "ambience": "fog",
+      "event": "Mist curls between the fir trunks, where lanterns make warm gold puddles on the snow. From the woodshed comes a soft snuffle, a tiny paw-scrape, and the unmistakable sound of someone—probably a puppy—snoring into a very large boot.",
+      "recap": "In the village hall, the friends compared print sizes and checked the details of the trail towards the woodshed. Rowan’s attempt to demonstrate a no-print carrying method ended with floury, boot-shaped smudges on the floor.",
+      "goal": "Check the woodshed and understand how its cosy corner fits into the search.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Three Stories and a Snuffle",
+          "kind": "fib",
+          "story": "Nell, Mira, and Tovin each explain what they know about the woodshed. One statement is a lie, and Pip’s clear pawprints make it possible to spot.",
+          "instructions": "Read the three statements and identify the one that cannot be true. Exactly one statement is false.",
+          "winText": "Choose the one statement the trail proves false.",
+          "scale2": "For 2 players, highlight the pawprint trail and allow one discussion hint.",
+          "scale6": "For 6 players, assign each suspect statement to a pair and vote on the contradiction.",
+          "meterReward": 15,
+          "why": "Comparing the villagers’ accounts with the woodshed trail helps the friends sort out what fits the scene.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Nell",
+                "statement": "Pip has never set paw near my woodshed—there’s no sign of him anywhere by it.",
+                "isLie": true
+              },
+              {
+                "name": "Mira",
+                "statement": "I saw Nell carry a folded blanket towards the shed.",
+                "isLie": false
+              },
+              {
+                "name": "Tovin",
+                "statement": "The size-eleven prints end at the woodshed door.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Nell’s claim is the lie: Pip’s pawprints lead directly to the woodshed door. She lied because she was embarrassed about leaving a blanket out for the puppy, not because she took Rowan’s boots."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Sketch Pip’s Hideaway",
+          "kind": "sketch",
+          "story": "Through a gap in the shed boards, the friends glimpse a soft nest: a blanket folded over straw, tucked in the quiet corner beside the woodpile. Pip’s ears poke above it like two little pennants.",
+          "instructions": "Draw the puppy’s cosy hideaway. The drawing is judged for a small shed corner, a folded blanket, a straw bed, and tiny pawprints.",
+          "winText": "Include the shed corner, folded blanket, straw bed, and pawprints.",
+          "scale2": "For 2 players, the judge accepts three of the four features.",
+          "scale6": "For 6 players, let each pair draw one part of the hideaway, then combine the sketches.",
+          "meterReward": 12,
+          "why": "Sketching the soft corner gives the friends a closer look at the little hideaway beside the woodpile.",
+          "data": {
+            "subject": "Pip’s cosy woodshed hideaway",
+            "features": [
+              "small corner of a woodshed",
+              "folded blanket",
+              "straw bed",
+              "tiny pawprints"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "What’s in the Boot Bed?",
+          "kind": "mix",
+          "story": "Nell opens the woodshed door, and a puff of warm hay-scented air escapes. Rowan’s boots are side by side beneath Pip, who has tucked a blanket scrap into one boot and looks remarkably pleased with the arrangement.",
+          "instructions": "Choose the two clues that show the boots have become Pip’s bed. The clue on the shed door tells you what to look for.",
+          "winText": "Choose exactly the two clues that show the boots became a bed.",
+          "scale2": "For 2 players, remove one tempting decoy and allow an extra selection.",
+          "scale6": "For 6 players, each pair selects one clue; the team wins only if both correct clues are chosen.",
+          "meterReward": 15,
+          "why": "The friends examine the boot bed’s cosy details to understand what has been happening in the shed.",
+          "data": {
+            "prompt": "Choose the two clues that prove the boots were used as Pip’s cosy bed.",
+            "clue": "Look for something warm and furry, and something soft tucked inside.",
+            "ingredients": [
+              {
+                "name": "warm puppy fur in the boot",
+                "asset": "pawprint",
+                "correct": true
+              },
+              {
+                "name": "tiny blanket tucked inside",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "fresh flour on the sole",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "a shiny brass bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "a pinecone wedged in the heel",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "a frosty paper star",
+                "asset": "star",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The boots were not stolen by a person at all: Pip dragged them to the woodshed as a snug puppy bed. Nell left the blanket there to keep him comfortable, and the warm fur and tucked-in scrap prove it.",
+      "twist": "Pip wakes, gives one boot a sleepy lick, and drops Rowan’s missing mitten from beneath the hay. Nell laughs: “Found the pillow, too.”",
+      "vote": {
+        "question": "What should the group do for Pip?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make him a proper bed before moving the boots",
+            "outcome": "Pip receives a cosy new bed, and the friends can return the boots without upsetting his nap.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let him keep one boot until morning",
+            "outcome": "Pip curls up happily; Rowan agrees that one boot is enough for a practice stomp.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Offer him the entire woodpile",
+            "outcome": "Pip tries to carry a log twice his size and receives a much safer cushion instead.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Boots Back, Party On",
+      "zone": "cottage",
+      "locationName": "Rowan’s Toasty Mudroom",
+      "ambience": "aurora",
+      "event": "By evening, green and gold aurora ribbons ripple above Pinebell, shining through the cottage’s ice-laced windows. Friends line Pip’s new padded bed with clean straw and a soft blanket; Rowan’s lucky boots wait beside it, warm, brushed, and ready for the Christmas procession.",
+      "recap": "The friends found the boots in the woodshed, where Pip had made them into a snug bed; Nell had left a blanket to keep him comfortable. Pip woke, gave a boot a sleepy lick, and revealed Rowan’s missing mitten from beneath the hay.",
+      "goal": "Settle Pip into his new bed and prepare Rowan’s boots for the Christmas procession.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "A Soft Route Home",
+          "kind": "maze",
+          "story": "The mudroom has become a friendly maze of laundry baskets, wrapped cushions, and one chair wearing a scarf. Guide the bedding basket to Pip’s new bed without bumping the boot rack.",
+          "instructions": "Walk the basket through the maze to reach the named goal. Stay on the path and finish at Pip’s new bed.",
+          "winText": "Reach Pip’s new bed with the basket of soft bedding.",
+          "scale2": "For 2 players, use a smaller maze and provide one extra hint about the route.",
+          "scale6": "For 6 players, split into two navigation teams, use a larger maze, and shorten the timer.",
+          "meterReward": 15,
+          "why": "Guiding the bedding basket home helps make Pip’s new resting place ready before the festivities.",
+          "data": {
+            "size": 7,
+            "goalName": "Pip’s New Bed",
+            "goalAsset": "teddy"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Boot-Return Chant",
+          "kind": "rhythm",
+          "story": "The friends gather by the door, cocoa steaming in mismatched mugs. Rowan taps a cheerful beat on an empty biscuit tin while everyone practises the chant that will send the boots—and the puppy—to the party in style.",
+          "instructions": "Tap along with the beat of “Boots Back, Paws at Rest.” Hit at least 10 of the 12 beats to win.",
+          "winText": "Tap 10 or more beats in time.",
+          "scale2": "For 2 players, require 8 of 12 beats and slow the tempo.",
+          "scale6": "For 6 players, split into two rhythm teams, require 10 of 12 beats, and raise the tempo slightly.",
+          "meterReward": 18,
+          "why": "A boot-return chant gives the friends a cheerful beat to share as they get ready for the procession.",
+          "data": {
+            "song": "Boots Back, Paws at Rest",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for Pip and Rowan",
+          "kind": "pitch",
+          "story": "The boots are back on Rowan’s feet, Pip has a bed of his very own, and the hall glows with friends arriving under lanterns. Before the feast begins, the group has one last job: make a toast warm enough to match the cocoa.",
+          "instructions": "Welcome Pip to his new bed and celebrate Rowan’s reunited lucky boots, with friendship and Christmas-party cheer.",
+          "winText": "Write at least 12 words and mention Pip, his new bed, Rowan’s boots, and the friends’ celebration.",
+          "scale2": "For 2 players, accept a toast of 8 or more words and judge it generously.",
+          "scale6": "For 6 players, let each pair contribute one line, then combine the lines into a shared toast.",
+          "meterReward": 15,
+          "why": "A toast lets the friends welcome Pip’s new bed and celebrate Rowan’s boots together before the feast.",
+          "data": {
+            "prompt": "Write a warm, funny toast for Pip’s new bed and Rowan’s returned lucky boots.",
+            "criteria": "Must welcome Pip to his new bed, celebrate Rowan’s returned boots, mention friendship or the Christmas party, and sound warm or funny.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The final clue confirms the whole story: Pip’s pawprints lead from the porch to the woodshed, where the size-eleven boots became a nap nook. Nell provided the blanket; no friend meant harm, and every clue fits.",
+      "twist": "Rowan starts the boot-stomp procession. Pip trots beside him in a tiny knitted scarf, then sits directly on Rowan’s left boot; the friends declare this the official opening pose.",
+      "vote": {
+        "question": "How should the friends celebrate the solved mystery?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lead the boot-stomp procession together",
+            "outcome": "The friends stomp, laugh, and escort Pip to the feast beneath the aurora.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Give Pip the first Christmas biscuit",
+            "outcome": "Pip receives a small dog-safe treat and wags so hard his scarf turns sideways.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask Rowan to perform his new dance",
+            "outcome": "Rowan dances; the umbrella stand is moved well out of range this time.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends solve the mystery, build Pip a proper bed, and return Rowan’s lucky boots in time for the Christmas feast. With Christmas Cheer at 70 or higher, the boot-stomp procession kicks off beneath the aurora, and nobody minds that Pip claims the first dance.",
+    "softLoseText": "The party still begins, even if the trail takes a little longer to untangle. Rowan borrows a spare pair of boots, Pip gets his new bed, and the friends promise to finish the case over cocoa—together, warm, and laughing."
+  },
+  "rewards": [
+    "Aurora Bootprint Trail",
+    "Pip’s Tiny Scarf",
+    "Crescent-Heel Boot Rack",
+    "Golden Cocoa Lantern",
+    "Pinebell Pawprint Emote"
+  ]
+}

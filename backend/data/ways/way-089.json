@@ -1,0 +1,832 @@
+{
+  "id": 89,
+  "title": "The Forbidden Library of Wishes",
+  "theme": "dark",
+  "tagline": "Five candlelit nights. One vanished librarian. Every wish has a way home.",
+  "setting": {
+    "name": "Gloambridge and the House of Winter Pages",
+    "description": "A close-knit village celebrates Christmas with lantern walks, shared suppers, and a noisy gift swap. Above its crooked lanes stands a locked library whose books hold the private wishes people once wrote down; frost feathers its high windows, and a greenish glow leaks beneath the restricted-wing door."
+  },
+  "hook": "On the first evening of the village’s Christmas gathering, the friends find the Forbidden Library locked from within—and five familiar faces have vanished from the party. Their names are written in fresh ink on the empty spines of wish-books, while torn pages flutter through the pines like pale moths. The caretaker librarian insists the library is merely “having a draft,” which would be more convincing if his shadow weren’t shaped like a key. The friends have five days to uncover what happened, restore everyone, and get the wishes back before the village’s Christmas celebration begins.",
+  "premise": {
+    "who": "You and your friends are together for Gloambridge’s Christmas gathering, with lantern walks, shared suppers, and a noisy gift swap. On the first evening, you find the Forbidden Library locked from within and five familiar faces missing.",
+    "stakes": "If the mystery goes unresolved, the village’s Christmas celebration may begin without its missing friends or the private wishes tucked in the library’s books. Everyone must be brought safely back together.",
+    "goal": "Across five days, follow the trail through the library, pines, tower, cottage, and lake. Find out what happened, restore the missing friends and their wishes, and help Gloambridge celebrate together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10182F",
+    "accent": "#6853A6",
+    "glow": "#79E8D1"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Wish-seals",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-page-turner",
+      "name": "The Page-Turner",
+      "ability": "Once each day, ask the whispering shelves for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "📖",
+      "bestFor": "Friends who like connecting details and coaxing secrets from the scenery.",
+      "storyRole": "You’re the friend who notices a page left open when everyone else is watching the door. Your knack matters among shelves that seem eager to whisper their opinions."
+    },
+    {
+      "id": "the-parlour-sleuth",
+      "name": "The Parlour Sleuth",
+      "ability": "Ask three extra NPC questions each day; the answers are always in character.",
+      "abilityKind": "chatter",
+      "emoji": "🕯️",
+      "bestFor": "Players who enjoy interviews, gossip, and asking one more question.",
+      "storyRole": "You’re the group’s cheerful question-asker, happy to follow a story with one more question. That curiosity matters when familiar faces have their own takes on the Christmas mystery."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once each day, share a cosy or brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who keep the team steady when the shadows get theatrical.",
+      "storyRole": "You’re the friend who remembers that brave investigating goes better with a cosy pause. Your steady warmth matters when candlelit rooms and fog make the adventure feel grander than anyone planned."
+    },
+    {
+      "id": "the-keepsake-keeper",
+      "name": "The Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who spot little details and want everyone to remember them.",
+      "storyRole": "You’re the group’s detail-spotter, quick to save a tiny clue before it slips from memory. That care matters when loose pages and busy friends make the trail easy to lose."
+    },
+    {
+      "id": "the-echo-listener",
+      "name": "The Echo Listener",
+      "ability": "Double the Hearthlight reward on sequence and rhythm activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with quick ears, good timing, and a fondness for dramatic chimes.",
+      "storyRole": "You’re the friend who can pick a tune out of a roomful of clatter. Your good ear matters around chimes, whispered shelves, and a village song waiting to be heard."
+    },
+    {
+      "id": "the-fog-walker",
+      "name": "The Fog Walker",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy searching every nook and keeping a cool head against the clock.",
+      "storyRole": "You’re the group’s cool-headed searcher, willing to peer into the foggy corner everyone else has passed. Your patience matters in a library full of nooks and a forest full of fluttering pages."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marlow-quill",
+      "name": "Marlow Quill",
+      "title": "Caretaker Librarian",
+      "personality": "Prickly, exacting, secretly sentimental; dusts already-clean shelves when nervous.",
+      "speechStyle": "Dry little corrections and a recurring “Strictly speaking…”",
+      "knowledge": "Knows the library’s old shelving rules and, by Day 4, what happened to the missing pages.",
+      "secret": "He has been tearing out wishes he considers impossible, hoping to keep the library’s old enchantment from turning painful hopes into living spells. He once wished to hear his mother sing their village song again.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "The library’s exacting caretaker keeps his glasses tidy and dusts shelves that already shine; he knows you through the village gathering and its wish-books.",
+      "wants": "This Christmas, he wants the library kept orderly and the village celebration to go smoothly, though he worries the old books may be difficult to manage.",
+      "look": {
+        "kind": "human",
+        "primary": "#35405E",
+        "secondary": "#C5D2D8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "iona-bellweather",
+      "name": "Iona Bellweather",
+      "title": "Village Chime-Mender",
+      "personality": "Cheerfully nosy, quick with repairs, and incapable of whispering at a normal volume.",
+      "speechStyle": "Bright bursts of thought ending in “Listen to that!”",
+      "knowledge": "Saw green light in the library tower and heard a four-note chime after the first pages vanished.",
+      "secret": "She borrowed a library ladder without asking to fix a loose bell in the tower.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "The village chime-mender can turn a small repair into a bright little announcement, usually capped with “Listen to that!” You know her from Gloambridge’s gathering.",
+      "wants": "She wants the village chimes sounding clear for Christmas and worries a stubborn bell might interrupt the festivities.",
+      "look": {
+        "kind": "human",
+        "primary": "#B95668",
+        "secondary": "#E9C77A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Pine-Marten Page Scout",
+      "personality": "Bold, curious, and easily distracted by anything crinkly.",
+      "speechStyle": "Fast little sentences; calls everyone “excellent boots.”",
+      "knowledge": "Tracked torn pages from the black-pine trail to a hollow tree; the footprints beside them were Marlow’s narrow boots.",
+      "secret": "Has been nesting in the hollow tree and collected several pages as bedding before realising what they were.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Bold little Pine-Marten Page Scout Pip speaks in quick bursts and calls everyone “excellent boots.” You cross paths on the black-pine trail beyond the village.",
+      "wants": "Pip wants to explore every crinkly corner of the forest and hopes the Christmas gathering leaves room for one more adventure.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8B5539",
+        "secondary": "#E6D1B4",
+        "accessory": "none",
+        "species": "marten"
+      }
+    },
+    {
+      "id": "sella-vane",
+      "name": "Sella Vane",
+      "title": "Keeper of the Wish-Books",
+      "personality": "Gentle, observant, and stubborn about returning borrowed things.",
+      "speechStyle": "Soft questions and the phrase “What did you hope for, then?”",
+      "knowledge": "The books fade when their pages are torn; the ink can be restored with snowmelt, a pine needle, and a shared song.",
+      "secret": "Her own wish-book contains a wish to open a tiny late-night bookshop with Marlow.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Keeper of the Wish-Books, Sella asks gentle questions and is firm about returning borrowed things. She is an old friend through the library and its shelves of private wishes.",
+      "wants": "She wants the wish-books treated with care and worries that Christmas wishes deserve to be remembered kindly.",
+      "look": {
+        "kind": "elf",
+        "primary": "#427A70",
+        "secondary": "#E7D9B5",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "tomas-reed",
+      "name": "Tomas Reed",
+      "title": "Caretaker of the Old Cottage",
+      "personality": "Practical, warm, and fond of telling stories that take a long time to get to the point.",
+      "speechStyle": "Comforting mutters, followed by “There’s a kettle on.”",
+      "knowledge": "Marlow once wrote songs for the village Christmas gathering before he became the library’s stern caretaker.",
+      "secret": "He has kept Marlow’s unfinished songbook safe for years, though he never found the courage to return it.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At the old cottage, its practical caretaker offers a warm mutter and “There’s a kettle on.” You first got to know Tomas from the village and can expect a story that takes the scenic route.",
+      "wants": "Tomas wants everyone to have a warm place at Christmas and worries that the cold will spoil a good kettle and an even better conversation.",
+      "look": {
+        "kind": "human",
+        "primary": "#716249",
+        "secondary": "#B7D4D0",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nix-of-the-lake",
+      "name": "Nix-of-the-Lake",
+      "title": "Wishing-Lake Warden",
+      "personality": "Mysterious in presentation, practical in reality; keeps spare mittens in every pocket.",
+      "speechStyle": "A grand opening whisper, then very ordinary helpful advice.",
+      "knowledge": "The library’s old enchantment responds to a wish sincerely spoken by friends together.",
+      "secret": "The spooky voice is a party trick; Nix is simply shy and likes dramatic entrances.",
+      "knowsFromDay": 5,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "The Wishing-Lake Warden begins with a grand whisper, then gives perfectly ordinary advice; spare mittens seem to be in every pocket. You meet Nix by the lake.",
+      "wants": "Nix wants visitors to feel welcome at the lake and hopes nobody has to spend Christmas with cold hands.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#8BCBCB",
+        "secondary": "#D9ECF3",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Secret Jester",
+    "pranks": [
+      "Swap two harmless labels on the cocoa tins, then leave a note: “The cinnamon has developed ambitions.”",
+      "Make a friend’s bootprints appear to walk in a tiny circle around their own mug.",
+      "Tuck a paper snowflake into someone’s hood with the message “You have been lightly haunted.”",
+      "Move one unimportant book to a nearby shelf and leave a cheerful apology from the book."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Door That Exhaled",
+      "zone": "hall",
+      "locationName": "The Locked Hall of Quiet Wishes",
+      "ambience": "night",
+      "event": "The library door gives a slow, cold sigh as your friends arrive, and frost flowers across its little window from the inside. Beyond it, shelves climb into darkness; somewhere high above, a bell rings once, though the clock has no hands. A book slides under the door and stops at your boots, its title rubbed away and its lock newly bright.",
+      "goal": "Investigate the locked library’s reading room and learn what its strange, breathy door is keeping from view.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Traces in the Reading Room",
+          "kind": "hidden",
+          "story": "A side window opens into a cluttered reading room smelling of wet wool, candle smoke, and old paper. Something has been hurriedly handled here—though a little carved owl is wearing a mitten, which seems unrelated and proud of itself.",
+          "instructions": "Search the room and find the named objects among the clutter. You win by locating at least five of the seven listed traces.",
+          "winText": "Find any five of the seven traces hidden in the reading room.",
+          "scale2": "With 2 players, highlight one trace and allow extra search time.",
+          "scale6": "With 6 players, split into two search teams; add three harmless clutter objects and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "The cluttered reading room shows signs of hurried activity, though one mitten-wearing owl has its own agenda.",
+          "data": {
+            "room": "A shadowy library reading room with frost-rimmed windows, leaning ladders, a steaming forgotten mug, and a carpet that squeaks like a mouse.",
+            "items": [
+              {
+                "name": "a child’s mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "a candle stub",
+                "asset": "candle"
+              },
+              {
+                "name": "a book with a fresh lock",
+                "asset": "book"
+              },
+              {
+                "name": "a brass key",
+                "asset": "key"
+              },
+              {
+                "name": "a torn wish-page",
+                "asset": "letter"
+              },
+              {
+                "name": "a green-glass snowglobe",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "a single bell",
+                "asset": "bell"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Book That Holds Its Breath",
+          "kind": "riddle",
+          "story": "The locked book shivers whenever someone speaks of what they long for. Its cover is blank, but a rhyme appears in the frost whenever the friends stand close together.",
+          "instructions": "Read the riddle and type the answer. You win by naming the thing a locked book can hold safe inside, which no key can take away.",
+          "winText": "Name what the locked book is keeping safe.",
+          "scale2": "With 2 players, the rhyme reveals its final line sooner and gives extra time to type.",
+          "scale6": "With 6 players, each friend offers one guess in a quick team huddle before a single group answer.",
+          "meterReward": 8,
+          "why": "The book’s frosty rhyme may help you understand what its locked cover is protecting.",
+          "data": {
+            "riddle": "I live in a book but have no feet, / I warm a page when nights are sleet. / A key may turn and still I stay— / what am I, tucked safe away?",
+            "answer": "wish",
+            "accept": [
+              "wish",
+              "a wish",
+              "child wish",
+              "hope",
+              "a hope"
+            ],
+            "hint": "It is something someone wants to come true, not the book that holds it."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Volumes in the Shadows",
+          "kind": "count",
+          "story": "The reading room fills with decoy volumes: rolled-up recipe scrolls, village histories, and several scrolls about the extremely specific subject of damp socks. The bound wish-books glow faintly when a friend’s name is spoken.",
+          "instructions": "Count the bound wish-books among the rolled scrolls. You win by entering the exact number of wish-books.",
+          "winText": "Enter the exact number of wish-books hidden among the scrolls.",
+          "scale2": "With 2 players, reduce visual clutter and allow a second look.",
+          "scale6": "With 6 players, add more decoy books and have players count in two assigned sections before combining totals.",
+          "meterReward": 7,
+          "why": "Separating glowing wish-books from ordinary volumes may show how much of the library’s collection is involved.",
+          "data": {
+            "asset": "book",
+            "decoy": "scroll",
+            "question": "How many wish-books glow among the other volumes?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The fresh lock has a smear of candle soot and a thread of blue wool caught in it. The page bears three words: “EVERY WISH REMEMBERED.” The mitten is small, but old; Sella says no child has visited the library in years.",
+      "twist": "The locked door opens a crack by itself. Inside, a row of books has empty spines—and five names have vanished from the party guest list. Marlow insists this is “a filing inconvenience.”",
+      "vote": {
+        "question": "How should the friends investigate overnight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep watch at the library door",
+            "outcome": "A rotating watch hears a soft scrape from inside and keeps the trail undisturbed.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the loose pages at dawn",
+            "outcome": "The group finds a few more scraps, but the wind scatters the easiest trail markers.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Marlow to explain himself",
+            "outcome": "Marlow explains the lock mechanism at great length and says nothing useful, but the friends notice his boots are wet with pine needles.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Pages Between the Pines",
+      "zone": "forest",
+      "locationName": "The Black-Pine Page Trail",
+      "ambience": "fog",
+      "event": "At dawn, torn pages drift beyond the village as if an invisible reader is turning the forest itself. The black pines bend over a narrow trail, their branches dusted in snow and their lanterns swaying though the air is still. A page catches on a branch: the ink is fading, but the name at the top is Sella’s.",
+      "recap": "The library door opened a crack, revealing empty book spines and five names missing from the party guest list. Torn pages drifted towards the pines, where their trail awaits.",
+      "goal": "Follow the drifting pages through the black pines and piece together what the forest has seen.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Trail to the Hollow Tree",
+          "kind": "route",
+          "story": "The trail tiles have slid around in the night, turning the path into a snowy little puzzle. Somewhere among the pines, a hollow tree has gathered the pages like a nest.",
+          "instructions": "Rotate or slide the path tiles to link the library gate to the hollow tree.",
+          "winText": "Connect Library Gate to Hollow Tree.",
+          "scale2": "With 2 players, begin with two tiles already correctly aligned and allow extra moves.",
+          "scale6": "With 6 players, split into two teams planning separate sections; add a couple of movable tiles and use a slightly shorter move timer.",
+          "meterReward": 12,
+          "why": "The snowy trail has shifted, and finding a path to the hollow tree could bring you closer to the pages.",
+          "data": {
+            "gridSize": 5,
+            "from": "Library Gate",
+            "to": "Hollow Tree"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Catch the Falling Pages",
+          "kind": "catch",
+          "story": "The fog spits loose pages into the air, fluttering down like pale birds. Black glass splinters tumble among them—harmless bits of a charmed lamp that cling to gloves and loudly announce “I am not a page!”",
+          "instructions": "Catch the falling wish-pages and avoid the black glass splinters. You win by catching 12 wish-pages before the 45-second timer ends.",
+          "winText": "Catch 12 wish-pages without collecting the black splinters.",
+          "scale2": "With 2 players, increase the timer to 55 seconds and slow the fall slightly.",
+          "scale6": "With 6 players, split into catcher pairs, add more falling objects, and shorten the timer to 40 seconds.",
+          "meterReward": 12,
+          "why": "The fog is tossing loose pages about; catching them may preserve more of the story they carry.",
+          "data": {
+            "catchItem": "letter",
+            "avoidItem": "shard",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "What the Pages Remember",
+          "kind": "quiz",
+          "story": "At the hollow tree, Pip sorts the surviving scraps into a pile and pretends not to be sitting on one. Iona hurries up the trail to add that she heard a four-note chime from the tower just after the first pages vanished. Their memories are patchy, but the clues from yesterday and the trail make a fair little quiz.",
+          "instructions": "Answer the four questions about the investigation so far. You win by answering at least three correctly.",
+          "winText": "Get at least three of four questions right.",
+          "scale2": "With 2 players, show one question at a time and allow a brief discussion before each answer.",
+          "scale6": "With 6 players, assign one question to each pair; the group submits one answer per question.",
+          "meterReward": 10,
+          "why": "The scraps and earlier library clues hold fragments of memory worth putting together.",
+          "data": {
+            "questions": [
+              {
+                "q": "What was caught in the fresh lock on the book?",
+                "options": [
+                  "A thread of blue wool",
+                  "A red ribbon",
+                  "A pinecone",
+                  "A brass bell"
+                ],
+                "answer": 0,
+                "explain": "The lock had a thread of blue wool and candle soot on it."
+              },
+              {
+                "q": "Where did the loose pages lead?",
+                "options": [
+                  "The wishing lake",
+                  "A hollow tree",
+                  "The market clock",
+                  "Tomas’s cottage"
+                ],
+                "answer": 1,
+                "explain": "The pages gathered at a hollow tree on the black-pine trail."
+              },
+              {
+                "q": "What did the first page say?",
+                "options": [
+                  "Keep the bells bright",
+                  "Every wish remembered",
+                  "The snow will answer",
+                  "Turn back at dawn"
+                ],
+                "answer": 1,
+                "explain": "The page bore the words “EVERY WISH REMEMBERED.”"
+              },
+              {
+                "q": "What did Iona hear after the pages first vanished?",
+                "options": [
+                  "A four-note chime",
+                  "A drum roll",
+                  "A wolf’s howl",
+                  "A clock striking twelve"
+                ],
+                "answer": 0,
+                "explain": "Iona heard a four-note chime after the first pages disappeared."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Pip found bootprints beside the pages: narrow soles with a split heel, matching Marlow’s boots. The pages were not torn randomly; each missing sheet belonged to someone who had helped organise the Christmas gathering.",
+      "twist": "A page lifts from the hollow tree and folds itself into a tiny paper bird. It flutters towards the library tower, then vanishes in a green flash. From the direction of the village comes the sound of a chair scraping back—but nobody is there.",
+      "vote": {
+        "question": "What should the friends do with the trail evidence?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring it to Sella and ask about the fading ink",
+            "outcome": "Sella explains the pages are bound to their books and helps preserve the clues.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Follow the paper bird towards the tower",
+            "outcome": "The group reaches the tower quickly, but the fog costs them a little confidence.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let Pip keep the pages for safekeeping",
+            "outcome": "Pip makes a very secure nest. It is also upside down.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Stacks Above the Clock",
+      "zone": "tower",
+      "locationName": "The Narrow Clock-Tower Stacks",
+      "ambience": "aurora",
+      "event": "The library tower is taller inside than outside, with shelves spiraling around an old clock whose hands spin only when nobody watches. Green aurora light pours through the slits in the stone and paints every book spine the colour of deep water. Beyond the top landing, the restricted-wing door has no handle—only a keyhole shaped like a small, listening ear.",
+      "recap": "The trail led to a hollow tree where Pip sorted surviving scraps, and bootprints marked the snow beside them. A paper bird vanished in a green flash towards the library tower.",
+      "goal": "Explore the tower’s shifting stacks and find a way into the restricted wing.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Shelves’ Hidden Rule",
+          "kind": "sort",
+          "story": "A stack of marked books has been left on the landing, each title beginning with a different clue. The correct order makes a code, according to a note that smells suspiciously of Marlow’s peppermints.",
+          "instructions": "Arrange the books by the rule in the prompt. Read the first letter of each title in order to reveal the restricted-wing code.",
+          "winText": "Order the books from fewest words to most; their first letters spell the restricted-wing code.",
+          "scale2": "With 2 players, show the word count beside each title and allow extra time to order.",
+          "scale6": "With 6 players, split the books among three pairs; each pair sorts its section before the group checks the whole sequence.",
+          "meterReward": 12,
+          "why": "The landing’s marked books seem to follow a shelf rule, and understanding it may help you approach the restricted wing.",
+          "data": {
+            "prompt": "Sort these titles from fewest words to most words, then read their first letters in order to find the restricted-wing code.",
+            "items": [
+              "Owls",
+              "Pine Wishes",
+              "Every Ember Waits",
+              "Never Alone At Christmas"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "A Note Inside the Wrong Book",
+          "kind": "cipher",
+          "story": "A book about village plumbing—Marlow’s choice, apparently—falls open to a message pressed between its pages. The letters are backward, as if the writer expected the reader to use a mirror.",
+          "instructions": "Decode the scrambled message using the stated cipher. You win by entering the exact decoded words.",
+          "winText": "Decode the three-word message pressed in the plumbing book.",
+          "scale2": "With 2 players, reveal the cipher hint earlier and allow an extra attempt.",
+          "scale6": "With 6 players, each pair decodes one word; the group combines them into the message.",
+          "meterReward": 10,
+          "why": "A note tucked into a very unexpected book may give the group another way to read the tower’s messages.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "KEY BEHIND CLOCK",
+            "hint": "Read each word backward; the letters are turned around, not replaced."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Aisles That Move When Watched",
+          "kind": "maze",
+          "story": "The restricted stacks rearrange themselves with a prim little shuffle whenever anyone blinks. A green-lit door waits at the far end, and a brass key hangs from it like a very obvious dare.",
+          "instructions": "Walk through the shifting maze to reach the iron-bound restricted-wing door. You win when you reach the key-marked goal.",
+          "winText": "Reach the iron-bound door and retrieve the brass key.",
+          "scale2": "With 2 players, use a smaller, more open maze path and add extra time.",
+          "scale6": "With 6 players, let the group call turns from two viewpoints; add a few dead ends and shorten the timer slightly.",
+          "meterReward": 14,
+          "why": "The moving aisles guard the route ahead, and the tower will be easier to understand once you can cross them.",
+          "data": {
+            "size": 9,
+            "goalName": "Iron-bound restricted-wing door",
+            "goalAsset": "key"
+          }
+        }
+      ],
+      "clue": "Behind the clock, the group finds the brass key and a ledger: Marlow recorded each missing page by the name of its owner. A pressed flower and an unfinished music line sit beside his own name. The shelf code spells OPEN; the reversed message says KEY BEHIND CLOCK.",
+      "twist": "The restricted door unlocks. Beyond it, five friends from the village are asleep inside tall, clear glass book-cases, smiling faintly as if dreaming of Christmas supper. Their breath makes tiny clouds on the glass; every case bears a page-shaped seal.",
+      "vote": {
+        "question": "What should the friends do before opening the cases?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Study the seals and the ledger first",
+            "outcome": "The group learns the cases are holding spells, not cages, and identifies a safe way to undo them.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Try the key in every lock at once",
+            "outcome": "The cases chime like an entire choir of startled teaspoons. Nothing opens, but everyone is still safe.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Wake Marlow for answers",
+            "outcome": "Marlow admits the seals are tied to torn wishes, though he insists he can fix them himself.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Caretaker’s Cold Hearth",
+      "zone": "cottage",
+      "locationName": "Marlow’s Cramped Caretaker Cottage",
+      "ambience": "dusk",
+      "event": "Marlow’s cottage is crowded with old ledgers, crooked picture frames, and a hearth so cold that the kettle wears a little cap of frost. The friends find him sitting beside a stack of removed wish-pages, his glasses fogged on the inside. “Strictly speaking,” he says, “I did not make anyone disappear. I only gave their wishes somewhere quieter to wait.”",
+      "recap": "In the tower, you found a ledger recording the missing pages and unlocked the restricted door. Five friends were asleep in glass book-cases, each held by a page-shaped seal.",
+      "goal": "Listen carefully at Marlow’s cottage and piece together the history behind the wish-pages.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Does Not Fit",
+          "kind": "fib",
+          "story": "Three people describe the night the pages vanished. Their accounts sound plausible until you compare them with the blue wool, the tower chime, and the trail of split-heel bootprints.",
+          "instructions": "Find the one lie using the earlier clues. Pick the speaker whose claim conflicts with the evidence.",
+          "winText": "Catch the one statement that conflicts with the bootprints and the trail evidence.",
+          "scale2": "With 2 players, display the relevant earlier clues beside the statements.",
+          "scale6": "With 6 players, assign one statement to each pair and ask the whole group to compare evidence before voting on the lie.",
+          "meterReward": 12,
+          "why": "Comparing the cottage visitors’ accounts with details from the earlier days can help you sort a reliable story from an unreliable one.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marlow Quill",
+                "statement": "I stayed at the cottage all night. My boots never touched the forest path.",
+                "isLie": true
+              },
+              {
+                "name": "Iona Bellweather",
+                "statement": "I heard the four-note chime from the tower after the first pages went missing.",
+                "isLie": false
+              },
+              {
+                "name": "Tomas Reed",
+                "statement": "I kept Marlow’s old songbook safe, but I did not take any pages from the library.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Marlow’s statement is the lie: the split-heel prints beside the torn pages match his boots and lead into the forest. Iona’s chime and Tomas’s saved songbook are both consistent with what the friends have learned."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Wish Marlow Forgot",
+          "kind": "sketch",
+          "story": "The cottage’s details tell a story Marlow refuses to tell aloud: a songbook with one tune half-written, a pressed flower, and a family picture turned gently towards the hearth. His forgotten childhood wish is still there, under the dust.",
+          "instructions": "Draw Marlow’s childhood wish from the cottage clues: young Marlow singing with his mother at the Christmas gathering.",
+          "winText": "Include 3+ of: young Marlow, his mother, a song or music, the Christmas gathering, the pressed flower or songbook.",
+          "scale2": "With 2 players, show three suggested features and give extra drawing time.",
+          "scale6": "With 6 players, let each friend draw one part of a shared scene; use a shorter drawing timer.",
+          "meterReward": 10,
+          "why": "The cottage’s keepsakes hint at a wish Marlow rarely puts into words, and drawing can help the group see its shape.",
+          "data": {
+            "subject": "Marlow’s childhood wish",
+            "features": [
+              "young Marlow",
+              "his mother",
+              "singing or music",
+              "the village Christmas gathering",
+              "a pressed flower or songbook"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Keepsakes and Their Wishes",
+          "kind": "match",
+          "story": "The friends lay Marlow’s saved keepsakes on the cottage table. The kettle begins to whistle a tune no one has heard in years, then stops when Marlow gives it a stern look.",
+          "instructions": "Match each keepsake to the memory or wish it belongs to. You win by correctly matching all five pairs.",
+          "winText": "Match all five keepsakes with their unique memories.",
+          "scale2": "With 2 players, reveal one correct pair as an example and allow a second pass.",
+          "scale6": "With 6 players, split into pairs and let each pair solve a section before checking the complete set.",
+          "meterReward": 11,
+          "why": "Matching each keepsake to its memory may help connect the cottage’s quiet details to the people who treasured them.",
+          "data": {
+            "theme": "Marlow’s old wishes",
+            "pairs": [
+              {
+                "a": "Pressed violet",
+                "b": "The flower his mother wore while singing"
+              },
+              {
+                "a": "Unfinished songbook",
+                "b": "The tune Marlow once planned to share at Christmas"
+              },
+              {
+                "a": "Small brass bell",
+                "b": "The four-note chime that marked the start of the village song"
+              },
+              {
+                "a": "Blue wool mitten",
+                "b": "The mitten Marlow’s mother knitted for him as a child"
+              },
+              {
+                "a": "Blank wish-page",
+                "b": "The wish to hear his mother sing again"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Marlow admits he tore out the pages. The library’s enchantment made wishes appear in the world, and he feared the vanished friends would be hurt when their hopes could not come true. He tried to hide the pages, but the magic interpreted his fear as a command: the wish-makers were tucked into enchanted sleep.",
+      "twist": "Marlow’s own blank page begins to glow. A voice from it sings four soft notes, then goes quiet. He recognises the tune as the one he meant to sing with his mother. The pages are gathered beneath the wishing lake; the friends have until the Christmas gathering tomorrow to return them.",
+      "vote": {
+        "question": "How should the group respond to Marlow’s confession?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite him to help restore the pages",
+            "outcome": "Marlow joins the team, carrying his ledger and a thermos of cocoa he claims is “purely logistical.”",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ask him to wait while the friends go alone",
+            "outcome": "The group keeps control of the search, but Marlow’s knowledge stays at the cottage.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Demand a dramatic apology in rhyme",
+            "outcome": "Marlow produces a surprisingly good couplet and looks annoyed that it helped.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Wish Beneath the Ice",
+      "zone": "lake",
+      "locationName": "The Frozen Village Wishing Lake",
+      "ambience": "aurora",
+      "event": "The friends gather on the wishing lake beneath ribbons of green and violet aurora, with lanterns bobbing along the shore and cocoa steam drifting like friendly ghosts. The torn pages lie under the clear ice, each one glowing beside the sleeping friends’ reflections. Marlow stands with his old songbook open; for the first time, he does not correct anyone’s singing.",
+      "recap": "At the cottage, Marlow spoke about the torn pages and the enchanted sleep, while a tune stirred on his own blank page. The pages were gathered beneath the wishing lake, with Christmas only a day away.",
+      "goal": "Gather at the frozen lake and help the friends and their wishes return to the Christmas celebration.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Ink Made of Winter",
+          "kind": "mix",
+          "story": "Sella’s rescued notes explain how to restore the fading wish-ink before the pages lose their glow. The lake supplies the cold; the friends must supply the right ingredients.",
+          "instructions": "Select exactly the three the clue names: lake snowmelt, a pine needle and a shared song.",
+          "winText": "Choose lake snowmelt, pine needle, and a shared song; leave the tempting decoys behind.",
+          "scale2": "With 2 players, highlight the three clue phrases in the note and allow one extra selection check.",
+          "scale6": "With 6 players, divide the ingredients among pairs and have each pair justify its choices before the group submits.",
+          "meterReward": 14,
+          "why": "The rescued notes offer a way to care for fading wish-ink before the pages lose their glow.",
+          "data": {
+            "prompt": "For wish-ink, the rescued pages say: “Take water from the lake’s own snow, one needle from a black pine, and a song offered together. A candle, berry, bell, and sugar can sweeten nothing.” Choose the ingredients named by the instructions.",
+            "clue": "The pages say the ink returns with snowmelt from the lake, one pine needle, and a shared song.",
+            "ingredients": [
+              {
+                "name": "Lake snowmelt",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "A black-pine needle",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "A song sung together",
+                "asset": "note",
+                "correct": true
+              },
+              {
+                "name": "A candle flame",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "A red winter berry",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "A silver bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "A spoonful of sugar",
+                "asset": "cookie",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Four Notes to Wake a Wish",
+          "kind": "sequence",
+          "story": "Iona sets five chimes around the lake. Marlow recognises the first four notes of the song he never finished, and the sleeping friends’ reflections begin to stir beneath the ice.",
+          "instructions": "Listen to the growing chime pattern and repeat it in order. You win by completing five rounds, beginning with two chimes.",
+          "winText": "Repeat the pattern through all five rounds.",
+          "scale2": "With 2 players, start with a shorter first pattern and replay each sequence once before input.",
+          "scale6": "With 6 players, let each friend take a turn entering one sequence; add one extra chime to the later rounds.",
+          "meterReward": 15,
+          "why": "Iona’s chimes and Marlow’s half-remembered tune give the group a pattern to listen for together.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Village Wish-Song",
+          "kind": "rhythm",
+          "story": "The villagers gather along the shore, their lanterns reflected in the ice like a second, upside-down party. Marlow offers the opening note, and the friends tap the old Christmas wish-song into the ice until the pages answer.",
+          "instructions": "Tap along with the beat of “Four Notes Home,” a village Christmas chant at 100 BPM. You win by hitting at least 10 of its 12 beats.",
+          "winText": "Hit 10 or more beats in time.",
+          "scale2": "With 2 players, reduce the required hits to 8 and allow one restart.",
+          "scale6": "With 6 players, divide the beats into alternating turns, add two beats, and require 11 hits.",
+          "meterReward": 15,
+          "why": "The lakeshore’s old wish-song gives the villagers a way to join their voices in the Christmas gathering.",
+          "data": {
+            "song": "Four Notes Home",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        }
+      ],
+      "clue": "As the song ends, the wish-ink returns. The five glass cases melt into harmless mist, and the missing friends wake on the lakeshore, warm and unharmed. Marlow’s mother’s voice—held in the old wish, not summoned from anywhere—joins the villagers’ remembered melody; Marlow finally sings the unfinished verse himself.",
+      "twist": "The wish-pages fly home to their books, and the library’s green light turns warm gold. Marlow apologises without using the word “strictly,” which makes the whole group gasp louder than the enchantment did. The Christmas gathering begins with a shared supper, a gift swap, and one extremely competitive attempt to make Pip wear a tiny paper crown.",
+      "vote": {
+        "question": "How should the friends begin the restored Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sing Marlow’s finished song together",
+            "outcome": "The restored library glows softly, and the friends begin the party in a chorus that is heartfelt even when the notes wander.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Open the shared supper and cocoa",
+            "outcome": "Everyone celebrates around the table; the cocoa is excellent, though one mug is inexplicably full of pine needles.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Start the gift swap immediately",
+            "outcome": "The friends trade thoughtful little gifts. Someone receives a book about damp socks and declares it “eerily accurate.”",
+            "meterDelta": 6
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Hearthlight at 70 or above, all five friends wake safely, every wish-book is restored, and Marlow shares his finished song at the village Christmas gathering. The celebration fills the lake shore with lanterns, laughter, cocoa, and the comfortable knowledge that a wish can be held without being forced to come true.",
+    "softLoseText": "If Hearthlight is below 70, the friends still restore everyone and the wishes still return on Day 5. The celebration begins a little late, the library keeps a few pages temporarily smudged, and Marlow’s first song verse gets sung twice because nobody can remember the second. Everyone is safe, together, and already planning next year’s supper."
+  },
+  "rewards": [
+    "Aurora-Ink Lantern: a small green-blue lantern with drifting letters inside.",
+    "Wish-Page Cape: a soft cloak patterned with tiny handwritten hopes.",
+    "Marlow’s Four-Note Chime: a wearable charm that plays a warm four-note greeting.",
+    "Hollow-Tree Pine-Marten Companion: Pip’s miniature, scarf-wearing cousin.",
+    "The Restored Library Reading-Room: a shared cosmetic space with frosted windows, a cocoa kettle, and books that politely stop whispering after bedtime."
+  ]
+}

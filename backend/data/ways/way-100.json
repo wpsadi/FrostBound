@@ -1,0 +1,789 @@
+{
+  "id": 100,
+  "title": "The Host Who Vanished at Frostfall",
+  "theme": "dark",
+  "tagline": "Five nights until the feast. One friend is missing. The whole village is in on the rescue.",
+  "setting": {
+    "name": "Gloamglass Village",
+    "description": "A snug mountain village where friends gather for Christmas beneath blue-glass lanterns. Frost feathers the cottage windows, cocoa steams on every sill, and the old clock tower keeps time for the annual friends’ feast—when it chooses to."
+  },
+  "hook": "Five nights before the Christmas feast, beloved toymaker and host Orin Bellweather vanishes from his shadowy workshop. His wool hat lies beside a cold hearth, and a trail of glittering frost leads towards the village square—though every footprint stops at the same empty patch of snow. Orin’s friends discover that a strange enchantment has frozen several villagers in place, while others have vanished into reflections and drifting fog. Follow the clues, find the icebound hideaway, and bring everyone home before the feast bell rings.",
+  "premise": {
+    "who": "You and your friends gather in Gloamglass Village for Christmas beneath blue-glass lanterns, ready to share the annual feast. When host and toymaker Orin Bellweather vanishes five nights before it, the celebration becomes a friendly rescue adventure.",
+    "stakes": "If you fail, Orin and other villagers may remain caught in a gentle enchantment, and the feast bell could ring over an emptier hall. The village’s warm Christmas gathering is waiting for everyone to come home.",
+    "goal": "Across five days, follow the trail from Orin’s workshop through the foggy market and clock tower to the frozen shore. Find your way to the people who need help and bring the village together for its Christmas feast."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10162F",
+    "accent": "#7566A8",
+    "glow": "#72E8D4"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frostmarks",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once each day, your lantern whispers a free hint about any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who love spotting a useful detail.",
+      "storyRole": "You're the friend who pauses when a lantern’s flame gives a curious little shiver, trusting your ear for details others might miss. That knack helps your group make sense of shadowy rooms and whispered puzzles."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Once each day, ask three extra questions of the village’s NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Curious investigators who want every alibi.",
+      "storyRole": "You're the group’s cheerful question-asker, the one who can turn a stallside chat into a proper conversation. Your curiosity matters when the village is full of people with stories to share."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once each day, share a cosy cocoa break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who keep the group feeling brave.",
+      "storyRole": "You're the friend who knows a warm drink and a kind word can steady a room. When the dark corners feel extra gloomy, your cosy spirit helps everyone keep going together."
+    },
+    {
+      "id": "clue-keeper",
+      "name": "Clue Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping evidence organised.",
+      "storyRole": "You're the group’s tidy-minded observer, always ready to jot down a detail before it slips away. Your careful notes help friends compare what they notice on the winding trail."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Double your Hearthglow reward once on a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear and quick fingers.",
+      "storyRole": "You're the friend with a quick ear for a tune and a knack for keeping the beat. That timing matters among old bells, clockwork rhythms, and the sounds of a Christmas rescue."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy searching and navigating.",
+      "storyRole": "You're the group’s keen-eyed wanderer, happiest when a path bends into fog or snow. Your instinct for searching and finding a way through helps friends explore unfamiliar places."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "orin-bellweather",
+      "name": "Orin Bellweather",
+      "title": "The missing toymaker and feast host",
+      "personality": "Warm-hearted, fussy about punctuality, and prone to labelling absolutely everything.",
+      "speechStyle": "Gentle and precise; calls every friend “dear clockwork.”",
+      "knowledge": "His workshop notes mention a last stop at the old clock tower and a secret route beneath the frozen lake.",
+      "secret": "He planned a surprise lantern procession for the feast and hid the route notes so the surprise would not be spoiled.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Orin Bellweather, the village toymaker and feast host, labels everything with careful little tags and calls each friend “dear clockwork.” You know him as the warm-hearted host of Gloamglass’s Christmas gathering.",
+      "wants": "He wants the annual friends’ feast to run on time, with every place set and every guest welcomed.",
+      "look": {
+        "kind": "human",
+        "primary": "#52617A",
+        "secondary": "#E8B76A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "marnie-sootwhistle",
+      "name": "Marnie Sootwhistle",
+      "title": "Clock-tower keeper",
+      "personality": "Dramatic, affectionate, and convinced that every creak is “the tower clearing its throat.”",
+      "speechStyle": "Whispers theatrically, then laughs at her own suspense.",
+      "knowledge": "She saw a blue-green glow leave the tower attic on the first night. The tower’s bell pattern opens its old route cabinet.",
+      "secret": "She has been secretly repairing the clock with a spoon because she misplaced her wrench.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Clock-tower keeper Marnie Sootwhistle whispers as if the tower itself might be listening, then laughs at her own suspense. You can ask her about the old tower where its gears creak overhead.",
+      "wants": "She wants the clock tower to keep its bells in order and worries that its many creaks are putting everyone on edge.",
+      "look": {
+        "kind": "human",
+        "primary": "#584A87",
+        "secondary": "#A8E9DE",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-pockets",
+      "name": "Pip Pockets",
+      "title": "Market stallholder",
+      "personality": "Cheerfully nosy, generous with snacks, and a little too proud of his inventory system.",
+      "speechStyle": "Fast patter with a “for the record” before each important point.",
+      "knowledge": "A torn flight map scrap was found near his stall; the black feathers nearby came from his decorative hat, not a bird.",
+      "secret": "He borrowed a brass key from Orin to open a jammed cookie tin and forgot to return it.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Market stallholder Pip Pockets serves up fast patter and ginger cookies, often beginning a point with “for the record.” His stall is a cheerful jumble of Christmas goods, at least one of them still ticking.",
+      "wants": "He wants his market to feel lively and welcoming, and hopes his snacks will keep the Christmas crowd in good spirits.",
+      "look": {
+        "kind": "human",
+        "primary": "#B85A44",
+        "secondary": "#F2CE79",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "Village deer-herd guide",
+      "personality": "Quietly observant, patient, and very fond of crunchy apples.",
+      "speechStyle": "Short, thoughtful sentences with a soft “hm” at the start.",
+      "knowledge": "Her herd found fresh tracks leading from the lake shore to the ice fortress. The tracks are narrow, like ordinary boots, not hooves.",
+      "secret": "She has been teaching the youngest deer to bow; they keep bowing at snowmen.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Juniper, the village deer-herd guide, speaks in short, thoughtful sentences, usually with a soft “hm” to start. Where the village paths meet, the patient deer follow her without being asked.",
+      "wants": "She wants the herd to stay calm through the winter bustle and hopes there will be crunchy apples to share.",
+      "look": {
+        "kind": "animal",
+        "primary": "#91684A",
+        "secondary": "#D9C19A",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    },
+    {
+      "id": "vesper-vale",
+      "name": "Vesper Vale",
+      "title": "Keeper of the frozen shore",
+      "personality": "Prickly on first meeting, secretly tender, and deeply embarrassed by her enchanted ice sculptures.",
+      "speechStyle": "Crisp, formal sentences that soften when anyone mentions music.",
+      "knowledge": "The ice fortress was built by her family long ago. Its lower corridors can be opened by a steady rescue chant.",
+      "secret": "She made the black-feathered decorations for the market and left a bundle beside the map scraps.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Vesper Vale keeps watch over the frozen shore; her crisp, formal words soften when music comes up. You meet her by the old ice fortress, where blue light glimmers through the fog.",
+      "wants": "She wants the frozen shore kept safe and orderly this Christmas, even as the village draws close for its feast.",
+      "look": {
+        "kind": "human",
+        "primary": "#365875",
+        "secondary": "#A6E9E5",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "tock",
+      "name": "Tock",
+      "title": "Clockwork toy-soldier",
+      "personality": "Earnest, polite, and liable to salute soup.",
+      "speechStyle": "Marching rhythm; calls everyone “captain” and ends with a tiny click.",
+      "knowledge": "He heard the route cabinet ring three short notes, then two long ones. The log’s last stop is the lake, not the market.",
+      "secret": "He has been practising a surprise dance for the feast but keeps turning left instead of right.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Tock is an earnest clockwork toy-soldier who marches through every sentence, calls everyone “captain,” and ends with a tiny click. He is an old friend from the village’s Christmas gathering, where he salutes with admirable seriousness.",
+      "wants": "He wants to help the friends and make the feast feel special, preferably without saluting the soup again.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#A44D47",
+        "secondary": "#C9B56E",
+        "accessory": "top-hat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Jester",
+    "pranks": [
+      "Swaps two cocoa mugs so both friends discover they have the same silly snowman face.",
+      "Leaves a mitten on a chair with a note reading, “I have claimed this seat for my thumb.”",
+      "Ties a ribbon around a lantern handle so it wears a tiny festive bow."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Workshop",
+      "zone": "cottage",
+      "locationName": "Orin’s Candlewick Workshop",
+      "ambience": "night",
+      "event": "The workshop door groans open, and a row of little wooden birds turns its head in perfect unison. Orin’s hat rests beside a hearth gone cold, while frost has climbed the inside of the windows in fernlike curls. Somewhere overhead, a toy bell gives one small, lonely ding.",
+      "goal": "Search Orin’s quiet workshop and find a safe way towards the village square.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Search the Silent Workshop",
+          "kind": "hidden",
+          "story": "Dusty gears, half-painted toys, and cocoa rings crowd Orin’s workbench. Six objects here may tell you what happened before he vanished; five will be enough to pick up the trail.",
+          "instructions": "Search the workshop and tap each named object you find.",
+          "winText": "Find at least five of the six workshop clues.",
+          "scale2": "With two players, reveal one extra object highlight and allow more search time.",
+          "scale6": "With six players, split into three search pairs; add three extra clutter objects to the room.",
+          "meterReward": 10,
+          "why": "Orin’s workbench is crowded with toys and tools, and the room may hold useful hints about where the host went.",
+          "data": {
+            "room": "Orin’s candlelit workshop, with frosted panes, a tipped cocoa cup, and toy shadows that wobble when nobody is looking.",
+            "items": [
+              {
+                "name": "Orin’s wool hat",
+                "asset": "hat"
+              },
+              {
+                "name": "A torn route note",
+                "asset": "note"
+              },
+              {
+                "name": "A brass key",
+                "asset": "key"
+              },
+              {
+                "name": "A blue crystal flake",
+                "asset": "crystal"
+              },
+              {
+                "name": "A tiny bell",
+                "asset": "bell"
+              },
+              {
+                "name": "A striped mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Hat’s Riddle",
+          "kind": "riddle",
+          "story": "A line of tiny letters has been scratched beneath the hat’s brim. The ink has run, but the rhyme remains legible.",
+          "instructions": "Read the riddle together and type the object it describes. The answer is a place that can guide you out of the workshop.",
+          "winText": "Name the place the hat’s riddle describes.",
+          "scale2": "With two players, show the hint immediately and allow a second guess.",
+          "scale6": "With six players, split into two teams and let each team submit one answer.",
+          "meterReward": 8,
+          "why": "The faint rhyme beneath Orin’s hat points towards a place that could guide your first steps.",
+          "data": {
+            "riddle": "I wear no roof, yet lanterns glow; / All village paths can meet me in snow. / Where stalls stand shut and friends convene, / What square am I, beneath the evergreen?",
+            "answer": "village square",
+            "accept": [
+              "village square",
+              "market square",
+              "the village square",
+              "the market square",
+              "square",
+              "the square",
+              "town square",
+              "the town square"
+            ],
+            "hint": "Think of the open place where the market stalls gather."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Path Through the Snow",
+          "kind": "route",
+          "story": "A map on the workshop floor shivers as the frost creeps across it. Its path tiles have slipped out of place between the workshop door and the village square.",
+          "instructions": "Rotate or slide the tiles to link the workshop door to the village square.",
+          "winText": "Connect the workshop door to the village square with an unbroken path.",
+          "scale2": "With two players, use a 4-by-4 board and give extra time.",
+          "scale6": "With six players, use a 5-by-5 board and divide tiles among three pairs.",
+          "meterReward": 12,
+          "why": "The scattered map tiles offer a way to connect the workshop to the square without losing your path in the snow.",
+          "data": {
+            "gridSize": 4,
+            "from": "Workshop Door",
+            "to": "Village Square"
+          }
+        }
+      ],
+      "clue": "Frostmarks: Orin left in a hurry, but not by the front path. The crystal flake is the same pale blue-green seen on the clock-tower stairs.",
+      "twist": "A toy bird on the workbench swivels towards the window and chirps, “The host is elsewhere!” Then it falls over with a tiny wooden clunk.",
+      "vote": {
+        "question": "Where should the friends investigate first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Question the market regulars",
+            "outcome": "The group gets a warm welcome and a fresh round of alibis.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the crystal frost towards the tower",
+            "outcome": "The group finds a clear trail, though the path is steep and spooky.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Ask the toy birds to testify",
+            "outcome": "The birds chirp at one another until everyone laughs.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Alibis Under Lanternlight",
+      "zone": "market",
+      "locationName": "The Shuttered Hollyglass Market",
+      "ambience": "fog",
+      "event": "Fog curls between the market stalls, where a bell-shaped lantern sways without any breeze. Pip has laid out a plate of ginger cookies “for investigators only,” though he keeps eating the evidence. The gathered friends trade nervous alibis as frost quietly rims the empty cocoa cups.",
+      "recap": "At Orin’s workshop, you searched among his toys and followed a riddle and snowy map towards the village square. A toy bird chirped that the host was elsewhere, sending your attention beyond the workshop.",
+      "goal": "Compare the market’s stories and sort out which details can guide your next steps.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Market Alibi Quiz",
+          "kind": "quiz",
+          "story": "The suspects share what they saw. Pip sheepishly admits he borrowed a brass key from Orin to open a jammed cookie tin, and that the black feathers by the map scraps fell from his own decorative hat. Juniper reports her herd found narrow boot tracks on the frozen lake shore; Marnie mentions blue-green frost on her tower stairs; Vesper owns up to leaving a bundle of black-feather decorations. Small details matter more than dramatic speeches.",
+          "instructions": "Answer each question using the clues and market testimony.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "With two players, use three questions and set the pass ratio to two correct.",
+          "scale6": "With six players, split into three pairs, add two questions, and shorten the timer for each.",
+          "meterReward": 10,
+          "why": "The market’s gathered voices and the workshop clues together may help the friends judge the many alibis.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which clue from Orin’s workshop points towards the clock tower?",
+                "options": [
+                  "The blue-green crystal flake",
+                  "The striped mitten",
+                  "The cocoa ring",
+                  "The wooden bird"
+                ],
+                "answer": 0,
+                "explain": "The same pale blue-green frost was seen on the tower stairs."
+              },
+              {
+                "q": "What did Pip admit borrowing from Orin?",
+                "options": [
+                  "A toy drum",
+                  "A brass key",
+                  "A wool hat",
+                  "A route map"
+                ],
+                "answer": 1,
+                "explain": "Pip borrowed a brass key to open his jammed cookie tin."
+              },
+              {
+                "q": "Where did Juniper’s herd find tracks leading away from the village?",
+                "options": [
+                  "The market roof",
+                  "The forest bell post",
+                  "The frozen lake shore",
+                  "The workshop chimney"
+                ],
+                "answer": 2,
+                "explain": "Juniper says the tracks led from the lake shore towards the fortress."
+              },
+              {
+                "q": "What explains the black feathers near the map scraps?",
+                "options": [
+                  "A raven’s nest",
+                  "Pip’s decorative hat",
+                  "Orin’s toy birds",
+                  "A trail from the forest"
+                ],
+                "answer": 1,
+                "explain": "The feathers came from Pip’s market hat, a harmless red herring."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Match the Market Stories",
+          "kind": "match",
+          "story": "A gust scatters the suspects’ personal effects across the stall tables. Put each person beside the object or track that fits their story.",
+          "instructions": "Drag each person to the uniquely matching clue. Use the testimony heard today; each clue belongs with one person.",
+          "winText": "Match all four people to their correct clues.",
+          "scale2": "With two players, use three pairs and reveal one correct match after the first attempt.",
+          "scale6": "With six players, form three pairs and add two more person-and-clue pairs.",
+          "meterReward": 9,
+          "why": "Matching people with the details they share can keep the market’s tangled stories straight.",
+          "data": {
+            "theme": "People and evidence from the market gathering",
+            "pairs": [
+              {
+                "a": "Pip Pockets",
+                "b": "Black feathers from his decorative hat"
+              },
+              {
+                "a": "Juniper",
+                "b": "Narrow boot tracks at the lake shore"
+              },
+              {
+                "a": "Marnie Sootwhistle",
+                "b": "Blue-green frost on the clock-tower stairs"
+              },
+              {
+                "a": "Vesper Vale",
+                "b": "A bundle of black-feather decorations"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Map Scraps in the Mist",
+          "kind": "catch",
+          "story": "A torn flight map has broken into fluttering scraps above the market. Black feathers tumble among them, but only the paper fragments belong in your hands.",
+          "instructions": "Catch falling map scraps and avoid black feathers. Move together, or assign each player a section of the screen to cover.",
+          "winText": "Catch 12 map scraps without collecting too many feathers.",
+          "scale2": "With two players, lower the target to 8 and extend the timer to 75 seconds.",
+          "scale6": "With six players, raise the target to 18 and shorten the timer to 45 seconds.",
+          "meterReward": 12,
+          "why": "The fluttering scraps are part of the market’s scattered map, and recovering them may help the group orient itself.",
+          "data": {
+            "catchItem": "map",
+            "avoidItem": "feather",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "Frostmarks: Pip’s feathers are a decoy, and Juniper’s boot tracks point to the lake. Vesper knows the old ice fortress, but her decorations alone do not prove she took Orin.",
+      "twist": "A stall shutter bangs open, revealing a row of cocoa mugs arranged like a tiny audience. One mug tips over as if applauding the investigators.",
+      "vote": {
+        "question": "How should the group handle the suspicious market clues?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share the evidence with everyone",
+            "outcome": "The suspects compare notes, and a few alibis grow clearer.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Quietly follow the boot tracks",
+            "outcome": "The group moves towards the lake before the fog thickens.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic feather lineup",
+            "outcome": "Pip models his hat; the feathers go everywhere, but spirits lift.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Frozen Log",
+      "zone": "tower",
+      "locationName": "The Dustveil Clock-Tower Attic",
+      "ambience": "dusk",
+      "event": "The attic smells of cedar dust, lamp oil, and one forgotten cinnamon bun. Behind the clock’s great brass hands, the friends uncover Orin’s frozen route log, its pages rattling like teeth whenever the tower bell moves. A tiny toy bird has wedged itself into the gears and is humming a tune it does not know.",
+      "recap": "At the shuttered market, the friends traded alibis, compared stories, and gathered map scraps in the fog. The clues pointed onward towards the lake, while a cocoa-mug audience gave the investigation a tiny round of applause.",
+      "goal": "Study the clock tower’s records and piece together the route they describe.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Decode the Sleigh Log",
+          "kind": "cipher",
+          "story": "The log’s message has been jumbled by an icy cipher. The recovered phrase names the place Orin visited last.",
+          "instructions": "Decode the scrambled message using the stated cipher type, then type the plaintext. Preserve the spaces between words.",
+          "winText": "Decode the frozen log’s message.",
+          "scale2": "With two players, reveal the first decoded word and allow extra time.",
+          "scale6": "With six players, split into three pairs; each pair decodes a different word.",
+          "meterReward": 12,
+          "why": "The frozen route log may help the friends understand where Orin travelled before reaching the lake.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "LAST STOP FROZEN LAKE",
+            "hint": "Read the letters backward, one word at a time."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Cabinet’s Bell Pattern",
+          "kind": "sequence",
+          "story": "A locked cabinet sits beneath the clock’s dusty gears. Its little bells repeat the same short pattern, as if asking the friends to listen before they touch anything.",
+          "instructions": "Watch and listen to the bell sequence, then repeat it in the same order. Each round adds another note to remember.",
+          "winText": "Complete all four growing bell-pattern rounds.",
+          "scale2": "With two players, use three rounds and start with a two-bell pattern.",
+          "scale6": "With six players, use five rounds and assign each player a turn repeating the pattern.",
+          "meterReward": 14,
+          "why": "The cabinet’s repeating bells ask the friends to listen carefully before moving deeper into the tower’s records.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Order the Recorded Stops",
+          "kind": "sort",
+          "story": "The cabinet releases route notes, each stamped with an hour. Arrange the stops in time order to see where Orin went before reaching the lake.",
+          "instructions": "Drag the stops into chronological order using the printed times. Earliest comes first and latest comes last.",
+          "winText": "Place all four stops from earliest to latest.",
+          "scale2": "With two players, use three stops and give extra sorting time.",
+          "scale6": "With six players, use six stops and split into two sorting teams.",
+          "meterReward": 10,
+          "why": "Putting the recorded stops in order can help the group follow the route as it unfolded.",
+          "data": {
+            "prompt": "Sort the recorded stops by the hour printed in each name, from earliest to latest.",
+            "items": [
+              "Workshop — 6 o’clock",
+              "Market — 7 o’clock",
+              "Clock Tower — 8 o’clock",
+              "Frozen Lake — 9 o’clock"
+            ]
+          }
+        }
+      ],
+      "clue": "Frostmarks: The log confirms Orin’s last stop was the frozen lake. The route notes show a passage beneath the shore that leads into Vesper’s old ice fortress.",
+      "twist": "The clock gives one bright chime, then coughs out a puff of dust. A toy bird drops from the gears wearing a tiny paper crown.",
+      "vote": {
+        "question": "What should the friends do with the route log?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take it to Vesper and ask for help",
+            "outcome": "The group approaches the fortress with evidence and a chance to negotiate.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Follow the hidden passage at once",
+            "outcome": "The friends make quick progress, though the passage is slippery.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Tock perform the log as a marching song",
+            "outcome": "The tune is terrible, catchy, and somehow helpful for keeping time.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Shore of Blue Ice",
+      "zone": "lake",
+      "locationName": "Vesper’s Frostglass Fortress Shore",
+      "ambience": "blizzard",
+      "event": "The lake wind combs the snow into ripples, and the fortress glows blue-green through a curtain of fog. Beneath the ice, a lantern shines steadily—an unmistakable signal from someone inside. Vesper waits at the shore with her arms folded, looking stern until a small snowflake lands on her nose.",
+      "recap": "At the clock-tower attic, you worked through Orin’s route log, a bell pattern, and a stack of timed stops. The records led towards a passage beneath the frozen shore, where the tower let out a dusty chime.",
+      "goal": "Reach the fortress shore, find a safe entrance, and persuade anyone wary of your arrival to help.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dig for the Passage Key",
+          "kind": "dig",
+          "story": "A supply pouch has been buried beneath the shore snow, but patches of thin ice make careless digging a bad idea. The key inside will open the safest entrance to the fortress.",
+          "instructions": "Tap snow tiles on the grid to uncover the key. Avoid the marked thin-ice hazards; search together and stop when the key appears.",
+          "winText": "Find the key without tapping a thin-ice hazard.",
+          "scale2": "With two players, use a 5-by-5 grid with three hazards.",
+          "scale6": "With six players, use a 7-by-7 grid with eight hazards and divide the grid into sections.",
+          "meterReward": 14,
+          "why": "A buried passage key could give the friends a safer way to approach the fortress through the shore snow.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "The Passage Key",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Guard’s Tall Tale",
+          "kind": "fib",
+          "story": "Three villagers describe what they know about the night Orin vanished. Their statements sound plausible—until the clock-tower log is brought into the conversation.",
+          "instructions": "Read all three statements and identify the one that contradicts evidence already found. Exactly one statement is false.",
+          "winText": "Choose the statement that conflicts with the route log.",
+          "scale2": "With two players, show the route-log times beside the statements.",
+          "scale6": "With six players, split into three pairs and let each pair argue for one statement.",
+          "meterReward": 12,
+          "why": "Each account needs to be checked against the records the friends gathered at the tower.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Vesper Vale",
+                "statement": "I stayed by the lake shore after the ninth bell.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Pockets",
+                "statement": "The route log says Orin’s last stop was the market at eight o’clock.",
+                "isLie": true
+              },
+              {
+                "name": "Marnie Sootwhistle",
+                "statement": "The tower log records the frozen lake as the final stop at nine o’clock.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip’s claim is the lie: the log lists the clock tower at eight and the frozen lake at nine. Pip has confused the order, not kidnapped Orin; he admits he was rattled after losing his favourite cookie tin."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Plea Through the Gate",
+          "kind": "pitch",
+          "story": "A frightened fortress guard peeks through a narrow ice-glass window. They are not cruel—only afraid Vesper’s enchantment will spread if anyone opens the inner door.",
+          "instructions": "Kindly tell the guard why helping is safe. Include friendship, a promise of safety, and one clue proving you know where Orin is.",
+          "winText": "Write a sincere plea of at least 25 words that offers safety and names the lake passage or Orin’s rescue.",
+          "scale2": "With two players, write together with a 15-word minimum.",
+          "scale6": "With six players, each pair drafts one sentence; combine the three sentences into a single plea.",
+          "meterReward": 15,
+          "why": "A kind, reassuring message may help a frightened guard feel safe enough to lend a hand.",
+          "data": {
+            "prompt": "Persuade the frightened guard to help Orin and the enchanted villagers return safely.",
+            "criteria": "Warmth, reassurance that nobody will be harmed, and a clear reference to the route-log clue or lake passage.",
+            "minWords": 25
+          }
+        }
+      ],
+      "clue": "Frostmarks: Vesper admits she used the fortress’s old ice enchantment to keep the passage stable during the blizzard. Orin and the missing villagers are safe inside, frozen in place or tucked behind enchanted mirrors.",
+      "twist": "A face appears in the lake’s reflection, waves, and vanishes. Vesper recognises it as Orin’s reflection and finally lets out the breath she has been holding.",
+      "vote": {
+        "question": "How should the friends enter the fortress?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use the passage key and go together",
+            "outcome": "The group moves as one, keeping the frightened guard close.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ask Vesper to lead the way",
+            "outcome": "Vesper lowers her guard and guides the friends through the ice.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Have Tock knock in marching rhythm",
+            "outcome": "The guard opens the door just to ask Tock to stop. The ice door is now open.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Feast Bell Rings",
+      "zone": "hall",
+      "locationName": "Gloamglass Grand Festival Hall",
+      "ambience": "aurora",
+      "event": "The fortress corridors shimmer as the friends enter, their lanterns painting warm gold across the blue ice. Orin and the missing villagers are found safe, held in a gentle enchantment that kept them asleep and still as carved toys. When the friends break its spell together, the ice melts into harmless glittering mist—and outside, the aurora unfurls like a huge green ribbon over the village.",
+      "recap": "At the frozen shore, you searched for a passage key, checked a guard’s story against the route log, and offered reassurance at the gate. A familiar face waved from the lake’s reflection as Vesper’s stern expression softened.",
+      "goal": "Find a way through the fortress, free the people held by its enchantment, and bring everyone to the feast.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Through the Frostglass Maze",
+          "kind": "maze",
+          "story": "A shifting maze of ice corridors separates the rescue party from Orin’s locked room. Lanterns glow at every turn, and a little wooden bird points the wrong way whenever it thinks nobody is watching.",
+          "instructions": "Walk the maze from the entrance to Orin’s cell. Grab the key on the way if there is one; don’t get caught in a loop.",
+          "winText": "Navigate the corridors and reach Orin’s cell.",
+          "scale2": "With two players, use a 7-by-7 maze with fewer dead ends and extra time.",
+          "scale6": "With six players, use a 13-by-13 maze and split into three teams to compare routes.",
+          "meterReward": 18,
+          "why": "The shifting ice corridors stand between the friends and Orin’s room, so a clear route matters for the reunion.",
+          "data": {
+            "size": 9,
+            "goalName": "Orin’s Cell",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Rescue Chant",
+          "kind": "rhythm",
+          "story": "The friends begin the steady chant Vesper remembers from the fortress builders. Its rhythm travels through the ice walls, warming the enchantment without cracking a single pane.",
+          "instructions": "Tap along with the beat of the named chant. Keep time together; the rescue succeeds when enough beats are tapped accurately.",
+          "winText": "Tap at least 10 of the 12 beats accurately.",
+          "scale2": "With two players, require 8 accurate taps and allow a slower beat.",
+          "scale6": "With six players, require 10 accurate taps and shorten the response window so the group must stay together.",
+          "meterReward": 16,
+          "why": "A steady chant can carry warmth through the fortress walls and help the friends reach those held by the spell.",
+          "data": {
+            "song": "Friends Bring the Morning",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Draw the Homecoming",
+          "kind": "sketch",
+          "story": "Back at the hall, the friends gather around a long table while cocoa steam curls beneath the rafters. Draw the joyful homecoming: the rescued host, his friends, and the ordinary village deer waiting to join the feast.",
+          "instructions": "Draw the scene together; the image judge looks for the listed features. Add your own festive details after the key elements are in place.",
+          "winText": "Draw at least three of the five requested features.",
+          "scale2": "With two players, require three features and give each player a longer drawing turn.",
+          "scale6": "With six players, take turns adding one feature each, then let everyone decorate the final picture.",
+          "meterReward": 14,
+          "why": "A shared picture of the homecoming lets the friends celebrate the people and village they have brought together.",
+          "data": {
+            "subject": "Orin reunited with his friends at the Christmas feast",
+            "features": [
+              "A smiling toymaker",
+              "Two or more friends gathered together",
+              "A decorated Christmas tree",
+              "A lantern or candle glowing warmly",
+              "A deer wearing an ordinary scarf"
+            ]
+          }
+        }
+      ],
+      "clue": "Frostmarks: The final truth is clear: Vesper’s enchantment was meant to protect the fortress passage during the blizzard, but it caught Orin and the other villagers in its gentle spell. With the friends’ help, she releases them all; nobody is hurt, and every missing villager returns.",
+      "twist": "The feast bell rings, and Tock’s surprise dance finally turns right. Orin unveils the lantern procession he had planned, then labels the first cocoa mug “FOR WHOEVER FINDS THIS FIRST”—and six friends reach for it at once.",
+      "vote": {
+        "question": "What should the friends do first at the feast?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Raise a toast to everyone’s safe return",
+            "outcome": "The whole hall joins in, and the Hearthglow rises with the cheer.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Lead Vesper’s lantern procession",
+            "outcome": "Vesper smiles as the village follows her glowing path to the square.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Let the toy birds announce dinner",
+            "outcome": "They chirp “soup!” in five different pitches; everyone laughs and heads for the table.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthglow, the friends’ shared courage breaks the enchantment completely. Orin and every missing villager return safely, Vesper joins the feast, and Gloamglass celebrates Christmas beneath a bright aurora and a trail of swaying lanterns.",
+    "softLoseText": "If Hearthglow is below 70, the friends still find everyone and break the spell—but the rescue takes longer than planned. The feast begins with late cocoa, lopsided decorations, and one toy bird stubbornly announcing dessert before dinner; the whole village celebrates together anyway."
+  },
+  "rewards": [
+    "Frostglass Lantern: a softly glowing hand lantern with drifting blue sparks.",
+    "Orin’s Wool Hat: a warm cosmetic hat with a tiny bell stitched inside.",
+    "Aurora Ribbon Trail: a teal-and-violet trail effect for walking and running.",
+    "Tock’s Marching Emote: a cheerful toy-soldier salute followed by a tiny click."
+  ]
+}

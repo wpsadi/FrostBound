@@ -1,0 +1,1239 @@
+{
+ "id": 90,
+ "lang": "hinglish",
+ "at": 1797762160721,
+ "fields": {
+  "title": {
+   "h": "cf1d72dd7cb4",
+   "t": "The Wax Museum Christmas"
+  },
+  "tagline": {
+   "h": "4fb1ae17987f",
+   "t": "Paanch raatein, paanch mom ke mehmaan—aur bachane ke liye ek bilkul asli Christmas gathering."
+  },
+  "setting.description": {
+   "h": "83db91177257",
+   "t": "Samundar kinare ke ek purane lantern museum ko uske doston ne Christmas ke liye saja diya hai: peetal ki ghadiyon ke beech kagaz ke taare latak rahe hain, display cases ke chaaron taraf evergreen ki ladiyan lipti hain, aur unchi khidkiyon par paale ke pankh jam gaye hain. Bade hall ke tree ke neeche, candlelight mein mom ki har muskaan lagbhag zinda si lagti hai. Museum ke peeche curator ki workshop se beeswax, santre ke chilke aur thodi jali hui dalchini ki khushboo aati hai."
+  },
+  "hook": {
+   "h": "c5efdf9d84d1",
+   "t": "Museum ke Christmas exhibit ki pehli raat, tree ke neeche mom ki ek nayi murti aa jaati hai: tumhari dost Tilda ki bilkul sahi shakal, us tedhe scarf pin tak ke saath jo usne us subah kho diya tha. Tilda ka kahin pata nahi, lekin ek garam mug aur khula darwaaza batate hain ki woh shayad zyada door nahi gayi—ya hamesha ke liye toh bilkul nahi. Har raat, ek aur mehmaan gaayab ho jaata hai aur exhibit mein ek nayi murti jud jaati hai, jabki curator zor dekar kehti hai ki woh mom toh hamesha se wahin thi. Tumhare aur tumhare doston ke paas jaadu ka raaz kholne, sabko surakshit waapas laane, aur museum ke daraavne Christmas display ko aisi party mein badalne ke liye paanch din hain jise koi nahi bhulega."
+  },
+  "premise.who": {
+   "h": "5e3542dc6459",
+   "t": "Tumne aur tumhare doston ne Gloamglass Museum ko Christmas ke liye sajaya hai—peetal ki ghadiyon ke beech kagaz ke taare taange hain aur cases ke chaaron taraf evergreen ki ladiyan lapeti hain. Exhibit ki pehli raat, tree ke neeche tumhari dost Tilda ki mom ki murti aa jaati hai—aur Tilda ka kahin pata nahi."
+  },
+  "premise.stakes": {
+   "h": "7ca792dbf232",
+   "t": "Agar jaadu ko roka nahi gaya, toh aur mehmaan museum ke display mein gaayab ho sakte hain, aur tumhari Christmas gathering mein khaali kursiyan aur mom ki bechain kar dene wali dher saari muskaanein reh jaayengi. Sabko surakshit waapas laana hoga."
+  },
+  "premise.goal": {
+   "h": "9d9d847b3169",
+   "t": "Paanch din tak, museum ke clues dhoondo, jaadu ko todne ka tareeka pata karo, aur apne gaayab doston ka ghar waapas aane par swagat karo. Phir candlelight mein jagmagate display ko us garamjoshi bhari, khush-aamdeed Christmas gathering mein badal do jo tum karna chahte the."
+  },
+  "meter.name": {
+   "h": "bd925dd2c8a6",
+   "t": "Hearthglow"
+  },
+  "tokenName": {
+   "h": "2fed5ec7ff41",
+   "t": "Glimmer Clues"
+  },
+  "roles.0.name": {
+   "h": "bd86baf67dd7",
+   "t": "The Lantern Reader"
+  },
+  "roles.0.ability": {
+   "h": "3c346c43b37e",
+   "t": "Har din ek baar, kisi bhi puzzle ke liye muft hint maango; ek chhoti si ghostlight paale par tumhare liye ishara likh degi."
+  },
+  "roles.0.bestFor": {
+   "h": "b0b5f867b75c",
+   "t": "Aise dost jinhe puzzle mein thodi dhundh chha jaaye toh halka sa ishara pasand ho."
+  },
+  "roles.0.storyRole": {
+   "h": "f007517ae937",
+   "t": "Tum woh dost ho jo dekh leta hai jab koi andhera kona group ko kuch batane ki koshish kar raha ho. Halke ishare dene ka tumhara shauk us museum mein kaam aata hai jahan clues candlelight mein chhup sakte hain."
+  },
+  "roles.1.name": {
+   "h": "105889556fdf",
+   "t": "The Parlour Sleuth"
+  },
+  "roles.1.ability": {
+   "h": "99c4fb5edc4a",
+   "t": "Har din 3 extra NPC sawaal poochho; kam bolne wala curator bhi koi ek baat bata sakta hai."
+  },
+  "roles.1.bestFor": {
+   "h": "9f6ab6559dc4",
+   "t": "Aise groups jo sabka interview lena aur kahaaniyan milakar dekhna chahte hain."
+  },
+  "roles.1.storyRole": {
+   "h": "83c86d73ab24",
+   "t": "Tum woh dost ho jo baat-cheet ko tab tak chala sakta hai jab tak sabse formal jawaab bhi thoda khul na jaaye. Tumhari jigyaasa group ko sabki dekhi-suni baatein milakar samajhne mein madad karti hai."
+  },
+  "roles.2.name": {
+   "h": "f4631c644aab",
+   "t": "The Cocoa Keeper"
+  },
+  "roles.2.ability": {
+   "h": "1734aa45296b",
+   "t": "Har din ek baar, aaram se himmat jutaane wala break lo aur 10 Hearthglow waapas paao."
+  },
+  "roles.2.bestFor": {
+   "h": "144c664486a2",
+   "t": "Aise dost jo group ka hausla garam rakhte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "3c082bf339c8",
+   "t": "Tum woh dost ho jo yaad dilata hai ki haath mein kuch garam ho toh himmat aur badh jaati hai. Jab dhundh aur fusfusahatein daraavni lagne lagen, tumhare cozy breaks sabka hausla banaye rakhte hain."
+  },
+  "roles.3.name": {
+   "h": "956fe539267a",
+   "t": "The Case Archivist"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "06ad1a8f4ade",
+   "t": "Aise groups jinhe saboot jama karna aur patterns dhoondhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "35863459d004",
+   "t": "Tum woh dost ho jo us chhoti si baat ko sambhaal kar rakhta hai jo baaki sab bhool sakte hain: koi sketch, note, ya chhoti si observation. Tumhara tarteeb se rakha record group ko museum ke bikhre clues samajhne mein madad karta hai."
+  },
+  "roles.4.name": {
+   "h": "1eef108a4986",
+   "t": "The Beat-Blessed Caroler"
+  },
+  "roles.4.ability": {
+   "h": "0839c609e673",
+   "t": "Sequence, rhythm, ya catch puzzles par milne wala Hearthglow reward dugna karo."
+  },
+  "roles.4.bestFor": {
+   "h": "1c5cfd805722",
+   "t": "Aise dost jinhe sur ki achhi samajh ho aur ungliyon se taal pakki ho."
+  },
+  "roles.4.storyRole": {
+   "h": "45cc409624d6",
+   "t": "Tum woh dost ho jiski ungliyan taal par thapthapati rehti hain aur kaan sur pakad leta hai. Yeh hunar tab kaam aata hai jab museum ki ghantiyan aur Christmas gaane din ke puzzles ka hissa ban jaate hain."
+  },
+  "roles.5.name": {
+   "h": "667322ff3124",
+   "t": "The Velvet-Rope Scout"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed puzzles ke liye 20% zyada waqt aur hidden-item ko highlight karne ka ek extra mauka paao."
+  },
+  "roles.5.bestFor": {
+   "h": "16b868b8ce72",
+   "t": "Tez nazar wale khoji jo bikhre hue room mein koi detail nahi chhodte."
+  },
+  "roles.5.storyRole": {
+   "h": "8aff7e8e40d3",
+   "t": "Tum woh dost ho jo dekh leta hai ki velvet rope ke peeche ya bikhre hue kone mein kya chhup gaya hai. Museum ke props, cases aur paale chadhe sheeshe ke beech tumhari tez nazar khaas taur par kaam aati hai."
+  },
+  "npcs.0.title": {
+   "h": "3a11cd26cb88",
+   "t": "Gloamglass Museum ki Curator"
+  },
+  "npcs.0.personality": {
+   "h": "7e208d0db013",
+   "t": "Baarikiyon par sakht, collection par garv, aur dil hi dil mein bekaar puns ki shaukeen."
+  },
+  "npcs.0.speechStyle": {
+   "h": "d04f1e427f6e",
+   "t": "Formal jumle jo ek sookhe se chhote joke par khatam hote hain: “Bada hi ajeeb case. Bilkul literal sense mein.”"
+  },
+  "npcs.0.bio": {
+   "h": "db1922b938bb",
+   "t": "Gloamglass Museum mein, Curator Mara Vell collection ki formal tareeke se dekhbhaal karti hain aur kabhi-kabhi ek sookha sa pun bhi maar deti hain. Tum aur tumhare dost unhe displays ke beech dhoondh sakte ho, jahan woh Christmas exhibit par nazar rakhti hain."
+  },
+  "npcs.0.wants": {
+   "h": "4bca2b7ff65e",
+   "t": "Woh chahti hain ki exhibit se museum ki achhi chhavi bane, aur unhe fikr hai ki Christmas ki bheed uske khazanon ke bahut kareeb aa sakti hai."
+  },
+  "npcs.1.title": {
+   "h": "afbae3ec84ef",
+   "t": "Gaayab mehmaan aur muffler bunne waali"
+  },
+  "npcs.1.personality": {
+   "h": "faf8103bb4b3",
+   "t": "Khushmizaaj, kaam ki, aur bina poochhe sabke mittens sil dene ke liye mashhoor."
+  },
+  "npcs.1.speechStyle": {
+   "h": "2feede30e973",
+   "t": "Chhoti-chhoti observations aur saath-saath ginti: “Ek mystery, do crumbs, aur glitter kuch zyada hi suspicious lag raha hai.”"
+  },
+  "npcs.1.bio": {
+   "h": "be7f49b795ec",
+   "t": "Tumhari dost Tilda Quince ek cheerful visitor hai, jo muffler bunti hai aur mittens silti hai, jaise thande haath uske liye personal challenge hon. Uski chhoti-chhoti observations ke saath aksar ginti bhi chalti rehti hai—and is Christmas, woh missing hai."
+  },
+  "npcs.1.wants": {
+   "h": "43e3367bb8bf",
+   "t": "Woh chahti hai ki sab warm rahen aur museum ka Christmas display enjoy karein, aur jab dost thand mein bahar reh jaate hain toh use fikr hoti hai."
+  },
+  "npcs.2.title": {
+   "h": "eefbab5630fd",
+   "t": "Clock tower ki dekhbhaal karne wala"
+  },
+  "npcs.2.personality": {
+   "h": "d81c2165374d",
+   "t": "Nervous, kind, aur un clocks ko wind karne se khud ko rok nahi paata jo pehle se wound hain."
+  },
+  "npcs.2.speechStyle": {
+   "h": "a70e37ec6887",
+   "t": "Jaldi-jaldi, saans chadhi hui baatein: “Tick—sorry, woh main tha, clock nahi.”"
+  },
+  "npcs.2.bio": {
+   "h": "eb645ef506f5",
+   "t": "Pipwick clock tower ki dekhbhaal karta hai aur uski ek kind, nervous aadat hai—woh un clocks ko bhi wind karta hai jo pehle se wound hain. Tum aur tumhare dost tower ke brass gears aur bells ke beech uski jaldi-jaldi ki baatein sun sakte ho."
+  },
+  "npcs.2.wants": {
+   "h": "f34f1685ad7e",
+   "t": "Woh chahta hai ki tower ki clocks sahi time dikhati rahen aur use fikr hai ki unki koi chime bawaal na kar de."
+  },
+  "npcs.3.title": {
+   "h": "6ab2dbabb2d1",
+   "t": "Market mein cocoa bechne wala"
+  },
+  "npcs.3.personality": {
+   "h": "3e9b40e21dd3",
+   "t": "Warm, dhyaan dene wala, aur cinnamon ko lekar thoda competitive."
+  },
+  "npcs.3.speechStyle": {
+   "h": "2282a9691b42",
+   "t": "Har khayaal recipe ban jaata hai: “Thoda sa patience, do chammach proof.”"
+  },
+  "npcs.3.bio": {
+   "h": "b05963c83999",
+   "t": "Market mein, Nessa Brine tumhe aur tumhare doston ko cocoa bechti hai, har khayaal ko recipe ki tarah aur cinnamon ko friendly competition ki tarah leti hai. Uska stall barf se dhake awnings ke beech ek cozy stop hai."
+  },
+  "npcs.3.wants": {
+   "h": "ce86a4929994",
+   "t": "Woh chahti hai ki uska Christmas cocoa market ka favourite bane aur use fikr hai ki thandi shaam—or kisi customer ka dhyaan bhatakna—cheer kharaab na kar de."
+  },
+  "npcs.4.title": {
+   "h": "1d1266e29886",
+   "t": "Museum ki velvet-kaano wali billi"
+  },
+  "npcs.4.personality": {
+   "h": "b432a69e151e",
+   "t": "Neend mein doobi, shahi, aur yakeen hai ki har khaali kursi ek takht hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "303a5ee20a40",
+   "t": "Ek chhoti si meow, lambi nazar, phir panje se ekdum saaf ishara."
+  },
+  "npcs.4.bio": {
+   "h": "7d44671addba",
+   "t": "Moth, museum ki velvet-kaano wali billi, displays se tumhe aur tumhare doston ko neend-bhari shaan se dekhti hai. Billi har khaali kursi ko takht samajhti hai aur apni zaroori rai ek nukile panje se batati hai."
+  },
+  "npcs.4.wants": {
+   "h": "2938283cbc2f",
+   "t": "Moth ko ek shaant Christmas, aaraamdayak baithne ki jagah, aur nap ke waqt koi rukawat nahi chahiye."
+  },
+  "npcs.5.title": {
+   "h": "07c6aa71429a",
+   "t": "Volunteer display carpenter"
+  },
+  "npcs.5.personality": {
+   "h": "538c376ae415",
+   "t": "Naye ideas se bhara, generous, aur yeh check karne se pehle hi koi contraption bana daalta hai ki uski zaroorat bhi hai ya nahi."
+  },
+  "npcs.5.speechStyle": {
+   "h": "f437c42eb1b9",
+   "t": "Josh mein, chhote sound effects ke saath: “Click, whirr, aur—oh. Isse dhuaan nahi nikalna chahiye.”"
+  },
+  "npcs.5.bio": {
+   "h": "c535df3b86f8",
+   "t": "Volunteer carpenter Oren Bellweather tumhe aur tumhare doston ko museum displays mein madad karta hai, aam taur par kuch banakar—yeh check karne se pehle ki uski zaroorat hai bhi ya nahi. Hall mein uske joshile chhote sound effects miss karna mushkil hai."
+  },
+  "npcs.5.wants": {
+   "h": "1fa9f3dbecf8",
+   "t": "Woh chahta hai ki Christmas displays visitors ko khush kar dein aur use fikr hai ki uska koi contraption plan ke mutabik kaam na kare."
+  },
+  "trickster.name": {
+   "h": "4c32775a505b",
+   "t": "The Velvet Ghost"
+  },
+  "trickster.pranks.0": {
+   "h": "13e6b5f88c0c",
+   "t": "Do doston ke cocoa mugs aapas mein badal kar unki jagah ek jaise khaali mugs rakh do, phir har mug mein ek chhota paper crown dikhao."
+  },
+  "trickster.pranks.1": {
+   "h": "6df3c7d3e87e",
+   "t": "Paper snowflakes ka trail chhodo jo aakhir mein trickster ke apne boots tak pahunche."
+  },
+  "trickster.pranks.2": {
+   "h": "248ae37d0f68",
+   "t": "Museum ke lakdi ke nutcracker ko ek chhota muffler pehnao aur kaho ki use head of security bana diya gaya hai."
+  },
+  "days.0.title": {
+   "h": "4dc45d55c364",
+   "t": "Ped ke Neeche Wali Aakriti"
+  },
+  "days.0.locationName": {
+   "h": "5cd0c2edd3e6",
+   "t": "The Hall of Almost-Alive Carols"
+  },
+  "days.0.event": {
+   "h": "c62500afc91e",
+   "t": "Tumhare pahunchte hi museum ke darwazon ke neeche se dhund ghoomti hui andar aati hai, saath mein geeli pine aur garam wax ki khushboo laati hai. Christmas tree ke neeche Tilda ki ek nayi aakriti khadi hai, uska jaana-pehchaana muffler tedha pin kiya hua; plinth ke paas rakhe mug se abhi bhi bhaap ki halki lakeer uth rahi hai. Kahin upar, ek clock dheemi, akeli chime deti hai."
+  },
+  "days.0.goal": {
+   "h": "26089191c0df",
+   "t": "Christmas exhibit ko talaasho, pata lagao ki nayi aakriti ke saath kya hona chahiye, aur uske plinth ke neeche rakha note padhne ka tareeka dhoondo."
+  },
+  "days.0.clue": {
+   "h": "859113db614b",
+   "t": "Glimmer Clue 1: Nayi aakriti ka muffler warm hai, aur note kehta hai ki gallery raat ko badhti hai. Tilda ka ticket aaj ki tareekh ka hai; aakriti kal ke exhibit ka hissa nahi thi."
+  },
+  "days.0.twist": {
+   "h": "741354e98223",
+   "t": "Aadhi raat ko bell bajti hai, halaanki use koi chhoota nahi. Subah, tree ke paas wax ki doosri aakriti khadi hai, jisne market stall ka jaana-pehchaana apron pehna hai. Nessa ki cocoa kettle abhi bhi ubal rahi hai, lekin Nessa square mein kahin nahi hai."
+  },
+  "days.0.vote.question": {
+   "h": "c54ad5691902",
+   "t": "Ek aur visitor ke missing hone se pehle doston ko shaam kaise bitaani chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "6f9a45ec085b",
+   "t": "Jodon mein shaanti se nazar rakho"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "213ff2e6a4b2",
+   "t": "Dost baari-baari se hall aur market ke darwazon ke paas pehra dete hain; lagataar nazar rakhne se sabko kam akela mehsoos hota hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "6ee5e5417dbe",
+   "t": "Mara se har display case lock karne ko kaho"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "326cfc79d109",
+   "t": "Mara cases lock karti hai, phir pata lagati hai ki nayi aakriti unke bahar hai. Group phir bhi uski koshish ki tareef karta hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "c93fd24da25c",
+   "t": "Chara daalne ke liye cocoa ka mug chhodo"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "f72bb2550d8b",
+   "t": "Mug ke paas ek suspiciously chhota panje ka nishaan dikhai deta hai. Plan se koi khaas jaankari nahi milti, lekin cocoa laajawaab hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "00988ed1ec8b",
+   "t": "Nayi Moorti Ki Khoyi Hui Cheezein"
+  },
+  "days.0.activities.0.story": {
+   "h": "7b2e0abd52b6",
+   "t": "Badi numaish mein wax ke carolers, paint kiye hue lakdi ke decoys, tinsel aur aadhe dhundhle sheeshe ke display cases ka dher laga hai. Woh cheezein dhoondo jo sirf tree ke neeche wali moorti ki ho sakti hain."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "7acca2c78160",
+   "t": "Numaish mein di hui cheezein dhoondo. Kuch display props ke peeche chhupi hain."
+  },
+  "days.0.activities.0.winText": {
+   "h": "e53fdc67ce2c",
+   "t": "Hall mein di hui saari chhe cheezein dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "2eea6d3e554b",
+   "t": "2 players ke liye, ek baar mein ek cheez highlight karo aur dhoondhne ke liye thoda extra time do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "b4593a6f8fb3",
+   "t": "6 players ke liye, hall mein pairs bana kar alag-alag jagah dhoondo; do bekaar clutter ki cheezein add karo aur timer thoda chhota rakho."
+  },
+  "days.0.activities.0.why": {
+   "h": "933014a52e41",
+   "t": "Moorti ki cheezein milne se Tilda ke baare mein aur pata chal sakta hai, aur yeh display itna hairaan karne wala personal kyun lagta hai."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "fefafbb32bcc",
+   "t": "The Hall of Almost-Alive Carols: wax ke singers, paint kiye hue toy carolers, velvet ropes, tedha tree aur dhundhle display glass."
+  },
+  "days.0.activities.1.title": {
+   "h": "979a3dedc533",
+   "t": "Kitne Carolers?"
+  },
+  "days.0.activities.1.story": {
+   "h": "ddd3c1e83b5d",
+   "t": "Curator kehta hai ki hall mein carolers “kal jitne hi hain,” par is baat par koi bharosa nahi karta. Har wax caroler ko nutcracker ke roop mein banaya gaya hai; paint kiye hue lakdi ke toy-soldier decoys ke beech unhe gino."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "499577a3d66e",
+   "t": "Sirf wax nutcracker carolers gino, paint kiye hue lakdi ke toy-soldiers nahi. Display mein jitne dikh rahe hain, woh number daalo."
+  },
+  "days.0.activities.1.winText": {
+   "h": "c729ed6df2c0",
+   "t": "Wax nutcracker carolers ka bilkul sahi number daalo."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "6bc0dd158fa9",
+   "t": "2 players ke liye, decoys kam karo aur ginti dekhne ke liye zyada waqt do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "d697e9920694",
+   "t": "6 players ke liye, display ko sections mein baanto; extra decoys add karo aur timer kam karo."
+  },
+  "days.0.activities.1.why": {
+   "h": "e54944430d5f",
+   "t": "Carolers aur unke lakdi ke decoys ki wajah se curator ki baat ko apni aankhon se check karna banta hai."
+  },
+  "days.0.activities.1.data.question": {
+   "h": "86a9ea9a92ff",
+   "t": "Display mein kitne wax nutcracker carolers hain?"
+  },
+  "days.0.activities.2.title": {
+   "h": "8df06f6ddc17",
+   "t": "Plinth Ke Neeche Ke Lafz"
+  },
+  "days.0.activities.2.story": {
+   "h": "cd161b8b6379",
+   "t": "Tilda ke plinth ke neeche ek muda hua note phansa hai, jiski siyahi candlelight mein chamak rahi hai. Message ulta-pulta hai, par letters ko koi nuksaan nahi hua."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "bf71e3ad2b21",
+   "t": "Clue ki madad se chhota message decode karo. Plaintext ko spaces ke saath UPPERCASE letters mein daalo."
+  },
+  "days.0.activities.2.winText": {
+   "h": "4ba069812dfc",
+   "t": "Plinth ke neeche chhupe paanch-lafzon ke message ko decode karo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "fdd6a5c0676a",
+   "t": "2 players ke liye, pehla decoded letter hint ke taur par do aur zyada waqt do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "3a076e88087e",
+   "t": "6 players ke liye, chhoti decoding teams banao; timer thoda chhota rakho."
+  },
+  "days.0.activities.2.why": {
+   "h": "ad9b7f293046",
+   "t": "Plinth ke neeche wala muda hua note bata sakta hai ki andhera hone ke baad hall mein kya badal raha hai."
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "656e281fa273",
+   "t": "Har lafz ko uske aakhri letter se pehle letter tak padho."
+  },
+  "days.1.title": {
+   "h": "0939d82de7e6",
+   "t": "Khali Mittens Wala Square"
+  },
+  "days.1.locationName": {
+   "h": "062ece969cb8",
+   "t": "The Snowbound Clock-Market Square"
+  },
+  "days.1.event": {
+   "h": "8cba53725cfc",
+   "t": "Market ke awnings par barf dhol ki tarah baj rahi hai, jab dost aur padosi square mein Nessa aur Tilda ko dhoondh rahe hain. Garam, bina chhuye cocoa mugs ki ek line se bhaap nikal rahi hai. Paas ke sign par likha hai “BREAKFAST SE PEHLE KOI MYSTERY NAHI,” jise ab jaldi mein pencil se kaat diya gaya hai. Museum ke sheeshe ke paar, pehli moorti ke paas ek nayi wax figure aa gayi hai."
+  },
+  "days.1.recap": {
+   "h": "85ae6dd86068",
+   "t": "Tilda ke plinth ke neeche wale note mein likha tha ki raat ko gallery badhti hai, aur uska ticket aaj ki tareekh ka tha. Subah tak ek doosri wax figure aa gayi, jisne market-stall ka jaana-pehchana apron pehna tha."
+  },
+  "days.1.goal": {
+   "h": "88509a899766",
+   "t": "Visitors ki cheezon aur market ke hisaabon ka muqabla karo, phir woh room dhoondo jo Tilda ke aakhri kaam se juda hai."
+  },
+  "days.1.clue": {
+   "h": "c81cd2037c5d",
+   "t": "Glimmer Clue 2: Tilda ek button lene portrait gallery gayi thi. Figures closing ke baad aati hain; muffler mein orange peel ki khushboo museum ki scented candles mein bhi hai, isliye sirf khushboo se culprit ki pehchaan nahi ho sakti."
+  },
+  "days.1.twist": {
+   "h": "6b4259e4dec9",
+   "t": "Ek lamba saaya museum ki padi jami hui khidkiyon par se guzarta hai, aur seedhiyon se neeche lantern le jaata hai. Subah tak, Pipwick ki wax jaisi moorat numaish mein aa jaati hai, ab bhi ek chhota gear pakde hue. Clock tower teen baar ghanta bajata hai, phir khamosh ho jaata hai."
+  },
+  "days.1.vote.question": {
+   "h": "5778a38c6049",
+   "t": "Group ko portrait-gallery ki chaabi ke saath kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "0b676975eca3",
+   "t": "Chaabi apne paas rakho aur gallery ko saath milkar dekho"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "be9417f88c1f",
+   "t": "Dost band kamre tak jaane wale raaste ka muqabla karte hain aur raat ki pehredari ke liye soch-samajh kar plan banate hain."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "2db8c5ca7e46",
+   "t": "Hifazat ke liye chaabi guard ko lauta do"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "d114eb1bc6dd",
+   "t": "Guard us par “ZAROORI CHAABI” ka label lagata hai, phir turant label kahin rakh kar bhool jaata hai. Chaabi khud mehfooz rehti hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "c223e42170c5",
+   "t": "Square ke har darwaaze ko aazmao"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "073c4b6aa438",
+   "t": "Kuch shops khul jaati hain, ek bakery muft crumbs deti hai, aur mystery zidd karke andar hi rehti hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "897e69a6d86c",
+   "t": "Kiski Cheez, Kis Ki Moorti?"
+  },
+  "days.1.activities.0.story": {
+   "h": "7f38fbe53e52",
+   "t": "Dost laapata visitors ki personal cheezein laaye hain, jabki museum ki nayi figures par pehchaani hui details hain. Har cheez ko us figure se milao jise woh pehchaan deti hai."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "891a3920d9e9",
+   "t": "Har belonging ko us visitor figure se drag karke match karo jo usse uniquely pehchanta hai. Har item aur figure par diye gaye naam aur details use karo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "5ee360113ab0",
+   "t": "Paanch belongings ko un logon se match karo jinhe woh pehchante hain."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "661a0fc86830",
+   "t": "2 players ke liye, ek baar mein do pairs dikhao aur details compare karne ke liye zyada time do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "7d52dffc88bc",
+   "t": "6 players ke liye, investigators ki teen pairs banao; do extra decoy objects add karo aur timer chhota rakho."
+  },
+  "days.1.activities.0.why": {
+   "h": "3bf9bf91f64c",
+   "t": "Belongings ko figures se match karne se tum museum ke ajeeb badlavon mein uljhe visitors par nazar rakh paoge."
+  },
+  "days.1.activities.0.data.theme": {
+   "h": "97ea5a4fe234",
+   "t": "Laapata visitors aur unki pehchaan wali belongings"
+  },
+  "days.1.activities.0.data.pairs.0.a": {
+   "h": "9291ff06966c",
+   "t": "Gulabi-laal muffler, tedhe brass pin ke saath"
+  },
+  "days.1.activities.0.data.pairs.0.b": {
+   "h": "ce6467a80464",
+   "t": "Tilda Quince"
+  },
+  "days.1.activities.0.data.pairs.1.a": {
+   "h": "efffca6b8a85",
+   "t": "EXTRA CINNAMON label wala cocoa tin"
+  },
+  "days.1.activities.0.data.pairs.1.b": {
+   "h": "28f03f1e09e8",
+   "t": "Nessa Brine"
+  },
+  "days.1.activities.0.data.pairs.2.a": {
+   "h": "c7911ab161fb",
+   "t": "Chhota brass clock gear"
+  },
+  "days.1.activities.0.data.pairs.2.b": {
+   "h": "85948ecd74c7",
+   "t": "Pipwick, clock tower ka keeper"
+  },
+  "days.1.activities.0.data.pairs.3.a": {
+   "h": "48db2293b9c4",
+   "t": "Ek kaan ke peeche carpenter ki pencil"
+  },
+  "days.1.activities.0.data.pairs.3.b": {
+   "h": "4801f50f6788",
+   "t": "Oren Bellweather, display carpenter"
+  },
+  "days.1.activities.0.data.pairs.4.a": {
+   "h": "e5e1bbfd7853",
+   "t": "Pawprint wala velvet glove"
+  },
+  "days.1.activities.0.data.pairs.4.b": {
+   "h": "4e673566505f",
+   "t": "Moth, museum ki billi"
+  },
+  "days.1.activities.1.title": {
+   "h": "40f36aa35bcd",
+   "t": "Aakhri Baar Dikhe, Aakhri Ghoont"
+  },
+  "days.1.activities.1.story": {
+   "h": "7b212364db63",
+   "t": "Market ke dost yaad karte hain ki kaun kis stall par gaya tha aur woh kya le ja raha tha. Cocoa stall ke paas mili Tilda ki notebook ke aakhir mein likha hai: “Gire hue button ke liye portrait gallery ja rahi hoon.” Nessa ke stall ke paas wale padosi ne yeh bhi bataya ki kal Nessa ne exhibit ke paas gloves par halki si orange-peel ki smell ka zikr kiya tha. In baaton ko mila kar samjho ki laapata hone ki ghatnayein museum ke raat ke pattern se kaise judi hain."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "6b34af4c7b92",
+   "t": "Doston ki baaton aur pehle se mile clues ka use karke har sawaal ka jawab do. Har sawaal ke liye chaar options mein se ek chuno."
+  },
+  "days.1.activities.1.winText": {
+   "h": "ea0f1e894bec",
+   "t": "Paanch mein se kam se kam chaar sawaalon ke sahi jawab do."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "4f8ab5f76f13",
+   "t": "2 players ke liye, ek baar mein ek sawaal dikhao aur jawab lock karne se pehle discussion ka time do."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "150bdd406b5c",
+   "t": "6 players ke liye, do teams mein baanto aur jawab compare karo; answer timer chhota rakho."
+  },
+  "days.1.activities.1.why": {
+   "h": "a76be8892d02",
+   "t": "Market ke doston ki yaadein museum ke raat ke routine mein laapata hone ki ghatnaon ki jagah samajhne mein madad kar sakti hain."
+  },
+  "days.1.activities.1.data.questions.0.q": {
+   "h": "cb13d4fd57ca",
+   "t": "Tilda ne aakhri baar kahan jaane ki baat kahi thi?"
+  },
+  "days.1.activities.1.data.questions.0.options.0": {
+   "h": "6375c08927fa",
+   "t": "Portrait gallery"
+  },
+  "days.1.activities.1.data.questions.0.options.1": {
+   "h": "ae2144038f90",
+   "t": "Jami hui jheel"
+  },
+  "days.1.activities.1.data.questions.0.options.2": {
+   "h": "4088d0d4276a",
+   "t": "Clock-market bakery"
+  },
+  "days.1.activities.1.data.questions.0.options.3": {
+   "h": "dc48576ee98e",
+   "t": "Jungle ka raasta"
+  },
+  "days.1.activities.1.data.questions.0.explain": {
+   "h": "b27cfc3fb094",
+   "t": "Uske note mein likha hai ki gire hue button ko lene woh portrait gallery gayi thi."
+  },
+  "days.1.activities.1.data.questions.1.q": {
+   "h": "89462c596a33",
+   "t": "Laapata hone se pehle Nessa ne kya serve kiya tha?"
+  },
+  "days.1.activities.1.data.questions.1.options.0": {
+   "h": "4672360d0854",
+   "t": "Hot cocoa"
+  },
+  "days.1.activities.1.data.questions.1.options.1": {
+   "h": "f7c81e95a157",
+   "t": "Gingerbread soup"
+  },
+  "days.1.activities.1.data.questions.1.options.2": {
+   "h": "4ab9f88fb46b",
+   "t": "Mint tea"
+  },
+  "days.1.activities.1.data.questions.1.options.3": {
+   "h": "ce2dccb4c1e2",
+   "t": "Apple cider"
+  },
+  "days.1.activities.1.data.questions.1.explain": {
+   "h": "aa6463dc15ee",
+   "t": "Uske cocoa mugs market stall par abhi bhi bhaap chhod rahe the."
+  },
+  "days.1.activities.1.data.questions.2.q": {
+   "h": "3c881bf44d68",
+   "t": "Naye figures kab dikhte hain?"
+  },
+  "days.1.activities.1.data.questions.2.options.0": {
+   "h": "5943b064ff5e",
+   "t": "Dopahar ko"
+  },
+  "days.1.activities.1.data.questions.2.options.1": {
+   "h": "12b537b91f98",
+   "t": "Museum band hone ke baad, raat ko"
+  },
+  "days.1.activities.1.data.questions.2.options.2": {
+   "h": "5bb0c53c07b9",
+   "t": "Sirf barfili aandhi ke dauraan"
+  },
+  "days.1.activities.1.data.questions.2.options.3": {
+   "h": "633a422eb579",
+   "t": "Christmas party mein"
+  },
+  "days.1.activities.1.data.questions.2.explain": {
+   "h": "a5418fded61d",
+   "t": "Din 1 ke note mein likha hai ki gallery raat ko badi ho jaati hai, aur subah tak figures dikhne lagte hain."
+  },
+  "days.1.activities.1.data.questions.3.q": {
+   "h": "6bf12149357d",
+   "t": "Tilda ke wax figure mein kya cheez chhoone par garam lagi?"
+  },
+  "days.1.activities.1.data.questions.3.options.0": {
+   "h": "bca2f1716857",
+   "t": "Uska muffler"
+  },
+  "days.1.activities.1.data.questions.3.options.1": {
+   "h": "46ab774a206a",
+   "t": "Uske lakdi ke shoes"
+  },
+  "days.1.activities.1.data.questions.3.options.2": {
+   "h": "c7ebb8ed5f03",
+   "t": "Uski kaanch ki aankhein"
+  },
+  "days.1.activities.1.data.questions.3.options.3": {
+   "h": "7c90946e7b4c",
+   "t": "Uska paper crown"
+  },
+  "days.1.activities.1.data.questions.3.explain": {
+   "h": "1ff0efc09275",
+   "t": "Naye figure ka muffler chhoone par garam tha."
+  },
+  "days.1.activities.1.data.questions.4.q": {
+   "h": "a7c36fdcefd2",
+   "t": "Exhibit ke paas gloves par Nessa ne kaunsi khushboo notice ki?"
+  },
+  "days.1.activities.1.data.questions.4.options.0": {
+   "h": "64ce2ecea2ab",
+   "t": "Orange ke chilke"
+  },
+  "days.1.activities.1.data.questions.4.options.1": {
+   "h": "804b9b37263d",
+   "t": "Pine tar"
+  },
+  "days.1.activities.1.data.questions.4.options.2": {
+   "h": "35801b010d21",
+   "t": "Peppermint soap"
+  },
+  "days.1.activities.1.data.questions.4.options.3": {
+   "h": "223361035b0c",
+   "t": "Smoked cheese"
+  },
+  "days.1.activities.1.data.questions.4.explain": {
+   "h": "915cdd1817b6",
+   "t": "Nessa ko halki si orange ke chilke ki khushboo yaad hai, jo Tilda ke muffler par bhi thi."
+  },
+  "days.1.activities.2.title": {
+   "h": "3880e3b3bb6a",
+   "t": "Guard ki Paheli"
+  },
+  "days.1.activities.2.story": {
+   "h": "50f039abc60c",
+   "t": "Museum ka guard tab tak chaabi dene se mana karta hai jab tak tum paheli solve nahi karte. Woh apne lantern se band darwaazon par thapthapata hai aur dheere se kehta hai, “Jawab ek kamra hai, koi insaan nahi.”"
+  },
+  "days.1.activities.2.instructions": {
+   "h": "d71f1ddfbe42",
+   "t": "Paheli padho aur jawab type karo. Guard sahi jawab ke aam versions bhi maan leta hai."
+  },
+  "days.1.activities.2.winText": {
+   "h": "a01a813e780d",
+   "t": "Guard ki paheli mein jis band kamre ka zikr hai, uska naam batao."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "e75ad937d71d",
+   "t": "2 players ke liye, ek galat try ke baad pyaar se hint do aur extra time bhi do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "218be5b03a64",
+   "t": "6 players ke liye, group ke chunne se pehle har pair ko ek jawab suggest karne do."
+  },
+  "days.1.activities.2.why": {
+   "h": "86d2958ffa96",
+   "t": "Guard ki paheli solve karne se pata chalega ki Tilda kis band kamre tak pahunchne ki koshish kar rahi thi."
+  },
+  "days.1.activities.2.data.riddle": {
+   "h": "288dc2227fb6",
+   "t": "Main un chehron ko sambhale rakhta hoon jo kabhi boodhe nahi hote,\nSone ki naqashi aur sunehre frames ki qatron mein.\nNa koi dhun bajti hai, na koi gaana sunai deta hai;\nKaunsa band kamra har khamosh lafz ko sambhale hai?"
+  },
+  "days.1.activities.2.data.hint": {
+   "h": "92b19f2a0f49",
+   "t": "Tilda ke aakhri pata chale kaam mein jis kamre ka naam hai, use dhoondo."
+  },
+  "days.2.title": {
+   "h": "782a7ab30f66",
+   "t": "Teesri Ghanti"
+  },
+  "days.2.locationName": {
+   "h": "37e29e0a86c9",
+   "t": "The Museum’s Crooked Clock Tower"
+  },
+  "days.2.event": {
+   "h": "fb4579e64873",
+   "t": "Clock tower se dost gallery mein jama hoti dhund ko dekhte hain, jaise doodh gir gaya ho. Teesri dheemi ghanti par, neeche Mara ka lantern nazar aata hai, jiske peeche velvet kapde se dhaki ek lambi si shakl hai. Group saans rok leta hai; Moth khamoshi mein zor se chheenk deta hai."
+  },
+  "days.2.recap": {
+   "h": "07baafa4ce6e",
+   "t": "Market mein tumhe pata chala tha ki Tilda portrait gallery gayi thi aur figures band hone ke baad nazar aate the; sirf khushboo se tumhara shak pakka nahi ho sakta tha. Subah hone tak, Pipwick ki wax ki moorat display mein aa chuki thi, aur clock tower teen baar ghanti baja chuka tha."
+  },
+  "days.2.goal": {
+   "h": "815225978e8d",
+   "t": "Tower ki ghantiyon ke peeche jao aur ek shaant raasta dhoondo, jisse group samajh sake ki figures museum mein kaise move karte hain."
+  },
+  "days.2.clue": {
+   "h": "4e75532c4355",
+   "t": "Glimmer Clue 3: Teesri ghanti curator ke ek naye figure ko neeche le jaane ka ishara hai. Figures banana museum ke band hone ke waqt se juda hai, aur Oren ko pata hai ki plinth ka latch peeche se khulta hai. Antique mirror par likha hai: “Khulkar baanti gayi garmahat, darr ki girah ko dheela karti hai.”"
+  },
+  "days.2.twist": {
+   "h": "3d1bff7ed138",
+   "t": "Dost dekhte hain ki Mara kapda hataati hai: andar Oren ki wax ki moorat hai, jo laapata hai. Mara mirror ko chhooti hai aur dheere se kehti hai, “Main bas purane tableau ko bachane ki koshish kar rahi thi.” Phir woh Christmas wreath ke peeche wale darwaaze ki taraf jaldi se badhti hai."
+  },
+  "days.2.vote.question": {
+   "h": "d1969ef217d0",
+   "t": "Mara ko dhaki hui figure le jaate dekhne ke baad, doston ko uske paas kaise jaana chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "be0a92223300",
+   "t": "Chupchaap peeche jao aur sach poochho"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "44461100af6c",
+   "t": "Dost nazron se bachkar rehte hain aur Mara ko workshop ke basin aur mirror ke jaadu ka zikr karte sunte hain."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "a5885b663c87",
+   "t": "Tower se sab milkar awaaz lagao"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "8d0d052231fb",
+   "t": "Mara chaunk jaati hai, uska lantern gir jaata hai, aur woh lantern se maafi maangti hai. Sab safe rehte hain, lekin clue chhota sa milta hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "45174e312357",
+   "t": "Dhyaan bhatkaane ke liye snowflake dispenser chalao"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "a8bef69d56e0",
+   "t": "Andar paper snowflakes ka blizzard mach jaata hai. Oren ki laapata pencil kisi ke sir par aa girti hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "87dbdd065090",
+   "t": "Curator ka Ghanti Pattern"
+  },
+  "days.2.activities.0.story": {
+   "h": "4746e942a8f1",
+   "t": "Jab bhi Mara kisi dhaki hui figure ko neeche le jaati hai, tower ki ghantiyan ek pattern bajati hain. Badhte hue sequence ko dohrao, taaki chhupe hue doston ka timing theek rahe."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "686698dc8ab3",
+   "t": "Ghantiyon ko suno, phir unka pattern usi order mein dohrao. Har round mein ek ghanti aur judti hai; poore paanch rounds complete karo."
+  },
+  "days.2.activities.0.winText": {
+   "h": "07c07f2d5c00",
+   "t": "Badhte hue paanchon patterns sahi-sahi dohrao."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "eaeded50cc35",
+   "t": "2 players ke liye, chhote pattern se shuru karo aur har round mein ek replay allow karo."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "41093c46e00f",
+   "t": "6 players ke liye, har round mein alag pair ko repeat karne do; rounds ke beech ka pause chhota karo."
+  },
+  "days.2.activities.0.why": {
+   "h": "40fe9c94b743",
+   "t": "Chime ka pattern group ko covered figures ke safar ka timing yaad rakhne mein help kar sakta hai."
+  },
+  "days.2.activities.1.title": {
+   "h": "3b7a6c5d3665",
+   "t": "Ek Kahaani Kuch Theek Nahi Lagti"
+  },
+  "days.2.activities.1.story": {
+   "h": "1d7619f82a7c",
+   "t": "Dost museum ke visitor log mein likhe accounts compare karte hain, jo un logon ne likhe the jinhe closing ke baad andar aane ki permission thi—kuch logon ke gaayab hone se pehle. Ek insaan ka daawa is saboot se takraata hai ki figures sirf raat ko dikhte hain."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "6f77b3108b3b",
+   "t": "Saare chaar statements padho aur ek jhooth pehchaano. Andaza lagane ke bajaye pehle ka note aur witnesses ke accounts use karo."
+  },
+  "days.2.activities.1.winText": {
+   "h": "4dc99296cef8",
+   "t": "Woh ek statement chuno jise raat ke saboot jhootha saabit karte hain."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "083e978aa7f4",
+   "t": "2 players ke liye, vote se pehle relevant pehla clue dobara dikhao."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "7d9cc27cf41b",
+   "t": "6 players ke liye, do teams mein baanto; chunaav karne se pehle har team ko takraav ka saboot dena hoga."
+  },
+  "days.2.activities.1.why": {
+   "h": "6f4c296f4cb9",
+   "t": "Har account ko pehle se mile clues ke saath compare karke galat kahaani aur bharosemand kahaani mein farq samajh aa sakta hai."
+  },
+  "days.2.activities.1.data.suspects.0.statement": {
+   "h": "a97780214fb5",
+   "t": "Teesri chime ke baad main lantern lekar neeche gaya tha, lekin closing se pehle hall mein nahi gaya."
+  },
+  "days.2.activities.1.data.suspects.1.statement": {
+   "h": "64b01d993668",
+   "t": "Maine Tilda ki wax figure ko museum band hone se pehle, dopahar ke khane ke waqt hall mein aate dekha."
+  },
+  "days.2.activities.1.data.suspects.2.statement": {
+   "h": "e26790a56f48",
+   "t": "Maine hafte ke shuru mein plinth ka pichhla latch theek kiya tha; yeh peeche se khulta hai."
+  },
+  "days.2.activities.1.data.suspects.3.statement": {
+   "h": "922deb1322c5",
+   "t": "Closing ke baad main apna cocoa stall chhodkar gaya tha aur us raat museum ke andar kabhi nahi gaya."
+  },
+  "days.2.activities.1.data.reveal": {
+   "h": "4202a6f23c46",
+   "t": "Pipwick jhooth bol raha hai: Din 1 ka observation aur note saabit karte hain ki gallery raat ko badhti hai, aur naye figures closing ke baad aate hain. Dopahar ke waqt figure dikhne ka uska daawa, dono baaton se takraata hai. Uska masoom raaz yeh hai ki usne ek gear udhaar liya tha aur use darr hai ki isse woh shak ke ghere mein aa gaya."
+  },
+  "days.2.activities.2.title": {
+   "h": "8b7945602ddc",
+   "t": "Chupchaap Neeche Jaane Ka Raasta"
+  },
+  "days.2.activities.2.story": {
+   "h": "c2e1e4606491",
+   "t": "Tower ka purana floor plan ab khisakne waale passage tiles ki ek paheli ban gaya hai. Doston ki chhupne ki jagah se gallery ke entrance tak bina charmarati seedhiyon se guzre, ek khamosh raasta dhoondo."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "e4ba29158974",
+   "t": "Tiles ko ghumao ya khiskao taaki shuruwaat ko manzil se jod sako. Shor machaane waali stair tile se bacho."
+  },
+  "days.2.activities.2.winText": {
+   "h": "637589348c2f",
+   "t": "Tower ke landing ko gallery ke entrance se jodo."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "f290a6ff876b",
+   "t": "2 players ke liye, ek dead-end tile hatao aur extra moves allow karo."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "774b46f62467",
+   "t": "6 players ke liye, planning ke liye board ko sections mein baanto; moves ki limit thodi kam rakho."
+  },
+  "days.2.activities.2.why": {
+   "h": "db1ec23aad44",
+   "t": "Tower se ek khamosh raasta tumhe charmarati seedhiyon par apne aane ka pata diye bina jaanch karne deta hai."
+  },
+  "days.2.activities.2.data.from": {
+   "h": "0a11f8877f41",
+   "t": "tower ka landing"
+  },
+  "days.2.activities.2.data.to": {
+   "h": "e76ad5b57759",
+   "t": "gallery ka entrance"
+  },
+  "days.3.title": {
+   "h": "825ac7266185",
+   "t": "Workshop Jahan Halki Garmi Hai"
+  },
+  "days.3.locationName": {
+   "h": "3ce5788fd7ed",
+   "t": "Mara’s Candlelit Back Workshop"
+  },
+  "days.3.event": {
+   "h": "ea949362e36c",
+   "t": "Museum ke peeche, Mara ka workshop halki candle ki roshni mein chamakta hai; taambe ke bartan jagmagate hain, aur labelled jars ki qataar ke paas santre ke chilke mude hue hain. Wax figures ooni kambalon ke neeche surakshit khade hain, unke chehre shaant aur sthir hain. Mara maanti hai ki antique mirror ke jaadu ne visitors ko le liya, aur tumse Christmas ki aakhri gathering se pehle us jaadu ko todne mein madad maangti hai."
+  },
+  "days.3.recap": {
+   "h": "7d19407f0c66",
+   "t": "Teesri dheemi chime ka matlab tha ki Mara ek dhaki hui figure ko lekar neeche ja rahi thi, aur Oren ke theek kiye plinth ka latch peeche se khulta hai. Phir doston ne Mara ko Oren ki wax likeness se kapda hataate aur Christmas wreath ke peeche waale darwaaze ki taraf jaldi badhte dekha."
+  },
+  "days.3.goal": {
+   "h": "00ab793742a1",
+   "t": "Surakshit tareeke se garam karne ke instructions dhoondo aur workshop ke steps taiyaar karo, taaki figures ki dheere se madad ki ja sake."
+  },
+  "days.3.clue": {
+   "h": "b0775543dd8b",
+   "t": "Glimmer Clue 4: Mara ke instructions mein taambe ka basin, garam paani aur beeswax balm chahiye—khuli aag bilkul nahi. Milkar di gayi garmi aur har visitor ka naam lekar bulaana mirror ka jaadu todta hai; Mara kehti hai ki usne jaadu ko museum ki founding tableau ko hamesha ke liye sambhaalne ka tareeka samajh liya tha."
+  },
+  "days.3.twist": {
+   "h": "daad1f2b3f8c",
+   "t": "Basin garam hote hi har wax figure ki ungliyaan phadakne lagti hain. Dhake hue mirror ke andar se pehchaani hui awaazon ka halka chorus market ka Christmas chant gaata hai, kamre ki dhun se ek beat peeche."
+  },
+  "days.3.vote.question": {
+   "h": "91ccdb3aa0c6",
+   "t": "Aakhri jaadu todne ke liye group ko kaise taiyaari karni chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "d87c6140af4f",
+   "t": "Sabke saamaan laao aur milkar gaao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "a7deba77a15f",
+   "t": "Dost mufflers, buttons aur jaani-pehchaani awaazein ikatthi karte hain, taaki har visitor ka naam lekar swaagat kiya ja sake."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "f20409e6cc9c",
+   "t": "Mara se kaho ki woh akele ritual kare"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "7be4f8c547db",
+   "t": "Mara shuru karti hai, ek line bhool jaati hai aur maanti hai ki woh dari hui hai. Group uske saath aage aata hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "89bdfa557432",
+   "t": "Moth ko pehle mirror jaanchne do"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "afad6676cc42",
+   "t": "Moth bade adhikaar se kapde par baithta hai, phir so jaata hai. Group maanta hai ki yeh achha sanket hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "8317186278f3",
+   "t": "Surakshit-Garmi Ke Notes Dhoondo"
+  },
+  "days.3.activities.0.story": {
+   "h": "c57a5eb69d83",
+   "t": "Barf se dhaki crate mein Mara ke purane instructions chhupe hain, jinse enchanted wax ko surakshit tareeke se naram kiya ja sakta hai. Workshop ki garmi ko chhoone se pehle woh page dhoondhna zaroori hai."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "1fc7d8cef188",
+   "t": "Crate grid mein tiles tap karke chhupa hua instruction page dhoondo; marked garam raakh ke hazards se bacho. Jeetne ke liye treasure dhoondo."
+  },
+  "days.3.activities.0.winText": {
+   "h": "e903f34638da",
+   "t": "Wax ko safely pighlane ke instructions dhoondo."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "cb706fd64b11",
+   "t": "2 players ke liye, hazards kam karo aur kai baar miss hone ke baad ek safe tile highlight karo."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "44c457fff301",
+   "t": "6 players ke liye, grid ko teen search zones mein baanto; hazards badhao aur search timer chhota karo."
+  },
+  "days.3.activities.0.why": {
+   "h": "863372409408",
+   "t": "Workshop ke purane notes bata sakte hain ki enchanted wax ko figures ko nuksaan pahunchaye bina kaise sambhalna hai."
+  },
+  "days.3.activities.0.data.treasureName": {
+   "h": "f2af642efdba",
+   "t": "Wax ko safely garam karne ke instructions"
+  },
+  "days.3.activities.1.title": {
+   "h": "8a2266a0bad1",
+   "t": "Halki Garmahat Wala Mixture"
+  },
+  "days.3.activities.1.story": {
+   "h": "0fecda831e1a",
+   "t": "Instructions mein do safe ingredients ke naam hain, jabki baaki jars lubhaane wale hain par naazuk wax ke liye khatarnak. Sirf wahi chuno jo note mein likha hai."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "61d8b611523c",
+   "t": "Clue mein diye gaye ingredients chuno aur decoys ko haath mat lagao. Sahi mixture enchanted wax ko bina jalaye naram karta hai."
+  },
+  "days.3.activities.1.winText": {
+   "h": "e8da420eb5eb",
+   "t": "Garam paani aur beeswax balm chuno."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "978f9a75f6da",
+   "t": "2 players ke liye, clue ko ingredient tray ke paas dobara dikhao aur zyada time do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "a67fdc618739",
+   "t": "6 players ke liye, har jar par behas karne ko pairs banao; ek extra lubhaavna decoy jodo aur chhota timer rakho."
+  },
+  "days.3.activities.1.why": {
+   "h": "8d0a175e5eb5",
+   "t": "Instructions mein diye ingredients chunna figures ko narmi aur safety se garam karne ke liye zaroori hai."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "602dd9744d5a",
+   "t": "Safe-warming note mein diye gaye do ingredients chuno."
+  },
+  "days.3.activities.1.data.clue": {
+   "h": "5d01fa12e921",
+   "t": "“Copper basin mein garam paani daalo, phir ek chamach beeswax balm. Khuli aag, namak, ya peppermint oil kabhi mat daalna.”"
+  },
+  "days.3.activities.2.title": {
+   "h": "0a32ea0ce777",
+   "t": "Workshop ke Steps"
+  },
+  "days.3.activities.2.story": {
+   "h": "73e3b82c7a3f",
+   "t": "Safe-warming note bench par bikhre hue steps ki list ban gaya hai. Unhe Mara ke instructions mein chhape bilkul sahi order mein lagao."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "2e5f931185b8",
+   "t": "Note ke hisaab se steps order karo: basin taiyaar karo, paani ko dheere se garam karo, beeswax balm milao, aur aakhir mein wax figures ko azaad karo."
+  },
+  "days.3.activities.2.winText": {
+   "h": "e845fad4b9e6",
+   "t": "Workshop ke chaaron steps ko note mein diye gaye order mein lagao."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "9e634c92c392",
+   "t": "2 players ke liye, chaaron steps ke pehle shabd dikhao aur jitni baar chaaho unka order badalne do."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "b952941e5e3e",
+   "t": "6 players ke liye, har pair se ek step rakhne ko kaho; discussion ko badhava dene ke liye theek-thaak timer rakho."
+  },
+  "days.3.activities.2.why": {
+   "h": "d9f54f3a01ba",
+   "t": "Workshop ke directions ko sahi order mein lagane se sabko enchanted wax chhoone se pehle dhyaan se taiyaari karne mein madad milti hai."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "b190e0879485",
+   "t": "Note mein bataye order mein steps lagao: basin taiyaar karo, paani ko dheere se garam karo, beeswax balm milao, phir wax figures ko azaad karo."
+  },
+  "days.4.title": {
+   "h": "aa64a6559eb7",
+   "t": "Barf Par Aakhri Lantern"
+  },
+  "days.4.locationName": {
+   "h": "cfbf5bcba7e9",
+   "t": "The Moonlit Rink Beside Gloamglass"
+  },
+  "days.4.event": {
+   "h": "c1e6cd9c8228",
+   "t": "Frozen rink ke upar aurora lehrati hai, har snowflake ko hara aur baingani bana deti hai, jab dost garam basin lekar museum ke darwaazon tak jaate hain. Covered mirror se visitors ki awaazein uthti hain aur market chant mein jud jaati hain; Mara apni lantern rakhkar kehti hai ki woh sab theek karne mein madad karna chahti hai. Spell dheela padta hai, aur wax figures naram hone lagte hain—pighal kar gaayab nahi, balki aise khulte hue jaise coat utaare ja rahe hon—jab gumshuda dost azaad hokar bahar aate hain, palkein jhapkaate aur hanste hue."
+  },
+  "days.4.recap": {
+   "h": "d4c38bb37e6c",
+   "t": "Mara ki workshop mein, usne maana ki antique mirror ke spell ne visitors ko apne andar le liya tha aur madad maangi. Doston ko safe-warming instructions mile, aur covered mirror ke andar se ek halki chorus gaane lagi."
+  },
+  "days.4.goal": {
+   "h": "73a9dd371fed",
+   "t": "Christmas chant jaari rakho, apne doston ko fog mein raasta dikhao, aur safety ka vaada karke visitors ka ghar par swaagat karo."
+  },
+  "days.4.clue": {
+   "h": "fdff6a39898f",
+   "t": "Glimmer Clue 5: Visitors ko wapas laaya gaya hai, aur mirror ka enchantment toot gaya hai. Poori sachchai saaf hai: mirror polish karte waqt Mara ne galti se ek purana preservation spell jaga diya tha, phir darr ke maare uske nateeje chhupa diye. Milkar baanti gayi garmahat, jaani-pehchaani cheezein, aur har dost ka naam lekar bulaane se sab surakshit wapas aa gaye."
+  },
+  "days.4.twist": {
+   "h": "3e8aade2add1",
+   "t": "Aakhri wax shell naram hokar beeswax ki ek be-zarar ribbon ban jaata hai, aur mirror mein sirf uske chaaron taraf jama dost dikhte hain. Mara maafi maangti hai; Tilda turant poochti hai ki kya maafi mein cocoa bhi shaamil hai. Group hansta hai, Christmas gathering ke liye museum kholta hai, aur Moth ko velvet ropes ka honorary keeper bana deta hai—Moth un par baithkar yeh zimmedaari qabool karta hai."
+  },
+  "days.4.vote.question": {
+   "h": "9f22a3168746",
+   "t": "Museum ki nayi Christmas tradition kya honi chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "f241bcb5b4d9",
+   "t": "Doston aur padosiyon ke liye khuli, swaagat bhari party"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "632bee1173c9",
+   "t": "Darwaaze khule rehte hain, cocoa garam rehta hai, aur har visitor ko table par seat milti hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "3bc89b9a00e7",
+   "t": "Raat ko lantern lekar dosti bhari sair"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "a5c2d2db3b68",
+   "t": "Sab milkar market square mein chalte hain, lanterns lekar aur mystery ko ek funny kahaani ki tarah sunaate hue."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "09b21b8c43c9",
+   "t": "Museum ke naye safety rules ke naam ek shaant toast"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "5892b21f4f0b",
+   "t": "Mara mirror ke paas rules laga deti hai; Oren Moth ki crown pehne hue ek chhoti si drawing banata hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "ff8ef90a9008",
+   "t": "Visitors ka Christmas Chant"
+  },
+  "days.4.activities.0.story": {
+   "h": "dd048904c577",
+   "t": "Bachaye gaye visitors ko yaad hai ki square mein unhone saath milkar ek steady chant gaaya tha. Beat banaaye rakho taaki unki awaazein mirror ke enchantment ke aakhri hisse tak pahunch sakein."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "25e28336a5b0",
+   "t": "Naam liye gaye chant ke saath tap karo aur steady beat milao. Spell ko kamzor karne ke liye 12 mein se kam se kam 10 beats sahi bajaao."
+  },
+  "days.4.activities.0.winText": {
+   "h": "1de8261c630b",
+   "t": "Kam se kam 10 beats par sahi tap karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "5a85167f8f56",
+   "t": "2 players ke liye, beat ko thoda slow karo aur do practice beats do."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "155e9fb5dfd9",
+   "t": "6 players ke liye, chant ko beats ke do groups mein baanto; count-in chhota karo."
+  },
+  "days.4.activities.0.why": {
+   "h": "eb25a642767e",
+   "t": "Visitors ka jaana-pehchaana chant, mirror ke jaadu ka aakhri asar bhi paar tak sunaai de sakta hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "762c135c116b",
+   "t": "Lanterns Saath Rehte Hain"
+  },
+  "days.4.activities.1.title": {
+   "h": "79054a10ff03",
+   "t": "Lantern Ka Raasta"
+  },
+  "days.4.activities.1.story": {
+   "h": "60ec6d0546d6",
+   "t": "Aakhri fog-bank ne rink ko alag-alag ice lanes wali maze mein badal diya hai. Dost ko is maze se us lantern tak guide karo jo visitors ke museum ke darwaazon par safe return ka signal deta hai."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "f0f78cb0f763",
+   "t": "Starting point se goal ke lantern tak maze mein chalo. Khuli lanes follow karo aur dead ends se bacho; jeetne ke liye naam diya gaya goal tak pahuncho."
+  },
+  "days.4.activities.1.winText": {
+   "h": "5a5be4009824",
+   "t": "Safe-Return Lantern tak pahuncho."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "da4790ff8c6e",
+   "t": "2 players ke liye, ek extra passage kholo aur raasta dhoondhne ke liye zyada time do."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "a5f4a5055265",
+   "t": "6 players ke liye, route-planning teams mein baanto; kuch branches aur jodo aur timer thoda chhota karo."
+  },
+  "days.4.activities.1.why": {
+   "h": "7963fdaca30b",
+   "t": "Lantern, fog se ghiri rink ke paar aur museum ke darwaazon ki taraf wapas jaane ka safe raasta dikhata hai."
+  },
+  "days.4.activities.1.data.goalName": {
+   "h": "973d5b86d6fd",
+   "t": "Safe-Return Lantern"
+  },
+  "days.4.activities.2.title": {
+   "h": "c79fdb712f9a",
+   "t": "Ghar Laut Aaye Doston Ke Naam Ek Toast"
+  },
+  "days.4.activities.2.story": {
+   "h": "f4dc0f3c3cd5",
+   "t": "Visitors azaad hain, mirror dhaka hua hai, aur museum ke darwaaze cocoa aur gingerbread se saji table ke liye khule hain. Ek chhota welcome toast likho jo wada kare ki museum ab kisi ko phir kabhi qaid nahi karega."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "8f3151ce567c",
+   "t": "Visitors ka ghar lautne par welcome karne aur wada karne wala toast likho ki museum ab kisi ko phir kabhi qaid nahi karega."
+  },
+  "days.4.activities.2.winText": {
+   "h": "df42f59d43c2",
+   "t": "12 ya usse zyada words ka ek warm toast likho, jo sabka ghar lautne par welcome kare aur wada kare ki museum ab kisi ko phir kabhi qaid nahi karega."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "ed8228e606e4",
+   "t": "2 players ke liye, har dost ek sentence de sakta hai aur game unhe mila dega."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "3360e465a4b9",
+   "t": "6 players ke liye, har dost se ek chhota phrase add karne ko kaho; writing timer chhota rakho."
+  },
+  "days.4.activities.2.why": {
+   "h": "56bd2019ad50",
+   "t": "Ek warm toast, lautkar aaye visitors ko woh welcome deta hai jiske woh haqdaar hain aur museum ki Christmas gathering ke liye hopeful mahaul banata hai."
+  },
+  "days.4.activities.2.data.prompt": {
+   "h": "b8087bebd0e3",
+   "t": "Bachaye gaye visitors ke liye ek festive welcome toast likho."
+  },
+  "days.4.activities.2.data.criteria": {
+   "h": "7566aff11f2e",
+   "t": "Visitors ka ghar lautne par welcome karna chahiye, wada karna chahiye ki museum ab kisi ko phir kabhi qaid nahi karega, aur warm, friendly aur jashn bhara lagna chahiye. Cocoa, lanterns ya friends ka zikr festive bonus hai."
+  },
+  "finale.winText": {
+   "h": "affbd4827a52",
+   "t": "70 ya usse zyada Hearthglow aur kam se kam 9 Glimmer Clues ke saath, dost mystery solve karte hain, har missing visitor ko wapas laate hain, aur khule museum hall mein saath Christmas manate hain. Dhaka hua mirror safely retire kar diya jaata hai, aur Gloamglass kahaaniyon, cocoa aur harmlessly dramatic shadows ke liye ek welcoming jagah ban jaata hai."
+  },
+  "finale.softLoseText": {
+   "h": "cdfacf2cd21d",
+   "t": "Hearthglow kam bhi ho jaaye, tab bhi dost Din 5 par sabko safe dhoondh lete hain. Celebration chhota aur thoda late hota hai; cocoa lukewarm hai, paper stars tedhe hain, aur Moth ne sabse achhi chair par kabza kar liya hai. Mara apni galti sudhaarti hai, mirror dhaka rehta hai, aur dost kal milkar decor poora karne ka wada karte hain."
+  },
+  "rewards.0": {
+   "h": "45d2023cbe73",
+   "t": "Cosmetic: Lanternlight Scarf, jiske tassels par soft teal glow hai."
+  },
+  "rewards.1": {
+   "h": "07245b62a186",
+   "t": "Cosmetic: Gloamglass Gallery Frame, barfili portrait border jis par chhote paper stars lage hain."
+  },
+  "rewards.2": {
+   "h": "ac086e8c39ad",
+   "t": "Cosmetic: Moth’s Velvet-Rope Crown, pawprint charm wala chhota gold crown accessory."
+  },
+  "rewards.3": {
+   "h": "3769114fd285",
+   "t": "Shared keepsake: The Friends’ Christmas Toast, museum ke welcome board par display kiya gaya."
+  }
+ }
+}

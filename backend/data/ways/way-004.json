@@ -1,0 +1,849 @@
+{
+  "id": 4,
+  "title": "The Missing Star Topper",
+  "theme": "light",
+  "tagline": "Five days, twelve boxes, one glittery fingerprint—and a town tree wearing your star.",
+  "setting": {
+    "name": "Juniper Street & the Lantern Square",
+    "description": "A snowy little city where six friends share a crooked, welcoming house and a yearly tree-trimming tradition. Their hand-blown glass star, bought together in their first year, has vanished from its tissue-lined box; the town square’s towering fir waits nearby for its lighting ceremony."
+  },
+  "hook": "The Juniper Street house smells of pine needles, orange peel, and cocoa, while a carol record skips cheerfully at the same scratch every chorus. Six ornament boxes crowd the rug beneath a two-metre fir that leans towards the bay window as if eavesdropping. The friends open the Star Box to find only tissue paper and a glittery fingerprint—and a donation receipt tucked underneath. Nobody gets to put anything on top of either tree until the star is found.",
+  "premise": {
+    "who": "You and your friends share a crooked, welcoming house on Juniper Street and a yearly Christmas tree-trimming tradition. This Christmas, your first-year hand-blown glass star has vanished from its tissue-lined box, just as the town square’s tree awaits its lighting.",
+    "stakes": "Until the star is found, neither tree can have anything placed on top. If the search goes awry, the square may lose its festive topper and your familiar Christmas tradition may end with a bare treetop.",
+    "goal": "Over five days, follow the star’s trail from your ornament boxes to the town tree, untangle the donation mix-up, and find a festive way to bring both trees together for the lighting."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9C9E8",
+    "accent": "#B83B3B",
+    "glow": "#FFD66B"
+  },
+  "meter": {
+    "name": "Twinkle Meter",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Ornament Clue",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-archivist",
+      "name": "The Archivist",
+      "ability": "Once per day, check one decoration box’s packing list for free.",
+      "abilityKind": "reveal",
+      "emoji": "📋",
+      "bestFor": "Players who love organising the evidence.",
+      "storyRole": "You’re the friend who remembers that a good story often starts with a well-kept list. Your habit of sorting details matters when a dozen decoration boxes and a donation receipt crowd the investigation."
+    },
+    {
+      "id": "the-neighbour-pal",
+      "name": "The Neighbour Pal",
+      "ability": "Ask three extra NPC questions each day.",
+      "abilityKind": "chatter",
+      "emoji": "🚪",
+      "bestFor": "Players who enjoy chatting and connecting stories.",
+      "storyRole": "You’re the group’s friendly door-opener, the one who can turn a quick hello into a useful chat. That knack matters when neighbours and market regulars each have a piece of the Christmas story."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Twinkle.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group’s spirits warm.",
+      "storyRole": "You’re the friend who notices when everyone needs to put the clues down and warm their hands around a mug. Your cosy pauses matter when five days of Christmas bustle threaten to fray the group’s patience."
+    },
+    {
+      "id": "the-photographer",
+      "name": "The Photographer",
+      "ability": "Pin a private photo or note of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Detail-spotters who want to compare evidence.",
+      "storyRole": "You’re the group’s sharp-eyed memory-keeper, ready to catch a small detail before it gets lost in the tinsel. Your eye matters as photos and ornaments offer details worth comparing."
+    },
+    {
+      "id": "the-ornament-whisperer",
+      "name": "The Ornament Whisperer",
+      "ability": "Once per day, double the meter reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and a storyteller’s heart.",
+      "storyRole": "You’re the friend who hears a rhythm in blinking lights and a story in every bauble. That knack matters when music, patterns, and Christmas memories help bring the group together."
+    },
+    {
+      "id": "the-climber",
+      "name": "The Climber",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🪜",
+      "bestFor": "Bold explorers and careful ladder-spotters.",
+      "storyRole": "You’re the bold but careful explorer, happiest with a good view and a spotter close by. Your steady nerve matters around high branches, busy rooms, and the town tree’s lofty topper."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bell",
+      "name": "Mara Bell",
+      "title": "Housemate and label-maker",
+      "personality": "Meticulous, affectionate, and quietly competitive about tidy ribbon.",
+      "speechStyle": "Numbers everything; says “For the record…” before almost every sentence.",
+      "knowledge": "She packed the red bauble box last January and remembers that the donation drive took one box of ornaments.",
+      "secret": "She peeled two labels off boxes to rewrite them neatly, leaving two boxes temporarily unlabelled; she never touched the star.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara Bell, your meticulous housemate, numbers everything and seems quietly determined to win the annual tidy-ribbon contest. You’ll find her among the ornament boxes, glasses poised for a closer look.",
+      "wants": "She wants the Christmas decorations sorted neatly and hopes the friends can make the house feel festive without tangling every ribbon.",
+      "look": {
+        "kind": "human",
+        "primary": "#4D7655",
+        "secondary": "#E7C79A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "jules-finch",
+      "name": "Jules Finch",
+      "title": "Housemate and amateur electrician",
+      "personality": "Enthusiastic, distractible, and proud of fixing things with “one little wiggle.”",
+      "speechStyle": "Fast, bright sentences; punctuates them with “Ta-da!”",
+      "knowledge": "On donation day, Jules was at the market stall until closing; the Old Lights box later weighed far more than a box of lights should.",
+      "secret": "Jules hid a lopsided handmade bauble in the tree to see if anyone would notice. Nobody did, including Jules.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Your housemate Jules Finch approaches household fixes with bright enthusiasm and a proud “Ta-da!” after each attempt. At the market or back home, they’re usually ready to give a stubborn thing one little wiggle.",
+      "wants": "Jules wants the house lights working again in time for Christmas and would love a fix that doesn’t require explaining the wiring to a mug.",
+      "look": {
+        "kind": "human",
+        "primary": "#D8783E",
+        "secondary": "#365C78",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "theo-lark",
+      "name": "Theo Lark",
+      "title": "Neighbour and volunteer van helper",
+      "personality": "Gentle, practical, and always carrying a spare length of twine.",
+      "speechStyle": "Slow, warm observations; often begins, “Well now…”",
+      "knowledge": "He helped carry donation boxes to the van and remembers picking up the box labelled Old Lights. Later, he spotted a glass glint at the town tree’s tip.",
+      "secret": "He placed the star carefully atop the town tree after finding it nested among the donated decorations, assuming it had been donated with them.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Neighbour Theo Lark is gentle, practical, and apt to begin a thought with “Well now…”; there’s often spare twine in a pocket, and he’ll lend it to the market’s donation drive before you finish asking.",
+      "wants": "He wants the Christmas preparations to go smoothly and hopes everyone can find a sensible, safe way to finish them.",
+      "look": {
+        "kind": "human",
+        "primary": "#477B75",
+        "secondary": "#D5B48B",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The house’s fearless cat",
+      "personality": "Nosy, theatrical, and convinced every ribbon is a personal invitation.",
+      "speechStyle": "A loud meow, a dramatic stare, and a paw placed exactly where it is least helpful.",
+      "knowledge": "Pip’s silver paw glitter matches the harmless craft glitter on the Star Box, but the real fingerprint pattern matches Mara’s silver stamping powder.",
+      "secret": "Pip dragged a ribbon through the open boxes and sat on the donation receipt.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Pip is the house’s fearless cat, whose dramatic stare suggests every ribbon was put out as a personal invitation. Your feline housemate supervises the Christmas bustle from whichever box is least convenient.",
+      "wants": "Pip wants ribbons, warm places to sit, and uninterrupted admiration—preferably all at once.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C58C63",
+        "secondary": "#F0D9B6",
+        "accessory": "none",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "nessa-vale",
+      "name": "Nessa Vale",
+      "title": "Festival committee chair",
+      "personality": "Diplomatic, sensible, and secretly delighted by glitter.",
+      "speechStyle": "Polished announcements that occasionally end in a giggle.",
+      "knowledge": "The committee can approve a star swap if the square’s tree is not left bare; donated scraps are available for a temporary topper.",
+      "secret": "She has been saving bright scraps for a community craft table and worries the committee will call them clutter.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Festival committee chair Nessa Vale speaks in polished announcements that sometimes end in a giggle. Her clipboard at Lantern Square Festival Hall has a pocket for pencils, a pocket for lists, and a secret pocket for toffees.",
+      "wants": "She wants the square’s Christmas display to feel welcoming and festive for everyone who gathers there.",
+      "look": {
+        "kind": "human",
+        "primary": "#6D5A92",
+        "secondary": "#E7D99C",
+        "accessory": "crown"
+      }
+    },
+    {
+      "id": "oren-pike",
+      "name": "Oren Pike",
+      "title": "Market craft-supply seller",
+      "personality": "Cheerful, shrewd, and sentimental about every spool of thread.",
+      "speechStyle": "Rhymes accidentally, then pretends he meant to do it.",
+      "knowledge": "The glittery fingerprint’s crescent-and-dot pattern matches the silver stamping powder sold at his stall; he can identify its pattern, not its user.",
+      "secret": "He gave Mara a tiny sample of stamping powder for her label project and forgot to mention it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "At Pinecone Market Arcade, craft-supply seller Oren Pike treats every spool as if it has a story, and his rhymes sometimes arrive before he remembers to pretend they were planned. He knows the friends through the market.",
+      "wants": "Oren wants the market’s Christmas craft trade to thrive and hopes every bit of ribbon and foil finds a joyful purpose.",
+      "look": {
+        "kind": "human",
+        "primary": "#B88742",
+        "secondary": "#314B43",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Decoy Decorator",
+    "pranks": [
+      "Hang one harmless decoy ornament with a silly, misleading memory on the shared board.",
+      "Swap two box labels for a day, then leave a doodled arrow showing that something is amiss.",
+      "If unmasked on Day 5, do a short victory dance at the lighting ceremony; the group gains 10 Twinkle."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Bare Treetop",
+      "zone": "cottage",
+      "locationName": "Juniper Street Bay-Window Room",
+      "ambience": "night",
+      "event": "Cocoa steams beside mismatched mugs as frost feathers the bay-window corners and the record player skips on its favourite carol. The friends find the Star Box empty: just tissue, a glittery fingerprint, and a donation receipt that smells faintly of cinnamon. The fir’s bare tip wobbles whenever the radiator knocks, as if it is waiting for an explanation.",
+      "goal": "Search the bay-window room, inspect the box and photo clues, and start a careful record of the missing star’s trail.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Box Dig",
+          "kind": "hidden",
+          "story": "Six decoration boxes have spilled open across the rug; among the star-shaped baubles are three genuine clue ornaments and five sham stars. Pip supervises from inside the empty Star Box, tail flicking like a tiny feather duster.",
+          "instructions": "Tap the eight named objects in the clutter. Real clues: the hand-blown star shard, the donation-drive tag, the silver-pattern ornament.",
+          "winText": "Find at least three named objects among the spilled boxes.",
+          "scale2": "Search 4 boxes instead of 6 and reveal one extra item highlight.",
+          "scale6": "Search 8 boxes, split into two teams of three.",
+          "meterReward": 12,
+          "why": "The spilled boxes hold genuine star-shaped ornaments among decoys, so sorting them begins the search without letting the rug’s chaos win.",
+          "data": {
+            "room": "A rug-strewn bay-window room with open ornament boxes, steaming cocoa, a skipping record player, frost-edged panes, and Pip among the tissue paper.",
+            "items": [
+              {
+                "name": "Hand-blown star shard",
+                "asset": "shard"
+              },
+              {
+                "name": "Donation-drive tag",
+                "asset": "tag"
+              },
+              {
+                "name": "Silver-pattern ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "Tin star",
+                "asset": "star"
+              },
+              {
+                "name": "Cookie-shaped star",
+                "asset": "cookie"
+              },
+              {
+                "name": "Paper star",
+                "asset": "note"
+              },
+              {
+                "name": "Brass star",
+                "asset": "button"
+              },
+              {
+                "name": "Glitter star",
+                "asset": "ribbon"
+              }
+            ],
+            "required": 3
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Fingerprint Glitter",
+          "kind": "match",
+          "story": "A glittery print catches the lamplight on the Star Box tissue. Oren’s little craft-supply tin has tumbled open, scattering powders and patterned scraps across the table.",
+          "instructions": "Match each fingerprint to its craft supply by colour and pattern. Silver crescent-and-dot means silver stamping powder. Three attempts.",
+          "winText": "Match every glitter print to its craft supply.",
+          "scale2": "Use four supplies and allow five attempts.",
+          "scale6": "Use eight supplies; split into two teams and compare answers.",
+          "meterReward": 10,
+          "why": "The glittery print on the Star Box gives the friends a real detail to chase.",
+          "data": {
+            "theme": "Craft supplies matched to their distinctive glitter fingerprints",
+            "pairs": [
+              {
+                "a": "Silver crescent-and-dot print",
+                "b": "Silver stamping powder"
+              },
+              {
+                "a": "Gold spiral print",
+                "b": "Gold leaf flakes"
+              },
+              {
+                "a": "Blue snowflake print",
+                "b": "Blue mica dust"
+              },
+              {
+                "a": "Green pine-needle print",
+                "b": "Green flocking powder"
+              },
+              {
+                "a": "Red tiny-star print",
+                "b": "Red sugar glitter"
+              },
+              {
+                "a": "Copper zigzag print",
+                "b": "Copper foil confetti"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Memory Lane Photo",
+          "kind": "quiz",
+          "story": "Last year’s tree photo is pinned beside tonight’s fir, and the two images seem to be having a disagreement. Last year: a paper chain looped round the lower branches, a tiny wooden train on a middle branch, and the glass star on top. Tonight: the same wooden train, a red mitten hooked over a low branch, no paper chain—and no topper at all.",
+          "instructions": "Spot what changed in the tree photo between last year and tonight. Four questions.",
+          "winText": "Correctly identify at least three differences between the two tree photos.",
+          "scale2": "Use three questions and allow extra time to compare.",
+          "scale6": "Use five questions and let each pair investigate a different detail.",
+          "meterReward": 8,
+          "why": "Last year’s tree photo preserves the friends’ shared decorating memory, making tonight’s bare treetop impossible to dismiss as a mix-up.",
+          "data": {
+            "questions": [
+              {
+                "q": "What hangs below last year’s tree but is missing tonight?",
+                "options": [
+                  "A paper chain",
+                  "A clock",
+                  "A scarf",
+                  "A lantern"
+                ],
+                "answer": 0,
+                "explain": "The old photo shows a paper chain curled around the lower branches."
+              },
+              {
+                "q": "Which item is in tonight’s photo but not last year’s?",
+                "options": [
+                  "A red mitten",
+                  "A toy train",
+                  "A blue mug",
+                  "A feather"
+                ],
+                "answer": 0,
+                "explain": "A red mitten is hooked over a lower branch tonight."
+              },
+              {
+                "q": "What is different about the tree topper?",
+                "options": [
+                  "Last year had the glass star; tonight has no topper.",
+                  "Last year had a candle.",
+                  "Tonight has a paper crown.",
+                  "Both have a glass star."
+                ],
+                "answer": 0,
+                "explain": "The shared glass star is visible in last year’s photo and absent tonight."
+              },
+              {
+                "q": "Which decoration appears in both photos?",
+                "options": [
+                  "A tiny wooden train",
+                  "A silver bell",
+                  "A candy cane",
+                  "A snowglobe"
+                ],
+                "answer": 0,
+                "explain": "The little wooden train sits on the same branch in both pictures."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The receipt is from the town’s Decorate the Square donation drive and lists one box of ornaments. The genuine fingerprint pattern is silver crescent-and-dot, matching stamping powder rather than Pip’s stray glitter.",
+      "twist": "Two box labels have come unstuck. The group’s board shows twelve decoration boxes; mark the donated box as unknown instead of guessing, and add one Ornament Clue for the receipt.",
+      "vote": {
+        "question": "Which box should the friends provisionally mark as donated while they investigate?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Old Lights",
+            "outcome": "The group follows the receipt’s hint and flags the box for a careful weight check tomorrow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Red Baubles",
+            "outcome": "The group makes a colourful guess; Mara puts a neat question mark beside it.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "The Star Box",
+            "outcome": "Everyone gasps at the dramatic theory, then agrees the receipt says ornaments—not necessarily the star box.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Ornament Inventory",
+      "zone": "market",
+      "locationName": "Pinecone Market Arcade",
+      "ambience": "afternoon",
+      "event": "The friends carry their box tracker to the market, where striped awnings flap in the snowy breeze and Oren’s cocoa kettle whistles like it has a solo. Back home, every ornament is laid out in a careful timeline of who packed what last January. The box marked Old Lights sits on the scale, suspiciously heavy enough to make the needle blink twice.",
+      "recap": "The Star Box was empty, and a donation receipt showed that ornaments had gone to the town drive; the friends marked one box as unknown rather than guess. Their first look at the clues also turned up two loose box labels.",
+      "goal": "Compare the box records, market stories, and measured tinsel to narrow down what the donation box may have carried.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Packing Logic",
+          "kind": "fib",
+          "story": "At Oren’s Pinecone Market stall, the friends lay out four statements beside the Old Lights box tracker; dried pine needles keep rolling across the clues like tiny runaway logs. Pinned beside the tracker is the donation van’s loading sheet, signed in Theo’s looping hand next to “Old Lights.”",
+          "instructions": "Find the one lie. Day 2 clues: Old Lights was oddly heavy, Mara’s powder made the silver print, the van’s loading sheet names its carrier.",
+          "winText": "Identify the one statement that contradicts the Day 2 clues.",
+          "scale2": "Keep all four statements, but allow extra time and reread the three Day 2 clues before choosing the liar.",
+          "scale6": "Keep all four statements; split into pairs to check the claims against the clues, then make one group choice.",
+          "meterReward": 12,
+          "why": "Testing statements against the box tracker and market day checks the friends’ guesses about the donation route.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "My silver stamping powder made the fingerprint on the Star Box.",
+                "isLie": false
+              },
+              {
+                "name": "Jules",
+                "statement": "The Old Lights box weighed more than lights and tinsel should.",
+                "isLie": false
+              },
+              {
+                "name": "Theo",
+                "statement": "I never carried the Old Lights box to the donation van.",
+                "isLie": true
+              },
+              {
+                "name": "Oren",
+                "statement": "Mara’s powder came from my market stall.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Theo is the one liar: the Day 2 clue explicitly says he carried Old Lights to the van, contradicting his statement. Mara’s powder made the silver fingerprint, Oren’s stall supplied the powder, and the box’s unusual weight was also established in the clues."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Ornament Stories",
+          "kind": "pitch",
+          "story": "Each friend draws a keepsake ornament while Oren’s stall lanterns sway overhead. One story may be a decoy—or the group may discover that every odd little memory is true.",
+          "instructions": "Each player shares a quick ornament memory. Decide which story contradicts the packing clues, or choose “no decoy”.",
+          "winText": "Spot the story claiming that the star was placed in the Red Baubles box: the packing record says the star was always in its own Star Box.",
+          "scale2": "Hear two stories, with the group free to ask one follow-up question.",
+          "scale6": "Hear six quick stories, then vote simultaneously.",
+          "meterReward": 10,
+          "why": "Ornament memories give the friends a human way to check their packing notes while the market stall fills with Christmas stories.",
+          "data": {
+            "prompt": "Ornament memories may be true or invented; check each against the known fact that the glass star lived in the Star Box, not the Red Baubles box.",
+            "criteria": "Choose the story that contradicts the shared packing evidence, or confirm there is no decoy if all accounts fit.",
+            "minWords": 5
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Tinsel Count",
+          "kind": "sort",
+          "story": "A market scale, a coil of tinsel, and Jules’s pencil marks reveal why the Old Lights box felt like it had swallowed a small snowbank. Oren insists his scale is accurate “to within a festive wink.”",
+          "instructions": "Order the tinsel strands shortest to longest. Then compare the box weight with a lights-only box: tinsel doesn’t explain it all.",
+          "winText": "Put the strands in the listed shortest-to-longest order and notice the box remains unusually heavy even after accounting for tinsel.",
+          "scale2": "Use four strands and accept a weight estimate within 8%.",
+          "scale6": "Use six strands and compare two box estimates as a team.",
+          "meterReward": 8,
+          "why": "The Old Lights box feels unusually heavy, so measuring the tinsel helps the friends judge what its contents can—and cannot—explain.",
+          "data": {
+            "prompt": "Arrange the strands from shortest to longest using their printed lengths. The Old Lights box still weighs more than its lights and tinsel can explain.",
+            "items": [
+              "12 cm strand",
+              "24 cm strand",
+              "36 cm strand",
+              "48 cm strand",
+              "60 cm strand"
+            ]
+          }
+        }
+      ],
+      "clue": "The Old Lights box weighed more than lights and tinsel should. Mara’s powder made the silver fingerprint; Theo carried Old Lights to the van, where a glass object could have travelled unnoticed.",
+      "twist": "The house lights blink out with a polite little pop. In the dark, every string of lights looks like a yarn creature having a difficult day; Jules promises a reset after cocoa.",
+      "vote": {
+        "question": "How should the group investigate the unexpectedly heavy Old Lights box?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check the box’s route with Theo tomorrow",
+            "outcome": "A sensible plan earns Theo’s help and a note on the shared tracker.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Blame the cat and weigh Pip",
+            "outcome": "Pip accepts the attention, then sits on the scale and makes the result useless.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Open every box at once",
+            "outcome": "A dramatic flurry of tissue follows; the group still needs a proper inventory.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Great Light Tangle",
+      "zone": "cottage",
+      "locationName": "Juniper Street Fuseboard Nook",
+      "ambience": "night",
+      "event": "Cocoa steam fogs the kitchen window while the friends untangle lights beneath a fuseboard with a brass latch shaped like a tiny moon. A folded note tucked inside shows a bulb pattern and the words “follow the route, not the label.” Outside, snow slips from the eaves with a soft fwump as the whole house flickers back to life.",
+      "recap": "At the market, the friends compared packing claims and found the Old Lights box heavier than its lights and tinsel should be. They also traced the donation-day route and learned that the house lights had gone out back home.",
+      "goal": "Restore the house lights and use the donation-day details to make sense of the box’s route.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Untangle the Lights",
+          "kind": "route",
+          "story": "On the floor, five glowing light strands cross and loop like bright noodles, while the fuseboard note gives the connection endpoints. The Electrician can straighten one knot with a theatrical “one little wiggle.”",
+          "instructions": "Rotate the tiles so the light strand runs unbroken from fuseboard to sockets. You have four minutes.",
+          "winText": "Connect the fuseboard to the sockets in one unbroken, glowing strand.",
+          "scale2": "Solve four routes and gain 60 extra seconds.",
+          "scale6": "Solve seven routes as shared strands, split between teams.",
+          "meterReward": 15,
+          "why": "The fuseboard note names each route through the tangle, and getting the strands straight helps the friends see the house clearly again.",
+          "data": {
+            "gridSize": 5,
+            "from": "Fuseboard A, B, C, D, and E",
+            "to": "matching Star, Bell, Pine, Window, and Door sockets"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Bulb Pattern",
+          "kind": "sequence",
+          "story": "The fuse-note’s bulbs glow in a warm gold sequence, reflected in the kettle and the brass latch. Jules taps the rhythm on a mug, then apologises to the mug for making it work overtime.",
+          "instructions": "Watch the growing bulb sequence and repeat it in order.",
+          "winText": "Repeat the bulb pattern correctly through all five rounds.",
+          "scale2": "Play three rounds and allow two mistakes.",
+          "scale6": "Play six rounds, with two teams taking turns on separate panels.",
+          "meterReward": 12,
+          "why": "Repeating the glowing bulb pattern brings the lights back and gives the group a small, shared victory over the tangle.",
+          "data": {
+            "instrument": "ornaments",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Cocoa Confessions",
+          "kind": "riddle",
+          "story": "With the lights back on, the friends compare their donation-day calendars over cocoa. One blank square stands out between closing time and the van’s arrival.",
+          "instructions": "Solve the riddle to place Jules on donation day, when the van collected the boxes. Use the answer to find the gap in the friends’ accounts.",
+          "winText": "Name the place where Jules was during collection; Theo helped carry boxes to the van.",
+          "scale2": "Use the hint immediately and allow a second answer attempt.",
+          "scale6": "Let each pair propose an answer, then agree on one.",
+          "meterReward": 8,
+          "why": "The donation-day calendar has a blank square, so the cocoa-side riddle helps the friends place Jules in context.",
+          "data": {
+            "riddle": "I have a stall but no horse to ride; on donation day, one friend stayed inside. Where was Jules when the van rolled near? Name the place that sells winter cheer.",
+            "answer": "market",
+            "accept": [
+              "market",
+              "the market",
+              "stall",
+              "market stall"
+            ],
+            "hint": "Think of Oren’s awning, his kettle, and the place where Jules worked."
+          }
+        }
+      ],
+      "clue": "Theo confirms that on donation day he helped carry boxes to the van and picked up Old Lights. Jules was at the market; the box’s unexplained weight and the receipt point to a glass ornament travelling with the donated decorations.",
+      "twist": "Theo texts a photo of the town tree. Through snow-soft focus, something glass glints at the very top—and one tiny crescent catches the lantern light.",
+      "vote": {
+        "question": "What should the friends do with Theo’s photograph?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Theo for a clear close-up at the square",
+            "outcome": "The friends get a useful next step without making an accusation.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Zoom in until the pixels become a new ornament",
+            "outcome": "The picture becomes a mosaic; Pip is briefly declared mayor of it.",
+            "meterDelta": -1
+          },
+          {
+            "id": "c",
+            "label": "Go to the square now in slippers",
+            "outcome": "The idea is enthusiastic, but everyone agrees to find boots first.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Town Tree",
+      "zone": "hall",
+      "locationName": "Lantern Square Festival Hall",
+      "ambience": "dusk",
+      "event": "The friends cross Lantern Square beneath swaying paper lanterns, boots crunching over fresh snow and scarf ends flapping like little flags. Beyond the festival hall’s tall, frosted windows, the twelve-metre town tree glows with donated ornaments—and the familiar hand-blown glass star shines at its tip. Theo looks relieved, Nessa looks ready to negotiate, and the committee’s kettle is already steaming.",
+      "recap": "The friends restored the house lights and followed the donation route through the Old Lights box. A photo from the town tree showed a glass glint at its tip, giving the group a reason to visit Lantern Square.",
+      "goal": "Compare the town-tree and keepsake photos, then work with the committee to prepare a festive plan for the square.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Zoom & Compare",
+          "kind": "match",
+          "story": "Theo’s close-up and the first-year tree photo are spread beneath a brass desk lamp in the festival hall. The star’s glass catches the lamplight in tiny, unmistakable quirks.",
+          "instructions": "Match each detail in the town-tree photo to the star in the friends’ old photo.",
+          "winText": "Confirm all six details: swirl, trapped bubble, crescent fleck, uneven lower point, gold loop and blue glint.",
+          "scale2": "Confirm three details from four options.",
+          "scale6": "Confirm all six details; assign different comparisons to each pair.",
+          "meterReward": 12,
+          "why": "Comparing the two photos beneath the hall’s lamp lets the friends check whether the town-tree ornament matches their old keepsake.",
+          "data": {
+            "theme": "Distinctive glass-star details and their matching photo evidence",
+            "pairs": [
+              {
+                "a": "Hand-blown swirl in town photo",
+                "b": "Hand-blown swirl in first-year photo"
+              },
+              {
+                "a": "Tiny trapped bubble in town photo",
+                "b": "Tiny trapped bubble in first-year photo"
+              },
+              {
+                "a": "Crescent fleck in town photo",
+                "b": "Crescent fleck in first-year photo"
+              },
+              {
+                "a": "Uneven lower point in town photo",
+                "b": "Uneven lower point in first-year photo"
+              },
+              {
+                "a": "Gold hanging loop in town photo",
+                "b": "Gold hanging loop in first-year photo"
+              },
+              {
+                "a": "Small blue glass glint in town photo",
+                "b": "Small blue glass glint in first-year photo"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Permission Quest",
+          "kind": "pitch",
+          "story": "Nessa gathers the festival committee beneath paper stars, with the wind tapping snow against the hall windows. The committee wants the beloved glass star returned to its friends—but the tall tree must not be left bare.",
+          "instructions": "Make a friendly case to each committee member: share the evidence, offer the handmade star, promise a festive square. Win two of three.",
+          "winText": "Persuade two committee members to approve the swap while keeping the town tree topped with a replacement.",
+          "scale2": "Speak with two members; win both, with one supportive question prompt.",
+          "scale6": "Assign one player to each committee member and combine the strongest arguments.",
+          "meterReward": 12,
+          "why": "The committee needs a friendly proposal that respects the square’s display as well as the friends’ Christmas tradition.",
+          "data": {
+            "prompt": "Convince the festival committee to return the friends’ hand-blown star and let a handmade scrap star top the town tree for the ceremony.",
+            "criteria": "Be kind, cite the photo match and donation mix-up, offer a festive replacement, and show respect for the community display.",
+            "minWords": 20
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Replacement Craft",
+          "kind": "sketch",
+          "story": "The committee opens a crate of donated ribbon, paper, foil, and twigs. A new star must be made before the friends’ glass star comes home, and Nessa’s lanterns sway as if they are judging the sketches.",
+          "instructions": "Draw a replacement star. Sparkle votes go to clear points, a hanging loop, donated scraps and a cheerful festive touch.",
+          "winText": "Earn at least three sparkle votes for a clear, sturdy-looking star made from donated scraps.",
+          "scale2": "Need two sparkle votes and use three features.",
+          "scale6": "Need four sparkle votes; players can add one feature each to a shared design.",
+          "meterReward": 10,
+          "why": "A handmade topper gives the town tree a cheerful finishing touch while the friends make plans for the lighting ceremony.",
+          "data": {
+            "subject": "A festive replacement star topper for the town tree",
+            "features": [
+              "Five clear star points",
+              "A visible hanging loop",
+              "At least two donated-scrap details such as ribbon, foil, paper, or twig",
+              "A cheerful decoration such as a tiny bell, snowflake, or painted swirl"
+            ]
+          }
+        }
+      ],
+      "clue": "The photo confirms it is the friends’ star: the same trapped bubble, crescent fleck, uneven point, and blue glint are visible. The committee agrees to return it; the handmade scrap star will top the town tree so the square stays festive.",
+      "twist": "Tomorrow is the lighting ceremony, but the cherry picker is out of order. The town tree’s lower branches make a safe climbing route with a spotter—and the friends’ own tree waits at home.",
+      "vote": {
+        "question": "How should the friends prepare for tomorrow’s swap?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use a careful ladder team with spotters",
+            "outcome": "Nessa approves a safety plan and sets out reflective mittens.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask the cherry picker to reconsider its life choices",
+            "outcome": "Jules gives the machine an encouraging pep talk; it remains politely broken.",
+            "meterDelta": -1
+          },
+          {
+            "id": "c",
+            "label": "Top both trees with paper stars tonight",
+            "outcome": "A charming rehearsal leaves two paper stars and one very pleased cat.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Lighting Ceremony",
+      "zone": "tower",
+      "locationName": "Lantern Square Treewalk",
+      "ambience": "aurora",
+      "event": "At dusk, neighbours gather beneath lanterns that sway above the square, their warm light shimmering on the snow. The committee’s handmade scrap star is ready, Theo has brought the glass star home from the tree’s safe display hook, and a ladder team checks every mittened handhold. Across town, the Juniper Street fir waits in its bay window, bare at the top but bright with every other memory.",
+      "recap": "At Lantern Square, the photo details matched the friends’ glass star, and the committee agreed to a festive replacement for the town tree. The cherry picker was out of order, so the group planned a careful ladder team for the ceremony.",
+      "goal": "Follow the safe treewalk route, settle the remaining ornament questions, and light both Christmas trees together.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Ladder Balance",
+          "kind": "maze",
+          "story": "The cherry picker is still out of order, so the friends use a secured ladder route built into the treewalk’s sturdy lower branches. Snow glitters on the rungs while spotters call calm, steady encouragement.",
+          "instructions": "Guide the climber along the marked safe path through the branches to the topper platform.",
+          "winText": "Reach the topper platform safely.",
+          "scale2": "Give the pair extra time; the Climber’s free reach applies if that role is chosen.",
+          "scale6": "Assign spotters to steady the ladder and call each balance adjustment.",
+          "meterReward": 15,
+          "why": "With the cherry picker still out of order, the treewalk’s secured ladder route is how the friends can reach the topper platform safely.",
+          "data": {
+            "size": 9,
+            "goalName": "Topper platform",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Countdown Trickster Reveal",
+          "kind": "fib",
+          "story": "As the countdown chalks itself across the festival board, a suspiciously glittery decoy ornament appears beside the clues. The friends can either unmask their secret prankster or play a cheerful ornament quiz if no Trickster joined the event.",
+          "instructions": "Check the Trickster’s prank record and claims against the ornament clues and box tracker, then vote. No Trickster? Answer the trivia.",
+          "winText": "Name the friend who swapped labels or planted a decoy. No Trickster? Answer: the glass star travelled in the Old Lights donation box.",
+          "scale2": "Offer two suspects and one evidence hint; Trickster is off by default.",
+          "scale6": "Present all six friends and let each pair cite one clue before voting.",
+          "meterReward": 10,
+          "why": "The festival-board countdown gives the group one last chance to compare its ornament notes before the ceremony begins.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "The silver crescent-and-dot fingerprint came from stamping powder, and I never moved the glass star.",
+                "isLie": false
+              },
+              {
+                "name": "Jules",
+                "statement": "Old Lights was not the box Theo carried to the donation van.",
+                "isLie": true
+              },
+              {
+                "name": "Theo",
+                "statement": "I carried the Old Lights box to the van, then found the star displayed at the town tree.",
+                "isLie": false
+              },
+              {
+                "name": "Nessa",
+                "statement": "The committee agreed to a handmade replacement so the square would not be left bare.",
+                "isLie": false
+              }
+            ],
+            "reveal": "The lie is Jules’s: Theo confirmed he carried the Old Lights box to the van, and the weight clue plus the receipt explain how the star travelled with the donation. If a secret Trickster is enabled, the group’s vote identifies that player from the week’s playful decoys; otherwise Jules’s evidence lie is the deduction round."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Light It Up",
+          "kind": "rhythm",
+          "story": "The handmade star rises over the square while the recovered glass star returns to the friends’ waiting tree. A carol begins, bulbs blink in golden waves, and the crowd’s breath makes little clouds that bob in time.",
+          "instructions": "Tap the light circuits on the carol’s beat: the town tree first, then the Juniper Street tree.",
+          "winText": "Tap at least 80% of the beats accurately and light both trees together.",
+          "scale2": "Use eight beats per tree and a slower tempo.",
+          "scale6": "Use sixteen beats per tree; pairs take turns on each circuit.",
+          "meterReward": 20,
+          "why": "The town and Juniper Street trees are both part of the friends’ Christmas celebration, and their lights give the ceremony a shared finish.",
+          "data": {
+            "song": "Juniper Street Carol",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        }
+      ],
+      "clue": "Both trees shine: the town tree wears the friends’ handmade scrap star, and the Juniper Street tree wears the original glass star. Theo is invited to dinner for an apology-hug and a second helping of cocoa.",
+      "twist": "A new ornament appears in the Star Box, labelled “From the Town, With Thanks.” The friends add it to their shared box tracker, then take a photo beneath both glowing trees.",
+      "vote": {
+        "question": "How should the friends celebrate the double lighting?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Theo for dinner and an apology-hug",
+            "outcome": "Theo brings twine, Nessa brings cinnamon buns, and the whole group squeezes around the table.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Give the handmade star a dramatic encore",
+            "outcome": "The crowd applauds; Jules bows so deeply that a tinsel strand lands on their head.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold a formal investigation of Pip’s ribbon crimes",
+            "outcome": "Pip is acquitted, then steals the warmest chair in the room.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With at least 9 Ornament Clues and 75 Twinkle, the friends return the hand-blown glass star to Juniper Street, top the town tree with their handmade scrap star, and light both trees together. Theo joins the dinner, and the group receives a “From the Town, With Thanks” ornament.",
+    "softLoseText": "If the group falls short, the star still returns after the ceremony. The friends host a cosy second lighting with ten neighbours, cocoa, and a slightly crooked paper star, earning the “Better Late Than Bare” badge."
+  },
+  "rewards": [
+    "Glass Star ornament",
+    "Star Seeker badge",
+    "Tangled Lights hat",
+    "Town Square decoration",
+    "Twin Stars ornament (perfect run)"
+  ]
+}

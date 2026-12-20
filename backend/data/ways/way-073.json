@@ -1,0 +1,778 @@
+{
+  "id": 73,
+  "title": "The Sleepwalking Snowmen",
+  "theme": "dark",
+  "tagline": "At three, the snowmen walk. By Christmas Eve, their song must end.",
+  "setting": {
+    "name": "Hushwick, the Lantern Village",
+    "description": "A close-knit village of timber cottages, crooked chimneys and lantern-lit lanes, where friends gather each winter for a candlelit Christmas supper and a cheerful gift swap. This week, snowmen keep appearing in new places at dawn, all staring at the same frost-rimmed house. The fog smells faintly of pine smoke, and somewhere beneath the snow, a music box keeps turning."
+  },
+  "hook": "On the first morning of the Christmas gathering, five snowmen stand in a neat line outside the old Vale house, their coal eyes fixed on its dark windows. By the next dawn they have moved—and the night watch swears they heard bells at three, though the village clock has not chimed in years. Strange footprints lead into the woods, while an old music-box tune seems to follow the friends from room to room. The snowmen are not threatening anyone; they are caught in a spell, and the friends have five days to find its source and give them a gentler song.",
+  "premise": {
+    "who": "You and your friends are spending Christmas in Hushwick, a lantern-lit village of crooked chimneys and pine-smoked fog, gathered for candlelit supper and a cheerful gift swap. Then five snowmen appear outside the old Vale house.",
+    "stakes": "The snowmen are caught in a spell, not out to frighten anyone, but their nightly wandering is unsettling the village. If you cannot help, Christmas supper may be spent watching the windows instead of sharing the table.",
+    "goal": "Over five days, follow the strange winter signs, compare notes with Hushwick’s residents, and find a gentler song for the snowmen. There is a festive gathering waiting once everyone can rest peacefully."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10182F",
+    "accent": "#62518F",
+    "glow": "#7CF2D2"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frostmarks",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once each day, your keen eye grants one free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a nudge when a puzzle gets stubborn.",
+      "storyRole": "You're the friend who spots what candlelight almost hides: a detail in the frost, a shape in the clutter, a useful glimmer at the edge of a scene. That sharp eye matters in a village where the fog likes to keep its own counsel."
+    },
+    {
+      "id": "parlor-host",
+      "name": "Parlour Host",
+      "ability": "Once each day, ask three extra questions of the village’s talkative characters.",
+      "abilityKind": "chatter",
+      "emoji": "🫖",
+      "bestFor": "Curious players who want to compare stories and secrets.",
+      "storyRole": "You're the group’s gracious question-asker, good at turning a doorstep chat into a proper exchange of stories. In Hushwick, even the most careful resident may have one more detail to share over tea."
+    },
+    {
+      "id": "hearthkeeper",
+      "name": "Hearthkeeper",
+      "ability": "Once each day, take a cosy pause together to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "🧣",
+      "bestFor": "Teams who want a dependable boost after a tricky challenge.",
+      "storyRole": "You're the friend who notices when everyone needs cocoa, a blanket, and a moment to breathe. Your cosy steadiness keeps the group together when the lantern-lit lanes feel a little too quiet."
+    },
+    {
+      "id": "cluekeeper",
+      "name": "Cluekeeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Organisers who enjoy keeping the group’s evidence together.",
+      "storyRole": "You're the group’s tidy-minded collector, saving the little details before they vanish beneath a fresh fall of snow. Your notes help everyone keep the same story in view."
+    },
+    {
+      "id": "bellringer",
+      "name": "Bellringer",
+      "ability": "Once each day, double the Hearthglow reward from a sequence, rhythm or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who love timing and memory challenges.",
+      "storyRole": "You're the friend who hears a pattern in a chime and remembers the beat when everyone else is holding their breath. That knack may help the group make sense of Hushwick’s odd winter rhythms."
+    },
+    {
+      "id": "trailfinder",
+      "name": "Trailfinder",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Sharp-eyed explorers and anyone who likes a little extra time.",
+      "storyRole": "You're the group’s keen-eyed path scout, happiest when the next turn is half hidden by snow. In the woods and crowded rooms alike, you make sure a small detail doesn’t slip past."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vale",
+      "name": "Mara Vale",
+      "title": "Keeper of the Staring House",
+      "personality": "Warm, practical, and stubbornly cheerful when unsettled; keeps offering everyone cinnamon toast.",
+      "speechStyle": "Dry little jokes, then a brisk ‘Right, then.’",
+      "knowledge": "She remembers her grandfather’s old winter music box, but believed it had been lost when the cellar was sealed.",
+      "secret": "She has kept the cellar key in a flour tin for years, afraid the damp cellar would ruin the family’s keepsakes.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At the old Vale house, Mara Vale keeps the welcome warm with cinnamon toast and a dry little joke, then briskly declares, “Right, then.” She is the house’s practical, cheerful keeper and your host in its frosty front room.",
+      "wants": "Mara wants Christmas to feel cosy and familiar, with her friends fed and the house’s old-fashioned comforts intact.",
+      "look": {
+        "kind": "human",
+        "primary": "#37536D",
+        "secondary": "#C98563",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tovin-brindle",
+      "name": "Tovin Brindle",
+      "title": "Clock Tower Caretaker",
+      "personality": "Nervous, precise, and secretly delighted by any excuse to use his brass listening horn.",
+      "speechStyle": "Speaks in careful measurements: ‘At precisely—well, approximately—three.’",
+      "knowledge": "He saw the snowmen begin to move at three in the morning and heard a bell-like tune from below the square.",
+      "secret": "He has been practising a surprise clock-tower carol on the tower bells, badly and at odd hours.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Tovin Brindle tends Hushwick’s clock tower and measures even a friendly chat with careful precision: “At precisely—well, approximately—three.” You can find him among the tower’s chilly landings and listening gear.",
+      "wants": "Tovin hopes the village can enjoy a quiet Christmas and worries that an untidy night watch will leave everyone more confused than the clock.",
+      "look": {
+        "kind": "human",
+        "primary": "#7A5A83",
+        "secondary": "#D6C7A5",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pella-moss",
+      "name": "Pella Moss",
+      "title": "Woodland Path Tender",
+      "personality": "Observant, gentle, and cheerfully superstitious about ordinary wildlife.",
+      "speechStyle": "Soft, vivid comparisons: ‘Those tracks curl like a sleepy cat.’",
+      "knowledge": "She found coal-black prints heading from the village edge to the old well; the prints are oddly light, as if made by someone walking in a dream.",
+      "secret": "She has been leaving carrot tops for the village deer and insists the deer are ‘excellent listeners.’",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pella Moss tends the woodland paths beyond the last lantern post, describing every bend in soft, vivid comparisons: “Those tracks curl like a sleepy cat.” She knows the friends from their walks through the snowy outskirts.",
+      "wants": "Pella wants the paths to stay safe for Christmas visitors and worries when familiar woodland feels unusually hard to read.",
+      "look": {
+        "kind": "elf",
+        "primary": "#4A735E",
+        "secondary": "#E0B88B",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "ivo-quill",
+      "name": "Ivo Quill",
+      "title": "Toy Repairer and Music-box Tinkerer",
+      "personality": "Fussy about gears, tender with broken toys, and prone to naming every tool.",
+      "speechStyle": "Chirps ‘Aha!’ at inconvenient moments; calls tools ‘my little friends.’",
+      "knowledge": "The tune controlling the snowmen comes from a buried music box; its key must be removed and the box’s mechanism allowed to wind down gently.",
+      "secret": "He repaired the box’s tiny key years ago for Mara’s grandfather, but never told anyone because he had misplaced the spare screw.",
+      "knowsFromDay": 4,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At his toy-repair bench, Ivo Quill chirps “Aha!” at inconvenient moments and calls his tools “my little friends.” He is Hushwick’s tender-handed tinkerer, ready to help the group make sense of delicate old things.",
+      "wants": "Ivo wants every toy in Hushwick ready for the gift swap and frets whenever a tiny mechanism seems to need a careful hand.",
+      "look": {
+        "kind": "human",
+        "primary": "#A87442",
+        "secondary": "#4B5368",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "title": "The Village’s Most Opinionated Magpie",
+      "personality": "Nosy, glossy-feathered, and easily distracted by shiny buttons.",
+      "speechStyle": "Repeats a useful word twice, then adds an unhelpful ‘shiny!’",
+      "knowledge": "Nix saw a teal glow bobbing near the old well on the night the snowmen first moved, and later spotted the same glow in the Vale cellar window.",
+      "secret": "Nix has a small collection of buttons borrowed from coat cuffs; all can be returned for a biscuit.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nix, Hushwick’s glossy-feathered magpie, is nosy company on the woodland path and easily sidetracked by shiny buttons. Expect a useful word repeated twice, followed by an entirely unhelpful “shiny!”",
+      "wants": "Nix wants interesting company, a few bright things to admire, and—if the occasion allows—a biscuit.",
+      "look": {
+        "kind": "animal",
+        "primary": "#273449",
+        "secondary": "#A7CED3",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "edda-wren",
+      "name": "Edda Wren",
+      "title": "Festival Hall Caretaker",
+      "personality": "Grandly theatrical, generous, and a little too fond of ominous entrances.",
+      "speechStyle": "Whispers dramatic stage directions, then breaks character to offer tea.",
+      "knowledge": "She knows the snowmen are enchanted rather than hostile, and that an old lullaby can help settle them when the source of the tune is stopped.",
+      "secret": "She has been rehearsing a one-person ghost story for the Christmas supper and keeps hiding behind curtains to practise.",
+      "knowsFromDay": 5,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "At the festival hall, Edda Wren whispers grand stage directions into the candlelit air, then promptly breaks character to offer tea. She keeps the village gathering place welcoming, even when its curtains seem to demand a dramatic entrance.",
+      "wants": "Edda wants the Christmas gathering to feel magical and generous, with everyone comfortable enough to stay for another cup of tea.",
+      "look": {
+        "kind": "human",
+        "primary": "#B8DCE5",
+        "secondary": "#766A9B",
+        "accessory": "crown"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Gremlin",
+    "pranks": [
+      "Swap everyone’s boot labels so the left boots are called ‘right’ and the right boots ‘left.’",
+      "Leave a trail of tiny paper footprints ending at a teacup wearing a hat.",
+      "Make one lantern glow teal whenever someone says ‘snowman.’",
+      "Place a button on the evidence board with a note reading ‘I know what you did, coat.’",
+      "Add a dramatic, whispering sound to a harmless wooden spoon whenever someone picks it up."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Five Faces at the Window",
+      "zone": "cottage",
+      "locationName": "Mara Vale’s Frost-Rimmed Front Room",
+      "ambience": "fog",
+      "event": "Christmas supper preparations pause when Mara pulls back the lace curtain: five snowmen stand outside, shoulder to shoulder, staring at her house. Frost flowers the windowpanes, cocoa steams untouched on the table, and a carrot nose slowly tips sideways with a soft, ridiculous plop. When the friends step onto the porch, the snowmen are still—and the fresh snow around them holds no footprints.",
+      "goal": "Inspect the Vale house’s frosty front room and learn what the watching snowmen might be trying to tell you.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Count the Watchers",
+          "kind": "count",
+          "story": "At dawn, the friends sketch the front garden before the fog swallows it again. Spare carrot noses lie scattered among the snow-laden shrubs—far more than the watching snowmen could ever need—beside a heap of old scarecrow hats, all looking suspiciously serious.",
+          "instructions": "Count every carrot in the scene; ignore the scarecrow hats and other garden decorations. Work together and submit the number you agree on.",
+          "winText": "Win by counting the scattered carrots correctly.",
+          "scale2": "For 2 players, remove two scarecrow-hat decoys and give the scene a little more viewing time.",
+          "scale6": "For 6 players, add two extra scarecrow-hat decoys and split the garden into left and right halves to count.",
+          "meterReward": 7,
+          "why": "The dawn garden is crowded with solemn faces and harmless decorations, so a careful count gives the group its first firm detail.",
+          "data": {
+            "asset": "carrot",
+            "decoy": "hat",
+            "question": "How many carrots are scattered across the dawn garden?",
+            "answer": 9
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Silent Watcher",
+          "kind": "riddle",
+          "story": "Mara’s neighbour leaves a riddle on a warm saucer, weighted with a button. The handwriting wobbles as if the writer composed it in a cold hallway.",
+          "instructions": "Read the rhyming riddle and type the answer. Discuss possibilities, then submit one answer together.",
+          "winText": "Win by naming the silent watcher outside.",
+          "scale2": "For 2 players, reveal one gentle hint after the first incorrect guess.",
+          "scale6": "For 6 players, let each player suggest one answer before the group chooses.",
+          "meterReward": 8,
+          "why": "A neighbour’s chilly little riddle turns the silent figures outside into something the friends can name and discuss.",
+          "data": {
+            "riddle": "I watch the house through winter white, / I wear a face but feel no fright. / No boot or paw has crossed my ground— / What stands outside without a sound?",
+            "answer": "snowman",
+            "accept": [
+              "snowman",
+              "a snowman",
+              "snowmen",
+              "the snowman"
+            ],
+            "hint": "It is made outdoors from what falls softly in winter."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Clues in the Front Room",
+          "kind": "hidden",
+          "story": "The room is a cheerful jumble of gift-wrap, wool blankets, and mugs that say WORLD’S OKAYEST FRIEND. Something has brushed the frost from the inside of the window and left a few odd traces behind.",
+          "instructions": "Search the cluttered room and find the named objects hidden among its furnishings. Find at least five of the six listed objects to win.",
+          "winText": "Win by finding five hidden objects, including the frosted button or the red wool scrap.",
+          "scale2": "For 2 players, highlight one object after a short search and require four finds.",
+          "scale6": "For 6 players, add three extra clutter props and split into search teams; the target remains five finds.",
+          "meterReward": 10,
+          "why": "The front room’s ribbons and blankets hide traces of a disturbance near the window, where the frost is unusually telling.",
+          "data": {
+            "room": "Mara Vale’s front room, crowded with ribbons, cushions, a cold fireplace and a lace-curtained window",
+            "items": [
+              {
+                "name": "Frosted button",
+                "asset": "button"
+              },
+              {
+                "name": "Scrap of red wool",
+                "asset": "scarf"
+              },
+              {
+                "name": "Tiny brass gear",
+                "asset": "gear"
+              },
+              {
+                "name": "Coal-black footprint sketch",
+                "asset": "pawprint"
+              },
+              {
+                "name": "Folded note",
+                "asset": "note"
+              },
+              {
+                "name": "Silver bell",
+                "asset": "bell"
+              }
+            ],
+            "required": 5
+          }
+        }
+      ],
+      "clue": "The five snowmen stand shoulder to shoulder, and every coal-eyed face points towards Mara Vale’s house. On the inside window frost, someone has traced a tiny bell shape.",
+      "twist": "That night, a soft tune threads through the fog. At dawn, the snowmen have moved from the garden to the lane—still facing the house, as though the tune is calling them along.",
+      "vote": {
+        "question": "How should the friends spend tonight’s watch preparations?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a warm watch rota",
+            "outcome": "Everyone gets a clear turn, and a pot of cocoa is kept simmering for the late watchers.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara about the house’s old keepsakes",
+            "outcome": "Mara shares what she can remember, though she insists the cellar is ‘perfectly ordinary, if a little dusty.’",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Dress a scarecrow as a detective",
+            "outcome": "The scarecrow gets a scarf and a paper badge. It looks impressively stern and provides no useful testimony.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Three O’Clock Watch",
+      "zone": "tower",
+      "locationName": "The Clock Tower’s Shadow Landing",
+      "ambience": "night",
+      "event": "The friends climb to the clock tower’s upper landing, where frost makes pale lace around the narrow windows and lanterns sway on their hooks. At three, a bell-like note sounds from somewhere below the square; outside, the snowmen turn together and take three slow, shuffling steps. Tovin grips his listening horn so tightly it squeaks.",
+      "recap": "Five snowmen stood outside Mara Vale’s house, and a tiny bell shape appeared in the inside window frost. That night a soft tune passed through the fog; by dawn, the snowmen had moved to the lane.",
+      "goal": "Keep watch at the clock tower and compare its strange sounds and frost writing with what you saw at the Vale house.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Tower’s Chime",
+          "kind": "sequence",
+          "story": "Tovin taps a pattern on the tower’s little practice bells, matching the strange tune heard just before the snowmen moved. The last note hangs in the rafters like a bead of ice.",
+          "instructions": "Listen to the growing bell pattern, then repeat it in the same order. Complete the sequence through the final round to win.",
+          "winText": "Win by repeating every bell pattern correctly through all rounds.",
+          "scale2": "For 2 players, use three rounds and allow a longer replay window for each pattern.",
+          "scale6": "For 6 players, use five rounds and let the team assign one player to each part of the pattern before repeating it.",
+          "meterReward": 10,
+          "why": "Tovin’s practice bells give the friends a way to listen closely to the pattern that seems to stir the village at night.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Words in the Window Frost",
+          "kind": "cipher",
+          "story": "A message appears on the tower window as the frost thickens, beneath another tiny traced bell: neat letters, scratched backward as if written by a very cold hand. Tovin insists the wording is ‘not technically a chime.’",
+          "instructions": "Decode the scrambled message using the cipher hint, then enter the plaintext.",
+          "winText": "Win by decoding the whole message.",
+          "scale2": "For 2 players, show a letter-count hint and give extra time to decode.",
+          "scale6": "For 6 players, divide the message into two halves and compare solutions before submitting.",
+          "meterReward": 12,
+          "why": "The message written in the tower window’s frost may help the group understand the timing of the snowmen’s wandering.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "AT THREE THEY WALK",
+            "hint": "Each word has been written backwards: read every word from its last letter to its first, keeping the words in their places."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Watch Notes",
+          "kind": "quiz",
+          "story": "At sunrise, Tovin’s watch notes have sprouted a cocoa ring and three smudged sketches. The friends must separate what they actually witnessed from what the cold made their ears imagine.",
+          "instructions": "Answer the four questions using the night’s watch and the clues gathered so far. Choose one of four options for each question.",
+          "winText": "Win by answering at least three of the four questions correctly.",
+          "scale2": "For 2 players, offer three choices per question instead of four and allow a retry on one question.",
+          "scale6": "For 6 players, add two extra questions and divide them between the group before checking answers.",
+          "meterReward": 10,
+          "why": "Tovin’s smudged watch notes let the friends sort their observations from the parts the cold may have muddled.",
+          "data": {
+            "questions": [
+              {
+                "q": "At what hour did the snowmen begin to move?",
+                "options": [
+                  "Midnight",
+                  "One o’clock",
+                  "Three o’clock",
+                  "Dawn"
+                ],
+                "answer": 2,
+                "explain": "The friends watched them move at three in the morning."
+              },
+              {
+                "q": "What did the snowmen do when the bell-like note sounded?",
+                "options": [
+                  "They turned and took three steps",
+                  "They fell apart",
+                  "They waved at the tower",
+                  "They faced the lake"
+                ],
+                "answer": 0,
+                "explain": "They turned together and took three slow steps."
+              },
+              {
+                "q": "Which house have the snowmen kept facing?",
+                "options": [
+                  "The clock tower",
+                  "Mara Vale’s house",
+                  "The market bakery",
+                  "The festival hall"
+                ],
+                "answer": 1,
+                "explain": "The first clue showed that they always faced Mara’s house."
+              },
+              {
+                "q": "What appeared on the tower window?",
+                "options": [
+                  "A map",
+                  "A bell-shaped mark and a message",
+                  "A pawprint",
+                  "A list of names"
+                ],
+                "answer": 1,
+                "explain": "The frost formed a bell and the message “AT THREE THEY WALK.”"
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The snowmen move at three in the morning, in time with a bell-like tune. The frost message reads “AT THREE THEY WALK,” and the tune seems to come from below the village, not from Tovin’s tower.",
+      "twist": "At the end of the watch, the tower bell rings once without being touched. Down in the square, one snowman’s carrot nose points towards the dark woodland trail.",
+      "vote": {
+        "question": "Where should the friends focus their next search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the woodland trail at first light",
+            "outcome": "Pella agrees to guide them past the last lantern post and towards the old well.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Inspect the tower bells again",
+            "outcome": "Tovin demonstrates his practice carol. It is not the tune, but one note is impressively like a startled goose.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Hold a solemn meeting with the snowmen",
+            "outcome": "The friends form a polite circle. The snowmen say nothing, but one seems to be wearing its scarf backward.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Well Beyond the Lanterns",
+      "zone": "forest",
+      "locationName": "The Snow-Choked Path to Old Brindle Well",
+      "ambience": "fog",
+      "event": "Pella leads the friends past the last lantern post, where pine branches bow under heavy snow and each step squeaks like a tiny door. Coal-black prints appear beside the trail, cross it, then stop at the old well, its frozen rope hanging above a mouth of blue shadow. Nix the magpie lands on the well’s winch and says, ‘Well, well. Shiny!’",
+      "recap": "The tower watch placed the snowmen’s movement at three, and frost on the window carried a short message. At the watch’s end, a snowman’s carrot nose pointed towards the dark woodland trail.",
+      "goal": "Follow the snowy trail beyond the lanterns and learn what lies at its quiet, frozen end.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Search the Snow Tiles",
+          "kind": "dig",
+          "story": "The strange prints have vanished under fresh powder, but their trail can be followed by clearing small patches. Beneath the snow, the friends find dark marks and a scattering of harmless, buried stones.",
+          "instructions": "Tap tiles in the snowy grid to uncover the hidden trail treasure, avoiding buried stones. Find the treasure before using too many attempts.",
+          "winText": "Win by uncovering the trail’s brass compass.",
+          "scale2": "For 2 players, reduce the grid to 5 by 5 and remove two hazards.",
+          "scale6": "For 6 players, use a 7 by 7 grid with one extra hazard; split the grid into search sectors.",
+          "meterReward": 12,
+          "why": "Clearing patches of snow gives the friends a closer look at what has passed along the trail without turning the search into a guess.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "compass",
+            "treasureName": "Pella’s brass trail compass",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Footprints to the Well",
+          "kind": "sort",
+          "story": "Pella has made casts of the coal-black footprints on little waxed cards. Their sizes and spacing tell a story, if the friends can put the trail back together.",
+          "instructions": "Order the footprint casts from the first mark at the village edge to the last prints by the well.",
+          "winText": "Win by placing the casts from village edge to well in the correct order.",
+          "scale2": "For 2 players, use four casts and keep the direction arrows visible.",
+          "scale6": "For 6 players, use six casts and let two players check each section of the trail.",
+          "meterReward": 9,
+          "why": "Putting Pella’s footprint casts in order helps the group trace the path through the woods to its destination.",
+          "data": {
+            "prompt": "Arrange these casts in the order the walker passed them: first the village edge, then the leaning lantern post, then the split pine, then the fallen branch, then the well.",
+            "items": [
+              "Village edge: one print beside the first cottage",
+              "Leaning lantern post: two prints in a row",
+              "Split pine: prints curve around the trunk",
+              "Fallen branch: prints cross over the branch",
+              "Old well: the final prints stop at the stones"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Wellside Maze",
+          "kind": "maze",
+          "story": "A winding path loops around the well through snow-bent trees and half-buried stones. The old bucket hangs above the dark opening, just out of reach from the safer side of the path.",
+          "instructions": "Walk the maze from the trail entrance to the frozen bucket. Avoid blocked tiles.",
+          "winText": "Win by reaching the frozen bucket safely.",
+          "scale2": "For 2 players, use a smaller 7 by 7 maze and allow a slower movement timer.",
+          "scale6": "For 6 players, use a 9 by 9 maze and have players call out route choices in turns.",
+          "meterReward": 11,
+          "why": "The path winds round a shadowy well. Its frozen bucket is what the trail has been guarding.",
+          "data": {
+            "size": 9,
+            "goalName": "Frozen bucket above Old Brindle Well",
+            "goalAsset": "key"
+          }
+        }
+      ],
+      "clue": "The coal-black prints are not bootprints: their rounded, shallow shape matches the snowmen’s feet. The trail ends at the old well, and a faint music-box melody rises from somewhere below its frozen stones.",
+      "twist": "When the friends lift the bucket, it contains only a brass button, a dry pine sprig, and one note: “THE SONG IS UNDER THE HOUSE THAT IT FACES.”",
+      "vote": {
+        "question": "What should the friends do before returning to Mara’s house?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mark the well and tell Mara what the note says",
+            "outcome": "Pella agrees the well is important, but the note points clearly back to the house and its sealed cellar.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the well’s rim for more traces",
+            "outcome": "The friends find another harmless coal smudge and a very damp glove. Nobody admits to owning it.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let Nix investigate the well alone",
+            "outcome": "Nix hops in, immediately hops out, and demands a biscuit for ‘professional services.’",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Cellar’s Lullaby",
+      "zone": "cottage",
+      "locationName": "Mara Vale’s Sealed Cellar",
+      "ambience": "night",
+      "event": "Mara unlocks the cellar with a key taken from a flour tin, and the friends descend past jars of pickled pears and a stack of Christmas crackers that may be older than the house. Beneath a cloth of blue velvet sits a small music box with a cracked lid, a tiny key, and a snowflake engraved on its top. It begins to play by itself; upstairs, every window gives a soft, answering tap.",
+      "recap": "Pella led the friends to the old well, where the coal-black prints matched the snowmen’s rounded feet. A note there pointed the group back towards the house the snowmen face.",
+      "goal": "Explore the newly opened cellar, compare the village’s accounts, and prepare a kind welcome for the snowmen.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "The friends compare four accounts of the snowmen’s wandering. Only one statement conflicts with what they have already witnessed and learned.",
+          "instructions": "Spot the one lie. Clues: the snowmen moved at three, always faced Mara’s house, and their trail led to the well.",
+          "winText": "Win by identifying the one statement the snowman clues disprove.",
+          "scale2": "For 2 players, remove one truthful statement and allow a second discussion before submitting.",
+          "scale6": "For 6 players, assign each statement to a pair of players and compare evidence as a full team.",
+          "meterReward": 12,
+          "why": "Check the accounts against what you’ve actually seen.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Vale",
+                "statement": "The snowmen have kept facing my house, and the music box belonged to my grandfather.",
+                "isLie": false
+              },
+              {
+                "name": "Tovin Brindle",
+                "statement": "I watched them begin their walk at two in the morning, before any bell sounded.",
+                "isLie": true
+              },
+              {
+                "name": "Pella Moss",
+                "statement": "Their coal-black trail ended at the old well, and the prints looked like snowmen’s feet.",
+                "isLie": false
+              },
+              {
+                "name": "Ivo Quill",
+                "statement": "This box’s tune can guide them, but letting its mechanism wind down will settle them.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tovin is the one lying: the friends watched the snowmen begin at three, and the frost message said “AT THREE THEY WALK.” He admits he misremembered after a sleepless night listening for bells."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw the Found Music Box",
+          "kind": "sketch",
+          "story": "Ivo sets the music box on a cushion, trying not to look as if he wants to take it apart immediately. Its cracked lid catches the candlelight, and the tiny key gives an occasional nervous twitch.",
+          "instructions": "Draw the music box with its three details, plus one extra, such as brass feet or blue velvet lining.",
+          "winText": "Win when the drawing clearly includes the cracked lid, tiny key, and snowflake engraving.",
+          "scale2": "For 2 players, the judge accepts two of the three main details plus one extra feature.",
+          "scale6": "For 6 players, draw in two teams and combine the strongest details from both pictures.",
+          "meterReward": 10,
+          "why": "A clear sketch of the delicate object in the cellar gives the friends a shared picture to study before they decide what to do.",
+          "data": {
+            "subject": "A small antique music box resting on blue velvet",
+            "features": [
+              "cracked lid",
+              "tiny key",
+              "snowflake engraving",
+              "brass feet",
+              "blue velvet lining"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Promise to the Snowmen",
+          "kind": "pitch",
+          "story": "The friends gather around the box and speak towards the cellar stairs, where the snowmen’s shadows stretch beneath the door. The tune keeps looping, but each careful word makes the room feel a little less cold.",
+          "instructions": "Promise the snowmen you’ll free the box, reassure them they’ll be safe, and invite them to the Christmas gathering.",
+          "winText": "Win with a short, kind message that promises to stop the spell and welcomes the snowmen to rest safely.",
+          "scale2": "For 2 players, write one shared message of at least five words together.",
+          "scale6": "For 6 players, each player contributes one line, then combine the lines into a single plea.",
+          "meterReward": 10,
+          "why": "The snowmen are waiting beyond the cellar door, and a spoken promise can make the group’s intentions as gentle as their investigation.",
+          "data": {
+            "prompt": "Write a kind promise to the snowmen, explaining that the music box will be freed from its spell and inviting them to rest safely at the Christmas gathering.",
+            "criteria": "Must show kindness to the snowmen, promise to stop or release the music box’s spell, and reassure them that they are safe and welcome to rest.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The music box is the source of the walking tune. Its mechanism has been wound too tightly; when the key is removed and the box is allowed to wind down, the snowmen will hear the lullaby’s final notes and rest. The house they face is the house where the box was hidden.",
+      "twist": "As the friends lift the box, its tiny key turns by itself. The tune quickens, the cellar candles gutter teal, and every snowman in the village appears at the cellar window—patiently waiting.",
+      "vote": {
+        "question": "How should the friends prepare for the final unwinding?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the box to the festival hall and invite the snowmen",
+            "outcome": "Edda clears a quiet circle in the hall and promises a warm welcome after the spell ends.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Practice the lullaby together first",
+            "outcome": "The friends learn the tune well enough to hum it, though Ivo keeps adding an unnecessary flourish.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask the snowmen to wait while everyone finds matching scarves",
+            "outcome": "The snowmen patiently wait. One scarf is tied around a chair by mistake.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Turn of the Key",
+      "zone": "hall",
+      "locationName": "The Lantern-Lit Festival Hall",
+      "ambience": "aurora",
+      "event": "The festival hall glows with candles, evergreen garlands, and a ceiling full of slow-swaying paper stars; outside, the snowmen gather in a quiet semicircle beneath a ribbon of teal aurora. The friends set the music box on a cushion and begin its final tune, while cocoa steam curls through the open doors. When the last note fades, the snowmen’s coal eyes soften—and every frozen, enchanted wanderer is free to rest.",
+      "recap": "Mara opened the sealed cellar, where the friends found a small music box. Its tune quickened, and the snowmen gathered at the cellar window, waiting while the group prepared for the final step.",
+      "goal": "Gather at the festival hall and guide the snowmen towards a peaceful end to their strange Christmas walk.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Box’s Slow Lullaby",
+          "kind": "rhythm",
+          "story": "Edda hums the music box’s eerie little tune, which turns out to have a rather jaunty middle bit. The snowmen listen from the hall’s open doors, waiting for the familiar rhythm to settle.",
+          "instructions": "Tap along with the named lullaby at the displayed beat. Keep time for the required number of beats to help the snowmen recognise the tune.",
+          "winText": "Win by tapping accurately on at least 10 of the 12 beats.",
+          "scale2": "For 2 players, keep 10 beats but use a slower tempo and allow a longer timing window.",
+          "scale6": "For 6 players, keep 12 beats and divide the beat sequence among the group in turns.",
+          "meterReward": 15,
+          "why": "Edda’s humming gives the gathered snowmen a familiar rhythm to follow as the friends bring the evening to its close.",
+          "data": {
+            "song": "The Snowmen’s Sleepy Lullaby",
+            "beats": 12,
+            "required": 10,
+            "bpm": 88
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Catch the Silver Keys",
+          "kind": "catch",
+          "story": "As the music box winds down, silver winding keys flutter from the rafters like bright little leaves. Coal lumps tumble after them, but they are only loose, harmless bits from the old decorations.",
+          "instructions": "Catch the falling silver keys and avoid the falling coal lumps. Collect the target number before time runs out.",
+          "winText": "Win by catching 12 silver keys without catching coal lumps.",
+          "scale2": "For 2 players, reduce the target to 10 and add 15 seconds.",
+          "scale6": "For 6 players, increase the target to 16 and shorten the timer; divide the play area into lanes.",
+          "meterReward": 14,
+          "why": "Catch the fluttering silver keys before they scatter.",
+          "data": {
+            "catchItem": "key",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Path to a Quiet Rest",
+          "kind": "route",
+          "story": "Edda arranges the hall’s floor tiles into a glowing path from the music box to a peaceful corner beneath the evergreen arch. The snowmen are ready to follow the last notes to a quiet place where no tune will tug them awake.",
+          "instructions": "Rotate or slide the tiles to link the music box to the quiet spot beneath the evergreen arch.",
+          "winText": "Win by connecting the music box to the Quiet Evergreen Nook.",
+          "scale2": "For 2 players, use a 4 by 4 board with fewer turns to solve.",
+          "scale6": "For 6 players, use a 6 by 6 board and let players take turns adjusting tiles.",
+          "meterReward": 15,
+          "why": "The hall’s glowing floor path offers the snowmen a calm destination away from the busy gathering.",
+          "data": {
+            "gridSize": 5,
+            "from": "Music box cushion at the centre of the festival hall",
+            "to": "Quiet Evergreen Nook beside the east wall"
+          }
+        }
+      ],
+      "clue": "The friends remove the tiny key and let the box’s last winding notes fade. The snowmen follow the connected path into the Quiet Evergreen Nook, where the spell loosens and leaves them peacefully still—not trapped, not afraid, simply resting.",
+      "twist": "When the final note vanishes, the snowmen gently tip their hats. Mara laughs through a sniffle, Ivo declares the mechanism ‘perfectly repairable,’ and Nix steals a shiny button from the gift-wrap table before returning it with a biscuit-shaped apology.",
+      "vote": {
+        "question": "How should the friends welcome the now-resting snowmen to the Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set a place for each snowman at the window",
+            "outcome": "The friends place tiny scarves and name cards by the glass, and the snowmen rest beneath a warm, twinkling view of the party.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Give them a quiet toast with cocoa",
+            "outcome": "Everyone raises a mug; the snowmen receive a neat row of marshmallows on the sill.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a very serious snowman hat parade",
+            "outcome": "The friends parade a collection of hats past the nook. One hat lands on Nix, who looks unbearably proud.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthglow, the snowmen’s spell ends gently, the whole village joins the Christmas supper, and the friends toast their excellent teamwork beneath the aurora. The snowmen rest peacefully in the festival hall’s Quiet Evergreen Nook, where every visitor leaves a tiny ornament or kind note.",
+    "softLoseText": "Below 70 Hearthglow, the spell still ends and every snowman is safely restored to peaceful rest, but the friends’ hurried preparations leave the festival hall in cheerful disarray. They celebrate anyway with slightly lopsided garlands, lukewarm cocoa, and a gift swap that accidentally gives everyone a hat."
+  },
+  "rewards": [
+    "Quiet Evergreen Nook snowman display for the shared home space",
+    "Teal Aurora Lantern trail effect",
+    "Sleepy Snowman scarf set for all six roles",
+    "The Jingle Gremlin’s paper-footprint prop pack"
+  ]
+}

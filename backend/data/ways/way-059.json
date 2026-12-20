@@ -1,0 +1,832 @@
+{
+  "id": 59,
+  "title": "The Faded Portraits",
+  "theme": "dark",
+  "tagline": "Five nights until the feast. Five portraits losing their colour. One old brush with a very poor sense of boundaries.",
+  "setting": {
+    "name": "Gloamglass Manor",
+    "description": "A many-windowed manor above the village of Bellwether, where Christmas means a crowded table, a lively gift swap, and friends arguing cheerfully over whose turn it is to stir the cocoa. Frost feathers the windowpanes; candlelight pools in the portrait hall, and the old frames sometimes whisper when nobody is looking."
+  },
+  "hook": "On the first evening of the friends’ Christmas gathering, every portrait in Gloamglass Manor pales at once—except for a scarlet scarf that remains bright as a warning. By morning, the people painted in the frames are fading too: weakened, hushed, and drawn into the canvas like a half-remembered dream. A century-old painter’s brush is missing from the attic studio, and its owner’s last note says the curse can be undone only by restoring the first portrait and bringing the whole household together. The portraits are not asking for a perfect painting; they are waiting for their friends to remember what makes a family look like itself.",
+  "premise": {
+    "who": "You and your friends have gathered at Gloamglass Manor for a Christmas feast, a gift swap, and cocoa that everyone insists they stir best. Then the portraits pale beneath the candlelight, and the frames begin to whisper.",
+    "stakes": "If the fading continues, the people in the portraits may be drawn farther into their canvases, and the household’s Christmas gathering will lose its familiar faces. The manor’s warmth and colour are slipping away with them.",
+    "goal": "Over five days, uncover what is draining the portraits’ colour and work together to bring the household back into the Christmas gathering. The frames are waiting for more than a perfect painting."
+  },
+  "cast": [
+    {
+      "name": "Ilyra Vell",
+      "who": "Ilyra Vell is Mara’s great-grandmother, remembered in the first portrait by a scarlet scarf, a silver bell, and an evergreen sprig."
+    },
+    {
+      "name": "The twins",
+      "who": "Two members of the Gloamglass household, painted together in the sitting-room portrait and fond of matching blue mittens."
+    }
+  ],
+  "palette": {
+    "sky": "#11182F",
+    "accent": "#7658A6",
+    "glow": "#71F0D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Colour Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "frame-reader",
+      "name": "Frame Reader",
+      "ability": "Once each day, ask the old portraits for a free hint on any activity; their painted eyes point towards the detail you missed.",
+      "abilityKind": "reveal",
+      "emoji": "🖼️",
+      "bestFor": "Players who enjoy noticing visual details and connecting clues.",
+      "storyRole": "You’re the friend who notices a portrait’s tiniest detail: the tilt of a painted eye, a colour that shouldn’t be missing. That knack matters when the frames have begun whispering."
+    },
+    {
+      "id": "parlor-diplomat",
+      "name": "Parlour Diplomat",
+      "ability": "Once each day, ask three extra questions of the manor’s residents; even a nervous whisper can give something away.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like talking with NPCs and comparing stories.",
+      "storyRole": "You’re the friend who makes room for every voice, even a nervous one from the far end of the parlour. Around a worried household, your questions help the group compare what people remember."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once each day, take a cosy or brave break together to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who want a gentle boost when the manor feels gloomy.",
+      "storyRole": "You’re the friend who knows when to set down the clue and gather everyone close to the fire. A little courage and cocoa can keep a gloomy manor from swallowing the Christmas spirit."
+    },
+    {
+      "id": "keepsake-keeper",
+      "name": "Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, so the group can revisit it together.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like organising clues and keeping everyone on the same page.",
+      "storyRole": "You’re the friend who saves the useful scraps: a sketch, a note, a detail everyone might forget after the next whisper. Your careful record helps the group keep its discoveries together."
+    },
+    {
+      "id": "chime-caller",
+      "name": "Chime Caller",
+      "ability": "Once each day, double the Hearthlight reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who love musical and memory challenges.",
+      "storyRole": "You’re the friend who remembers a tune after one hearing and gets everyone tapping along. That musical ear matters when the gallery starts answering in chimes and rhythm."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra highlight in hidden-object searches.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy searching and want a little more time to look around.",
+      "storyRole": "You’re the friend who spots a glimmer beyond the candlelight and keeps searching when the shadows make a room look busier than it is. The manor’s hidden details reward a patient scout."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "Manor host and keeper of the first portrait",
+      "personality": "Warm, practical, and determined to keep Christmas cheerful even when the paintings are unsettling.",
+      "speechStyle": "Direct kindness, usually followed by a small joke: “Well, that’s one way to redecorate.”",
+      "knowledge": "She knows the first portrait is of her great-grandmother, Ilyra, wearing a red scarf, silver bell, and evergreen sprig. The portrait began fading at the scarf, and its little brass nameplate was warm when she touched it.",
+      "secret": "She had the portrait’s cracked frame repaired last week, but only with ordinary glue and a great deal of fuss.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mara Vell welcomes you into Gloamglass Manor with practical kindness and a small joke ready—“Well, that’s one way to redecorate.” She is the host and keeper of the first portrait.",
+      "wants": "Mara wants Christmas to stay cheerful and the friends gathered around her table, even when the manor feels unsettling.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B3F5C",
+        "secondary": "#E9C98F",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "orren-quill",
+      "name": "Orren Quill",
+      "title": "Retired portrait painter and manor archivist",
+      "personality": "Dramatic, fussy about pigments, and secretly delighted whenever someone asks about his craft.",
+      "speechStyle": "Grand declarations, then a tiny correction: “A haunting—no, a fading. Hauntings are much less washable.”",
+      "knowledge": "The old painter used a cursed brush made from a winter-ash handle and a single black bristle. It drains colour from a portrait when it paints a name over the sitter’s original one; the first portrait can be restored with red, silver, and evergreen pigments.",
+      "secret": "He once tried the brush on a practice canvas and painted his own name over a landscape. The whole picture went grey, so he hid the brush in its cabinet and never told anyone.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Retired portrait painter and manor archivist Orren Quill can turn any chat about pigments into a grand declaration, followed by a tiny correction. He is seldom far from the manor’s art and records.",
+      "wants": "Orren wants the household to appreciate the craft behind its portraits—and would prefer any Christmas excitement to be washable.",
+      "look": {
+        "kind": "human",
+        "primary": "#3E537A",
+        "secondary": "#D6D2C6",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "Colour-seller of Bellwether",
+      "personality": "Cheerfully exacting, fond of colour names, and impossible to distract from a well-labelled jar.",
+      "speechStyle": "Uses vivid comparisons: “That blue is moonlit plum, not gloomy grape.”",
+      "knowledge": "A restoration wash needs exactly three pigments: scarlet lake, silver mica, and evergreen sap. The wash must be painted in the same order the portrait’s details were named.",
+      "secret": "She has been saving a ridiculous amount of glitter for the village’s lantern parade and fears the group will mistake it for a useful pigment.",
+      "knowsFromDay": 4,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At her Bellwether colour stall, Tamsin Reed labels every jar with cheerful precision; to her, a blue can be “moonlit plum,” never merely gloomy grape. She knows the friends through the village’s colours and trade.",
+      "wants": "Tamsin wants her carefully named colours appreciated and her lantern-lit stall to bring a little brightness to Christmas.",
+      "look": {
+        "kind": "elf",
+        "primary": "#C64B58",
+        "secondary": "#73A184",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thistle",
+      "name": "Pip Thistle",
+      "title": "Mara’s cousin and enthusiastic amateur stage magician",
+      "personality": "Good-hearted, fidgety, and fond of harmless practical jokes that are more silly than mysterious.",
+      "speechStyle": "Whispers “for dramatic effect,” even when ordering tea.",
+      "knowledge": "The first portrait faded before any of the others. A message behind it reads “THE PAINT HIDES A NAME.” The portrait’s nameplate was changed recently, but the old name is still faintly visible beneath the new one.",
+      "secret": "He has been swapping the manor’s plain cocoa mugs for ones with googly eyes. He did not touch the portraits or the brush.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mara’s cousin Pip Thistle whispers “for dramatic effect” even when ordering tea, and his enthusiasm for amateur stage magic makes an ordinary visit feel like a curtain call. He’s part of the manor’s Christmas circle.",
+      "wants": "Pip wants to entertain the household with harmless magic and help keep the Christmas gathering lively.",
+      "look": {
+        "kind": "human",
+        "primary": "#4E7A67",
+        "secondary": "#E5B34D",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mrs-bellweather",
+      "name": "Mrs. Bellweather",
+      "title": "The manor’s meticulous cook",
+      "personality": "Blunt, quick-witted, and protective of her Christmas menu and everyone in it.",
+      "speechStyle": "Short verdicts and kitchen metaphors: “That story needs another pinch of truth.”",
+      "knowledge": "She witnessed the sequence: Ilyra’s portrait faded first, then the portrait of the twins, then the portrait of the old painter. Each person grew pale only after their portrait’s colours drained. The painter’s supplies were kept in the locked attic cabinet.",
+      "secret": "She has been quietly making a second plum pudding because she knows Pip will drop the first one again.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mrs. Bellweather runs the manor kitchen with brisk verdicts and a quick wit: “That story needs another pinch of truth.” Nobody leaves her table hungry, and nobody leaves it unquestioned.",
+      "wants": "Mrs. Bellweather wants her Christmas menu—and everyone at the table—to come through the holiday in good order.",
+      "look": {
+        "kind": "human",
+        "primary": "#8C4B3C",
+        "secondary": "#F0D7A8",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "moth",
+      "name": "Moth",
+      "title": "The manor’s one-eyed cat",
+      "personality": "Regal, sleepy, and committed to sitting on the exact clue someone needs to read.",
+      "speechStyle": "A silent stare, a slow blink, and an occasional imperious meow.",
+      "knowledge": "Moth watched Orren hide a small brass key beneath a loose attic floor tile. Moth also knows the brush cabinet smells like soot and old apples.",
+      "secret": "Moth has been stealing ribbons to line a nest behind the winter curtains.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "The manor’s one-eyed cat, Moth, holds court with a slow blink and a talent for sitting exactly where someone needs to read. She turns up wherever the household has settled.",
+      "wants": "Moth wants a comfortable perch, a little peace, and perhaps a ribbon worthy of her attention this Christmas.",
+      "look": {
+        "kind": "animal",
+        "primary": "#6E667D",
+        "secondary": "#E9D7B7",
+        "accessory": "none",
+        "species": "cat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Menace",
+    "pranks": [
+      "Quietly replace a suspect’s portrait with a tiny framed drawing of Moth wearing a crown; reveal the joke before anyone gets genuinely worried.",
+      "Make one lantern bob in time with Pip’s dramatic whispers, then let it behave normally when someone looks directly at it.",
+      "Swap two cocoa mugs for googly-eyed mugs and leave a note: “The witnesses are watching.”",
+      "Tie a harmless ribbon bow around the brass cabinet key, making it look like the key has dressed for the party."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Hall of Vanishing Colour",
+      "zone": "hall",
+      "locationName": "The Long Gallery of Candlelit Faces",
+      "ambience": "night",
+      "event": "As the friends arrive with parcels for the gift swap, frost blooms across the manor’s tall windows in fernlike whorls. Every portrait pales at once, and the painted eyes seem to turn towards the first frame: Ilyra Vell’s red scarf is the only bright thing left. Somewhere in the house, a clock gives a single, very offended tick.",
+      "goal": "Search the candlelit gallery, read its hidden message, and learn which portrait the frames point towards next.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "What the Portraits Remember",
+          "kind": "hidden",
+          "story": "The gallery is cluttered with wreaths, lanterns, and decorations, but the paintings show objects that have vanished from the room. A draft stirs the velvet curtains as the frames whisper, “Find what we miss.”",
+          "instructions": "Search the gallery for the five objects in the portraits but not in the room’s decorations. Tap each one.",
+          "winText": "Find all five missing portrait objects: a bell, a key, a scarf, a feather, and a snowglobe.",
+          "scale2": "For two players, show a gentle shimmer near each target and allow extra search time.",
+          "scale6": "For six players, split into two search teams and add three harmless decoy decorations; keep the five required objects unchanged.",
+          "meterReward": 10,
+          "why": "The portraits remember objects the room has lost. Find them to hear what the frames are saying.",
+          "data": {
+            "room": "The Long Gallery of Candlelit Faces: frost-rimmed windows, swaying lanterns, a creaking runner, and portraits whose varnish smells faintly of apples.",
+            "items": [
+              {
+                "name": "silver handbell from Ilyra’s portrait",
+                "asset": "bell"
+              },
+              {
+                "name": "brass key painted in the archivist’s frame",
+                "asset": "key"
+              },
+              {
+                "name": "scarlet scarf from the winter promenade portrait",
+                "asset": "scarf"
+              },
+              {
+                "name": "white feather in the old painter’s portrait",
+                "asset": "feather"
+              },
+              {
+                "name": "blue snowglobe in the child’s portrait",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "holiday wreath already hanging on the wall",
+                "asset": "wreath"
+              },
+              {
+                "name": "candle burning beside the stair",
+                "asset": "candle"
+              },
+              {
+                "name": "red ornament on the gallery tree",
+                "asset": "ornament"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Message Behind the Frame",
+          "kind": "cipher",
+          "story": "A loose portrait backing hides a strip of paper, its ink still dark despite the dust. A cold draft lifts the corners as if the note would rather be read aloud.",
+          "instructions": "Decode the scrambled message with the hint and enter it in uppercase. It hints at what the fading paint hid.",
+          "winText": "Decode the full message.",
+          "scale2": "For two players, reveal the cipher method after one attempt and allow unlimited retries.",
+          "scale6": "For six players, divide into small teams and have each team decode a copy; shorten the timer slightly, but allow a group discussion before submitting.",
+          "meterReward": 12,
+          "why": "A loose backing hides a note in the first portrait’s frame, offering a first written clue about the fading.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE PAINT HIDES A NAME",
+            "hint": "Read the letters from right to left; the spaces are already in the right places."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Frame’s Next Warning",
+          "kind": "riddle",
+          "story": "The first portrait’s frame gives a tiny wooden shiver. A rhyme appears in the condensation on its glass, written backward at first, then clearing into view.",
+          "instructions": "Solve the rhyme and type the answer. Think of the next portrait in the witness order, not a colour or object.",
+          "winText": "Name whose portrait should be watched next.",
+          "scale2": "For two players, provide the first line again after a short pause and give an extra hint if needed.",
+          "scale6": "For six players, let each player offer one guess or clue before the group submits a single answer.",
+          "meterReward": 8,
+          "why": "The first frame’s warning points the friends towards the next part of the household’s unfolding story.",
+          "data": {
+            "riddle": "First the red scarf lost its glow; next the matched pair will fade below. Two painted faces, side by side—whose frame should you watch with widest eyes?",
+            "answer": "the twins",
+            "accept": [
+              "the twins",
+              "twins",
+              "twin portrait",
+              "the twins portrait"
+            ],
+            "hint": "The witness sequence begins with Ilyra, then a pair of siblings."
+          }
+        }
+      ],
+      "clue": "Collect 2 Colour Shards: the message says paint hides a name, and the first fading portrait is Ilyra’s. The frame’s next warning points to the twins’ portrait.",
+      "twist": "That night, Ilyra Vell’s painted lips move without a sound. In the morning, Mara finds a single scarlet thread caught under the portrait’s frame—and Pip’s googly-eyed cocoa mugs all facing the wall.",
+      "vote": {
+        "question": "How should the friends spend the last hour before bed?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Compare everyone’s observations in the gallery",
+            "outcome": "The group agrees to keep a shared clue board and gains confidence from comparing notes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to lead a calm cocoa break",
+            "outcome": "The friends warm up, trade gentle jokes, and restore a little Hearthlight.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Follow the whispering frames alone, one by one",
+            "outcome": "A harmless chill and a lot of dramatic gasping follow; the group learns nothing useful.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Sitting Room Grows Pale",
+      "zone": "cottage",
+      "locationName": "The Blueglass Family Sitting Room",
+      "ambience": "fog",
+      "event": "The sitting room’s windows are milky with fog, and the fire snaps as if it has heard a rude comment. In the portraits, the twins’ colours have thinned to watercolor; in the chairs below, the twins themselves sit pale and tired, wrapped together in a blanket. They are safe, but their voices sound as though they are coming from the far end of a long hallway.",
+      "recap": "At Gloamglass Manor, the portraits paled together, but Ilyra’s red scarf stayed bright; a message behind the frame said the paint hides a name. The frame’s warning pointed to the twins’ portrait.",
+      "goal": "Compare the household’s fading portraits and witness accounts to understand how the changes are unfolding.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Match the Fading Signs",
+          "kind": "match",
+          "story": "The family has left small notes beside each portrait, describing what changed first. Match each person to the portrait detail that reveals the colour being drained.",
+          "instructions": "Drag each family member to their fading portrait detail. Use the witness notes and portrait clues.",
+          "winText": "Match each household member to the fading portrait detail that signals them.",
+          "scale2": "For two players, show one solved pair as an example and allow extra time.",
+          "scale6": "For six players, split into three pairs; each pair solves one match before the group confirms all three.",
+          "meterReward": 10,
+          "why": "Matching each person to a telling detail helps the friends connect the household’s memories with what the portraits show.",
+          "data": {
+            "theme": "Fading portrait details and the family members they signal",
+            "pairs": [
+              {
+                "a": "Mara Vell, watching Ilyra’s portrait",
+                "b": "Ilyra’s scarlet scarf losing its colour"
+              },
+              {
+                "a": "The Vell twins, sitting together beneath their frame",
+                "b": "Their paired blue mittens fading to grey"
+              },
+              {
+                "a": "Orren Quill, the archivist painter",
+                "b": "The silver brush in his portrait turning black"
+              },
+              {
+                "a": "Mrs. Bellweather, the cook",
+                "b": "A warm plum pudding in a still-colourful kitchen sketch"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Witnesses’ Order",
+          "kind": "sort",
+          "story": "Mrs. Bellweather has pinned her account to the mantel with a cinnamon stick. Three little bells mark the moments she remembers, and a last line adds that the painter’s supplies were always kept in the locked attic cabinet. The fog outside makes the glass look like a blank page.",
+          "instructions": "Drag the events into the witnesses’ order, not the order of the notes on the mantel.",
+          "winText": "Put the fading events in the order Mrs. Bellweather witnessed them.",
+          "scale2": "For two players, highlight the first event and allow the remaining events to be rearranged without a timer.",
+          "scale6": "For six players, assign one event to each small team and have the teams explain their placement before the full order is submitted.",
+          "meterReward": 9,
+          "why": "Mrs. Bellweather’s account gives the group a way to put the fading events in the order she witnessed them.",
+          "data": {
+            "prompt": "Sort the events in the exact order Mrs. Bellweather witnessed them: first, second, third, then the effect that followed each fading portrait.",
+            "items": [
+              "Ilyra’s portrait fades first",
+              "The twins’ portrait fades second",
+              "Orren’s portrait fades third",
+              "Each sitter grows pale after their own portrait fades"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "A Family Tradition Quiz",
+          "kind": "quiz",
+          "story": "The cook’s recipe ledger has swollen in the damp, and its pages make a soft, papery sigh. Answer questions from the family’s clues and Christmas habits; the last answer points towards the painter’s supplies.",
+          "instructions": "Choose one answer for each question. The quiz draws on the witness order, the first portrait’s details, and the household’s traditions.",
+          "winText": "Get at least three of the four questions correct to learn where the painter kept his supplies.",
+          "scale2": "For two players, allow the group to discuss each question without a timer and accept three correct answers.",
+          "scale6": "For six players, answer as a team but give each player one question to lead; keep the same passing threshold.",
+          "meterReward": 10,
+          "why": "The family’s traditions and portrait details offer context for the friends’ search through the manor’s history.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which portrait began fading first?",
+                "options": [
+                  "Ilyra Vell’s",
+                  "The twins’",
+                  "Orren Quill’s",
+                  "Mrs. Bellweather’s"
+                ],
+                "answer": 0,
+                "explain": "From the first evening, Ilyra’s portrait was the first frame to fade, and Mrs. Bellweather’s account confirms it went first."
+              },
+              {
+                "q": "What stayed bright in Ilyra’s fading portrait?",
+                "options": [
+                  "A blue mitten",
+                  "A silver bell",
+                  "A red scarf",
+                  "A green hat"
+                ],
+                "answer": 2,
+                "explain": "The scarlet scarf remained bright while the rest of the portrait paled."
+              },
+              {
+                "q": "What happened to a sitter after their portrait faded?",
+                "options": [
+                  "They became invisible forever",
+                  "They grew pale and weak",
+                  "They turned into snow",
+                  "They forgot every name"
+                ],
+                "answer": 1,
+                "explain": "The family is weakened and pale, but safe; the effect follows the portrait’s fading."
+              },
+              {
+                "q": "Where did the painter keep his supplies?",
+                "options": [
+                  "Under the frozen lake",
+                  "In the market cellar",
+                  "In the locked attic cabinet",
+                  "Behind the manor clock"
+                ],
+                "answer": 2,
+                "explain": "Mrs. Bellweather’s witness account says the painter’s supplies were kept in the locked attic cabinet."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Collect 2 Colour Shards: portraits fade in the order Ilyra, the twins, Orren; each sitter weakens only after their portrait loses colour. The painter’s supplies are in the locked attic cabinet.",
+      "twist": "A pair of painted blue mittens slips from the twins’ frame and lands neatly on the mantel. The twins manage a weak laugh: “Even the portraits are trying to dress us.” The laughter warms the room, though the upstairs floorboards answer with a creak.",
+      "vote": {
+        "question": "What should the group do about the twins’ fading portrait?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep the twins together and ask them to describe the frame",
+            "outcome": "They compare what they remember and confirm that their portrait faded after Ilyra’s.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Mrs. Bellweather host a quiet cocoa-and-pudding break",
+            "outcome": "The twins rest comfortably, and the group shares a much-needed cosy moment.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Cover every portrait with a blanket until morning",
+            "outcome": "The manor looks like it is having a very lumpy sleepover; the blankets do not stop the fading.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Attic Painter’s Secret",
+      "zone": "tower",
+      "locationName": "The Crooked-Eave Attic Studio",
+      "ambience": "night",
+      "event": "Under the roof, the attic studio smells of soot, old apples, and wet wool. A brass cabinet rattles behind a floor of sliding boards, while a black feather of a paintbrush bristles inside its keyhole; outside, snow ticks softly against the slanted panes. When the friends climb the last stair, the cabinet whispers one name—“Orren”—and then falls quiet.",
+      "recap": "The friends matched the fading signs and heard Mrs. Bellweather’s account: Ilyra’s portrait faded before the twins’, and Orren’s followed. They learned that the painter’s supplies were kept in the locked attic cabinet.",
+      "goal": "Make your way through the crooked-eave attic and learn more about the painter’s brush.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "A Path to the Cabinet",
+          "kind": "route",
+          "story": "The attic floor is a puzzle of rotating and sliding boards, with candlelight trembling through cracks between them. Somewhere beyond the dust and old toy boxes, the locked painter’s cabinet waits.",
+          "instructions": "Rotate or slide the tiles to link the stairwell entrance to the painter’s cabinet.",
+          "winText": "Connect the stairwell to the cabinet with an unbroken path.",
+          "scale2": "For two players, start with more tiles already aligned and allow extra moves.",
+          "scale6": "For six players, split into two teams to solve alternate rows, then let the full group make the final connection with a shorter move limit.",
+          "meterReward": 12,
+          "why": "The attic boards conceal a route to the locked cabinet where the painter’s supplies were kept.",
+          "data": {
+            "gridSize": 5,
+            "from": "attic stairwell",
+            "to": "locked painter’s cabinet"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Brush Beneath the Boards",
+          "kind": "dig",
+          "story": "A loose tile gives a hollow thunk, but several brittle boards creak underfoot. Search carefully; the attic seems determined to make every careless step sound like a drumroll.",
+          "instructions": "Tap attic tiles to find the brush. Moth’s clue: the low corner beneath the apple crate.",
+          "winText": "Find the cursed brush, the hidden treasure, while avoiding brittle floorboard hazards.",
+          "scale2": "For two players, reveal one safe tile near the brush and reduce the hazard count.",
+          "scale6": "For six players, let each player choose one tile in turn and add a few harmless decoy glints, not extra hazards.",
+          "meterReward": 14,
+          "why": "A careful search of the creaky attic may uncover the brush at the centre of the friends’ investigation.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "feather",
+            "treasureName": "the black-bristled cursed painter’s brush",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Three Stories About the Brush",
+          "kind": "fib",
+          "story": "The brush lies wrapped in a cloth that smells of dust and apple peel, beside a small grey practice canvas with a name painted across it in shaky letters: “Orren Quill.” Three witnesses tell you how the brush came to be hidden, but one account does not fit what you have already learned.",
+          "instructions": "Exactly one witness lies. Clues: the brush was hidden in the attic cabinet; the name-covering paint drains a portrait’s colour.",
+          "winText": "Catch the one witness whose claim the brush clues disprove.",
+          "scale2": "For two players, reveal which earlier clue disproves one statement and allow unlimited discussion.",
+          "scale6": "For six players, assign one statement to each pair, then have the group compare evidence before choosing.",
+          "meterReward": 12,
+          "why": "Comparing the accounts against what the friends already know helps them judge which story fits.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Orren Quill",
+                "statement": "I never used the brush; I only found it and locked it away.",
+                "isLie": true
+              },
+              {
+                "name": "Mara Vell",
+                "statement": "The cabinet was locked, and the brush was kept in the attic supplies.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Thistle",
+                "statement": "I did not touch the brush; I was busy making cocoa mugs stare at people.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Orren is the lie: his earlier confession and the grey practice canvas show he used the brush once, then hid it. He is not the cause of the current curse; the brush’s old enchantment woke when it painted over a sitter’s true name."
+          }
+        }
+      ],
+      "clue": "Collect 2 Colour Shards: the cursed brush is the source of the fading, and its enchantment wakes when it paints over a sitter’s original name. Orren used it once on a practice canvas, then hid it; he did not start the current curse.",
+      "twist": "The cabinet door swings shut by itself, but the black brush has already been wrapped in a tea towel. Moth sits on the towel like a furry paperweight, blinks once, and refuses to move until someone promises her a ribbon.",
+      "vote": {
+        "question": "What should the friends do with the brush tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Wrap it safely and carry it to Tamsin’s colour stall at dawn",
+            "outcome": "The group agrees to test a restoration wash with someone who knows pigments.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Orren to explain his practice-canvas experiment",
+            "outcome": "Orren admits what he did and apologises; the honesty steadies the group.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Pip perform a dramatic exorcism with a cocoa whisk",
+            "outcome": "Pip’s whisk squeaks ominously, the brush stays cursed, and everyone gets a laugh.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Colour-Seller’s Cure",
+      "zone": "market",
+      "locationName": "Tamsin’s Lantern-Lit Colour Stall",
+      "ambience": "fog",
+      "event": "The village market is half-hidden in blue fog, but Tamsin’s stall shines with lanterns and glass jars like a little island of colour. The cursed brush shivers beneath its tea towel as the stall’s signs clack in the wind; Tamsin sets out three pigment pots and says, “We can bring one portrait back. Let’s begin with the first face that asked.”",
+      "recap": "In the attic, the friends reached the cabinet, searched among its boards, and heard three accounts about the brush. Moth settled on its tea-towel wrapping as the group prepared to seek help with the colours.",
+      "goal": "Prepare a restoration wash and draw the details the friends want the first portrait to remember.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Mix the First Restoration Wash",
+          "kind": "mix",
+          "story": "Tamsin lays out pigments on a felt mat while lantern flames glow through the mist. Her clue is precise, and the tempting jars are there mostly because she enjoys watching people guess.",
+          "instructions": "Choose the pigments that match the first portrait’s remembered details, one jar per detail. Select those and no decoys to make the wash.",
+          "winText": "Mix the true restoration wash with no decoy jars.",
+          "scale2": "For two players, mark the three correct jars with a faint glimmer and allow a second attempt.",
+          "scale6": "For six players, have small teams choose one ingredient each before the group locks in its final set; add one extra decoy jar.",
+          "meterReward": 14,
+          "why": "Tamsin’s colour stall is where the friends can bring together the pigments needed for a careful restoration attempt.",
+          "data": {
+            "prompt": "Tamsin’s recipe is exact: one pigment for each detail of Ilyra’s first portrait, nothing for colours the portrait never wore, and no glitter.",
+            "clue": "The first portrait shows a red scarf, a silver bell, and an evergreen sprig; match one pigment to each detail in that order.",
+            "ingredients": [
+              {
+                "name": "Scarlet lake pigment",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Silver mica pigment",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Evergreen sap pigment",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Moon-blue pigment",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Candle-ash black pigment",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "Rose-gold glitter",
+                "asset": "ornament",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw What the Portrait Remembers",
+          "kind": "sketch",
+          "story": "The first portrait’s details are faint, but not gone: the red scarf, a silver bell, and a little evergreen sprig still show through the grey. Tamsin asks the friends to draw those three things so she can guide the colours back.",
+          "instructions": "Draw the portrait’s missing red scarf, silver bell and evergreen sprig. Colour helps but isn’t required.",
+          "winText": "Draw a scarf, a bell, and an evergreen sprig clearly enough for the judge to recognise each.",
+          "scale2": "For two players, accept simpler shapes and show a faint outline of the three features.",
+          "scale6": "For six players, divide the canvas into three sections and let teams draw one feature each; use a shorter drawing timer.",
+          "meterReward": 12,
+          "why": "Drawing the first portrait’s remembered details gives the group a clear way to focus on what its faded colours once showed.",
+          "data": {
+            "subject": "The missing details of Ilyra Vell’s first portrait",
+            "features": [
+              "a long scarf wrapped around a person’s neck",
+              "a small silver handbell with a handle",
+              "a green evergreen sprig with several needles"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Catch the Restorative Paint",
+          "kind": "catch",
+          "story": "A gust rattles the market awnings, sending small paint pots tumbling down through the lantern light. Catch Tamsin’s pale restorative paint and dodge the cursed black ink; it splashes into a harmless, but very embarrassing, moustache.",
+          "instructions": "Catch the falling paint pots; dodge the black ink. Beat the clock.",
+          "winText": "Catch 12 restorative paint pots and avoid the black ink.",
+          "scale2": "For two players, slow the fall speed and provide 60 seconds.",
+          "scale6": "For six players, split into two catching lanes, add more falling items, and shorten the round to 45 seconds.",
+          "meterReward": 12,
+          "why": "At the stall, the friends need to keep the restorative paint safe amid a gusty flurry of tumbling pots.",
+          "data": {
+            "catchItem": "potion",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "Collect 2 Colour Shards: the first portrait’s wash uses scarlet, silver, and evergreen pigments in that order. The details to restore are Ilyra’s red scarf, silver bell, and evergreen sprig.",
+      "twist": "The wash restores Ilyra’s scarf to a vivid red, and the portrait’s painted eyes open. She points—not at the brush, but at the empty space where the twins’ hands should be, then mouths, “Together.” Tamsin’s lanterns all sway in the same direction, though the air is still.",
+      "vote": {
+        "question": "How should the friends prepare the restoration wash for tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep the three pigments in the portrait’s detail order",
+            "outcome": "Tamsin seals the wash in a labelled jar, ready for the full restoration.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Invite the weakened family members to watch from a cosy seat",
+            "outcome": "Mara and the twins feel included, and everyone shares the first hopeful laugh in days.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Pip add a pinch of his glitter for extra sparkle",
+            "outcome": "The wash becomes spectacularly shiny and slightly less useful; Pip insists it is festive.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Christmas Portrait Gathering",
+      "zone": "hall",
+      "locationName": "The Grand Gallery of Returning Faces",
+      "ambience": "aurora",
+      "event": "At dusk, the gallery’s candles burn with soft teal halos, and ribbons of aurora shimmer beyond the frosted windows. The friends carry the restored wash and wrapped brush to Ilyra’s portrait, while Mara, the twins, Orren, and Mrs. Bellweather gather beneath the frames. One by one, the portraits turn towards the room—not to accuse anyone, but to wait for the living voices they remember.",
+      "recap": "At Tamsin’s stall, the friends prepared a wash of scarlet, silver, and evergreen and worked from the details of Ilyra’s portrait. Its scarf brightened, and the painted eyes asked for togetherness.",
+      "goal": "Bring the household together in the gallery and welcome the portraits back into the Christmas gathering.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Portraits’ Candle Chime",
+          "kind": "sequence",
+          "story": "Each portrait answers a candle chime with a tiny spark of returning colour. The pattern grows as the friends call one another’s names, and the frames listen closely.",
+          "instructions": "Watch and repeat the growing sequence played by the candle chimes. Complete the required rounds to awaken the restored portraits.",
+          "winText": "Repeat the full growing chime pattern through five rounds.",
+          "scale2": "For two players, use four rounds and a slower sequence speed.",
+          "scale6": "For six players, have players take turns repeating one round each; use five rounds with a slightly faster playback.",
+          "meterReward": 16,
+          "why": "The gallery’s candle chimes give the friends a shared pattern to follow as the portraits turn towards the room.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Pulse of Colour",
+          "kind": "rhythm",
+          "story": "Mrs. Bellweather begins the family’s Christmas carol, and the sound travels through the gallery like warm light. The friends tap along, steady enough for every frame to find its place again.",
+          "instructions": "Tap in time with the named carol’s beat to send a steady pulse of colour through the portraits. Hit at least 12 of the 16 beats.",
+          "winText": "Tap accurately on at least 12 beats of “The Lanterns Are Home.”",
+          "scale2": "For two players, slow the tempo and require 10 accurate beats.",
+          "scale6": "For six players, split into two groups that take alternate beats; keep the 16-beat phrase but raise the tempo slightly.",
+          "meterReward": 16,
+          "why": "The household’s Christmas carol can carry a steady pulse of welcome through the candlelit gallery.",
+          "data": {
+            "song": "The Lanterns Are Home",
+            "beats": 16,
+            "required": 12,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Whole House",
+          "kind": "pitch",
+          "story": "The last portrait is still pale, and the brush’s black bristle curls like a question mark. The family asks the friends to speak—not a spell, but a welcome that reminds every painted face it belongs here.",
+          "instructions": "Toast the family back together, naming two+ details that make it theirs. Judged on warmth, welcome and detail.",
+          "winText": "Give a warm toast of at least 12 words that welcomes the family and mentions specific Christmas gathering details.",
+          "scale2": "For two players, accept a shared toast of at least eight words and give a little extra writing time.",
+          "scale6": "For six players, invite each player to contribute one phrase; the group assembles a toast of at least 12 words with a shorter timer.",
+          "meterReward": 18,
+          "why": "A toast lets the friends welcome the household together with the small Christmas details that make this gathering feel like home.",
+          "data": {
+            "prompt": "Welcome the family back to the Christmas gathering and help break the brush’s curse with a sincere toast.",
+            "criteria": "A heartfelt welcome to the family; at least two concrete details from their gathering, such as cocoa, the gift swap, the carol, the scarf, the bell, the evergreen sprig, or sharing the table; a friendly, hopeful tone.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Collect the final Colour Shard: the brush’s curse breaks when the portraits’ true details are restored and the family is welcomed together. The first portrait’s red scarf, silver bell, and evergreen sprig lead the way.",
+      "twist": "The black bristle dissolves into harmless flecks of soot that smell, impossibly, like cinnamon toast. Colour rushes through every frame; the family members stand up from their chairs, fully restored, and the portraits become ordinary paintings again—though Moth’s new crown portrait stays on the wall. Mrs. Bellweather calls everyone to the Christmas table before anyone can suggest more testing.",
+      "vote": {
+        "question": "How should everyone celebrate the portraits’ return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gather around the Christmas table for the planned feast",
+            "outcome": "The whole household celebrates together, with cocoa, plum pudding, and a cheerful gift swap.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Sing the family carol beneath the restored portraits",
+            "outcome": "The gallery glows as everyone joins the chorus, even Orren, who claims he is only checking the acoustics.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Hold a contest to see who can make Moth’s portrait look most regal",
+            "outcome": "Moth wins by doing absolutely nothing; the family laughs and brings her a ribbon.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Hearthlight at 70 or more, the friends restore every portrait and free the family from the fading enchantment. The black brush is sealed away, the Christmas feast begins on time, and the once-silent gallery fills with carols, warm laughter, and Moth’s self-satisfied purring.",
+    "softLoseText": "If Hearthlight is below 70, the friends still restore the family on Day 5, but the last colours return in a soft, sleepy glow. The feast starts late, the pudding is a little lopsided, and the friends promise to finish the gallery’s brighter restoration together after cocoa."
+  },
+  "rewards": [
+    "Colour-Shard Keepsake: a tiny glass shard that shifts from grey to aurora teal when the group is nearby.",
+    "Gloamglass Gallery frame set: portraits gain twinkling candle reflections and harmless, funny eye movements.",
+    "Moth’s Ribbon Crown: a cosmetic headpiece inspired by the cat’s fiercely guarded attic nest.",
+    "Candle-Chime emote: friends make a soft three-note chime and leave a brief trail of warm light."
+  ]
+}

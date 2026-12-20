@@ -1,0 +1,830 @@
+{
+  "id": 58,
+  "title": "The Blizzard Inn Guests",
+  "theme": "dark",
+  "tagline": "Five snowbound guests. One empty room. And a bell that rings from nowhere.",
+  "setting": {
+    "name": "The Blizzard Inn",
+    "description": "A crooked, many-windowed inn clings to the pass above Bellweather Lake. Frost feathers its windowpanes, lanterns sway on chains, and every draft smells faintly of pine smoke and orange peel. A blizzard has sealed the road just as a handful of friends arrive to celebrate Christmas together; now the innkeeper is missing, valuables have vanished, and something keeps tapping from behind the pantry wall."
+  },
+  "hook": "The front door of the Blizzard Inn closes behind you all by itself, and then, very politely, locks. It’s the first night of your Christmas gathering, the pass is snowed shut, and Mara Vell, the innkeeper, is nowhere to be found. The other guests insist they have never met one another, though their luggage tells a different story. A bell rings in the tower every time the storm goes quiet, and something keeps tapping from behind the pantry wall. Before Christmas Eve is out, find Mara, work out which guest isn’t what they seem, and turn that eerie bell into the loudest party invitation on the mountain.",
+  "premise": {
+    "who": "You and your friends have gathered to celebrate Christmas at the Blizzard Inn, a crooked, many-windowed refuge above Bellweather Lake. Then the blizzard seals the pass, the door shuts by itself, and your innkeeper is missing.",
+    "stakes": "If you fail, the inn’s guests may stay trapped in a chilly tangle of enchantments, and Christmas supper could become a very long wait beside the cold cocoa. Everyone can still be safe; the question is whether the celebration can be saved.",
+    "goal": "Over five days, follow the inn’s eerie clues, learn what has unsettled its guests, and bring everyone together again. There’s a mystery to untangle—and a Christmas party waiting on the other side."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A3A",
+    "accent": "#654A91",
+    "glow": "#77F3D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frostglass Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-lantern-keeper",
+      "name": "The Lantern Keeper",
+      "ability": "Once per day, ask the inn’s lanterns for a free hint on any activity; their flame leans towards the detail you missed.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like a nudge when a clue is hiding in plain sight.",
+      "storyRole": "You’re the Lantern Keeper: the friend who notices when a flame leans towards something worth a second look. In a draughty inn full of dim corners, your patient eye helps the group catch details that might otherwise slip away."
+    },
+    {
+      "id": "the-parlour-host",
+      "name": "The Parlour Host",
+      "ability": "Ask three extra NPC questions per day; even the most solemn guest eventually answers over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy talking to everyone and comparing stories.",
+      "storyRole": "You’re the Parlour Host, the friend who can coax a story from a guest with a warm mug and a well-timed question. With five guests and plenty of tangled recollections, your easy company helps the group compare what everyone says."
+    },
+    {
+      "id": "the-hearth-tender",
+      "name": "The Hearth Tender",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🧣",
+      "bestFor": "Players who want the group to recover after a chilly setback.",
+      "storyRole": "You’re the Hearth Tender, the friend who remembers that bravery works better after a breather. When the inn’s cold corridors and strange surprises wear on the group, you make room for comfort and courage alike."
+    },
+    {
+      "id": "the-scrapbook-keeper",
+      "name": "The Scrapbook Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, so your friends can inspect it later.",
+      "abilityKind": "snapshot",
+      "emoji": "📓",
+      "bestFor": "Players who like documenting details and building a case.",
+      "storyRole": "You’re the Scrapbook Keeper, the friend who saves the small details others might forget. As the group pieces together the Blizzard Inn’s story, your notes and snapshots give everyone a shared place to look back."
+    },
+    {
+      "id": "the-bell-ringer",
+      "name": "The Bell Ringer",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a quick ear, steady timing, or nimble hands.",
+      "storyRole": "You’re the Bell Ringer, the friend with a quick ear for a pattern and a steady hand to match. With a tower bell waiting somewhere in the inn’s story, rhythm could matter as much as nerve."
+    },
+    {
+      "id": "the-snowpath-scout",
+      "name": "The Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra highlight in hidden-item searches.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy searching and exploring at their own pace.",
+      "storyRole": "You’re the Snowpath Scout, the friend who likes to look around one more corner before calling the search finished. Your careful eye and unhurried exploring suit a snowbound inn where small things can hide in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vell",
+      "name": "Mara Vell",
+      "title": "Innkeeper",
+      "personality": "Practical, warm, and stubbornly cheerful. She remembers everyone’s preferred cocoa and labels every spare key with a tiny painted mitten.",
+      "speechStyle": "Plainspoken, with a comforting “There we are” whenever a problem is solved. Sample: “Cocoa, two marshmallows, no skin on top—course I remember. There we are.”",
+      "knowledge": "Before she vanished, Mara noticed that one guest knew the staff-only pantry latch and kept asking when the tower bell was last tuned. Once awake, she will gossip warmly about every guest’s cocoa order, and swears you can judge a person by whether they stir clockwise.",
+      "secret": "She has been restoring the inn’s old signal bell as a surprise Christmas tradition for the guests.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Mara Vell keeps the Blizzard Inn running with an apron-pocket full of painted-mitten key tags and a steady “There we are” whenever a problem behaves. She’s the innkeeper who welcomed you and your friends for Christmas.",
+      "wants": "She wants every guest warm, fed, and supplied with their preferred cocoa, even when the weather has other plans.",
+      "look": {
+        "kind": "human",
+        "primary": "#426B72",
+        "secondary": "#E3B879",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "orin-quill",
+      "name": "Orin Quill",
+      "title": "The Clockmaker Guest",
+      "personality": "Meticulous and fussy about time, but secretly kind; he winds his pocket watch whenever he is nervous, and by now it is very, very wound.",
+      "speechStyle": "Precise little sentences. Sample: “A minute is a minute, even in a blizzard. That last one, however, was fifty-eight seconds. I intend to complain.”",
+      "knowledge": "He arrived first, at 4:10, and heard someone testing the tower bell after midnight. He can identify the three-note signal as an old inn service code.",
+      "secret": "He brought an unfinished clockwork ornament as a gift for Mara and is embarrassed by its lopsided face.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Orin Quill, the clockmaker among the guests, winds his pocket watch whenever he’s nervous, and since the storm began it has been wound very tightly indeed. He talks in tidy little sentences and believes, sincerely, that a minute is a minute, even in a blizzard.",
+      "wants": "He wants a peaceful Christmas and a little order, though the blizzard has made both rather difficult to schedule.",
+      "look": {
+        "kind": "human",
+        "primary": "#52658D",
+        "secondary": "#D6C9A9",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tamsin-reed",
+      "name": "Tamsin Reed",
+      "title": "The Travelling Naturalist",
+      "personality": "Curious, fearless about beetles, and very nervous about portraits whose eyes seem to follow her. Has picked up a frost beetle barehanded and then screamed at a painting of a duke.",
+      "speechStyle": "Fast, bright observations followed by “Not that I’m worried!” Sample: “Oh, a frost beetle! Gorgeous little thing. Is that painting looking at me? Not that I’m worried!”",
+      "knowledge": "She saw black ice chips by the luggage and noticed a single trail of deep boot prints leading towards the back steps. She’s quite sure the portrait on the landing has moved its eyebrows twice, and wants that on the record.",
+      "secret": "She has been collecting shed feathers for a Christmas wreath and has hidden them in her hat.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Tamsin Reed, the travelling naturalist, will pick up a frost beetle with her bare hands and then shriek at an oil painting of a duke. Her observations are quick and bright, and she adds “Not that I’m worried!” at exactly the moments when she very clearly is.",
+      "wants": "She wants to satisfy her curiosity about the wintry surroundings without letting a spooky-looking portrait spoil her Christmas cheer.",
+      "look": {
+        "kind": "human",
+        "primary": "#8E5E55",
+        "secondary": "#A9C5A4",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "pip-fen",
+      "name": "Pip Fen",
+      "title": "The Bellweather Post Runner",
+      "personality": "Cheerful, nosy, and convinced every mystery improves with a biscuit. Keeps biscuits in every pocket, sorted by flavour.",
+      "speechStyle": "Lots of “Well, butter my boots!” and dramatic whispers. Sample: “Well, butter my boots! A secret passage? Here, have a biscuit—ginger, left pocket—this needs proper thinking.”",
+      "knowledge": "The guest book records Pip’s arrival at 5:25. Pip remembers the pantry door opening after the last guest arrived, though everyone claimed to be in the dining hall. Pip also knows the post round gossip: Orin once mended the village clock for free and then sent a strongly worded letter about how it had been treated.",
+      "secret": "Pip has been carrying a Christmas card from Mara to the village and forgot to deliver it before the storm.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Fen runs the Bellweather post and is snowed in like everyone else, which Pip seems to be enjoying a great deal. Pip has a biscuit in every pocket, sorted by flavour, a weakness for dramatic whispers, and a “Well, butter my boots!” for every surprise.",
+      "wants": "Pip wants Christmas to include good company, a warm seat, and—if possible—something mysterious to talk about over a biscuit.",
+      "look": {
+        "kind": "human",
+        "primary": "#C56C3B",
+        "secondary": "#F0D58C",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nell-sable",
+      "name": "Nell Sable",
+      "title": "The Velvet-Voiced Singer",
+      "personality": "Elegant, theatrical, and unexpectedly good at fixing squeaky hinges; carries a tiny oilcan in her glove.",
+      "speechStyle": "Speaks as though every sentence is a line in a play, and calls everyone “dear audience.” Sample: “Act one, dear audience: a door that shuts itself. How thrilling. How… unrehearsed.”",
+      "knowledge": "The guest book puts her arrival at 6:05. She heard the tower’s three-note pattern from the kitchen and recognised the final note as a signal to open a service passage. She becomes wistful and changes the subject if anyone asks whether she has stayed at the inn before.",
+      "secret": "She is secretly rehearsing a silly song about the inn’s drafty windows for the Christmas party.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Nell Sable, the velvet-voiced singer, speaks to any room as if it were an audience, and there is a tiny oilcan tucked in her glove for squeaky hinges. She is spending the stormbound Christmas at the inn along with everyone else.",
+      "wants": "She wants a Christmas with a little drama, a little music, and an audience willing to appreciate both.",
+      "look": {
+        "kind": "human",
+        "primary": "#5D4774",
+        "secondary": "#D7C0D9",
+        "accessory": "crown"
+      }
+    },
+    {
+      "id": "moth",
+      "name": "Moth",
+      "title": "The Inn’s Extremely Opinionated Cat",
+      "personality": "A plush-looking grey cat who judges every lap, steals warm mittens, and is braver than anyone about the cellar. Has never once been in the wrong, in her own estimation.",
+      "speechStyle": "A long, pointed meow; a shorter meow meaning “you’re wrong”; and a purr like a tiny kettle. Sample: “Mrrrraaow.” (Long, pointed. You are in Moth’s chair.)",
+      "knowledge": "Moth keeps returning to the pantry rug and batting at one loose floorboard. Its paws leave no black-ice grit.",
+      "secret": "Moth has been sleeping in the empty guest room because it is the warmest room in the inn.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Moth is the Blizzard Inn’s plush grey cat, a stern judge of laps and a determined thief of warm mittens. She has three meows: one long and pointed, one that means “you’re wrong”, and a purr like a very small kettle.",
+      "wants": "Moth wants the warmest spot, the softest mitten, and for everyone to understand that the cat’s opinions are final.",
+      "look": {
+        "kind": "animal",
+        "primary": "#777A8E",
+        "secondary": "#D5D7E1",
+        "accessory": "none",
+        "species": "cat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Prankster",
+    "pranks": [
+      "Swap two guests’ cocoa mugs for identical mugs with tiny paper moustaches stuck on them.",
+      "Leave a mitten-shaped snowprint on the inside of a frosted window.",
+      "Make Moth’s toy mouse appear to be wearing a paper crown.",
+      "Turn the guest book upside down and claim it is written in “ceiling script.”",
+      "Hang a jingle bell on a chair so it rings whenever someone sits down."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Room",
+      "zone": "cottage",
+      "locationName": "The Blizzard Inn’s Darkened Entrance Hall",
+      "ambience": "blizzard",
+      "event": "The inn door slams behind you, and the latch freezes with a sound like a spoon in a teacup. Five guests stand in the entrance hall, snow on their shoulders and steam curling from their mugs, but the innkeeper’s office is empty. On the front door, frost has gathered into strange, jumbled words.",
+      "goal": "Explore the darkened entrance hall, find out why the innkeeper is missing, and follow the first clue wherever it leads.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Frost on the Door",
+          "kind": "cipher",
+          "story": "A message is scratched into the frost on the inn door, its letters shining pale green whenever the lanterns sway.",
+          "instructions": "Decode the scrambled message using the cipher shown by the activity. Work together to enter the original words.",
+          "winText": "Win by decoding the frost message on the door.",
+          "scale2": "For two players, the cipher shows one gentle letter hint after the first attempt.",
+          "scale6": "For six players, split into pairs to decode separate word chunks; the timer is shorter.",
+          "meterReward": 10,
+          "why": "The frost-written message is the first sign that the inn itself has something to tell you.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CHECK THE EMPTY ROOM",
+            "hint": "Read each word from its last letter to its first."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Mara’s Office",
+          "kind": "hidden",
+          "story": "Mara’s office smells of cedar, orange peel, and a cocoa mug gone cold. Papers lie scattered around a little brass key that seems to have vanished beneath the clutter.",
+          "instructions": "Search the office scene for the named objects: key, note, book, mitten, and candle. Find at least four.",
+          "winText": "Win by finding at least four of the hidden objects.",
+          "scale2": "For two players, reveal one item location after a short search and allow extra time.",
+          "scale6": "For six players, split the room into search zones and add two extra decorative objects; use a shorter timer.",
+          "meterReward": 10,
+          "why": "Mara’s office is where the group can search among the ordinary traces she left behind.",
+          "data": {
+            "room": "Mara’s office: a cluttered desk, coat hooks, stacked ledgers, and a frosted window.",
+            "items": [
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "torn note",
+                "asset": "note"
+              },
+              {
+                "name": "guest ledger",
+                "asset": "book"
+              },
+              {
+                "name": "wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "stubby candle",
+                "asset": "candle"
+              },
+              {
+                "name": "glass ornament",
+                "asset": "ornament"
+              }
+            ],
+            "required": 4
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Stranger’s Riddle",
+          "kind": "riddle",
+          "story": "A stranger in a buttoned-up coat blocks the empty room’s door with a grin. “No guest has slept here,” they say, “but someone’s been keeping it warm.”",
+          "instructions": "Read the riddle and type the best answer. The answer is a place in the inn.",
+          "winText": "Win by naming the room the riddle describes.",
+          "scale2": "For two players, the riddle offers a gentle hint after one wrong answer.",
+          "scale6": "For six players, each player suggests one answer, then the group chooses together.",
+          "meterReward": 8,
+          "why": "A stranger’s riddle points the group towards the room at the heart of the inn’s first mystery.",
+          "data": {
+            "riddle": "No pillow, no bed, yet I hide a key; flour dusts my floor, and Moth watches me. What room am I?",
+            "answer": "pantry",
+            "accept": [
+              "pantry",
+              "the pantry",
+              "food cupboard",
+              "store room",
+              "storeroom",
+              "larder",
+              "the larder"
+            ],
+            "hint": "Think of the room where the inn keeps flour, jars, and spare food."
+          }
+        }
+      ],
+      "clue": "The empty room is the pantry: a guest-room key has been hidden beneath the pantry rug, and the torn note reads, “Not the cellar—until the bell gives three.” Someone knew about the inn’s secret service passages.",
+      "twist": "A bell rings once from the tower, though its rope hangs perfectly still. Five reflections stand in the office window. Then, slowly, a sixth leans in from the dark behind them, as if it wants a better look at you.",
+      "vote": {
+        "question": "How should the friends spend their first evening?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Search the pantry together",
+            "outcome": "The group checks the shelves, finds a warm patch in the floor, and gains confidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask each guest to tell their arrival story",
+            "outcome": "The stories do not quite line up, but everyone gets cocoa and a chance to listen.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Declare the cat the chief suspect",
+            "outcome": "Moth receives a paper badge, steals it immediately, and the room laughs despite itself.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Bootprints on the Ice",
+      "zone": "lake",
+      "locationName": "Bellweather Lake’s Luggage Landing",
+      "ambience": "fog",
+      "event": "Morning arrives as a blue blur beyond the windows. At the frozen lake’s luggage landing, silver trinkets have spilled from an open trunk, and black ice glitters among them like pepper on a plate. Tamsin points out bootprints leading away from the mess—some deep, some light, and one set that seems to walk backward.",
+      "recap": "The Blizzard Inn shut its own front door on you. Frost on the glass spelled out an order to check the empty room, Mara’s office gave up its hidden bits and pieces, and a stranger in a buttoned-up coat asked a riddle about a room that nobody sleeps in but somebody keeps warm. Then the bell rang with no one at the rope, and a sixth reflection leaned into the window.",
+      "goal": "Examine the luggage landing and its scattered keepsakes to learn what the tracks and belongings can tell you.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Trinkets in the Squall",
+          "kind": "catch",
+          "story": "The storm tosses little silver objects across the lakeshore while brittle black-ice shards whirl between them.",
+          "instructions": "Catch silver ornaments and avoid black-ice shards. Reach the target number before time runs out.",
+          "winText": "Win by catching 12 silver ornaments in 45 seconds without catching black ice.",
+          "scale2": "For two players, lower the target to 8 and add 20 seconds.",
+          "scale6": "For six players, split into three pairs; raise the target to 18 and shorten the timer to 35 seconds.",
+          "meterReward": 12,
+          "why": "The squall is scattering belongings across the landing, so the group must gather what the storm has tossed about.",
+          "data": {
+            "catchItem": "ornament",
+            "avoidItem": "shard",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Luggage and Keepsakes",
+          "kind": "match",
+          "story": "The recovered trinkets belong to the guests, but the luggage tags have blown into a heap. Match each keepsake to the person whose belongings explain it.",
+          "instructions": "Drag each clue to its uniquely matching guest. Match all six pairs.",
+          "winText": "Win by matching every keepsake to the correct guest.",
+          "scale2": "For two players, show two pairs at a time and allow an extra minute.",
+          "scale6": "For six players, each player handles one pair; add two decoy keepsakes and shorten the timer.",
+          "meterReward": 10,
+          "why": "Matching keepsakes to their owners helps the friends make sense of whose luggage is caught up in the scene.",
+          "data": {
+            "theme": "Guests’ keepsakes and the details that identify their owners",
+            "pairs": [
+              {
+                "a": "pocket watch",
+                "b": "Orin Quill"
+              },
+              {
+                "a": "feather collection",
+                "b": "Tamsin Reed"
+              },
+              {
+                "a": "unposted Christmas card",
+                "b": "Pip Fen"
+              },
+              {
+                "a": "music score",
+                "b": "Nell Sable"
+              },
+              {
+                "a": "painted mitten key tag",
+                "b": "Mara Vell"
+              },
+              {
+                "a": "woolly cat toy",
+                "b": "Moth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Prints in the Snow",
+          "kind": "count",
+          "story": "Tamsin crouches beside the luggage, then pulls back when the prints seem to turn towards her. “Not worried,” she says, very much worried.",
+          "instructions": "Count every bootprint pressed into the snow around the spilled valuables. Ignore the pawprints.",
+          "winText": "Win by entering the exact number of bootprints.",
+          "scale2": "For two players, highlight the pawprints in a different outline and allow extra time.",
+          "scale6": "For six players, split the scene into three sections; add more decorative tracks and shorten the timer.",
+          "meterReward": 8,
+          "why": "The tracks in the snow may show where people went after the valuables were scattered.",
+          "data": {
+            "asset": "boot",
+            "decoy": "pawprint",
+            "question": "How many bootprints are pressed into the snow around the scattered valuables?",
+            "answer": 30
+          }
+        }
+      ],
+      "clue": "Three sets of bootprints approach the luggage, but only two leave it. One leaving trail has the same narrow heel mark as the boots shown beside Nell’s trunk; black-ice grit is caught in that tread. The other leaving trail belongs to Pip.",
+      "twist": "That evening, a silver locket disappears from Nell’s room. A smear of black ice glints beneath the pantry door, and a cheerful voice from the dining hall announces, “Nothing to see here, dear audience!”",
+      "vote": {
+        "question": "What should the group do about the missing locket?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep a shared list of everyone’s belongings",
+            "outcome": "A neat inventory calms the room, though Orin insists it should be alphabetised.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Interview each guest privately, then compare notes",
+            "outcome": "The group hears small contradictions without accusing anyone too soon.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Stage a dramatic locket hunt with Moth as detective",
+            "outcome": "Moth finds a biscuit crumb, wears a ribbon badge, and ignores the locket entirely.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Guest Book Knows",
+      "zone": "hall",
+      "locationName": "The Candlelit Dining Hall",
+      "ambience": "night",
+      "event": "The dining hall glows with candles in green glass cups, and the guest book sits open beside a plate of ginger biscuits. Each guest repeats an alibi, but the ink in the book is older—and more patient—than any of them. A draft flips the pages to a line someone tried to scratch out.",
+      "recap": "Down at the lake’s luggage landing the friends grabbed silver trinkets out of the squall, matched every keepsake to its owner and counted bootprints that seemed to turn round and look at Tamsin. By evening a locket had gone from Nell’s room, black ice glittered under the pantry door, and a voice from the dining hall said, “Nothing to see here, dear audience!”",
+      "goal": "Compare the guests’ accounts with the guest book and sort the recorded arrivals into a clear order.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Cross-Check the Ledger",
+          "kind": "quiz",
+          "story": "The guests’ claims must be checked against the arrival times and details already written in the guest book: Orin Quill 4:10, Tamsin Reed 4:40, Pip Fen 5:25, Nell Sable 6:05.",
+          "instructions": "Answer using the guest-book arrival times, the luggage landing clues and the pantry note.",
+          "winText": "Win by answering at least three of the four questions correctly.",
+          "scale2": "For two players, reduce the pass requirement to two correct answers.",
+          "scale6": "For six players, assign one question to each pair and compare answers; keep the same pass requirement.",
+          "meterReward": 12,
+          "why": "The ledger offers a written record the friends can compare with what they have heard so far.",
+          "data": {
+            "questions": [
+              {
+                "q": "Who arrived first, according to the guest book?",
+                "options": [
+                  "Orin Quill",
+                  "Tamsin Reed",
+                  "Pip Fen",
+                  "Nell Sable"
+                ],
+                "answer": 0,
+                "explain": "Orin signed in at 4:10, the earliest recorded time."
+              },
+              {
+                "q": "Who arrived at 6:05?",
+                "options": [
+                  "Pip Fen",
+                  "Nell Sable",
+                  "Mara Vell",
+                  "Tamsin Reed"
+                ],
+                "answer": 1,
+                "explain": "Nell’s guest-book entry is marked 6:05."
+              },
+              {
+                "q": "Which guest’s boots had black-ice grit in the heel tread?",
+                "options": [
+                  "Orin",
+                  "Mara",
+                  "Nell",
+                  "Pip"
+                ],
+                "answer": 2,
+                "explain": "The narrow heel mark and black-ice grit matched the boots beside Nell’s trunk."
+              },
+              {
+                "q": "What did the note say must happen before the cellar could be opened?",
+                "options": [
+                  "The lantern must go out",
+                  "The bell must give three notes",
+                  "The lake must thaw",
+                  "Moth must find a key"
+                ],
+                "answer": 1,
+                "explain": "The torn note reads, “Not the cellar—until the bell gives three.”"
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "One Alibi Rings False",
+          "kind": "fib",
+          "story": "Each guest repeats where they were when the locket vanished. One claim conflicts with the guest book and the prints by the luggage landing.",
+          "instructions": "Read the four statements and identify the one lie. Use the guest-book arrival times and the bootprint clue.",
+          "winText": "Win by selecting the one alibi that the evidence contradicts.",
+          "scale2": "For two players, reveal the arrival order beside the statements.",
+          "scale6": "For six players, split into two groups and have each group defend its choice before voting.",
+          "meterReward": 14,
+          "why": "When each guest repeats an alibi, the group needs to weigh the claims against the clues already gathered.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Orin Quill",
+                "statement": "I was in the dining hall winding my watch. I arrived before anyone else.",
+                "isLie": false
+              },
+              {
+                "name": "Tamsin Reed",
+                "statement": "I was at the lakeshore looking at the prints. I saw no one leave the luggage.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Fen",
+                "statement": "I was sorting the post by the fire. My boots are broad and leave a square heel.",
+                "isLie": false
+              },
+              {
+                "name": "Nell Sable",
+                "statement": "I arrived after Pip, and I never went near the lake or the pantry.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The guest book records Nell arriving at 6:05, after Pip at 5:25, so that part is true; the lie is her claim that she never went near the lake or pantry. Her narrow heel left the black-ice trail from the luggage, and the pantry door was opened after the guests gathered."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Arrivals in Order",
+          "kind": "sort",
+          "story": "Orin smooths the guest book’s curled page with a spoon. “A minute is a minute,” he says, even though the ink has started to shimmer.",
+          "instructions": "Drag the guest names into the order they arrived, earliest to latest, using the times written in the guest book.",
+          "winText": "Win by placing all four guests in their recorded arrival order.",
+          "scale2": "For two players, show the arrival times beside each name and allow more time.",
+          "scale6": "For six players, each player places one entry; add two blank decoys and use a shorter timer.",
+          "meterReward": 10,
+          "why": "Putting the arrivals in order gives the friends a clearer timeline to use as they compare stories.",
+          "data": {
+            "prompt": "Put the recorded arrivals in order from earliest to latest.",
+            "items": [
+              "Orin Quill — 4:10",
+              "Tamsin Reed — 4:40",
+              "Pip Fen — 5:25",
+              "Nell Sable — 6:05"
+            ]
+          }
+        }
+      ],
+      "clue": "Nell’s alibi is the only one contradicted by physical evidence: her heel mark leads from the valuables to the pantry. In the guest book, Mara’s careful hand adds a final note: “Nell asked how to make a duplicate staff key.”",
+      "twist": "A candle gutters and the guest book shuts by itself. From somewhere under the pantry floor, a muffled voice calls, “There we are—still here!”",
+      "vote": {
+        "question": "How should the friends respond to the guest-book evidence?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Nell to explain the key and the bootprints",
+            "outcome": "Nell smiles too brightly and asks for a song first; everyone notices the delay.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Quietly search the pantry for a hidden entrance",
+            "outcome": "The group finds a loose rug and a cold draft, but waits to open the passage safely.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Put the guest book in a tiny witness chair",
+            "outcome": "Pip gives the book a biscuit and asks it to testify. The mood lightens, if not the mystery.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Below the Pantry",
+      "zone": "cottage",
+      "locationName": "The Hidden Cellar Beneath the Pantry",
+      "ambience": "fog",
+      "event": "The pantry rug lifts to reveal a narrow stair with frost on the underside of every step. Below, old passage tiles click and slide beneath your boots; somewhere behind the wall, a kettle gives a lonely little whistle. A lantern swings over the cellar floor, lighting a locked room and a neatly folded apron.",
+      "recap": "In the candlelit dining hall the friends checked every alibi against the guest book, sorted the arrivals by the minute and caught the one that couldn’t be true. Then a candle guttered, the book snapped shut on its own, and a muffled voice called up from under the pantry floor: “There we are—still here!”",
+      "goal": "Find a safe way through the cellar passages and prepare to reach the person hidden below the pantry.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Service Passage",
+          "kind": "route",
+          "story": "The cellar’s old route tiles have slipped out of place, leaving the pantry stairs disconnected from the locked room below.",
+          "instructions": "Rotate or slide the path tiles to connect the pantry stairs to the locked room. Keep the path continuous from the start to the destination.",
+          "winText": "Win by making one continuous route from Pantry Stairs to Locked Room.",
+          "scale2": "For two players, use a 4-by-4 board and begin with two tiles correctly aligned.",
+          "scale6": "For six players, use a 5-by-5 board and add a short timer; split the group into route planners and tile movers.",
+          "meterReward": 15,
+          "why": "The old service passage is the group’s way through the cellar, where a locked room waits beyond the tiles.",
+          "data": {
+            "gridSize": 4,
+            "from": "Pantry Stairs",
+            "to": "Locked Room"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Key Under the Snow",
+          "kind": "dig",
+          "story": "A drift of cellar dust and fallen plaster covers the floor. Something brass glimmers underneath, while harmless enchanted ice patches sparkle like blue sugar.",
+          "instructions": "Tap the snow-covered tiles to find the hidden key. Avoid the enchanted ice hazards and uncover the treasure.",
+          "winText": "Win by uncovering the key.",
+          "scale2": "For two players, reduce hazards to three and highlight one safe tile.",
+          "scale6": "For six players, add two hazards and let teams search separate halves of the grid.",
+          "meterReward": 12,
+          "why": "Something brass glimmers under the cellar covering, and a key could help the friends reach what lies ahead.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Mara’s painted-mitten key",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Wake-Up Cocoa",
+          "kind": "mix",
+          "story": "A note beside the locked room explains that Mara has been enchanted into a deep, peaceful sleep—not harmed. The cellar cupboard holds tempting jars, but only two ingredients make the warming antidote.",
+          "instructions": "Choose the ingredients named by the note’s clues. Select the two correct ingredients from the options; the others are decoys.",
+          "winText": "Win by choosing exactly the two ingredients the note describes.",
+          "scale2": "For two players, remove one decoy ingredient and read the note aloud again.",
+          "scale6": "For six players, divide into two teams and have each team explain its ingredient choices before selecting.",
+          "meterReward": 15,
+          "why": "The warming drink is needed to help someone in the locked room wake from an enchanted sleep.",
+          "data": {
+            "prompt": "The note says: “Use one warming root and one spoonful made by bees. No bitter leaf, no snow-sugar, and no berry syrup.”",
+            "clue": "A warming root is ginger; the thing made by bees is honey.",
+            "ingredients": [
+              {
+                "name": "ginger",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "honey",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "bitter leaf",
+                "asset": "rune",
+                "correct": false
+              },
+              {
+                "name": "snow-sugar",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "berry syrup",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "cinnamon",
+                "asset": "candle",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The locked room contains Mara, sleeping peacefully beneath a blanket, and the guest-book page she was trying to protect. She wakes after the warming drink and confirms that Nell borrowed her staff key, copied the tower signal, and locked her away to keep the inn’s old bell from revealing the hidden cellar.",
+      "twist": "Mara remembers that the cellar’s enchantment will loosen only when the tower bell repeats its three-note pattern. Nell has taken the bell rope and gone upstairs, but left behind one of her music scores—marked with the same three notes.",
+      "vote": {
+        "question": "How should the friends prepare for the tower?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring Mara, the score, and the matching key together",
+            "outcome": "Mara feels steadier, and the group has the proof and tools to face Nell.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Mara rest while the friends go together",
+            "outcome": "Mara agrees to stay warm by the hearth and gives everyone a reassuring wave.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Challenge the tower with a loud chorus",
+            "outcome": "The group rehearses an off-key Christmas song; Moth meows on the wrong beat, but everyone laughs.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Three Notes and a Christmas Party",
+      "zone": "tower",
+      "locationName": "The Wind-Battered Bell Tower",
+      "ambience": "aurora",
+      "event": "Green and violet light ripples over the tower windows as the blizzard finally loosens its grip. Nell stands beside the bell rope, her borrowed staff key shining in her hand; the strange sixth reflection from the first night was hers, watching from behind the glass. Mara is safe below, and the whole inn waits for the true three-note signal that will break the enchantment.",
+      "recap": "Under the pantry, the friends pieced together the slipped service passage, dug a brass key out of the plaster dust and mixed a cocoa strong enough to wake the person sleeping there. It was Mara, safe and drowsy, who explained the bell’s three notes. Upstairs, someone had already taken the rope.",
+      "goal": "Reach the bell rope, make your case, and bring the inn’s three-note signal into the Christmas celebration.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Inn’s Three-Note Signal",
+          "kind": "sequence",
+          "story": "Mara recalls the pattern Nell used to signal the hidden passage. The bell’s notes shimmer in the air like little green stars.",
+          "instructions": "Listen to the growing pattern played on the bells, then repeat it in the same order. Complete all rounds.",
+          "winText": "Win by repeating the pattern through five rounds.",
+          "scale2": "For two players, begin with a two-note pattern and allow one replay per round.",
+          "scale6": "For six players, each player repeats one round in turn; use a shorter pause between rounds.",
+          "meterReward": 18,
+          "why": "The tower’s bell pattern is tied to the inn’s strange enchantment, so the group needs to learn its notes.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Case Against Nell",
+          "kind": "pitch",
+          "story": "Nell lowers the rope, still poised like a performer awaiting applause. The friends have one chance to explain how the clues fit before she can start another enchantment.",
+          "instructions": "Name the impostor with two+ clues: the guest book or bootprints, plus the cellar revelation.",
+          "winText": "Win with a short, understandable case identifying Nell Sable and at least two clues that point to her.",
+          "scale2": "For two players, allow a shared statement and a checklist of the three evidence categories.",
+          "scale6": "For six players, let each friend contribute one sentence, then combine them into one case.",
+          "meterReward": 15,
+          "why": "The friends must put their evidence into words before Nell can act again.",
+          "data": {
+            "prompt": "Tell Nell who you believe she is and explain how you know.",
+            "criteria": "Name Nell Sable as the impostor; mention at least two of: her bootprints and black-ice grit, the guest-book clue about a copied staff key, the false alibi, Mara’s confirmation, or the three-note signal.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Bell Rope Maze",
+          "kind": "maze",
+          "story": "The tower’s service passages twist around the bell frame, with little windows showing the snow finally thinning over the lake. The bell rope waits at the far end, just above a nest of soft wool scarves.",
+          "instructions": "Walk through the maze to reach the bell rope. Follow the open passages and avoid the harmless enchanted loops that gently turn you around.",
+          "winText": "Win by reaching the bell rope and ringing the three-note signal.",
+          "scale2": "For two players, use a 7-by-7 maze and reveal one safe turn.",
+          "scale6": "For six players, use a 9-by-9 maze and let teammates call directions from the map.",
+          "meterReward": 18,
+          "why": "The bell rope waits beyond the tower’s service passages, and reaching it will let the group finish what they came to do.",
+          "data": {
+            "size": 9,
+            "goalName": "Bell Rope",
+            "goalAsset": "bell"
+          }
+        }
+      ],
+      "clue": "Nell admits she posed as a guest to take Mara’s staff key and keep the innkeeper out of the way while she searched for the bell’s hidden passage. She was snowed in at this inn as a little girl and heard the old bell ring once, and she has longed to hear it again ever since. She never meant to hurt anyone. The sleeping spell was only meant to last until the storm passed, but it spread through the inn. Mara’s signal and the friends’ proof break it completely.",
+      "twist": "The bell rings three clear notes and every locked door in the inn opens with a courteous little click. Then Pip goes pale and pulls a crumpled envelope out of the biscuit pocket: a card from Mara that should have been delivered before the storm. It invites every guest to the restoring of the old inn bell, at midnight on Christmas Eve. Nell only had to wait one more night. She laughs until she cries, and Mara hands her the rope. And the empty room that somebody had kept warm? Moth has been sleeping in it all week.",
+      "vote": {
+        "question": "How should the friends welcome everyone back to the inn?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Host a candlelit Christmas supper with Mara",
+            "outcome": "The whole group gathers around the long table for cocoa, ginger biscuits, and a toast to friends who stick together.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Nell direct a ridiculous mystery play",
+            "outcome": "Nell casts Moth as the detective; Moth refuses the script and receives the loudest applause.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Ring the bell again for a snow-dance",
+            "outcome": "The guests dance in the courtyard while soft flakes sparkle in the lantern light.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The three-note signal rolls through the Blizzard Inn and the last of the enchantment melts into harmless ribbons of blue light. Mara is safe, Nell rings the bell she has waited half her life to hear, and Orin shyly gives Mara a clockwork ornament with a lopsided face that she calls perfect. The friends celebrate in the warm dining hall while Moth naps on the guest book like a very small, very smug detective.",
+    "softLoseText": "The mystery is still solved and everyone is safe, but the bell’s last note comes out as a comic little squeak. Mara opens the inn anyway, and the friends celebrate with cocoa and lopsided decorations. Nell promises, in her finest stage voice, to help tune the bell together next year."
+  },
+  "rewards": [
+    "Frostglass Lantern — a hand-held lantern with a soft teal glow and tiny drifting snow motes.",
+    "Moth’s Detective Badge — a paper-gold cat badge that occasionally tilts sideways.",
+    "Blizzard Inn Guest Scarf — a deep-blue scarf embroidered with three silver bell notes.",
+    "The Empty Room Portrait — a framed group picture where a harmless sixth reflection winks from the window.",
+    "Bellweather Cocoa Mug — a steaming mug with a painted mitten handle."
+  ]
+}

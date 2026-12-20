@@ -1,0 +1,836 @@
+{
+  "id": 77,
+  "title": "The Lighthouse in the Snow",
+  "theme": "dark",
+  "tagline": "A circle of friends, one impossible lighthouse, and a beam that remembers everyone’s name.",
+  "setting": {
+    "name": "Glimmermere",
+    "description": "A lakeside village where friends gather for a candlelit Christmas week of shared food, handmade decorations, and an exuberantly competitive gift swap. Beyond the frozen lake, a lighthouse has appeared in a field of snow—its windows glowing teal, its brass trim furred with frost, and its beam sweeping the pines as if searching for someone."
+  },
+  "hook": "On the first night of the friends’ Christmas gathering, a lighthouse stands where yesterday there was only snow. Its beam passes over the village, and one by one, familiar faces go quiet, their eyes reflecting the same cold blue light. They are not hurt, but they are enchanted—lost in a still, dreamlike sleep that no cocoa, bell, or name can quite break. The keeper’s scattered logbook hints that the lighthouse is a memory made solid, and that the friends must reach its lamp before Christmas morning to bring everyone home.",
+  "premise": {
+    "who": "You and your friends have gathered in Glimmermere for a candlelit Christmas week of shared food, handmade decorations, and a fiercely contested gift swap. Then a teal-lit lighthouse appears in the snowfield, and its sweeping beam enchants familiar faces into a quiet, dreamlike sleep.",
+    "stakes": "If you cannot bring everyone safely back before Christmas morning, your gathering may be missing some of its most important guests—and Glimmermere will face a very chilly, very sleepy holiday. Nobody is hurt, but the enchantment is stubborn.",
+    "goal": "Over five days, follow the lighthouse’s trail through snow, pines, market, and tower, piecing together its logbook and finding a way to bring its keeper and your enchanted friends home."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A3B",
+    "accent": "#386B83",
+    "glow": "#8FFFE0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Logbook Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once per day, ask the glow in a clue to reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Players who like solving mysteries and helping the group get unstuck.",
+      "storyRole": "You’re the Lamplighter, the friend who notices how a glow falls across a clue and asks what it might be showing. Your knack matters in a tower where light can be more than decoration."
+    },
+    {
+      "id": "village-listener",
+      "name": "Village Listener",
+      "ability": "Once per day, draw out three extra NPC questions from the hush around the village.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy talking to characters and gathering testimony.",
+      "storyRole": "You’re the Village Listener, the friend who can make a quiet room feel safe enough for people to speak. Your ear for small worries matters when the village has grown unusually hush-hush."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who like keeping the group’s spirits up.",
+      "storyRole": "You’re the Cocoa Keeper, the friend who remembers that courage sometimes begins with a warm mug and a moment to breathe. Your cosy steadiness matters when the winter dark feels a little too attentive."
+    },
+    {
+      "id": "memory-mender",
+      "name": "Memory Mender",
+      "ability": "Pin a private note or photo of any clue to the shared board, so no detail slips away.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who enjoy tracking clues and making connections.",
+      "storyRole": "You’re the Memory Mender, the friend who saves the details everyone else is too busy to notice. Your careful notes matter when scattered pages and strange events need to be held together."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the Hearthlight reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who like timing, patterns, and a satisfying beat.",
+      "storyRole": "You’re the Bell Ringer, the friend with a feel for patterns, beats, and the right moment to chime in. Your sense of rhythm matters when the lighthouse’s pulses thread through the night."
+    },
+    {
+      "id": "snow-scout",
+      "name": "Snow Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching carefully and spotting what others miss.",
+      "storyRole": "You’re the Snow Scout, the friend who spots a useful track in a field that seems to contain nothing but snow. Your patient eye matters when the next clue may be hiding in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-venn",
+      "name": "Mara Venn",
+      "title": "Keeper of the Far Lantern",
+      "personality": "Gentle, absent-minded, and quietly devoted to the friends who visit Glimmermere every Christmas.",
+      "speechStyle": "Softly poetic; begins observations with “The light has a way…”",
+      "knowledge": "She knows the lighthouse appeared with its logbook scattered, and that its beam began sweeping the village after the clock struck midnight.",
+      "secret": "She was once the lighthouse’s keeper in a recurring winter dream, and has been afraid to admit that the beam feels familiar.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Mara Venn, Keeper of the Far Lantern, speaks softly in little poems, often beginning, “The light has a way…” She has shared Glimmermere’s Christmas gatherings with you for years.",
+      "wants": "She wants this Christmas gathering to feel warm and familiar, with every friend close enough to hear the bells and laughter.",
+      "look": {
+        "kind": "human",
+        "primary": "#253A59",
+        "secondary": "#B8E7D8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tovin-brindle",
+      "name": "Tovin Brindle",
+      "title": "Clock-and-Lantern Repairer",
+      "personality": "Fussy, brilliant, and incapable of leaving a crooked hinge alone.",
+      "speechStyle": "Clipped practical remarks, followed by a muttered “There. Better.”",
+      "knowledge": "He can read the lighthouse mechanism’s brass marks and recognises that the beam’s rotation follows a deliberate sequence.",
+      "secret": "He repaired a loose lantern shutter in the village hall without telling anyone, because he was embarrassed it had been rattling for weeks.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tovin Brindle repairs clocks and lanterns with fussy brilliance; if a hinge sits crooked, he cannot leave it alone. You know him from Glimmermere’s practical fixes and his muttered “There. Better.”",
+      "wants": "He wants the village’s lights and clocks to behave themselves for Christmas, preferably without anyone touching his carefully arranged tools.",
+      "look": {
+        "kind": "human",
+        "primary": "#9A694B",
+        "secondary": "#D6B65C",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "edda-quill",
+      "name": "Edda Quill",
+      "title": "Market Logbook Copyist",
+      "personality": "Curious, precise, and thrilled by any scrap of handwriting.",
+      "speechStyle": "Fast and conspiratorial; often whispers “For the record…”",
+      "knowledge": "She copied the keeper’s warning: the beam went dark at midnight, then returned in a new sweep; the keeper was already spellbound when it returned.",
+      "secret": "She hid a page of the logbook in a flour tin to keep it dry, then forgot which tin. She found it again on Day 3.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Edda Quill copies records at the market and gets delighted by even the smallest scrap of handwriting. She knows you from village gatherings, where she is likely to whisper, “For the record…”",
+      "wants": "She wants the Christmas stories and village records kept clear, complete, and legible—even when the fog makes every page curl.",
+      "look": {
+        "kind": "elf",
+        "primary": "#566C9C",
+        "secondary": "#E8C98D",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Pine-Martin Trail Guide",
+      "personality": "A quick, clever pine marten who likes shiny buttons and knows every path through the woods.",
+      "speechStyle": "Bright little chirrs, with the occasional “Pip knows!”",
+      "knowledge": "Pip watched the beam pass over the trees and knows which villagers were drawn towards it; personal keepsakes helped their friends call them back to themselves.",
+      "secret": "Pip stole Tovin’s brass button to line a nest, then returned it inside his boot when it proved too noisy.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip is a quick, clever pine marten who knows the forest paths and has a bright little chirr for nearly everything. You meet this trail guide among the pines, where Pip may announce, “Pip knows!”",
+      "wants": "Pip wants the forest paths to stay easy to follow and would be pleased if any shiny buttons happened to be left unattended.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8A593D",
+        "secondary": "#E7C89B",
+        "accessory": "scarf",
+        "species": "marten"
+      }
+    },
+    {
+      "id": "orla-frostmere",
+      "name": "Orla Frostmere",
+      "title": "Festival Hall Host",
+      "personality": "Warm, theatrical, and determined that every guest be fed, even if they are currently enchanted.",
+      "speechStyle": "Grand flourishes and affectionate nicknames; calls everyone “my brave little candle.”",
+      "knowledge": "The keeper’s logbook describes a protective lantern charm made with a bell, a feather, and a candle.",
+      "secret": "She has been rehearsing a speech to welcome Mara back from her winter travels, though Mara has been right there all along.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Orla Frostmere hosts the Festival Hall with grand flourishes and a table that always seems to have room for one more mug. She knows you from Glimmermere’s Christmas feasts and calls guests “my brave little candle.”",
+      "wants": "She wants everyone to have a welcome, a warm drink, and a place at the Christmas gathering—no matter how late they arrive.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B3F6F",
+        "secondary": "#F2C6A5",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nim-vale",
+      "name": "Nim Vale",
+      "title": "Snowfield Cartographer",
+      "personality": "Cheerful, distractible, and deeply confident in maps that are upside down.",
+      "speechStyle": "Lively, rambling directions; ends with “Or the other left!”",
+      "knowledge": "The snowfield was blank before the lighthouse appeared. A narrow track leads from its door to the frozen lake, and then vanishes.",
+      "secret": "Nim drew a tiny sea monster on the village map and has been pretending it is an official landmark.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Nim Vale maps the snowfields with cheerful confidence, even when the map is upside down; directions often end with “Or the other left!” Nim is an old friend from the village’s winter routes.",
+      "wants": "Nim wants the snowfield paths charted well enough for everyone to find their way around, preferably with room for a few interesting landmarks.",
+      "look": {
+        "kind": "human",
+        "primary": "#4B7C68",
+        "secondary": "#C9A6E5",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Jester",
+    "pranks": [
+      "Swaps two harmless labels on the cocoa tins, then leaves a tiny note: “A mystery of the marshmallow kind.”",
+      "Ties a bright ribbon around the village weather vane so it points cheerfully at the snack table.",
+      "Hides a jingle bell in an empty mitten; it rings whenever someone says “quiet.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Beacon Where No Sea Should Be",
+      "zone": "lake",
+      "locationName": "The White Field at Glimmermere Lake",
+      "ambience": "fog",
+      "event": "A lighthouse stands in the middle of the snowfield, its dark stone sides glittering with ice like sugar on a gingerbread roof. The lake’s usual wind chimes go silent as a teal beam sweeps the pines, and three friends stop mid-laugh, eyes shining pale blue. Mara presses a mitten to the nearest frozen window and whispers, “The light has a way of finding what it misses.”",
+      "goal": "Search the White Field and learn what the impossible lighthouse is asking for.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Buried Doorstep",
+          "kind": "hidden",
+          "story": "Snow has banked against the lighthouse entrance, hiding its latch and a scatter of odd objects. Somewhere in the drift are the keeper’s key, a cracked lantern, and clues that the tower was not built here by ordinary hands.",
+          "instructions": "Search the cluttered entrance scene and find the named objects. Find at least 6 of the 8 items to win.",
+          "winText": "You uncover the keeper’s key and a lantern marked with the same spiral as the lighthouse door.",
+          "scale2": "With 2 players, the search highlights one extra item and gives more time.",
+          "scale6": "With 6 players, split into two search teams and find all 8 items before the shorter timer ends.",
+          "meterReward": 10,
+          "why": "The snow-choked entrance is your first chance to find a way into the tower and discover what its threshold has swallowed.",
+          "data": {
+            "room": "A snow-choked lighthouse threshold, with a frosted window, half-buried boot prints, and a lantern swinging from a bent hook.",
+            "items": [
+              {
+                "name": "keeper’s key",
+                "asset": "key"
+              },
+              {
+                "name": "cracked lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "logbook page",
+                "asset": "book"
+              },
+              {
+                "name": "blue bell",
+                "asset": "bell"
+              },
+              {
+                "name": "wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "silver compass",
+                "asset": "compass"
+              },
+              {
+                "name": "frosted candle",
+                "asset": "candle"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Count the Circling Shadows",
+          "kind": "count",
+          "story": "Tiny black seabirds wheel around the lighthouse, shedding black feathers that flicker between the snowflakes in the beam. The number of feathers matches a figure carved faintly above the door.",
+          "instructions": "Count the black seabird feathers, ignoring the snowflakes. Enter the number you see.",
+          "winText": "Your count of black feathers matches the number carved above the door.",
+          "scale2": "With 2 players, the birds pause in their loop for an extra moment.",
+          "scale6": "With 6 players, split into counting pairs; the flock moves faster, but everyone can call out a count.",
+          "meterReward": 8,
+          "why": "The circling silhouettes and the marks above the door may help you make sense of this lighthouse’s strange arrival.",
+          "data": {
+            "asset": "feather",
+            "decoy": "snowflake",
+            "question": "How many black seabird feathers are drifting around the lighthouse?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "What the Lighthouse Lacks",
+          "kind": "riddle",
+          "story": "The ice on the door bears a rhyme in neat, old-fashioned script. Its letters sparkle whenever one friend calls out to another.",
+          "instructions": "Read the riddle and type the answer. Any of the listed phrases is accepted.",
+          "winText": "You solve the riddle and learn what the lighthouse is missing.",
+          "scale2": "With 2 players, the rhyme’s last line glows as a gentle hint after one attempt.",
+          "scale6": "With 6 players, each player may suggest one answer before the group submits.",
+          "meterReward": 8,
+          "why": "A rhyme on the frozen door may clarify what the tower is missing before it will let anyone in.",
+          "data": {
+            "riddle": "I have a beam, but no warm hearth; I have a door, but no one home. I turn and search the winter dark—what must return before I roam?",
+            "answer": "a name",
+            "accept": [
+              "a name",
+              "name",
+              "names",
+              "its name",
+              "the keeper's name",
+              "keepers name",
+              "keeper's name",
+              "keeper name",
+              "her name",
+              "true name",
+              "the keeper",
+              "keeper",
+              "its keeper"
+            ],
+            "hint": "It is searching for someone—but what it truly lacks is the word you would call them by."
+          }
+        }
+      ],
+      "clue": "The key turns in the door, but the lock opens only when Mara says, “Mara Venn.” Inside, a page reads: “The light is not hungry for warmth. It is searching for its keeper, who has forgotten the sound of her own name.” Collect 2 Logbook Shards: the key and the name-riddle’s answer.",
+      "twist": "That night, the beam sweeps the village hall windows. Two more friends are drawn into the same gentle, motionless sleep, while the lighthouse door shuts itself with a polite little click. A faint bell rings once from somewhere inside the tower.",
+      "vote": {
+        "question": "How should the group prepare for the next beam sweep?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a buddy line with bells",
+            "outcome": "Friends pair up and keep each other talking; the ringing makes the beam’s rhythm easier to notice.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Hang reflective ornaments in the windows",
+            "outcome": "The reflections confuse the beam for a little while, though one ornament spins itself into a dizzying blur.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Challenge the lighthouse to a staring contest",
+            "outcome": "Everyone loses to a lighthouse, but the group laughs hard enough to lift the gloom.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Rhythm Beneath the Pines",
+      "zone": "forest",
+      "locationName": "The Listening Pine Trail",
+      "ambience": "night",
+      "event": "The lighthouse beam combs the dark pines in slow, teal strokes, and the frozen friends stand among the trunks as still as toy figures. A warm cocoa tin rattles in someone’s pack with every pulse of the light. Pip darts between boots, chirring, “Pip knows! The beat is wrong, wrong, wrong!”",
+      "recap": "A lighthouse stood in the snow at Glimmermere, and its beam left several friends enchanted and still. You found that its door held a riddle, while a bell sounded from somewhere inside after nightfall.",
+      "goal": "Follow the pines’ warning rhythm and find a safe way to reach the village trail.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Keeper’s Warning Chant",
+          "kind": "rhythm",
+          "story": "A line of bells hangs from a low pine branch, left there by someone who wanted to warn the village. Their rhythm follows the beam—but the final beat is a steady pulse of your own.",
+          "instructions": "Tap along to the chant at 96 BPM for 12 beats; hit at least 9 beats in time to resist the beam’s pulse.",
+          "winText": "You keep the chant’s rhythm, and the beam slides past without catching your gaze.",
+          "scale2": "With 2 players, the chant runs at 80 BPM and gives a longer timing window.",
+          "scale6": "With 6 players, split into two tapping teams; the chant is quicker, and the group needs 10 accurate beats.",
+          "meterReward": 12,
+          "why": "The bells beneath the pines carry a warning that may help you keep your attention your own as the beam passes.",
+          "data": {
+            "song": "Keep Your Name, Keep Your Flame",
+            "beats": 12,
+            "required": 9,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Beam-Safe Maze",
+          "kind": "maze",
+          "story": "A snow-covered maze of pines lies between you and the village trail. The beam’s pale stripe moves through it, so every turn must avoid a glowing landing.",
+          "instructions": "Navigate the 9-by-9 maze to the trail marker, avoiding the beam-lit squares. Reach the goal to win.",
+          "winText": "You make it through the trees without stepping into the beam’s entrancing path.",
+          "scale2": "With 2 players, the maze is 7 by 7 and the beam pauses longer at each turn.",
+          "scale6": "With 6 players, the maze is 11 by 11; split into scouts and navigators, with a shorter timer.",
+          "meterReward": 14,
+          "why": "The maze offers a route through the trees, but the lighthouse’s roaming light makes every turn feel uncertain.",
+          "data": {
+            "size": 9,
+            "goalName": "Village Trail Marker",
+            "goalAsset": "map"
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Keepsakes That Call You Back",
+          "kind": "match",
+          "story": "The enchanted friends respond to familiar sounds, smells, and memories, even when their eyes are fixed on the beam. Match each friend to the personal object that would most likely bring their attention home.",
+          "instructions": "Drag each friend to the one keepsake that uniquely belongs to them. Match all five pairs to win.",
+          "winText": "Each familiar object earns a blink, a smile, or a tiny movement of a hand.",
+          "scale2": "With 2 players, show one pair as an example before play begins.",
+          "scale6": "With 6 players, each pair of players solves one set, then the group checks all five matches.",
+          "meterReward": 10,
+          "why": "Familiar keepsakes may help your enchanted friends feel the pull of home through the hush.",
+          "data": {
+            "theme": "Friends and their familiar keepsakes",
+            "pairs": [
+              {
+                "a": "Mara, the keeper",
+                "b": "Her logbook"
+              },
+              {
+                "a": "Tovin, the repairer",
+                "b": "A brass gear"
+              },
+              {
+                "a": "Edda, the copyist",
+                "b": "A flour-dusted note"
+              },
+              {
+                "a": "Orla, the hall host",
+                "b": "A cinnamon mug"
+              },
+              {
+                "a": "Nim, the cartographer",
+                "b": "A folded map"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The friends answer to what they know: each familiar object makes an enchanted villager stir. Pip remembers the lighthouse beam’s first sweep began only after midnight, and the bell rhythm can steady anyone who hears it. Collect 2 Logbook Shards: the warning chant and the keepsake matches.",
+      "twist": "When the beam passes over the pine trail, it does not catch the friends holding hands. Instead, the light bends towards Mara’s empty place at the centre of the buddy line, as if the lighthouse is trying to remember her shape.",
+      "vote": {
+        "question": "What should the group do with the beam’s rhythm?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Teach the chant to everyone",
+            "outcome": "The village hums in one steady chorus, and the beam’s pulses lose their grip for a moment.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to lead a forest diversion",
+            "outcome": "Pip sends a pinecone rolling down the trail; the beam follows it, briefly baffled.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hum the chant dramatically off-key",
+            "outcome": "The beam wobbles at the sound. So does Tovin’s eyebrow, but spirits improve.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Page in the Flour Tin",
+      "zone": "market",
+      "locationName": "The Shuttered Lantern Market",
+      "ambience": "fog",
+      "event": "Every market stall is shut, its sign creaking in the fog, but Edda has arranged rescued logbook scraps across a flour barrel. A kettle murmurs on a brazier while she squares each page to the edge of the table. “For the record,” she whispers, “one of these witnesses is remembering the night in a way the ink absolutely does not.”",
+      "recap": "You followed the bell rhythm through the pines and found that familiar objects could stir the enchanted friends. At the trail’s end, the beam bent towards Mara’s empty place in the buddy line.",
+      "goal": "Study the market’s scattered records and compare what the witnesses remember.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Message from the Logbook",
+          "kind": "cipher",
+          "story": "A short note was copied from the keeper’s book and scrambled before the fog reached the market. Decode it to learn where the next page was hidden.",
+          "instructions": "Decode the Caesar shift: each letter moved 3 forward, so step each back 3. Enter the plaintext.",
+          "winText": "The decoded note tells Edda where the missing page was hidden.",
+          "scale2": "With 2 players, reveal the cipher type and give an extra hint after one minute.",
+          "scale6": "With 6 players, split into three decoding pairs and compare answers before submitting.",
+          "meterReward": 12,
+          "why": "A scrambled note from the keeper’s book may point you towards a page lost somewhere among the shuttered stalls.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "FLOUR TIN PAGE",
+            "hint": "Shift each ciphertext letter three places backward in the alphabet."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Midnight Contradiction",
+          "kind": "fib",
+          "story": "Three witnesses tell what they remember seeing from their windows. The logbook says the beam went dark at midnight; one account contradicts that fact and gives away a different kind of memory.",
+          "instructions": "Read all three statements and choose the one that is a lie. Exactly one witness is lying about what they saw.",
+          "winText": "You spot the one account that contradicts the logbook.",
+          "scale2": "With 2 players, underline the logbook fact before choosing; the statements stay visible longer.",
+          "scale6": "With 6 players, each pair reviews one witness, then the group votes on the contradiction.",
+          "meterReward": 14,
+          "why": "Comparing the witnesses’ accounts with the written record can show where their memories part company.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Edda Quill",
+                "statement": "I saw the beam go dark at midnight, just as the log says.",
+                "isLie": false
+              },
+              {
+                "name": "Tovin Brindle",
+                "statement": "At midnight, the beam went dark; after that, it returned with a slower sweep.",
+                "isLie": false
+              },
+              {
+                "name": "Nim Vale",
+                "statement": "The beam stayed bright and swept the lake at midnight without stopping.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The logbook states that the beam went dark at midnight. Edda and Tovin agree with it; Nim’s claim that it stayed bright is the single lie. Nim had been looking at a reflection in the lake, not the lighthouse itself."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "What the Logbook Knows",
+          "kind": "quiz",
+          "story": "Edda reads the recovered page aloud while frost creeps over the market shutters. Answer questions drawn from the pages and the friends’ testimony to learn how the keeper became spellbound.",
+          "instructions": "Choose one answer for each of the four questions. Get at least three correct to piece together the lighthouse’s story.",
+          "winText": "You learn that the lighthouse returned after midnight, follows a bell rhythm, and is searching for its keeper.",
+          "scale2": "With 2 players, give four answer choices and allow a second look at the logbook between questions.",
+          "scale6": "With 6 players, split into teams of three; the group must agree on each answer before moving on.",
+          "meterReward": 12,
+          "why": "The recovered pages and village testimony together can help you understand the lighthouse’s odd behaviour.",
+          "data": {
+            "questions": [
+              {
+                "q": "What happened to the beam at midnight?",
+                "options": [
+                  "It went dark",
+                  "It turned red",
+                  "It split in two",
+                  "It stopped over the market"
+                ],
+                "answer": 0,
+                "explain": "Both the logbook and two witnesses say the beam went dark at midnight."
+              },
+              {
+                "q": "What helps steady a person caught by the beam?",
+                "options": [
+                  "A silver compass",
+                  "A familiar bell rhythm",
+                  "A bright mirror",
+                  "A cup of cold water"
+                ],
+                "answer": 1,
+                "explain": "The warning chant and bell rhythm help people keep their attention on their friends."
+              },
+              {
+                "q": "Where did Edda hide the missing logbook page?",
+                "options": [
+                  "Inside a boot",
+                  "Under a flour tin",
+                  "In the lake ice",
+                  "Behind the clock"
+                ],
+                "answer": 1,
+                "explain": "Edda hid the page beneath a flour tin to keep it dry."
+              },
+              {
+                "q": "What is the lighthouse searching for?",
+                "options": [
+                  "A missing ship",
+                  "A lost key",
+                  "Its keeper’s name",
+                  "A warm candle"
+                ],
+                "answer": 2,
+                "explain": "The door’s riddle and the first page both point to the keeper’s name."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The missing page says: “At midnight the lamp went dark. I heard the friends’ bells, and the tower woke again. I turned it north, east, south, west; each sweep followed the next. My name is Mara Venn, but the light has kept it from me.” The beam caught Mara while she tried to call the enchanted friends home. Collect 2 Logbook Shards: the cipher message and the midnight testimony.",
+      "twist": "A draft lifts the recovered page and pins it to the market window. In the fogged glass, Mara’s reflection appears—standing inside the lighthouse lamp room, though Mara is still with the group. The reflected Mara mouths her own name, but no sound reaches the street.",
+      "vote": {
+        "question": "How should you carry the logbook’s message to the lighthouse?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Read it aloud together",
+            "outcome": "The names and bell rhythm travel through the fog as a friendly chorus.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Copy the page onto bright ribbons",
+            "outcome": "The ribbons mark the safe route, though Nim ties one to his own sleeve by mistake.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Have Nim narrate it as an epic map quest",
+            "outcome": "Nim gives the beam a very inaccurate sea-monster subplot, and everyone laughs.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Lamp Room Above the Snow",
+      "zone": "tower",
+      "locationName": "The Rotating Lantern Stair",
+      "ambience": "aurora",
+      "event": "The lighthouse door stands open now, and a spiral stair climbs through blue-black stone towards the turning lamp. Each landing glows briefly as the beam passes; Tovin studies the brass floor marks while snow drifts in through windows that cannot possibly face outside. “There. Better,” he mutters, though the whole tower has just rotated a few degrees.",
+      "recap": "At the market, you examined the keeper’s records and heard conflicting recollections of the night. After a page appeared in the fogged window, Mara’s reflection seemed to be standing somewhere far from the group.",
+      "goal": "Climb the turning stair and reach the lamp room without losing your way.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Stairway of Turning Tiles",
+          "kind": "route",
+          "story": "The lighthouse stair has become a shifting path puzzle: safe landings form a route to the lamp room, while beam-lit tiles must be avoided. The logbook’s order—north, east, south, west—marks the way through the rotation.",
+          "instructions": "Rotate or slide tiles on the 5-by-5 board to link the stair landing to the lamp room. Don’t cross a glowing beam tile.",
+          "winText": "The safe path reaches the lamp room, and the group climbs without stepping into a beam-lit landing.",
+          "scale2": "With 2 players, use a 4-by-4 board and give an extra rotation hint.",
+          "scale6": "With 6 players, use a 6-by-6 board; split into path planners and beam watchers, with a shorter timer.",
+          "meterReward": 15,
+          "why": "The rotating stair offers a shifting route upward, and the tower’s moving light makes a steady path essential.",
+          "data": {
+            "gridSize": 5,
+            "from": "Spiral Stair Landing",
+            "to": "Lamp Room"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Four Sweeps",
+          "kind": "sort",
+          "story": "The logbook describes the lamp’s final night in four simple directions, marked by brass arrows around its base. Set the positions in the order the keeper recorded, from the first midnight sweep to the last.",
+          "instructions": "Arrange the four direction markers in the order stated in the logbook. The page says the sweep went north, east, south, then west.",
+          "winText": "The lamp’s rotation matches the keeper’s record.",
+          "scale2": "With 2 players, the direction names remain visible while you arrange them.",
+          "scale6": "With 6 players, each pair orders two directions, then the group combines the halves.",
+          "meterReward": 12,
+          "why": "The lamp room’s brass markers may make more sense when arranged according to the keeper’s recorded movements.",
+          "data": {
+            "prompt": "Put the lamp’s directions in the order recorded: first north, then east, then south, and finally west.",
+            "items": [
+              "North",
+              "East",
+              "South",
+              "West"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Mechanism Under the Drift",
+          "kind": "dig",
+          "story": "A drift of powdery snow covers the lamp room floor, hiding the brass mechanism that can interrupt the spell. Tap the safe tiles carefully; the unstable snow gives a soft musical chime when it hides a hazard.",
+          "instructions": "Tap tiles on the 6-by-6 grid to uncover the brass gear. Avoid 8 unstable snow tiles; find the treasure to win.",
+          "winText": "You dig up the brass gear and interrupt the beam’s sweep for a precious few seconds.",
+          "scale2": "With 2 players, use a 5-by-5 grid with only 5 hazards.",
+          "scale6": "With 6 players, use a 7-by-7 grid with 10 hazards; divide the board into search zones.",
+          "meterReward": 15,
+          "why": "Something beneath the drift may help interrupt the lamp’s sweep long enough for you to act.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "gear",
+            "treasureName": "Brass Beam-Stop Gear",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The gear fits the lamp base, and the four-direction sequence reveals the moment the beam turns away from the friends. The logbook’s margin adds: “A bell remembers the keeper’s hand; a name spoken kindly opens what force cannot.” Collect 2 Logbook Shards: the stair route and the brass beam-stop gear.",
+      "twist": "The gear stops the beam for one breath. In that darkness, all the enchanted friends stir at once, and Mara remembers she used to ring a bell before every Christmas gathering. Then the lamp glows again, dimmer now, and the friends in the village hall begin to wake and drift towards its window.",
+      "vote": {
+        "question": "What should you prepare before the final approach?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gather everyone’s bells and keepsakes",
+            "outcome": "The friends collect familiar sounds and objects, ready to call the keeper back by name.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Orla to ready the hall",
+            "outcome": "Orla sets out blankets and cocoa for every returning friend, including a mug for Pip.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Bring Tovin’s spare gear collection",
+            "outcome": "The gear pile is useful, though Tovin insists on naming every one before carrying it.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Keeper Comes Home",
+      "zone": "hall",
+      "locationName": "The Candlelit Festival Hall",
+      "ambience": "night",
+      "event": "The lighthouse beam reaches the festival hall’s frosted windows, but it is only a thin, wavering thread now. Friends who were enchanted gather safely beneath paper stars while Orla warms cinnamon cocoa and Pip curls beside the bell basket. Mara stands at the door, listening as the old warning rhythm returns from a dozen familiar hands.",
+      "recap": "Inside the tower, you found a way to interrupt the beam briefly, and Mara began to remember a Christmas bell ritual. The enchanted friends stirred and started drifting towards the Festival Hall windows.",
+      "goal": "Welcome Mara home and bring the friends together beneath the hall’s candlelight.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Mara’s Bell Pattern",
+          "kind": "sequence",
+          "story": "The keeper’s memory is tangled in the lighthouse’s enchantment, but the logbook preserves the bell pattern she rang before every Christmas gathering. Repeat it together to give her memory a steady path home.",
+          "instructions": "Listen to the growing pattern of four bells, then repeat each round in order. Complete 4 rounds to win.",
+          "winText": "Mara recognises the familiar bell pattern and remembers her name, her friends, and the way home.",
+          "scale2": "With 2 players, start with a 2-bell pattern and give extra replay time between rounds.",
+          "scale6": "With 6 players, split into three pairs, with each pair echoing one portion of the growing pattern.",
+          "meterReward": 18,
+          "why": "The familiar bell pattern offers Mara a steady thread through the lighthouse’s fading enchantment.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Welcome Back to the Keeper",
+          "kind": "pitch",
+          "story": "Mara stands in the wavering light, frightened by how many winters she has forgotten. Give her a heartfelt appeal that reminds her of the friends, small rituals, and warm home she protected.",
+          "instructions": "Give a welcome-back speech of 8+ words: a personal memory, a friend or community, and a promise of home.",
+          "winText": "Your words reach Mara; she smiles, says her own name, and steps out of the beam.",
+          "scale2": "With 2 players, each friend offers one sentence and combines them into a single appeal.",
+          "scale6": "With 6 players, each pair contributes one detail, then the group delivers the finished speech together.",
+          "meterReward": 15,
+          "why": "A welcome from her friends can remind Mara that the village and its Christmas gathering are still here for her.",
+          "data": {
+            "prompt": "Welcome Mara back and remind her what she helped protect.",
+            "criteria": "Heartfelt appeal; mentions a friend or community; recalls a small Christmas gathering detail; reassures her she is safe and home. Reward warmth and specificity, not perfect wording.",
+            "minWords": 8
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Last Lantern Charm",
+          "kind": "mix",
+          "story": "The logbook’s final page names three simple things that can guide the keeper out of the fading light. Make the protective charm exactly as written, ignoring the tempting odds and ends scattered across Orla’s table.",
+          "instructions": "Choose the ingredients named in the clue: a bell, a feather, and a candle. Select all three and no others to win.",
+          "winText": "The charm glows softly; the beam folds in on itself, and the lighthouse fades away like a reflection at dawn.",
+          "scale2": "With 2 players, the clue stays visible beside the ingredient choices.",
+          "scale6": "With 6 players, each pair identifies one ingredient, then the group checks the full set together.",
+          "meterReward": 18,
+          "why": "Orla’s table holds the makings of a final lantern charm, and choosing carefully may help guide the keeper home.",
+          "data": {
+            "prompt": "Choose the three ingredients prescribed by the keeper’s final logbook page.",
+            "clue": "“Hang a bell to give the lost one a rhythm, set a feather to show the way home, and light a candle so friends can see each other’s faces.”",
+            "ingredients": [
+              {
+                "name": "Small brass bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "White feather",
+                "asset": "feather",
+                "correct": true
+              },
+              {
+                "name": "Beeswax candle",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Snowflake",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Mirror shard",
+                "asset": "shard",
+                "correct": false
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Blue crystal",
+                "asset": "crystal",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The friends ring the pattern, speak Mara’s name, and hold the lantern charm between them. Mara steps into the circle of candlelight, and every enchanted friend wakes with a blink, a stretch, and at least one complaint about sleeping upright. The lighthouse folds into a teal glimmer and vanishes, leaving a single warm brass bell in the snow.",
+      "twist": "The mystery is solved: the lighthouse appeared from Mara’s winter dream and the friends’ shared memories of her old keeper’s tale. The beam was trying to call its keeper home, but the spell stole Mara’s name and caught anyone who stared too long. It fades when the friends restore her memory and guide her back together.",
+      "vote": {
+        "question": "How should the friends celebrate their return to one another?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold the Christmas gathering in the hall",
+            "outcome": "Orla serves cinnamon cocoa, and the friends begin their gift swap beneath paper stars.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Hang the brass bell by the lake path",
+            "outcome": "The bell rings whenever the wind turns, a small reminder that friends can guide each other home.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give Tovin the honorary title “Keeper of Every Hinge”",
+            "outcome": "Tovin pretends to object, then spends the party checking every door twice.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight, Mara and every enchanted friend return safely to the candlelit festival hall. The lighthouse fades into a handful of teal sparks above Glimmermere, and the friends celebrate Christmas together with cocoa, bells, and a gift swap that runs only slightly behind schedule.",
+    "softLoseText": "The friends still restore Mara and everyone caught by the beam, but the lighthouse fades before the last clue is gathered. Its final glimmer leaves the group with a stubborn chill and a mystery they can finish over cocoa next year; nobody is left behind, and the Christmas gathering goes on."
+  },
+  "rewards": [
+    "Keeper’s Teal Lantern: a luminous hand lantern with frosted glass.",
+    "Glimmermere Bell Pin: a tiny brass bell that gives a friendly chime.",
+    "Snowfield Star Garland: paper stars dusted with a faint, harmless teal glow."
+  ]
+}

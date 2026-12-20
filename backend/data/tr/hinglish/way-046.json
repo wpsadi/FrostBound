@@ -1,0 +1,1259 @@
+{
+ "id": 46,
+ "lang": "hinglish",
+ "at": 1797769527635,
+ "fields": {
+  "title": {
+   "h": "6b1f10607a87",
+   "t": "Gift-Wrap Pattern Code"
+  },
+  "tagline": {
+   "h": "db06c462e70a",
+   "t": "Ek ribbon, ek paheli, aur ek bahut hi shaatir room hi tumhare doston aur Bramblewick ki sabse chamakdar Christmas party ke beech hain."
+  },
+  "setting.description": {
+   "h": "98a81806bdde",
+   "t": "Ek cozy pahadi gaon, jahan dost har Christmas milkar khana banate hain, decor karte hain, gifts exchange karte hain, aur lambi winter evening ko roshan kar dete hain. Chalet ke wrapping room mein santre ke chilke aur pine resin ki khushboo hai; market ke lanterns barf se dhaki stalls ke upar jhoolte hain; aur ek purani workshop—jahan aakhri toymaker ke retire hone ke baad se sannata hai—fir ke pedon se ghire raaste ke paar hai."
+  },
+  "hook": {
+   "h": "d7a2a9118b9e",
+   "t": "Gaon ke gift swap ki subah, chalet ke wrapping room mein har parcel par ek hi ajeeb pattern bana hai: teen chhoti rays, ek ghoomti hui ribbon, aur ek lantern jise banane ki kisi ko yaad nahi. Lamplight ke jhapakne par nishaan ek gift se doosre gift tak hilte hue lagte hain, aur doston ko pata chalta hai ki yeh pattern sirf decor nahi—yeh ek message hai, jo wrapping ke andar hi fold kiya gaya hai. Kisi ne purani workshop mein ek surprise taiyaar kiya hai, par key gayab hai aur message paanch din ki festive bhaag-daud mein bikhar gaya hai. Isse decode karo, hidden room dhoondo, aur guests ke aane se pehle party taiyaar kar lo."
+  },
+  "premise.who": {
+   "h": "c51349669d06",
+   "t": "Tum aur tumhare dost Bramblewick mein apne cozy Christmas gift swap ke liye jama hue ho, jahan cocoa se bhaap uth rahi hai, market ke upar lanterns jhool rahe hain, aur har parcel par ek bahut hi ajeeb pattern aa gaya hai."
+  },
+  "premise.stakes": {
+   "h": "61fe2b020ead",
+   "t": "Agar waqt kam pad jaaye, toh makers ka welcome shayad utna polished na ho aur ribbons zyada ulajh jaayein—but doston ka Christmas celebration phir bhi hoga. Surprise thodi care deserve karta hai, aur guests bas aane hi wale hain."
+  },
+  "premise.goal": {
+   "h": "8beeb5a9c188",
+   "t": "Paanch din tak, gaon mein wrapping pattern ka peecha karo, uska bikhra hua message ikattha karo, aur makers ke liye ek garamjoshi bhara Christmas welcome taiyaar karo."
+  },
+  "meter.name": {
+   "h": "e9a6fc7066c3",
+   "t": "Hearthlight"
+  },
+  "tokenName": {
+   "h": "61f6d9321012",
+   "t": "Pattern Shards"
+  },
+  "roles.0.name": {
+   "h": "50893aa352ac",
+   "t": "Lamplight Listener"
+  },
+  "roles.0.ability": {
+   "h": "78fe9f808f87",
+   "t": "Har din ek baar, kisi bhi puzzle par free hint maango; tumhara lantern zaroori detail pehchaan leta hai."
+  },
+  "roles.0.bestFor": {
+   "h": "7f83ab7e02e1",
+   "t": "Un players ke liye jinhe kahaani ke chhote, maayne rakhne wale clues dhoondhna pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "2f7c5e7fed02",
+   "t": "Tum woh dost ho jo dekh leta hai ki lamplight kisi aisi detail par kaise padti hai jise baaki sab nazarandaaz karke nikal gaye. Dhyaan se dekhne ki tumhari aadat kaam aati hai jab koi pattern kuch kehne ki koshish kar raha ho."
+  },
+  "roles.1.name": {
+   "h": "2835969c9f1e",
+   "t": "Market Mingle"
+  },
+  "roles.1.ability": {
+   "h": "cf6d02ab9fa3",
+   "t": "Har din teen extra NPC sawaal poochho; cocoa ke saath achhi chat sabko pasand hai."
+  },
+  "roles.1.bestFor": {
+   "h": "314fff62442a",
+   "t": "Un players ke liye jinhe jaan-na pasand hai ki gaon waale kya jaante hain—aur kya kehne se bach rahe hain."
+  },
+  "roles.1.storyRole": {
+   "h": "7d9ca5fcac7f",
+   "t": "Tum group ke aise dost ho jisse baat karna aasaan hai, chahe market mein chat ho ya cocoa refill. Tumhare friendly sawaal doston ko Bramblewick ke logon ko jaanne mein madad karte hain."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa Keeper"
+  },
+  "roles.2.ability": {
+   "h": "c81c11d876ee",
+   "t": "Har din ek baar, cozy aur himmat bhara break lekar 10 Hearthlight restore karo."
+  },
+  "roles.2.bestFor": {
+   "h": "fd628d2f197f",
+   "t": "Un players ke liye jo puzzle uljha hua ho tab bhi group ko khush rakhte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "e37d87c93a89",
+   "t": "Tum woh dost ho jise yaad rehta hai ki garam drink aur himmat dene wale shabd ke baad puzzle zyada achha solve hota hai. Jab Christmas ki bhaag-daud uljhan bhari ho jaaye, tum group ka cheer banaye rakhne mein madad karte ho."
+  },
+  "roles.3.name": {
+   "h": "533ccd3da6b6",
+   "t": "Keepsake Curator"
+  },
+  "roles.3.ability": {
+   "h": "ccc8e0c8bd07",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo, taaki group use phir se dekh sake."
+  },
+  "roles.3.bestFor": {
+   "h": "92f4c5e165c4",
+   "t": "Un players ke liye jinhe details ikatthi karna aur alag-alag dinon ke clues jodna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "8c729675f857",
+   "t": "Tum group ke chhoti-chhoti details ikattha karne wale dost ho, chahe koi curious nishaan ho ya bilkul sahi waqt par li gayi photo. Tumhare saaf-suthre notes sabko clue par wapas aane mein madad karte hain jab raasta busy ho jaaye."
+  },
+  "roles.4.name": {
+   "h": "cb15bc510529",
+   "t": "Chime Champion"
+  },
+  "roles.4.ability": {
+   "h": "c10ea1f66a06",
+   "t": "Sequence, rhythm, ya catch activities par Hearthlight reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "e0335ec3528e",
+   "t": "Un players ke liye jinhe music, timing, aur memory challenges pasand hain."
+  },
+  "roles.4.storyRole": {
+   "h": "611dfcdd5262",
+   "t": "Tum woh dost ho jo mug par thaap deta hai, rhythm pakad leta hai, aur jaane kaise pehle se jaanta hai ki agla beat kab aayega. Tumhara musical kaan wahan kaam aata hai jahan gaon ki chimes Christmas fun mein shaamil hoti hain."
+  },
+  "roles.5.name": {
+   "h": "9f18da73ace0",
+   "t": "Trail Scout"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed activities mein 20% zyada waqt aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "744c5d69d95d",
+   "t": "Un players ke liye jinhe dhyaan se dhoondhna aur clock par nazar rakhna pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "41d3e85d4346",
+   "t": "Tum woh dost ho jo achha lagne wala raasta dekh leta hai aur agle barf-ladee shaakh ke neeche check karta hai. Tumhari dhyaan se dekhne ki aadat group ko Bramblewick explore karne mein madad karti hai, bina waqt ya chhoti details ka dhyaan khoye."
+  },
+  "npcs.0.title": {
+   "h": "6e02f911eef7",
+   "t": "Chalet Host aur Gift-Swap Organiser"
+  },
+  "npcs.0.personality": {
+   "h": "0324d5a3d7b4",
+   "t": "Dil kholkar dene wali, tez, aur har guest ko shaamil mehsoos karane ke liye pakki; baat karte hue bhi ribbons seedhi karti rehti hai."
+  },
+  "npcs.0.speechStyle": {
+   "h": "93cb1a6c3a52",
+   "t": "Pyaar se bossy, plans se pehle khushi se kehti hai, “Achha, toh phir!”"
+  },
+  "npcs.0.bio": {
+   "h": "a315a79a2027",
+   "t": "Chalet mein, Mara Bellweather baat karte hue bhi ribbons seedhi karti rehti hai, aur uska khushi se kaha “Achha, toh phir!” matlab plan ban raha hai. Woh tumhari host aur gift-swap organiser hai."
+  },
+  "npcs.0.wants": {
+   "h": "52d7dd438de6",
+   "t": "Woh chahti hai ki har guest shaamil mehsoos kare aur Christmas gift swap aaraam se chale, chahe kuch parcels ko aakhri baar ek saaf bow ki zaroorat ho."
+  },
+  "npcs.1.title": {
+   "h": "86af4c581ff7",
+   "t": "Market Parcel Seller"
+  },
+  "npcs.1.personality": {
+   "h": "f7b6dbc63c61",
+   "t": "Tez bolne wala, naatakbaaz, aur chhoti si sale ko bhi grand adventure bana kar pesh karne ka shaukeen."
+  },
+  "npcs.1.speechStyle": {
+   "h": "28b894801ea6",
+   "t": "Kabhi galti se rhyme kar deta hai, phir kehta hai ki jaan-bujhkar kiya tha; bolta hai “kamaal ke margins!”"
+  },
+  "npcs.1.bio": {
+   "h": "16585f5a2613",
+   "t": "Pip Tallow market mein parcel bechne ko ek chhote se grand performance mein badal deta hai, phir daawa karta hai ki koi bhi accidental rhyme jaan-bujhkar thi. Lantern-lit stalls ke beech yeh fast-talking seller mil jayega."
+  },
+  "npcs.1.wants": {
+   "h": "0f46c8f8de64",
+   "t": "Woh chahta hai ki uska parcel stall market ka sabse yaadgaar stop bane, bas koi slow afternoon uski sales patter ko kharab na kar de."
+  },
+  "npcs.2.title": {
+   "h": "4dac1f64ab33",
+   "t": "Clock-Tower Attic ka rakhwala"
+  },
+  "npcs.2.personality": {
+   "h": "052863024415",
+   "t": "Bahut precise, inventive, aur kisi bhi cheez se khush jo click, fold ho, ya jis par kaam ka label laga ho."
+  },
+  "npcs.2.speechStyle": {
+   "h": "9e49f6d72fca",
+   "t": "Saaf-suthri lists mein baat karta hai aur cheezon ko samajhdaar naam deta hai, jaise “Drawer Two, Left.”"
+  },
+  "npcs.2.bio": {
+   "h": "06ab2fccee5c",
+   "t": "Clock-tower attic mein, Tamsin Quill cheezon par “Drawer Two, Left” jaisi practical precision ke saath labels lagati hai. Woh jagah aur uske curious purane samaan ka dhyaan rakhti hai, aur dost ko busy din samajhne mein madad kar sakti hai."
+  },
+  "npcs.2.wants": {
+   "h": "9bd0b3d47be2",
+   "t": "Woh chahti hai ki attic achhe order mein rahe aur uski kaam ki cheezon ko sambhaal kar rakha jaaye, bhale hi Christmas ki bhaag-daud mein sab kuch dhoondhne lag jaayein."
+  },
+  "npcs.3.title": {
+   "h": "08603345b586",
+   "t": "Jungle se cheezein chunne waali aur lantern banane waali"
+  },
+  "npcs.3.personality": {
+   "h": "ba4973bdbd76",
+   "t": "Sabr waali, curious, aur beech sentence mein rukkar barf pehne mushroom ko dekhne mein khush."
+  },
+  "npcs.3.speechStyle": {
+   "h": "560508569f8f",
+   "t": "Naram-dil, dhyaan dene waali, aur pyaare sawaalon se bhari; sabko “dear twig” bulaati hai."
+  },
+  "npcs.3.bio": {
+   "h": "9720ffc887e3",
+   "t": "Juniper Moss fir-shadowed jungle mein cheezein dhoondhti hai aur lantern banati hai; snow hat waale mushroom ko dekhne ke liye beech sentence mein ruk sakti hai. Bramblewick ki Christmas taiyaariyon ke dauraan uski dost se jaan-pehchaan hui."
+  },
+  "npcs.3.wants": {
+   "h": "288812cf637e",
+   "t": "Woh chahti hai ki Christmas ke liye gaon mein khoobsurat, swaagat-bhari roshni ho—and uske lantern banane se usmein thoda jaadu bhi jud jaaye."
+  },
+  "npcs.4.title": {
+   "h": "660b1d910df8",
+   "t": "Market ki billi aur bina official bane parcel inspector"
+  },
+  "npcs.4.personality": {
+   "h": "7c79b56e2c37",
+   "t": "Guroor se bhari, neend mein, aur yakeen hai ki har khula box ek takht hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "535b4a34288f",
+   "t": "Dramatic meows, dheemi palkein jhapka kar, aur kabhi-kabhi kisi zaroori clue par panja rakhkar baat karti hai."
+  },
+  "npcs.4.bio": {
+   "h": "4e6b4d8b4841",
+   "t": "Nim, market ki billi, har khule box ko takht samajhti hai aur dheemi palkein jhapka kar, dramatic meows se, aur kabhi-kabhi zaroori panja rakhkar baat karti hai. Kai stall waalon ne haar maan li hai aur bas uske liye ek box baahar chhod dete hain."
+  },
+  "npcs.4.wants": {
+   "h": "a1b156f06a67",
+   "t": "Nim Christmas ki bhaag-daud ke paas ek aaramdayak baithne ki jagah chahti hai, jahan garamjoshi waali company ho aur jaanchne ke liye interesting boxes ki kami na ho."
+  },
+  "npcs.5.title": {
+   "h": "d03c7f98850d",
+   "t": "Retired workshop carpenter"
+  },
+  "npcs.5.personality": {
+   "h": "1aa640bdb3d1",
+   "t": "Naram-dil, practical, aur jo cheez sabse paas ho usi se tool bana dene ka shaukeen."
+  },
+  "npcs.5.speechStyle": {
+   "h": "f85698329521",
+   "t": "Bina jaldi ke baat karta hai, pyaar se “Well now” bolta hai aur bread ya furniture se madadgaar comparisons deta hai."
+  },
+  "npcs.5.bio": {
+   "h": "7169aff1d87e",
+   "t": "Retired workshop carpenter Oren Vale paas padi kisi bhi cheez se tool bana sakta hai, aur uska pyaara “Well now” aksar bread ya furniture se comparison ke saath aata hai. Purane workshop mein ab bhi uske pine shavings ki khushboo hai."
+  },
+  "npcs.5.wants": {
+   "h": "8e346114a91b",
+   "t": "Woh chahta hai ki purana workshop phir se gaon ke kaam aaye aur umeed karta hai ki yeh Christmas logon ko uske aas-paas saath laayega."
+  },
+  "trickster.name": {
+   "h": "4c699b49fe15",
+   "t": "Ribbon ka shararti"
+  },
+  "trickster.pranks.0": {
+   "h": "64bf5d030ccb",
+   "t": "Cocoa ke ladle par ek harmless ribbon bow baandh deta hai, jisse lagta hai jaise woh party ke liye taiyaar hua ho."
+  },
+  "trickster.pranks.1": {
+   "h": "8d571cffa75c",
+   "t": "Dost ki jeb mein ek paper snowflake chhodta hai, note ke saath “Peechhe se tum festive lagte ho.”"
+  },
+  "trickster.pranks.2": {
+   "h": "4ab7c1dca874",
+   "t": "Kuch parcel tags ko ulta kar deta hai, phir sahi raasta dikhata hua ek madadgaar teer chhod jaata hai."
+  },
+  "trickster.pranks.3": {
+   "h": "f9238094bbc8",
+   "t": "Nim ke sote waqt uske sir par ek chhota paper crown rakh deta hai, phir shakki masoomiyat se sab kuch karne se inkaar kar deta hai."
+  },
+  "days.0.title": {
+   "h": "ffd5381d1850",
+   "t": "Wrapping Room ki paheli"
+  },
+  "days.0.locationName": {
+   "h": "1958c5f0f168",
+   "t": "Mara’s Lamplit Wrapping Room"
+  },
+  "days.0.event": {
+   "h": "8cf786c012a4",
+   "t": "Frost chalet ki khidkiyon par pankh jaise naqsh banata hai, jabki kettle daaliyon tak cinnamon ki bhaap udaati hai. Lambi table par, abhi-abhi wrap kiye gifts hari chhaon waale lamp ke neeche chamak rahe hain: har ek par ek saaf-sa sundar chhota lantern, ribbon ka loop, aur teen rays bane hain. Mara kasam khaati hai ki usne yeh nahi banaye; Nim kainchi par aise baithi hai jaise woh royon waali official seal ho."
+  },
+  "days.0.goal": {
+   "h": "0f57ed096328",
+   "t": "Mara ke wrapping room mein dhoondo aur parcel patterns ka muqabla karke pata lagao ki ajeeb nishaan kya keh rahe honge."
+  },
+  "days.0.clue": {
+   "h": "09d30d35f825",
+   "t": "Nishaan waale sab gifts par ek hi emblem hai: lantern ke upar teen rays, aur neeche ribbon ka loop. Ek tag ke pichhe ek chhota sa note hai: “Snowflakes gino; pattern ka ek raasta hai.” 3 Pattern Shards jodo."
+  },
+  "days.0.twist": {
+   "h": "d94c2dc13c80",
+   "t": "Ek hawa ka jhonka tooti khidki se chupke se aata hai aur har dheele ribbon ko utha kar ek chhote festive tornado mein ghuma deta hai. Aakhri ghoomta ribbon zameen par girte hi, sunehri kinaare waala wrapping paper ka ek tukda gayab hai—and Nim khaali ribbon spool par so rahi hai."
+  },
+  "days.0.vote.question": {
+   "h": "1dcd4ca9942b",
+   "t": "Dost ko kal sabse pehle kahan jaanch karni chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "721178d62ae7",
+   "t": "Pip ke parcel trail ka peecha karte hue market jao"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "75b54d6dc79e",
+   "t": "Group Pip se kehta hai ki apne stalls mein sunehri kinaare waale paper par nazar rakhe."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "20d3f9f540c9",
+   "t": "Purane pattern charts ke liye clock-tower attic dekho"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "8c431c419eaf",
+   "t": "Tamsin sehmati hoti hai ki woh pehli roshni mein attic kholegi aur ek extra lantern laayegi."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "23df3f4402db",
+   "t": "Wrapping room mein rukkar har tag ki list banao"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "cb56b50e022b",
+   "t": "Dost ek saaf-suthra tag board banate hain, par Nim turant uske upar let jaata hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "bf305f676b77",
+   "t": "Paanch Nishaan Wale Parcels"
+  },
+  "days.0.activities.0.story": {
+   "h": "3e7f797d2d93",
+   "t": "Wrapping room mein paper ke tukde, cookie ke tukde aur ghunghrali ribbons bikhri hui hain. Christmas ki raunak ke beech chhupe ek jaise teen-kiran wale lantern pattern wale paanch parcels dhoondo."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "0e3378ab101c",
+   "t": "Room mein naam diye gaye objects dhoondo aur nishaan lage paanch presents select karo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "3c1c8be10181",
+   "t": "Ribbon ka spool cupboard ke neeche ludhakne se pehle nishaan lage paanchon presents dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "841d2148a886",
+   "t": "Kam decoy objects dikhao aur dhoondhne ke liye extra time do."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "1ece481f47a5",
+   "t": "Room mein aur samaan bikhrao aur decoys badhao, par players ko teams mein baantne do; timer chhota rakho."
+  },
+  "days.0.activities.0.why": {
+   "h": "bbc8506bc01b",
+   "t": "Nishaan lage parcels dhoondhne se dost samajh paate hain ki room ki festive bheed mein kaunse gifts par woh unusual pattern hai."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "0cbe98d220fb",
+   "t": "Ek cozy wrapping room, jismein paale se saji khidkiyan, bhaap chhodta cocoa mug, tedhe rakhe gift boxes ka dher, pine ki tahniyan aur table ke neeche atki ribbon ki ghunghriyan hain."
+  },
+  "days.0.activities.1.title": {
+   "h": "57309dd335b4",
+   "t": "Pattern Se Parcel Tag Tak"
+  },
+  "days.0.activities.1.story": {
+   "h": "26d81db675f8",
+   "t": "Mara ke tags table par chamakdaar chhote blizzard ki tarah idhar-udhar ho gaye hain. Har unusual wrapping pattern ko us ek tag se milao jismein wahi colours aur shapes hain."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "08f8d30cce15",
+   "t": "Har pattern ko uske tag tak drag karo: rays gino, ribbon-loop ka colour dekho, lantern ka shape milao."
+  },
+  "days.0.activities.1.winText": {
+   "h": "3c2033f9883f",
+   "t": "Chhe ke chhe patterns ko unke sahi tags se milao."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "72ebe209d237",
+   "t": "Chaar pairs use karo aur players ko details compare karne ke liye extra time do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "ff96af3f9343",
+   "t": "Aath pairs use karo, matching ka kaam players mein baanto aur timer chhota rakho."
+  },
+  "days.0.activities.1.why": {
+   "h": "f42ce460dd37",
+   "t": "Patterns ko tags se milane par dost emblem ki details compare kar paate hain, bina ek chamakdaar parcel ko doosre se confuse kiye."
+  },
+  "days.0.activities.1.data.theme": {
+   "h": "771c38cd877e",
+   "t": "Gift-wrap pattern ki details aur unse milte parcel tags"
+  },
+  "days.0.activities.1.data.pairs.0.a": {
+   "h": "16196d12fe81",
+   "t": "Teen golden rays, red lantern, green loop"
+  },
+  "days.0.activities.1.data.pairs.0.b": {
+   "h": "b8ca3c96734d",
+   "t": "Tag: teen golden rays, red lantern, green loop"
+  },
+  "days.0.activities.1.data.pairs.1.a": {
+   "h": "4319b3ba0374",
+   "t": "Do silver rays, blue lantern, red loop"
+  },
+  "days.0.activities.1.data.pairs.1.b": {
+   "h": "5692f6493bb5",
+   "t": "Tag: do silver rays, blue lantern, red loop"
+  },
+  "days.0.activities.1.data.pairs.2.a": {
+   "h": "346d13227a69",
+   "t": "Ek green ray, golden lantern, blue loop"
+  },
+  "days.0.activities.1.data.pairs.2.b": {
+   "h": "77c431c1943b",
+   "t": "Tag: ek green ray, golden lantern, blue loop"
+  },
+  "days.0.activities.1.data.pairs.3.a": {
+   "h": "183164a6cb75",
+   "t": "Teen red rays, green lantern, golden loop"
+  },
+  "days.0.activities.1.data.pairs.3.b": {
+   "h": "bfd90c6a4cb9",
+   "t": "Tag: teen red rays, green lantern, golden loop"
+  },
+  "days.0.activities.1.data.pairs.4.a": {
+   "h": "769ad4d5cf7a",
+   "t": "Do golden rays, green lantern, silver loop"
+  },
+  "days.0.activities.1.data.pairs.4.b": {
+   "h": "76867ef2e712",
+   "t": "Tag: do golden rays, green lantern, silver loop"
+  },
+  "days.0.activities.1.data.pairs.5.a": {
+   "h": "cf70920a1b17",
+   "t": "Ek blue ray, red lantern, green loop"
+  },
+  "days.0.activities.1.data.pairs.5.b": {
+   "h": "de5ee6f647ea",
+   "t": "Tag: ek blue ray, red lantern, green loop"
+  },
+  "days.0.activities.2.title": {
+   "h": "af13862ba6e1",
+   "t": "Chamakte Paper Ka Raaz"
+  },
+  "days.0.activities.2.story": {
+   "h": "67c466bae285",
+   "t": "Ribbon spool ke neeche ek note chhupa hai, khushmizaaj likhawat mein likha hua, jaise likhne wale ko tukbandi ka shauk ho. Iski paheli poochti hai ki paper par kya chamak sakta hai, bina star hue."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "ff07ec2f3206",
+   "t": "Tukbandi ka jawab type karo. Yeh ek pehchaani hui cheez hai, koi insaan ya jagah nahi."
+  },
+  "days.0.activities.2.winText": {
+   "h": "17011e8d91cf",
+   "t": "Tukbandi mein jis chamakti cheez ka zikr hai, uska naam batao."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "f92c15787e24",
+   "t": "Pyaara sa hint jaldi dikhao aur doosra guess karne do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "6e159e1369ec",
+   "t": "Group ko milkar sochne do, par aakhir mein sabko ek hi jawab dena hoga."
+  },
+  "days.0.activities.2.why": {
+   "h": "01a97045330e",
+   "t": "Yeh chhoti si tukbandi wrapping paper par bani chamakti shape ke baare mein sochne ka pehla tareeka deti hai."
+  },
+  "days.0.activities.2.data.riddle": {
+   "h": "0956c8092b23",
+   "t": "Raat mein chhota sa sooraj sambhaalun, handle, glass aur roshni pehnu. Paper par banao mujhe, garam aur chhota—deewar par chamkun, main kya hoon?"
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "41032e1f928a",
+   "t": "Yeh aisi cheez hai jo koi insaan andhere raaste par saath le ja sakta hai."
+  },
+  "days.1.title": {
+   "h": "53f747166473",
+   "t": "Market Ke Dohrate Nishaan"
+  },
+  "days.1.locationName": {
+   "h": "9ea799d7c752",
+   "t": "Bramblewick’s Lantern-Lit Market Square"
+  },
+  "days.1.event": {
+   "h": "08b88f6687f1",
+   "t": "Boots ke neeche baraf char-char karti hai aur market jaag uthta hai: ghanti bajane wala chestnuts bechta hai, cocoa ka stall bhaap chhodta hai, aur Pip ke parcels rassiyon se chamakdaar rang ki machhliyon jaise jhoolte hain. Wahi lantern aur ribbon ka nishaan wrapping ke tukdon ki trail par baar-baar dikhta hai, har tukda alag stall ke sign ke neeche pin kiya hua. Nim un tukdon ke peeche aise dhyaan se chalta hai jaise kisi billi ko dabba mil gaya ho."
+  },
+  "days.1.recap": {
+   "h": "289aeaa7ebf6",
+   "t": "Mara ke wrapping room mein, tumhe baar-baar dikhne wala lantern emblem aur snowflakes ginne ko kehne wala note mila. Jab khule ribbons ghoomte hue ud gaye, toh sunehri kinaare wala paper ka ek tukda gaayab tha."
+  },
+  "days.1.goal": {
+   "h": "c7df70d1d3fb",
+   "t": "Market mein bikhre nishaan follow karo aur pata lagao ki baar-baar dikhne waale shapes ek saath kaise fit hote hain."
+  },
+  "days.1.clue": {
+   "h": "d6619cded794",
+   "t": "Sunehri kinaare waale paper scraps ek hi order mein dohraate hain: teen kirnein, ribbon ka loop, lantern. Yeh order soch-samajhkar rakha gaya hai, aur Tamsin kehti hai ki attic ka chart symbols ka matlab samjha sakta hai. 2 Pattern Shards jodo."
+  },
+  "days.1.twist": {
+   "h": "6847a1fc3dec",
+   "t": "Pip ko apne hatband mein paper ka ek tukda mila. Us par likha hai, “KEEMAT NAHI. SHARARAT NAHI. ROSHNI PADHO.” Woh market mein idhar-udhar dekhta hai aur kehta hai, “Aha! Bina price tag ki shararat—sale ka mera sabse confusing type.”"
+  },
+  "days.1.vote.question": {
+   "h": "416599d77d63",
+   "t": "Dost pattern chart dekhne ki permission kaise lein?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "6f14097d61ab",
+   "t": "Tamsin se kaho ki woh subah hote hi attic khol de"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "c9c6a0b1c0fe",
+   "t": "Tamsin maan jaati hai, bas sab log chart ko uske label waale drawer mein wapas rakhein."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "fcb263a4178d",
+   "t": "Wrapping-paper ki trail follow karke turant tower tak jao"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "afc15c7bd847",
+   "t": "Group baraf mein jaldi se daudta hua pahunchta hai, naak thandi aur josh zabardast."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "79966256401c",
+   "t": "Pip se kaho ki group ke jaanch karte waqt woh market ki bheed ka dhyaan bhatkaye"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "2710f25a85e9",
+   "t": "Pip turant ek parcel rhyme bana kar sunata hai; bheed taali bajati hai, haalaanki woh aakhri line bhool jaata hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "2ee092503283",
+   "t": "Gift Stall ko Pip se jodo"
+  },
+  "days.1.activities.0.story": {
+   "h": "55a73246ce81",
+   "t": "Nishaan waale paper ki trail stalls aur tang galiyon se guzarti hai, par jaldi mein aaye shoppers ne market ke path tiles ko har taraf ghuma diya hai. Dost tiles ko ghumayein ya sarkaayein, jab tak gift stall se Pip ke parcel counter tak lagataar raasta na ban jaaye."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "1683b3b19db5",
+   "t": "Gift stall ko Pip ke counter se jodne ke liye tiles ghumao ya sarkaao."
+  },
+  "days.1.activities.0.winText": {
+   "h": "5da96466041e",
+   "t": "Gift stall se Pip ke counter tak bina toote market ka raasta banao."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "252ade547c0d",
+   "t": "4-by-4 layout use karo, jismein blocked tiles kam aur extra time ho."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "41e5cc14be99",
+   "t": "6-by-6 layout use karo; teams poora route check karne se pehle alag-alag sections solve karein."
+  },
+  "days.1.activities.0.why": {
+   "h": "6529335fb5e3",
+   "t": "Gift stall ko Pip ke counter se jodne par dost busy market mein paper ki trail follow kar sakte hain."
+  },
+  "days.1.activities.0.data.from": {
+   "h": "6fbcce97c38a",
+   "t": "gift stall"
+  },
+  "days.1.activities.0.data.to": {
+   "h": "26ee0a978da1",
+   "t": "Pip ka parcel counter"
+  },
+  "days.1.activities.1.title": {
+   "h": "640380bfa094",
+   "t": "Snowflakes ko Sahi Order Mein Rakho"
+  },
+  "days.1.activities.1.story": {
+   "h": "88d56920a252",
+   "t": "Pip ne sample parcels ko sabse kam snowflakes se sabse zyada tak jama kiya hai, par hawa ke jhonke se display gir gaya. Har parcel par bane snowflakes ki ginti ke hisaab se, sabse kam se sabse zyada tak, parcels ko sort karo."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "f85fd5a8b03d",
+   "t": "Naam mein diye number ke hisaab se parcels ko order karo, sabse chhota pehle."
+  },
+  "days.1.activities.1.winText": {
+   "h": "e875121bfc24",
+   "t": "Saare parcels ko snowflakes ki sabse kam ginti se sabse zyada ginti tak order mein rakho."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "949ad3dd7953",
+   "t": "Chaar parcels use karo, jin par ek se chaar tak number hain, aur zyada time do."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "f7e46c80a1e4",
+   "t": "Chhe parcels aur chhota timer use karo; players milkar sort karne se pehle apna-apna hissa sort kar sakte hain."
+  },
+  "days.1.activities.1.why": {
+   "h": "f39852cc2b95",
+   "t": "Snowflake waale parcels ko order mein rakhne se dost un nishaanon ka behtar muqabla kar paate hain jo unhe baar-baar mil rahe hain."
+  },
+  "days.1.activities.1.data.prompt": {
+   "h": "6cf8625cd77b",
+   "t": "Parcels ko snowflakes ki sabse kam ginti se sabse zyada ginti tak order karo; snowflakes ki ginti har item ke naam mein di gayi hai."
+  },
+  "days.1.activities.2.title": {
+   "h": "e9fe71d64ea1",
+   "t": "Nishaanon ka Matlab"
+  },
+  "days.1.activities.2.story": {
+   "h": "d3b3135d06fd",
+   "t": "Pip market mein dekhi hui baaton ki ek chhoti notebook nikaalta hai, aur Mara aur Tamsin apni jaankaari usmein jodte hain. Pip ke notes kehte hain ki kirnein, ribbon ka loop aur lantern har scrap par bilkul isi order mein baar-baar aate hain—aur usne sunehri kinaare waale paper ka ek roll clock tower ki taraf le jaate dekha. Sawaalon se ek hairaan karne wala nateeja nikalta hai: yeh random decorations nahi, balki soch-samajhkar banaye gaye secret code ke baar-baar dohraaye gaye nishaan hain."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "d7f676788020",
+   "t": "Market ke clues aur doston ne jo seekha hai, uske hisaab se jawaab do."
+  },
+  "days.1.activities.2.winText": {
+   "h": "ea0f1e894bec",
+   "t": "Paanch mein se kam se kam chaar sawaalon ke sahi jawaab do."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "51688d6124d3",
+   "t": "Teen sawaal use karo aur do sahi jawaabon ke saath pass ho jao."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "9f898c18faf8",
+   "t": "Paanchon sawaalon ka use karo; players baat kar sakte hain, par timer chhota hoga."
+  },
+  "days.1.activities.2.why": {
+   "h": "723f9e1fc5c9",
+   "t": "Pip ki notebook aur doston ki dekhi hui baatein, soch-samajhkar banaye gaye pattern ko aam market decoration se alag pehchaanne mein madad karti hain."
+  },
+  "days.1.activities.2.data.questions.0.q": {
+   "h": "4fa46acc15fb",
+   "t": "Nishaan waale parcels par kaunsa shape baar-baar aata hai?"
+  },
+  "days.1.activities.2.data.questions.0.options.0": {
+   "h": "7043aba45cc7",
+   "t": "Teen kirnon wala lantern"
+  },
+  "days.1.activities.2.data.questions.0.options.1": {
+   "h": "debfc8ab0e55",
+   "t": "Neeli topi wala snowman"
+  },
+  "days.1.activities.2.data.questions.0.options.2": {
+   "h": "437c1295aced",
+   "t": "Chaar ribbons wali ghanti"
+  },
+  "days.1.activities.2.data.questions.0.options.3": {
+   "h": "2ef4578ec298",
+   "t": "Chhe dots wala pinecone"
+  },
+  "days.1.activities.2.data.questions.0.explain": {
+   "h": "3bb0d1e0c30c",
+   "t": "Nishaan lage parcels par sabhi mein ek lantern, teen rays, aur ribbon ka loop dikh raha hai."
+  },
+  "days.1.activities.2.data.questions.1.q": {
+   "h": "984d478dd928",
+   "t": "Snowflake parcels ko sort karne wala puzzle solve karna kis wajah se mumkin hai?"
+  },
+  "days.1.activities.2.data.questions.1.options.0": {
+   "h": "fd45b8bbdec2",
+   "t": "Paper ke colours alag-alag hain"
+  },
+  "days.1.activities.2.data.questions.1.options.1": {
+   "h": "15c00fba4a84",
+   "t": "Har parcel par snowflakes ki ginti likhi hai"
+  },
+  "days.1.activities.2.data.questions.1.options.2": {
+   "h": "ca550ae31dcb",
+   "t": "Pip ko wrapping ka order yaad hai"
+  },
+  "days.1.activities.2.data.questions.1.options.3": {
+   "h": "097d8e9142c2",
+   "t": "Bells number ke order mein bajti hain"
+  },
+  "days.1.activities.2.data.questions.1.explain": {
+   "h": "639d9a0a70d9",
+   "t": "Parcel ke naam snowflakes ki ginti batate hain, isliye order saaf hai."
+  },
+  "days.1.activities.2.data.questions.2.q": {
+   "h": "035e486b3b40",
+   "t": "Pip marks ke baare mein kya notice karta hai?"
+  },
+  "days.1.activities.2.data.questions.2.options.0": {
+   "h": "7042918a4ebc",
+   "t": "Dopahar ko unka colour badal jaata hai"
+  },
+  "days.1.activities.2.data.questions.2.options.1": {
+   "h": "548276b67fff",
+   "t": "Woh wahi order mein dobara aate hain"
+  },
+  "days.1.activities.2.data.questions.2.options.2": {
+   "h": "6de1788cfd1d",
+   "t": "Woh sab ulte lage hain"
+  },
+  "days.1.activities.2.data.questions.2.options.3": {
+   "h": "bade481fdb68",
+   "t": "Woh sirf chhote gifts par dikhte hain"
+  },
+  "days.1.activities.2.data.questions.2.explain": {
+   "h": "6276b58d05b0",
+   "t": "Pip ne notice kiya ki rays, loop, aur lantern bilkul usi order mein dobara aate hain."
+  },
+  "days.1.activities.2.data.questions.3.q": {
+   "h": "249bbcd17b84",
+   "t": "Sunehri kinaare wala wrapping paper kahan le jaate hue dekha gaya tha?"
+  },
+  "days.1.activities.2.data.questions.3.options.0": {
+   "h": "cc8fa84ebeee",
+   "t": "Jheel ki taraf"
+  },
+  "days.1.activities.2.data.questions.3.options.1": {
+   "h": "2e64f99a8604",
+   "t": "Clock tower ki taraf"
+  },
+  "days.1.activities.2.data.questions.3.options.2": {
+   "h": "c2a9798f193f",
+   "t": "Bakery ki taraf"
+  },
+  "days.1.activities.2.data.questions.3.options.3": {
+   "h": "66d49a6df436",
+   "t": "Jungle ke talab mein"
+  },
+  "days.1.activities.2.data.questions.3.explain": {
+   "h": "b7a829c896eb",
+   "t": "Pip ko yaad hai ki woh clock tower ki taraf le jaaya ja raha tha."
+  },
+  "days.1.activities.2.data.questions.4.q": {
+   "h": "0ba385ad9252",
+   "t": "Dohraaye gaye marks ka sabse mumkin maqsad kya hai?"
+  },
+  "days.1.activities.2.data.questions.4.options.0": {
+   "h": "19656d21a17b",
+   "t": "Price label"
+  },
+  "days.1.activities.2.data.questions.4.options.1": {
+   "h": "6bc752a44ca9",
+   "t": "Ek code"
+  },
+  "days.1.activities.2.data.questions.4.options.2": {
+   "h": "007dc93d5b0d",
+   "t": "Recipe ka daag"
+  },
+  "days.1.activities.2.data.questions.4.options.3": {
+   "h": "77e551ee4d97",
+   "t": "Billi ke panje ki sajawat"
+  },
+  "days.1.activities.2.data.questions.4.explain": {
+   "h": "f1a63bd91cef",
+   "t": "Marks ek khaas pattern mein dobara aate hain, aur notebook se ishara milta hai ki unmein ek message hai."
+  },
+  "days.2.title": {
+   "h": "414e9435ced5",
+   "t": "Attic ki Pehli Line"
+  },
+  "days.2.locationName": {
+   "h": "ab93ebe81232",
+   "t": "The Clock Tower’s Lantern-Lit Attic"
+  },
+  "days.2.event": {
+   "h": "02d20e07d491",
+   "t": "Tower ki seedhiyaan paale se dhake clock faces ke paas se ghoomti hui upar jaati hain; har tik aisi lagti hai jaise chamach mug par tap kar raha ho. Attic mein, lantern ki roshni wrapping paper jaise symbols se bhare chart par padti hai; clock bajte hi uska ek dheela kona phadphadata hai. Tamsin ko symbols ki key milti hai, aur uske neeche coded marks ki ek line padhne ke liye intezaar kar rahi hai."
+  },
+  "days.2.recap": {
+   "h": "fe7bea55f8d9",
+   "t": "Market mein, doston ne scraps ka peecha kiya, snowflake parcels ko sort kiya, aur jaana ki marks soch-samajh kar ek khaas order mein dohraate hain. Pip ke hatband mein ek note tha, jisne tumhe clock tower aur uske purane chart ki taraf bheja."
+  },
+  "days.2.goal": {
+   "h": "4e6321b84d9c",
+   "t": "Wrapping pattern ka agla hissa padhne aur uske emblem ki pushti karne ke liye attic chart ka use karo."
+  },
+  "days.2.clue": {
+   "h": "3f242a5f2a33",
+   "t": "Pehli line ka secret code hai “MEET BEHIND OLD WORKSHOP.” Emblem ki pushti lantern ke roop mein hoti hai, jisme ek loop aur teen rays hain, aur doosre note mein kaha gaya hai ki lantern ko teen khaas cheezon se jalana hoga. 3 Pattern Shards jodo."
+  },
+  "days.2.twist": {
+   "h": "09ef02ec479b",
+   "t": "Tower clock bajte hi, chart ki drawer se ek nanha paper crown gir padta hai. Woh Nim ko bilkul fit aata hai. Nim crown le leta hai, phir symbols ki key par aise baith jaata hai jaise use iska naya rakhwaala bana diya gaya ho."
+  },
+  "days.2.vote.question": {
+   "h": "a547b1bc8756",
+   "t": "Jungle ki talaash ke liye group ko kaise taiyaar hona chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "6157902a9a12",
+   "t": "Juniper ka lantern banane wala kit le jao"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "bd3c214bb1e8",
+   "t": "Juniper trail ke liye ek crystal, ek pinecone, aur ribbon ki ek coil pack karti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "54dd2a3fd0a1",
+   "t": "Oren se purane workshop ke raaste ke baare mein poochho"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "aa0aaab2e41a",
+   "t": "Oren workshop ki pichhli deewar ka sketch deta hai aur doston se wahin milne ka vaada karta hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "62bc40c8ce6f",
+   "t": "Extra cocoa lao aur Nim ko raasta chunne do"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "9cc0d4dfadb2",
+   "t": "Nim pehle group ko cocoa stall le jaata hai, jahan sabko ek zabardast snack milta hai aur koi directions nahi."
+  },
+  "days.2.activities.0.title": {
+   "h": "aea5e0984722",
+   "t": "Pehli Line Decode Karo"
+  },
+  "days.2.activities.0.story": {
+   "h": "d8b41a2daaff",
+   "t": "Symbol key har ajeeb nishaan ko ek letter mein badalti hai, aur gift wrap mein chhupa message ki pehli line saamne aati hai. Encoded line solve karo aur pata lagao ki dost ko ab kahan jaana chahiye."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "48de78f23160",
+   "t": "Attic ki symbol key use karo. Ismein zyaadatar letters diye hain; baaki word lengths aur hint se samajh lo."
+  },
+  "days.2.activities.0.winText": {
+   "h": "ac4cdd231656",
+   "t": "Attic ki pehli coded line decode karo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "c7a179f92b42",
+   "t": "Symbol key ko saaf dikhhao aur decoding ke liye extra time do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "1142bfd95531",
+   "t": "Words ko teams mein baant do; kam time rakho, par end mein ek quick shared check karne do."
+  },
+  "days.2.activities.0.why": {
+   "h": "33074b02265d",
+   "t": "Pehli line decode karne se attic ke symbols directions mein badal jaate hain, jinhe dost follow kar sakte hain."
+  },
+  "days.2.activities.0.data.hint": {
+   "h": "d3a46635873a",
+   "t": "Pehla word logon ko ikattha hone ko kehta hai; doosra batata hai kahan khade hona hai; aakhri do words Bramblewick ki ek purani building ka naam hain, jo uske toymaker ke retire hone ke baad se shaant padi hai."
+  },
+  "days.2.activities.1.title": {
+   "h": "8b21e262d400",
+   "t": "Emblem ki Chimes"
+  },
+  "days.2.activities.1.story": {
+   "h": "a481d2a5f23c",
+   "t": "Chart ki teen rays, ribbon loop aur lantern par ek chhote chime pattern ke nishaan bhi hain. Tamsin ise ek baar bajati hai; sequence badhta jaata hai, toh doston ko dhyaan se sunna hoga."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "cda54f4fb94b",
+   "t": "Har badhti hui chime sequence ko sahi order mein dohrao."
+  },
+  "days.2.activities.1.winText": {
+   "h": "68517d8e9c47",
+   "t": "Badhti hui chime ke sabhi paanch rounds sahi se dohrao."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "65e6ca9f96f5",
+   "t": "Teen rounds bajao, do chimes se shuru karo, aur galti hone par dobara sunne do."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "c1e45da14fab",
+   "t": "Paanch rounds bajao, teen chimes se shuru karo, aur input players ke beech pass karo."
+  },
+  "days.2.activities.1.why": {
+   "h": "051df7d07527",
+   "t": "Chime pattern dohraane se doston ko sunne ka mauka milta hai ki emblem ke parts ek saath kaise fit hote hain."
+  },
+  "days.2.activities.2.title": {
+   "h": "18a9dbe2e41c",
+   "t": "Missing Emblem Banao"
+  },
+  "days.2.activities.2.story": {
+   "h": "7bdd5f28c922",
+   "t": "Chart ka ek kona ghis kar blank ho gaya hai, lekin Tamsin ko yaad hai ki wahan kya hona chahiye. Emblem banao, taaki attic chart poora ho sake aur wrapping ke nishaanon se compare kiya ja sake."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "a9c8102d7bc8",
+   "t": "Ek lantern, ribbon loop aur roshni ki teen rays banao."
+  },
+  "days.2.activities.2.winText": {
+   "h": "12a05c3a0d9c",
+   "t": "Ribbon loop aur roshni ki teen rays ke saath ek lantern banao."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "c7ebe15ad1df",
+   "t": "Extra time do aur players ko drawing ek baar revise karne do."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "ca7ac7a3be23",
+   "t": "Har player se ek feature add karwao, phir chhote timer par shared drawing submit karo."
+  },
+  "days.2.activities.2.why": {
+   "h": "dbaa6a55d677",
+   "t": "Missing emblem poora karne se dost chart ko parcels par bane nishaanon se compare kar sakte hain."
+  },
+  "days.2.activities.2.data.subject": {
+   "h": "3c0378515b88",
+   "t": "Gift-wrap ka missing emblem"
+  },
+  "days.2.activities.2.data.features.0": {
+   "h": "0a153e1522a6",
+   "t": "ek lantern"
+  },
+  "days.2.activities.2.data.features.1": {
+   "h": "db3ded323c32",
+   "t": "lantern ke neeche ek ribbon loop"
+  },
+  "days.2.activities.2.data.features.2": {
+   "h": "35dc02179251",
+   "t": "lantern ke upar roshni ki teen rays"
+  },
+  "days.3.title": {
+   "h": "d35cf1c2f3a9",
+   "t": "Barf ke Peechhe Wala Darwaza"
+  },
+  "days.3.locationName": {
+   "h": "6811ddf8afa5",
+   "t": "The Fir-Shadow Clearing Behind the Old Workshop"
+  },
+  "days.3.event": {
+   "h": "fc04bab99231",
+   "t": "Halki si blizzard fir ke pedon ke beech se guzarti hai, unki shaakhon ko safed, gol-matol chhatriyon jaisa bana deti hai. Purani workshop ke peeche, Juniper ko ek snowdrift dikhta hai jo shak ki had tak ek bahut bade mitten jaisa hai, jabki Oren deewar par knock karke andar se khokhli awaaz sunne ki koshish karta hai. Coded message yahin ki taraf ishara kar raha hai, lekin chhupa hua room tab tak saamne nahi aayega jab tak uska lantern jalaya na jaaye."
+  },
+  "days.3.recap": {
+   "h": "fb1e90bfcc06",
+   "t": "Attic chart ne doston ko ek line decode karne mein madad ki, jo unhe purani workshop ke peeche le jaati hai, aur emblem ka lantern, ribbon loop aur teen rays confirm ho gaye. Ek note mein lantern jalane ke liye teen materials ka naam bhi tha."
+  },
+  "days.3.goal": {
+   "h": "52dc2e086a89",
+   "t": "Barfili clearing mein dhoondo aur workshop ke chhupe hue passage ka raasta pata lagao."
+  },
+  "days.3.clue": {
+   "h": "4337614bbfce",
+   "t": "Chhupa hua room ka darwaza brass key se khulta hai, aur lantern ki roshni ek aakhri note dikhati hai: “Un doston ke liye jo roshni laayein; makers ko hall mein ikattha karo.” 2 Pattern Shards jodo."
+  },
+  "days.3.twist": {
+   "h": "383e186cf70a",
+   "t": "Secret room mein mudi hui bunting, extra lanterns aur haath se likhi guest list hai—par party ka khaana nahi. Oren maanta hai ki room tayyar karne mein usne madad ki thi, phir sabse kehta hai ki kal makers ke aane tak is baat ko chup rakhein. Nim ko napkin drawer pehle hi mil chuka hai."
+  },
+  "days.3.vote.question": {
+   "h": "2aa9e23a4c8e",
+   "t": "Makers ke surprise ke liye dost kya tayyar karein?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "5a923ae36880",
+   "t": "Hall ko lanterns aur bunting se sajao"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "64e196950d3a",
+   "t": "Group garmahat bhari lights latkata hai aur welcome ke liye sabse chamakdaar lantern bacha kar rakhta hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "7cf72b51d221",
+   "t": "Cocoa, cookies aur ek badi sharing table tayyar karo"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "eb6a55fd93c2",
+   "t": "Hall mein cinnamon ki bhaap bhar jaati hai aur cookies ka ek sachmuch zabardast dher lag jaata hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "5ae9e3f10139",
+   "t": "Nim se napkins ki dekh-rekh karne ko kaho"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "24ca936a25af",
+   "t": "Nim apna kaam poori sanjeedgi se leti hai aur har mudi hui napkin par ek-ek karke baith jaati hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "524f591bcfe5",
+   "t": "Workshop ki Chabi Dhoondo"
+  },
+  "days.3.activities.0.story": {
+   "h": "40b4263d2fac",
+   "t": "Barf ka ek dhila dher us chabi ko chhupa raha hai jo purani workshop ka chhupa hua darwaza kholti hai. Grid ko dhyaan se dekho: neeche dabi barfili jagahen nuksaan nahi pahunchayengi, bas doston ki raftaar dheemi kar dengi."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "85cf07724560",
+   "t": "Chabi dhoondhne ke liye barf ki tiles tap karo. Barfili jagahon se bacho."
+  },
+  "days.3.activities.0.winText": {
+   "h": "d1eb283b5f9c",
+   "t": "Safe searches khatam hone se pehle peetal ki workshop chabi dhoondh lo."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "6f7b354431a3",
+   "t": "Teen hazards aur extra turns ke saath 5-by-5 grid use karo."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "22552083f838",
+   "t": "Das hazards wala 7-by-7 grid use karo; players alag-alag sections parallel mein search kar sakte hain."
+  },
+  "days.3.activities.0.why": {
+   "h": "f6af5b737d58",
+   "t": "Workshop ki chabi milne se doston ko us jagah ko explore karne ka raasta milta hai jahan coded message unhe le aaya."
+  },
+  "days.3.activities.0.data.treasureName": {
+   "h": "3536e98797d3",
+   "t": "Peetal ki workshop chabi, jiske chhalle mein neela dhaaga bandha hai"
+  },
+  "days.3.activities.1.title": {
+   "h": "2c969b47876f",
+   "t": "Chhupe Kamre ka Lantern Jalao"
+  },
+  "days.3.activities.1.story": {
+   "h": "023b8909c06f",
+   "t": "Juniper ka note kehta hai ki purane lantern ko itni tez roshni dene ke liye teen cheezein chahiye ki darwaza dikh jaaye. Sirf message mein batayi gayi cheezein chuno; baaki workshop ka bikhra hua samaan bas lalchaane ke liye hai."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "f1776c966ff8",
+   "t": "Clue se sahi teen cheezein chuno."
+  },
+  "days.3.activities.1.winText": {
+   "h": "e8e9f3df551e",
+   "t": "Note mein batayi gayi theek teen cheezein chuno."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "b189893bfa26",
+   "t": "Paanch cheezein do aur poora clue do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "734cf0f7239f",
+   "t": "Aath cheezein do aur submit karne se pehle group ko milkar baat karne do."
+  },
+  "days.3.activities.1.why": {
+   "h": "325ec8d8d3dd",
+   "t": "Message mein batayi gayi cheezein chunne se dost jaanch sakte hain ki chhupe kamre ke lantern ko kya chahiye."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "597f7f3f051f",
+   "t": "Note mein batayi gayi theek teen cheezein chuno: lantern ki chhoti lau ko jalaye rakhne ke liye ek pinecone, roshni ko ek jagah jama karne ke liye ek crystal, aur batti ko sambhaalne ke liye ek ribbon."
+  },
+  "days.3.activities.1.data.clue": {
+   "h": "4dcfb3926739",
+   "t": "Message mein pinecone, crystal aur ribbon ka naam hai."
+  },
+  "days.3.activities.2.title": {
+   "h": "9ace8b52787e",
+   "t": "Chhupa Hua Raasta"
+  },
+  "days.3.activities.2.story": {
+   "h": "6b43e1e874d3",
+   "t": "Emblem lantern sunehri chamakne lagta hai, aur workshop ki deewar mein ek shelf halki si charmarahat ke saath andar ki taraf khul jaati hai. Uske aage, tang raaston ka maze chhupe kamre ke darwaze tak jaata hai; deewaron se cedar, beeswax aur purane gingerbread ki khushboo aati hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "11acf5a6a1c4",
+   "t": "Maze se hote hue chhupe kamre ke darwaze tak jao."
+  },
+  "days.3.activities.2.winText": {
+   "h": "37034bbf37b9",
+   "t": "Cedar wale raaste mein bhatke bina chhupe kamre ke darwaze tak pahunch jao."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "49435565030e",
+   "t": "Kam dead ends aur extra time wala 7-by-7 maze use karo."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "712625aaa590",
+   "t": "15-by-15 maze use karo; raasta dhoondhne ki zimmedari baanto aur timer chhota rakho."
+  },
+  "days.3.activities.2.why": {
+   "h": "47e80dd50d56",
+   "t": "Chhupe raaste par chalte hue dost workshop ki deewar ke paar intezaar kar rahi jagah ke aur kareeb pahunchte hain."
+  },
+  "days.3.activities.2.data.goalName": {
+   "h": "97a10d337298",
+   "t": "chhupe kamre ka darwaza"
+  },
+  "days.4.title": {
+   "h": "113287e97dba",
+   "t": "Chhupe Hall Mein Swagat"
+  },
+  "days.4.locationName": {
+   "h": "02e79b1d2744",
+   "t": "The Grand Festival Hall, Bright with Lanterns"
+  },
+  "days.4.event": {
+   "h": "e496403ad1e0",
+   "t": "Dost hall ke darwaze kholte hain, aur oonchi khidkiyon ke paar hare aur sunehre aurora ke ribbon lehrate hain. Gaon ke makers—woh dost jinhone poore hafte sajawat, parcels aur lanterns mein madad ki—apna chhupa kamra Christmas party mein badla hua dekhne aate hain, jahan cocoa, music aur har gift surakshit rakha gaya hai. Raaz bhara wrapping code shuru se hi swagat ki yojana tha: Oren ne Mara aur Tamsin ki madad se kamra chhupaya tha, taaki makers ko bhi ek surprise mile."
+  },
+  "days.4.recap": {
+   "h": "e667ae2e25cb",
+   "t": "Workshop ke peeche doston ko chabi mili, unhone emblem lantern jalaya aur party ki sajawat se bhare chhupe kamre mein gaye. Oren ne sabse kaha ki makers ke aane tak taiyaari ki baat chup rakhein."
+  },
+  "days.4.goal": {
+   "h": "8130d54cf472",
+   "t": "Hall ko taiyaar karo aur makers ka roshan, khushi bhare Christmas celebration mein swagat karo."
+  },
+  "days.4.clue": {
+   "h": "d7b991242eaa",
+   "t": "Aakhri clue khud party hai: message makers ke liye swagat ki yojana tha, jo wrapping pattern mein chhupaya gaya tha taaki surprise raaz rahe. Doston ne saare clues ikattha kar liye, kamra dhoondh liya aur poore gaon ko saath le aaye."
+  },
+  "days.4.twist": {
+   "h": "7f224681d2fa",
+   "t": "Nim chhota sa paper crown pehne aur napkin ko shahi cape ki tarah odhe saamne aata hai. Oren hanskar maanta hai ki batakh jaisi lantern ki parchhai jaanboojhkar banayi thi; poora hall vote karta hai ki ab yahi party ka official mascot hai."
+  },
+  "days.4.vote.question": {
+   "h": "9b424120f651",
+   "t": "Sab celebration ki shuruaat kaise karein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "21a0654fbe27",
+   "t": "Makers aur unke doston ke naam jaam uthao"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "1aa7ee15b45f",
+   "t": "Hall mein mugs ki khushnuma khanak goonjti hai aur sab milkar kehte hain, “Makers ke naam!”"
+  },
+  "days.4.vote.options.1.label": {
+   "h": "64d880fff23d",
+   "t": "Swagat ka chant shuru karo aur har lantern jalao"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "b9d45c4b05b8",
+   "t": "Roshni darwaze se balcony tak sunehri lehar mein us taal ka jawaab deti hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "8bda45799591",
+   "t": "Nim ko pehla cookie chunne do"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "d094f3d4f8cd",
+   "t": "Nim har cookie ko soonghta hai, sabse badi chunta hai, aur pyaar se yaad dilaya jaata hai ki party mein baantkar khana bhi zaroori hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "6c5adddc965e",
+   "t": "Makers ka Swagat Chant"
+  },
+  "days.4.activities.0.story": {
+   "h": "c4d311557bf0",
+   "t": "Hall ke lanterns tab tak steady beat ka wait karte hain, phir sab ek saath glow karte hain. Dost makers ke cheerful welcome chant ke saath taal milate hain, uski rhythm match karke signal dete hain ki surprise ready hai."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "97ae46234a8d",
+   "t": "“Lanterns in the Hall” par tap karo, 100 beats per minute wala original chant."
+  },
+  "days.4.activities.0.winText": {
+   "h": "1395b9362740",
+   "t": "Chant ke 12 beats mein se kam se kam 10 par sahi time pe tap karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "b153a9de5767",
+   "t": "12 mein se aath beats zaroori rakho aur extra practice time do."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "fb35cda6bf15",
+   "t": "Players ko beat sequence baantne do, ten hits zaroori rakho, aur timer chhota karo."
+  },
+  "days.4.activities.0.why": {
+   "h": "e66f664d198a",
+   "t": "Ek shared welcome chant se doston ko lantern-lit hall mein milkar khushiyon ki raunak laane ka mazedaar tareeka milta hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "cec4992ee5ab",
+   "t": "Lanterns in the Hall"
+  },
+  "days.4.activities.1.title": {
+   "h": "c09cd7d5a944",
+   "t": "Lambi Kahaani Kisne Sunayi?"
+  },
+  "days.4.activities.1.story": {
+   "h": "62f2ff252149",
+   "t": "Jab sab ikattha hote hain, chaar helpers batate hain ki unhone surprise ki taiyaari kaise ki. Ek baat doston ne jo seekha usse match nahi karti: bas us ek jhooth ko pehchaano aur bolne waale ko galatfehmi samjhaane do."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "7c45fa0759c6",
+   "t": "Woh ek statement chuno jo pehle mile clues se takraati hai. Sirf ek baat jhoothi hai."
+  },
+  "days.4.activities.1.winText": {
+   "h": "999c77454e42",
+   "t": "Us ek helper ko pehchaano jiska claim doston ki khoj se match nahi karta."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "9e68f4a1e33a",
+   "t": "Statements ke saath key aur door ke clues bhi dikhao, aur dobara dekhne ka mauka do."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "d2d8ade93eb8",
+   "t": "Har player ko discuss karne ke liye ek statement do, phir chhote timer mein milkar ek choice karo."
+  },
+  "days.4.activities.1.why": {
+   "h": "733ba8cf0328",
+   "t": "Helpers ki baaton ko compare karke dost celebration shuru hone se pehle galatfehmi door kar sakte hain."
+  },
+  "days.4.activities.1.data.suspects.0.statement": {
+   "h": "6c5fbe6f559e",
+   "t": "Kisi ke aane se pehle maine cocoa ke mugs aur welcome table saja diye the."
+  },
+  "days.4.activities.1.data.suspects.1.statement": {
+   "h": "a2e522dba95f",
+   "t": "Attic ke chart mein lantern ka emblem tha aur usne humein pehli coded line di."
+  },
+  "days.4.activities.1.data.suspects.2.statement": {
+   "h": "ad24630ab5aa",
+   "t": "Door par lantern jalane ke liye pinecone, crystal aur ribbon chahiye tha."
+  },
+  "days.4.activities.1.data.suspects.3.statement": {
+   "h": "1b0e0a5851c5",
+   "t": "Hidden-room ka door silver bell se khula; humne key kabhi use nahi ki."
+  },
+  "days.4.activities.1.data.reveal": {
+   "h": "b97323daf25d",
+   "t": "Oren ka claim jhooth hai: doston ne brass workshop key dhoondi aur use ki, aur lantern jalne ke baad final door khula. Oren koi doosra mystery nahi chhupa raha—helpers ko bulaane ke liye usne jo silver bell bajayi thi, woh door kholne waali key ke saath uski galti se mix ho gayi."
+  },
+  "days.4.activities.2.title": {
+   "h": "126239a9533e",
+   "t": "Makers Ke Naam Ek Toast"
+  },
+  "days.4.activities.2.story": {
+   "h": "caa2c6488a27",
+   "t": "Makers aa gaye hain, lanterns glow kar rahe hain, aur cocoa se cinnamon ki aisi bhaap uth rahi hai ki sabke glasses dhundhla gaye hain. Christmas mein roshni laane mein madad karne waale doston ko thank you kehne ke liye ek chhota sa toast share karo."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "17bd382d8865",
+   "t": "Makers ko thank you kaho aur Christmas par dosti ka jashn manao."
+  },
+  "days.4.activities.2.winText": {
+   "h": "688e9aad4abc",
+   "t": "Kam se kam paanch words ka festive toast likho, jisme Christmas mein roshni laane ke liye makers ko thank you kaha ho."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "8965a1a64f27",
+   "t": "Likhnay ke liye extra time do aur paanch words ka simple toast accept karo."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "adc6991a6e24",
+   "t": "Group ke sab logon ke contributions se ek shared toast banao, chhote timer ke saath."
+  },
+  "days.4.activities.2.why": {
+   "h": "1a786cade713",
+   "t": "Toast se doston ko makers ko thank you kehne aur unke taiyaar kiye welcome ka jashn manane ka mauka milta hai."
+  },
+  "days.4.activities.2.data.prompt": {
+   "h": "3d1394379f98",
+   "t": "Celebration mein roshni laane ke liye makers ko thank you kehta hua ek warm Christmas toast likho."
+  },
+  "days.4.activities.2.data.criteria": {
+   "h": "4ab4ab78d3f0",
+   "t": "Toast friendly aur festive hona chahiye, gratitude ya thanks ka zikr kare, aur makers, dosti ya milkar Christmas ki khushi ka jashn manaye."
+  },
+  "finale.winText": {
+   "h": "28783e1cdf68",
+   "t": "70 ya usse zyada Hearthlight aur kam se kam 8 Pattern Shards ke saath, dost pattern code solve karte hain, hidden room kholte hain aur makers ka lantern-bright Christmas party mein welcome karte hain. Duck-shaped shadow dekhkar makers hanste hain, cocoa ki bhaap uthti rehti hai aur aurora ke neeche gift swap shuru hota hai."
+  },
+  "finale.softLoseText": {
+   "h": "d73544524895",
+   "t": "Agar dost 70 se kam Hearthlight par finish karte hain ya 8 se kam Pattern Shards jama karte hain, toh party phir bhi hoti hai—bas thodi der se aur kuch zyada uljhi ribbons ke saath. Makers decor poora karne mein madad karte hain, sab warm cocoa share karte hain, aur hidden-room ka code gaon ki shaam ki favourite kahaani ban jaata hai."
+  },
+  "rewards.0": {
+   "h": "8f623c894da8",
+   "t": "Three-Ray Lantern Trail: group ke liye warm gold footsteps effect."
+  },
+  "rewards.1": {
+   "h": "a0aef2255bb8",
+   "t": "Bramblewick Gift-Wrap Set: lanterns, ghoomti ribbons aur chhote snowflakes ke patterns waale parcel skins."
+  },
+  "rewards.2": {
+   "h": "4351d1c353b9",
+   "t": "Nim’s Royal Paper Crown: pehenne laayak paper crown, jisme blink karta cat-paw charm hai."
+  }
+ }
+}

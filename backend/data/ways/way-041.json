@@ -1,0 +1,819 @@
+{
+  "id": 41,
+  "title": "The Little Lanternmaker",
+  "theme": "light",
+  "tagline": "A lost apprentice, a secret gift, and five days to bring its light to the Christmas gathering.",
+  "setting": {
+    "name": "Hearthpine Village",
+    "description": "A snow-dusted village where friends gather for Christmas in a converted clockwork mill. Its bright assembly hall smells of pine pitch and orange peel; lanterns sway over the market, and the old storeroom tower is crammed with more shelves than anyone can sensibly count."
+  },
+  "hook": "On the first morning of the Christmas gathering, new apprentice Pippa Bellwether disappears from the busy assembly hall—leaving behind one mitten, a trail of wooden toy scraps, and a lantern still glowing on the floor. Nobody is in danger, but Pippa has never learned the mill’s maze of storerooms, and the friends fear she’ll miss the party she worked so hard to join. Following her clues reveals she has been building a secret gift for the whole village: a lantern that can hold everyone’s Christmas wishes as points of light. The friends must find her, finish it together, and get it glowing before the feast begins.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Hearthpine Village, where a converted clockwork mill hosts the gathering. When new apprentice Pippa Bellwether goes missing from the busy assembly hall, you set out to help her find her way back before the feast.",
+    "stakes": "Pippa is safe, but the mill’s maze of rooms could keep her from joining the celebration she worked so hard to be part of. If you can’t help in time, her Christmas gift may miss its moment in the glow of the gathering.",
+    "goal": "Over five days, follow the trail through the hall, market, storeroom tower, and pines, then help Pippa bring her work to the Christmas gathering. Keep your eyes open, your friends close, and perhaps a mug of cocoa within reach."
+  },
+  "cast": [
+    {
+      "name": "Deputy Evergreen",
+      "who": "A pinecone promoted during a harmless prank, Deputy Evergreen briefly brings a little official dignity to the Christmas clutter."
+    }
+  ],
+  "palette": {
+    "sky": "#C7DDF0",
+    "accent": "#C94A3A",
+    "glow": "#F6C85F"
+  },
+  "meter": {
+    "name": "Gathering Glow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "keen-eyed-keeper",
+      "name": "Keen-Eyed Keeper",
+      "ability": "Once each day, ask for a free hint on any activity; the mill’s little details seem to arrange themselves for you.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy spotting patterns and nudging a stuck team forward.",
+      "storyRole": "You’re the Keen-Eyed Keeper, the friend who notices when a wheel, a label, or a tiny detail seems out of place. Your knack for spotting patterns helps the group make sense of the mill’s busy corners."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Ask three extra questions of NPCs each day; even the quietest stallholder has a story for a friendly listener.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like character chats, gossip, and gathering context.",
+      "storyRole": "You’re the Market Mingle, the friend who can turn a quick hello into a proper conversation. Your easy curiosity helps the group learn the people and rhythms of Hearthpine’s Christmas market."
+    },
+    {
+      "id": "cocoa-comforter",
+      "name": "Cocoa Comforter",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Gathering Glow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to steady the group and keep the mood buoyant.",
+      "storyRole": "You’re the Cocoa Comforter, the friend who knows that a warm mug and a moment to breathe can steady a chilly team. Your cosy pauses keep the search feeling like a Christmas gathering, not a race."
+    },
+    {
+      "id": "memory-maker",
+      "name": "Memory-Maker",
+      "ability": "Pin a private note or photo of any clue to the shared board, so the group can revisit a detail later.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who love collecting evidence and making a case together.",
+      "storyRole": "You’re the Memory-Maker, the friend who saves the little details before they vanish into the day’s bustle. Your notes and snapshots help everyone compare what they’ve noticed as the trail unfolds."
+    },
+    {
+      "id": "rhythm-rallier",
+      "name": "Rhythm Rallier",
+      "ability": "Double the meter reward from one sequence, rhythm, or catch activity each day.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy timing, patterns, and a satisfying team payoff.",
+      "storyRole": "You’re the Rhythm Rallier, the friend who taps a spoon on a mug and somehow gets everyone keeping time. Your sense of rhythm is just the thing for chimes, tumbling wheels, and a lantern that needs a steady beat."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who like exploring scenes and searching every nook.",
+      "storyRole": "You’re the Lantern Scout, the friend who checks the dim corners and follows the warmest glimmer. Your patient searching helps the group explore every shelf, bench, and tucked-away nook."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pippa-bellwether",
+      "name": "Pippa Bellwether",
+      "title": "New apprentice lanternmaker",
+      "personality": "Bright, inventive, and so focused she forgets where she put her own sleeves.",
+      "speechStyle": "Fast little bursts; ends serious plans with “and then—ta-da!”",
+      "knowledge": "Knows the secret gift’s purpose and the route she took, but only shares pieces as the friends catch up with her clues.",
+      "secret": "She is making a many-windowed wish lantern for the village gathering, not a gift for one person. She left deliberate clues so her friends could help finish it.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "New apprentice lanternmaker Pippa Bellwether works at the mill with quick little bursts of speech and plans that end, “and then—ta-da!” She’s the reason you and your friends are following the trail this Christmas.",
+      "wants": "Pippa wants to be part of the Christmas gathering and hopes her careful work will bring a little warmth to it.",
+      "look": {
+        "kind": "human",
+        "primary": "#D78354",
+        "secondary": "#42664A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mara-brindle",
+      "name": "Mara Brindle",
+      "title": "Millwright and hall keeper",
+      "personality": "Practical, fond of tidy shelves, secretly sentimental about every handmade object.",
+      "speechStyle": "Dry, precise observations, followed by a soft “Still, it’s rather lovely.”",
+      "knowledge": "Can explain the mill’s route tiles and identify Pippa’s wooden scraps by their fresh, pale cut marks.",
+      "secret": "She borrowed the hall’s brass compass to repair a stuck door latch and forgot to record it; it was not Pippa’s missing guide.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Millwright and hall keeper Mara Brindle keeps the assembly hall running with tidy, precise observations; after a practical remark, she may add, “Still, it’s rather lovely.” You’ll find her among the hall’s tools and workbenches.",
+      "wants": "Mara wants the mill to be in good order for the Christmas gathering, with its handmade decorations treated kindly.",
+      "look": {
+        "kind": "human",
+        "primary": "#6C7D8F",
+        "secondary": "#B64B3A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tavi-tinsel",
+      "name": "Tavi Tinsel",
+      "title": "Market ribbon-and-button seller",
+      "personality": "Dramatic, generous, and incapable of whispering near a bell display.",
+      "speechStyle": "“Well, if that isn’t a turn!” and emphatic hand gestures.",
+      "knowledge": "Saw Pippa pass with toy scraps and can match the pieces to the market’s craft stalls.",
+      "secret": "She has been secretly making a ridiculous knitted hat for the market bell, because she thinks it looks cold.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Ribbon-and-button seller Tavi Tinsel greets the market with emphatic gestures and a booming “Well, if that isn’t a turn!” You and your friends can find her among the Lantern-Lace Market stalls.",
+      "wants": "Tavi wants the market to feel festive and lively, and hopes her stalls help make the gathering memorable.",
+      "look": {
+        "kind": "human",
+        "primary": "#B8413A",
+        "secondary": "#E8B94F",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "ollie-wick",
+      "name": "Ollie Wick",
+      "title": "Keeper of the storeroom tower",
+      "personality": "Shy, meticulous, and delighted by a good label.",
+      "speechStyle": "Quietly lists facts in threes, then asks, “Was that useful?”",
+      "knowledge": "The storeroom chimes mark safe passages; Pippa used them to keep from looping back on herself.",
+      "secret": "He moved three lanterns to test their brightness and relabelled them in the wrong order, causing a harmless shelf mix-up.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Storeroom tower keeper Ollie Wick quietly lists facts in threes, then checks, “Was that useful?” Every shelf, label, and carefully arranged tower store answers to his system.",
+      "wants": "Ollie wants the tower’s stores to be clear and orderly for Christmas, and would like his careful records to come in handy.",
+      "look": {
+        "kind": "human",
+        "primary": "#56806A",
+        "secondary": "#D7C8A8",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "The mill’s resident magpie",
+      "personality": "Curious, shiny-object obsessed, and an excellent accidental witness.",
+      "speechStyle": "A string of bright chirps, followed by one clearly practised “Well!”",
+      "knowledge": "Saw Pippa carry a lantern towards the pine clearing and drop a little gear beside a stump.",
+      "secret": "She collected a shiny button from the floor and tucked it in her nest; it belongs to no important mechanism.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "The mill’s resident magpie, Juniper, is fond of shiny things and bright chirps, followed by one clearly practised “Well!” You and your friends may spot her around the mill or market.",
+      "wants": "Juniper wants to inspect whatever glints this Christmas and, if the mood takes her, join the friendly bustle.",
+      "look": {
+        "kind": "animal",
+        "primary": "#303A49",
+        "secondary": "#7B8C9C",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "edda-pine",
+      "name": "Edda Pine",
+      "title": "Forest path tender and baker",
+      "personality": "Warm, observant, and cheerfully exact about recipes.",
+      "speechStyle": "Speaks in comforting comparisons: “A good plan is like a bun—give it room to rise.”",
+      "knowledge": "Found Pippa’s note about safe, simple lantern materials and knows which clearing has a covered workbench.",
+      "secret": "She left a basket of berries near the workbench for Pippa’s snack, then worried they might stain the plans.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Forest path tender and baker Edda Pine gives advice in comforting comparisons: “A good plan is like a bun—give it room to rise.” You and your friends can find her where forest paths meet warm baking.",
+      "wants": "Edda wants the forest paths to be welcoming and the Christmas gathering to have something freshly baked to share.",
+      "look": {
+        "kind": "human",
+        "primary": "#8C5E48",
+        "secondary": "#F0D5A1",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle-Jacket Friend",
+    "pranks": [
+      "Swap one friend’s boot laces for soft ribbon bows, then leave a note: “A formal entrance, please.”",
+      "Make the cocoa mugs give a tiny harmless jingle when lifted by slipping a bell beneath the shared tray.",
+      "Put a paper crown on the largest pinecone and announce it has been promoted to Deputy Evergreen."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Workbench",
+      "zone": "hall",
+      "locationName": "The Sunwheel Assembly Hall",
+      "ambience": "morning",
+      "event": "The assembly hall is all bright windows, pine-scented sawdust, and cocoa steam curling past the tool racks. Pippa’s workbench is empty except for one mitten, a warm lantern, and a wheel that rolls in a determined circle straight into Mara’s boot. “First day,” Mara says, “and already the furniture is escaping.”",
+      "goal": "Search the assembly hall and follow Pippa’s first signs of where she hoped to go.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Lantern Landmark",
+          "kind": "riddle",
+          "story": "A note beside Pippa’s lantern holds a rhyme she wrote to help herself find the way back from anywhere in the mill.",
+          "instructions": "Solve the rhyme and type the landmark it describes: a fixed guide that can be seen from the assembly hall.",
+          "winText": "Name the landmark that can guide Pippa back.",
+          "scale2": "With two players, the rhyme appears line by line and you have extra time to discuss it.",
+          "scale6": "With six players, split into two reading teams; each team gets a different line first, then share observations before answering.",
+          "meterReward": 8,
+          "why": "Pippa left a rhyme beside her lantern to help find a fixed landmark from anywhere in the mill.",
+          "data": {
+            "riddle": "I have two hands but never clap, / I face the hall and mark each lap. / When winter dusk turns blue and deep, / My golden face still guards your sleep. What am I?",
+            "answer": "clock",
+            "accept": [
+              "clock",
+              "the clock",
+              "tower clock",
+              "clock tower"
+            ],
+            "hint": "Look for a fixed landmark with hands that point, rather than a light someone carries."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Pippa’s Scattered Kit",
+          "kind": "hidden",
+          "story": "The hall’s benches are piled with toy parts, folded cloth, cookie tins, and tools. Pippa’s useful belongings are hiding in plain sight among the Christmas clutter.",
+          "instructions": "Search the 3D assembly hall for the named objects. Find the lantern, scarf, mitten, compass, and note to complete the search.",
+          "winText": "Find all five named belongings.",
+          "scale2": "With two players, the objects are highlighted one at a time and the search timer is longer.",
+          "scale6": "With six players, split into two search groups; the room contains extra decorative clutter and the timer is shorter.",
+          "meterReward": 7,
+          "why": "Sorting Pippa’s useful things from the hall’s Christmas clutter gives the group a clearer sense of her workday.",
+          "data": {
+            "room": "A sunlit mill assembly hall with frosted windowpanes, swaying garlands, toy benches, a cocoa station, and scattered ribbons.",
+            "items": [
+              {
+                "name": "Pippa’s lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "Wool scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "Striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Brass compass",
+                "asset": "compass"
+              },
+              {
+                "name": "Folded note",
+                "asset": "note"
+              },
+              {
+                "name": "Cookie tin",
+                "asset": "cookie"
+              },
+              {
+                "name": "Pinecone decoration",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Guide the Little Wheel",
+          "kind": "route",
+          "story": "A floor plan is built into the hall tiles, but several track pieces have spun around when the toy wheel bumped the bench.",
+          "instructions": "Rotate or slide the tiles to link Pippa’s starting bench to the lit welcome desk.",
+          "winText": "Connect the starting bench to the welcome desk with a continuous path.",
+          "scale2": "With two players, fewer tiles need rotating and the route can be retried without a timer.",
+          "scale6": "With six players, divide the floor into two halves; each half has a few extra tiles and a shorter planning timer.",
+          "meterReward": 10,
+          "why": "The toy wheel has knocked the floor-track tiles out of place, and setting a route helps the group understand the hall’s paths.",
+          "data": {
+            "gridSize": 4,
+            "from": "Pippa’s starting bench",
+            "to": "The lit welcome desk"
+          }
+        }
+      ],
+      "clue": "The wheel is freshly cut from pale wood, and the note’s last line says: “Market lights next; bring the pieces where makers mend.” Add one Glimmer Clue.",
+      "twist": "A tiny wooden gear rolls from the hall’s return slot. Mara swears the slot has never returned anything before. On its back is a dab of red market wax.",
+      "vote": {
+        "question": "How should the friends begin tomorrow’s search?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask the market makers about the red wax",
+            "outcome": "The group plans a friendly round of stall visits and earns the makers’ trust.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the gear’s trail immediately",
+            "outcome": "The friends bundle up and scout the nearby lantern lane before breakfast.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold a solemn committee meeting for the gear",
+            "outcome": "Everyone gives the gear a chair at the table. It receives no cocoa, but the group has a very nice laugh.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Scraps in the Market Snow",
+      "zone": "market",
+      "locationName": "The Lantern-Lace Market",
+      "ambience": "afternoon",
+      "event": "Market lanterns sway overhead while snow squeaks under boots; every stall seems to smell of something excellent. Tiny toy scraps lead past the ribbon seller, the gingerbread stand, and a basket of buttons Juniper is pretending not to admire. Tavi leans over her counter: “Well, if that isn’t a turn—someone’s been assembling a toy on the run!”",
+      "recap": "Pippa’s workbench was empty, but her lantern, mitten, and notes gave you a first trail through the hall. A message pointed towards the market, and a little gear arrived with a dab of red wax.",
+      "goal": "Ask the market makers about the scattered craft pieces and follow the trail onward.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Catch the Tumbling Wheels",
+          "kind": "catch",
+          "story": "A gust has lifted a basket of little toy gear-wheels into the air, and they’re bouncing down through the market awnings among the falling snowflakes.",
+          "instructions": "Catch the falling toy gear-wheels and avoid the falling snowflakes. Catch 8 gear-wheels within 45 seconds to win.",
+          "winText": "Catch at least 8 toy gear-wheels before time runs out; do not collect snowflakes.",
+          "scale2": "With two players, the target is 6 wheels and the timer is 60 seconds.",
+          "scale6": "With six players, split into three pairs, catch 12 gear-wheels in 35 seconds, and call out snowflakes to one another.",
+          "meterReward": 8,
+          "why": "Catching the tumbling wooden wheels stops the market walkway becoming a very silly obstacle course.",
+          "data": {
+            "catchItem": "gear",
+            "avoidItem": "snowflake",
+            "target": 8,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Where Each Part Belongs",
+          "kind": "match",
+          "story": "The scraps are a jumble, but every piece has a natural home in a craftsperson’s stall or workshop corner.",
+          "instructions": "Drag each dropped part to its uniquely matching maker or work area. Match all six pairs.",
+          "winText": "Correctly pair every toy part with its maker or work area.",
+          "scale2": "With two players, four pairs are shown first and two more unlock after those are matched.",
+          "scale6": "With six players, all six pairs appear at once; assign one pair to each player and check the whole board together.",
+          "meterReward": 8,
+          "why": "Matching each scrap to its maker’s work area helps the group understand how Pippa’s trail passed through the market.",
+          "data": {
+            "theme": "Dropped toy parts and the places that make or use them",
+            "pairs": [
+              {
+                "a": "Wooden wheel",
+                "b": "Toy train bench"
+              },
+              {
+                "a": "Red ribbon scrap",
+                "b": "Ribbon and button stall"
+              },
+              {
+                "a": "Tiny brass gear",
+                "b": "Clockwork repair table"
+              },
+              {
+                "a": "Soft wool tuft",
+                "b": "Knitting stall"
+              },
+              {
+                "a": "Pale wooden arm",
+                "b": "Toy-soldier carving bench"
+              },
+              {
+                "a": "Small glass bead",
+                "b": "Lanternmaker’s glazing table"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Scraps Say Go",
+          "kind": "cipher",
+          "story": "Pippa tucked a message inside the hollow of a toy wheel, written in the mill’s simple letter-shifting code.",
+          "instructions": "Every letter moved three forward in the alphabet. Shift each one back three.",
+          "winText": "Decode Pippa’s message to learn which way to follow.",
+          "scale2": "With two players, the hint includes one solved example and the timer is longer.",
+          "scale6": "With six players, split the message into three sections and compare the decoded words before submitting.",
+          "meterReward": 10,
+          "why": "Pippa tucked a coded direction into a toy wheel, and decoding it gives the friends a path to follow.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "FOLLOW PINE PATH",
+            "hint": "Each coded letter is three steps ahead of the letter it stands for (A became D); move every letter three steps back."
+          }
+        }
+      ],
+      "clue": "The decoded note points to the pine path. Tavi confirms Pippa bought no ribbon; the red wax came from the market’s lantern-repair stall. Juniper chirps that Pippa carried a wooden frame towards the mill tower before heading out. Add two Glimmer Clues.",
+      "twist": "Ollie appears at the market carrying three lantern labels upside down. “They were dim, bright, brightest,” he says, “and then I made a small administrative fog.”",
+      "vote": {
+        "question": "What should the friends do with the mixed-up trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Ollie to walk them through the tower route",
+            "outcome": "Ollie relaxes when the group treats his labels as a puzzle, not a blunder.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Juniper lead the way to the pine path",
+            "outcome": "Juniper leads confidently, with two unnecessary detours to shiny buttons.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give every scrap a market stall of its own",
+            "outcome": "The stallholders host a cheerful, completely unhelpful scrap parade.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Tower of Too Many Shelves",
+      "zone": "tower",
+      "locationName": "The Winding Storeroom Tower",
+      "ambience": "dusk",
+      "event": "The tower smells of cedar shelves and candle wax, and its narrow stair turns so often that the windows seem to trade places. Lanterns glow behind frosty glass; somewhere overhead, a string of chimes plays three clear notes, then pauses. Ollie whispers, “That’s Pippa’s safe-route pattern. It means… probably not the broom cupboard.”",
+      "recap": "At the market, you matched toy scraps to craft stalls and decoded a message pointing to the pine path. Juniper mentioned a lantern frame and the mill tower, while Ollie arrived with his lantern labels turned upside down.",
+      "goal": "Trace Pippa’s safe route through the tower and look for the next message among its shelves.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Maze to the Glowing Shelf",
+          "kind": "maze",
+          "story": "Pippa’s chimes point into the tower storerooms, where her next clue waits beside a glowing shelf.",
+          "instructions": "Walk through the storeroom maze from the entry to the glowing shelf. Reach the marked shelf without stepping into blocked aisles.",
+          "winText": "Reach the glowing shelf at the end of the maze.",
+          "scale2": "With two players, the maze is size 7 and the goal glows sooner; you have extra time.",
+          "scale6": "With six players, the maze is size 9; split into a navigator and scouts, and the timer is shorter.",
+          "meterReward": 12,
+          "why": "Pippa’s chimes lead into the tower stores, where a glowing shelf may hold the next piece of her trail.",
+          "data": {
+            "size": 9,
+            "goalName": "Glowing lantern shelf",
+            "goalAsset": "lantern"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Lanterns by Brightness",
+          "kind": "sort",
+          "story": "Ollie’s shelf labels got shuffled during his brightness test. Pippa’s sketch says to order the lanterns from dimmest glow to brightest glow.",
+          "instructions": "Drag the labelled lanterns into the correct order from dimmest to brightest, using their stated glow levels.",
+          "winText": "Order all five lanterns from dimmest to brightest.",
+          "scale2": "With two players, three lanterns appear first; two more are added once those are ordered.",
+          "scale6": "With six players, all five appear at once, but each player sees one brightness clue and must share it.",
+          "meterReward": 8,
+          "why": "The lantern labels are mixed up, and restoring their brightness order may make the shelf display easier to read.",
+          "data": {
+            "prompt": "Order these lanterns from dimmest to brightest, using the glow level written in each name.",
+            "items": [
+              "Lantern 1 — ember-dim",
+              "Lantern 2 — soft-glow",
+              "Lantern 3 — warm-glow",
+              "Lantern 4 — bright-glow",
+              "Lantern 5 — brightest-glow"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Chimes for the Safe Way",
+          "kind": "sequence",
+          "story": "A line of chimes marks Pippa’s safe route through the shelves, but the tower’s echo makes listening tricky.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in the same order. Complete four rounds to win.",
+          "winText": "Repeat the growing chime sequence correctly through all four rounds.",
+          "scale2": "With two players, the pattern grows for three rounds and replays once before each response.",
+          "scale6": "With six players, the pattern grows for five rounds; each player takes a turn repeating the next section, with a shorter pause.",
+          "meterReward": 12,
+          "why": "The tower chimes mark a safe passage, so listening closely helps the group keep to Pippa’s route.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "Behind the glowing shelf is a note: “I’m safe. I found the pine clearing. I’m making a lantern with many little windows, one for every friend who comes to Christmas.” The chime pattern ends with the same three notes heard in the hall. Add two Glimmer Clues.",
+      "twist": "The wrong labels were Ollie’s doing, but the reversed labels accidentally spelled PINE when read from the bottom shelf. He blushes. “I meant to make a list of three things: labels, apologies, tea.”",
+      "vote": {
+        "question": "How should the group answer Pippa’s note?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leave a warm message that says the friends are coming to help",
+            "outcome": "A reply is tucked beside the note, and the lantern windows are promised a place at the feast.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Bring extra materials to the clearing without spoiling the surprise",
+            "outcome": "The group quietly packs safe supplies and keeps Pippa’s secret intact.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Send a formal tower chime announcing a committee",
+            "outcome": "The chimes sound very official; Juniper answers with a cheerful squawk.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Secret in the Pines",
+      "zone": "forest",
+      "locationName": "Pippa’s Sheltered Pine Clearing",
+      "ambience": "afternoon",
+      "event": "A snug clearing sits beneath bowed pine boughs, with a workbench tucked under a canvas roof and a little trail of cookie crumbs leading to it. Pippa is safe, cheeks pink from cold and concentration, building a lantern whose many glass windows catch the afternoon light. “I wanted every friend to have a little window,” she says. “Then nobody’s Christmas light would have to shine alone.”",
+      "recap": "You followed the tower’s chimes and found Pippa’s note saying she was safe in the pine clearing. It described a lantern with many little windows, one for every friend coming to Christmas.",
+      "goal": "Join Pippa in the clearing and help her check the plan and materials for her lantern.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Lanternmaker’s Trail Quiz",
+          "kind": "quiz",
+          "story": "Pippa wants to know whether her friends have followed the clues, not just her footprints.",
+          "instructions": "Answer the four questions using the clues from the hall, market, and tower. You need three correct answers to pass.",
+          "winText": "Answer at least three of the four clue questions correctly.",
+          "scale2": "With two players, each question includes an extra hint and the group needs two correct answers.",
+          "scale6": "With six players, split into two teams and answer all four questions before comparing; three correct answers are still needed.",
+          "meterReward": 10,
+          "why": "Pippa wants to know whether her friends have followed the clues that led from the hall to the clearing.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which landmark was named in Pippa’s first rhyme?",
+                "options": [
+                  "The tower clock",
+                  "The frozen pond",
+                  "The market bell",
+                  "The mill chimney"
+                ],
+                "answer": 0,
+                "explain": "The rhyme described a fixed landmark with hands: the tower clock."
+              },
+              {
+                "q": "What did the coded market message say to follow?",
+                "options": [
+                  "The river road",
+                  "The pine path",
+                  "The red ribbon",
+                  "The chime line"
+                ],
+                "answer": 1,
+                "explain": "The decoded message was FOLLOW PINE PATH."
+              },
+              {
+                "q": "What did Pippa say the many lantern windows represent?",
+                "options": [
+                  "The market stalls",
+                  "The tower shelves",
+                  "Each friend at Christmas",
+                  "The days of winter"
+                ],
+                "answer": 2,
+                "explain": "Her note said one little window for every friend who comes to Christmas."
+              },
+              {
+                "q": "What marked Pippa’s safe route through the tower?",
+                "options": [
+                  "A trail of cookies",
+                  "Three chime notes",
+                  "Red wax arrows",
+                  "A row of mittens"
+                ],
+                "answer": 1,
+                "explain": "The tower’s chimes played the route pattern."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Count the Star Lights",
+          "kind": "count",
+          "story": "Pippa has set out a test arrangement of ornaments for the lantern’s windows, mixing glowing stars with pale snowflakes.",
+          "instructions": "Count the star ornaments among the scattered snowflakes, then enter the number you see.",
+          "winText": "Count every star ornament correctly, ignoring the snowflakes.",
+          "scale2": "With two players, the pair may split the scene into halves and get extra counting time.",
+          "scale6": "With six players, split the scene into sections, count your own section, and combine totals before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "Counting the stars in Pippa’s test arrangement helps her prepare the ornaments for the lantern’s windows.",
+          "data": {
+            "asset": "star",
+            "decoy": "snowflake",
+            "question": "How many glowing star ornaments are on the workbench and its surrounding garlands?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Mix a Safe Lantern Glow",
+          "kind": "mix",
+          "story": "Pippa’s note lists the simple materials she chose for the lantern’s gentle, steady light.",
+          "instructions": "Choose the ingredients named by the clue: clear glass, a brass gear, and a candle. Leave the tempting decorative items behind.",
+          "winText": "Select exactly clear glass, brass gear, and candle.",
+          "scale2": "With two players, the three correct ingredients are marked by a small matching maker’s stamp; fewer decoys appear.",
+          "scale6": "With six players, add two decoys; each player inspects one option and explains whether the note supports it.",
+          "meterReward": 10,
+          "why": "Pippa’s note describes a gentle, steady glow, and choosing the listed materials keeps her work on that plan.",
+          "data": {
+            "prompt": "Pippa’s note says: “For a steady, safe glow, use clear glass to shelter the light, one brass gear to turn the shutters, and a candle for the warm flame. No powders, no berries, no loose ribbon.”",
+            "clue": "Choose only the three materials named in the note: the transparent shelter, the turning metal part, and the warm light source.",
+            "ingredients": [
+              {
+                "name": "Clear glass pane",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Brass turning gear",
+                "asset": "gear",
+                "correct": true
+              },
+              {
+                "name": "Candle",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Frosted berry",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "Loose ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "Sparkle powder",
+                "asset": "potion",
+                "correct": false
+              },
+              {
+                "name": "Pinecone trim",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Pippa’s plan is clear: the lantern is a shared Christmas gift for the gathering, not a private surprise for a single host. She needs one final shutter gear from the snowy store below the clearing’s path. Add two Glimmer Clues.",
+      "twist": "Mara recognises the glass as a spare she had set aside for the mill’s festival lanterns. She offers it freely, then admits she was worried people would think her missing compass meant she had sent Pippa astray. It turns out the compass is still in her latch-repair apron.",
+      "vote": {
+        "question": "How should the friends prepare the final lantern?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Pippa choose the finish while everyone helps",
+            "outcome": "Pippa beams and assigns everyone a small, satisfying task.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Make a quick checklist for the missing gear and feast setup",
+            "outcome": "The group gets organised without taking the design out of Pippa’s hands.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Give the lantern a dramatic unveiling before it is finished",
+            "outcome": "Everyone practises a grand gasp; the lantern politely remains unlit.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "A Light for Every Friend",
+      "zone": "hall",
+      "locationName": "The Hearthpine Christmas Festival Hall",
+      "ambience": "night",
+      "event": "Snow dusts the high windows of the festival hall while garlands sway above a long table of warm mugs and frosted cookies. The friends uncover the final shutter gear from beneath a drifted crate, then fit it into Pippa’s lantern together. When its many windows glow, each catches a different face in the circle—Pippa laughs, Juniper chirps, and the whole hall answers with a happy, slightly off-key cheer.",
+      "recap": "In the sheltered clearing, Pippa showed you the lantern she was making for the Christmas gathering. Her plan called for one little window for every friend, and the group prepared to help finish it.",
+      "goal": "Find the last lantern part, work together to bring the light to life, and celebrate with Pippa.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Find the Final Gear",
+          "kind": "dig",
+          "story": "A little drift has gathered over the crate where Pippa tucked the last shutter gear for safekeeping.",
+          "instructions": "Tap snow tiles on the 6-by-6 grid to uncover the brass gear; avoid the harmless clumps of packed ice. Reveal the treasure to win.",
+          "winText": "Find the brass gear hidden beneath the snow.",
+          "scale2": "With two players, use a 5-by-5 grid with fewer hazards and a gentle clue after a few taps.",
+          "scale6": "With six players, use a 7-by-7 grid with more hazards; split the grid into zones and report cleared tiles.",
+          "meterReward": 12,
+          "why": "Pippa tucked the shutter gear beneath the snowy crate, and the lantern needs that final part to complete its assembly.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "gear",
+            "treasureName": "Brass shutter gear",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Friends’ Lantern Chant",
+          "kind": "rhythm",
+          "story": "The lantern’s shutters turn to a friendly workshop chant, but they need a steady beat from the whole circle.",
+          "instructions": "Tap along with the chant at the displayed beat. Hit at least 10 of the 12 beats to set the lantern’s shutters turning.",
+          "winText": "Tap on at least 10 beats of “Turn the little lantern round.”",
+          "scale2": "With two players, the chant uses 8 beats and a slower tempo of 80 BPM.",
+          "scale6": "With six players, the chant uses 16 beats at 112 BPM; take turns tapping alternating beats as a team.",
+          "meterReward": 12,
+          "why": "The lantern’s shutters need a steady beat, so a chant from the whole circle can help bring them into motion.",
+          "data": {
+            "song": "Turn the little lantern round",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for Pippa",
+          "kind": "pitch",
+          "story": "The lantern is glowing, but Pippa wants the friends who helped to say what the light means to them.",
+          "instructions": "Thank Pippa, say how the friends helped, and celebrate Christmas together. Ideas count, not rhymes.",
+          "winText": "Deliver a heartfelt toast of at least 12 words that includes Pippa, teamwork, and the shared Christmas gathering.",
+          "scale2": "With two players, each player may contribute one sentence and the minimum is 8 words total.",
+          "scale6": "With six players, build the toast one line at a time; use at least 18 words and include a detail from the adventure.",
+          "meterReward": 15,
+          "why": "Pippa has worked to make the lantern a shared Christmas gift, and a toast lets the friends say what that means to them.",
+          "data": {
+            "prompt": "Write a warm, specific toast for Pippa and the friends who helped finish her lantern.",
+            "criteria": "Must thank or celebrate Pippa, mention the friends’ teamwork, and celebrate Christmas together; vivid detail or gentle humour earns extra credit.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The final Glimmer Clue is the lantern itself: every window represents a friend, and every friend helped bring the light home. The mystery is solved—Pippa was never in trouble; she was making room for everyone in her gift.",
+      "twist": "There is no mystery left, only a very good party. Tavi puts a knitted hat on the lantern’s handle, Juniper steals a ribbon and immediately returns it for a crumb, and Mara declares the whole arrangement “structurally sound, emotionally excellent.”",
+      "vote": {
+        "question": "What should the friends do first at the finished Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Raise a toast to Pippa and light the lantern together",
+            "outcome": "The circle shares a warm toast as every lantern window glows.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Invite the market makers to bring their treats inside",
+            "outcome": "The hall fills with gingerbread, laughter, and a very competitive cookie exchange.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Hold a ceremonial ribbon-cutting for the lantern",
+            "outcome": "The ribbon is cut, applauded, and immediately tied into a bow again.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Gathering Glow, the friends finish Pippa’s many-windowed lantern and light it together at the Christmas gathering. Each window shines for a friend, and the party begins with cocoa, music, and a toast to the teamwork that brought everyone together.",
+    "softLoseText": "The lantern is finished, but the friends run out of time for its grand lighting before the feast. Pippa smiles, sets it in the middle of the table, and invites everyone to light it after supper; the party is cosy, the cocoa is plentiful, and nobody misses the chance to celebrate together."
+  },
+  "rewards": [
+    "Pippa’s Many-Window Lantern back ornament",
+    "Hearthpine Market Ribbon scarf trim",
+    "Deputy Evergreen Pinecone crown"
+  ]
+}

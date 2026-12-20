@@ -1,0 +1,1291 @@
+{
+ "id": 6,
+ "lang": "hinglish",
+ "at": 1797762556543,
+ "fields": {
+  "title": {
+   "h": "fadca55c9578",
+   "t": "The Runaway Snowman"
+  },
+  "tagline": {
+   "h": "206fb70a7efd",
+   "t": "Crumbs follow karo, muffler suljhao, aur cocoa thanda hone se pehle Sir Frostbert ko ghar le aao."
+  },
+  "setting.description": {
+   "h": "c3d2b3f23ab6",
+   "t": "Jheel ke kinaare ek cabin, dhalwaan garden, jama hua pond, pine ka jungle, aur lane ke neeche gaon ka park. Khidkiyon ke sheeshe par barf ki naazuk parat jam gayi hai; fireplace tik-tik karti aur chatak-chatak bajti hai, jabki alag-alag mugs mein cocoa se bhaap uthti hai. Har Christmas trip par, party se pehle dost milkar ek snowman banate hain."
+  },
+  "hook": {
+   "h": "5681b95fb160",
+   "t": "Trip ki pehli raat, dost ab tak ka apna sabse lamba snowman banate hain, use koyle ke buttons aur gajar ki naak dete hain, aur host ka lucky laal muffler uske gale mein baandhte hain. Breakfast par garden mein bas barf par ek gol gaddha, koyle ka ek button, aur gate ki taraf jaate gajar ke tukde milte hain. Kya Juniper Lane ke bachchon ne snowman contest ke liye Sir Frostbert ko udhaar liya—ya kisi ne bas use ludhka kar door le gaya? Christmas Eve tak use dhoondhne, pata lagane ki kya hua, aur ghar laane ke liye doston ke paas paanch din hain."
+  },
+  "premise.who": {
+   "h": "a82c15a08475",
+   "t": "Tum aur tumhare dost Pinecrest Lodge mein saath Christmas mana rahe ho, jahan har trip par snowman banana riwaaz hai. Breakfast mein sirf ek gaddha, koyle ka button aur gajar ke tukde milne ke baad, tumhari cozy chhutti paanch din ki talaash ban jaati hai."
+  },
+  "premise.stakes": {
+   "h": "5ae5ee261e42",
+   "t": "Agar tum Sir Frostbert ko surakshit ghar nahi laa paaye, toh doston ki Christmas garden ki parampara mein unka sabse lamba mehmaan nahi hoga. Cocoa thodi der ruk sakta hai; Christmas Eve ki party nahi."
+  },
+  "premise.goal": {
+   "h": "ba284c6af32a",
+   "t": "Paanch din tak, lodge se pine ke jungle, gaon ke park aur jame hue pond tak nishaan follow karo. Pata lagao Sir Frostbert ke saath kya hua aur Christmas Eve tak use ghar le aao."
+  },
+  "cast.0.who": {
+   "h": "9f91eee31eb6",
+   "t": "Doston ka sabse lamba snowman, jo har Christmas Pinecrest Lodge mein milkar banaya jaata hai, wahi gumshuda mehmaan hai jiska trail tumhe follow karna hai."
+  },
+  "cast.1.who": {
+   "h": "ab5334c4002c",
+   "t": "Agar Frostbert tedha-medha ghar lautta hai, toh dost apne jod-tod karke theek kiye snowman ko pyaar se yeh naam dete hain."
+  },
+  "meter.name": {
+   "h": "e8069e7e068d",
+   "t": "Frost Cheer"
+  },
+  "tokenName": {
+   "h": "920b4ba2ef21",
+   "t": "Trail Tokens"
+  },
+  "roles.0.name": {
+   "h": "31c6183c57ee",
+   "t": "The Tracker"
+  },
+  "roles.0.ability": {
+   "h": "c51ad8c0d614",
+   "t": "Har din ek baar, trail map par chhupa hua ek footprint ya crumb dikhao."
+  },
+  "roles.0.bestFor": {
+   "h": "885bdccaa8b8",
+   "t": "Aise dost jinhe explore karna aur trails dhoondhna pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "b2927b303f74",
+   "t": "Tum apne dost-group ke trail spotter ho, aur barf par chhota sa nishaan kaam ka clue ban jaaye toh tum sabse zyada khush hote ho. Lodge se door jaate crumbs aur tracks ke peeche jaate waqt tumhari yeh skill kaam aati hai."
+  },
+  "roles.1.name": {
+   "h": "2efdffad100b",
+   "t": "The Snack Keeper"
+  },
+  "roles.1.ability": {
+   "h": "6daccea54414",
+   "t": "Har din gaon waalon se teen extra sawaal poochho—saath mein cocoa break lene se trail par har kisi ki zubaan khul jaati hai."
+  },
+  "roles.1.bestFor": {
+   "h": "274531bdaab7",
+   "t": "Milansaar baatcheet ke maahir, jinhe locals se chat karna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "2cc1297cd528",
+   "t": "Tum woh dost ho jo jaanta hai ki garam mug se baatcheet shuru ho sakti hai, aur thandi ungliyan bhi garam ho sakti hain. Tumhari yeh skill kaam aati hai, jab locals aur jungle ke padosi treat ke badle kuch batane ko zyada taiyaar hon."
+  },
+  "roles.2.name": {
+   "h": "8c14891e46d5",
+   "t": "The Storyteller"
+  },
+  "roles.2.ability": {
+   "h": "b370acd0bbc7",
+   "t": "Har din ek baar, sukoon dene wale kahaani break ko +10 Frost Cheer mein badlo."
+  },
+  "roles.2.bestFor": {
+   "h": "9e791b12e6b3",
+   "t": "Aise dost jo kisi ki thokar ke baad sabka hausla badha sakte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "cc4cebc65262",
+   "t": "Tum group ke hausla badhane wale dost ho, jo thande pair ya ziddi puzzle se mahaul bigadne lage toh kahaani sunane ko taiyaar rehte ho. Tumhari yeh sthir garmahat talaash ke dauraan doston ko khush rakhti hai."
+  },
+  "roles.3.name": {
+   "h": "67e3afc20892",
+   "t": "The Photographer"
+  },
+  "roles.3.ability": {
+   "h": "a4a619cd2656",
+   "t": "Har din ek baar, kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "884512f5e973",
+   "t": "Tez nazar wale dost, jo woh details dekh lete hain jo doosron se chhoot jaati hain."
+  },
+  "roles.3.storyRole": {
+   "h": "9e9920ff080d",
+   "t": "Tum group mein details pakadne wale dost ho, jo barf, bhaap ya mittens se clue dhakne se pehle uski photo lena chahta hai. Tumhari yeh skill doston ko apni observations saath rakhne mein madad karti hai."
+  },
+  "roles.4.name": {
+   "h": "0655ecb36e14",
+   "t": "The Snowball Ace"
+  },
+  "roles.4.ability": {
+   "h": "264c774ed5e8",
+   "t": "Safal catch ya rhythm puzzle se milne wala Frost Cheer reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "ee944cd51462",
+   "t": "Action players, jinka throw zabardast hai aur beat pakki."
+  },
+  "roles.4.storyRole": {
+   "h": "2e672c419f3e",
+   "t": "Tum woh dost ho jiske throws nishane par lagte hain aur jiska rhythm ka sense chorus ko chalaaye rakhta hai. Snow fort ke paas aur Frostbert ke welcome home ke waqt yeh jodi kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "264e64b8acf1",
+   "t": "The Builder"
+  },
+  "roles.5.ability": {
+   "h": "c5465eec795a",
+   "t": "Har din ek baar, timed puzzle par extra time aur ek extra hidden-object highlight paao; kahaani mein, woh ek chhoti snow structure muft mein dobara bana sakte hain."
+  },
+  "roles.5.bestFor": {
+   "h": "6f1c6f1b1f63",
+   "t": "Creative dost jinhe cheezein banana aur theek karna pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "5a659e666eed",
+   "t": "Tum dost-group ke maker aur mender ho, jo barf ko mazboot cheez ka roop dene aur sardi se tedhi hui cheezon ko theek karne mein khush hote ho. Jab bhi trail par jaldi, kaam-chalaau repair ki zaroorat ho, tumhari yeh skill kaam aati hai."
+  },
+  "npcs.0.title": {
+   "h": "176870f7e2c0",
+   "t": "Pinecrest Lodge host"
+  },
+  "npcs.0.personality": {
+   "h": "3a727ae86df5",
+   "t": "Dil se garamjoshi wali, faisla lene mein pakki, aur apne lucky laal muffler ko lekar chupchaap jazbaati; sabke cocoa ki fikr karti hain."
+  },
+  "npcs.0.speechStyle": {
+   "h": "07e477effcca",
+   "t": "“Pehle mug, phir raaz.” Sabko “dear heart” kehti hain."
+  },
+  "npcs.0.bio": {
+   "h": "b90d8b7bb51d",
+   "t": "Pinecrest Lodge ki dil ki achhi host tumhe tumhari Christmas trips se jaanti hain aur cocoa hamesha paas rakhti hain; “Pehle mug, phir raaz” unke ghar ka rule hai."
+  },
+  "npcs.0.wants": {
+   "h": "b1e5f82a2a7d",
+   "t": "Mara chahti hai ki sabko ghar jaisa mehsoos ho aur lodge ki Christmas parampara group ko saath laaye."
+  },
+  "npcs.1.title": {
+   "h": "a61c6e243d45",
+   "t": "Juniper Lane ka kid aur snow-fort captain"
+  },
+  "npcs.1.personality": {
+   "h": "5d6724692378",
+   "t": "Joshila, fair-minded, aur kids ke snowman contest ke liye ekdum wafadaar."
+  },
+  "npcs.1.speechStyle": {
+   "h": "c2dcccb28fb1",
+   "t": "“Fort ke rules!” aur saath mein dramatic salute."
+  },
+  "npcs.1.bio": {
+   "h": "7ad6f186656b",
+   "t": "Juniper Lane ka kid aur snow-fort captain, Pip dost ko dramatic salute ke saath greet karta hai aur pakke se kehta hai, “Fort ke rules!”"
+  },
+  "npcs.1.wants": {
+   "h": "ee77e8175033",
+   "t": "Pip chahta hai ki is Christmas kids ke snowman contest aur snow-fort ke rules ko fair tareeke se follow kiya jaaye."
+  },
+  "npcs.2.title": {
+   "h": "518c0e7e4966",
+   "t": "Pine ke jungle mein cheezein dhoondhne waali"
+  },
+  "npcs.2.personality": {
+   "h": "631758a4e14a",
+   "t": "Practical, fatafat dimaag chalaane waali, aur snacks kis ke hain is baat par local crows ke saath friendly takraar mein."
+  },
+  "npcs.2.speechStyle": {
+   "h": "4c8c878821d9",
+   "t": "Sookhe se chhote observations, phir “Bas, yahi baat hai.”"
+  },
+  "npcs.2.bio": {
+   "h": "8fabb948a2cd",
+   "t": "Nell pine ke jungle mein cheezein dhoondhti hai aur wahan ki talaash se dost ko jaanti hai; woh sookhe se chhote observations deti hai, phir kehti hai, “Bas, yahi baat hai.”"
+  },
+  "npcs.2.wants": {
+   "h": "3fa7bd2570c0",
+   "t": "Nell chahti hai ki uske snacks local crows se safe rahein aur apni samajh—aur lunch—salamat rakhte hue sardi nikaal le."
+  },
+  "npcs.3.title": {
+   "h": "4b6823c3001e",
+   "t": "Pine ke jungle ka hoshiyaar crow"
+  },
+  "npcs.3.personality": {
+   "h": "fc4ea67cd184",
+   "t": "Jigyasu, nautanki-baaz, aur snacks ke len-den ko lekar bahut choosy."
+  },
+  "npcs.3.speechStyle": {
+   "h": "faa84a0336a0",
+   "t": "Aakhri tasty-sounding word dohrata hai, phir aise kaaon karta hai jaise deal pakki kar raha ho."
+  },
+  "npcs.3.bio": {
+   "h": "637a05804143",
+   "t": "Pine ke jungle ka yeh hoshiyaar crow dost se nautanki-bhari jigyaasa ke saath milta hai, aakhri tasty-sounding word dohrata hai aur kaaon karke deal pakki karta hai."
+  },
+  "npcs.3.wants": {
+   "h": "d37c9c8a5bb6",
+   "t": "Click-Clack chahta hai ki len-den uske jhund ke taste ke hisaab se ho aur crow business bhi mazedaar lage."
+  },
+  "npcs.4.title": {
+   "h": "510a8ab1eb01",
+   "t": "Juniper Lane snow-fort ki paheliyaan poochhne waali"
+  },
+  "npcs.4.personality": {
+   "h": "0f988ae074c3",
+   "t": "Hoshiyaar, meherbaan, aur mehnat se mili sulah se khush."
+  },
+  "npcs.4.speechStyle": {
+   "h": "b583a6ed54ed",
+   "t": "Mittens wapas maangte waqt bhi mazedaar tukbandi mein baat karti hai."
+  },
+  "npcs.4.bio": {
+   "h": "4c17e6771c6a",
+   "t": "Juniper Lane snow-fort ki paheliyaan poochhne waali, Tansy dost ka mazedaar tukbandi se welcome karti hai—apne mittens wapas maangte waqt bhi."
+  },
+  "npcs.4.wants": {
+   "h": "575cf37d39f0",
+   "t": "Tansy fort ke aas-paas ek fair, friendly Christmas chahti hai, jahan mehnat se mili sulah ke liye bhi jagah ho."
+  },
+  "npcs.5.title": {
+   "h": "d346a50b7629",
+   "t": "Jami hui pond ke paas café ki maalik"
+  },
+  "npcs.5.personality": {
+   "h": "0bf66cb4e12e",
+   "t": "Apni window displays par garv karti hai, dil ki narm hai, aur galti ho jaaye toh jaldi sorry bolti hai."
+  },
+  "npcs.5.speechStyle": {
+   "h": "992328943fff",
+   "t": "“Thodi si chamak se kisi ka nuksaan nahi hua,” phir dil se ek aah."
+  },
+  "npcs.5.bio": {
+   "h": "948e0d953a07",
+   "t": "Oona jami hui pond ke paas café ki maalik hai, jahan dost use festive window display sajaate hue paate hain; woh kehti hai, “Thodi si chamak se kisi ka nuksaan nahi hua,” phir dil se aah bharti hai."
+  },
+  "npcs.5.wants": {
+   "h": "df5b022e3932",
+   "t": "Oona chahti hai ki uska café Christmas ke liye sundar lage aur use umeed hai ki sabko woh cocoa pasand aayega jo woh party ke liye bana rahi hai."
+  },
+  "npcs.6.title": {
+   "h": "da7b63879029",
+   "t": "Café barista aur delivery runner"
+  },
+  "npcs.6.personality": {
+   "h": "cb3c98214281",
+   "t": "Baarikiyaan dekhne waala, khushmizaaj, aur apne hi kaamon ka haal sunane ka shaukeen."
+  },
+  "npcs.6.speechStyle": {
+   "h": "a7d5f02ae277",
+   "t": "“Aur phir—plot twist—main cinnamon le gaya.”"
+  },
+  "npcs.6.bio": {
+   "h": "c22c87fb3484",
+   "t": "Bram café barista aur delivery runner hai; jab bhi woh kuch le ja raha hota hai, khaaskar cinnamon, dost uski khushmizaaj running commentary sunte hain."
+  },
+  "npcs.6.wants": {
+   "h": "e8efe807a367",
+   "t": "Bram chahta hai ki uski deliveries sahi jagah pahunchein aur Christmas ke café ki bhaag-daud smoothly chale."
+  },
+  "trickster.name": {
+   "h": "ebe756d3cb94",
+   "t": "Snow-Chupke"
+  },
+  "trickster.pranks.0": {
+   "h": "09e4a88d9410",
+   "t": "Din mein ek baar, trail map par ek harmless nakli footprint jodo."
+  },
+  "trickster.pranks.1": {
+   "h": "b42c6984bb97",
+   "t": "Din mein ek baar, ek carrot ko kisi mazedaar par nazar aane waali jagah chhupa do; Din 5 par group vote kar sakta hai ki yeh kisne kiya. Pakde gaye toh shararat karne waala Sir Frostbert ki bucket hat pehnega aur group ko +10 Frost Cheer milega. Trickster na ho, toh “Carrot Kiske Paas Hai?” ko ek cheerful group guessing game ki tarah khelo. Saari shararatein friendly rakho aur party se pehle unka raaz khol do. 2–3 players par off rakhna behtar hai, 4 par optional, aur 5–6 par on (optional). Kya kal kitchen ke tracks ek aur shararat honge? Yeh toh agali subah hi pata chalega."
+  },
+  "trickster.pranks.2": {
+   "h": "fa949f6fb9b0",
+   "t": "Ek carrot boot, mug, ya kisi utni hi bakwaas jagah par milta hai—kabhi itni achhi tarah mat chhupao ki aage badhna ruk jaaye."
+  },
+  "days.0.title": {
+   "h": "326da956b468",
+   "t": "Khaali Garden"
+  },
+  "days.0.locationName": {
+   "h": "9f4b335cda7a",
+   "t": "Pinecrest Lodge’s Sloping Garden"
+  },
+  "days.0.event": {
+   "h": "1dfefc7b6af7",
+   "t": "Pala lodge ki khidkiyon par pankh jaisa jam jaata hai, jab dost parde hataate hain. Jahan Sir Frostbert khada tha, wahan ek bilkul gol dhansa hua nishaan, koyle ka ek button, aur gate ki taraf jaate carrot ke tukde hain; Mara apne khaali scarf hook ko pakadkar kehti hai, “Pehle mug, phir mystery—jab tak woh scarf bahar thand mein jam nahi raha.”"
+  },
+  "days.0.goal": {
+   "h": "2f926357c3f6",
+   "t": "Pinecrest Lodge’s sloping garden mein dhoondo aur pata lagao ki Sir Frostbert ka trail kis taraf jaata hai."
+  },
+  "days.0.clue": {
+   "h": "c2cd35d938bc",
+   "t": "Gol nishaan pairon ke nahi hain: yeh ludhakne ke tracks hain. Tukde aur sled ki lakeerein garden gate se door ja rahi hain."
+  },
+  "days.0.twist": {
+   "h": "8fc5bd44abec",
+   "t": "Ek geela flyer lodge ke darwaaze par phadphadata hua aa lagta hai: “Snowman Contest, Saturday, Juniper Lane Park Gates.” Peechhe bahut bade pencil letters mein Pip ka naam likha hai."
+  },
+  "days.0.vote.question": {
+   "h": "65f35e78c630",
+   "t": "Kal group ko pehle kis lead ke peeche jaana chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "1aa0dbc4a2ff",
+   "t": "Gajar ke tukdon ke nishaan follow karke pine wood mein jao"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "fb369b1d698f",
+   "t": "Dost mittens pack karte hain aur shared map par trail mark karte hain."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "965b95ee05f5",
+   "t": "Juniper Lane Park mein bachchon se milo"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "f0493789ce21",
+   "t": "Dost ek tameez se visit plan karte hain—aur ek bahut chhoti snowball sulah bhi."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "fd68a5f29b39",
+   "t": "Aur clues ke liye lodge ki pantry chhaano"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "460c65ffbc47",
+   "t": "Sabko cocoa milta hai aur ek shakki taur par khaali gajar ki tokri."
+  },
+  "days.0.activities.0.title": {
+   "h": "4862932aaa03",
+   "t": "Scene Sweep"
+  },
+  "days.0.activities.0.story": {
+   "h": "b5adaccf6a70",
+   "t": "Subah ki roshni har snowdrift ko chaandi jaisa bana deti hai, aur mittens ke nishaanon ka jhund garden mein idhar-udhar jaata hai. Belcha, birdseed aur tedhe-medhe snowballs ke beech kahin woh details hain jo Sir Frostbert chhod gaye."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "5ee7e242aac1",
+   "t": "Barfili garden scene chhaano aur naam diye gaye clues par tap karo. Sweep poora karne ke liye list ki chhe cheezon mein se kam se kam paanch dhoondo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "a1a650998fe2",
+   "t": "Paanch clues dhoondo, jinmein coal button, muffler ka dhaaga aur mitten ka nishaan shaamil hain."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "cdad1a9ec4fb",
+   "t": "2 players ke saath, ek extra clue highlight karo aur 4 cheezein dhoondhna zaroori rakho."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "42921a884d4b",
+   "t": "6 players ke saath, do teams mein bant jao, scene mein do extra cheezein jodo, aur dono teams milkar 8 cheezein dhoondhein."
+  },
+  "days.0.activities.0.why": {
+   "h": "de120854cf53",
+   "t": "Subah ke garden ko dhyaan se dekhne par pata chal sakta hai ki barf aur bikhri cheezein Frostbert ke jaane ke baare mein kya bataati hain."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "d4aa0b855dc7",
+   "t": "Subah ka barfila garden: barf mein ek gol gaddha, gate ke paas belcha, padi hui khidki ke neeche bikhra birdseed, aur barf se lade fir ke pedon ke beech ghoomte footprints."
+  },
+  "days.0.activities.1.title": {
+   "h": "5fda50287bc3",
+   "t": "Print Match"
+  },
+  "days.0.activities.1.story": {
+   "h": "b3aebba87cc6",
+   "t": "Boot prints, paw prints aur ajeeb gol gaddhe garden gate ke paas ek-doosre par chadhe hue hain. Pip ka kehna hai ki har nishaan ka koi source hota hai, phir woh ek khaas shakki snowball ko salute karta hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "f7f6a98db662",
+   "t": "Garden ke har nishaan ko us source par drag karo jo usse sabse zyada match karta hai. Saare aath alag nishaan-source pairs match karo."
+  },
+  "days.0.activities.1.winText": {
+   "h": "ea649b35aedb",
+   "t": "Saare aath nishaan unke sources se match karo; gol rolling print snowball ka hai, kisi pair ka nahi."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "69e1a8b81d9d",
+   "t": "2 players ke saath, bina timer ke paanch pairs match karo."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "56e2b50871ae",
+   "t": "6 players ke saath, do teams mein bantkar 30 seconds mein saare aath pairs match karo."
+  },
+  "days.0.activities.1.why": {
+   "h": "3d1f86e2087e",
+   "t": "Har nishaan ko uske mumkin source se match karne par dost rolling marks aur aam footprints mein farq samajh paate hain."
+  },
+  "days.0.activities.1.data.theme": {
+   "h": "962d432c1b77",
+   "t": "Garden ke nishaan aur unke sources"
+  },
+  "days.0.activities.1.data.pairs.0.a": {
+   "h": "2addb1769b5b",
+   "t": "Boots ke do saaf oval prints"
+  },
+  "days.0.activities.1.data.pairs.0.b": {
+   "h": "92d92985cc4a",
+   "t": "Mara ke winter boots"
+  },
+  "days.0.activities.1.data.pairs.1.a": {
+   "h": "42ca5935d671",
+   "t": "Chhote zigzag paw prints"
+  },
+  "days.0.activities.1.data.pairs.1.b": {
+   "h": "3e948a497e08",
+   "t": "Gaon ka ek kutta"
+  },
+  "days.0.activities.1.data.pairs.2.a": {
+   "h": "98a446221647",
+   "t": "Gol gaddhon ki ek line"
+  },
+  "days.0.activities.1.data.pairs.2.b": {
+   "h": "d4b1b62724c0",
+   "t": "Ludhakta hua snowball"
+  },
+  "days.0.activities.1.data.pairs.3.a": {
+   "h": "62f41fb86dea",
+   "t": "Gate ke paas gehre heel marks"
+  },
+  "days.0.activities.1.data.pairs.3.b": {
+   "h": "c8243f82366b",
+   "t": "Pip ke snow boots"
+  },
+  "days.0.activities.1.data.pairs.4.a": {
+   "h": "c8ca442592b9",
+   "t": "Bikhre hue, tukdon jitne chhote nishaan"
+  },
+  "days.0.activities.1.data.pairs.4.b": {
+   "h": "631d6ee80f09",
+   "t": "Uchhalta hua ek crow"
+  },
+  "days.0.activities.1.data.pairs.5.a": {
+   "h": "daf56f263950",
+   "t": "Mitten ke shape ka ek akela nishaan"
+  },
+  "days.0.activities.1.data.pairs.5.b": {
+   "h": "2beb8160d903",
+   "t": "Gira hua mitten"
+  },
+  "days.0.activities.1.data.pairs.6.a": {
+   "h": "194d7e9687e2",
+   "t": "Lambi patli lakeerein"
+  },
+  "days.0.activities.1.data.pairs.6.b": {
+   "h": "cf5d486c2ed1",
+   "t": "Sled ka runner"
+  },
+  "days.0.activities.1.data.pairs.7.a": {
+   "h": "b1a2d407458e",
+   "t": "Chaudha, chikna ghaseetne ka nishaan"
+  },
+  "days.0.activities.1.data.pairs.7.b": {
+   "h": "9400bc73c4c6",
+   "t": "Hilaaya ja raha snowman"
+  },
+  "days.0.activities.2.title": {
+   "h": "a71ba7f99dfb",
+   "t": "Quick Rebuild"
+  },
+  "days.0.activities.2.story": {
+   "h": "85f7624709f8",
+   "t": "Yeh jaanne ke liye ki snowman ko kitni jaldi le jaya ja sakta hai, dost porch mat par ek chhota snowman banate hain. Purana wind-up music box, jab bhi snowball seedha jaakar lagta hai, khushi se khatak karta hai."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "5f883600b083",
+   "t": "Instrument notes ka badhta hua sequence dekho, phir use usi order mein repeat karo. Teen rounds complete karo, shuruaat do notes ke pattern se karo."
+  },
+  "days.0.activities.2.winText": {
+   "h": "00db0173ed4f",
+   "t": "Apni rebuilding rhythm prove karne ke liye, teeno rounds mein sequence sahi-sahi repeat karo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "d87c345b0a8c",
+   "t": "2 players ke saath, ek-note pattern se shuru karo aur ek replay allow karo."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "0f5e6f26f7b8",
+   "t": "6 players ke saath, relay ki tarah baari-baari se pattern bolo aur repeat karo; ek extra round jodo."
+  },
+  "days.0.activities.2.why": {
+   "h": "460d05823afd",
+   "t": "Saath milkar chhota snowman banana, dost ko khud karke samajhne ka mauka deta hai ki snowman kaise banaya aur le jaya ja sakta hai."
+  },
+  "days.1.title": {
+   "h": "c1f88c213758",
+   "t": "Lakdi ke Beech Crumbs"
+  },
+  "days.1.locationName": {
+   "h": "64801a03b5d8",
+   "t": "The Pine-Needle Tangle"
+  },
+  "days.1.event": {
+   "h": "f27857a0adc4",
+   "t": "Gajar ke crumbs pine wood ke andar tak jaate hain, jahan naram snow ke neeche shaakhein jhuki hui hain aur ek laal muffler ka dhaaga tahni se latak raha hai. Click-Clack kauwa signpost par utarta hai aur poochta hai, “Crumbs?” jaise usne abhi-abhi yeh shabd banaya ho."
+  },
+  "days.1.recap": {
+   "h": "0703bfbd17ea",
+   "t": "Doston ko ek gol gaddha, koyle ka button, aur gate ki taraf jaate crumbs mile; nishaanon se lagta tha ki kuch ludhak kar door chala gaya hai. Ek contest flyer ne unhe Juniper Lane ki taraf bheja."
+  },
+  "days.1.goal": {
+   "h": "f44901b3250e",
+   "t": "Pine wood ke beech taaze crumbs ka peecha karo aur pata lagao ki trail aage kahan jaati hai."
+  },
+  "days.1.clue": {
+   "h": "ccaceed00292",
+   "t": "Khuli jagah mein, doston ko lakdi ki sled par jami taazi snow milti hai, jo snowman ko le jaane jitni badi hai. Uski rassi par naam ka tag hai: “Juniper Lane ke bachchon ki milkiyat.”"
+  },
+  "days.1.twist": {
+   "h": "c4723720e869",
+   "t": "Sled ka tag bilkul saaf hai, lekin sled khud bachchon ka snowman nahi hai. Ek dhundhla trail gaon ke park ki taraf jaari hai; doston ko rassi mein fansa laal dhaaga dikhta hai."
+  },
+  "days.1.vote.question": {
+   "h": "993aade69164",
+   "t": "Group ko Juniper Lane ke bachchon se kaise baat karni chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "178ad0a63946",
+   "t": "Sled ka tag dikhao aur aaraam se poochho"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "27c223ff25ad",
+   "t": "Pip wada karta hai ki snowball volley shuru hone se pehle sabki poori kahaani sunega."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "646a1841f07b",
+   "t": "Pehle unhe snowball match ke liye challenge karo"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "b685a485a434",
+   "t": "Bachche bahut josh se maan jaate hain, aur unke mittens bhi utne hi bade hain."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "832b24e21dd7",
+   "t": "Snow fort ke aas-paas chupke se ghoomo"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "ad10588198ba",
+   "t": "Ghanti bajti hai, snow ka dher bina kisi nuksaan ke gir jaata hai, aur sabki nazar pad jaati hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "9e8660d9d609",
+   "t": "Trail Run"
+  },
+  "days.1.activities.0.story": {
+   "h": "0c2b60849b67",
+   "t": "Pine ke ped gaon ka shor daba dete hain, lekin har raaste ke mod par taaze narangi crumbs chamakte hain. Nell batati hai ki sabse taaze crumbs snow ke upar hain, neeche nahi."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "b47dde23b93a",
+   "t": "Timer khatam hone se pehle, tiles ko ghumao ya slide karke Pinecrest Gate ko Clearing se taaze crumbs wale route par jodo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "ee295675397d",
+   "t": "Basi trail chune bina Pinecrest Gate se Clearing tak ka raasta jodo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "28546c94061e",
+   "t": "2 players ke saath, 30 seconds aur raaste ka ek helpful highlight jodo."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "f0cfd11a085e",
+   "t": "6 players ke saath, do teams mein baanto aur chhote timer ke andar do parallel trails solve karo."
+  },
+  "days.1.activities.0.why": {
+   "h": "ef093a9e1612",
+   "t": "Taaze crumbs wala route chunne se dost trail par bane rehte hain, aur pines ke beech aur gehra bhatakne se bachte hain."
+  },
+  "days.1.activities.0.data.from": {
+   "h": "7c9c0fe8bce4",
+   "t": "Pinecrest Gate"
+  },
+  "days.1.activities.0.data.to": {
+   "h": "28ddcb0cb429",
+   "t": "Clearing"
+  },
+  "days.1.activities.1.title": {
+   "h": "f1a6006e4804",
+   "t": "Kauwon Se Sauda"
+  },
+  "days.1.activities.1.story": {
+   "h": "e96c122aa99d",
+   "t": "Teen kauwon ne trail tokens jama karke unhe ek chhote, chamakte bazaar ki tarah saja diya hai. Click-Clack sauda karega, par sirf un snacks ke liye jo jhund ko sach mein pasand hain."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "f3dc6a92c7e2",
+   "t": "Clue ke hisaab se picnic selection mein se sahi cheezein chuno. Teen Trail Tokens paane ke liye kauwon ko pasand aane wale teen snacks chuno."
+  },
+  "days.1.activities.1.winText": {
+   "h": "d6f960ef9311",
+   "t": "Chaar ya usse kam choices mein kauwon ko pasand aane wale teen snacks do."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "ccc2e6310891",
+   "t": "2 players ke saath, paanch choices allow karo aur ek extra hint do."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "77c3df8f75df",
+   "t": "6 players ke saath, jhund ek extra sahi snack maangta hai, aur team ko har choice par sehmat hona hoga."
+  },
+  "days.1.activities.1.why": {
+   "h": "67678daca5df",
+   "t": "Snacks ka theek-thaak sauda kauwon ke jhund ko wajah deta hai ki woh lakdi mein jo dekha hai, woh share kare."
+  },
+  "days.1.activities.1.data.prompt": {
+   "h": "e07e38917e4e",
+   "t": "Woh snacks chuno jin ke badle kauwe sauda karenge: Click-Clack kehta hai, “Chhote, sukhe aur le jaane mein aasaan. Chipchipi mithai nahi, aur aise crumbs nahi jo pighal jaayein.”"
+  },
+  "days.1.activities.1.data.clue": {
+   "h": "f8e73d35a311",
+   "t": "Kauwe anaaj, phal aur nuts ke badle sauda karte hain—chhoti, sukhi, bina namak ki cheezein jo chonch mein tikti hain. Cheeni aur namak se unka pet kharab hota hai, aur geeli ya taazi cheez ghosle tak jaate-jaate kharab ho jaati hai."
+  },
+  "days.1.activities.2.title": {
+   "h": "f46bd6356a45",
+   "t": "Dhaaga Kheecho"
+  },
+  "days.1.activities.2.story": {
+   "h": "7002e05e6b58",
+   "t": "Ek laal dhaaga jhaadiyon mein fans gaya hai, jo tahniyon ke chaaron taraf ek nanhe festive maze ki tarah lapeta hua hai. Nell shaakhein alag pakadti hai, jabki hawa unhe purane darwaazon ke chorus ki tarah charmarati hai."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "01917288a693",
+   "t": "Laal muffler ke dhaage ko shaakhon ke maze se uske khule sire tak le jao, uljhanon ke beech se safe raasta dhoondte hue."
+  },
+  "days.1.activities.2.winText": {
+   "h": "4693b58ff794",
+   "t": "Dhaage ke khule sire tak pahunchkar use suljhao."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "ee0ca59a7db3",
+   "t": "2 players ke saath, pandrah moves do aur ek safe shaakh mark karo."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "5c828495ba80",
+   "t": "6 players ke saath, das moves do; teammates baari-baari se har move chunein."
+  },
+  "days.1.activities.2.why": {
+   "h": "0da8d4c4dfd7",
+   "t": "Laal dhaage ko suljhane se dost trail par bina uska koi kaam ka tukda khoye aage badh sakte hain."
+  },
+  "days.1.activities.2.data.goalName": {
+   "h": "0e0c91a3153a",
+   "t": "Khula laal dhaaga"
+  },
+  "days.2.title": {
+   "h": "0d0d622e7aba",
+   "t": "Snowball ki sulah"
+  },
+  "days.2.locationName": {
+   "h": "563fd1ae7211",
+   "t": "Juniper Lane Park Snow Fort"
+  },
+  "days.2.event": {
+   "h": "8a6ad1ecab99",
+   "t": "Dost Juniper Lane Park pahunchte hain, jahan Pip aur Tansy ek snow fort ki rakhwali kar rahe hain. Uske tedhe banner par likha hai “FORT RULES (MOSTLY).” Friendly snowball match ke baad bachche baat karenge; fort ki deewar pinecones se patch ki hui hai, aur gate ke paas cider ki ketli se bhaap uth rahi hai."
+  },
+  "days.2.recap": {
+   "h": "3022b4cc5921",
+   "t": "Dost crumbs ke peeche-peeche pine wood tak aaye, jahan ek tag lagi sled aur laal dhaaga gaon ke park ki taraf ishara kar rahe the. Woh Juniper Lane ke bachchon se aaraam se baat karne nikal pade."
+  },
+  "days.2.goal": {
+   "h": "98f2be5add5b",
+   "t": "Snow-fort ke bachchon ka bharosa jeeto aur suno ki unhe Sir Frostbert ke baare mein kya pata hai."
+  },
+  "days.2.clue": {
+   "h": "fed713504c3e",
+   "t": "Bachche maante hain ki unhone Sir Frostbert ko frozen pond ki taraf ludhkaya jaate dekha tha. Unhone use nahi liya; woh poore waqt apne fort ki rakhwali kar rahe the."
+  },
+  "days.2.twist": {
+   "h": "a4994ff4efb6",
+   "t": "Us raat, jab lodge ki khidkiyon ke baahar lantern hil rahe hote hain, dost door se “plop” ki awaaz sunte hain aur pond ke paas garam si roshni dekhte hain. Pip ki snowball sulah mein subah hote hi talaash mein madad karne ka vaada bhi hai."
+  },
+  "days.2.vote.question": {
+   "h": "90adbed3d0a9",
+   "t": "Group ko kal pond par kya le jaana chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "0ec59483b5e0",
+   "t": "Ek thanda kambal aur taazi snow"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "19a0d377f8b9",
+   "t": "Dost ek jhukte snowman ko safe aur pyaar se bachane ke liye kit taiyaar karte hain."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "c4c9b9d92194",
+   "t": "Café ka cocoa aur sawaalon ki list"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "d1d7a868a527",
+   "t": "Mara cocoa ko thermos mein pack karke us par label lagati hai, “for investigators.”"
+  },
+  "days.2.vote.options.2.label": {
+   "h": "7f6bb00d96a0",
+   "t": "Jo bhi wahan ho, uske liye snowballs ka dher"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "9f756168d09b",
+   "t": "Group naram ammunition pack karta hai; Frost Cheer yeh sochkar dagmagata hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "64d4ecdf1011",
+   "t": "Snowball Showdown"
+  },
+  "days.2.activities.0.story": {
+   "h": "5dd78c8cf4a8",
+   "t": "Pip fort ki deewar par snow ke das naram targets dikhata hai, jabki bachche be-zarar, fluffy snowballs ki bauchhaar ke liye taiyaar hote hain. Maqsad sulah hai, hamla nahi—haalaanki Pip ne apna victory pose saaf taur par practice kiya hai."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "7110f643f382",
+   "t": "Snowballs pack karne ke liye snowflakes pakdo. Bachchon ke deewar ke upar se phenke candy canes se bacho."
+  },
+  "days.2.activities.0.winText": {
+   "h": "1d56b8ee8176",
+   "t": "Bachchon ke candy-cane decoys pakde bina aath snowflakes pakdo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "63a619dfe428",
+   "t": "2 players ke saath, chhe hits zaroori rakho aur timer zyada lamba do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "5ece2009026c",
+   "t": "6 players ke saath, teams banao aur group bhar mein baarah hits zaroori rakho."
+  },
+  "days.2.activities.0.why": {
+   "h": "b463241d8256",
+   "t": "Friendly snowball match se dost aur fort ki toli ko khel-khel mein sulah karne ka mauka milta hai."
+  },
+  "days.2.activities.1.title": {
+   "h": "1bcc7746a07f",
+   "t": "Fort ki paheliyan"
+  },
+  "days.2.activities.1.story": {
+   "h": "2afccee0b3c9",
+   "t": "Tansy ek chhote judge ki sanjeedgi ke saath gate par jhukti hai. “Dosto, ek paheli,” woh kehti hai, “phir fort tumhari baat sunega.”"
+  },
+  "days.2.activities.1.instructions": {
+   "h": "2303bc249edb",
+   "t": "Fort mein entry paane ke liye Tansy ki winter paheli ka jawab type karo."
+  },
+  "days.2.activities.1.winText": {
+   "h": "556d1aa7b6ad",
+   "t": "Bachchon ka bharosa jeetne ke liye paheli hal karo."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "61617104cf87",
+   "t": "2 players ke saath, pehla jawab galat hone par ek halka sa hint do."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "c93c2f2742f6",
+   "t": "6 players ke saath, teeno paheliyan team ke taur par hal karo, par sabko jawab suggest karne do."
+  },
+  "days.2.activities.1.why": {
+   "h": "131f4f27aa46",
+   "t": "Tansy ki paheliyan hal karne se doston ko fort mein apni baat rakhne ka mauka milta hai."
+  },
+  "days.2.activities.1.data.riddle": {
+   "h": "fba2d168654a",
+   "t": "Main bina pairon ke girti hoon aur zameen dhak deti hoon; mujhe gol-gol lapeto aur snowman ban jaata hai. Main kya hoon?"
+  },
+  "days.2.activities.1.data.hint": {
+   "h": "025b1cba04d6",
+   "t": "Doston ne Sir Frostbert ko banane ke liye isi ka istemaal kiya tha."
+  },
+  "days.2.activities.2.title": {
+   "h": "702c55a5e0f0",
+   "t": "Len-den ki mez"
+  },
+  "days.2.activities.2.story": {
+   "h": "c8024d80cd62",
+   "t": "Bachche fort ke paas ek chhoti mez lagaate hain: das Snow Points, do kaam ke clues, aur gingerbread ki plate jismein zyaadatar crumbs hi bache hain. Pip kehta hai, achhe offer ka jawab bhi achha milna chahiye."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "2c1989cbd3dc",
+   "t": "Do clues ke liye ek friendly offer likho. Judge ko saaf offer, izzatdaar andaaz aur bharosa karne ki wajah chahiye."
+  },
+  "days.2.activities.2.winText": {
+   "h": "8daf3eb1c76c",
+   "t": "Das ya usse kam Snow Points ka friendly, bharosemand offer do aur do clues jeeto."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "7ae7d41c5134",
+   "t": "2 players ke saath, bachche das points ya usse kam ki koi bhi saaf offer maan lete hain."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "d1b8e5f91ebd",
+   "t": "6 players ke saath, group ko submit karne se pehle ek shared offer par agree karna hoga."
+  },
+  "days.2.activities.2.why": {
+   "h": "393cf7b385db",
+   "t": "Izzat se diya gaya offer bachchon ko snowman ke safar ki apni baat share karne ka sahi mauka deta hai."
+  },
+  "days.2.activities.2.data.prompt": {
+   "h": "199a93efebfd",
+   "t": "Juniper Lane ke bachchon ko manana hai ki woh Sir Frostbert ke baare mein jo jaante hain, woh share karein. Do kaam ke clues ke liye zyada se zyada das Snow Points offer karo."
+  },
+  "days.2.activities.2.data.criteria": {
+   "h": "6516fecd95e7",
+   "t": "Successful offer mein saaf taur par das ya usse kam Snow Points dene ki baat ho, do clues maange jaayein, bachchon ke saath izzat se pesh aaya jaaye, aur group jo seekhe woh share karne ka vaada ho. Un par pressure mat daalo aur un par ilzaam mat lagao."
+  },
+  "days.3.title": {
+   "h": "270458240da1",
+   "t": "Jama Hua Talaab"
+  },
+  "days.3.locationName": {
+   "h": "63a4c3d18dcd",
+   "t": "The Lantern-Lit Pond Café"
+  },
+  "days.3.event": {
+   "h": "5c56bf60a094",
+   "t": "Jame hue talaab ke paas, Sir Frostbert café ke outdoor heater ke bagal mein baitha hai, uska beech ka hissa dhansa hua hai aur koyle ka ek button gayab hai. Oona jhoolte lantern ke neeche se jaldi-jaldi bahar aati hai, sharm se uske gaal gulabi hain: usne use apni khidki mein dikhane ke liye wahan rakha tha aur use nahi pata tha ki woh kisi ka hai."
+  },
+  "days.3.recap": {
+   "h": "99d9044d5855",
+   "t": "Juniper Lane Park mein, bachchon ne kaha tha ki unhone Sir Frostbert ko jame hue talaab ki taraf le jaate dekha tha aur dhoondhne mein madad karne ka vaada kiya tha. Door se chhapak ki awaaz aur garam roshni ne doston ko talaab ki taraf bheja."
+  },
+  "days.3.goal": {
+   "h": "5c9b103527d6",
+   "t": "Talaab par Frostbert tak pahuncho, use kisi thandi jagah le jao, aur pata lagao ki use surakshit ghar kaise pahunchaya jaaye."
+  },
+  "days.3.clue": {
+   "h": "72e6eaf78b4f",
+   "t": "Oona ne Frostbert ko dikhane ke liye wahan rakha tha, churaane ke liye nahi. Jab usne dekha ki heater ke paas woh pighal raha hai, toh usne use wahan se hata diya aur ab use surakshit wapas le jaane mein madad karne ko taiyaar hai."
+  },
+  "days.3.twist": {
+   "h": "640a5cba7552",
+   "t": "Frostbert itna naram aur tedha-medha hai ki purani sled par ghar nahi ja sakta. Group ko lodge ke garden mein thandi, chhaaya waali snow fort chahiye—aur Oona banane ke liye café ke apne sabse achhe kambal dene ko taiyaar hai."
+  },
+  "days.3.vote.question": {
+   "h": "dbcaf3c65028",
+   "t": "Doston ko garden mein kis tarah ka shelter banana chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "453907b770d2",
+   "t": "Moti deewaron waali chhaaya daar snow fort"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "30cd8f6fa075",
+   "t": "Oona fort ka sketch banati hai, aur Pip bachchon ke extra belche laane ko taiyaar ho jaata hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "1a615892ea25",
+   "t": "Lodge ki khidki ke paas ek khula, chamakdaar display"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "b95411592632",
+   "t": "Yeh pyara lagega, lekin Mara pyaar se yaad dilati hai ki khidkiyon se garmi andar aa sakti hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "0bbf2159f2a0",
+   "t": "Paas mein lantern waala ek chhota snowbank"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "ce66fc59626e",
+   "t": "Lanterns festive lagenge, lekin group maanta hai ki unhe Frostbert se kaafi door rakhna chahiye."
+  },
+  "days.3.activities.0.title": {
+   "h": "0d1673442544",
+   "t": "Rescue Roll"
+  },
+  "days.3.activities.0.story": {
+   "h": "bba673e2eb96",
+   "t": "Café ka heater barf par narangi roshni ka garam patch banata hai, aur Frostbert ka tedha-medha beech ka hissa dhansne laga hai. Oona, Bram aur dost sambhal kar raasta banate hain, taaki use barf ke tukde giraaye bina thandi chhaaya mein le ja sakein."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "757e2a70ed2a",
+   "t": "Tiles ko ghumao ya sarkaao, taaki Sir Frostbert heater se chhaaya waale snowbank tak ludhak sake. Garam zone se mat guzro."
+  },
+  "days.3.activities.0.winText": {
+   "h": "f9225d8f38b5",
+   "t": "Kisi bhi tukde ko giraaye bina, surakshit raaste se chhaaya waale snowbank tak pahuncho."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "7dcc159b287c",
+   "t": "2 players ke saath, surakshit raasta choda karo aur ek safe tile dikhao."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "f2991d68860f",
+   "t": "6 players ke saath, do teams chhote timer mein milkar raasta dikhayengi; har move se pehle sabko agree karna hoga."
+  },
+  "days.3.activities.0.why": {
+   "h": "2174ab654aeb",
+   "t": "Frostbert ko heater se door le jaane par naram hoti barf ke tukdon ko saath bane rehne ka mauka milta hai."
+  },
+  "days.3.activities.0.data.from": {
+   "h": "02748566e98f",
+   "t": "Café heater"
+  },
+  "days.3.activities.0.data.to": {
+   "h": "fb44eace5264",
+   "t": "Chhaaya waala snowbank"
+  },
+  "days.3.activities.1.title": {
+   "h": "768441c70094",
+   "t": "Café ke sawaal"
+  },
+  "days.3.activities.1.story": {
+   "h": "02c6a01b873f",
+   "t": "Cocoa ki bhaap se café ki khidkiyan dhundhli ho jaati hain, jabki owner, barista aur delivery driver apni-apni baat batate hain. Oona Frostbert ko le jaane ki baat maan leti hai, lekin dost milkar samajhte hain ki faisla kisne liya aur kyun."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "a8147c2c0dc8",
+   "t": "Oona, Bram aur raaste ke clues se mili baaton ka istemaal karke pata lagao ki Frostbert ko kisne le jaaya aur kyun."
+  },
+  "days.3.activities.1.winText": {
+   "h": "310659af2fba",
+   "t": "Chaar mein se kam se kam teen sawaalon ke sahi jawaab do aur pehchano ki use le jaane waali Oona thi."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "fa6a760b9e2f",
+   "t": "2 players ke saath, teen sawaal istemaal karo aur galat jawaab par ek clue dikhao."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "a59e62980a0b",
+   "t": "6 players ke saath, chaaron sawaalon ke jawaab milkar do; har choice se pehle teammates baat kar sakte hain."
+  },
+  "days.3.activities.1.why": {
+   "h": "ed9e0970d731",
+   "t": "Café mein sabki baat dhyaan se sunkar aur raaste ke clues se milakar, dost samajh paate hain ki Frostbert talaab tak kaise pahuncha."
+  },
+  "days.3.activities.1.data.questions.0.q": {
+   "h": "cc5588204bcf",
+   "t": "Sir Frostbert ko talaab ke kinaare se kisne le jaaya?"
+  },
+  "days.3.activities.1.data.questions.0.options.0": {
+   "h": "9ff38bc15d93",
+   "t": "Bram, barista"
+  },
+  "days.3.activities.1.data.questions.0.options.1": {
+   "h": "64d38293f782",
+   "t": "Oona, café ki owner"
+  },
+  "days.3.activities.1.data.questions.0.options.2": {
+   "h": "1137cffbc4ff",
+   "t": "Pip, fort ka captain"
+  },
+  "days.3.activities.1.data.questions.0.options.3": {
+   "h": "9318d5e63c90",
+   "t": "Nell, jangli cheezein chunne waali"
+  },
+  "days.3.activities.1.data.questions.0.explain": {
+   "h": "946a4e50b73b",
+   "t": "Oona maanti hai ki usne use café ki window mein dikhane ke liye wahan rakha tha."
+  },
+  "days.3.activities.1.data.questions.1.q": {
+   "h": "04718015c6fb",
+   "t": "Oona ne use kyun hilaya?"
+  },
+  "days.3.activities.1.data.questions.1.options.0": {
+   "h": "7ac4ecad7c7b",
+   "t": "Woh use apni festive window mein dikhana chahti thi"
+  },
+  "days.3.activities.1.data.questions.1.options.1": {
+   "h": "a67497d88c7a",
+   "t": "Woh bachchon ki sled chhupana chahti thi"
+  },
+  "days.3.activities.1.data.questions.1.options.2": {
+   "h": "73dd68a21f34",
+   "t": "Woh use lodge wapas le ja rahi thi"
+  },
+  "days.3.activities.1.data.questions.1.options.3": {
+   "h": "53291513f755",
+   "t": "Woh uske coal buttons ikattha kar rahi thi"
+  },
+  "days.3.activities.1.data.questions.1.explain": {
+   "h": "e75c2184df39",
+   "t": "Oona Frostbert ko dikhana chahti thi aur use nahi pata tha ki woh doston ka hai."
+  },
+  "days.3.activities.1.data.questions.2.q": {
+   "h": "828f972bef9e",
+   "t": "Kis baat se pata chalta hai ki snowman sled par gaya tha?"
+  },
+  "days.3.activities.1.data.questions.2.options.0": {
+   "h": "7680841b2605",
+   "t": "Café ki khidki ke kinare par ek pankh"
+  },
+  "days.3.activities.1.data.questions.2.options.1": {
+   "h": "6d9d8d1abb23",
+   "t": "Sled ke lambe runner ke nishaan aur ek tag lagi sled"
+  },
+  "days.3.activities.1.data.questions.2.options.2": {
+   "h": "0c36e3b12616",
+   "t": "Muffler par cocoa ka daag"
+  },
+  "days.3.activities.1.data.questions.2.options.3": {
+   "h": "a423108452ec",
+   "t": "Sirf boot ke nishaan ki ek line"
+  },
+  "days.3.activities.1.data.questions.2.explain": {
+   "h": "48e8fd879227",
+   "t": "Group ko clearing mein ek sled mili aur unhone uske grooves ka peecha kiya."
+  },
+  "days.3.activities.1.data.questions.3.q": {
+   "h": "c4e9b8139653",
+   "t": "Frostbert dheela padne kyun laga?"
+  },
+  "days.3.activities.1.data.questions.3.options.0": {
+   "h": "b26eb2776792",
+   "t": "Snowball match"
+  },
+  "days.3.activities.1.data.questions.3.options.1": {
+   "h": "12817bb8a146",
+   "t": "Café ka outdoor heater"
+  },
+  "days.3.activities.1.data.questions.3.options.2": {
+   "h": "169c600553b2",
+   "t": "Button churata hua ek crow"
+  },
+  "days.3.activities.1.data.questions.3.options.3": {
+   "h": "5bb2de2c1c6c",
+   "t": "Pine-wood ki shaakhein"
+  },
+  "days.3.activities.1.data.questions.3.explain": {
+   "h": "e497e30e43d3",
+   "t": "Woh heater ke paas mila, jiski garmi se woh bahut zyada garam ho gaya tha."
+  },
+  "days.3.activities.2.title": {
+   "h": "2838663af8c2",
+   "t": "Patch Ka Kaam"
+  },
+  "days.3.activities.2.story": {
+   "h": "3c71388840ec",
+   "t": "Bram chhaaya wali dhalan se taazi barf ek chaude lakdi ke bowl mein laata hai, jabki Oona shaping board ke liye ek tray deti hai. Frostbert ke beech wale hisse par ek saaf-suthra, mazboot patch chahiye, tabhi dost use ghar le ja paayenge."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "fd7c1e2750c8",
+   "t": "Sir Frostbert ke dheele padte beech wale hisse ke liye ek patch banao. Judge gol barf ka patch, beech mein judav aur mazboot, smooth shape dekhega."
+  },
+  "days.3.activities.2.winText": {
+   "h": "639f896460a7",
+   "t": "Aisa mazboot patch banao jise 70 ya usse zyada score mile."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "b9524daf8437",
+   "t": "2 players ke saath, judge 60 ya usse zyada score wale saaf gol patch ko accept karta hai."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "508d266530c2",
+   "t": "6 players ke saath, har teammate shared patch ka ek hissa banata hai; 70 ya usse zyada ka aim rakho."
+  },
+  "days.3.activities.2.why": {
+   "h": "2bbd0ce51c96",
+   "t": "Ek mazboot patch Frostbert ko Pinecrest Lodge wapas jaane ke safar mein sambhale rakhega."
+  },
+  "days.3.activities.2.data.subject": {
+   "h": "f6ec4f65f0ce",
+   "t": "Sir Frostbert ke dheele padte beech wale hisse ke liye taazi barf ka patch"
+  },
+  "days.3.activities.2.data.features.0": {
+   "h": "080d8bc675be",
+   "t": "taazi barf ka gol ubhaar"
+  },
+  "days.3.activities.2.data.features.1": {
+   "h": "6817821efdb0",
+   "t": "dheele padte beech wale hisse ke bilkul upar"
+  },
+  "days.3.activities.2.data.features.2": {
+   "h": "cc5956175611",
+   "t": "smooth, mazboot judav"
+  },
+  "days.3.activities.2.data.features.3": {
+   "h": "046dce2d30ec",
+   "t": "paas mein koi heater ya garam jagah na ho"
+  },
+  "days.4.title": {
+   "h": "0821f54ec008",
+   "t": "Sir Frostbert Ghar Lautte Hain"
+  },
+  "days.4.locationName": {
+   "h": "af0f00578bd2",
+   "t": "Pinecrest Lodge Christmas Garden"
+  },
+  "days.4.event": {
+   "h": "e62118fbf811",
+   "t": "Christmas Eve par narm aurora ke neeche barf hari aur sunehri chamakne lagti hai, aur dost, Juniper Lane ke bachche, Oona aur Bram milkar Frostbert ko dhyaan se ghar le jaate hain. Lodge ki khidkiyan jagmaga rahi hain; thand mein cocoa ki bhaap ghoomti hai, jab sab milkar fir ke pedon ke paas uske liye chhaaya wala fort banate hain, aur lucky laal muffler apne sahi maalik ka intezaar karta hai."
+  },
+  "days.4.recap": {
+   "h": "c18f4278f52b",
+   "t": "Café mein, doston ko pata chala ki Frostbert heater ke paas kyun tha aur unhone use thandi jagah par le gaye. Purani sled ke liye woh bahut tedha tha, isliye party se pehle use garden mein chhaaya wala shelter chahiye."
+  },
+  "days.4.goal": {
+   "h": "9ce15c0c9590",
+   "t": "Garden mein Frostbert ke liye chhaaya wala ghar banao aur Christmas Eve tak uska swagat karo."
+  },
+  "days.4.clue": {
+   "h": "4fa04f1d363d",
+   "t": "Doston ko poori kahaani pata hai: Sir Frostbert ko bachchon ki sled par ludhkaya gaya, Oona use festive display ke liye pond par le gayi, aur outdoor heater ne use garam kar diya. Lucky laal muffler phir se ghar aa gaya hai, aur café sabko cocoa khilata hai."
+  },
+  "days.4.twist": {
+   "h": "a802470606f1",
+   "t": "Party mein dost Frostbert ke best look ke liye vote karte hain; sab log laal muffler, ek mast si hat aur battery se chalne wali thandi lights ki string chunte hain. Agli subah, gol naye nishaan kitchen ki taraf jaate hain—aur ek boot mein chhupi hui gajar milti hai."
+  },
+  "days.4.vote.question": {
+   "h": "00170a323d1b",
+   "t": "Frostbert ke surakshit wapas aane par doston ko kaise jashn manana chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "7b1cc98491d9",
+   "t": "Use laal muffler, ek hat aur thandi lights do"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "70df9895bee8",
+   "t": "Frostbert shandaar lag raha hai; group cocoa share karta hai aur jeet ki khushi mein cheer karta hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "7b8175f3f6cb",
+   "t": "Sabko sabse silly decoration ke liye vote karne do"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "5cdbd34bb4fb",
+   "t": "Gingerbread bow tie ek vote se jeet jaati hai, aur Frostbert khushi se ekdum funny lagta hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "4ee447d9989e",
+   "t": "Dessert se pehle doosra snowman banane ki race lagao"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "5c94585f99c3",
+   "t": "Dost friendly building contest shuru karte hain aur cocoa ko lagbhag bhool hi jaate hain."
+  },
+  "days.4.activities.0.title": {
+   "h": "8fe29e58b11e",
+   "t": "Fort ka ghar"
+  },
+  "days.4.activities.0.story": {
+   "h": "41e89551cca1",
+   "t": "Pip fort ki toli ko lead karta hai, jabki Mara lodge ki khidkiyon se door, garden snow ka ek chhaaya waala patch mark karti hai. Aurora ke neeche shovels chamakte hain aur lanterns jhoolte hain; shelter shaam ki party se pehle ready hona chahiye."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "c078335aab92",
+   "t": "Fort ke supplies dhoondhne ke liye garden snow tiles hatao. Chhupe obstacles ka dhyaan rakho: safe digging ke mauke limited hain."
+  },
+  "days.4.activities.0.winText": {
+   "h": "4d00ccea3584",
+   "t": "Fort ke supplies dhoondo aur Frostbert ke shady snow fort ke liye ek safe jagah saaf karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "21a525074da2",
+   "t": "2 players ke saath, chhota grid aur kam hazards use karo."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "bb273c04b3bc",
+   "t": "6 players ke saath, supplies dhoondhne ke baad fort par roof lagao; teammates ek saath digging kar sakte hain."
+  },
+  "days.4.activities.0.why": {
+   "h": "5e6552895216",
+   "t": "Safe jagah saaf karke aur shelter ke supplies dhoondhkar Frostbert ko Christmas celebration ke liye ek cool jagah milti hai."
+  },
+  "days.4.activities.0.data.treasureName": {
+   "h": "26ae3091db08",
+   "t": "Smooth snow-fort roof panel"
+  },
+  "days.4.activities.1.title": {
+   "h": "3b0a6aa60d86",
+   "t": "Fake Prints Kisne Chhode?"
+  },
+  "days.4.activities.1.story": {
+   "h": "c953e7e33930",
+   "t": "Kitchen ke raaste ke paas naye gol tracks dikhte hain—bahut neat, thode silly, aur shak ki baat yeh ki paas hi ek mitten pehni carrot hai. Snow-Sneak ko bucket hat lautana pade, usse pehle dost apni kahaaniyan compare karte hain."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "819ae97d8eab",
+   "t": "Doston ki baaton mein ek jhooth dhoondo. Yaad rakho: gol prints rolling marks the, footprints nahi."
+  },
+  "days.4.activities.1.winText": {
+   "h": "5c234b4c435c",
+   "t": "Din 1 ke track clue se ek hi jhoothi baat pehchaano."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "32862b9608b2",
+   "t": "2 players ke saath, vote se pehle garden track clue dobara dikhao."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "50dc0ba79073",
+   "t": "6 players ke saath, paanchon baaton par charcha karo aur reveal se pehle milkar vote karo."
+  },
+  "days.4.activities.1.why": {
+   "h": "05ec857571e2",
+   "t": "Sabki baaton ko garden tracks se compare karke dost shararat waale fake print ko asli trail se alag kar sakte hain."
+  },
+  "days.4.activities.1.data.suspects.0.statement": {
+   "h": "dce95a01ef01",
+   "t": "Asli gol tracks kisi cheez ke ludhakne se bane the, boots se nahi."
+  },
+  "days.4.activities.1.data.suspects.1.statement": {
+   "h": "4be205fcbcc4",
+   "t": "Sled Juniper Lane ke bachchon ka tha, lekin humne Sir Frostbert ko pond ki taraf ludhakte dekha; humne unhe nahi liya."
+  },
+  "days.4.activities.1.data.suspects.2.statement": {
+   "h": "8985e286cb22",
+   "t": "Sled ke trail ke paas pine-wood branch par laal muffler ka ek dhaaga atak gaya tha."
+  },
+  "days.4.activities.1.data.suspects.3.statement": {
+   "h": "548a7cd95bd6",
+   "t": "Maine Sir Frostbert ko apni window ke paas le jaakar rakha, aur outdoor heater se woh pighalne laga."
+  },
+  "days.4.activities.1.data.suspects.4.statement": {
+   "h": "59eec7fd6503",
+   "t": "Garden ke woh gol tracks aam boot prints the, toh koi snowman kahin ludhak hi nahi sakta tha."
+  },
+  "days.4.activities.1.data.reveal": {
+   "h": "d395ebb2923c",
+   "t": "Bram ki baat Din 1 ke clue se match nahi karti: gol prints rolling tracks the, pairon ke nishaan nahi—woh bas café counter ke peeche se andaaza laga raha tha. Agar group ne Trickster ko shamil karne ka faisla kiya tha, toh ab shararti prankster ko reveal karo; warna, sab vote karte hain ki kitchen carrot kisne chhupayi, phir boot mein milne par hanste hain. Agar Trickster pakda jaata hai, toh woh Frostbert ka bucket hat pehnega aur group ko +10 Frost Cheer milega."
+  },
+  "days.4.activities.2.title": {
+   "h": "f19961df0222",
+   "t": "Rhythm Mein Welcome"
+  },
+  "days.4.activities.2.story": {
+   "h": "ffb4d4c177ed",
+   "t": "Dost lucky red scarf Frostbert ke around lapette hain, hat aur safe, cool decorations lagate hain, aur jhoolti garden lanterns ke neeche ikattha hote hain. Café free cocoa laata hai, aur Pip welcome chant shuru karta hai jo apni rhyme par thoda zyada hi proud hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "0dc44e1b7926",
+   "t": "Group Frostbert ko decorate kare, tab welcome chant ke saath beat tap karo. Ismein baarah beats hain."
+  },
+  "days.4.activities.2.winText": {
+   "h": "193b9bd76347",
+   "t": "Chant ke rhythm mein kam se kam das beats tap karo."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "4da1c2ecebfb",
+   "t": "2 players ke saath, aath hits zaroori rakho aur chant ko dheere chalao."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "2af81974dee6",
+   "t": "6 players ke saath, alternate beats tap karne ke liye do groups banao; final chorus se pehle das hits zaroori hain."
+  },
+  "days.4.activities.2.why": {
+   "h": "f0871950ffc7",
+   "t": "Milkar welcome chant gaane se dost party ke liye Frostbert ko decorate karte hue ek saath aate hain."
+  },
+  "days.4.activities.2.data.song": {
+   "h": "96ddb68b6cfe",
+   "t": "Ghar Aao, Sir Frostbert"
+  },
+  "finale.winText": {
+   "h": "cd9cc572b582",
+   "t": "70 ya usse zyada Frost Cheer aur kaafi Trail Tokens hone par, Sir Frostbert apne lucky red scarf ke neeche khushi-khushi ghar aate hain. Dost Juniper Lane ke bachchon ke saath aur café ke free cocoa se jashn manate hain, jabki shady snow fort party ke dauraan unhe mazboot rakhta hai."
+  },
+  "finale.softLoseText": {
+   "h": "ec67ebc3f680",
+   "t": "Agar group 70 Frost Cheer se kam par finish kare ya Trail Tokens kam pad jaayein, tab bhi Frostbert ghar aa jaate hain—bas thode tedhe-medhe. Dost unka naam Sir Wobbles rakhte hain, unka beech ka hissa patch karke jodte hain, aur sabko “Snowman Mended” badge dete hain; party extra cocoa aur dher saari pyaar bhari photos ke saath jaari rehti hai."
+  },
+  "rewards.0": {
+   "h": "c850e3b07340",
+   "t": "Carrot Nose ornament"
+  },
+  "rewards.1": {
+   "h": "f02ddb3e0208",
+   "t": "Mini Frostbert companion"
+  },
+  "rewards.2": {
+   "h": "866f787bda37",
+   "t": "Trail Tracker badge"
+  },
+  "rewards.3": {
+   "h": "8ffbebd9b7ee",
+   "t": "Lucky Red Scarf cosmetic"
+  },
+  "rewards.4": {
+   "h": "3f230604a98f",
+   "t": "Perfect run ke liye Golden Coal Button"
+  }
+ }
+}

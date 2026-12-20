@@ -1,0 +1,813 @@
+{
+  "id": 29,
+  "title": "The Ornament Colour Thief",
+  "theme": "light",
+  "tagline": "A grey tree, a trail of paint, and one very small artist with a very large canvas.",
+  "setting": {
+    "name": "Pinehollow",
+    "description": "A snug mountain village where friends gather at the lantern-lit Hearthglow Hall each Christmas. Its great tree stands beneath painted rafters, beside windows furred with frost and a table that is never without cocoa."
+  },
+  "hook": "On the morning of Pinehollow’s Christmas gathering, every ornament on the great tree has turned a dismal, bewildering grey. Not broken, not missing—just colourless, as though someone rubbed the whole tree with a winter cloud. A trail of paint flecks leads away from the hall, while the ornaments give a faint hopeful shimmer whenever anyone hums. Find where the colours went, and help bring them home before the friends’ celebration begins.",
+  "premise": {
+    "who": "You and your friends gather at Pinehollow’s lantern-lit Hearthglow Hall for Christmas, where cocoa is always warm and the great tree’s ornaments have mysteriously gone grey.",
+    "stakes": "If the colours don’t return, the friends’ Christmas gathering may begin beneath a very drab tree. The ornaments are intact, but their cheerful glow is gone.",
+    "goal": "Across five days, follow the paint trail, learn how the colours can return, and help finish the mural and restore the tree in time for the friends’ celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9CDE0",
+    "accent": "#C4473A",
+    "glow": "#F6C95D"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Colour Clue",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-lookout",
+      "name": "Lantern-Lookout",
+      "ability": "Once each day, coax one free hint from any activity, like lifting a lantern over the trickiest detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who love spotting what everyone else missed.",
+      "storyRole": "You’re the friend who raises a lantern over the details everyone else might miss. Your knack matters when Pinehollow’s trail, puzzles, and paintwork need a closer look."
+    },
+    {
+      "id": "cocoa-conversationalist",
+      "name": "Cocoa Conversationalist",
+      "ability": "Ask three extra NPC questions each day; a warm mug loosens even the tightest-lipped gossip.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy talking to every character.",
+      "storyRole": "You’re the group’s warm-mug diplomat, happiest listening to a story over cocoa. That easy conversation helps you draw the people of Pinehollow into the Christmas search."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth-Keeper",
+      "ability": "Once each day, take a cosy or brave break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "🔥",
+      "bestFor": "Players who keep the group cheerful when a puzzle gets knotty.",
+      "storyRole": "You’re the friend who knows when a puzzle needs a pause, a brave word, or another sip of cocoa. Keeping spirits bright matters as the tree and celebration await their colour."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue-Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board, so the group can compare details later.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting evidence and keeping everyone organised.",
+      "storyRole": "You’re the group’s careful keeper of notes and snapshots, making sure small discoveries don’t vanish into the scarf-and-cocoa clutter. Your shared record helps friends compare what they find."
+    },
+    {
+      "id": "rhythm-heart",
+      "name": "Rhythm-Heart",
+      "ability": "Double the Hearthglow reward from a sequence, rhythm, or catch activity once per day.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players with quick hands, good timing, and a taste for a dramatic drumroll.",
+      "storyRole": "You’re the friend who finds the beat in chimes, songs, and a well-timed drumroll. That sense of rhythm matters when Pinehollow’s work-song and sequences need a steady hand."
+    },
+    {
+      "id": "paint-trail-scout",
+      "name": "Paint-Trail Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who notice tiny tracks, stray flecks, and suspiciously tidy corners.",
+      "storyRole": "You’re the sharp-eyed friend who spots stray flecks and tiny tracks before anyone steps over them. A careful scout is handy on a trail that winds through snowy Pinehollow."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marnie-bellweather",
+      "name": "Marnie Bellweather",
+      "title": "Hearthglow Hall caretaker",
+      "personality": "Fussy about the tree but tender-hearted towards anyone who makes a mess for a good reason.",
+      "speechStyle": "Clipped, practical sentences, usually followed by a sigh and a soft 'there now.'",
+      "knowledge": "She locked the paint cupboard after the decorations were finished, but the latch has a fresh smear of red paint. The grey ornaments began to shimmer when the hall’s work-song was hummed.",
+      "secret": "She has been secretly painting tiny gold stars on the backs of the group’s old wooden ornaments as a surprise.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "At Hearthglow Hall, caretaker Marnie Bellweather keeps the Christmas preparations brisk and the cocoa tray moving; every practical instruction seems to come with a sigh and a soft “there now.”",
+      "wants": "She wants the hall and its Christmas gathering to feel welcoming, with the great tree ready for everyone.",
+      "look": {
+        "kind": "human",
+        "primary": "#7D3D37",
+        "secondary": "#E8C878",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thistledown",
+      "name": "Pip Thistledown",
+      "title": "Apprentice mural painter",
+      "personality": "A bright, shy young artist who gets so absorbed in colours that he forgets to finish his sentences.",
+      "speechStyle": "Quick little bursts, with paint names used as exclamations: 'Ochre! I mean—oh!'",
+      "knowledge": "He borrowed pigments to finish a mural for the hall, but insists he did not mean to make the tree grey. He knows the red ornaments need crimson and a little white to return.",
+      "secret": "He used the ornaments’ drained colours as pigment for the mural, hoping to surprise the friends with a painting of their Christmas traditions.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Apprentice mural painter Pip Thistledown gets so absorbed in colours that his sentences sometimes trail off; you can find him around the market and mural yard, brush in hand.",
+      "wants": "He dreams of painting something the whole village will stop to admire, and worries he’ll never get the colours quite right.",
+      "look": {
+        "kind": "elf",
+        "primary": "#668C58",
+        "secondary": "#D45A49",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tilda-bristlebrush",
+      "name": "Tilda Bristlebrush",
+      "title": "Village sign painter",
+      "personality": "Competitive, generous, and convinced every surface improves with a flourish.",
+      "speechStyle": "Grand declarations and paint-related metaphors: 'A fine clue needs a finer border!'",
+      "knowledge": "A brush with red paint on it was left by the market stalls. Her own brushes are broad and flat; the smears in the trail are thin and pointed.",
+      "secret": "She painted a tiny moustache on the snowman outside the bakery and is trying to discover who noticed.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Village sign painter Tilda Bristlebrush brings grand declarations and a flourish to the market; even a small clue, she insists, deserves a finer border.",
+      "wants": "She wants Pinehollow’s Christmas displays to look splendid—and would rather not see any surface left undecorated.",
+      "look": {
+        "kind": "human",
+        "primary": "#B74B3C",
+        "secondary": "#E7BD63",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "odo-purl",
+      "name": "Odo Purl",
+      "title": "Keeper of the paint cupboard",
+      "personality": "A gentle, methodical toymaker who treats every brush like a sleeping kitten.",
+      "speechStyle": "Softly numbered observations: 'First, a fleck. Second, a footprint. Third, the kettle is whistling.'",
+      "knowledge": "The cupboard was opened with its ordinary key, not forced. A note beside the mixing shelf says that red comes back when crimson meets white; blue and yellow make green.",
+      "secret": "He has been making Pip a small easel from offcuts, but has not found the right moment to give it to him.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "In the warm paint-cupboard quarters, keeper Odo Purl tends brushes as gently as sleeping kittens and numbers his observations in a soft, methodical murmur.",
+      "wants": "He wants the paints, brushes, and cupboard kept in good order for the village’s Christmas work.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#8E9B8E",
+        "secondary": "#C8894E",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "button",
+      "name": "Button",
+      "title": "Market pigeon and unofficial inspector",
+      "personality": "Fearless, nosy, and very interested in crumbs.",
+      "speechStyle": "Coos, head-bobs, and theatrical wing-flaps; the villagers translate enthusiastically.",
+      "knowledge": "Button saw Pip carrying a small paint pot towards the mural yard and later spotted the same pointed brush beside the snowbank.",
+      "secret": "Button has a shiny brass button tucked beneath one wing. Nobody knows where it came from, including Button.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Button is the market pigeon with an inspector’s bearing and a keen eye for crumbs; the villagers enthusiastically translate every coo and theatrical wing-flap.",
+      "wants": "Button wants a busy Christmas market, an interesting bit of inspecting, and—if possible—a snack.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8B8176",
+        "secondary": "#D8C7A8",
+        "accessory": "scarf",
+        "species": "bird"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Teaser",
+    "pranks": [
+      "Swaps two harmless clue-board pins and leaves a note reading, 'They were lonely.'",
+      "Adds a tiny paper moustache to a painted snowman in the background.",
+      "Hides a cocoa marshmallow under a decorative mitten, then gives the group a very obvious wink."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Grey Morning",
+      "zone": "hall",
+      "locationName": "Hearthglow Hall and the Ashen Tree",
+      "ambience": "morning",
+      "event": "Frost feathers the tall hall windows, and the great tree stands beneath them like a sketch waiting for colour. Every ornament—bells, stars, glass baubles—has turned the same soft, startling grey. Marnie sets down a tray of cocoa with a clatter and says, 'Nobody panic. Panic sheds glitter.'",
+      "goal": "Search Hearthglow Hall and the Ashen Tree to establish what has happened to the ornaments.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Tree-Room Search",
+          "kind": "hidden",
+          "story": "The tree-room smells of pine needles and cinnamon, but its ornaments look like they were dusted with chimney ash. Somewhere among the garlands are a few baubles with especially strange silver-grey faces.",
+          "instructions": "Find at least 5 of the 8 listed items, including the cluster of grey ornaments.",
+          "winText": "You find enough objects to confirm that the colour loss is real—and that the ornaments have not been stolen.",
+          "scale2": "Show a warm glimmer around two objects at a time and allow extra search time.",
+          "scale6": "Split into two search teams, add extra clutter, and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "A close search of the tree-room can show whether the ornaments are missing, damaged, or simply changed.",
+          "data": {
+            "room": "The tree-room: pine boughs, ribbon tangles, a tilted ladder, cocoa rings on the side table, and frost-glazed windows.",
+            "items": [
+              {
+                "name": "a cluster of grey ornaments",
+                "asset": "ornament"
+              },
+              {
+                "name": "a brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "a striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "a red ribbon spool",
+                "asset": "ribbon"
+              },
+              {
+                "name": "a little lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "a folded note",
+                "asset": "note"
+              },
+              {
+                "name": "a pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "a wooden train",
+                "asset": "train"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Bright-Thing Riddle",
+          "kind": "riddle",
+          "story": "A note is tucked beneath the tree stand, written in a hand that has pressed so hard the words show through the paper. Its rhyme ends in a little sketch of a bauble with a question mark.",
+          "instructions": "Read the riddle and type the thing it describes. Answers may be a short phrase; the hint offers a gentle nudge.",
+          "winText": "You solve the note and learn what the grey decorations have lost.",
+          "scale2": "Give the group a little extra time to discuss the answer.",
+          "scale6": "Let both teams submit a guess; the group wins if either is correct.",
+          "meterReward": 8,
+          "why": "The note beneath the tree stand may help the friends understand what the colourless decorations have lost.",
+          "data": {
+            "riddle": "I hang in a branch where the candlelights gleam; I borrow a colour and brighten the green. I’m round or a star, though I never can sing. What am I, dressed up for winter’s string?",
+            "answer": "ornament",
+            "accept": [
+              "ornament",
+              "ornaments",
+              "christmas ornament",
+              "tree ornament",
+              "bauble",
+              "baubles",
+              "christmas bauble",
+              "tree decoration",
+              "decoration"
+            ],
+            "hint": "It is something friends hang on a Christmas tree."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Grey Among the Silver",
+          "kind": "count",
+          "story": "Marnie brings out a tray of snowglobes to compare with the faded tree decorations. 'Count carefully,' she says, 'or I’ll be labelling every last one by hand.'",
+          "instructions": "Count the grey ornaments among the snowglobes shown in the scene, then enter the number.",
+          "winText": "Count the grey ornaments exactly, confirming how many have lost their colour.",
+          "scale2": "Show fewer decoys and allow a second look before answering.",
+          "scale6": "Add more snowglobe decoys and have teammates call out separate sections.",
+          "meterReward": 8,
+          "why": "Comparing grey ornaments with Marnie’s snowglobes gives the group a careful count of the strange change.",
+          "data": {
+            "asset": "ornament",
+            "decoy": "snowglobe",
+            "question": "How many grey ornaments are in the display?",
+            "answer": 5
+          }
+        }
+      ],
+      "clue": "Every ornament is grey but still intact. Marnie says they shimmer faintly when the hall’s work-song is hummed.",
+      "twist": "That evening, a soft red fleck appears on the hall’s door latch. It smudges like wet paint, though the door has been closed all day.",
+      "vote": {
+        "question": "What should the group investigate first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the fresh paint fleck",
+            "outcome": "The group marks it on the clue board and plans a careful trail search.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Marnie to check the tree locks",
+            "outcome": "Marnie checks every ornament hook twice; the tree is secure, if slightly over-inspected.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Hold an emergency cocoa meeting",
+            "outcome": "Everyone gets marshmallows, but the paint fleck is still waiting by the latch.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Trail in Three Colours",
+      "zone": "market",
+      "locationName": "Tinsel Row and the Mural Yard",
+      "ambience": "afternoon",
+      "event": "The red fleck leads from Hearthglow Hall, across the market’s crunchy snow, and past stalls hung with lanterns that sway in the breeze. Little marks of red, blue, and yellow speckle the path; one has landed squarely on Button the pigeon’s beak. Button coos indignantly, then points towards the mural yard with a wing.",
+      "recap": "At Hearthglow Hall, you found that the ornaments were grey but intact, and a work-song brought out a faint shimmer. By evening, a red paint fleck had appeared on the hall’s latch.",
+      "goal": "Follow the paint marks through Tinsel Row and the Mural Yard, and find out where they lead.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Connect the Paint Trail",
+          "kind": "route",
+          "story": "Odo unrolls a floor plan of the hall and market, dotted with paint marks that lead from the tree-room to the mural yard. The marks are easy to follow—until the route winds past several tempting dead ends.",
+          "instructions": "Rotate or slide the tiles to link the workshop to the tree-room, following the paint marks.",
+          "winText": "The completed route follows the paint trail from the workroom to the tree-room.",
+          "scale2": "Use a 4×4 route board and grant extra moves.",
+          "scale6": "Use a 6×6 route board, split the tiles between two teams, and set a shorter move timer.",
+          "meterReward": 12,
+          "why": "Tracing the route from the tree-room to the mural yard helps the friends follow the paint marks without being lured by dead ends.",
+          "data": {
+            "gridSize": 5,
+            "from": "Odo’s paint workshop",
+            "to": "the Ashen Tree-room"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Smear, Brush, and Borrowed Pot",
+          "kind": "match",
+          "story": "Tilda lays out paint smears, brushes, and supplies beneath the market lanterns. 'A brush leaves a signature,' she declares, then looks pointedly at the very large red smear on her own sleeve.",
+          "instructions": "Match each paint clue to the uniquely fitting brush or supply. Every clue has one best match.",
+          "winText": "You identify the pointed brush and small pigment pots that could have made the trail.",
+          "scale2": "Use four pairs and show one pair as an example.",
+          "scale6": "Use six pairs and have players match separate pairs before checking the whole set.",
+          "meterReward": 10,
+          "why": "Matching smears to brushes and supplies can clarify what kind of painting work the trail came from.",
+          "data": {
+            "theme": "Paint-trail evidence",
+            "pairs": [
+              {
+                "a": "thin pointed red smear",
+                "b": "fine red brush"
+              },
+              {
+                "a": "round yellow dab",
+                "b": "small yellow paint pot"
+              },
+              {
+                "a": "blue thumbprint",
+                "b": "blue mixing palette"
+              },
+              {
+                "a": "short bristle streak",
+                "b": "stubby detail brush"
+              },
+              {
+                "a": "three muddy colour drops",
+                "b": "splattered apron"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Trail’s Secret Note",
+          "kind": "cipher",
+          "story": "Tilda spots a small slip wedged under a market-stall leg. Someone has written a message in a backwards-looking hand and dabbed a blue dot over the first letter.",
+          "instructions": "Decode the scrambled message using the hint, then read the plaintext aloud. The message contains a short location clue.",
+          "winText": "You decode the message and learn where to look next.",
+          "scale2": "Offer one extra hint if the group gets stuck.",
+          "scale6": "Let two teams decode separately, then compare their answers.",
+          "meterReward": 12,
+          "why": "The market note may point the group towards the next useful place to investigate.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CHECK PAINT CUPBOARD",
+            "hint": "Each word has been written backwards; read every word from its last letter to its first, keeping the words in order."
+          }
+        }
+      ],
+      "clue": "The trail was made by a fine, pointed brush and small paint pots. Its decoded note says to check the paint cupboard; the colours were borrowed, not spilled by accident.",
+      "twist": "The cupboard is unlocked, but the crimson pot is empty. On its lid is a tiny green fingerprint and a crumb from a cinnamon bun.",
+      "vote": {
+        "question": "What should the group do with the cupboard evidence?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Record the paint colours and follow the trail",
+            "outcome": "The group labels each colour and leaves the cupboard undisturbed for Odo to inspect.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Button to inspect the fingerprint",
+            "outcome": "Button gives the lid a decisive peck and steals the cinnamon crumb.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Paint a tiny moustache on the empty pot",
+            "outcome": "Tilda approves the flourish; Marnie does not approve of the pot being decorated.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Red Comes Back",
+      "zone": "cottage",
+      "locationName": "Odo’s Warm Mixing Room",
+      "ambience": "afternoon",
+      "event": "Odo’s mixing room is warm enough to fog its windows, and every lantern throws a golden wobble over the paint shelves. A tiny test bauble sits grey beside a note: 'Colours do not vanish. They travel.' Odo taps the note with one careful finger and says, 'First, the right mixture. Second, no painting the kettle.' Then he lifts a small, stoppered jar from behind that very kettle: his emergency crimson, kept out of the cupboard for exactly this sort of week.",
+      "recap": "The trail led through the market towards the mural yard, past paint marks and Button’s pointed wing. You decoded a note directing you to the paint cupboard, where the crimson pot was empty—so any red will have to come from somewhere else.",
+      "goal": "Use Odo’s workshop notes to test how the ornaments’ colour can be restored.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Mix the Missing Red",
+          "kind": "mix",
+          "story": "The first ornament is ready for its colour, and Odo’s emergency crimson stands open beside it, but the paint pots have been jumbled on the mixing table. Odo’s note gives the recipe in his usual roundabout way.",
+          "instructions": "Choose the two paints that will restore the ornament’s red, using Odo’s note. Ignore the colours meant for other jobs.",
+          "winText": "You choose exactly the right pair of paints, and a red ornament glows again.",
+          "scale2": "Show five ingredient choices and highlight the recipe note.",
+          "scale6": "Show all seven choices and ask each half of the group to agree before selecting.",
+          "meterReward": 15,
+          "why": "A test mixture gives the friends a practical way to learn how red can return to an ornament.",
+          "data": {
+            "prompt": "Choose the paints that restore the tree’s red ornaments.",
+            "clue": "Odo’s note: “The old red needs its own deep shade back, lightened with the colour of fresh snow. Two of the others are for the fir-garland green; the last two only ever make mud.”",
+            "ingredients": [
+              {
+                "name": "crimson paint",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "white paint",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "blue paint",
+                "asset": "crystal",
+                "correct": false
+              },
+              {
+                "name": "yellow paint",
+                "asset": "star",
+                "correct": false
+              },
+              {
+                "name": "black paint",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "brown paint",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The First Chime Pattern",
+          "kind": "sequence",
+          "story": "As the red returns to the test bauble, a row of hanging chimes rings in a cheerful pattern. Pip’s paintbrush bounces in time, leaving a small red dot on his nose.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in the same order. Complete all four rounds to bring the first colours back.",
+          "winText": "You repeat the chime pattern, and a cluster of red ornaments gleams once more.",
+          "scale2": "Use three rounds and allow an extra listen before each repeat.",
+          "scale6": "Use five rounds, split the pattern into alternating turns, and reduce replay time.",
+          "meterReward": 15,
+          "why": "The chimes offer a chance to follow the rhythm that helps the room’s colours and ornaments respond.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Restoration Steps",
+          "kind": "sort",
+          "story": "Odo’s workshop notes list the order for restoring an ornament, but a gust from the open door has shuffled the slips. A cocoa ring marks the top of the page.",
+          "instructions": "Put Odo’s shuffled slips back in the only order that breaks none of his workshop rules.",
+          "winText": "You put the restoration steps in the correct order and leave Odo’s notes tidier than you found them.",
+          "scale2": "Use four clearly worded steps and allow a second ordering attempt.",
+          "scale6": "Add two extra instruction cards as decoys and have teams arrange different halves.",
+          "meterReward": 12,
+          "why": "Putting the restoration instructions in order prepares the group to handle the ornaments carefully.",
+          "data": {
+            "prompt": "Odo’s workshop rules: “Never mix without a recipe. You can’t test a paint you haven’t mixed. And nothing goes on the tree until it has passed a test.”",
+            "items": [
+              "Find the colour recipe",
+              "Mix the paints",
+              "Paint one test ornament",
+              "Hang the restored ornaments"
+            ]
+          }
+        }
+      ],
+      "clue": "Crimson mixed with white restores red. The first red ornaments have returned, and Odo’s notes confirm that the colours can be restored with the right paint mixture.",
+      "twist": "A second trail of red dots runs from the mixing room towards the mural yard. The last dot sits beside a tiny pointed brush and one muddy bootprint.",
+      "vote": {
+        "question": "How should the group approach the mural yard?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the recipe and speak kindly to whoever is there",
+            "outcome": "The group packs the paint recipe and a fresh cocoa, ready to ask before accusing.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tilda to compare the brush marks",
+            "outcome": "Tilda gives the brush a dramatic inspection and declares it 'distinctly not my best work.'",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Sneak in wearing paper moustaches",
+            "outcome": "The disguises fool nobody, but Button follows the group and looks delighted.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Painter’s Secret",
+      "zone": "forest",
+      "locationName": "The Snowbell Mural Yard",
+      "ambience": "dusk",
+      "event": "The mural yard lies between the pine path and the village, where snowbanks glitter with flecks of paint and lanterns swing from a low fence. Three painters have gathered beside a huge half-finished picture: Marnie, Tilda, and Pip. Behind them, familiar scenes of the friends’ Christmases emerge—crooked scarves, burnt cookies, and someone asleep beside the cocoa.",
+      "recap": "In Odo’s warm mixing room, you learned how to bring red back and restored the first red ornaments. Another trail of red dots pointed towards the mural yard.",
+      "goal": "Compare the painters’ accounts with the clues and learn what the mural needs from the friends.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Has a Splotch",
+          "kind": "fib",
+          "story": "The painters each give an account of the borrowed paints, but one statement does not fit the clues already found. Listen for the claim that clashes with the fine brush, the cupboard note, and the red paint trail.",
+          "instructions": "Compare the three statements with the earlier evidence and select the lie. Exactly one statement is false.",
+          "winText": "You spot the one false statement and the brush-trail evidence that disproves it.",
+          "scale2": "Show the three statements together and let players review the clue board.",
+          "scale6": "Split the group into two evidence teams, then let each defend its choice.",
+          "meterReward": 15,
+          "why": "Comparing the painters’ statements with earlier clues helps the friends decide which account fits the evidence.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marnie Bellweather",
+                "statement": "The ornaments were still grey when I opened the hall this morning; I saw the first red fleck on the latch afterward.",
+                "isLie": false
+              },
+              {
+                "name": "Tilda Bristlebrush",
+                "statement": "Only a broad, flat brush could have left that thin pointed trail.",
+                "isLie": true
+              },
+              {
+                "name": "Pip Thistledown",
+                "statement": "I borrowed crimson and white to paint the mural, and I used a fine pointed brush.",
+                "isLie": false
+              }
+            ],
+            "reveal": "The evidence shows a thin, pointed brush made the trail. Tilda knows her brushes and admits she saw the marks, so her claim that only a broad brush could make them is the lie. Pip confirms he borrowed the colours and used a pointed brush."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Why Borrow the Colours?",
+          "kind": "quiz",
+          "story": "Pip’s ears turn pink as he looks at the half-painted mural. Marnie says he has been working after market hours, while Button provides what appears to be a very serious coo of support.",
+          "instructions": "Answer the questions using the clues and what the painters have said. Choose one answer for each question.",
+          "winText": "You piece together why the colours were borrowed and what Pip really meant to do with them.",
+          "scale2": "Use three questions and allow one shared retry.",
+          "scale6": "Use all four questions, with players answering in turn and a shorter timer.",
+          "meterReward": 12,
+          "why": "The painters’ answers can help the group understand how the borrowed colours relate to the mural and the tree.",
+          "data": {
+            "questions": [
+              {
+                "q": "What kind of brush made the paint trail?",
+                "options": [
+                  "A fine pointed brush",
+                  "A broad broom",
+                  "A mitten dipped in paint",
+                  "A feather duster"
+                ],
+                "answer": 0,
+                "explain": "The trail was thin and pointed, matching the fine brush."
+              },
+              {
+                "q": "Which paints bring the red ornaments back?",
+                "options": [
+                  "Blue and yellow",
+                  "Crimson and white",
+                  "Black and brown",
+                  "Green and gold"
+                ],
+                "answer": 1,
+                "explain": "Odo’s mixing note says crimson plus white restores red."
+              },
+              {
+                "q": "Where did the paint trail lead?",
+                "options": [
+                  "To the frozen lake",
+                  "To the clock tower",
+                  "To the mural yard",
+                  "To the forest cave"
+                ],
+                "answer": 2,
+                "explain": "Button pointed towards the mural yard, where the painted trail ended."
+              },
+              {
+                "q": "Why did Pip borrow the colours?",
+                "options": [
+                  "To repaint the market stalls",
+                  "To hide the paint cupboard key",
+                  "To paint a mural for the friends",
+                  "To make the ornaments disappear"
+                ],
+                "answer": 2,
+                "explain": "Pip used the colours for a mural about the group’s Christmas traditions."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Sketch Pip’s Mural",
+          "kind": "sketch",
+          "story": "Pip describes the picture he hoped to finish: the friends sharing cocoa beneath the great tree, with the market lanterns behind them and a pigeon wearing a heroic scarf. Button puffs out his chest.",
+          "instructions": "Draw the mural design from Pip’s description. The judge looks for the main scene details, not perfect artistic skill.",
+          "winText": "Your sketch captures the friends, cocoa, tree, lanterns, and scarf-wearing pigeon well enough that Pip laughs with relief.",
+          "scale2": "The judge accepts any three of the listed features.",
+          "scale6": "The group can contribute details to one shared drawing; the judge looks for all five features.",
+          "meterReward": 12,
+          "why": "Sketching Pip’s description gives the friends a way to share the mural’s intended Christmas scene.",
+          "data": {
+            "subject": "Pip’s mural of the friends’ Christmas gathering",
+            "features": [
+              "a group of friends together",
+              "a Christmas tree",
+              "a mug or cup of cocoa",
+              "hanging market lanterns",
+              "a pigeon wearing a scarf"
+            ]
+          }
+        }
+      ],
+      "clue": "Pip borrowed the ornaments’ colours to paint a mural celebrating the friends’ Christmas traditions. He meant to finish it as a surprise, but the colours drained from the ornaments when he mixed them into his mural paints.",
+      "twist": "Pip offers to return every colour after the mural is complete. The mural yard is missing its last paint pots, buried somewhere under the fresh snow.",
+      "vote": {
+        "question": "What should the group promise Pip?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Help finish the mural, then restore the ornaments together",
+            "outcome": "Pip shares the colour pots and the group plans a fair trade: mural first, tree colours next.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to paint a tiny portrait of Button too",
+            "outcome": "Pip agrees, and Button poses for so long that the cocoa gets cold.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Make Pip repaint every ornament alone",
+            "outcome": "Marnie points out that a team effort would be quicker and much less awkward.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Colour Returns to the Tree",
+      "zone": "hall",
+      "locationName": "Hearthglow Hall’s Mural Celebration",
+      "ambience": "aurora",
+      "event": "The last colour pots are found just as green ribbons of aurora spill across the frosted hall windows. Pip paints the mural’s final lantern while the friends hum the work-song, and the red ornaments begin to glow on their own. As the final note rings, colour races back across the tree in a bright wave—then the mural reveals that its smallest painted figure is Button, wearing a gold crown.",
+      "recap": "At the mural yard, you compared the painters’ accounts, sketched Pip’s planned Christmas scene, and learned how the borrowed colours were tied to it. Pip offered to return them, but the last paint pots were buried under fresh snow.",
+      "goal": "Find the last paint pots, finish the mural together, and welcome the colours back to the tree.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Mural Work-Song",
+          "kind": "rhythm",
+          "story": "The mural needs one last bright line, and Pip’s brush keeps time with the friends’ Christmas work-song. Every good tap helps the paint flow smoothly—and makes the ornaments shine a little brighter.",
+          "instructions": "Tap along with the beat of the named work-song. Hit at least 10 of its 12 beats to help Pip complete the mural.",
+          "winText": "Your steady rhythm carries the final colour across the mural and calls the tree’s colours home.",
+          "scale2": "Keep 12 beats but allow a wider timing window.",
+          "scale6": "Have players take alternating beats and tighten the timing window slightly.",
+          "meterReward": 18,
+          "why": "Keeping time with the work-song helps Pip carry the mural’s final colour into place.",
+          "data": {
+            "song": "Pip’s Merry Brushstroke",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Dig for the Final Pots",
+          "kind": "dig",
+          "story": "A snowdrift has tucked the final colour pots beneath the mural-yard fence. The snow is soft, the lanterns are warm, and at least one buried item may be a Button-approved snack.",
+          "instructions": "Tap snow tiles to find Pip’s last paint pot. Dodge icy tiles before your tries run out.",
+          "winText": "You uncover the final colour pot, just in time for Pip’s last brushstroke.",
+          "scale2": "Use a 5×5 grid with three hazards and extra attempts.",
+          "scale6": "Use a 7×7 grid with eight hazards; split the search into two teams.",
+          "meterReward": 15,
+          "why": "The buried paint pot is needed for Pip’s last brushstroke and the friends’ shared restoration work.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "potion",
+            "treasureName": "Pip’s final paint pot",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to Borrowed Colours",
+          "kind": "pitch",
+          "story": "With the mural finished and the ornaments glowing, Marnie sets out steaming cocoa beneath the tree. Pip holds up his paintbrush like a tiny conductor’s baton and asks everyone to say something kind about making art—and making mistakes together.",
+          "instructions": "Write a short toast welcoming the colours back and thanking Pip. The judge looks for gratitude, friendship, and a festive detail.",
+          "winText": "Your toast earns a cheer from the room, a happy sniff from Marnie, and a regal coo from Button.",
+          "scale2": "Accept a toast of at least five words from either player.",
+          "scale6": "Invite every player to add one phrase to a shared toast.",
+          "meterReward": 15,
+          "why": "A warm toast lets the friends thank one another and mark the Christmas gathering together.",
+          "data": {
+            "prompt": "Write a warm Christmas toast thanking Pip, welcoming the tree’s colours back, and celebrating the friends who helped.",
+            "criteria": "Must express thanks, mention friendship or teamwork, and include a festive detail such as the tree, cocoa, lanterns, or mural.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Pip borrowed the colours to paint a surprise mural about the friends. He never meant to steal anything, and with the pots returned and the group’s help, the colours flow back onto the tree.",
+      "twist": "There is no new mystery—only a final surprise. Marnie reveals the gold stars she had secretly painted on the backs of the old ornaments, and everyone discovers them while decorating the restored tree together.",
+      "vote": {
+        "question": "How should the friends celebrate the restored colours?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hang the ornaments, unveil the mural, and share cocoa",
+            "outcome": "The friends decorate together beneath the mural, while the aurora dances across the hall windows.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Button choose the first ornament",
+            "outcome": "Button selects the shiniest one and immediately tries to sit on it.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a very serious art ribbon ceremony",
+            "outcome": "Pip receives a ribbon; Tilda gives a speech that lasts until the cocoa needs reheating.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The colours return, Pip’s mural becomes the heart of the hall, and the friends celebrate beneath a bright tree with warm cocoa, swinging lanterns, and one very proud pigeon. The group saves the Christmas gathering—and gains a mural that will make everyone laugh for years.",
+    "softLoseText": "The mural is still unfinished when the celebration begins, but nobody is left out: the friends hang the grey ornaments with painted paper stars, share cocoa, and promise to finish restoring the colours together tomorrow. The tree is unusual, the party is lovely, and Pip gets to unveil his art when it is ready."
+  },
+  "rewards": [
+    "Colour Thief’s Brushstroke scarf cosmetic",
+    "Pip’s Mural Memories shared photo frame",
+    "Gold-Star Ornament tree decoration",
+    "Button’s Tiny Crown pigeon companion accessory"
+  ]
+}

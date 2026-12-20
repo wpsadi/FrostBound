@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/*.sqlite*
+data/.jwt-secret
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.tsbuildinfo
+tmp/

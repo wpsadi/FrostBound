@@ -1,0 +1,834 @@
+{
+  "id": 21,
+  "title": "The Penguin Delivery Detour",
+  "theme": "light",
+  "tagline": "A slippery route, a creaky sled, and a parade that absolutely must not arrive sideways.",
+  "setting": {
+    "name": "Bellweather Bay",
+    "description": "A snug harbour village where friends celebrate Christmas together with a lantern parade and a gift swap. On the bay’s snowy edge, a tiny courier depot smells of cedar, orange peel, and cocoa; beyond it, blue ice floes drift between pine-dark shores."
+  },
+  "hook": "The penguins are late, and Bellweather Bay’s penguin couriers have never been late in living memory. Every Christmas they bring the village’s gifts across the ice and then join the lantern parade, but this year their sled has skidded off course, a runner has cracked, and the whole crew is stranded out on the drifting floes with every present still aboard. Follow the slides, mend the sled, and find out how one very small detour and one very large misunderstanding nearly made the parade arrive sideways.",
+  "premise": {
+    "who": "You and your friends gather in Bellweather Bay to celebrate Christmas with a gift swap and lantern parade, welcoming the visiting penguin couriers who bring the village’s presents. This year, their sled is stranded among the floes.",
+    "stakes": "If the gifts do not reach the village in time, the parade may begin without them. The parcels are safe, but a late delivery could leave the celebration waiting in the cold.",
+    "goal": "Across five days, follow the couriers’ trail, help mend their sled, and guide the gifts back to Bellweather Bay. Get the delivery ready for the friends’ Christmas parade."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A8D4E8",
+    "accent": "#C84B3A",
+    "glow": "#FFD47A"
+  },
+  "meter": {
+    "name": "Parade Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Route Ribbons",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-bright-eyed-lookout",
+      "name": "The Bright-Eyed Lookout",
+      "ability": "Once each day, get a free hint on any activity by spotting the detail everyone else missed.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy searching scenes and connecting clues.",
+      "storyRole": "You’re the friend who notices the tiny thing everyone else steps past: a turned tag, a scuff, a useful glint in the snow. That sharp eye can help the group make sense of a slippery delivery trail."
+    },
+    {
+      "id": "the-cocoa-diplomat",
+      "name": "The Cocoa Diplomat",
+      "ability": "Ask three extra NPC questions each day; a warm mug and a kind question open many beaks.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who like chatting with the village and courier crew.",
+      "storyRole": "You’re the group’s gentle question-asker, happiest with a warm mug in hand and time to hear people out. Your knack for putting others at ease matters when the courier crew and village folk have useful perspectives to share."
+    },
+    {
+      "id": "the-hearthside-helper",
+      "name": "The Hearthside Helper",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Parade Cheer.",
+      "abilityKind": "restore",
+      "emoji": "🧣",
+      "bestFor": "Players who want to keep the group’s spirits up.",
+      "storyRole": "You’re the friend who spots a drooping shoulder and offers cocoa before anyone has to ask. Keeping spirits warm matters when cold floes and a delayed delivery threaten to chill the Christmas cheer."
+    },
+    {
+      "id": "the-keepsake-keeper",
+      "name": "The Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like collecting evidence and comparing details.",
+      "storyRole": "You’re the group’s collector of little moments, saving a photo or note before a detail disappears beneath fresh snow. Your tidy record helps friends compare what they have noticed on the route."
+    },
+    {
+      "id": "the-jingle-captain",
+      "name": "The Jingle Captain",
+      "ability": "Double the meter reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who enjoy musical and timing challenges.",
+      "storyRole": "You’re the friend who finds a beat in bell-chimes, bootsteps, and even a squeaky sled. Keeping time together matters when the couriers need a steady signal and a parade-ready rhythm."
+    },
+    {
+      "id": "the-floe-scout",
+      "name": "The Floe Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🐧",
+      "bestFor": "Players who like exploring quickly and guiding the group.",
+      "storyRole": "You’re the quick-footed explorer who looks ahead before anyone commits a boot to shifting ice. Your steady eye for routes helps the friends keep moving through a bay full of tempting detours."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Courier Captain",
+      "personality": "Earnest, proud, and determined to sound more prepared than he feels. Practises his salute in puddles and is disappointed every time the puddle freezes over.",
+      "speechStyle": "Begins updates with “Officially speaking…” and ends them with a nervous “probably.” Sample: “Officially speaking… the sled is fine. The sled is mostly fine. The sled is a sled. Probably.”",
+      "knowledge": "The team meant to reach Bellweather’s lantern pier, but a sudden gust spun their route marker. He will mention, with deep embarrassment, that he once delivered an entire sack of parcels to a lighthouse because it “looked very official.”",
+      "secret": "Pip borrowed the depot’s red ribbon as a temporary route marker and is embarrassed that he tied it on backward.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Captain Pip of the penguin couriers opens every report with “Officially speaking…” and closes it with a nervous “probably.” He practises his salute in puddles and gets quietly crushed whenever one freezes over halfway through.",
+      "wants": "Pip wants the courier team to reach the village with their gifts and join the parade feeling prepared.",
+      "look": {
+        "kind": "animal",
+        "primary": "#202B35",
+        "secondary": "#F2EEE5",
+        "accessory": "scarf",
+        "species": "penguin"
+      }
+    },
+    {
+      "id": "nori",
+      "name": "Nori",
+      "title": "Bell Signal Keeper",
+      "personality": "Cheerful, quick-thinking, and incapable of passing a bell without ringing it once. Rings every doorbell she waddles past, then apologises all the way down the street.",
+      "speechStyle": "Speaks in bright little bursts. Sample: “Ding! Thought! Ding! Bigger thought! Ding-ding! Sorry—was that your doorbell?”",
+      "knowledge": "The courier team’s bell pattern points towards the eastern floes; the seals’ tracks can be mistaken for penguin slides. She gossips that Captain Pip practises his salute in puddles, and that Mallow owns eleven spanners and calls every one of them “the small spanner.”",
+      "secret": "She has been practising an extremely dramatic parade entrance in the market’s empty fish barrel.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Nori, the Bell Signal Keeper, has guided the couriers into Bellweather Bay every Christmas, and she ends each bright little thought with a “Ding!” She cannot walk past a doorbell without ringing it, and she spends a great deal of her life apologising.",
+      "wants": "Nori wants the parade to have a lively signal and the courier team to make its delivery together.",
+      "look": {
+        "kind": "animal",
+        "primary": "#263744",
+        "secondary": "#F6F0E7",
+        "accessory": "beanie",
+        "species": "penguin"
+      }
+    },
+    {
+      "id": "mallow",
+      "name": "Mallow",
+      "title": "Sled Mechanic",
+      "personality": "Patient, practical, and delighted by any excuse to improve a hinge. Owns eleven spanners, all of which are called “the small spanner.”",
+      "speechStyle": "Uses workshop comparisons. Sample: “That’s a squeak with ambitions. Pass me the small spanner—no, the smaller small spanner.”",
+      "knowledge": "The sled’s left runner is cracked; it needs a curved wooden brace and a snug ribbon binding.",
+      "secret": "Mallow has been secretly building a tiny practice sled for a snowman parade judge.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Mallow keeps the penguin couriers’ sleds running and talks about every fault as if it had a personality: “That’s a squeak with ambitions.” There are eleven spanners on the workshop wall and every one of them is called “the small spanner.”",
+      "wants": "Mallow wants the courier sled ready for the journey and is always glad when a practical repair holds.",
+      "look": {
+        "kind": "human",
+        "primary": "#557C63",
+        "secondary": "#D9A77A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tamsin",
+      "name": "Tamsin",
+      "title": "Floe Cartographer",
+      "personality": "Thoughtful and precise, with a soft spot for dramatic map annotations such as “Here Be Snacks” and “Mind the Crumpet.”",
+      "speechStyle": "Calls every discovery “a modest cartographic triumph.” Sample: “A modest cartographic triumph! I’ve marked this floe ‘probably fine’ and that one ‘absolutely not, Pip.’”",
+      "knowledge": "The safest crossing is the broad, flat floe beside the split pine-shaped ice shelf. She has been mapping the bay for nine winters and swears one particular floe drifts in a slow circle every year as if it’s pacing.",
+      "secret": "Her map includes a tiny drawing of herself as a heroic sea captain, complete with an enormous hat.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Floe Cartographer Tamsin calls every discovery “a modest cartographic triumph” and writes on her maps the way other people gossip. One floe is marked “Here Be Snacks” and another simply says “Mind the Crumpet.”",
+      "wants": "Tamsin wants a clear map for the group and a safe, sensible way across the floes.",
+      "look": {
+        "kind": "human",
+        "primary": "#536A9D",
+        "secondary": "#E9D5B5",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "crumpet",
+      "name": "Crumpet",
+      "title": "Harbour Seal and Unofficial Inspector",
+      "personality": "Nosy, affectionate, and convinced every parcel contains a snack. Considers himself the bay’s most senior customs official, a post nobody gave him.",
+      "speechStyle": "Makes a thoughtful “brrrp” before every important opinion. Sample: “Brrrp.” (Meaning: this parcel requires inspection. By mouth.)",
+      "knowledge": "Seal tracks curl into loops and end in belly slides; the penguin tracks run in neat pairs towards the east. He knows every fisherman’s lunch-time and has strong opinions on all of them.",
+      "secret": "Crumpet has been guarding an unclaimed striped mitten because it makes a perfect pillow.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Crumpet is a harbour seal who has appointed himself the bay’s senior customs inspector, a post nobody has ever offered him. He gives a thoughtful “brrrp” before every important opinion and inspects parcels with an alarming interest in snacks.",
+      "wants": "Crumpet wants every parcel properly inspected—and would be pleased if inspection included a snack.",
+      "look": {
+        "kind": "animal",
+        "primary": "#7D8C91",
+        "secondary": "#D9E2E1",
+        "accessory": "scarf",
+        "species": "seal"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "Parade Lantern Maker",
+      "personality": "Inventive, warm, and always testing whether something can be improved with more ribbon. Once ribboned an entire rowing boat, and it won a prize.",
+      "speechStyle": "Says “Well, that’s festive” about both good ideas and minor disasters. Sample: “The banner’s on fire? Oh—no, that’s tinsel. Well, that’s festive.”",
+      "knowledge": "The red ribbon on the route marker was tied backward; a gust would make it point away from the true destination. She will tell you everybody in the bay blames the wind for everything, and adds, a little too quickly, that the wind probably deserves it.",
+      "secret": "Juniper added a tiny jingling bell to the parade banner, then blamed the wind when it kept chiming.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Lantern maker Juniper is forever finding out whether things improve with more ribbon (they always do), and she greets triumphs and disasters alike with “Well, that’s festive.” She once ribboned an entire rowing boat and it won a prize.",
+      "wants": "Juniper wants the lantern parade to glow warmly and its decorations to be as festive as possible.",
+      "look": {
+        "kind": "human",
+        "primary": "#B94A3E",
+        "secondary": "#F1C96D",
+        "accessory": "crown"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tag Swapper",
+    "pranks": [
+      "Swap two harmless gift tags, then leave a tiny note: “The parcels wanted to meet.”",
+      "Add a paper fish to someone’s map and insist it is a highly reliable landmark.",
+      "Make a cocoa mug wear a little scarf between scenes.",
+      "Leave three penguin-shaped footprints leading to a perfectly ordinary pinecone."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Depot Is Missing a Direction",
+      "zone": "market",
+      "locationName": "The Lantern-Turn Courier Depot",
+      "ambience": "morning",
+      "event": "The depot’s frosted windows glow peach in the morning light, but the parcel shelves are askew and a trail of wet penguin prints zigzags through the cocoa steam. Captain Pip stands beside an empty route-marker hook, holding a red ribbon tied into what he calls “a complicated knot.” Outside, the bay wind gives the hanging lanterns a cheerful, unhelpful sway.",
+      "goal": "Search the depot, decode the delivery tag, and sort the couriers’ parcels so the group can prepare to retrace the route.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Depot Dash: Find the Courier Clues",
+          "kind": "hidden",
+          "story": "The depot is a cheerful jumble of parcels, mittens, bells, and packing straw. The penguins need their missing kit before anyone can retrace the delivery route.",
+          "instructions": "Search the cluttered room and tap the listed objects as you spot them.",
+          "winText": "Find at least five listed objects in the depot.",
+          "scale2": "For two players, the search lasts longer and highlights one object after a short pause.",
+          "scale6": "For six players, split into two search teams and find all listed objects before the shorter timer ends.",
+          "meterReward": 12,
+          "why": "The depot’s clutter may hold the courier kit and small details the group needs before following the delivery trail.",
+          "data": {
+            "room": "A timber courier depot with frosted windows, parcel shelves, a steaming cocoa station, wet bootprints, and lanterns rocking in the draft.",
+            "items": [
+              {
+                "name": "brass courier bell",
+                "asset": "bell"
+              },
+              {
+                "name": "dropped delivery tag",
+                "asset": "tag"
+              },
+              {
+                "name": "striped spare mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "folded route map",
+                "asset": "map"
+              },
+              {
+                "name": "little red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "unopened gift",
+                "asset": "present"
+              },
+              {
+                "name": "blue glass ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "warm lantern",
+                "asset": "lantern"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Tag’s Icy Code",
+          "kind": "cipher",
+          "story": "A delivery tag is stuck to the bottom of a cocoa tin, its letters scrambled by frost. Pip says it must be a route reminder, though he is careful not to say which route.",
+          "instructions": "Decode the short message using the cipher hint, then enter the plaintext. Discuss possible letters together before submitting.",
+          "winText": "Decode the tag’s destination.",
+          "scale2": "For two players, reveal an extra letter after the first attempt.",
+          "scale6": "For six players, split into decoding teams; the timer is shorter, but each team may contribute a guess.",
+          "meterReward": 10,
+          "why": "The frosty tag could point towards the couriers’ intended destination and give the friends a direction to investigate.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "EAST FLOE PIER",
+            "hint": "The words are written backward, one letter at a time."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Parcel Pairing",
+          "kind": "match",
+          "story": "A stack of delivery notes lists each penguin’s favourite things. Match every gift to the courier who would be delighted to carry it, and the team can check whether anything has been packed for the wrong destination.",
+          "instructions": "Drag each gift to the one penguin whose note uniquely describes it. Match all four pairs.",
+          "winText": "Correctly match all four gifts to their intended couriers.",
+          "scale2": "For two players, show one completed example before the remaining pairs are shuffled.",
+          "scale6": "For six players, split into three pairs and compare answers before locking in the matches.",
+          "meterReward": 10,
+          "why": "Matching gifts to their courier notes helps the group make sure the presents are ready for the right penguins.",
+          "data": {
+            "theme": "Courier gifts and the penguins’ delivery notes",
+            "pairs": [
+              {
+                "a": "Pip: loves star charts",
+                "b": "star-shaped compass"
+              },
+              {
+                "a": "Nori: rings every bell she passes",
+                "b": "tiny brass bell"
+              },
+              {
+                "a": "Mallow: keeps fixing things",
+                "b": "small wooden tool kit"
+              },
+              {
+                "a": "Tamsin: draws maps for fun",
+                "b": "blank pocket map"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The message on the tag says EAST FLOE PIER. A red ribbon was being used as a route marker, but its knot points the wrong way.",
+      "twist": "A gust snatches the red ribbon off the depot hook and sends it sailing out over the bay. Pip declares that the wind has “no respect for official paperwork.” Where the ribbon was lying, a fresh line of penguin slides now shows in the snow, all of them heading the wrong way.",
+      "vote": {
+        "question": "How should the friends prepare for the trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pack bells and follow the courier signal",
+            "outcome": "The group readies a clear call-and-response for the penguins.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Bring a big cocoa thermos for the whole team",
+            "outcome": "Everyone warms up; Crumpet tries to inspect the thermos from the inside.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let the paper fish choose the route",
+            "outcome": "The fish points straight at a snowbank. It is a very festive snowbank.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Tracks, Slides, and One Nosy Seal",
+      "zone": "lake",
+      "locationName": "The Bluebell Floe Run",
+      "ambience": "afternoon",
+      "event": "The friends reach the lake as sunlight makes the ice shine like a sugared windowpane. Penguin slides streak east between scattered seal tracks, and Nori’s signal bell gives a bright little “ding” from somewhere beyond the nearest floe. Crumpet pops up beside a snowdrift, wearing the striped mitten as a hat and looking extremely official.",
+      "recap": "The courier depot was a jumble of straw, mittens and wet penguin prints. The friends decoded a frost-scrambled tag (EAST FLOE PIER), paired the gifts with their couriers, and watched the wind make off with Pip’s red ribbon. Then a line of penguin slides appeared, heading the wrong way.",
+      "goal": "Follow the bell and track clues across the floes to locate the stranded courier sled.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Nori’s Bell Signal",
+          "kind": "sequence",
+          "story": "A bell pattern echoes across the floes, where distance turns every note into a small, bright mystery. Nori says the pattern will identify the courier crossing.",
+          "instructions": "Repeat the bell sequence in order. Each round adds a note.",
+          "winText": "Repeat the growing bell pattern for all four rounds.",
+          "scale2": "For two players, start with a shorter pattern and allow an extra replay.",
+          "scale6": "For six players, split into teams that take turns repeating rounds; the pattern grows faster.",
+          "meterReward": 14,
+          "why": "Nori’s bell pattern carries across the ice and can help the friends identify the couriers’ crossing.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Rebuild the Slide Trail",
+          "kind": "sort",
+          "story": "Tamsin has found time marks beside five sets of tracks. Sort them to see how the couriers moved across the ice before the wind turned their marker around.",
+          "instructions": "Order the track notes by the times printed on them, earliest first.",
+          "winText": "Place all five track notes in time order.",
+          "scale2": "For two players, keep the times visible and provide one free reorder.",
+          "scale6": "For six players, split into two groups to order separate halves, then join the halves under a shorter timer.",
+          "meterReward": 12,
+          "why": "Putting the timed track notes in order helps the group retrace how the couriers moved over the floes.",
+          "data": {
+            "prompt": "Order the track notes by the time written on each, earliest first.",
+            "items": [
+              "7:10 — two neat penguin slides leave the pier",
+              "7:18 — paired tracks reach the split pine floe",
+              "7:26 — a loop of seal tracks circles a snow mound",
+              "7:34 — penguin slides turn east towards the broad floe",
+              "7:42 — the trail ends beside a tipped parcel sled"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Penguins or Seals?",
+          "kind": "count",
+          "story": "Crumpet’s inspection has left the snow a muddle. The penguin pawprints are in there somewhere—along with a scatter of spare boots the search party kicked off while chasing Crumpet’s belly-slides.",
+          "instructions": "Count the penguin pawprint markers and ignore the stray boots. Submit the total.",
+          "winText": "The group’s count matches the penguin pawprints.",
+          "scale2": "For two players, show the scene in two halves and allow a longer count.",
+          "scale6": "For six players, each player counts a different patch; combine the totals before time runs out.",
+          "meterReward": 10,
+          "why": "Sorting penguin tracks from seal marks helps the friends read the snowy trail without mistaking Crumpet’s slides for courier tracks.",
+          "data": {
+            "asset": "pawprint",
+            "decoy": "boot",
+            "question": "How many penguin pawprints are marked in the scene?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "The bell pattern and timed tracks confirm the couriers crossed east, passed the split pine floe, and stopped beside a tipped sled. Seal tracks curl in loops; the penguin trail runs in neat pairs.",
+      "twist": "A small floe drifts away from the shore with a parcel balanced on top like a very nervous king. Nori rings the signal twice, and somewhere beyond the fog comes an answering “ding.”",
+      "vote": {
+        "question": "Which lead should the friends follow first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Head towards the broad east floe",
+            "outcome": "Tamsin marks the safe-looking crossing on the map.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Crumpet to inspect the tracks again",
+            "outcome": "Crumpet gives a detailed report, then naps on the map.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Chase the drifting parcel immediately",
+            "outcome": "The group catches it, but everyone gets a damp boot for their trouble.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Floe-Hop Crossing",
+      "zone": "lake",
+      "locationName": "The Split-Pine Ice Garden",
+      "ambience": "fog",
+      "event": "Fog curls low over the lake, softening the shoreline until the lanterns look like floating apricots. The stranded penguins call from beyond the split-pine floe, where the ice shifts with slow, hollow groans. Pip’s reply comes back as a hopeful “Officially speaking… we are still on the right lake.”",
+      "recap": "Out on the shining ice the friends followed Nori’s bell, put the timed tracks in order and sorted neat penguin pairs from Crumpet’s loop-the-loops. A parcel drifted off on a floe of its own, wobbling like a nervous king, and somewhere out in the fog a bell rang back.",
+      "goal": "Find a safe crossing to the stranded couriers and prepare the sled and boots for the ice.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Build a Safe Ice Route",
+          "kind": "route",
+          "story": "Tamsin’s map shows a chain of floating ice paths from the shore to the stranded couriers. A few tiles are turned the wrong way, and the fog makes the safe route hard to see.",
+          "instructions": "Rotate or slide tiles to link the safe shore to the penguins’ floe.",
+          "winText": "Connect Shore Lantern to Penguin Camp with an unbroken path.",
+          "scale2": "For two players, use a smaller board and highlight the starting and ending tiles.",
+          "scale6": "For six players, divide the board into sections; each team repairs a section before the shorter timer ends.",
+          "meterReward": 16,
+          "why": "A continuous route through the shifting floes is needed to reach the penguins without sending the friends onto an unsafe crossing.",
+          "data": {
+            "gridSize": 5,
+            "from": "Shore Lantern",
+            "to": "Penguin Camp"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Sturdy Floe Riddle",
+          "kind": "riddle",
+          "story": "A message is scratched into the ice beside the crossing. The penguins left it for anyone who might need to choose a safe landing spot.",
+          "instructions": "Read the riddle and type the object it describes. Enter either accepted answer to show you have found the right floe.",
+          "winText": "Name the kind of floe that is safe to land on.",
+          "scale2": "For two players, reveal the hint after one guess.",
+          "scale6": "For six players, each team submits one answer; allow less time for discussion.",
+          "meterReward": 10,
+          "why": "The riddle beside the ice asks the group to identify the kind of floe that can serve as a safe landing place.",
+          "data": {
+            "riddle": "I am broad but not a shore, / I lie low and do not roar. / Penguins pause upon my back; / Which ice is safest on your track?",
+            "answer": "flat floe",
+            "accept": [
+              "flat floe",
+              "a flat floe",
+              "broad floe",
+              "wide floe",
+              "level floe",
+              "flat ice",
+              "broad flat floe"
+            ],
+            "hint": "Choose the broad, level piece of ice—not the narrow, tilted one."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Make a Quick Ice-Grip Paste",
+          "kind": "mix",
+          "story": "The penguins’ boots and the sled runners need a little grip before anyone crosses the smoothest stretch. Mallow shares a note for a simple, temporary paste.",
+          "instructions": "Pick the two ingredients from the note: something sticky from a tree and something gritty from the pantry.",
+          "winText": "Select only the two ingredients the note describes.",
+          "scale2": "For two players, remove one tempting decoy from the ingredient list.",
+          "scale6": "For six players, each player may nominate an ingredient, then the group locks in two choices under a shorter timer.",
+          "meterReward": 12,
+          "why": "A quick-grip paste can help the courier boots and sled runners handle the smooth ice on the way back.",
+          "data": {
+            "prompt": "The note says: “Use sticky tree resin and gritty pantry crystals. Avoid anything that melts or rolls away.”",
+            "clue": "Sticky from a tree means resin; gritty pantry crystals means coarse sugar.",
+            "ingredients": [
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Coarse sugar",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Melted candle wax",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Round peppermint sweets",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Snow dust",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Berry jam",
+                "asset": "berry",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The safe crossing is the broad, flat floe by the split pine shelf. The team’s route reaches the penguins, and the sled’s runner is clearly cracked rather than merely stuck.",
+      "twist": "The stranded penguins wave from their camp, and a small avalanche of loose parcels slides down into a neat stack at their feet. Mallow crouches over the sled, runs a thumb along the runner and says gravely, “That’s not a squeak. That’s a crack with ambitions.”",
+      "vote": {
+        "question": "What should the repair team prioritise tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Find a curved brace and sturdy binding",
+            "outcome": "Mallow lays out a clear repair plan beside the cottage workshop.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Decorate the sled before fixing it",
+            "outcome": "Juniper adds one excellent bow and one bow directly over the crack.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Let Crumpet test the runner",
+            "outcome": "Crumpet sits on it. The runner does not improve, but Crumpet does look pleased.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Runner, a Ribbon, and a Pep Talk",
+      "zone": "cottage",
+      "locationName": "Mallow’s Pinecone Workshop",
+      "ambience": "afternoon",
+      "event": "The workshop windows are rimmed with frost, and a row of tiny wooden sleds hangs over the bench like a family of very serious ducks. Mallow lays out the cracked runner, while Juniper’s lanterns sway outside and scatter gold across the tools. The penguins watch the repair with great focus; one has tucked a biscuit into the toolbox for “emergency morale.”",
+      "recap": "In the fog the friends picked out a safe path across the shifting floes, solved the ice-scratched riddle and mixed a grip paste for slippery boots. They reached the penguin camp at last, but the sled’s runner turned out to be properly cracked, a crack with ambitions.",
+      "goal": "Plan the runner repair, check the trail notes, and encourage the couriers before the delivery home.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Sketch the Missing Runner Brace",
+          "kind": "sketch",
+          "story": "Mallow describes the piece the sled needs: a curved wooden brace that follows the runner’s bend and has two binding holes. The repair team needs a clear sketch before cutting a replacement.",
+          "instructions": "Draw the missing brace: one curved piece of wood with two binding holes.",
+          "winText": "Submit a sketch showing a curved wooden brace with two binding holes.",
+          "scale2": "For two players, display Mallow’s description throughout the drawing and allow extra time.",
+          "scale6": "For six players, draw in pairs and choose one final sketch before the shorter timer ends.",
+          "meterReward": 15,
+          "why": "Mallow needs a clear brace design before the group can prepare a sturdy repair for the cracked runner.",
+          "data": {
+            "subject": "A sled runner brace for the penguin courier sled",
+            "features": [
+              "curved shape that follows a runner",
+              "single sturdy piece of wood",
+              "two visible binding holes",
+              "ends wide enough to fasten securely"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Repair Clue Check",
+          "kind": "quiz",
+          "story": "Before the sled goes back on the ice, Mallow checks whether everyone has the repair facts straight. The answers are all in the notes and discoveries gathered so far.",
+          "instructions": "Choose one answer for each question. You need at least three correct answers out of four to pass the repair check.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "For two players, show a brief clue recap before the quiz begins.",
+          "scale6": "For six players, answer in two teams and combine correct answers; the timer is shorter.",
+          "meterReward": 12,
+          "why": "Reviewing the discoveries helps the friends bring the route, track, and repair details together before setting off.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which sled part is cracked?",
+                "options": [
+                  "The left runner",
+                  "The bell strap",
+                  "The parcel lid",
+                  "The right lantern hook"
+                ],
+                "answer": 0,
+                "explain": "Mallow found a crack in the left runner."
+              },
+              {
+                "q": "What kind of floe is safest to cross?",
+                "options": [
+                  "The narrow tilted floe",
+                  "The broad, flat floe",
+                  "The floe covered in seal tracks",
+                  "The smallest drifting floe"
+                ],
+                "answer": 1,
+                "explain": "The riddle and route clues pointed to the broad, flat floe."
+              },
+              {
+                "q": "What did the delivery tag say?",
+                "options": [
+                  "WEST MARKET HALL",
+                  "EAST FLOE PIER",
+                  "NORTH WOOD SHED",
+                  "SOUTH COTTAGE ROOF"
+                ],
+                "answer": 1,
+                "explain": "The reversed message decoded to EAST FLOE PIER."
+              },
+              {
+                "q": "What was wrong with the route marker?",
+                "options": [
+                  "It was tied backward",
+                  "It was made of ice",
+                  "It was painted blue",
+                  "It had no knot"
+                ],
+                "answer": 0,
+                "explain": "The red ribbon marker was tied backward, so a gust could point it away from the route."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Couriers’ Courage Toast",
+          "kind": "pitch",
+          "story": "The sled is almost mended, but the penguins are still worried about making the parade. Pip’s beak wobbles as he tries to sound official, so the friends offer a little encouragement.",
+          "instructions": "Write a pep talk for the penguin couriers. Mention teamwork, the repaired sled and getting the gifts to the village.",
+          "winText": "Give the penguins a warm, encouraging speech of at least 12 words.",
+          "scale2": "For two players, write together and use a shorter prompt reminder.",
+          "scale6": "For six players, everyone contributes a line, then the group submits its favourite combined toast.",
+          "meterReward": 12,
+          "why": "The couriers need a little encouragement as they prepare to take the mended sled and gifts towards the parade.",
+          "data": {
+            "prompt": "Encourage the penguin couriers before their final delivery and parade.",
+            "criteria": "The speech is supportive and festive, mentions teamwork or friendship, refers to the repaired sled or delivery, and is at least 12 words.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The sled needs a curved brace and ribbon binding. The route marker was tied backward, but there is no sign anyone deliberately sent the penguins astray; the wind caught the loose ribbon at exactly the wrong moment.",
+      "twist": "The new brace slots into the runner with a lovely wooden click. Pip gives the sled a trial push and it glides three feet across the workshop before stopping gently against a basket of mittens. Crumpet awards it a solemn “brrrp”. Outside, the parade banner jingles all by itself again, and Juniper says “Wind,” a little too quickly.",
+      "vote": {
+        "question": "How should the team set off for the parade?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tie the marker correctly and follow the east route",
+            "outcome": "Tamsin checks the map, and Pip ties the red ribbon the right way round.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Add a bell to every parcel",
+            "outcome": "The sled sounds like a cheerful music shop rolling downhill.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Crumpet to lead the parade",
+            "outcome": "Crumpet leads everyone to a snack stall, then accepts the promotion anyway.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Great Penguin Parade Delivery",
+      "zone": "hall",
+      "locationName": "Bellweather’s Golden Lantern Hall",
+      "ambience": "aurora",
+      "event": "Green and gold lanterns sway above the hall’s open doors as an aurora ripples over the snowy rooftops. The repaired sled rolls in with every gift safe, and the penguins march behind it in a proud, slightly wobbly line. Pip pauses at the entrance, looks at the correctly tied red ribbon, and announces, “Officially speaking… we meant to arrive with this much sparkle.”",
+      "recap": "In Mallow’s workshop, under a row of tiny sleds that looked like a family of very serious ducks, the friends drew the brace, checked their facts and gave the wobbly-beaked couriers a pep talk. The runner clicked into place, and the banner outside jingled when there was no wind at all.",
+      "goal": "Keep the courier team in rhythm, guide the gifts through the hall, and check the route account before the parade.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Parade Chant Rhythm",
+          "kind": "rhythm",
+          "story": "The penguins have a marching chant to keep the sled moving smoothly through the crowded hall. Their bells and flippers mark a lively, steady beat.",
+          "instructions": "Tap along with the chant as the beat plays. Keep time for at least 10 of the 12 beats to earn the couriers’ parade rhythm.",
+          "winText": "Tap accurately on at least ten beats.",
+          "scale2": "For two players, slow the chant slightly and allow two extra beats.",
+          "scale6": "For six players, split into two rhythm teams; each team must keep the beat for its half, with a brisker tempo.",
+          "meterReward": 16,
+          "why": "A steady chant helps the penguins keep their marching beat as they bring the sled through the crowded hall.",
+          "data": {
+            "song": "Pip’s Left-Runner Parade Chant",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Guide the Sled to the Tree",
+          "kind": "maze",
+          "story": "The gifts are ready, but the hall has filled with garlands, cocoa tables, and one enormous decoration shaped like a snowflake. Guide the sled through the clear lanes to the village Christmas tree.",
+          "instructions": "Steer the sled through the maze to the Christmas tree, staying on the marked path, before the parade timer ends.",
+          "winText": "Guide the repaired sled to the Christmas tree.",
+          "scale2": "For two players, use a smaller maze and provide a longer timer.",
+          "scale6": "For six players, divide navigation into turns at checkpoints; use a larger maze and a shorter timer.",
+          "meterReward": 15,
+          "why": "The repaired sled must make it through the hall’s garlands and cocoa tables to reach the village Christmas tree.",
+          "data": {
+            "size": 9,
+            "goalName": "Christmas tree",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Last Route Check",
+          "kind": "fib",
+          "story": "Before the parade begins, the friends compare the couriers’ stories with the clues from the trail. One claim does not fit the times, the tracks, or the tag.",
+          "instructions": "Find the one false claim using the decoded destination, the timed tracks and how seal and penguin marks differ.",
+          "winText": "Spot the one claim that does not fit the trail clues.",
+          "scale2": "For two players, show the clue board while the statements are being read.",
+          "scale6": "For six players, split into teams to identify the false claim; all teams must agree before the reveal.",
+          "meterReward": 12,
+          "why": "Comparing the final statements with the trail clues lets the friends check that the route story fits what they learned.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip",
+                "statement": "We followed the red ribbon marker east from the start.",
+                "isLie": true
+              },
+              {
+                "name": "Nori",
+                "statement": "The bell signal pointed towards the eastern floes.",
+                "isLie": false
+              },
+              {
+                "name": "Mallow",
+                "statement": "The left runner had a crack that needed a curved brace.",
+                "isLie": false
+              },
+              {
+                "name": "Tamsin",
+                "statement": "The penguin tracks ran in neat pairs, unlike Crumpet’s looping seal tracks.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip’s statement is false: the ribbon marker was tied backward and a gust made it point the wrong way. The tag said EAST FLOE PIER, the bell signal and timed tracks led east, and the penguin team had to correct the marker rather than follow it."
+          }
+        }
+      ],
+      "clue": "The last check confirms the detour was an accident: the red ribbon marker was tied backward, and a gust sent the route signal the wrong way. The penguins reached the right bay by following the bell and track clues.",
+      "twist": "The gifts go under the tree and the penguins join the parade beneath a sky full of green light. Then the banner jingles again, in a hall with no wind in it, and Juniper owns up: she sewed a tiny bell into it and has been blaming the weather all week. Pip, in turn, admits he tied the ribbon backward. The whole hall agrees the wind has been very badly treated and gives it a round of applause. Crumpet wears the striped mitten as a sash, Nori rings the last bell, and Pip’s sled makes one dignified, perfectly straight lap of the hall.",
+      "vote": {
+        "question": "How should the friends welcome the penguin couriers?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lead a lantern parade around the hall",
+            "outcome": "Penguins and friends march together, bells bright beneath the aurora-lit windows.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Share cocoa and a gift swap",
+            "outcome": "Everyone trades small gifts and warmer stories; Crumpet receives a cushion and calls it a snack.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Give the sled an honorary parade ribbon",
+            "outcome": "The sled gets a ribbon and a place of honour near the tree, where it cannot accidentally roll away.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the route put right and the runner mended, every gift reaches Bellweather Bay. The penguins march in the friends’ Christmas parade, salutes and all, and the shared board fills with route ribbons, cheerful photos and one very official portrait of Crumpet, Senior Inspector of Parcels.",
+    "softLoseText": "The parade starts a little late and a few gifts turn up after the first cocoa toast, but every parcel is safe and the penguins still march with the friends. The celebration turns into a cosy after-parade gathering with warm mugs and second helpings, and Pip makes an official promise to tie next year’s ribbon the right way round. Probably."
+  },
+  "rewards": [
+    "Penguin Courier Scarf",
+    "Golden Floe Lantern",
+    "Bellweather Parade Ribbon",
+    "Crumpet’s Inspector Mitten"
+  ]
+}

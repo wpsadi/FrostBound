@@ -1,0 +1,1163 @@
+{
+ "id": 3,
+ "lang": "hinglish",
+ "at": 1797762237922,
+ "fields": {
+  "title": {
+   "h": "b6bb9c287335",
+   "t": "The Frozen Cookie Factory"
+  },
+  "tagline": {
+   "h": "501a1b0b37a0",
+   "t": "Paanch din, ek jama hua mill, ginger-star ki gayab recipe—aur itne sprinkles ki lagbhag kuch bhi chhup jaaye."
+  },
+  "setting.description": {
+   "h": "d2b2d552ca38",
+   "t": "Nadi kinaare ka ek pyaara purana mill, jo ab ek bahut badi bakery ban chuka hai: soot se kaali beams se copper ke bartan latakte hain, har khidki ki dehleez par aata bikhra hai, aur paani ka pahiya ovens chalata hai. Christmas par, Nana Rosa aur unke dost gaon ki Cookie Parade ke liye 500 cookies bake karte hain."
+  },
+  "hook": {
+   "h": "1e5c81fa1113",
+   "t": "Har saal, Nana Rosa ke dost purane mill ko cookie factory bana dete hain, jahan radio par carols baar-baar bajte hain aur cocoa par hamesha cinnamon ki moochh hoti hai. Phir achanak thand padti hai, paani ka pahiya jam jaata hai, butter patthar jaisa ho jaata hai, aur ovens bahar ki barf se bhi zyada thande pad jaate hain. Aur bhi buri baat, peetal ka recipe dabba khaali hai: Nana ka mashhoor masaledaar ginger-star card gayab ho gaya hai. Parade mein paanch din baaki hain, aur doston ko mill garam karna hai, shak waale boot prints ka peecha karna hai, aur pata lagana hai ki unke padosi Mr. Fennimore achanak chup kyun ho gaye hain."
+  },
+  "premise.who": {
+   "h": "cf651c6fc7d8",
+   "t": "Har Christmas, tum aur tumhare dost Maple Bend ki Cookie Parade ke liye 500 cookies bake karne Nana Rosa ke purane nadi kinaare waale mill mein ikattha hote ho. Jab thand ki wajah se paani ka pahiya jam jaata hai aur ginger-star ki recipe gayab ho jaati hai, toh cocoa duty ek anjaani barfeeli muhim ban jaati hai."
+  },
+  "premise.stakes": {
+   "h": "5c05a9ff48be",
+   "t": "Agar ovens thande rahe ya recipe nahi mili, toh parade mein cookies kam pad sakti hain aur mill ki cozy Christmas riwaayat ki chamak feeki ho sakti hai. Doston ko shak waale boot prints ka matlab bhi samajhna hai, bina kisi par naainsaafi se ilzaam lagaaye."
+  },
+  "premise.goal": {
+   "h": "dcd346000b09",
+   "t": "Paanch dinon mein mill garam karo, samaan ikattha karo, paani ka pahiya chalao aur samjho ki Nana ki recipe ke saath kya hua. Phir parade ke liye baking poori karo aur Maple Bend ke saath cookies baanto."
+  },
+  "meter.name": {
+   "h": "dd056e42cb0d",
+   "t": "Garmi Meter"
+  },
+  "tokenName": {
+   "h": "920d9baeebee",
+   "t": "Clue Jar token"
+  },
+  "roles.0.name": {
+   "h": "761095268ba8",
+   "t": "The Taster"
+  },
+  "roles.0.ability": {
+   "h": "141b77ce5fb3",
+   "t": "Har din ek baar, test batch ka soch-samajhkar ek chhota sa bite lekar kisi bhi puzzle ke liye free hint pao."
+  },
+  "roles.0.bestFor": {
+   "h": "39817cfbfc5a",
+   "t": "Aise curious players jo cinnamon ki ek chutki bhi dekh lete hain, jabki baaki kisi ko pata nahi chalta."
+  },
+  "roles.0.storyRole": {
+   "h": "405f8e473de5",
+   "t": "Tum toli ke curious taste-tester ho, jo test batch par rukkar ek bite mein chhupe chhote details notice karta hai. Tumhara soch-samajhkar liya hua bite doston ko agla kadam chunne mein madad kar sakta hai."
+  },
+  "roles.1.name": {
+   "h": "8beca855a95f",
+   "t": "The Charmer"
+  },
+  "roles.1.ability": {
+   "h": "b7554b8a5589",
+   "t": "Har din NPC se teen extra sawaal poochho; gaon waalon ko tumhari cookie tareefen khaas pasand hain."
+  },
+  "roles.1.bestFor": {
+   "h": "4deecc15fff0",
+   "t": "Aise milansaar players jo bahut busy stallholder se bhi kahaani nikalwa sakte hain."
+  },
+  "roles.1.storyRole": {
+   "h": "29b96d36b1a5",
+   "t": "Tum group ke dostana sawaal poochhne waale ho, jinke paas pyaara bartav aur cookie ki tareefen hain. Jab tum gaon waalon ko ahmiyat ka ehsaas dilaate ho, toh woh khushi se thoda aur bata sakte hain."
+  },
+  "roles.2.name": {
+   "h": "82fe63330c4a",
+   "t": "The Fixer"
+  },
+  "roles.2.ability": {
+   "h": "7c65b3ba5a8f",
+   "t": "Har din ek baar, bina koi puzzle khele machine ke saath cozy break lo aur 10 Garmi bahaal karo."
+  },
+  "roles.2.bestFor": {
+   "h": "34a653e2ec75",
+   "t": "Aise tinkerer jo maante hain ki mill ke har ziddi purze ko bas pyaar se halka sa dhakka chahiye."
+  },
+  "roles.2.storyRole": {
+   "h": "509e1c266afb",
+   "t": "Tum sabr waale tinkerer ho, jo maante ho ki mill ke ziddi purze ko bhi pyaar se halka sa dhakka aur garam break milna chahiye. Jab jami hui machinery ovens ki cozy roshni ko khatre mein daalti hai, tab tumhari hunar kaam aati hai."
+  },
+  "roles.3.name": {
+   "h": "786458364377",
+   "t": "The Decorator"
+  },
+  "roles.3.ability": {
+   "h": "ca55ff7cc81b",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo, taaki tumhare dost bhi use dekhkar khush ho saken."
+  },
+  "roles.3.bestFor": {
+   "h": "a9aa17e56983",
+   "t": "Aise artistic players jo saboot—aur icing ke ghumav—baad ke liye sambhaal kar rakhna chahte hain."
+  },
+  "roles.3.storyRole": {
+   "h": "57aab6fb4a41",
+   "t": "Tum woh dost ho jo pyaari details sambhaal kar rakhta hai, chahe woh aham clue ho ya tareef ke laayak icing ka ghumav. Notes aur tasveerein saath rakhne se poori toli apni dekhi hui cheezon ka milaan kar sakti hai."
+  },
+  "roles.4.name": {
+   "h": "213f66c0d51f",
+   "t": "The Head Baker"
+  },
+  "roles.4.ability": {
+   "h": "1c953a2ebb44",
+   "t": "Har din ek baar, sequence ya rhythm puzzle se milne waala Garmi reward dugna karo—toli ki timing sambhaal kar."
+  },
+  "roles.4.bestFor": {
+   "h": "2ba06b6e4733",
+   "t": "Aise precise players jinka haath sthir hai aur oven bell sunne ka kaan lajawab hai."
+  },
+  "roles.4.storyRole": {
+   "h": "59f0779623cc",
+   "t": "Tum kitchen ke sthir conductor ho, jo oven bells sunkar sabke haathon ki raftaar milaye rakhta hai. Jab trays aur decorating patterns tezi se chalne lagte hain, tab yeh shaant rhythm kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "9bb290321139",
+   "t": "The Runner"
+  },
+  "roles.5.ability": {
+   "h": "b62c296d059a",
+   "t": "Timed puzzles mein 20% zyada waqt pao aur har din ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "bca03579709a",
+   "t": "Tez tap karne waale jo kisi ke ‘butter’ kehna khatam karne se pehle butter ka crock le aayen."
+  },
+  "roles.5.storyRole": {
+   "h": "3d6e5ebe65e7",
+   "t": "Tum tez-qadam cheezein laane waale ho, jo kisi ke “butter” kehna khatam karne se pehle butter ka crock utha laate ho. Tumhari tez nazar aur furtila haath busy searches aur timed tasks mein toli ki raftaar banaaye rakhte hain."
+  },
+  "npcs.0.title": {
+   "h": "dc6a41145161",
+   "t": "Nana Rosa, mill baker"
+  },
+  "npcs.0.personality": {
+   "h": "fc88daec1ae4",
+   "t": "Pyaari, dabang, aur tedhi cookie ko theek kiye bina reh nahi paati."
+  },
+  "npcs.0.speechStyle": {
+   "h": "b2d377d4d392",
+   "t": "Sabko ‘mere pyaare’ kehkar bulaati hain; rasoi ki chhoti, seedhi seekh mein salaah deti hain."
+  },
+  "npcs.0.bio": {
+   "h": "68dad7bc6f5c",
+   "t": "Rosa Bellini—doston ke liye Nana Rosa—mill ki dabang baker hain, jo rasoi ki seedhi seekh dene aur har tedhi cookie ko theek karne ke liye taiyaar rehti hain. Woh doston ke aas-paas purani bakery ko chalaati rehti hain."
+  },
+  "npcs.0.wants": {
+   "h": "e68faac3e58f",
+   "t": "Is Christmas, woh chahti hain ki mill garam rahe aur doston ki parade cookies bilkul sahi bake hon."
+  },
+  "npcs.1.title": {
+   "h": "6d6b73788070",
+   "t": "Sambhal kar likhne waale padosi"
+  },
+  "npcs.1.personality": {
+   "h": "b60a4ecb4910",
+   "t": "Naram-dil, bhulakkad, aur ribbon naapne ke liye apni hi baazu istemaal karne ke aadi."
+  },
+  "npcs.1.speechStyle": {
+   "h": "92e023d46efc",
+   "t": "Bade polished chhote-chhote sentences bolte hain; aksar kehte hain, ‘Frame toh bas ek vaada hota hai.’"
+  },
+  "npcs.1.bio": {
+   "h": "8bd76b5b27f9",
+   "t": "Mr. Fennimore dost logon ke pyaare, shaant padosi hain. Woh apne polished chhote-chhote sentences aur itni saaf handwriting ke liye jaane jaate hain ki shopping list bhi framed lagne lage. Aksar Maple Bend aur mill ke beech aaram se idhar-udhar ghoomte dikhte hain."
+  },
+  "npcs.1.wants": {
+   "h": "c98320520300",
+   "t": "Unhe ek shaant Christmas ki umeed hai aur fikr hai ki dost unke shaant swabhaav ko dosti na karne wala na samajh lein."
+  },
+  "npcs.2.title": {
+   "h": "eea508568871",
+   "t": "Market ke baker aur tez-tarraar sauda karne wale"
+  },
+  "npcs.2.personality": {
+   "h": "13daeb6b2961",
+   "t": "Muqabla karne wale, dil ke udaar, aur pakka maante hain ki har problem biscuit se behtar ho jaati hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "196635a16b13",
+   "t": "Doosron ke sentences poore karte hain: ‘…aur ek chutki nutmeg!’"
+  },
+  "npcs.2.bio": {
+   "h": "5775797dec6b",
+   "t": "Winter market mein, Tilda Crumb ek tez-tarraar baker aur sauda karne wali hain, jo lagbhag kisi bhi baat ko “…aur ek chutki nutmeg!” kehkar poora kar sakti hain. Woh market aur wahan ke dher saare biscuit ke laayak saude ke zariye dost logon ko jaanti hain."
+  },
+  "npcs.2.wants": {
+   "h": "ca8d67189155",
+   "t": "Woh chahti hain ki unka market stall khoob chale, aur umeed karti hain ki koi bhi achha biscuit—ya kaam ka sauda—bina kadar kiye na chhode."
+  },
+  "npcs.3.title": {
+   "h": "121a06795456",
+   "t": "Mill mechanic aur gears ke naam rakhne wale"
+  },
+  "npcs.3.personality": {
+   "h": "d13f7fc1d02f",
+   "t": "Joshile, practical, aur hamesha ek bolt kam, taaki sentence poora ho sake."
+  },
+  "npcs.3.speechStyle": {
+   "h": "107bbe29521b",
+   "t": "Excited hone par ‘whirr-whirr’ kehte hain aur har gear ka naam rakhte hain."
+  },
+  "npcs.3.bio": {
+   "h": "f467b683a61a",
+   "t": "Pip Sprocket mill ke mechanic hain, sentence poora karne ke liye ek bolt kam, aur excited hone par “whirr-whirr” kehne ke chances zyada. Unhone mill ke har gear ka naam rakha hai aur sabka introduction denge, chahe kisi ne poocha ho ya nahi."
+  },
+  "npcs.3.wants": {
+   "h": "5765c5412b2e",
+   "t": "Woh chahte hain ki mill ki machinery smoothly chale aur apna gears ka pyaar sabke saath baant sakein, bina kisi ka cocoa se dhyaan hate."
+  },
+  "npcs.4.title": {
+   "h": "e93edbe2a132",
+   "t": "Mill ka buzurg sled dog"
+  },
+  "npcs.4.personality": {
+   "h": "4049a9cfdeae",
+   "t": "Pyaar jatane wali, ziddi, aur butter mein bahut zyada interested."
+  },
+  "npcs.4.speechStyle": {
+   "h": "f43a47e529d4",
+   "t": "Joshile huff, panje thapthapakar, aur snack waali jebon ko ekdum seedhi nazar se dekhkar baat karti hai."
+  },
+  "npcs.4.bio": {
+   "h": "66ab871aa70b",
+   "t": "Mallow mill ki buzurg sled dog hai, jo dost logon ka swaagat joshile huff, panje thapthapakar aur snack waali jebon ko seedhi nazar se dekhkar karti hai. Butter ka dhyaan uski taraf kheenchne ka apna hi tareeka hai."
+  },
+  "npcs.4.wants": {
+   "h": "130f66db52ba",
+   "t": "Woh mill ke paas cozy Christmas chahti hai aur agar koi snack uske paas aa jaaye toh bahut khush hogi."
+  },
+  "npcs.5.title": {
+   "h": "cf964afa3d89",
+   "t": "Parade organiser aur brass-band drummer"
+  },
+  "npcs.5.personality": {
+   "h": "8bf4ba7e464c",
+   "t": "Khushmizaaj, waqt ki pakki, aur teen gali door se late float ki aahat sun sakti hain."
+  },
+  "npcs.5.speechStyle": {
+   "h": "3f2e559c28f3",
+   "t": "Marching rhythm mein bolti hain: ‘Step, scoop, stir!’"
+  },
+  "npcs.5.bio": {
+   "h": "d91835cadc2a",
+   "t": "Elsie Bell parade organize karti hain aur khushmizaaji se, waqt par drum bajati hain; unki baatein bhi march karti hain—“Step, scoop, stir!” Dost unhe Maple Bend ke Christmas jashn se jaante hain."
+  },
+  "npcs.5.wants": {
+   "h": "3eb65f02a0f3",
+   "t": "Woh chahti hain ki parade waqt par chale aur town ki bheed ke paas cheer karne ke liye dher saari wajah ho."
+  },
+  "trickster.name": {
+   "h": "2df7a0fc6193",
+   "t": "The Sugar Gremlin"
+  },
+  "trickster.pranks.0": {
+   "h": "1a31a3a05624",
+   "t": "Din mein ek baar, chupke se namak aur cheeni ke dabbon ke labels badal do; dono ingredients ko surakshit band rehne do aur baking se pehle group ko gadbad pakadne do."
+  },
+  "trickster.pranks.1": {
+   "h": "789aef891193",
+   "t": "Decoration tray mein ek extra sprinkle colour daalo aur kaho ki yeh ‘ek bold nayi local tradition’ hai."
+  },
+  "trickster.pranks.2": {
+   "h": "d83d077086b0",
+   "t": "Aate ki bori par chhoti si kaagaz ki mooch chipkao, phir sab kuch deny karo, jabki saaf dikh raha ho ki hansi rokne ki koshish kar rahe ho."
+  },
+  "days.0.title": {
+   "h": "f658634a5012",
+   "t": "The Big Freeze"
+  },
+  "days.0.locationName": {
+   "h": "0767a18444ed",
+   "t": "The Frosted Mill Kitchen"
+  },
+  "days.0.event": {
+   "h": "7d24e92739d9",
+   "t": "Dost mill ka darwaaza dhakka dekar ek aise room mein ghuste hain jo chamakte icicles se bhara hai: ek mixer ke handle se latak raha hai, bilkul nukile party streamer jaisa. Nana Rosa ne teen cardigans pehne hain, cocoa se bhaap nikalna band ho gaya hai, aur peetal ka recipe tin khaali hai. Pichhle darwaaze ke paas aate par barfili boot prints bane hain, jabki hawa darwaaze ko aise bajati hai jaise koi impatient baker ho."
+  },
+  "days.0.goal": {
+   "h": "e8f8386de6ce",
+   "t": "Jami hui mill kitchen ko garam karo, Nana ke pantry notes samjho aur aage kahan dekhna hai tay karne se pehle boot prints jaancho."
+  },
+  "days.0.clue": {
+   "h": "afbe12475de7",
+   "t": "Clue Jar: Prints sabse zyada Mr. Fennimore ke boots se milte hain—par nishaan mill ke andar nahi, baahar jaate hain. Ho sakta hai unke jaane ke baad hawa ne pichhla darwaaza khol diya ho."
+  },
+  "days.0.twist": {
+   "h": "d40b362252e2",
+   "t": "Fennimore winter market gaye hain aur phone ka jawaab nahi de rahe. Mallow churaaye hue mitten par baithi hai, us chehre ke saath jaise uske paas batane ko kuch bhi nahi."
+  },
+  "days.0.vote.question": {
+   "h": "4abf7febba41",
+   "t": "Boot prints ke baare mein dost sabse pehle kya karein?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "17b3075e4523",
+   "t": "Nishaanon ka peecha karte hue market ki taraf jao"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "82c6bea7aa91",
+   "t": "Group ko taazi barf mein saaf disha milti hai aur unka bharosa badhta hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "f7a1ce967c1b",
+   "t": "Fennimore par turant ilzaam lagao"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "f9effe30a172",
+   "t": "Nana kehti hain ki kisi par aate se bhari ungli uthane se pehle saboot chahiye."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "39d01e792779",
+   "t": "Mallow se khushboo ka peecha karne ko kaho"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "11a3befcbc5d",
+   "t": "Mallow iske bajaaye butter ke wrapper ka peecha karti hai, lekin is chakkar se sab hans padte hain."
+  },
+  "days.0.activities.0.title": {
+   "h": "abaa83f35af6",
+   "t": "Kitchen ko thaw karo"
+  },
+  "days.0.activities.0.story": {
+   "h": "95360748662e",
+   "t": "Har appliance par barf jam gayi hai, aur thand ne mixer ko whisk wali snow sculpture jaisa bana diya hai."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "5662a4109892",
+   "t": "Timer khatam hone se pehle, barf se dhaki cheezon ke beech thaw hue appliances ke ghoomte gears gino. Udte snowflakes ko ignore karo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "358fc27ef8d3",
+   "t": "Thaw hue appliances ke har gear ko sahi-sahi gino."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "79834c02fc70",
+   "t": "Thoda extra time do aur dono ko saath mein count karne do, har ghoomte gear ko zor se bolte hue."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "59241f1b7b63",
+   "t": "Har player ko kitchen ka ek kona do, phir sabke gear counts jod do."
+  },
+  "days.0.activities.0.why": {
+   "h": "a6cedcf4cc45",
+   "t": "Barf se dhake appliances ki wajah se baking ruki hui hai, isliye kya thaw hua hai yeh dhoondhne se pata chalega ki dost pehle kin cheezon ko safely use kar sakte hain."
+  },
+  "days.0.activities.0.data.question": {
+   "h": "306bcb68406a",
+   "t": "Thaw hue appliances ke kitne gears phir se ghoom rahe hain?"
+  },
+  "days.0.activities.1.title": {
+   "h": "acc976057949",
+   "t": "Pantry Temperature Ledger"
+  },
+  "days.0.activities.1.story": {
+   "h": "b7230911e630",
+   "t": "Nana ki pantry ledger par aata laga hua hai, par unke temperature notes abhi bhi padhne layak hain—bas ingredients ko sahi order mein rakhna hoga."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "be55e0930c3a",
+   "t": "Nana ke rule se ingredients ko sabse garam storage spot se sabse thande tak sort karo. Barabar hone par alphabetical order mein rakho."
+  },
+  "days.0.activities.1.winText": {
+   "h": "e2a59b3e814c",
+   "t": "Saare chhe ingredients ko sahi order mein rakho."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "272c20f5f89f",
+   "t": "Chaar ingredients use karo aur sorting timer ko zyada lamba rakho."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "354dc67d6d3d",
+   "t": "Aath ingredients use karo; do teams mein baanto, phir orders compare karo."
+  },
+  "days.0.activities.1.why": {
+   "h": "8d5ec47dc8e1",
+   "t": "Nana ke pantry notes batate hain ki mill ke alag-alag storage spots ingredients par kaise asar karte hain—kitchen garam hote waqt yeh kaam ki guide hai."
+  },
+  "days.0.activities.1.data.prompt": {
+   "h": "4146846fcbd7",
+   "t": "Sabse garam jagah se sabse thandi tak sort karo: stove ke paas, pantry shelf, phir hawa-daar river-door crate. Ek hi jagah ke ingredients ko alphabetical order mein rakho."
+  },
+  "days.0.activities.2.title": {
+   "h": "a4e11d5ebcaf",
+   "t": "Boot Print Lineup"
+  },
+  "days.0.activities.2.story": {
+   "h": "476eb9bf8de8",
+   "t": "Paanch jodi boots ne aate mein apni chhaap chhodi hai. Ek trail pehchaani hui lagti hai, par uske toes kitchen ke andar ke bajaye khule darwaze ki taraf hain."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "bf80a16ccac4",
+   "t": "Har shakhs ke boot-print description ko uske pehne hue boot se match karo, phir matches ko back door ke paas wale trail se compare karo."
+  },
+  "days.0.activities.2.winText": {
+   "h": "4407a2c280b9",
+   "t": "Saare paanch descriptions ko sahi boots se match karo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "542ef3f793b8",
+   "t": "Teen gaon waalon ke boots use karo aur har print ka clear close-up do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "17ce55c0150b",
+   "t": "Saare paanch matches rakho, phir sabse chupke se vote karwao ki print banane wale do log kaun ho sakte hain."
+  },
+  "days.0.activities.2.why": {
+   "h": "b4d49dfd3e3e",
+   "t": "Aate mein boot prints ki lineup bani hui hai, aur unhe compare karne se doston ko bina jaldi nateeja nikale ek soch-samajhkar shuruaat milti hai."
+  },
+  "days.0.activities.2.data.theme": {
+   "h": "3314b5c8453a",
+   "t": "Gaon waale ko uske khaas boot se match karo"
+  },
+  "days.0.activities.2.data.pairs.0.a": {
+   "h": "bae74a543a23",
+   "t": "Fennimore: patle, square toes"
+  },
+  "days.0.activities.2.data.pairs.0.b": {
+   "h": "0d78803646f9",
+   "t": "Chamakdar kaale lace-up boots"
+  },
+  "days.0.activities.2.data.pairs.1.a": {
+   "h": "5c296c0a2ebc",
+   "t": "Tilda: baayein sole par aata"
+  },
+  "days.0.activities.2.data.pairs.1.b": {
+   "h": "73a20f276f2a",
+   "t": "Chaude laal bakery clogs"
+  },
+  "days.0.activities.2.data.pairs.2.a": {
+   "h": "c7ee7ab09562",
+   "t": "Pip: heel par crescent jaisa notch"
+  },
+  "days.0.activities.2.data.pairs.2.b": {
+   "h": "1b045827d607",
+   "t": "Bhaari hare work boots"
+  },
+  "days.0.activities.2.data.pairs.3.a": {
+   "h": "eed9acc7fdaa",
+   "t": "Elsie: chhote brass studs"
+  },
+  "days.0.activities.2.data.pairs.3.b": {
+   "h": "bd0d4d5f892c",
+   "t": "Baingani marching boots"
+  },
+  "days.0.activities.2.data.pairs.4.a": {
+   "h": "e16cd6c2b439",
+   "t": "Mallow: chaar gol pads"
+  },
+  "days.0.activities.2.data.pairs.4.b": {
+   "h": "128182266610",
+   "t": "Panje ke shape wale snow tracks"
+  },
+  "days.1.title": {
+   "h": "a89f0bffb9eb",
+   "t": "Ingredients ki Daud"
+  },
+  "days.1.locationName": {
+   "h": "cf3bee2291cb",
+   "t": "Maple Bend Winter Market"
+  },
+  "days.1.event": {
+   "h": "102dfd866a19",
+   "t": "Winter market mein stalls ke upar lanternon ki ladiyan jhool rahi hain aur har saans ke saath bhaap ka ek chhota sa baadal nikalta hai. Factory ke aadhe butter ka eent jaisa tukda ban gaya hai, sprinkles jamkar ek zabardast guthli ban gaye hain, aur Tilda uske liye hammer lekar taiyaar hai. Doston ko ingredients chahiye—aur koi aisa bhi jo Fennimore ko dekha ho."
+  },
+  "days.1.recap": {
+   "h": "7b4470f7399a",
+   "t": "Doston ko aise boot prints mile jo sabse zyada Mr. Fennimore ke boots se milte hain, par trail mill se bahar jaata hai aur ho sakta hai baad mein hawa ne darwaza khola ho. Mallow ek churaye hue mitten par baith gaya, aur dost winter market ki taraf nikal pade, jabki Fennimore ka abhi tak kuch pata nahi tha."
+  },
+  "days.1.goal": {
+   "h": "669bcbdee75f",
+   "t": "Mill ke liye zaroori ingredients ikattha karo aur winter market mein logon se poochho ki Fennimore kahan gaya hai."
+  },
+  "days.1.clue": {
+   "h": "0bad33e6cc5d",
+   "t": "Clue Jar: Tilda confirm karti hai ki Fennimore ne ek picture frame aur calligraphy ink khareedi thi. Darwaza khulne se pehle woh mill se nikal gaya tha, aur uski khareedaari kisi gift jaisi lagti hai, bhaagne ki taiyaari jaisi nahi."
+  },
+  "days.1.twist": {
+   "h": "5ec222859924",
+   "t": "Ghar jaate waqt, nadi se peesne ki awaaz uthti hai. Paani ka pahiya barf ke chilke ke neeche kaanp raha hai; iske bina, oven thande hi rahenge."
+  },
+  "days.1.vote.question": {
+   "h": "99a4d73f325a",
+   "t": "Dost kal ke paani ke pahiye wale kaam ke liye kaise taiyaari karein?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "a4cf7b1b7fb2",
+   "t": "Tools, muffler aur garam drinks le aao"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "8d0c10d99f72",
+   "t": "Pip safe tools nikaal kar rakhta hai, jabki Nana knitted cover wale thermos mein cocoa pack karti hain."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "1df392f1717d",
+   "t": "Tilda se uska mysterious hammer maango"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "36cf38dbcccb",
+   "t": "Hammer sprinkle ke dhele ke liye hai; Tilda phir bhi udhaar de deti hai, saath mein ek bahut sakht label ke."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "2a89f27687f0",
+   "t": "Oven ki garmi se pahiye ki barf pighlane ki koshish karo"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "c945524bdcae",
+   "t": "Oven mein abhi power nahi hai, aur Nana pyaar se is plan ki dikkat samjha deti hain."
+  },
+  "days.1.activities.0.title": {
+   "h": "14b696cf3342",
+   "t": "Market Stall Route"
+  },
+  "days.1.activities.0.story": {
+   "h": "d51515b9030a",
+   "t": "Das chamakte stalls jam ke jars, mittens aur un vendors ka khushnuma maze banate hain jo sab daawa karte hain ki unka honey poore town mein best hai."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "fa7f8ffbfde4",
+   "t": "Gate ko butter, sprinkle, flour, cinnamon, sugar, berry, honey aur ginger stalls se jodne ke liye tiles ko ghumao ya slide karo. Timer ka dhyaan rakho."
+  },
+  "days.1.activities.0.winText": {
+   "h": "d5eb6508ca61",
+   "t": "Route jodo aur ingredients ke saare aath stalls se samaan collect karo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "7c3381183dfa",
+   "t": "Zyada time ke saath chhote market grid par chhe ingredients collect karo."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "ff4229b87acb",
+   "t": "Pairs mein bant jao; har pair market ke ek-teehai hisse se route banaye, phir raaste jod do."
+  },
+  "days.1.activities.0.why": {
+   "h": "fa8c1fef1dc4",
+   "t": "Ovens ko ingredients ki poori tokri chahiye, isliye Christmas bake ke liye samaan dhoondhte hue doston ko Maple Bend ke busy market stalls ke beech raasta dhoondhna hoga."
+  },
+  "days.1.activities.0.data.from": {
+   "h": "10a2cf0a3ce4",
+   "t": "Market Gate"
+  },
+  "days.1.activities.0.data.to": {
+   "h": "96f1162c84c5",
+   "t": "Ginger Stall"
+  },
+  "days.1.activities.1.title": {
+   "h": "971e6fec2d4a",
+   "t": "Bees Coin Ki Tokri"
+  },
+  "days.1.activities.1.story": {
+   "h": "96afecd113a1",
+   "t": "Tilda market basket ka deal offer karti hai, phir doston ko ek bhaun uthakar aise dekhti hai jaise unhe khulkar hisaab lagane ki challenge de rahi ho."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "e7b08b61187d",
+   "t": "Stalls par likhi prices se deal ke sawaalon ke jawaab do, phir budget ke andar wali tokri chuno."
+  },
+  "days.1.activities.1.winText": {
+   "h": "6d3f95f74820",
+   "t": "Paanch mein se kam se kam chaar deal sawaalon ke sahi jawaab do aur 20 coins se zyada ki na ho aisi tokri chuno."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "eb102512667e",
+   "t": "Teen sawaal aur 25-coin budget use karo."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "55f8794f4a30",
+   "t": "Alag-alag 20-coin wallets ke saath do teams mein bant jao; baad mein tokriyon ka comparison karo."
+  },
+  "days.1.activities.1.why": {
+   "h": "df43597650ef",
+   "t": "Tilda ke bargain tests se dost Christmas bake ke liye samaan lete hue apne coins ko kheench-taan kar chala paate hain."
+  },
+  "days.1.activities.1.data.questions.0.q": {
+   "h": "52e6ba1004ca",
+   "t": "Butter ki keemat 6 coins aur sugar ki keemat 4 coins hai. Dono ki kul keemat kya hai?"
+  },
+  "days.1.activities.1.data.questions.0.explain": {
+   "h": "728914f07432",
+   "t": "Chhe plus chaar das hote hain."
+  },
+  "days.1.activities.1.data.questions.1.q": {
+   "h": "d76c27326ac2",
+   "t": "Sprinkles ka ek jar 5 coins ka hai. Ek stall do jars 8 mein de raha hai. Kitne coins bachenge?"
+  },
+  "days.1.activities.1.data.questions.1.explain": {
+   "h": "609574060ddf",
+   "t": "Do alag jars ki keemat 10 hoti; deal mein 8 lagte hain, yaani 2 bachte hain."
+  },
+  "days.1.activities.1.data.questions.2.q": {
+   "h": "bea38f557001",
+   "t": "Flour 3 coins ka, cinnamon 2 ka aur ginger 4 ka hai. Kul kitna hua?"
+  },
+  "days.1.activities.1.data.questions.2.explain": {
+   "h": "818f4b61a34d",
+   "t": "Teen plus do plus chaar nau hote hain."
+  },
+  "days.1.activities.1.data.questions.3.q": {
+   "h": "1dca4de9821e",
+   "t": "Kaunsi tokri ki keemat bilkul 15 coins hai?"
+  },
+  "days.1.activities.1.data.questions.3.options.0": {
+   "h": "c1232fa0348e",
+   "t": "Butter, sugar, sprinkles"
+  },
+  "days.1.activities.1.data.questions.3.options.1": {
+   "h": "8f5d2eeb5af4",
+   "t": "Flour, ginger, cinnamon"
+  },
+  "days.1.activities.1.data.questions.3.options.2": {
+   "h": "194cc2623859",
+   "t": "Butter, flour, cinnamon"
+  },
+  "days.1.activities.1.data.questions.3.options.3": {
+   "h": "254903326a83",
+   "t": "Sugar, ginger, do sprinkles"
+  },
+  "days.1.activities.1.data.questions.3.explain": {
+   "h": "a48fef62cfbd",
+   "t": "Butter 6 + sugar 4 + sprinkles 5 = 15."
+  },
+  "days.1.activities.1.data.questions.4.q": {
+   "h": "93efe16f6f37",
+   "t": "Tumhare paas 20 coins hain aur tum 15 kharch karte ho. Kitne bache?"
+  },
+  "days.1.activities.1.data.questions.4.explain": {
+   "h": "8a955f4c5d0c",
+   "t": "Bees mein se pandrah ghatao toh paanch bachte hain."
+  },
+  "days.1.activities.2.title": {
+   "h": "69b04febbcf9",
+   "t": "Fennimore Kahan Gaya?"
+  },
+  "days.1.activities.2.story": {
+   "h": "3bfa122be47c",
+   "t": "Stallholders ne Fennimore ko dekha hai, par har kisi ko alag detail yaad hai: ek ribbon, ek frame aur ink ka ek bahut hi numaya daag."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "ab324d3a522f",
+   "t": "Rhyming clue ko chhote se jawab ke saath solve karo. Phir stallholders se chhe tak yes-or-no sawaal poochho."
+  },
+  "days.1.activities.2.winText": {
+   "h": "9b2abea270c5",
+   "t": "Rhyme mein jis shop ka zikr hai uska naam batao, phir confirm karo ki Fennimore ne wahan kya khareeda."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "2b793f549fd0",
+   "t": "Aath sawaal poochhne do aur ek extra hint do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "3ce8cb624ccd",
+   "t": "Har player ko ek sawaal milega; milkar discuss karo aur best chhe chuno."
+  },
+  "days.1.activities.2.why": {
+   "h": "b34bea87d135",
+   "t": "Har stallholder ko Fennimore ke baare mein kuch alag yaad hai. Saari baatein milkar raasta dikhati hain."
+  },
+  "days.1.activities.2.data.riddle": {
+   "h": "a312feb0d667",
+   "t": "Jahan roshni ki qatron mein letters sote hain,\\nJahan ink aur frames sahi daam par bikte hain;\\nWoh aata chhod gaya, shehar nahi—\\nBrown rang ki kitaabon wali shop dhoondo."
+  },
+  "days.1.activities.2.data.hint": {
+   "h": "5e0aaac90eee",
+   "t": "Aisa stall dhoondo jahan kitaabein aur likhne ka samaan bikta ho, khaana nahi."
+  },
+  "days.2.title": {
+   "h": "6ee419d36065",
+   "t": "Wheel of Fortune"
+  },
+  "days.2.locationName": {
+   "h": "e5eb98c01ec3",
+   "t": "The Icebound Millrace"
+  },
+  "days.2.event": {
+   "h": "e87fc2629843",
+   "t": "Mufflers mein lipte dost jami hui millrace ke paas khade hain, jab barf ke tukde wheel ke spokes par jam rahe hain. Pip har gear ka naam leta hai—‘Gerald, Geraldine, aur Little Gerald’—jabki Nana cocoa baantti hain, jo itna garam hai ki sabki aankhein jhapak jaati hain. Barf ke neeche kahin, purana wheel ek ummeed bhari, chidchidi si karaah nikaalta hai."
+  },
+  "days.2.recap": {
+   "h": "46f616b56881",
+   "t": "Market mein doston ne ingredients jama kiye aur pata chala ki Fennimore ne picture frame aur calligraphy ink khareedi thi. Wapas jaate waqt, waterwheel barf ke neeche karaaha, aur ovens ko thanda rakhne ka khatra paida ho gaya."
+  },
+  "days.2.goal": {
+   "h": "7ffd957d1952",
+   "t": "Barf ke beech ek safe raasta saaf karo, waterwheel ko ghumao aur ovens ki power wapas lao."
+  },
+  "days.2.clue": {
+   "h": "4d888a2a1dab",
+   "t": "Clue Jar: Wheel par jami ek bheegi chitthi mein likha hai, ‘R ka card udhaar liya. Parade tak wapas! —F.’ Initial aur udhaar liya hua card Fennimore ki taraf ishara karte hain, lekin chitthi surprise ke baare mein kuch nahi batati."
+  },
+  "days.2.twist": {
+   "h": "7f6892fe3741",
+   "t": "Wheel lakdi ki zor-daar karaah ke saath ghoomta hai, aur ovens phir se garajne lagte hain. Phir icing neon green nikalti hai—itni chamkeeli ki Pip ke work boots bhi subtle lagne lagte hain."
+  },
+  "days.2.vote.question": {
+   "h": "3268cb762e76",
+   "t": "Doston ko neon-green icing ke saath kya karna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "9bb07099ae6c",
+   "t": "Ise alag rakho aur ek chhota batch test karo"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "bd15930ba8d6",
+   "t": "Dost main icing ko kharab hone se bachate hain aur pata lagate hain ki hara rang nuksaan-deh nahi hai, bas dekh kar ghabrahat hoti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "26395128f5f9",
+   "t": "Ise turant har bowl mein mila do"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "0e8e5abccc78",
+   "t": "Nana chamach ko hawa mein hi pakad leti hain aur sabko iske badle dhyaan se test portion deti hain."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "fcf60b0dc4fa",
+   "t": "Ise parade ka official rang ghoshit karo"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "f02c977fcb7a",
+   "t": "Elsie ko yeh confidence achha lagta hai, lekin woh group se kehti hain ki pehle baaki rangon ko bhi prove karo."
+  },
+  "days.2.activities.0.title": {
+   "h": "93230c6c0049",
+   "t": "Ice Chipper"
+  },
+  "days.2.activities.0.story": {
+   "h": "dad6980cbe67",
+   "t": "Dost wheel ke liye safe channel saaf karte hain, aur wheel ke rim se barf ke chhote tukde girte rehte hain."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "ff2b0bde2a35",
+   "t": "Girtee barf ke tukde pakdo, kinaare se ludhakte pinecones se bacho."
+  },
+  "days.2.activities.0.winText": {
+   "h": "56e0eb5f51c6",
+   "t": "60 seconds mein 10 ice chips pakdo, aur pinecones mat pakadna."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "e27b905e408d",
+   "t": "Target 7 set karo aur extra time do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "381a1aafd958",
+   "t": "Ek saath do wheel lanes chalao; team ka target 14 chips hai."
+  },
+  "days.2.activities.0.why": {
+   "h": "b000d907a37c",
+   "t": "Wheel ke rim se barf saaf karne par doston ko purani millrace ko phir se ghumane mein madad karne ki jagah milti hai."
+  },
+  "days.2.activities.1.title": {
+   "h": "d4542dccd4c7",
+   "t": "Gears ke Zariye Power Pahunchao"
+  },
+  "days.2.activities.1.story": {
+   "h": "5963370b12c2",
+   "t": "Wheel ghoom sakta hai, lekin uski power ko generator tak pahunchne ke liye uljhe hue maintenance passage se guzarna hoga. Pip ne map par arrows banaye hain aur galti se sandwich ki tasveer bhi daal di hai."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "52e7fa06e8b2",
+   "t": "Waterwheel ke entrance se generator ke exit tak maze mein chalo. Jude hue passageways follow karo aur blocked maintenance alcoves se bacho."
+  },
+  "days.2.activities.1.winText": {
+   "h": "6229ea1eb712",
+   "t": "Kisi blocked passage mein ghuse bina waterwheel se generator tak pahuncho."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "8f4db3fe8b57",
+   "t": "7-by-7 maze use karo, jismein raasta chauda ho."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "b397217fcf99",
+   "t": "11-by-11 maze use karo aur players ko baari-baari se steer karne do."
+  },
+  "days.2.activities.1.why": {
+   "h": "f209daf723e8",
+   "t": "Generator tak pahunchne se pehle wheel ki power ko maintenance passage se guzarte hue ek saaf raasta chahiye."
+  },
+  "days.2.activities.1.data.goalName": {
+   "h": "1d20de03126b",
+   "t": "Generator"
+  },
+  "days.2.activities.2.title": {
+   "h": "0dfdb9045c5a",
+   "t": "Mill ka Purana Carol"
+  },
+  "days.2.activities.2.story": {
+   "h": "b01626865093",
+   "t": "Wheel ek steady rhythm par response deta hai, isliye Nana purana mill carol shuru karti hain aur dost saath mein taali bajate hain. Mallow theek ek note peeche rehkar howls karta hai, jise Nana ‘bahut hi traditional harmony’ kehti hain."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "312d2bd9471c",
+   "t": "Naam diye gaye mill carol ki beat ke saath taali bajao. Poore pattern mein rhythm steady rakho; har sahi taali ke saath crew ki warmth badhti hai."
+  },
+  "days.2.activities.2.winText": {
+   "h": "0cf85cdee380",
+   "t": "14 beats mein se kam se kam 10 ko waqt par hit karo."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "e414b010abb2",
+   "t": "Dheema tempo rakho aur 8 beats bajao; 6 sahi taps se jeet hogi."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "696678d093a0",
+   "t": "Group ko harmony ke do parts mein baanto; 14 mein se kam se kam 11 beats saath mein rakho."
+  },
+  "days.2.activities.2.why": {
+   "h": "b31973c4f40d",
+   "t": "Purani mill ka carol doston ko ek steady rhythm deta hai, jiske saath woh wheel ko phir se chalane ki koshish karte hain."
+  },
+  "days.2.activities.2.data.song": {
+   "h": "3ec5e5b51958",
+   "t": "Wheel Ghoomta Hai"
+  },
+  "days.3.title": {
+   "h": "42951eba5b46",
+   "t": "Decorating Mein Gadbad"
+  },
+  "days.3.locationName": {
+   "h": "9fc78b4d804a",
+   "t": "The Mill’s Warm Kitchen"
+  },
+  "days.3.event": {
+   "h": "3f22dcf7daa1",
+   "t": "Oven ki khidkiyan phir se amber rang mein chamak rahi hain, aur kitchen ki sheeshon se paala dheere-dheere tedhi-medhi dhaaron mein hat raha hai. Tiles par aate ke nishaan hain, recipe abhi bhi gayab hai, aur neon-green icing ka bowl kisi doosre planet ke chhote se talab ki tarah saamne se ghoor raha hai. Nana clues saamne rakhti hain aur doston se kehti hain ki jo unhe pata hai usse ginger-star recipe dobara banayein."
+  },
+  "days.3.recap": {
+   "h": "19d7d4863dff",
+   "t": "Doston ne wheel se baraf hatai, uski power generator tak pahunchai aur ovens phir se chalu kar diye. Ek bheege hue note mein udhaar liye gaye card ka zikr tha, jabki icing ka rang pareshaan karne wala neon green ho gaya."
+  },
+  "days.3.goal": {
+   "h": "8c2faf51aacc",
+   "t": "Recipe ki details dhoondhne, icing ke rang bachane aur cookie banane ki line taiyaar karne ke liye warm kitchen chhaano."
+  },
+  "days.3.clue": {
+   "h": "121041448d87",
+   "t": "Clue Jar: Recipe ke clues ginger, cinnamon, brown sugar, flour aur butter par ekmat hain. Card chori nahi hua tha, udhaar liya gaya tha; Fennimore ka ink mark us calligraphy ink se match karta hai jo usne khareedi thi."
+  },
+  "days.3.twist": {
+   "h": "9cb0e2be107f",
+   "t": "Fennimore ginger-star recipe ko khoobsurati se frame karke lekar aata hai. Woh Nana ko unke assiwein Christmas par surprise dena chahta tha; hawa ne bas back door khol diya tha. Parade do ghante pehle kar di gayi hai, aur doston ko abhi bhi 200 cookies chahiye."
+  },
+  "days.3.vote.question": {
+   "h": "de08badcc166",
+   "t": "Doston ko Fennimore ka shukriya kaise ada karna chahiye aur pehle hone wali parade ke liye taiyaari kaise karni chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "776af0b58e2a",
+   "t": "Frame ko surakshit jagah taango aur aakhri bake shuru karo"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "88c70ae57dd3",
+   "t": "Nana Fennimore ko gale lagati hain, phir us raftaar se apron baandhti hain jaise kisi ne oven ka timer bajte suna ho."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "2b90949fbc1b",
+   "t": "Fennimore se har cookie decorate karwao"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "7f60bcdf4dc1",
+   "t": "Woh maan jaata hai, lekin Nana kehti hain ki pehle tasting ka kaam bhi usi ko milega."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "537ecdec0e7c",
+   "t": "Frame taangne ki lambi ceremony ke liye ruko"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "6ead77260669",
+   "t": "Frame ke liye ek pyaari si speech hoti hai, par doston ka keemti baking time chala jaata hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "a830d2f46758",
+   "t": "Kitchen Mein Recipe Ke Clues"
+  },
+  "days.3.activities.0.story": {
+   "h": "ec686fdf30ea",
+   "t": "Nana ne har drawer dekh liya hai, lekin kitchen cooling racks se itna bhara hua hai ki clues cookie tins ke neeche chhupe ho sakte hain."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "04cbe41b2979",
+   "t": "Bikhre hue kitchen scene mein diye gaye recipe clues dhoondho. Har maangi hui cheez par tap karo; agar tumhare paas Runner ka extra highlight hai toh use karo."
+  },
+  "days.3.activities.0.winText": {
+   "h": "4f2a1fc9953e",
+   "t": "Aath recipe clues mein se kam se kam saat dhoondho."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "4c646d3b8332",
+   "t": "Chhe clues dikhao aur paanch cheezein dhoondhne ko kaho, extra time ke saath."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "3b108e3dfbe2",
+   "t": "Das cheezein chhupao aur aath dhoondhne ko kaho; search area teams ke beech baant do."
+  },
+  "days.3.activities.0.why": {
+   "h": "62c2fbe359ff",
+   "t": "Recipe abhi bhi gayab hai, toh bheed-bhaad wala kitchen tins, racks aur baking tools ke beech kaam ki details chhupa sakta hai."
+  },
+  "days.3.activities.0.data.room": {
+   "h": "ec1e0e2db81c",
+   "t": "Aate se dhake counters, paale se ghiri khidkiyan, jhoolte copper ke ladles aur cooling racks wala kitchen"
+  },
+  "days.3.activities.1.title": {
+   "h": "25e7ec378c49",
+   "t": "Icing Ke Rang Bachao"
+  },
+  "days.3.activities.1.story": {
+   "h": "30427010c4a7",
+   "t": "Nana teen base icings rakhti hain: white, red aur yellow. Neon-green bowl ko table ke doosre sire par ek sign ke saath rakha gaya hai, jis par likha hai, ‘Mujh par bilkul bhi shaq nahi hona chahiye.’"
+  },
+  "days.3.activities.1.instructions": {
+   "h": "1905358d0a5a",
+   "t": "Teen target colours banane wale base icings chuno. Green ek decoy hai."
+  },
+  "days.3.activities.1.winText": {
+   "h": "fe3afc6a072c",
+   "t": "Bilkul wahi base icings chuno jinse teen bataye gaye colours bante hain, aur har decoy ko chhod do."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "c5e107959e60",
+   "t": "Paanch ke bajaye teen target colours match karo."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "c9754b65cd64",
+   "t": "Do teams mein saat targets match karo, phir colour recipes compare karo."
+  },
+  "days.3.activities.1.why": {
+   "h": "b97e243ce3dd",
+   "t": "Doston ko parade cookies ke liye bharosemand icing colours chahiye, aisa bowl nahi jo kisi doosre planet se aaya lage."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "b407ddc9573e",
+   "t": "Teen base icings se parade ke maange gaye colours banao. White base hai; red aur yellow se orange banta hai; white aur red se pink banta hai. Neon-green decoy ka use mat karo."
+  },
+  "days.3.activities.1.data.clue": {
+   "h": "8f0cd999838a",
+   "t": "Recipe ke clues saada icing, sunset jaisa garam rang aur halka gulabi rang batate hain. In rangon ko banane wale base icings chuno."
+  },
+  "days.3.activities.2.title": {
+   "h": "077410d4f53b",
+   "t": "Cookie Conveyor"
+  },
+  "days.3.activities.2.story": {
+   "h": "ffc1cc261407",
+   "t": "Stars conveyor par se guzarte hue glide kar rahe hain, aur doston ke haathon mein icing bags dagmaga rahe hain. Neon-green bowl ko ab surakshit doori par rakh diya gaya hai, phir bhi lagta hai woh nazar rakh raha hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "87fc8e68def0",
+   "t": "Stars ke guzarte waqt decorating pattern dohrao. Har round mein ek step judta hai."
+  },
+  "days.3.activities.2.winText": {
+   "h": "507a2db3e0e2",
+   "t": "Order gadbad kiye bina decorating pattern ke chaar rounds poore karo."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "c0b3ddadbc59",
+   "t": "Chhote starting pattern ke saath teen rounds khelo."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "e6d9e2ca8f2c",
+   "t": "Paanch rounds khelo; har player ki ek turn hogi, jismein pattern ka agla hissa dohrana hai."
+  },
+  "days.3.activities.2.why": {
+   "h": "891cac25f551",
+   "t": "Sajaane ke steps sahi order mein rakhne se crew ginger-star cookies lagataar tayyar kar paayega."
+  },
+  "days.4.title": {
+   "h": "be1780fcbe63",
+   "t": "Cookie Parade"
+  },
+  "days.4.locationName": {
+   "h": "b45eaf117db7",
+   "t": "Maple Bend Parade Hall and Main Street"
+  },
+  "days.4.event": {
+   "h": "418e3190cfe8",
+   "t": "Maple Bend ki sadkein lanterns ke neeche jagmaga rahi hain, aur brass band ki dhunein barf ke teelon se takra kar goonj rahi hain. Cookie float parade hall ke bahar intezaar kar raha hai, uski trays abhi bhi garam hain, aur dost ek aakhri bake aur chamakdaar paper bags thaame bheed ka saamna kar rahe hain. Oven ke upar, Fennimore ki framed recipe roshni mein bilkul aate se dhake medal ki tarah chamak rahi hai."
+  },
+  "days.4.recap": {
+   "h": "7964eb4ab5a6",
+   "t": "Doston ne recipe ke ingredients jod liye aur pata chala ki card churaya nahi, udhaar liya gaya tha. Fennimore framed recipe lekar aaya, aur doston ko pata chala ki parade jaldi ho gayi thi, isliye abhi 200 cookies bake karni baaki hain."
+  },
+  "days.4.goal": {
+   "h": "076969a123b4",
+   "t": "Parade ka bake poora karo, labels ki kahaaniyon ko clues se milao aur intezaar karti bheed tak garam cookies pahunchao."
+  },
+  "days.4.clue": {
+   "h": "074812e1c639",
+   "t": "Clue Jar: Recipe wapas aa gayi hai, frame mein lagi aur safe hai. Fennimore ne Nana ke liye surprise ke taur par udhaar li thi; thand ki wajah se pahiya jam gaya, aur hawa ne—kisi chor ne nahi—peeche ka darwaza khol diya. Labels badalne ki shararat be-zarar thi aur mystery se alag thi."
+  },
+  "days.4.twist": {
+   "h": "1166a693d044",
+   "t": "Nana framed recipe ko oven ke upar latka deti hain aur Fennimore ko pehla ginger star deti hain. Dost parade ka bake poora karte hain, float mein cookies rakhte hain aur poore town ko baantte hain; Mallow ko paper bag mein ek milti hai, jaisa Elsie ki notebook mein likha tha. Purane tin ke andar, aate se dhake ribbon ke neeche, ek band lifafa hai jis par likha hai: ‘Nana ki Secret Second Recipe—agle Christmas ke liye sambhaal kar rakho.’"
+  },
+  "days.4.vote.question": {
+   "h": "50f3df3c0cdd",
+   "t": "Parade float se pehli cookie kise milni chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "daaeed93481a",
+   "t": "Fennimore ko, framed recipe wapas laane ke liye"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "2a9d07f67bfc",
+   "t": "Nana use ginger star deti hain, aur woh aise dikhata hai jaise frame par icing lagi hi na ho."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "8016a62777e4",
+   "t": "Mallow ko, mitten ki hifazat karne ke liye"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "3aef50e002f0",
+   "t": "Mallow paper bag mein cookie leta hai aur badi sanjeedgi se bag ki hifazat karta hai."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "614e69409033",
+   "t": "Poore crew ko, har ek ko ek bite"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "753e4d82acde",
+   "t": "Dost garam cookie ka pehla taste saath mein lete hain aur phir saath nikal padte hain."
+  },
+  "days.4.activities.0.title": {
+   "h": "0084c991e157",
+   "t": "Oven Bell Ballet"
+  },
+  "days.4.activities.0.story": {
+   "h": "c0891069c10c",
+   "t": "Chaar ovens ek saath chal rahe hain, aur har tray tayyar hone par unki bells alag chhota sa pattern bajati hain. Nana kehti hain, trick hai dhyaan se sunna, na ki bahut saj-dhaj ke ghabrana."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "b1c5c0ee15a5",
+   "t": "Har round mein ek aur bell judti hai—oven bells ka sequence dohrao. Har sahi pattern ka matlab hai ki ek batch sunahra bake hokar safely nikaal liya gaya."
+  },
+  "days.4.activities.0.winText": {
+   "h": "b1fa4fe5f280",
+   "t": "Aakhri 200-cookie bake poora karne ke liye chaar rounds complete karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "cdf62dad6f97",
+   "t": "Teen ovens aur teen rounds use karo; isse chhote group ka 150-cookie batch poora hoga."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "ea368de4de5b",
+   "t": "Chhe ovens aur paanch rounds use karo; players ko oven stations mein baant do."
+  },
+  "days.4.activities.0.why": {
+   "h": "a3cc743576ea",
+   "t": "Oven bells doston ko chaar ovens ki raftaar ek jaisi rakhne mein madad karti hain, taaki woh parade ka aakhri bake poora kar saken."
+  },
+  "days.4.activities.1.title": {
+   "h": "1d0d9021e99e",
+   "t": "Labels Kisne Badle?"
+  },
+  "days.4.activities.1.story": {
+   "h": "d7abbf04b36e",
+   "t": "Cheeni ka jar aur namak ka jar paas-paas rakhe hain, dono par aise labels lage hain jo kuch zyada hi seedhe lagte hain. Float ke nikalne se pehle, dost clues ke saath sabki poore hafte ki baat milate hain, taaki pata chale kiski kahaani fit nahi baithti."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "650e39b906b0",
+   "t": "Ek jhooth dhoondo. Saboot: Fennimore ne card udhaar liya, Mallow ne use pichhle darwaze se jaate dekha, hawa ne darwaza khola."
+  },
+  "days.4.activities.1.winText": {
+   "h": "5e20c067e44d",
+   "t": "Us ek shakhs ko chuno jiska bayaan saboot se takraata hai."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "2cae2b962498",
+   "t": "Teen bayaan use karo aur yaad dilaane ke liye Din 3 ka note do."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "596d9bf71e9d",
+   "t": "Group ki choice batane se pehle har player se private vote karwao."
+  },
+  "days.4.activities.1.why": {
+   "h": "051e4d0aca70",
+   "t": "Sabki baat ko clues ke saath milane se dost be-zarar jar-label ki uljhan ko insaaf se suljha paate hain."
+  },
+  "days.4.activities.1.data.suspects.0.statement": {
+   "h": "8421399e3059",
+   "t": "Maine Nana ka card frame karwane ke liye udhaar liya tha, aur maine ingredients ke labels kabhi nahi badle."
+  },
+  "days.4.activities.1.data.suspects.1.statement": {
+   "h": "cd99a62e2cde",
+   "t": "Maine Fennimore ko winter market mein frame aur calligraphy ink khareedte dekha."
+  },
+  "days.4.activities.1.data.suspects.2.statement": {
+   "h": "f745ec8333fd",
+   "t": "Pahiye ke note mein tha ki Fennimore ne card udhaar liya; maine kisi ko cheeni aur namak ke labels badalte nahi dekha."
+  },
+  "days.4.activities.1.data.suspects.3.statement": {
+   "h": "f9f4f80b3a33",
+   "t": "Ek anjaan shakhs ne pichhla darwaza zabardasti khola aur Nana ka recipe card lekar bhaag gaya—mujhe poora yakeen hai."
+  },
+  "days.4.activities.1.data.reveal": {
+   "h": "727a71498126",
+   "t": "Elsie ki kahaani fit nahi baithti: kisi ne darwaza zabardasti nahi khola—Fennimore ne card framing ke liye udhaar liya tha, jaisa frozen-wheel note mein likha hai, aur uske jaane ke baad hawa ne darwaza khol diya. Elsie maanti hai ki usne parade ki line mein suni ek gossip ki baat bina jaanch kiye dohra di. Tilda ne uski khareedaari dekhi thi, aur Pip note ki baat pakki karta hai."
+  },
+  "days.4.activities.2.title": {
+   "h": "de4e65bd1f8d",
+   "t": "Parade Cookie Toss"
+  },
+  "days.4.activities.2.story": {
+   "h": "c9c9afe3be43",
+   "t": "Chalte float se dost townspeople ke intezaar karte bags ki taraf garam cookies uchhalte hain. Elsie apne drum par marching beat bajati hai, aur Mallow curb par butter ki khushboo waali cheezon ki talaash mein ghoomta hai."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "6fb3c104c5ed",
+   "t": "Girti cookies ko paper bags mein pakdo, aur ghoomte snowflakes se bacho."
+  },
+  "days.4.activities.2.winText": {
+   "h": "16f0a4e9a635",
+   "t": "75 seconds mein 30 cookies pakdo, bina snowflakes pakde."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "6a6b5b0343fc",
+   "t": "Target 20 cookies par set karo aur extra time do."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "75a7a3065ca4",
+   "t": "Do waiting bags ki lanes banao aur team ka target 36 cookies set karo."
+  },
+  "days.4.activities.2.why": {
+   "h": "b180b94ab499",
+   "t": "Intezaar kar rahi bheed ko apne paper bags mein cookies chahiye, aur float dost ko warmth baantne ka ek aakhri mauka deta hai."
+  },
+  "finale.winText": {
+   "h": "416a693753c3",
+   "t": "Warmth Meter 80 ya usse zyada ho aur 500 cookies bake ho chuki hon, toh dost Maple Bend ke parade bags bharte hain, Nana ki framed recipe ovens ke upar tangte hain, aur sleeves par flour lage hue float ke peeche dance karte hain. 600 ya usse zyada cookies par, parade marshal Golden Rolling Pin ornament deta hai."
+  },
+  "finale.softLoseText": {
+   "h": "4e7dc60e1930",
+   "t": "Agar toli kam se kam 300 cookies ke saath finish kare, lekin poora goal ya Warmth target poora na kar paaye, toh gaon waale sabko ‘ek-ek’ cookie baantte hain aur phir bhi dance karte hain. Nana thode late batch ko bhi kamaal ki jeet kehti hain, aur sabko Crumbs of Kindness badge milta hai."
+  },
+  "rewards.0": {
+   "h": "bea6adf7e990",
+   "t": "Ginger Star ornament"
+  },
+  "rewards.1": {
+   "h": "88426f9e74d1",
+   "t": "Flour-Dusted Apron cosmetic"
+  },
+  "rewards.2": {
+   "h": "254990028c36",
+   "t": "Factory Fixer badge"
+  },
+  "rewards.3": {
+   "h": "96e677509aaf",
+   "t": "Mini waterwheel decoration"
+  },
+  "rewards.4": {
+   "h": "762a0c167549",
+   "t": "600 ya usse zyada cookies ke liye Golden Rolling Pin ornament"
+  }
+ }
+}

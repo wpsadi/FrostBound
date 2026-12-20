@@ -1,0 +1,870 @@
+{
+  "id": 34,
+  "title": "The Nutcracker Parade Mix-Up",
+  "theme": "light",
+  "tagline": "Six wooden soldiers, one spectacularly wrong turn, and a town square full of friends ready to put things right.",
+  "setting": {
+    "name": "Hearthpine Village",
+    "description": "A snug mountain village where friends celebrate Christmas with a lantern-lit parade of hand-painted nutcracker soldiers. Frost feathers the cottage windows; market awnings wear snow caps; cocoa steam curls around the bandstand. Every year, the soldiers march from the toy shop to the square, where the friends share music, treats, and a gift swap."
+  },
+  "hook": "At the first practice, the nutcracker soldiers clack out of the toy shop in a line that makes no sense: the drummer brings up the rear, the horn player marches sideways, and the lead soldier takes a sharp turn into a stack of gingerbread boxes. Nothing is broken, but the parade order has somehow been scrambled—and the town’s Christmas celebration is only days away. A shuffled order sheet, a trail of tiny clues, and several very nervous toy-makers may explain what happened. Can the friends rebuild the formation and get six stiff-legged soldiers marching in step before the band starts playing for real?",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Hearthpine Village, where a lantern-lit parade of six hand-painted nutcracker soldiers is part of the celebration. After their first practice goes hilariously sideways, you join the toy-makers in getting the march back in order.",
+    "stakes": "The town’s Christmas parade is only days away, and the soldiers are marching every which way. If the formation stays scrambled, the celebration could be a charming muddle instead of the grand, in-step procession everyone is looking forward to.",
+    "goal": "Over five days, piece together the parade order, practise the route and signal, and help the soldiers reach the square in formation. Then celebrate Christmas with the friends who helped set things right."
+  },
+  "cast": [
+    {
+      "name": "Pip",
+      "who": "The lead nutcracker soldier wears a blue sash and silver star button, and his place is at the front of the parade."
+    },
+    {
+      "name": "Bop",
+      "who": "The nutcracker drummer carries a tiny drum and is one of the six soldiers whose formation the friends are helping prepare."
+    },
+    {
+      "name": "Tansy",
+      "who": "The ribbon-bearing nutcracker marches with a red ribbon spool and belongs in the parade’s carefully set line."
+    },
+    {
+      "name": "Clack",
+      "who": "A nutcracker soldier with a brass horn, Clack has a place in the formation the friends are piecing together."
+    },
+    {
+      "name": "Dot",
+      "who": "The lantern-bearing nutcracker is one of the six wooden marchers getting ready for Hearthpine’s Christmas parade."
+    },
+    {
+      "name": "Nib",
+      "who": "The flag-bearing nutcracker is part of the six-soldier line the friends are helping bring into step."
+    }
+  ],
+  "palette": {
+    "sky": "#A9CDE0",
+    "accent": "#B84336",
+    "glow": "#F6C96B"
+  },
+  "meter": {
+    "name": "Parade Spirit",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Brass Buttons",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "sharp-eyed-stagehand",
+      "name": "Sharp-Eyed Stagehand",
+      "ability": "Once per day, ask for a free hint on any activity; a little glint of brass always catches your eye.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who enjoy spotting details and keeping the group moving.",
+      "storyRole": "You’re the friend who spots the small details others miss, especially when a glint of brass catches your eye. That knack matters in a toyshop full of clutter and a parade full of fussy little details."
+    },
+    {
+      "id": "market-gossip-minder",
+      "name": "Market Gossip-Minder",
+      "ability": "Ask three extra NPC questions per day; somehow you always find someone with one more story.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like talking to characters and comparing accounts.",
+      "storyRole": "You’re the friend who can coax one more story from a busy market stall, then bring the group together to compare what everyone heard. Here, a friendly question can make the parade preparations feel less mysterious."
+    },
+    {
+      "id": "cocoa-break-captain",
+      "name": "Cocoa Break Captain",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Parade Spirit.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the team cheerful when a puzzle gets fiddly.",
+      "storyRole": "You’re the friend who remembers that a warm mug and a steady breath can help when a puzzle gets fiddly. Your knack keeps the group cheerful through chilly walks and wooden-soldier confusion."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting evidence and making connections.",
+      "storyRole": "You’re the friend who saves useful observations before they vanish into the cocoa steam. Your notes help everyone keep the parade details straight as the preparations unfold."
+    },
+    {
+      "id": "beat-keeper",
+      "name": "Beat Keeper",
+      "ability": "Double the Parade Spirit reward for a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy memory games and keeping time.",
+      "storyRole": "You’re the friend who taps the table when a rhythm needs holding and enjoys keeping time with the band. That steady sense of beat is handy when the soldiers have to march together."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who like exploring busy scenes and searching carefully.",
+      "storyRole": "You’re the friend who searches busy scenes carefully, letting lanternlight guide your eye past the obvious distractions. Your patience is useful among toyshop clutter and winter-market bustle."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Toy-shop owner and parade marshal",
+      "personality": "Warm, brisk, and quietly proud of every hand-painted detail; fusses over crooked collars.",
+      "speechStyle": "Calls everyone “dear heart” and punctuates advice with a gentle clap.",
+      "knowledge": "The soldiers’ established order begins with Pip, the lead, followed by Bop, the drummer, then Tansy, the ribbon bearer, followed by the remaining three in the order written on the original sheet.",
+      "secret": "She borrowed the original order sheet to protect it from a leaky roof and forgot to tell anyone where she put it.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At Bellweather Toyshop, Mara Bellweather fusses over every painted collar and greets the friends with “dear heart,” often punctuating advice with a gentle clap. The toy-shop owner is also the parade marshal, so the soldiers’ practice is very much her business.",
+      "wants": "She wants the Christmas parade to look its best and worries that a crooked collar—or a crooked march—will catch everyone’s eye.",
+      "look": {
+        "kind": "human",
+        "primary": "#B84336",
+        "secondary": "#E8C98A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "oren-pike",
+      "name": "Oren Pike",
+      "title": "Apprentice toymaker",
+      "personality": "Nervous, inventive, and deeply attached to his tiny screwdriver collection.",
+      "speechStyle": "Starts sentences with “Strictly speaking…” and ends them with an apologetic squeak.",
+      "knowledge": "He noticed the order sheet had been shuffled and remembers a note saying the original was tucked beside the old parade map.",
+      "secret": "He moved three soldiers aside to polish their boots and put them back in the wrong places.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Oren Pike is the toy-shop’s apprentice toymaker, usually found near a workbench and his treasured tiny screwdrivers. He knows the friends through the parade preparations, though his sentences tend to begin “Strictly speaking…” and end in an apologetic squeak.",
+      "wants": "He wants to do useful work for the Christmas parade and hopes his careful efforts won’t create more fuss than they fix.",
+      "look": {
+        "kind": "human",
+        "primary": "#527B63",
+        "secondary": "#D8B890",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tilda-tinsel",
+      "name": "Tilda Tinsel",
+      "title": "Market ribbon seller and costume helper",
+      "personality": "Theatrical, quick-witted, and incapable of whispering about a nice ribbon.",
+      "speechStyle": "Speaks in big declarations and gives every colour a dramatic nickname.",
+      "knowledge": "Pip is the only soldier with a blue sash and a silver star button; Tansy carries the red ribbon spool. The instrument clues on the sheet identify the other marchers.",
+      "secret": "She tied a ribbon to the wrong soldier as a prank, but the ribbon came off before the order sheet went missing.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tilda Tinsel sells ribbon on Tinsel Row and helps with parade costumes; she can turn a simple colour choice into a grand declaration. The friends cross paths with her among the market lanterns and bright rolls of ribbon.",
+      "wants": "She wants the Christmas parade to be splendidly dressed and worries that a fine ribbon might go unnoticed in all the excitement.",
+      "look": {
+        "kind": "human",
+        "primary": "#8A4A83",
+        "secondary": "#F1C1A7",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Village deer who visits the forest path",
+      "personality": "Curious, patient, and fond of stealing paper when no one is looking.",
+      "speechStyle": "Communicates with snorts, hoof taps, and one remarkably expressive ear.",
+      "knowledge": "A gust blew a paper corner towards the bandstand; the sheet had a blue ink smudge and a tiny round hole near its top edge.",
+      "secret": "He carried a scrap of the order sheet to his favourite pine tree, mistaking it for a snack wrapper.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Bramble is a village deer who visits the forest path and has watched the friends come and go there for years. Patient and curious, he answers with hoof taps, snorts, and one remarkably expressive ear.",
+      "wants": "He wants an interesting Christmas wander and seems especially hopeful when something papery might be worth investigating.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9B6848",
+        "secondary": "#E7D8BF",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    },
+    {
+      "id": "juniper-quill",
+      "name": "Juniper Quill",
+      "title": "Town archivist and mapmaker",
+      "personality": "Exacting but kind; loves a clean margin and a well-labelled drawer.",
+      "speechStyle": "Uses precise words, then adds a small, delighted “there you have it.”",
+      "knowledge": "The original parade sheet is safely tucked in the map drawer at the town hall. Its margin lists the stops in order and the soldiers’ roles.",
+      "secret": "She has been secretly making a silly illustrated version of the route, complete with a drawing of Bramble as grand marshal.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Juniper Quill is the town archivist and mapmaker, whom the friends can find among the maps and cedar drawers of the gallery. She loves a clean margin and a well-labelled drawer, then adds a delighted “there you have it.”",
+      "wants": "She wants the parade route and its records to be clear enough that everyone can follow along without a single muddled turn.",
+      "look": {
+        "kind": "elf",
+        "primary": "#456B88",
+        "secondary": "#EACB8F",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "dax-drumlin",
+      "name": "Dax Drumlin",
+      "title": "Village bandleader",
+      "personality": "Energetic, encouraging, and liable to drum on any surface within reach.",
+      "speechStyle": "Talks in rhythms: “Tap-tap, think it through!”",
+      "knowledge": "The rehearsal signal is two steady beats, a pause, then three quick beats. The parade must turn left at the lantern post and finish at the bandstand.",
+      "secret": "He has been practising on the underside of the market table, which makes the turnip stall rattle.",
+      "knowsFromDay": 4,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Dax Drumlin leads the village band through every parade rehearsal. He drums on any nearby surface and keeps spirits up with a rhythmic “Tap-tap, think it through!”",
+      "wants": "He wants the band and marchers to share a reliable cue, and worries that an uncertain beat could send the line wandering.",
+      "look": {
+        "kind": "human",
+        "primary": "#3D5269",
+        "secondary": "#D39A56",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle-Jinx",
+    "pranks": [
+      "Leaves a tiny paper crown on the most serious-looking nutcracker.",
+      "Swaps the labels on two cocoa mugs, then returns them before anyone drinks.",
+      "Adds a jaunty ribbon bow to a practice drumstick.",
+      "Places a wooden soldier facing the wall as if it is bashfully hiding."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The March That Went Sideways",
+      "zone": "cottage",
+      "locationName": "Bellweather Toyshop",
+      "ambience": "morning",
+      "event": "The toyshop windows are ferned with frost, and the workbench smells of pine shavings, beeswax, and cocoa. Mara winds the parade key; six nutcrackers clack forward, then promptly form a line that sends the drummer into a gingerbread crate and the horn player facing the broom closet. “Well,” says Mara, rescuing a cookie from a wooden boot, “they’ve certainly invented a new kind of marching.”",
+      "goal": "Find the misplaced soldiers and establish what a proper parade line needs.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Soldiers in the Sawdust",
+          "kind": "hidden",
+          "story": "The practice room is a cheerful clutter of ribbons, toy trains, paint pots, and nutcracker hats. Three soldiers have been pushed into the wrong corners, leaving little clues among the workshop mess.",
+          "instructions": "Tap each listed object when you find it. Pip, Bop and Tansy are among them. Find 3 of the 8 before time runs out.",
+          "winText": "Find at least three listed objects—ideally Pip, Bop, and Tansy—among the workshop clutter.",
+          "scale2": "For 2 players, highlight one item at the start and add extra search time.",
+          "scale6": "For 6 players, split into two search teams, add more clutter, and shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The practice room is cluttered, and finding Pip, Bop, and Tansy gives the friends their first clear look at the soldiers involved.",
+          "data": {
+            "room": "A warm toyshop workroom with frosted panes, swaying paper stars, a steaming cocoa mug, and tools scattered across the benches.",
+            "items": [
+              {
+                "name": "Pip, the blue-sashed lead soldier",
+                "asset": "nutcracker"
+              },
+              {
+                "name": "Bop, the drummer with a tiny drum",
+                "asset": "toy-soldier"
+              },
+              {
+                "name": "Tansy, the ribbon bearer",
+                "asset": "nutcracker"
+              },
+              {
+                "name": "A brass key on the workbench",
+                "asset": "key"
+              },
+              {
+                "name": "A red spool of parade ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A wooden train under a stool",
+                "asset": "train"
+              },
+              {
+                "name": "A mitten tucked in a paint box",
+                "asset": "mitten"
+              },
+              {
+                "name": "A bell beside the window",
+                "asset": "bell"
+              }
+            ],
+            "required": 3
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Lead Soldier’s Riddle",
+          "kind": "riddle",
+          "story": "Pip’s painted eyebrows have been raised in permanent suspicion. A folded note under his base contains a riddle about the one who must stand at the front.",
+          "instructions": "Type the answer: it’s a person, not a place. “The” is optional.",
+          "winText": "Solve the riddle and name the leader who must march first.",
+          "scale2": "For 2 players, reveal the hint after one incorrect answer.",
+          "scale6": "For 6 players, let each player propose one answer before the group submits.",
+          "meterReward": 8,
+          "why": "Pip’s folded note points the friends towards the lead position the formation must begin with.",
+          "data": {
+            "riddle": "I wear a sash but have no waist, I take the first step at a measured pace. I do not shout, yet all eyes see—who leads the little march for me?",
+            "answer": "lead soldier",
+            "accept": [
+              "lead soldier",
+              "the lead soldier",
+              "leader",
+              "the leader",
+              "pip",
+              "pip the lead soldier"
+            ],
+            "hint": "It is the soldier with the blue sash and silver star button."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "How Many Guards?",
+          "kind": "count",
+          "story": "A display of toy guards stands around the shop’s tiny parade arch. Some are proper nutcracker soldiers; others are look-alike toy guards in different uniforms.",
+          "instructions": "Count the nutcracker soldiers, not the toy-soldier decoys. Submit the exact number shown in the display.",
+          "winText": "Count the nutcrackers and leave the look-alike toy guards out.",
+          "scale2": "For 2 players, reduce the display to fewer figures and allow an extra count check.",
+          "scale6": "For 6 players, show a larger display and have two teams count independently.",
+          "meterReward": 7,
+          "why": "The toyshop display makes it important to tell the real nutcracker marchers from their look-alike guards.",
+          "data": {
+            "asset": "nutcracker",
+            "decoy": "toy-soldier",
+            "question": "How many nutcracker soldiers are in the display?",
+            "answer": 6
+          }
+        }
+      ],
+      "clue": "Pip is the blue-sashed lead with a silver star button. Bop carries the drum. The original order sheet is missing, but the soldiers’ roles are distinct.",
+      "twist": "A gust snatches a paper scrap from the workbench and sends it fluttering towards the market. Oren admits the order sheet was already shuffled before he tidied the soldiers. Mara insists she only borrowed the original to keep it dry—but cannot remember where she put it.",
+      "vote": {
+        "question": "Where should the friends search first for the missing original order sheet?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask around the market stalls",
+            "outcome": "Tilda checks her ribbon rolls and finds a blue ink smudge on a paper scrap.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the toyshop drawers",
+            "outcome": "The group finds a neat stack of spare buttons and one extremely offended dust bunny.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Follow Bramble’s paper trail into the forest",
+            "outcome": "Bramble offers a guilty snort and a very leafy explanation.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Sheet in Pieces",
+      "zone": "market",
+      "locationName": "Tinsel Row and the Frosted Arcade",
+      "ambience": "afternoon",
+      "event": "Market lanterns sway above Tinsel Row, where cinnamon, orange peel, and hot chocolate mingle in the cold air. Tilda spots the friends and flourishes a paper scrap like a stage curtain: “A clue! Or a shopping list for someone with very ambitious boots!” Its blue ink smudge matches the scrap Bramble carried into the forest.",
+      "recap": "At the toyshop, the soldiers marched into a gingerbread crate, and the friends learned that Pip leads while Bop carries a drum. A paper scrap fluttered towards the market as the search for the parade order began.",
+      "goal": "Use the market clues to piece together the route and match each soldier to a parade role.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Ink on the Order Sheet",
+          "kind": "cipher",
+          "story": "A note has been folded into the edge of the shuffled order sheet. It points towards the place where the original parade list was kept.",
+          "instructions": "Use the clue and cipher type to recover a short message about a location.",
+          "winText": "Decode the note to learn where the original list is stored.",
+          "scale2": "For 2 players, provide the hint immediately and allow more time.",
+          "scale6": "For 6 players, split into two decoding teams and compare answers before submitting.",
+          "meterReward": 12,
+          "why": "A folded note on the shuffled sheet may point the friends towards where the original parade list is kept.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "MAP DRAWER",
+            "hint": "Each word is written backwards: reverse the letters of every word, but keep the words in their order."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Stops Along the Route",
+          "kind": "sort",
+          "story": "Tilda remembers the parade stops from the old rehearsal: a little procession with a very particular route. The order is written in the margin of Juniper’s map, though the names have blown out of order.",
+          "instructions": "Order the parade stops: toy shop, fountain, market, bridge, then bandstand.",
+          "winText": "Arrange all five parade stops in the stated travel order.",
+          "scale2": "For 2 players, begin with the first stop fixed in place.",
+          "scale6": "For 6 players, let three players order the first half and three the second, then join the lists.",
+          "meterReward": 10,
+          "why": "Knowing the stops in order helps the friends picture how the parade travels from the toyshop towards its finish.",
+          "data": {
+            "prompt": "Put the stops in the order the parade visits them: it leaves the toy shop, visits the fountain, passes the market, crosses the bridge, and finishes at the bandstand.",
+            "items": [
+              "Toy shop",
+              "Fountain",
+              "Market",
+              "Bridge",
+              "Bandstand"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Who Marches as What?",
+          "kind": "match",
+          "story": "The sheet lists each soldier’s parade role, but the labels have slipped away from their portraits. Match each soldier to the role that belongs to them.",
+          "instructions": "Pip: blue sash and star button. Bop: drum. Tansy: ribbon. Clack: horn. Dot: lantern. Nib: flag.",
+          "winText": "Match all six soldiers with their correct parade roles.",
+          "scale2": "For 2 players, reveal two correct pairs at the start.",
+          "scale6": "For 6 players, each player can solve one pair before the group checks the whole set.",
+          "meterReward": 11,
+          "why": "Matching each soldier with a distinct parade role gives the friends a reliable way to identify the whole line.",
+          "data": {
+            "theme": "Match the nutcracker soldiers to their parade roles.",
+            "pairs": [
+              {
+                "a": "Pip, blue sash and silver star button",
+                "b": "Lead marcher"
+              },
+              {
+                "a": "Bop, tiny drum",
+                "b": "Drummer"
+              },
+              {
+                "a": "Tansy, red ribbon spool",
+                "b": "Ribbon bearer"
+              },
+              {
+                "a": "Clack, brass horn",
+                "b": "Horn player"
+              },
+              {
+                "a": "Dot, glass lantern",
+                "b": "Lantern bearer"
+              },
+              {
+                "a": "Nib, small parade flag",
+                "b": "Flag bearer"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The original order is kept in the map drawer. The established line is Pip first, then Bop, then Tansy; the remaining three are Clack, Dot, and Nib, as listed on the original sheet.",
+      "twist": "Juniper finds the original sheet tucked beside the old route map in the hall’s map drawer. A corner is missing, but the line is clear: Pip, Bop, Tansy, Clack, Dot, Nib. The sheet’s top hole and blue ink smudge match the scraps. Mara admits she borrowed it to protect it from a leak; someone else shuffled the working copy.",
+      "vote": {
+        "question": "What should the friends do with the recovered original sheet?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Copy the order neatly and return it to Juniper",
+            "outcome": "Juniper labels the copy in careful ink and pins it safely beside the map.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Carry it straight to the rehearsal yard",
+            "outcome": "Everyone guards the sheet together, though it flaps dramatically at every gust.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask Mara to keep it in her apron pocket",
+            "outcome": "The sheet is safe, but Mara has to sit very carefully through cocoa.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Line Takes Shape",
+      "zone": "hall",
+      "locationName": "Juniper’s Map Gallery",
+      "ambience": "afternoon",
+      "event": "In the town hall, strings of paper stars turn lazily in the warm draft, and the map gallery smells of cedar drawers and lemon polish. Juniper lays the recovered sheet beside a row of six soldiers. “The order is sound,” she says, “but a good march must be remembered, not merely read.”",
+      "recap": "In the market, the friends studied the sheet’s ink and worked out the stops and soldiers’ roles. Juniper then found the original sheet beside the old route map, with its line clear enough to set the formation.",
+      "goal": "Memorise the confirmed formation and prepare a clear description of the lead soldier.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Six Steps, One Formation",
+          "kind": "sequence",
+          "story": "The soldiers’ places light up one at a time as a practice signal. Repeat their growing sequence to make sure the recovered formation has stuck.",
+          "instructions": "Watch and repeat the growing sequence of parade places. Each round adds a step; complete all rounds without losing the order.",
+          "winText": "Repeat every sequence round correctly through the final marching place.",
+          "scale2": "For 2 players, use fewer rounds and a slower playback speed.",
+          "scale6": "For 6 players, take turns repeating one round each, with a slightly shorter pause between turns.",
+          "meterReward": 15,
+          "why": "Repeating the parade places helps the friends remember the formation without relying only on a written list.",
+          "data": {
+            "instrument": "ornaments",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Three Stories and a Smudge",
+          "kind": "fib",
+          "story": "Mara, Oren, and Tilda each tell how they handled the order sheet. One account cannot fit the evidence: the original has the map-drawer hole and blue ink smudge, while the sheet was found safely beside the map.",
+          "instructions": "Compare the three statements with the clues found. Submit the speaker the evidence contradicts.",
+          "winText": "Find the one statement that cannot be true.",
+          "scale2": "For 2 players, reveal the blue-smudge clue again before the statements.",
+          "scale6": "For 6 players, have each player defend one statement, then vote on the contradiction.",
+          "meterReward": 12,
+          "why": "Comparing the toy-makers’ accounts with what the friends have already learned helps clarify how the sheet was handled.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "I borrowed the original sheet to keep it dry, then tucked it beside Juniper’s map.",
+                "isLie": false
+              },
+              {
+                "name": "Oren Pike",
+                "statement": "I moved three soldiers to polish their boots, but I never touched the original sheet.",
+                "isLie": false
+              },
+              {
+                "name": "Tilda Tinsel",
+                "statement": "The original had no blue smudge or hole; I saw it freshly copied on clean paper at the market.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Tilda’s claim is contradicted by the blue ink smudge and the small hole on the recovered sheet, both of which were spotted on its scraps. Mara borrowed the original and returned it to the map drawer; Oren rearranged only the soldiers. Tilda’s earlier ribbon prank was harmless and unrelated."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Draw Pip in His Parade Finery",
+          "kind": "sketch",
+          "story": "The sheet describes Pip’s unmistakable uniform, and the toy-makers need a clear sketch for the rehearsal lineup. A little artistic flair is welcome, provided the important details survive it.",
+          "instructions": "Draw Pip, the lead nutcracker, with the order-sheet details. Details count, not drawing skill.",
+          "winText": "Draw Pip with the blue sash, silver star button, tall black hat, and wooden soldier uniform.",
+          "scale2": "For 2 players, the judge accepts three of the four listed details.",
+          "scale6": "For 6 players, each player adds one feature in turn before the group submits the sketch.",
+          "meterReward": 9,
+          "why": "A useful sketch of Pip gives the rehearsal team a vivid reference for the lead soldier’s uniform.",
+          "data": {
+            "subject": "Pip, the lead nutcracker soldier",
+            "features": [
+              "blue sash",
+              "silver star button",
+              "tall black hat",
+              "painted wooden soldier uniform"
+            ]
+          }
+        }
+      ],
+      "clue": "The correct marching order is Pip, Bop, Tansy, Clack, Dot, Nib. Mara borrowed and returned the original sheet; Oren only polished the soldiers. Tilda’s ribbon prank did not cause the shuffle.",
+      "twist": "Oren finally confesses that while polishing boots, he placed three soldiers back in the wrong order—and then straightened the working sheet without checking it. He meant to help, but the ink was smudged and the line got scrambled. Tilda’s dramatic ribbon prank was a red herring; she looks relieved and immediately offers a much larger ribbon for the lead soldier.",
+      "vote": {
+        "question": "How should the friends prepare the soldiers for tomorrow’s rehearsal?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set them in the confirmed order and label their places",
+            "outcome": "Juniper pins clear place cards beside the line, and Oren adds a careful boot-polishing checklist.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Let each soldier choose a favourite spot",
+            "outcome": "The soldiers remain politely wooden while the friends debate whether a drum has preferences.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Have Tilda give everyone matching ribbons",
+            "outcome": "The formation looks splendid, though Clack’s horn now has a bow bigger than his hat.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Drum Calls the Turn",
+      "zone": "market",
+      "locationName": "The Lantern Square Rehearsal Ground",
+      "ambience": "dusk",
+      "event": "Dusk paints the market snow peach-gold. Dax sets his drum on an upturned crate; lanterns sway above the square, and their reflections wink in the icy puddles. “Two steady beats, a pause, three quick ones,” he calls. “Then left at the lantern post—unless you fancy a parade into the pickle stall.”",
+      "recap": "Juniper’s gallery helped the friends practise the line and study what the toy-makers had to say; Oren admitted he had put some soldiers back in the wrong order. The group prepared the confirmed formation for rehearsal.",
+      "goal": "Practise the band’s cue and guide the parade through its lantern-marked turn.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Two, Pause, Three!",
+          "kind": "rhythm",
+          "story": "Dax’s drum signal tells the line when to step and when to turn. The bandleader taps a steady pattern so the nutcrackers can learn the cue.",
+          "instructions": "Tap the chant: two steady taps, a pause, then three quick taps. Repeat through the whole run.",
+          "winText": "Tap accurately on at least 12 of the 16 beats.",
+          "scale2": "For 2 players, reduce the required hits to 10 and slow the tempo.",
+          "scale6": "For 6 players, split into two tapping groups and keep the same full tempo.",
+          "meterReward": 15,
+          "why": "The soldiers need to learn Dax’s clear beat pattern so the band and marchers can act together.",
+          "data": {
+            "song": "Two steady, pause, three quick; turn by the lantern, march on through!",
+            "beats": 16,
+            "required": 12,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Turn by the Lantern",
+          "kind": "route",
+          "story": "The parade route is marked by little glowing tiles on the square. The line must leave the toy shop, turn left at the lantern post, and reach the bandstand without wandering into the pickle stall.",
+          "instructions": "Rotate or slide the tiles to link the toy shop entrance to the bandstand, passing the lantern post.",
+          "winText": "Connect the toy shop to the bandstand through the lantern post.",
+          "scale2": "For 2 players, use a smaller board and provide the first connecting tile.",
+          "scale6": "For 6 players, divide the board into two halves and join the routes before submitting.",
+          "meterReward": 14,
+          "why": "Working through the square’s route prepares the friends to guide the line past the lantern post and onward to the bandstand.",
+          "data": {
+            "gridSize": 5,
+            "from": "Toy shop entrance",
+            "to": "Bandstand, passing the lantern post"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Pack the Rehearsal Crate",
+          "kind": "mix",
+          "story": "Dax needs a tidy crate of supplies before the final rehearsal. Juniper’s note says exactly what the group should pack, though a few market treats have snuck in as temptations.",
+          "instructions": "Choose the ingredients named by the clue and leave the decoys behind. The note calls for one drum, one ribbon, and one lantern.",
+          "winText": "Select the drum, ribbon, and lantern—no more, no less.",
+          "scale2": "For 2 players, remove one tempting decoy before choosing.",
+          "scale6": "For 6 players, have each pair nominate one item and explain the clue match.",
+          "meterReward": 10,
+          "why": "Packing the right rehearsal supplies gives Dax what he needs to practise the signal and mark the lead line and turn.",
+          "data": {
+            "prompt": "Pack only the rehearsal supplies specified in the note.",
+            "clue": "Bring one drum to carry the signal, one ribbon to mark the lead line, and one lantern to mark the turn.",
+            "ingredients": [
+              {
+                "name": "Practice drum",
+                "asset": "drum",
+                "correct": true
+              },
+              {
+                "name": "Red parade ribbon",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "Guiding lantern",
+                "asset": "lantern",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon cookie",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Brass bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Wool mitten",
+                "asset": "mitten",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The rehearsal signal is two steady beats, a pause, then three quick beats. The parade turns left at the lantern post and ends at the bandstand. The order remains Pip, Bop, Tansy, Clack, Dot, Nib.",
+      "twist": "The rehearsal goes smoothly until one soldier’s hat tips over his painted eyes. The friends straighten it, tap the signal again, and the whole line makes the turn together. Dax gives the drum a proud pat; it answers with a tiny accidental “plunk.”",
+      "vote": {
+        "question": "What should lead the parade’s final rehearsal tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use Dax’s exact two-pause-three signal",
+            "outcome": "The band agrees on one clear cue, and the soldiers’ wooden feet fall into step.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Add a flourish after every turn",
+            "outcome": "The march looks grand, but the drummer nearly applauds himself mid-beat.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let the lanterns choose the pace",
+            "outcome": "The lanterns sway beautifully, though they are not especially punctual.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Perfectly Wooden Parade",
+      "zone": "hall",
+      "locationName": "Hearthpine’s Lantern-Laced Main Street",
+      "ambience": "aurora",
+      "event": "On Christmas evening, the aurora unfurls green and rose above Hearthpine, and every cottage window glows like a little square of honey. The friends set Pip, Bop, Tansy, Clack, Dot, and Nib in their proper places; Dax gives the two-steady, pause, three-quick signal. This time the line turns neatly at the lantern post and marches into the square to cheers, cocoa, and one very loud drum flourish.",
+      "recap": "At the rehearsal ground, the friends practised Dax’s two-steady, pause, three-quick signal and the turn at the lantern post. The line made the turn together, ready for the Christmas parade.",
+      "goal": "Lead the correctly ordered soldiers into the square and welcome them to the Christmas celebration.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "A Winding Way to the Square",
+          "kind": "maze",
+          "story": "Fresh snow has softened the street into a maze of low drifts, bunting, and friendly barricades. Guide the correctly ordered soldiers from the toy shop to the town square without losing the lead.",
+          "instructions": "Keep the soldiers together and reach the town square before the celebration bell rings.",
+          "winText": "Guide the parade to the town square through the snowy street maze.",
+          "scale2": "For 2 players, use a smaller maze with a wider path and more time.",
+          "scale6": "For 6 players, let players take turns steering the lead soldier, with a shorter timer.",
+          "meterReward": 15,
+          "why": "The friends must keep the parade together as it winds through the snowy street towards the square.",
+          "data": {
+            "size": 9,
+            "goalName": "Town square celebration arch",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Welcome, Marchers!",
+          "kind": "pitch",
+          "story": "The parade has reached the square, where neighbours crowd beneath garlands and windows gleam with candlelight. The bandleader asks the friends to announce the march with a little Christmas welcome.",
+          "instructions": "Welcome the nutcracker parade and its helpers: Christmas cheer, their perfect formation, one vivid detail.",
+          "winText": "Write a celebratory announcement of at least 10 words that welcomes the parade and its helpers.",
+          "scale2": "For 2 players, accept a shorter announcement of at least 7 words.",
+          "scale6": "For 6 players, invite each player to contribute one phrase to a shared announcement.",
+          "meterReward": 12,
+          "why": "A warm welcome lets the friends celebrate the marchers and the teamwork that brought them to the square.",
+          "data": {
+            "prompt": "Write a warm, joyful announcement welcoming the perfectly marching nutcracker parade to Hearthpine’s Christmas celebration.",
+            "criteria": "Must welcome the parade, celebrate the friends’ teamwork, and include festive warmth or a concrete detail such as lanterns, snow, cocoa, music, or the aurora.",
+            "minWords": 10
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Parade Check",
+          "kind": "quiz",
+          "story": "Before the final flourish, Juniper checks the lineup against the recovered clues. The friends answer together, proving the order and signals are ready for next year too.",
+          "instructions": "Answer using clues from all five days.",
+          "winText": "Answer at least four questions correctly.",
+          "scale2": "For 2 players, allow a second attempt on one missed question.",
+          "scale6": "For 6 players, assign one question to each pair and then review answers together.",
+          "meterReward": 14,
+          "why": "Reviewing the parade’s order and signal helps the friends confirm that the celebration is ready to begin.",
+          "data": {
+            "questions": [
+              {
+                "q": "Who leads the parade?",
+                "options": [
+                  "Pip, with the blue sash and silver star button",
+                  "Bop, with the drum",
+                  "Tansy, with the red ribbon",
+                  "Nib, with the flag"
+                ],
+                "answer": 0,
+                "explain": "Pip is the lead marcher, identified by the blue sash and silver star button."
+              },
+              {
+                "q": "Who marches immediately after Pip?",
+                "options": [
+                  "Clack",
+                  "Bop",
+                  "Dot",
+                  "Nib"
+                ],
+                "answer": 1,
+                "explain": "The confirmed order begins Pip, then Bop."
+              },
+              {
+                "q": "What is the correct full marching order?",
+                "options": [
+                  "Bop, Pip, Tansy, Dot, Clack, Nib",
+                  "Pip, Tansy, Bop, Clack, Dot, Nib",
+                  "Pip, Bop, Tansy, Clack, Dot, Nib",
+                  "Pip, Bop, Clack, Tansy, Nib, Dot"
+                ],
+                "answer": 2,
+                "explain": "The original sheet lists Pip, Bop, Tansy, Clack, Dot, Nib."
+              },
+              {
+                "q": "What is Dax’s drum signal?",
+                "options": [
+                  "Three quick beats, then two steady",
+                  "Two steady beats, a pause, then three quick",
+                  "One long beat followed by four slow beats",
+                  "A continuous roll until the turn"
+                ],
+                "answer": 1,
+                "explain": "The rehearsal cue is two steady beats, a pause, and three quick beats."
+              },
+              {
+                "q": "Where does the parade turn before reaching the bandstand?",
+                "options": [
+                  "At the fountain",
+                  "At the toy shop",
+                  "At the bridge",
+                  "At the lantern post"
+                ],
+                "answer": 3,
+                "explain": "The parade turns left at the lantern post."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        }
+      ],
+      "clue": "The parade’s final lineup is Pip, Bop, Tansy, Clack, Dot, Nib. Pip leads, Bop drums, and the two-steady, pause, three-quick cue guides the turn at the lantern post.",
+      "twist": "The soldiers march perfectly into the square, where the friends greet them with music and a storm of harmless paper stars. Oren gives a heartfelt apology; Mara hands him the carefully labelled copy, and Tilda ties a ribbon on the drum instead of any soldier. Bramble trots in just in time for the group photo, wearing the paper crown from the optional prankster.",
+      "vote": {
+        "question": "What should the friends do to celebrate the successful parade?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share cocoa and start the gift swap",
+            "outcome": "Mugs steam beneath the lanterns as everyone trades thoughtful little gifts and stories.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ask Dax for one more drum flourish",
+            "outcome": "The square answers with claps, laughter, and a surprised wobble from the bandstand garland.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Give Bramble the honorary grand-marshal ribbon",
+            "outcome": "Bramble accepts the ribbon, then tries to eat the paper crown instead.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the group’s Parade Spirit at 70 or higher and at least 9 Brass Buttons collected, the friends restore the correct order, rehearse the signal, and lead the nutcracker parade through Hearthpine in perfect formation. The square fills with music, cocoa steam, lanternlight, and delighted friends celebrating Christmas together.",
+    "softLoseText": "If the group finishes below 70 Parade Spirit or gathers fewer than 9 Brass Buttons, the parade still reaches the square, but the soldiers wobble into a harmless, wonderfully lopsided formation. Friends help them straighten up, share cocoa, and promise a triumphant encore next Christmas; nobody is left out of the celebration."
+  },
+  "rewards": [
+    "Blue-Sash Pip profile badge",
+    "Lantern-Post parade banner for the shared board",
+    "Wooden Soldier boot-print trail effect",
+    "Cocoa-and-cinnamon victory emote"
+  ]
+}

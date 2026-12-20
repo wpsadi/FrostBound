@@ -1,0 +1,844 @@
+{
+  "id": 8,
+  "title": "The Silent Carol Choir",
+  "theme": "light",
+  "tagline": "Five days, six missing carols, and one village that refuses to stay quiet.",
+  "setting": {
+    "name": "Willowmere Village",
+    "description": "A snowy village of crooked market stalls, a lantern-lit bandstand, an old music shop, and the friends’ rented cottage. Every Christmas Eve, the Merry Off-Keys lead the village sing-along—loudly, enthusiastically, and only sometimes in tune."
+  },
+  "hook": "On the morning of December 20, the Merry Off-Keys open their battered songbook to find every page blank; even the piano answers with a damp little thud. A single musical note has appeared on the frost of the cottage window, and a message on the door reads: “Every song has a home. Find them, and they’ll come back.” The friends follow the missing melodies through Willowmere, where music boxes remember old tunes, children hear songs in the dark, and icicles have excellent pitch. By Christmas Eve, they must restore five carols, name a brand-new one, and get the whole square singing—preferably on the same beat.",
+  "premise": {
+    "who": "You and your friends are the Merry Off-Keys, together in Willowmere for your Christmas Eve village sing-along. On December 20, your battered songbook is suddenly blank, and a note on the cottage door sends you searching for every song’s home.",
+    "stakes": "If the carols stay missing, the Christmas Eve square may have plenty of lanterns and cocoa but very little to sing. Willowmere’s most enthusiastic, occasionally off-beat tradition is counting on you.",
+    "goal": "Spend five days following the scattered melodies through Willowmere, restoring five carols and finding a name for a new one. Then bring your friends and neighbours together for the Christmas Eve sing-along."
+  },
+  "cast": [
+    {
+      "name": "Nell",
+      "who": "Nell sings with the village children’s choir and offers her own take on the puzzling backward poster."
+    },
+    {
+      "name": "Ollie",
+      "who": "Ollie is one of the village hall’s keen young listeners, ready to share what the choir has noticed."
+    },
+    {
+      "name": "Jun",
+      "who": "Jun is part of the children’s choir and knows a little about how the backward poster came to the hall."
+    }
+  ],
+  "palette": {
+    "sky": "#B8D6E8",
+    "accent": "#B84035",
+    "glow": "#F3C96A"
+  },
+  "meter": {
+    "name": "Carol Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Music Notes",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-pianist",
+      "name": "The Pianist",
+      "ability": "Once per day, play back one melody clue to reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🎹",
+      "bestFor": "Music lovers who remember every tune.",
+      "storyRole": "You're the friend who keeps melodies tucked safely in your memory, even when a tune only gets one listen. That ear could help the group make sense of Willowmere’s musical trail."
+    },
+    {
+      "id": "the-lyricist",
+      "name": "The Lyricist",
+      "ability": "Once per day, ask three extra questions of an NPC; their answers may fill in a missing lyric.",
+      "abilityKind": "chatter",
+      "emoji": "✍️",
+      "bestFor": "Word lovers who enjoy a good conversation.",
+      "storyRole": "You're the word-spinner in the friend group, always noticing a phrase that sounds almost right—or delightfully wrong. Your knack for lyrics matters when Willowmere’s songs need a little conversation to come back into focus."
+    },
+    {
+      "id": "the-hype-friend",
+      "name": "The Hype Friend",
+      "ability": "Once per day after a failed activity, take a cosy cocoa break and restore 10 Carol Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who can turn a wobble into a chorus.",
+      "storyRole": "You're the friend who can turn a missed note into a reason to pass the cocoa. When the search gets wobbly, your cheerful reset helps everyone keep singing together."
+    },
+    {
+      "id": "the-echo",
+      "name": "The Echo",
+      "ability": "Once per day, pin a private note or photo of any sound clue to the shared board so the group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "🔔",
+      "bestFor": "Listeners who catch the little details.",
+      "storyRole": "You're the careful listener who catches the small sounds others might talk over. Your knack gives the group a way to hold on to the details that make each melody memorable."
+    },
+    {
+      "id": "the-conductor",
+      "name": "The Conductor",
+      "ability": "Once per day, double the meter reward from a sequence, rhythm, or catch activity by keeping the group together on the beat.",
+      "abilityKind": "double",
+      "emoji": "🎼",
+      "bestFor": "Leaders who can bring a lively room into time.",
+      "storyRole": "You're the friend who can bring a lively room into time without squashing its fun. That steady beat matters when Willowmere’s musicians and singers need to move together."
+    },
+    {
+      "id": "the-lantern-holder",
+      "name": "The Lantern Holder",
+      "ability": "Once per day, gain 20% more time on a timed activity and reveal one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Explorers who always check the shadowy corners.",
+      "storyRole": "You're the curious friend who checks the dusky corners and remembers to bring a light. Your eye for hidden places matters as the songs lead you beyond the cosy cottage."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "bram-alder",
+      "name": "Bram Alder",
+      "title": "Keeper of Alder’s Music Shop",
+      "personality": "Tender-hearted and fussy about instrument care; dusts music boxes when nervous.",
+      "speechStyle": "Soft, old-fashioned sentences, often followed by “There, now.”",
+      "knowledge": "Knows the songbook belonged to his grandmother, who said music grows quiet when it feels forgotten. He knows who recently bought music boxes and which tunes they play.",
+      "secret": "He kept one of his grandmother’s music boxes wrapped in a flour sack because he worried the friends would think it too precious to borrow.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Behind the warm lamps and cedar shelves of Alder’s Music Shop, Bram Alder minds the instruments and his carefully dusted music boxes. He knows you through Willowmere’s music-loving circle, and his old-fashioned “There, now” makes even a fussy polish sound kindly.",
+      "wants": "Bram hopes the village’s music will keep finding listeners this Christmas, and that his shop stays a welcoming place to warm up.",
+      "look": {
+        "kind": "human",
+        "primary": "#6C4937",
+        "secondary": "#E2C27A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-bellweather",
+      "name": "Pip Bellweather",
+      "title": "Choir Captain, Age Nine",
+      "personality": "Bold, theatrical, and fiercely protective of the children’s choir.",
+      "speechStyle": "Announces everything like a stage performer; ends declarations with “Ta-da!”",
+      "knowledge": "Knows the choir poster had its notes printed backwards and that a melody drifted from the bandstand at night.",
+      "secret": "She secretly practises a dramatic solo in the broom cupboard because she is shy about singing alone.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Pip Bellweather, Choir Captain, Age Nine, leads the children’s choir from a stool that seems determined to be taller than she is. You meet her at rehearsal in Willowmere Village Hall, where every announcement gets a theatrical “Ta-da!”",
+      "wants": "Pip wants the children’s choir to feel brave, polished, and ready to shine at the Christmas sing-along.",
+      "look": {
+        "kind": "human",
+        "primary": "#C94F45",
+        "secondary": "#F0D58A",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mina-morrow",
+      "name": "Mina Morrow",
+      "title": "Lantern Tender",
+      "personality": "Practical, warm, and hard to fool; keeps spare wicks in every pocket.",
+      "speechStyle": "Dry little observations, usually beginning with “Well, now.”",
+      "knowledge": "Knows which bandstand lanterns were lit overnight and where the shadowy corners hide notes.",
+      "secret": "She borrowed a choir scarf to patch a lantern wick and has been meaning to return it.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "At Willowmere’s lantern-lit bandstand, Mina Morrow tends the lights with practical warmth and a pocketful of spare wicks. She knows you through the village’s Christmas preparations, and her “Well, now” can make a crooked lantern feel properly inspected.",
+      "wants": "Mina wants every lantern to glow steadily and everyone to enjoy the Christmas gathering without a chilly, dark corner.",
+      "look": {
+        "kind": "human",
+        "primary": "#466E5A",
+        "secondary": "#D4B46D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tansy-reed",
+      "name": "Tansy Reed",
+      "title": "Fiddle Teacher and Market Busker",
+      "personality": "Sunny, impulsive, and unable to pass a rhythm without tapping along.",
+      "speechStyle": "Quick, musical phrases; punctuates thoughts with “da-da-dum!”",
+      "knowledge": "Recognises the recovered carol rhythms and remembers that the music shop’s boxes played several familiar tunes.",
+      "secret": "She has been teaching a robin to answer her warm-up scales. It is not yet a reliable duet partner.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Tansy Reed teaches fiddle and busks among the market stalls, tapping out a beat whenever one happens to pass. You know her from Willowmere’s musical bustle; her quick, sunny phrases often end in a little “da-da-dum!”",
+      "wants": "Tansy wants the village to have plenty of music this Christmas, with room for fiddles, dancing feet, and the odd enthusiastic wobble.",
+      "look": {
+        "kind": "human",
+        "primary": "#7A4F84",
+        "secondary": "#E5B75E",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "button",
+      "name": "Button",
+      "title": "The Music Shop Robin",
+      "personality": "Curious, cheeky, and very interested in shiny things.",
+      "speechStyle": "A chirp, a head tilt, then a suspiciously accurate imitation of the last note heard.",
+      "knowledge": "Heard night music near the bandstand and can echo a short sound clue. He collects bright buttons, never song pages.",
+      "secret": "He has hidden a red button in the bandstand railing because it made a satisfying little click.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Button, the Music Shop Robin, is a cheeky little listener who tilts his head before imitating the last note he hears. He is an old friend from around the shop, where shiny things seem to attract his attention almost as reliably as a tune.",
+      "wants": "Button wants a good perch, a bright bit of sparkle to admire, and a place in the village’s musical commotion.",
+      "look": {
+        "kind": "animal",
+        "primary": "#9B6142",
+        "secondary": "#E8C789",
+        "accessory": "scarf",
+        "species": "bird"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Merry Off-Key Prankster",
+    "pranks": [
+      "Once per day, secretly replace one lyric word on the shared board with a harmless silly word, such as changing “boughs” to “noodles.”",
+      "At the Christmas Eve reveal, the group can accuse a player; if they identify the Trickster, that player sings a playful solo and the group gains 10 Carol Cheer.",
+      "If no Trickster is active, Day 5’s lyric challenge is to spot the one deliberately silly word in a sample verse."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Blank Songbook",
+      "zone": "cottage",
+      "locationName": "The Crooked-Pine Cottage",
+      "ambience": "morning",
+      "event": "Frost feathers the cottage windows, cocoa steams beside the cold piano, and the Merry Off-Keys crowd around their battered songbook. Every page is blank; when someone presses a key, the piano gives a sound like a boot landing in porridge. Outside, one clean musical note gleams on the glass, and a note on the door says, “Every song has a home.”",
+      "goal": "Search the cottage songbook room, listen closely, and follow the first musical trail.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Pencil Marks in the Margins",
+          "kind": "hidden",
+          "story": "The pages look empty until the light catches eight faint pencil marks hiding among old cocoa rings and crooked doodles. A tiny star has been drawn beside the one that looks different.",
+          "instructions": "Search the cluttered songbook room for the named objects, faint pencil marks included.",
+          "winText": "Find at least five of the eight pencil-marked objects.",
+          "scale2": "Use four marked objects and give the pair extra search time.",
+          "scale6": "Add two marked objects and divide the room into search teams.",
+          "meterReward": 10,
+          "why": "The faint pencil marks may be the only thing on these seemingly empty pages that can point the Merry Off-Keys towards their missing music.",
+          "data": {
+            "room": "A cottage music room with frosted windows, a piano bench buried in scarves, sheet music, cocoa mugs, and a wobbling candle.",
+            "items": [
+              {
+                "name": "Pencil-marked page",
+                "asset": "book"
+              },
+              {
+                "name": "Pencil-marked note",
+                "asset": "note"
+              },
+              {
+                "name": "Pencil-marked music box",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "Pencil-marked key",
+                "asset": "key"
+              },
+              {
+                "name": "Pencil-marked ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Pencil-marked bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Pencil-marked candle",
+                "asset": "candle"
+              },
+              {
+                "name": "Pencil-marked mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Hum Along, Sort Of",
+          "kind": "sequence",
+          "story": "The friends hum the first few notes of familiar carols, and the cottage’s silent piano seems to listen. The tune is more recognizable when everyone stops trying to add harmony at once.",
+          "instructions": "Repeat each growing bell pattern in order. It starts with two notes.",
+          "winText": "Repeat the growing pattern correctly through all three rounds.",
+          "scale2": "Use two rounds, with a shorter starting pattern and extra replay time.",
+          "scale6": "Have players take turns repeating each round, with the whole group allowed one shared retry.",
+          "meterReward": 10,
+          "why": "Humming together gives the silent cottage piano a chance to answer with more than its damp, porridge-like thud.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Piano’s Frozen Order",
+          "kind": "sort",
+          "story": "The piano keys are stiff with frost, but a musical clue on the window marks the order in which they will loosen. The clue shows the keys from the lowest note to the highest, like steps climbing a snowy hill.",
+          "instructions": "Arrange the named keys in the order shown by the clue, from lowest to highest, to free them. Win by placing all six keys correctly.",
+          "winText": "Place all six keys in the stated low-to-high order.",
+          "scale2": "Use four keys and allow a second attempt.",
+          "scale6": "Use six keys and have two teams compare their proposed orders before submitting.",
+          "meterReward": 8,
+          "why": "Putting the stiff keys in musical order may coax a clearer sound from the piano and help the friends follow the window’s note.",
+          "data": {
+            "prompt": "Arrange from the lowest note to the highest. The piano’s frosty clue reads: start on C and climb the white keys, one letter of the musical alphabet at a time.",
+            "items": [
+              "C key",
+              "D key",
+              "E key",
+              "F key",
+              "G key",
+              "A key"
+            ]
+          }
+        }
+      ],
+      "clue": "The pencil marks read MUSIC SHOP. The single note on the window matches the first note of a tune from an old music box.",
+      "twist": "That night, a familiar tune plays from the music shop window. Its little music box turns by itself, then stops with a shy click.",
+      "vote": {
+        "question": "Which part of Willowmere should the friends visit next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bram Alder’s music shop",
+            "outcome": "The group heads to the shop at opening time, ready to ask about the music boxes.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "The market stalls",
+            "outcome": "A brisk market stroll warms everyone up; Tansy taps a cheerful beat on a basket lid.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Stay home and rehearse",
+            "outcome": "The piano still thuds, but the friends manage a surprisingly stirring chorus over cocoa.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Tune Behind the Glass",
+      "zone": "market",
+      "locationName": "Alder’s Music Shop",
+      "ambience": "afternoon",
+      "event": "Bram Alder’s shop is warm with lamp glow and smells of cedar, old paper, and the cinnamon bun he insists is “not for customers,” despite leaving it on the counter. Music boxes crowd the windows; their little brass dancers sway as snow slides off the awning. Bram turns a key, and one box plays a tune the Merry Off-Keys know by heart.",
+      "recap": "The friends found faint pencil marks in the songbook and heard a clue in the frosted window’s note. That night, a familiar tune played from a music box in Alder’s Music Shop.",
+      "goal": "Explore Alder’s Music Shop and learn what its music boxes remember.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Music Box Match",
+          "kind": "match",
+          "story": "Each little box remembers a carol, though one has a spring that squeaks between notes. Tansy hums along while Bram polishes the glass with the corner of his apron.",
+          "instructions": "Match each music box to its uniquely named carol. Complete all eight pairs; with six players, work against a short timer.",
+          "winText": "Match all eight music boxes to their carols.",
+          "scale2": "Use six pairs and require five correct matches, with extra time.",
+          "scale6": "Use all eight pairs and set a brisk timer; split into two matching teams.",
+          "meterReward": 12,
+          "why": "Matching each music box to its familiar carol gives the friends a way to connect the shop’s tunes with the songs they are trying to restore.",
+          "data": {
+            "theme": "Bram’s music boxes and the carols they remember",
+            "pairs": [
+              {
+                "a": "Brass Robin Box",
+                "b": "The Robin’s Welcome"
+              },
+              {
+                "a": "Blue Glass Box",
+                "b": "Snowfall Waltz"
+              },
+              {
+                "a": "Tin Lantern Box",
+                "b": "Light the Winter Window"
+              },
+              {
+                "a": "Pinewood Box",
+                "b": "Evergreen Round"
+              },
+              {
+                "a": "Silver Sled Box",
+                "b": "Over the Frozen Lake"
+              },
+              {
+                "a": "Red Ribbon Box",
+                "b": "A Ribbon for December"
+              },
+              {
+                "a": "Little Drum Box",
+                "b": "March of the Toy Soldiers"
+              },
+              {
+                "a": "Cinnamon Box",
+                "b": "The Hearthside Song"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Tap the First Carol",
+          "kind": "rhythm",
+          "story": "Bram winds the brass robin box, and its familiar beat flutters through the shop. The robin outside tries to join in and gets one beat gloriously wrong.",
+          "instructions": "Tap along to the beat of “The Robin’s Welcome”.",
+          "winText": "Tap at least eight beats accurately out of ten.",
+          "scale2": "Require seven accurate taps and allow a little extra time between beats.",
+          "scale6": "Let players form a chorus line of alternating taps; the group must hit eight of ten.",
+          "meterReward": 12,
+          "why": "Keeping time with the brass robin box lets the friends hear a carol as a shared beat, not just a tune behind glass.",
+          "data": {
+            "song": "The Robin’s Welcome",
+            "beats": 10,
+            "required": 8,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Bram’s Buyer Notes",
+          "kind": "quiz",
+          "story": "Bram unfolds a ledger with floury fingerprints and careful notes about recent customers. He remembers buyers by their habits, not their hats, because “everyone owns a hat in winter.” Whenever a question makes him nervous, he polishes the nearest music box, and he admits his grandmother always said music goes quiet when it feels forgotten.",
+          "instructions": "Answer the questions using Bram’s clues and what you know so far. Three right finds two leads.",
+          "winText": "Answer at least three of four buyer questions correctly.",
+          "scale2": "Use three questions and require two correct.",
+          "scale6": "Use all four questions and let players discuss before choosing.",
+          "meterReward": 8,
+          "why": "Bram’s careful buyer notes may add useful context to the music boxes and the shop’s place in Willowmere’s musical life.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which box plays the tune that Button the robin tried to echo?",
+                "options": [
+                  "Brass Robin Box",
+                  "Blue Glass Box",
+                  "Tin Lantern Box",
+                  "Pinewood Box"
+                ],
+                "answer": 0,
+                "explain": "Button echoes the robin tune, and Bram’s Brass Robin Box plays The Robin’s Welcome."
+              },
+              {
+                "q": "What does Bram say his grandmother believed about music?",
+                "options": [
+                  "It grows louder in a snowstorm",
+                  "It goes quiet when it feels forgotten",
+                  "It belongs only in the music shop",
+                  "It sounds best played backwards"
+                ],
+                "answer": 1,
+                "explain": "Bram says his grandmother believed a song goes quiet when it feels forgotten."
+              },
+              {
+                "q": "Which box is linked to a song about a winter light?",
+                "options": [
+                  "Cinnamon Box",
+                  "Little Drum Box",
+                  "Tin Lantern Box",
+                  "Silver Sled Box"
+                ],
+                "answer": 2,
+                "explain": "The Tin Lantern Box plays Light the Winter Window."
+              },
+              {
+                "q": "What does Bram do when he feels nervous?",
+                "options": [
+                  "Polishes a music box",
+                  "Taps a piano key",
+                  "Hides a bun",
+                  "Counts the awning bells"
+                ],
+                "answer": 0,
+                "explain": "Bram fusses over the music boxes and dusts them when he is nervous."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Two carols return to the songbook. Bram says the book was his grandmother’s and always went quiet when it felt forgotten. He also remembers that an old choir poster carried the next carol’s notes—but they were printed backwards.",
+      "twist": "A poster in the village hall window flaps in the evening draft. Its notes are reversed, and beneath them someone has written: “Children know the way.”",
+      "vote": {
+        "question": "Where should the friends follow the backward notes?",
+        "options": [
+          {
+            "id": "a",
+            "label": "The village choir hall",
+            "outcome": "Pip Bellweather promises the children will help decode the poster at rehearsal.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Back to the music shop",
+            "outcome": "Bram offers another box for the journey and a cinnamon bun for “the road,” though they are staying indoors.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "The frozen lake",
+            "outcome": "The group tries singing on the ice; the echo is lovely, but Button’s reflection seems to sing late.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Choir Sings It Backwards",
+      "zone": "hall",
+      "locationName": "Willowmere Village Hall",
+      "ambience": "afternoon",
+      "event": "The village hall is bright with paper stars, damp boots, and the smell of orange peel left in someone’s coat pocket. Pip Bellweather leads the children’s choir from a stool that is clearly too tall for her, while the backward poster hangs beside the piano. When the children try their part, they all stop at the same blank note.",
+      "recap": "At the shop, the friends matched music boxes to carols, followed their rhythms, and heard Bram’s thoughts about music being forgotten. By evening, a village hall poster showed reversed notes and the message “Children know the way.”",
+      "goal": "Work with the children’s choir to make sense of the backward notes and their nighttime tune.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Backwards Notes",
+          "kind": "cipher",
+          "story": "The poster’s message has been written in reverse, as if the ink itself wanted to face the wall. Turn it around, and the words point the friends towards the place where the next melody waits.",
+          "instructions": "Decode the reversed message by reading each word’s letters from right to left. Enter the plaintext to win.",
+          "winText": "Decode the poster’s message to find where the next melody waits.",
+          "scale2": "Show a gentle hint after one attempt.",
+          "scale6": "Have two groups decode independently, then compare before submitting.",
+          "meterReward": 12,
+          "why": "Reading the poster the way it was written may turn its strange marks into a useful direction for the friends.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "FROSTED BANDSTAND",
+            "hint": "The words stay in order, but each word is spelled back to front; start every word from its last letter."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "One Claim Doesn’t Ring True",
+          "kind": "fib",
+          "story": "The children compare what they heard around the hall, each eager to offer a theory. Pip asks the friends to listen closely: one claim cannot be true if the poster was genuinely printed backwards.",
+          "instructions": "Read the four statements and identify the single lie using the backward poster clue. There is exactly one false claim.",
+          "winText": "Identify which child’s statement contradicts the backward poster.",
+          "scale2": "Reveal the earlier poster clue again before the group chooses.",
+          "scale6": "Let three players argue for each of two finalists, then vote as a group.",
+          "meterReward": 10,
+          "why": "Comparing the children’s stories against the backward poster helps the group separate a confident claim from a reliable one.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip",
+                "statement": "The poster’s notes were printed backwards.",
+                "isLie": false
+              },
+              {
+                "name": "Nell",
+                "statement": "I read the poster from left to right and it made perfect sense.",
+                "isLie": true
+              },
+              {
+                "name": "Ollie",
+                "statement": "The ink was smudged, but the notes were still on the page.",
+                "isLie": false
+              },
+              {
+                "name": "Jun",
+                "statement": "Pip told us the children had found the poster by the hall piano.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Nell’s statement is the lie: the poster’s notes were printed backwards, so reading it left to right did not make perfect sense. Pip tells the group Nell was joking about trying to read it upside down."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Where the Night Tune Went",
+          "kind": "riddle",
+          "story": "Pip’s choir gathers around the poster, and even the shy singers join in when the clue begins to rhyme. Button listens from a windowsill, giving a tiny chirp at the last word.",
+          "instructions": "Solve the riddle by typing the place named in its final line. The answer is the spot where the children heard the night music.",
+          "winText": "Name the place where the children heard the night music.",
+          "scale2": "Give the group the hint after one guess.",
+          "scale6": "Each player can offer a guess, but the group submits one final answer.",
+          "meterReward": 10,
+          "why": "The choir’s riddle puts its memory of the night music into words the friends can follow.",
+          "data": {
+            "riddle": "Where lanterns sway and icicles ring, where friends once gathered to laugh and sing; when night winds hush the village street, a drifting tune wakes frozen feet. What place is this?",
+            "answer": "frozen bandstand",
+            "accept": [
+              "frozen bandstand",
+              "bandstand",
+              "the frozen bandstand",
+              "the bandstand"
+            ],
+            "hint": "It is the place where the friends lead the Christmas Eve sing-along."
+          }
+        }
+      ],
+      "clue": "Two more carols return. The children heard music near the frozen bandstand at night, and the reversed poster confirms that is where the next trail leads.",
+      "twist": "After dusk, a faint tune drifts from the bandstand. A row of icicles answers it with a soft, chiming tinkle—then the sound stops as if someone has remembered they are supposed to be mysterious.",
+      "vote": {
+        "question": "How should the friends approach the bandstand tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring lanterns and listen for the icicle tune",
+            "outcome": "Mina Morrow lends a bundle of lanterns and checks every wick twice.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tansy to bring her fiddle",
+            "outcome": "Tansy arrives with her fiddle, three spare strings, and a tune she insists is “definitely not a polka.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Bring extra mittens for the icicles",
+            "outcome": "The group laughs, then packs mittens anyway because the bandstand is very cold.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Frozen Bandstand",
+      "zone": "lake",
+      "locationName": "The Rimeglass Bandstand",
+      "ambience": "dusk",
+      "event": "The bandstand wears a fringe of icicles, each one clear as a glass bell; they ring when the wind nudges them. Snow has drifted against the steps, and Mina’s lanterns sway from their hooks, scattering gold across the boards. Tucked beneath the music stand, the last frozen notes glitter like tiny stars.",
+      "recap": "The choir helped the friends decode the reversed poster and point their search towards the bandstand. After dusk, a faint tune drifted from there, answered by chiming icicles.",
+      "goal": "Follow the bandstand’s chimes and lantern light to find the frozen notes.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Icicle Chimes",
+          "kind": "sequence",
+          "story": "The icicles answer one another in a careful melody, but one gust keeps adding an unnecessary flourish. Mina holds the lantern steady while the friends listen for the true pattern.",
+          "instructions": "Repeat the growing chime pattern in order. It starts with three notes.",
+          "winText": "Repeat the icicle pattern correctly through all three rounds.",
+          "scale2": "Use two rounds with a two-note starting pattern and extra replay time.",
+          "scale6": "Players take turns repeating each round, with one shared retry for the group.",
+          "meterReward": 15,
+          "why": "Listening for the icicles’ true melody gives the friends a clearer sense of the tune amid the wind’s extra flourishes.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Lantern Search",
+          "kind": "hidden",
+          "story": "The wind pushes the lantern light beneath the benches, behind the railings, and into a corner where a snowman-shaped shadow appears to be wearing Mina’s hat. Four Music Notes glimmer in the places the light reaches.",
+          "instructions": "Search the cluttered bandstand for the four named Music Notes, checking the dark corners and behind the decorations. Find all four to win.",
+          "winText": "Find all four Music Notes hidden around the bandstand.",
+          "scale2": "Reveal one extra highlight and give the pair more time.",
+          "scale6": "Keep all four notes, add a short timer, and split the group into two search teams.",
+          "meterReward": 12,
+          "why": "Searching where the lantern light reaches helps the friends gather the notes glittering around the bandstand.",
+          "data": {
+            "room": "A snow-dusted bandstand with swaying lanterns, icicles, coiled ribbons, a frozen music stand, and deep shadow beneath the benches.",
+            "items": [
+              {
+                "name": "Music Note beneath the bench",
+                "asset": "note"
+              },
+              {
+                "name": "Music Note behind the music stand",
+                "asset": "note"
+              },
+              {
+                "name": "Music Note inside the wreath",
+                "asset": "note"
+              },
+              {
+                "name": "Music Note beside the lantern post",
+                "asset": "note"
+              },
+              {
+                "name": "Loose icicle",
+                "asset": "crystal"
+              },
+              {
+                "name": "Mina’s spare wick",
+                "asset": "candle"
+              }
+            ],
+            "required": 4
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Light the Way to the Songbook",
+          "kind": "route",
+          "story": "The lantern-lit entrance and the frozen songbook are connected by a tangle of walkways beneath the bandstand boards. The friends must turn the path tiles so the warm light can reach the book without circling back to the stairs.",
+          "instructions": "Rotate or slide tiles on the five-by-five grid to link the lantern-lit entrance to the frozen songbook.",
+          "winText": "Connect the lantern-lit entrance to the frozen songbook with an unbroken path.",
+          "scale2": "Use a four-by-four route and provide one pre-aligned path tile.",
+          "scale6": "Use the full five-by-five grid and divide the route-planning into two teams.",
+          "meterReward": 12,
+          "why": "Connecting the lantern-lit entrance to the frozen songbook gives the friends a path to the music waiting beneath the bandstand.",
+          "data": {
+            "gridSize": 5,
+            "from": "lantern-lit entrance",
+            "to": "frozen songbook"
+          }
+        }
+      ],
+      "clue": "Five carols are restored, and the songbook writes its final page by itself: a brand-new carol about friends. The last song has no title yet.",
+      "twist": "The new page dries with a soft golden shimmer, but its title line stays blank. Button chirps at it, then at the friends, as if this is obviously their problem.",
+      "vote": {
+        "question": "What should the friends do with the untitled carol?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask everyone to bring a title idea to the sing-along",
+            "outcome": "The group collects titles on scraps of ribbon; one says “The Ballad of the Slightly Flat Fiddle.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Button choose by chirping at the page",
+            "outcome": "Button chirps at a crumb, then at the page. The friends agree to gather more suggestions.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Call it “Untitled Carol” for now",
+            "outcome": "The songbook politely leaves the title line blank, which feels like a fair review.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Christmas Eve Sing-Along",
+      "zone": "hall",
+      "locationName": "Willowmere Lantern Square",
+      "ambience": "night",
+      "event": "Lanterns glow across the square, snow settles softly on the bandstand roof, and the village gathers in a tumble of scarves and steaming mugs. The Merry Off-Keys step up with five restored carols and one bright new page about friendship. Bram brings the old songbook, Mina checks the lanterns, and Button claims the best perch without asking.",
+      "recap": "At the bandstand, the friends followed the icicle melody, searched by lantern light, and reached the frozen songbook. Five carols returned, and a new page appeared—but its title line stayed blank.",
+      "goal": "Choose a name for the new carol and lead Willowmere in a Christmas Eve sing-along.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Name the New Carol",
+          "kind": "pitch",
+          "story": "Everyone has an idea for the new song’s title, from heartfelt to extremely specific. The blank line waits while the friends pitch their favourites to the square.",
+          "instructions": "Each player suggests a short, warm title for the new carol, then everyone votes.",
+          "winText": "Choose one title that receives three or more votes, or unanimous agreement with two players.",
+          "scale2": "Both players agree on one title.",
+          "scale6": "Each player offers one title, then the group votes; a tie is resolved with one quick final vote.",
+          "meterReward": 10,
+          "why": "Choosing a title together gives the new friendship carol a name the whole square can carry into its first sing-along.",
+          "data": {
+            "prompt": "Write a short, heartfelt title for a new Christmas carol about friendship, shared traditions, and singing together.",
+            "criteria": "Reward a concise title that feels festive, friendly, and connected to the group’s shared adventure; keep the choice welcoming and suitable for the whole village.",
+            "minWords": 5
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Who Swapped the Lyric?",
+          "kind": "fib",
+          "story": "A line in the songbook now reads, “Deck the halls with boughs of noodles.” The Merry Off-Keys giggle: the swap is harmless, but one of these three claims about the lyric is a fib.",
+          "instructions": "Use the songbook lyric and the familiar carol line to find the one false claim. The liar may not be the prankster.",
+          "winText": "Spot the one claim that gets the familiar carol line wrong.",
+          "scale2": "With two players, read the three statements together and take extra time to compare them with the lyric in the songbook.",
+          "scale6": "With six players, split into two teams of three; each team checks all three statements, then compare answers before choosing.",
+          "meterReward": 10,
+          "why": "Checking the silly lyric against the familiar carol lets the friends keep the evening’s playful surprise in perspective.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Bram",
+                "statement": "The familiar line is “Deck the halls with boughs of holly”; “noodles” is the swapped-in joke word.",
+                "isLie": false
+              },
+              {
+                "name": "Mina",
+                "statement": "The familiar line is “Deck the halls with boughs of noodles”; holly is the joke word someone swapped in.",
+                "isLie": true
+              },
+              {
+                "name": "Button",
+                "statement": "The songbook’s line has “noodles” where the familiar carol has “holly.”",
+                "isLie": false
+              }
+            ],
+            "reveal": "Mina’s claim is the lie. The familiar carol line is “Deck the halls with boughs of holly,” and the songbook’s “noodles” is the harmless lyric swap. The mystery has no real song thief: the friends’ songs return as they remember and share them together."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Lead the Square",
+          "kind": "rhythm",
+          "story": "The village answers the first note with a hundred bright voices, a few confident claps, and one wonderfully persistent off-beat tambourine. The friends lead the square through five restored carols, keeping the rhythm steady enough for everyone to join.",
+          "instructions": "Tap along to each of the five carols as the village sings.",
+          "winText": "Average at least 75% beat accuracy across all five carols.",
+          "scale2": "Use shorter patterns and allow one extra practice run.",
+          "scale6": "Players lead in pairs, one tapping and one keeping the beat; use a brisk group timer.",
+          "meterReward": 20,
+          "why": "Leading the village through the restored songs brings the friends’ five days of listening and remembering into the square.",
+          "data": {
+            "song": "The Robin’s Welcome; Snowfall Waltz; Light the Winter Window; Evergreen Round; Over the Frozen Lake",
+            "beats": 12,
+            "required": 9,
+            "bpm": 104
+          }
+        }
+      ],
+      "clue": "The mystery was never a thief taking the songs: the old songbook had gone quiet because its music was scattered, unshared, and waiting to be remembered. With five carols restored, the friends’ new song named, and the village singing together, the book’s final page fills with music.",
+      "twist": "The sing-along rolls across the square, warm as a hearth and only a little off-key. Back at the cottage, the piano plays by itself—not perfectly, but cheerfully—and Bram gives the friends the songbook to keep.",
+      "vote": {
+        "question": "How should the friends finish the Christmas Eve sing-along?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sing the new carol once more, together",
+            "outcome": "The village joins in, and the songbook’s empty spaces fill with everyone’s favourite little variations.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Invite Bram to lead a music-box encore",
+            "outcome": "Bram blushes, winds the brass robin box, and conducts the final chorus with a cinnamon bun.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let the Merry Off-Keys perform an improvised finale",
+            "outcome": "The tempo wobbles, Button chirps a high note, and the square applauds as if it was all planned.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The Merry Off-Keys restore at least five carols, choose a title for their new song, and keep Carol Cheer at 70 or higher. On Christmas Eve, the village sings together beneath the lanterns, and the piano at the cottage finally plays again.",
+    "softLoseText": "The sing-along goes gloriously off-key, the new carol gets three different titles, and the piano still joins in whenever it likes. The village loves every minute, and the friends earn the Merry Off-Keys badge for making a joyful noise together."
+  },
+  "rewards": [
+    "Music Box ornament",
+    "Singing Robin companion",
+    "Carol Keeper badge",
+    "Choir Scarf cosmetic",
+    "Golden Songbook for a perfect run"
+  ]
+}

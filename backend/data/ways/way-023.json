@@ -1,0 +1,786 @@
+{
+  "id": 23,
+  "title": "The Disappearing Wrapping Paper",
+  "theme": "light",
+  "tagline": "Five days, a dozen invisible rolls, and one very suspiciously sparkly snowshoe.",
+  "setting": {
+    "name": "Hearthpine",
+    "description": "A snug mountain village where friends gather each Christmas for a gift swap and a wrapping contest. Frost feathers the cottage windows, market lanterns sway on green cords, and every evening smells of pine, orange peel, and cocoa. This year, every roll of wrapping paper has turned invisible."
+  },
+  "hook": "On the first morning of Hearthpine’s Christmas week, the wrapping room is full of empty shelves—and the sound of paper being torn by someone nobody can see. Every roll has vanished from sight, though ribbon bows drift through the air as if tied to invisible parcels. The friends find faint sparkling traces and a note in familiar looping ink: “THE PAPER IS HERE. YOU JUST CAN’T SEE IT.” With the wrapping contest only five days away, they must uncover the spell, brew a remedy, and find out whether the paper was hidden by accident—or by a very tidy prankster.",
+  "premise": {
+    "who": "You and your friends gather in Hearthpine each Christmas for a gift swap and wrapping contest, but this year the paper has vanished from sight. With cocoa steaming and ribbon bows drifting through the wrapping room, your five-day holiday takes an unexpected turn.",
+    "stakes": "If the mystery stays unsolved, the contest could become a scramble of bare shelves and spare scarves. Even a lopsided parcel deserves better than being wrapped in a mitten.",
+    "goal": "Spend five days tracing the invisible paper’s strange effect, learning how to reveal it, and getting Hearthpine’s gifts ready for the Christmas celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B7D7E8",
+    "accent": "#B74335",
+    "glow": "#F4C96B"
+  },
+  "meter": {
+    "name": "Gathering Glow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clue",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "ink-seer",
+      "name": "Ink-Seer",
+      "ability": "Once per day, ask for a free hint on any activity; your little lens catches what ordinary eyes miss.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who love spotting patterns and solving mysteries.",
+      "storyRole": "You’re the friend who peers twice before declaring a clue ordinary, with a little lens and an eye for patterns. That knack matters when a room looks empty but may not be."
+    },
+    {
+      "id": "cocoa-diplomat",
+      "name": "Cocoa Diplomat",
+      "ability": "Ask three extra NPC questions per day; a warm mug and a good question open almost any conversation.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy talking to the village characters.",
+      "storyRole": "You’re the friend who can turn a warm mug and a kind question into a proper conversation. In a village full of Christmas preparations, that makes you especially good at getting people talking."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth-Keeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Gathering Glow.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who like keeping the whole group steady.",
+      "storyRole": "You’re the friend who remembers that a pause by the fire can steady everyone’s spirits. When the search gets chilly or the group gets flustered, your cosy courage helps keep the day moving."
+    },
+    {
+      "id": "board-curator",
+      "name": "Board Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so nobody loses the important detail.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting evidence and connecting clues.",
+      "storyRole": "You’re the group’s collector of useful little details, saving notes and snapshots before they get lost beneath mittens or cocoa cups. Your careful eye helps friends compare what they’ve found."
+    },
+    {
+      "id": "beat-keeper",
+      "name": "Beat-Keeper",
+      "ability": "Double the meter reward for sequence, rhythm, or catch activities once per day.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy musical and quick-reaction challenges.",
+      "storyRole": "You’re the friend who taps a table while thinking and somehow gets everyone keeping time. That rhythm is handy when chimes, quick catches, or a wrapping chant call for teamwork."
+    },
+    {
+      "id": "snow-scout",
+      "name": "Snow-Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like exploring rooms and following trails.",
+      "storyRole": "You’re the friend who checks the corners, follows a trail, and notices when the snow has been disturbed. Your exploring instinct matters in cluttered rooms and under a ticking clock."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marnie-bellweather",
+      "name": "Marnie Bellweather",
+      "title": "Wrapping-room steward",
+      "personality": "Meticulous, affectionate, and determined to keep every ribbon end shorter than a teacup handle.",
+      "speechStyle": "Speaks in neat lists, then adds an unexpected joke under her breath.",
+      "knowledge": "She saw the paper rolls on the shelves just before the first frost shimmer. She knows that no roll was carried out of the room.",
+      "secret": "She secretly tested a new frostproof paste on a scrap of paper, but insists it could not have caused the spell. She is right: her paste was ordinary flour paste.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Marnie Bellweather keeps the Tanglewood Wrapping Room in tidy order, trimming ribbon ends with stewardly precision. She knows you from Hearthpine’s Christmas preparations and can make a neat list sound almost like a punchline.",
+      "wants": "She wants the wrapping room ready for the gift swap, with every ribbon behaving itself and no bow longer than it needs to be.",
+      "look": {
+        "kind": "human",
+        "primary": "#B74335",
+        "secondary": "#E9C995",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thistlewick",
+      "name": "Pip Thistlewick",
+      "title": "Market lantern-mender",
+      "personality": "A cheerful tinkerer who treats every problem as a chance to improve a pulley.",
+      "speechStyle": "Adds “in a strictly scientific sense” to questionable claims.",
+      "knowledge": "He remembers the wind turning sharply at dusk on the night the paper went invisible. His lanterns were swaying hard enough to brush the market awning.",
+      "secret": "He borrowed a roll of silver ribbon without asking, then returned it before anyone noticed. It has nothing to do with the missing paper.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, lantern-mender Pip Thistlewick is usually adjusting a pulley or peering through his glasses at a sway in the cords. He knows you from the village’s Christmas bustle and describes his tinkering as being “in a strictly scientific sense.”",
+      "wants": "He wants the market lanterns shining steadily for the celebrations, despite the gusts that keep giving his pulley ideas fresh exercise.",
+      "look": {
+        "kind": "human",
+        "primary": "#4B7861",
+        "secondary": "#E5B95C",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Forest berry-picker",
+      "personality": "Patient and observant, with a habit of naming every bird she meets.",
+      "speechStyle": "Uses small, vivid comparisons: “like a beetle in a jam jar.”",
+      "knowledge": "She knows the only local berry that stays bright in winter is the blue emberberry, and its juice glows when it touches frost.",
+      "secret": "She has been gathering emberberries for a private batch of jam to enter the market fair.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Juniper Vale gathers winter berries in the forest and notices small things most people walk past; she even gives birds names. You know her from Hearthpine’s seasonal preparations, and her comparisons can make a berry sound like a beetle in a jam jar.",
+      "wants": "She wants to gather the right berries for Christmas treats and keep the forest’s winter quiet from turning into a muddle.",
+      "look": {
+        "kind": "human",
+        "primary": "#627C46",
+        "secondary": "#8B4A55",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "orlo",
+      "name": "Orlo",
+      "title": "Lake ice-sweeper",
+      "personality": "A soft-spoken snowman with a proud, wobbly sense of rhythm.",
+      "speechStyle": "Pauses for dramatic effect, even when asking for a carrot.",
+      "knowledge": "He saw a curl of invisible paper drift across the frozen lake and noticed that it shimmered whenever someone hummed a three-note chime pattern.",
+      "secret": "He practices tap-dancing after closing time and has worn a groove into the lake ice shaped exactly like a mitten.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Orlo, the lake ice-sweeper, is a soft-spoken snowman with a proud, slightly wobbly sense of rhythm. He knows you from the rink, where he pauses for dramatic effect even when asking for a carrot.",
+      "wants": "He wants the rink smooth and welcoming for the Christmas week, with enough room for a careful glide—or an ambitious dance step.",
+      "look": {
+        "kind": "snowman",
+        "primary": "#F1F5F2",
+        "secondary": "#507C90",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "tamsin-gear",
+      "name": "Tamsin Gear",
+      "title": "Clocktower printmaker",
+      "personality": "Bright, curious, and incapable of leaving a pattern unexplained.",
+      "speechStyle": "Talks quickly and calls everyone “my dear little detective.”",
+      "knowledge": "The invisible sheen matches the glow of a rare printing ink called moonblue. When warmed by frost-breath, it makes paper visible for a few heartbeats.",
+      "secret": "She devised the harmless ink charm as a surprise for the wrapping contest, but a loose draft of her recipe got caught in a lantern updraft and spread the effect to every roll.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Tamsin Gear works among the presses and ink pots in the clocktower print room, forever looking for the pattern behind a puzzle. She knows you from Hearthpine’s wrapping preparations and greets the group as “my dear little detectives.”",
+      "wants": "She wants her print room’s samples and designs ready for the contest, and hopes the village will have something lovely to wrap with.",
+      "look": {
+        "kind": "human",
+        "primary": "#435777",
+        "secondary": "#E6C97A",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Bandit",
+    "pranks": [
+      "Leave a trail of tiny ribbon bows leading to a cocoa mug with a paper moustache.",
+      "Swap the labels on two harmless, empty gift boxes and reveal the mix-up before anyone wraps them.",
+      "Place a mitten on a lantern hook with a note reading “I have chosen a new career as a chandelier.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Shelves",
+      "zone": "cottage",
+      "locationName": "The Tanglewood Wrapping Room",
+      "ambience": "morning",
+      "event": "Frost feathers the windowpanes while cocoa steam curls above the worktable, where every wrapping-paper shelf stands bare. Then a roll-shaped dent appears in the air, turns slowly, and lets out the unmistakable sound of paper being unrolled. A single ribbon bow floats past Marnie’s nose; she catches it and says, “Well. At least the bow is behaving.”",
+      "goal": "Search the wrapping room, follow its glittering trail, and find out what the empty shelves can tell you.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Room That Looks Empty",
+          "kind": "hidden",
+          "story": "Marnie points out five places where paper ought to be: a clean rectangle on a dusty shelf, a tugged ribbon spool, and a suspiciously smooth patch beneath the cutting table. The room is cluttered with scissors, tags, mugs, and half-finished decorations.",
+          "instructions": "Search the room for the six named objects. The highlighted areas are your guide; watch the timer.",
+          "winText": "Find four or more listed objects and discover a glittering trace beneath the cutting table.",
+          "scale2": "For 2 players, show one extra highlight and give 30 additional seconds.",
+          "scale6": "For 6 players, split into two search teams and add two decoy clutter objects; keep the original target list.",
+          "meterReward": 10,
+          "why": "The crowded room may hold the first visible trace of what happened, even if the paper itself is nowhere to be seen.",
+          "data": {
+            "room": "A snug wrapping room with frosted windows, hanging lanterns, a cocoa ring on the table, ribbon spools, and empty paper racks.",
+            "items": [
+              {
+                "name": "red mitten under the stool",
+                "asset": "mitten"
+              },
+              {
+                "name": "gold bell beside the scissors",
+                "asset": "bell"
+              },
+              {
+                "name": "blue snowglobe on the sill",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "paper tag caught on a lantern",
+                "asset": "tag"
+              },
+              {
+                "name": "pinecone in the cocoa saucer",
+                "asset": "pinecone"
+              },
+              {
+                "name": "glittering ribbon curl beneath the cutting table",
+                "asset": "ribbon"
+              }
+            ],
+            "required": 4
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Roll That Left a Trail",
+          "kind": "riddle",
+          "story": "A faint line of sparkles winds away from the shelves and ends at a small hollow in the snow piled outside the cottage door. Marnie insists the clue is not a footprint, because “footprints are generally less cylindrical.”",
+          "instructions": "Read the riddle and type the object it describes. Spelling variants and close synonyms are accepted.",
+          "winText": "Name what left the glittering curl behind.",
+          "scale2": "For 2 players, reveal the first line again after one wrong guess.",
+          "scale6": "For 6 players, each player may offer one guess before the group locks in an answer.",
+          "meterReward": 8,
+          "why": "A trail leading away from the shelves could reveal what the strange glitter belongs to.",
+          "data": {
+            "riddle": "I wear bright coats, yet have no sleeves; I wrap a gift and then I leave. A glitter curl is all I show—what am I, though none can see me glow?",
+            "answer": "wrapping paper",
+            "accept": [
+              "wrapping paper",
+              "gift wrap",
+              "wrapping roll",
+              "paper",
+              "the wrapping paper"
+            ],
+            "hint": "It is the thing you tear, fold, and tape around a present."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Bow Count",
+          "kind": "count",
+          "story": "The floating bows form a queue above the workbench, each bobbing as if waiting for an invisible parcel. Marnie squints at them and announces she will count them like ribbon ends: carefully, and twice.",
+          "instructions": "Count the visible red bows in the scene and enter the total. Look behind the hanging garland as well as on the table.",
+          "winText": "Count every bow to learn how many invisible rolls were stored in the room.",
+          "scale2": "For 2 players, remove four non-bow decorations from the scene.",
+          "scale6": "For 6 players, divide the scene into table, shelf, and window sections, then combine each teammate’s count.",
+          "meterReward": 7,
+          "why": "The floating bows make a curious count, and their number may help the group understand what the room once held.",
+          "data": {
+            "asset": "ribbon",
+            "decoy": "ornament",
+            "question": "How many red ribbon bows are floating or resting around the wrapping room?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "Twelve rolls are still in the cottage. Nothing was carried away: a glittering trace clings to the empty shelf edges. The shimmer briefly brightens when someone hums three clear notes.",
+      "twist": "When the friends close the wrapping-room door, a roll-shaped bulge slowly crosses the frosted window from the outside. It stops, politely taps the glass, and vanishes again.",
+      "vote": {
+        "question": "What should the group investigate first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask the market lantern-mender about last night’s gusts",
+            "outcome": "Pip promises a careful weather report and immediately unhooks one lantern to demonstrate the wind direction.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the shimmer towards the frozen lake",
+            "outcome": "The group finds a trail of tiny frost specks near the lakeside path.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give the invisible rolls names and hold a roll call",
+            "outcome": "The empty shelves answer with one polite rustle. Everyone laughs, but the plan is not especially informative.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Breath on the Breeze",
+      "zone": "lake",
+      "locationName": "The Blueglass Rink",
+      "ambience": "afternoon",
+      "event": "At the Blueglass Rink, the ice is polished to a mirror shine and little lanterns sway above the shore. Orlo shows the friends how a slow puff of warm breath makes a strange silvery outline appear on the snow—then disappears when he laughs too hard. The outline leads towards the old workshop path, and a clear three-note chime makes it glow again.",
+      "recap": "The wrapping room’s shelves were empty, though a glittering trace remained and the friends learned that twelve rolls were still in the cottage. A shimmer brightened to a three-note hum, and an odd roll-shaped bulge tapped the frosted window before vanishing.",
+      "goal": "Follow the frost-breath shimmer from the rink towards the workshop path.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Catch the Frost Flakes",
+          "kind": "catch",
+          "story": "Orlo demonstrates frost-breath by puffing at the air until the hidden shimmer shows itself. A breeze scatters bright frost flakes through the rink while torn scraps of ordinary wrapping paper tumble alongside them.",
+          "instructions": "Catch the glowing snowflakes as they fall, and avoid the torn paper scraps. Catch 12 snowflakes before the 45-second timer ends.",
+          "winText": "Catch at least 12 snowflakes without mistaking the paper scraps for frost.",
+          "scale2": "For 2 players, lower the target to 9 catches and extend the timer by 15 seconds.",
+          "scale6": "For 6 players, split into two catching teams, raise the target to 18, and shorten the timer to 40 seconds.",
+          "meterReward": 10,
+          "why": "Orlo’s demonstration depends on telling the glowing frost from scraps of ordinary paper tumbling through the air.",
+          "data": {
+            "catchItem": "snowflake",
+            "avoidItem": "letter",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Three Notes for Frost-Breath",
+          "kind": "sequence",
+          "story": "Orlo says the frost listens better when the chimes are played in a gentle pattern. He gives the chimes an encouraging nod, though they do not nod back.",
+          "instructions": "Listen to the chime pattern, then repeat it in order as it grows. Complete four rounds; the pattern begins with two chimes.",
+          "winText": "Repeat the growing pattern correctly through all four rounds.",
+          "scale2": "For 2 players, reduce the activity to three rounds.",
+          "scale6": "For 6 players, assign one player to each chime and pass the pattern around the group.",
+          "meterReward": 12,
+          "why": "The chime pattern is tied to the moments when the hidden outline becomes visible.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "A Route Through the Workshop",
+          "kind": "route",
+          "story": "The frost outlines reveal three stations along the old workshop route: the berry table, the lantern post, and a crate marked with a tiny painted bell. A few path tiles have turned in the night, and the shimmering trail is nearly lost.",
+          "instructions": "Rotate or slide tiles to link the rink gate to the old workshop crate through the marked stations.",
+          "winText": "Connect the rink gate to the workshop crate through the berry table and lantern post.",
+          "scale2": "For 2 players, use a 4-by-4 grid with one fewer blocked tile.",
+          "scale6": "For 6 players, use a 5-by-5 grid and let each pair manage one section of the route.",
+          "meterReward": 12,
+          "why": "The revealed stations offer the group a route from the rink towards the workshop and its next useful lead.",
+          "data": {
+            "gridSize": 4,
+            "from": "Blueglass Rink gate",
+            "to": "old workshop crate"
+          }
+        }
+      ],
+      "clue": "The frost-breath reveals the paper’s invisible outline, but only when a three-note chime is played. At the workshop, the group finds a bottle marked MOONBLUE INK and a pattern of tiny ink drops that leads towards Tamsin’s clocktower.",
+      "twist": "One invisible roll unspools across the rink, draws a perfect bow on the ice, and leaves behind a single glowing blue droplet.",
+      "vote": {
+        "question": "Who should be asked to explain the glowing blue ink?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Visit Tamsin at the clocktower print room",
+            "outcome": "Tamsin agrees to show the group her ink swatches and asks everyone not to touch the brass press.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Juniper about winter berries",
+            "outcome": "Juniper offers a useful berry clue and an unsolicited jam sample.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask Orlo to interrogate the chimes",
+            "outcome": "Orlo conducts a solemn interview; the chimes produce one very convincing ding.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Ink Beneath the Ice",
+      "zone": "tower",
+      "locationName": "Tamsin’s Clocktower Print Room",
+      "ambience": "dusk",
+      "event": "Tamsin’s print room smells of cedar shavings and warm metal; a little clock ticks behind a row of ink pots. She spreads glowing swatches on a table and says the invisible sheen behaves like moonblue ink, “my dear little detectives.” One swatch has the same three-note pattern the frost revealed, and a draft flutters an unfinished recipe towards the window.",
+      "recap": "At the rink, frost-breath and a three-note chime made the paper’s outline appear, and a route led towards the old workshop. There, the friends found a bottle marked MOONBLUE INK and a trail of tiny ink drops pointing towards the clocktower.",
+      "goal": "Study the clocktower’s ink samples and make sense of the patterns and notes.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Match the Ink to Its Pattern",
+          "kind": "match",
+          "story": "Tamsin explains that each ink sample makes a distinct pattern when dabbed on frosted paper. She has arranged the samples and test cards in a hurry, then insists that the neatest solution is also the prettiest.",
+          "instructions": "Drag each ink sample to the one pattern it uniquely produces. Match all six pairs.",
+          "winText": "Match all six inks with their corresponding test patterns.",
+          "scale2": "For 2 players, use four pairs instead of six.",
+          "scale6": "For 6 players, split into two teams and match three pairs each before checking the full board.",
+          "meterReward": 12,
+          "why": "Matching the ink samples to their test patterns can show which materials behave alike.",
+          "data": {
+            "theme": "Moonblue ink samples and the patterns they make on frosted test paper",
+            "pairs": [
+              {
+                "a": "moonblue ink",
+                "b": "three-note spiral"
+              },
+              {
+                "a": "berry-red ink",
+                "b": "round berry-like dots"
+              },
+              {
+                "a": "pine-green ink",
+                "b": "forked branch"
+              },
+              {
+                "a": "lantern-gold ink",
+                "b": "radiating star"
+              },
+              {
+                "a": "cocoa-brown ink",
+                "b": "stacked mug rings"
+              },
+              {
+                "a": "frost-white ink",
+                "b": "feathered frost edge"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "A Message in the Swatches",
+          "kind": "cipher",
+          "story": "A message is hidden in Tamsin’s ink test notes. The letters look backward in the reflection of the brass press, and Tamsin keeps trying to read them in a mirror with one eye closed.",
+          "instructions": "Decode the scrambled message using the clue and enter the words. The server has reversed the plaintext letter by letter.",
+          "winText": "Decode Tamsin’s swatch note to identify the paper’s magical ink.",
+          "scale2": "For 2 players, show a sample word after one incorrect attempt.",
+          "scale6": "For 6 players, let three pairs decode separately, then compare answers before submitting.",
+          "meterReward": 14,
+          "why": "Tamsin’s scrambled notes may put an important ink observation into readable words.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "MOONBLUE INK GLOWS",
+            "hint": "Read each word from its final letter to its first."
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Numbered Swatch Tests",
+          "kind": "sort",
+          "story": "Tamsin has pinned five ink swatches to a board, each numbered in the order it was tested. The written note says the number is the rule: test one first, then count upward—“not a difficult rule, but a dependable one.”",
+          "instructions": "Drag the test cards into the order indicated by their printed numbers, from lowest to highest. The labels below are shuffled for you.",
+          "winText": "Order the cards from test 1 through test 5.",
+          "scale2": "For 2 players, use four cards.",
+          "scale6": "For 6 players, give each player one card to position, then have the group check the full order together.",
+          "meterReward": 8,
+          "why": "Ordering the swatch tests gives the group a clear record of how the samples were examined.",
+          "data": {
+            "prompt": "Put the ink tests in the order they were performed: the card numbered 1 goes first, followed by 2, 3, 4, and 5.",
+            "items": [
+              "Test 1: frost-white ink",
+              "Test 2: berry-red ink",
+              "Test 3: moonblue ink",
+              "Test 4: cocoa-brown ink",
+              "Test 5: pine-green ink"
+            ]
+          }
+        }
+      ],
+      "clue": "Moonblue ink is the charm’s source. Tamsin admits she made the invisible sheen as a harmless contest surprise, but a draft scattered her test recipe through the village. The effect was never meant to cover every roll; it spread when a loose recipe sheet sailed past the cottage’s open vent.",
+      "twist": "A passing gust lifts a page from Tamsin’s notebook. It flaps once, turns invisible midair, and lands on her head with a faint blue glow.",
+      "vote": {
+        "question": "How should the group use Tamsin’s recipe tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the ingredient clue and brew a careful reveal potion",
+            "outcome": "Tamsin lends a small brass stirring spoon and writes the recipe on a board before the wind can steal it.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Try to scrape the moonblue sheen off every roll",
+            "outcome": "The group produces one very sparkly scraper and no visible paper.",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Ask Juniper to confirm the berries first",
+            "outcome": "Juniper identifies the correct winter berries and warns that ordinary red berries only make the potion taste like a boot.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Reveal-Potion Recipe",
+      "zone": "forest",
+      "locationName": "Juniper’s Emberberry Clearing",
+      "ambience": "blizzard",
+      "event": "Snow hushes the pines around Juniper’s clearing, where emberberries glow like little lamps beneath the branches. She explains that the recipe needs two handfuls of emberberries and clean snow, but ordinary red berries make the potion taste “like a boot with opinions.” The group finds Tamsin’s brass spoon buried near the trail, guarded by a scatter of harmless icy clumps.",
+      "recap": "At the clocktower, the friends identified moonblue ink as the source of the invisible sheen and learned that a draft had carried a loose recipe sheet through the cottage vent. The page’s flight ended with a faint blue glow on Tamsin’s head.",
+      "goal": "Gather the ingredients and tools needed to prepare Juniper’s reveal-potion.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Mix the Reveal-Potion",
+          "kind": "mix",
+          "story": "Juniper lays out the recipe in the snow: two measures of emberberries and one scoop of clean snow. The remaining ingredients are tempting, but one would make the brew fizzy and another would turn it the colour of old socks.",
+          "instructions": "Choose the ingredients named by Juniper’s recipe clue. Select the two correct ingredients from the six options.",
+          "winText": "Choose only the ingredients Juniper’s recipe calls for.",
+          "scale2": "For 2 players, highlight the recipe clue and remove one decoy ingredient.",
+          "scale6": "For 6 players, divide into two ingredient teams and require both to agree on the final selection.",
+          "meterReward": 13,
+          "why": "Choosing the ingredients Juniper specifies is essential before anyone attempts the reveal-potion.",
+          "data": {
+            "prompt": "Juniper’s recipe calls for the berries that glow blue in frost and a scoop of clean snow.",
+            "clue": "Use the blue-glowing emberberries, not ordinary red berries, and add clean snow. Nothing else belongs in this batch.",
+            "ingredients": [
+              {
+                "name": "emberberries",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "clean snow",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "ordinary red berries",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "cocoa powder",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "pine needles",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "lantern oil",
+                "asset": "lantern",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Find the Brass Spoon",
+          "kind": "dig",
+          "story": "A drifting snowbank swallowed Tamsin’s spoon before the recipe could be stirred. Its warm brass handle gives a faint glint beneath the surface, while icy lumps make a satisfying little clink when tapped.",
+          "instructions": "Tap the snow tiles to uncover the stirring spoon. Avoid the icy hazards, and use the glinting clues to narrow down where to dig.",
+          "winText": "Uncover the brass spoon hidden somewhere beneath the snow.",
+          "scale2": "For 2 players, use a 5-by-5 grid with only five hazards.",
+          "scale6": "For 6 players, use a 6-by-6 grid and divide rows among the group.",
+          "meterReward": 12,
+          "why": "The recipe needs Tamsin’s stirring spoon, which has disappeared beneath the clearing’s snow.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Tamsin’s brass stirring spoon",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Juniper’s Recipe Check",
+          "kind": "quiz",
+          "story": "Before the potion is stirred, Juniper quizzes the group to make sure no one has added a boot-flavoured ingredient by mistake. A little steam curls from the bowl and makes the answers appear in the air for a moment.",
+          "instructions": "Answer the four multiple-choice questions using the recipe clue and what the friends have learned so far. Get at least three answers right.",
+          "winText": "Answer three or more questions correctly and confirm the potion is ready.",
+          "scale2": "For 2 players, passRatio is lowered so two correct answers are enough.",
+          "scale6": "For 6 players, give each pair one question to solve, then combine answers.",
+          "meterReward": 10,
+          "why": "Juniper’s questions give the group a chance to check that the recipe and earlier discoveries fit together.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which ink caused the invisible sheen?",
+                "options": [
+                  "Moonblue ink",
+                  "Cocoa-brown ink",
+                  "Frost-white ink",
+                  "Pine-green ink"
+                ],
+                "answer": 0,
+                "explain": "The matching swatch and decoded message both identify moonblue ink."
+              },
+              {
+                "q": "Which berries belong in Juniper’s potion?",
+                "options": [
+                  "Ordinary red berries",
+                  "Emberberries",
+                  "Frozen cranberries",
+                  "Pine berries"
+                ],
+                "answer": 1,
+                "explain": "The recipe calls for berries that glow blue in frost: emberberries."
+              },
+              {
+                "q": "What makes the invisible paper’s outline appear?",
+                "options": [
+                  "A loud drumbeat",
+                  "A three-note chime and frost-breath",
+                  "A candle held close",
+                  "A red ribbon tied around it"
+                ],
+                "answer": 1,
+                "explain": "The group saw the outline brighten after the three-note chime and frost-breath."
+              },
+              {
+                "q": "Why did the charm spread to every roll?",
+                "options": [
+                  "A gust carried Tamsin’s loose recipe through the open vent",
+                  "Orlo tapped the ice too hard",
+                  "Juniper spilled her jam",
+                  "Marnie used too much paste"
+                ],
+                "answer": 0,
+                "explain": "Tamsin’s recipe sheet caught a draft and carried the test effect into the wrapping room."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The potion uses emberberries and clean snow. Tamsin’s stirring spoon is recovered, and the group now knows the charm spread when a gust carried her loose recipe through the cottage vent. No one deliberately stole or hid the paper.",
+      "twist": "The first potion bubble rises, forms a tiny paper hat over Juniper’s head, then pops. Juniper bows to the hat as if it has just won the contest.",
+      "vote": {
+        "question": "Where should the finished potion be used first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "At the cottage, where the paper first vanished",
+            "outcome": "The friends prepare the wrapping room and set every roll-shaped space in order.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "At the market, so the whole village can watch",
+            "outcome": "Pip sets up a safe lantern-lit demonstration space beside the stalls.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "On Orlo’s hat, just to see what happens",
+            "outcome": "The hat becomes visible, which is useful for exactly one second and extremely funny for the rest of the evening.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Great Reveal and Wrap",
+      "zone": "hall",
+      "locationName": "The Hearthpine Lantern Hall",
+      "ambience": "aurora",
+      "event": "Under swaying lanterns and a ceiling bright with aurora reflections, the friends carry the reveal-potion into Hearthpine’s festival hall. One careful stir sends a blue shimmer through the air, and every invisible roll pops back into view at once—so many that Marnie has to duck beneath a flying tube of tartan paper. Tamsin admits the charm was meant to be a playful surprise; the friends forgive her, save the good paper, and begin the wrapping contest as cocoa and laughter fill the hall.",
+      "recap": "In Juniper’s clearing, the friends prepared a reveal-potion with emberberries and clean snow and recovered Tamsin’s brass spoon. They also learned how a gust had carried the loose recipe through the cottage vent; the potion’s first bubble made a tiny paper hat.",
+      "goal": "Bring the recovered paper to the contest table and celebrate the friends’ handiwork.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Guide the Paper to the Contest Table",
+          "kind": "maze",
+          "story": "The restored rolls have scattered through the hall’s back corridors, caught between boxes, garlands, and a row of wooden gift carts. The contest table is waiting beneath the biggest lantern, with a bright star marking the destination.",
+          "instructions": "Walk the maze to guide the recovered wrapping paper to the contest table. Avoid blocked passages and reach the marked goal.",
+          "winText": "Reach the contest table with the recovered wrapping paper.",
+          "scale2": "For 2 players, use a 7-by-7 maze with fewer dead ends.",
+          "scale6": "For 6 players, use an 11-by-11 maze and let each pair guide one paper cart.",
+          "meterReward": 12,
+          "why": "The recovered rolls must reach the contest table before the hall can become a proper wrapping room again.",
+          "data": {
+            "size": 9,
+            "goalName": "lantern-lit contest table",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Toast to the Wrap",
+          "kind": "pitch",
+          "story": "Before the contest begins, every team gets a moment at the little wooden podium. Tamsin has prepared a tiny bell to signal the end of each toast, though she promises not to turn it invisible this time.",
+          "instructions": "Write a cheerful toast on why your wrapping deserves the crown. Mention friendship, a festive detail and what makes it special.",
+          "winText": "Deliver a joyful toast of at least 12 words that celebrates the team’s design and the friends who made it.",
+          "scale2": "For 2 players, a toast of at least 8 words is enough.",
+          "scale6": "For 6 players, each pair contributes one line to a shared toast of at least 18 words.",
+          "meterReward": 10,
+          "why": "A toast lets every team celebrate the design and friendship behind its parcel.",
+          "data": {
+            "prompt": "Give a cheerful toast for your wrapping design and the friends who made it. Include one festive detail and a reason your design deserves the crown.",
+            "criteria": "Warm, celebratory tone; mentions teamwork or friendship; includes a specific festive detail; gives a playful reason the design deserves the crown.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "The Wrapping Contest Beat",
+          "kind": "rhythm",
+          "story": "The contest begins with Orlo’s favourite rhythm, tapped on the table while the paper is folded, creased, and tied. Lanterns sway overhead, and every successful beat makes the recovered moonblue pattern glow more brightly.",
+          "instructions": "Tap along to Orlo’s festive wrapping chant. Hit at least 10 of the 12 beats to finish the contest in time with the music.",
+          "winText": "Tap at least 10 beats correctly and help crown the team’s wrapping champion.",
+          "scale2": "For 2 players, require 8 of the 12 beats.",
+          "scale6": "For 6 players, split into two rhythm teams and require 10 of the 12 beats together.",
+          "meterReward": 15,
+          "why": "Orlo’s festive rhythm gives the wrapping contest a lively beat to fold and tie along with.",
+          "data": {
+            "song": "Fold, crease, ribbon, bow—make the moonblue patterns glow!",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        }
+      ],
+      "clue": "The mystery is resolved: Tamsin’s harmless moonblue-ink contest charm spread when her loose recipe sheet rode a gust through the cottage vent. The potion has restored every roll, and the paper is ready for the gift swap.",
+      "twist": "Tamsin is named the “Most Apologetic Printmaker,” while the wrapping contest champion receives a paper crown that is, for once, completely visible. Orlo performs his mitten-shaped victory dance; the crown slips onto his snowman nose, and nobody has the heart to move it.",
+      "vote": {
+        "question": "How should the group finish the Christmas celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give the winning design the centre table and share the paper",
+            "outcome": "Everyone contributes a favourite sheet, and the hall fills with bright, mismatched parcels.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Hold one last round of friendly wrapping awards",
+            "outcome": "The group awards prizes for neatest bow, most daring pattern, and “best recovery from invisible paper.”",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Crown Orlo for his dance and let him choose the cocoa toppings",
+            "outcome": "Orlo chooses cinnamon, then accidentally gets a paper bow stuck to his hat. The cocoa is excellent.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends restore the wrapping paper, discover that Tamsin’s loose recipe caused the harmless invisibility charm, and celebrate together in Lantern Hall. With the Gathering Glow at 70 or more, the group’s design wins the wrapping contest and the gift swap begins beneath a ceiling of swaying lanterns.",
+    "softLoseText": "The paper returns, but the last folds and bows are a cheerful scramble. The friends still gather for the Christmas celebration, wrapping a few gifts in spare scarves and declaring every lopsided parcel a new design style."
+  },
+  "rewards": [
+    "Moonblue Shimmer wrapping-paper pattern",
+    "Lantern Hall paper-crown headwear",
+    "Tanglewood Ribbon Curl backpack charm",
+    "Orlo’s Mitten-Step dance emote"
+  ]
+}

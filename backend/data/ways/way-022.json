@@ -1,0 +1,828 @@
+{
+  "id": 22,
+  "title": "The Stalled Midnight Clock",
+  "theme": "light",
+  "tagline": "Five days, a handful of friends, and one very punctual clock that has forgotten how to be punctual.",
+  "setting": {
+    "name": "Bellweather Workshop",
+    "description": "A snug workshop tucked above the village square, where friends gather each Christmas to mend toys, share cocoa, and set the old communal clock for the holiday countdown. Frost feathers the windows, pine garlands tick softly against the beams, and every lantern seems to sway in time with the clock—until the ticking stops."
+  },
+  "hook": "On the first evening of Bellweather’s Christmas gathering, the great workshop clock gives one lonely clunk and falls silent. Its stopped hands leave the friends’ carefully planned celebration in cheerful disarray: the oven is early, the carolers are late, and someone has put a party hat on the clock’s minute hand. The clock’s little glowstone is missing, and its gears have been disturbed—but the repair crew all insist they were nowhere near it. Follow the clues, reunite the scattered parts, and get the countdown chiming before the friends’ Christmas party begins.",
+  "premise": {
+    "who": "You and your friends gather at Bellweather Workshop each Christmas to mend toys, share cocoa, and prepare the old communal clock for the holiday countdown. Then its sudden clunk leaves the party plans—and one paper hat—stuck in time.",
+    "stakes": "Without the clock’s glowstone and working gears, the countdown may miss the friends’ Christmas party. Even if the clock stays quiet, the cocoa can only distract everyone for so long.",
+    "goal": "Over five days, follow the workshop clues, bring the scattered clock parts together, and restore the countdown. Keep the investigation friendly enough that your Christmas gathering still feels like a celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D5E8",
+    "accent": "#B74435",
+    "glow": "#FFD982"
+  },
+  "meter": {
+    "name": "Gathering Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Tick-Tokens",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "clock-whisperer",
+      "name": "Clock Whisperer",
+      "ability": "Once per day, ask the clockwork for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🕰️",
+      "bestFor": "Players who enjoy spotting patterns and nudging the group along.",
+      "storyRole": "You’re the friend who notices patterns in the workshop’s little ticks and pauses. That knack matters when the clock’s own workings may help you find your next lead."
+    },
+    {
+      "id": "workshop-greeter",
+      "name": "Workshop Greeter",
+      "ability": "Once per day, charm the workshop crew into answering three extra NPC questions.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like interviewing everyone and collecting context.",
+      "storyRole": "You’re the group’s warm conversational spark, able to put the workshop crew at ease. A friendly question can coax useful context from a room full of busy hands."
+    },
+    {
+      "id": "cocoa-breakkeeper",
+      "name": "Cocoa Breakkeeper",
+      "ability": "Once per day, call a cosy break that restores 10 Gathering Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to steady the group after a tricky puzzle.",
+      "storyRole": "You’re the friend who knows a puzzle goes better when everyone has a warm mug and a moment to breathe. Your cosy breaks help keep the Christmas gathering cheerful."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping evidence organised for later.",
+      "storyRole": "You’re the group’s careful keeper of notes and snapshots, making sure small details don’t vanish under cocoa rings. Your tidy board helps friends compare what they’ve found."
+    },
+    {
+      "id": "chime-conductor",
+      "name": "Chime Conductor",
+      "ability": "Once per day, double the meter reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🎶",
+      "bestFor": "Players who enjoy musical timing and memory challenges.",
+      "storyRole": "You’re the friend who can keep a tune in your head and a beat in your mittens. That musical ear suits the workshop’s bells, rhythms, and holiday chimes."
+    },
+    {
+      "id": "shelf-scout",
+      "name": "Shelf Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players with a sharp eye for tiny things tucked in busy scenes.",
+      "storyRole": "You’re the sharp-eyed friend who checks the crowded corners and toy-shelf nooks. In a workshop full of tiny parts and busy decorations, your patience pays off."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellwether",
+      "name": "Mara Bellwether",
+      "title": "Workshop host and clock caretaker",
+      "personality": "Warm, brisk, and fond of assigning jobs with a wooden spoon in hand.",
+      "speechStyle": "Calls everyone 'dear gear' and punctuates instructions with a decisive spoon tap.",
+      "knowledge": "Knows the clock’s proper repair order and that its glowstone makes the hands visible in winter dusk.",
+      "secret": "She borrowed the clock’s brass key last week to tighten a squeaky cupboard, then returned it to the wrong hook.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Wooden spoon in hand, Mara Bellwether hosts the Christmas gathering and keeps the workshop clock; her brisk instructions come with a decisive tap. You meet her at the lamplit workbench.",
+      "wants": "She wants the crew and their Christmas plans running smoothly, preferably without anyone turning the clock into a hat stand.",
+      "look": {
+        "kind": "human",
+        "primary": "#B74435",
+        "secondary": "#E9C78A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-brindle",
+      "name": "Pip Brindle",
+      "title": "Apprentice toymaker",
+      "personality": "Nervous, inventive, and far too proud of his tiny screwdriver collection.",
+      "speechStyle": "Speaks in quick bursts, often ending with, 'Technically, that was a test.'",
+      "knowledge": "Saw a line of glittering dust leading from the clock towards the toy shelves on Day 2.",
+      "secret": "He made a miniature clockwork bird as a gift and hid it in the toy shelves without telling anyone.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Pip Brindle is the workshop’s apprentice toymaker, usually within arm’s reach of his tiny screwdriver collection. You’ll find him among the crew, speaking in quick bursts and finishing, “Technically, that was a test.”",
+      "wants": "He wants to prove his clever little inventions are useful and not merely an excuse to bring more screwdrivers.",
+      "look": {
+        "kind": "human",
+        "primary": "#527C68",
+        "secondary": "#E6B64C",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "tamsin-tock",
+      "name": "Tamsin Tock",
+      "title": "Clock repairer",
+      "personality": "Exacting but kind; she treats every screw as if it has a proper name.",
+      "speechStyle": "Measured and precise, with a tiny bell-like 'quite right' when pleased.",
+      "knowledge": "The glowstone sits behind the faceplate; without it, the hands cannot catch the light. The smallest gears are kept in toy tins.",
+      "secret": "She tested a gear arrangement before the clock stopped, but never removed a gear from the mechanism.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Clock repairer Tamsin Tock treats every screw as though it has a proper name and offers a tiny, bell-like “quite right” when pleased. She joins you at the clock for the workshop’s careful repair work.",
+      "wants": "She wants the clock restored neatly and safely, with every part fitted in its proper order.",
+      "look": {
+        "kind": "human",
+        "primary": "#485A76",
+        "secondary": "#D6C7B1",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Toy-shelf keeper",
+      "personality": "Cheerful, observant, and a champion at finding things people are holding.",
+      "speechStyle": "Uses playful comparisons: 'That’s as hidden as a mitten on a snowman.'",
+      "knowledge": "On Day 4 she remembers which shelf tin made a suspicious little jingle when she dusted it.",
+      "secret": "She wrapped the glowstone in a scrap of red ribbon to keep it from scratching a toy, then forgot which toy she put it beside.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Juniper Vale keeps the toy shelves and spots what others miss—even when they’re holding it. Up in the gallery she ranks hiding places from “obvious” to “a mitten on a snowman.”",
+      "wants": "She wants the shelves ready for Christmas and every toy to have a snug, sensible place.",
+      "look": {
+        "kind": "elf",
+        "primary": "#547A55",
+        "secondary": "#E8D1A1",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "odo-crumb",
+      "name": "Odo Crumb",
+      "title": "Market baker and cocoa supplier",
+      "personality": "Good-natured, distractible, and never more than three steps from a pastry.",
+      "speechStyle": "Offers culinary metaphors for everything: 'A clue needs a pinch of patience.'",
+      "knowledge": "He carried a tray past the workshop door just before the clock stopped and heard a soft rattle, not a crash.",
+      "secret": "He has been hiding extra cinnamon cookies in the workshop’s empty flour tin.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Market baker and cocoa supplier Odo Crumb is rarely more than three steps from a pastry. He knows you through the Christmas gathering and offers advice like, “A clue needs a pinch of patience.”",
+      "wants": "He wants everyone well-fed and warmed up, with enough cocoa to make any long workshop evening feel shorter.",
+      "look": {
+        "kind": "human",
+        "primary": "#8B543D",
+        "secondary": "#F0D7A4",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "click",
+      "name": "Click",
+      "title": "Mara’s wind-up robin",
+      "personality": "Curious, nosy, and incapable of whispering.",
+      "speechStyle": "Repeats short phrases in a bright chirp: 'Tick-tick! No crash!'",
+      "knowledge": "Click was perched near the clock when it stopped and heard its final chime, then saw Juniper carrying a ribbon-wrapped bundle towards the toy shelves.",
+      "secret": "Click sometimes repeats things out of order, which makes perfectly innocent conversations sound suspicious.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Click is Mara’s wind-up robin, a curious little chatterbox perched near the workshop’s busiest corners; it repeats bright snippets like “Tick-tick!” at full volume and needs winding at the worst possible moments.",
+      "wants": "Click seems keen to join the Christmas bustle and chirp along whenever a room falls quiet.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#C78B3A",
+        "secondary": "#4F7767",
+        "accessory": "none"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Jester",
+    "pranks": [
+      "Secretly swaps one player’s cocoa mug for a clean mug wearing a tiny paper moustache.",
+      "Adds a single jingle bell to a harmless object, so it jingles whenever someone moves it.",
+      "Leaves a friendly note on the board reading, 'The clock says you look very punctual.'"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Clunk at Supper",
+      "zone": "cottage",
+      "locationName": "Mara’s Lamplit Workshop",
+      "ambience": "dusk",
+      "event": "Cocoa steam curls towards the rafters as the workshop clock gives a cheerful tick, a stubborn tick, and then one enormous clunk. Its hands stop just before seven; every lantern in the room seems to sway once, as if startled. Mara lifts the faceplate and finds the little glowstone gone, while a paper party hat slowly slides off the minute hand.",
+      "goal": "Inspect the silent clock, gather its first clues, and start the Christmas investigation together.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Clock’s Little Riddle",
+          "kind": "riddle",
+          "story": "A rhyme is scratched into the clock’s wooden casing, right beside a smear of glittering dust. Mara insists the answer will tell the friends what the dark clock is missing.",
+          "instructions": "Read the riddle and type the one- or two-word answer. The clue points to something that gives the clock face its glow.",
+          "winText": "Solve the riddle and add the first Tick-Token to the shared board.",
+          "scale2": "For 2 players, reveal the final line of the riddle after one minute.",
+          "scale6": "For 6 players, split into two teams and let each team propose one answer before the group chooses.",
+          "meterReward": 10,
+          "why": "The rhyme on the clock’s wooden casing may name what the dark clock needs to shine again.",
+          "data": {
+            "riddle": "I’m not the sun, yet I lend it a face; / I hide in the clock and brighten its place. / Take me away and the hands lose their gleam— / What little stone lights up the dream?",
+            "answer": "glowstone",
+            "accept": [
+              "glowstone",
+              "the glowstone",
+              "glowing stone",
+              "lightstone",
+              "glow stone"
+            ],
+            "hint": "It is a small shining stone, not a lamp or candle."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Note in Icy Code",
+          "kind": "cipher",
+          "story": "A folded note is wedged behind the faceplate, its ink blurred by cold. The letters point to a place rather than a person.",
+          "instructions": "Each letter is shifted three forward (A became D). Step back three and type the words to see where to look.",
+          "winText": "Decode the note and place its location clue on the shared board.",
+          "scale2": "For 2 players, provide the first decoded letter as a nudge.",
+          "scale6": "For 6 players, split into three pairs and compare decoded words before submitting.",
+          "meterReward": 12,
+          "why": "A cold-blurred note behind the faceplate points the friends towards their next place to look.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "TOY SHELVES",
+            "hint": "Move each coded letter three steps backward in the alphabet (D becomes A); the message names a place."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Last Three Chimes",
+          "kind": "sequence",
+          "story": "Click the wind-up robin hops onto the clock ledge and chirps the final chime pattern it heard before the silence. A row of tiny bells quivers in answer.",
+          "instructions": "Listen to the growing bell pattern and repeat it in the same order. Complete 3 rounds, beginning with a 2-bell pattern.",
+          "winText": "Repeat all three patterns correctly to earn a chime clue.",
+          "scale2": "For 2 players, begin with a one-bell pattern and replay each sequence once.",
+          "scale6": "For 6 players, make two teams of three; each team takes turns repeating a round.",
+          "meterReward": 10,
+          "why": "Click’s remembered bell pattern offers a sound from the moments before the clock fell silent.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 3,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The clock stopped quietly, without a crash. The glowstone is missing, and a note points towards the toy shelves.",
+      "twist": "Tamsin opens the clock and finds the brass key is missing too. Mara admits she borrowed it recently, but says she returned it; three people suddenly become very interested in their cocoa.",
+      "vote": {
+        "question": "How should the friends spend the evening before tomorrow’s inspection?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to retrace the key’s journey",
+            "outcome": "Mara remembers the wrong hook and pins a sketch of it to the board.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the workshop floor together",
+            "outcome": "The group finds a party-hat pom-pom and one very innocent screw.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Accuse the party hat",
+            "outcome": "The hat is interviewed at length; it offers no useful answers.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Behind the Faceplate",
+      "zone": "tower",
+      "locationName": "The Clock Loft",
+      "ambience": "morning",
+      "event": "Morning light makes the frost on the loft windows look like fern leaves, and the clock’s open face reveals a nest of carefully numbered gears. Two empty sockets sit beside a little tray of lint-free cloths; nothing looks smashed or forced. Tamsin taps the rim and says, 'A careful removal, quite right,' while a tiny fleck of red ribbon catches on one tooth.",
+      "recap": "At supper, the clock gave one great clunk, its glowstone was found missing, and a note directed you towards the toy shelves. The first chimes offered another detail, while a missing brass key left the repair crew eager to explain themselves.",
+      "goal": "Inspect the clock loft and piece together how its parts fit before deciding where to search next.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Tools in the Loft",
+          "kind": "hidden",
+          "story": "Before anyone can repair the clock, the crew needs the small tools and labels scattered around the loft. There is a suspicious amount of ribbon among the ordinary workshop clutter.",
+          "instructions": "Search the room and find the listed objects. Find at least 7 of the 9 items to complete the inspection.",
+          "winText": "Find seven or more objects and record the red ribbon as a clue.",
+          "scale2": "For 2 players, highlight one item and leave the room open for an extra 20 seconds.",
+          "scale6": "For 6 players, split into three pairs and search separate corners against a shorter timer.",
+          "meterReward": 12,
+          "why": "The loft’s scattered tools and workshop clutter need a careful look before the clock can be understood.",
+          "data": {
+            "room": "The clock loft, with open gear trays, a frosted round window, hanging lanterns, folded blankets, and a workbench dusted with brass filings.",
+            "items": [
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "small gear",
+                "asset": "gear"
+              },
+              {
+                "name": "red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "repair note",
+                "asset": "note"
+              },
+              {
+                "name": "wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "blue mug",
+                "asset": "mug"
+              },
+              {
+                "name": "toy train",
+                "asset": "train"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Which Gear Goes Where?",
+          "kind": "match",
+          "story": "Tamsin lays recovered gears beside the clock’s labelled parts diagram. Each gear has one unmistakable job, though Pip has helpfully labelled one tin 'probably important.'",
+          "instructions": "Match each part to the component it turns. Drag each left-side part to its uniquely named right-side function.",
+          "winText": "Make all five correct matches to learn what the missing gears controlled.",
+          "scale2": "For 2 players, show two matches at a time and keep completed pairs visible.",
+          "scale6": "For 6 players, form three pairs; each pair solves a separate set, then combine the results.",
+          "meterReward": 12,
+          "why": "Matching each gear to its job will make the clock’s open mechanism easier to read.",
+          "data": {
+            "theme": "Clock parts and their jobs",
+            "pairs": [
+              {
+                "a": "minute gear",
+                "b": "minute hand"
+              },
+              {
+                "a": "hour gear",
+                "b": "hour hand"
+              },
+              {
+                "a": "chime gear",
+                "b": "bell striker"
+              },
+              {
+                "a": "escapement wheel",
+                "b": "steady tick"
+              },
+              {
+                "a": "glowstone",
+                "b": "lit clock face"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Clockwork Questions",
+          "kind": "quiz",
+          "story": "A repair card inside the clock answers some questions, while Tamsin fills in the rest. Odo pops up the stairs with cocoa to say that, passing the door as the clock stopped, he heard only a soft rattle—no crash. Click chirps from the window whenever someone says 'tick.'",
+          "instructions": "Answer four questions using the repair card and workshop clues. Pass three to win the crew’s trust.",
+          "winText": "Answer at least three questions correctly and add the mechanism notes to the board.",
+          "scale2": "For 2 players, remove one incorrect option from every question.",
+          "scale6": "For 6 players, have two teams answer separately; compare answers before locking them in.",
+          "meterReward": 10,
+          "why": "The repair card and workshop memories can help separate what the crew knows from what is still uncertain.",
+          "data": {
+            "questions": [
+              {
+                "q": "What was missing from the clock face?",
+                "options": [
+                  "A glowstone",
+                  "A candle",
+                  "A brass bell",
+                  "A pinecone"
+                ],
+                "answer": 0,
+                "explain": "The riddle and the empty place behind the faceplate point to the glowstone."
+              },
+              {
+                "q": "What did Odo hear as he passed the door when the clock stopped?",
+                "options": [
+                  "A loud crash",
+                  "A soft rattle",
+                  "A door slam",
+                  "A sneeze"
+                ],
+                "answer": 1,
+                "explain": "Odo heard a soft rattle, supporting careful handling rather than a breakage."
+              },
+              {
+                "q": "Where did the decoded note direct the friends?",
+                "options": [
+                  "The lake",
+                  "The market ovens",
+                  "The toy shelves",
+                  "The cottage chimney"
+                ],
+                "answer": 2,
+                "explain": "The decoded message reads TOY SHELVES."
+              },
+              {
+                "q": "What does the escapement wheel help produce?",
+                "options": [
+                  "A steady tick",
+                  "A brighter flame",
+                  "A longer ribbon",
+                  "A louder cocoa spoon"
+                ],
+                "answer": 0,
+                "explain": "The escapement regulates the mechanism’s steady ticking."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The clock was handled carefully. The red ribbon and the decoded note both point towards the toy shelves, where the missing parts may have been set aside rather than lost.",
+      "twist": "Tamsin finds that the missing gears were removed in a deliberate sequence, but the repair log is damp and its last line has run into a blue smudge. Pip declares this 'technically a very suspicious smudge.'",
+      "vote": {
+        "question": "What should the group do with the evidence from the loft?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pin the ribbon and decoded note together",
+            "outcome": "The matching direction and red thread make the toy shelves the strongest lead.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tamsin to lead a careful teardown",
+            "outcome": "Tamsin marks each gear socket without disturbing the remaining mechanism.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Make a tiny evidence hat for Click",
+            "outcome": "Click looks very official, though the hat keeps sliding over its beak.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Half a Tick Returns",
+      "zone": "hall",
+      "locationName": "The Gear-Setting Gallery",
+      "ambience": "afternoon",
+      "event": "The friends gather beneath the gallery’s pine garlands, where the workshop instructions are pinned beside a kettle steaming gently on a stool. Following the correct order, they fit a pair of gears and the clock manages one proud tick. Then it stops again—half the mechanism is awake, and the other half is waiting for parts hidden somewhere in the workshop.",
+      "recap": "In the loft, you found signs of careful handling and followed the decoded note towards the toy shelves. Tamsin discovered the missing gears had been removed in sequence, though a damp repair log left its last line unreadable.",
+      "goal": "Use the repair instructions to restore part of the clock and continue the friendly search for its missing pieces.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Repair Steps, In Order",
+          "kind": "sort",
+          "story": "Tamsin reads the repair steps aloud while Pip arranges them upside down for 'a more challenging perspective.' The instructions are clear enough to set the order correctly.",
+          "instructions": "Order the steps: open the faceplate, seat the hour gear, seat the minute gear, fit the escapement, test the tick.",
+          "winText": "Put all five steps in order to safely restore half the mechanism.",
+          "scale2": "For 2 players, show the first step already placed and give a 30-second extension.",
+          "scale6": "For 6 players, split into two teams; each team orders a copy and the group checks both.",
+          "meterReward": 12,
+          "why": "The workshop’s repair order gives the group a safe way to set the clock’s parts in place.",
+          "data": {
+            "prompt": "Order these steps exactly as Mara’s repair card describes: first open the faceplate, then seat the hour gear, then the minute gear, then fit the escapement, and finally test the tick.",
+            "items": [
+              "Open the faceplate",
+              "Seat the hour gear",
+              "Seat the minute gear",
+              "Fit the escapement",
+              "Test the tick"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Gears Under the Snow",
+          "kind": "dig",
+          "story": "A draft has blown a dusting of soft snow through the open loading hatch and across the gallery floor. Tamsin spots two gear-shaped impressions beneath the powder.",
+          "instructions": "Tap tiles on the 6-by-6 snowy floor to find where the two gears landed. Avoid the icy packing fluff.",
+          "winText": "Find the gear pair before using all your safe searches.",
+          "scale2": "For 2 players, reduce the grid to 5 by 5 and lower the hazards to 4.",
+          "scale6": "For 6 players, use a 7-by-7 grid with 8 hazards and let teams search different sections.",
+          "meterReward": 14,
+          "why": "Snow has drifted across the gallery floor, where dropped pieces may be waiting beneath the powder.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "gear",
+            "treasureName": "two missing clock gears",
+            "hazards": 6
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "One Claim Doesn’t Fit",
+          "kind": "fib",
+          "story": "With the repair card restored, the crew compares what each suspect says about fitting the gears. One boast contradicts the written instructions—and the contradiction is a little too tidy.",
+          "instructions": "Read the three statements and identify the single lie using the repair order: hour gear, minute gear, escapement, then test.",
+          "winText": "Pick the one statement that cannot be true and explain the contradiction.",
+          "scale2": "For 2 players, reveal the repair order beside the statements.",
+          "scale6": "For 6 players, have each pair choose a statement, then agree on one answer together.",
+          "meterReward": 14,
+          "why": "Comparing the crew’s claims with the repair card can keep a muddled explanation from sending the search astray.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "I opened the faceplate before anyone touched a gear.",
+                "isLie": false
+              },
+              {
+                "name": "Pip",
+                "statement": "I fitted the minute gear before the hour gear, just as the card says.",
+                "isLie": true
+              },
+              {
+                "name": "Tamsin",
+                "statement": "The escapement goes in after both hand gears and before the test.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip is the liar: the repair card says the hour gear goes in before the minute gear, not the other way around. This proves he misstated the procedure, but not that he stole anything; he has been helping test the mechanism and got flustered."
+          }
+        }
+      ],
+      "clue": "The instructions establish the real order: hour gear, minute gear, escapement, test. Pip’s lie is a nervous mistake about the repair procedure, not proof of theft.",
+      "twist": "The clock gives a second tick, then a little burp of dust. Click chirps, 'Tick-tick! Ribbon!' and flutters towards the toy shelves before anyone can ask what it means.",
+      "vote": {
+        "question": "How should the friends treat Pip’s false claim?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask him what he was trying to repair",
+            "outcome": "Pip admits he tested his tiny clockwork bird nearby and promises to explain the toy shelf mystery.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Use the repair card and continue",
+            "outcome": "The group keeps the work careful and the investigation friendly.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give Pip a ceremonial 'probably important' label",
+            "outcome": "He wears it proudly until he notices it is stuck to his sleeve.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Toy-Shelf Jingle",
+      "zone": "hall",
+      "locationName": "Juniper’s Toy-Shelf Gallery",
+      "ambience": "dusk",
+      "event": "The toy shelves rise nearly to the gallery ceiling, crowded with painted trains, sleepy teddy bears, and nutcrackers wearing crooked scarves. Juniper dusts a row of tins and one gives a soft, familiar rattle; a red ribbon peeks from behind a toy bird. Nobody gasps until the bird chirps, 'Not me! Probably!'",
+      "recap": "You ordered the repair steps, searched the snowy gallery, and saw the clock manage a second tick before stopping again. Click then fluttered towards the toy shelves, where the next part of the search awaits.",
+      "goal": "Search Juniper’s toy-shelf gallery, gather the scattered pieces, and prepare a clear route back to the repair bench.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Tiny Gears Among the Toys",
+          "kind": "count",
+          "story": "The toy shelves are a delightful jumble of wooden parts, spare buttons, and holiday decorations, with small clock gears tucked between them. Juniper challenges everyone to count only the gears, not the buttons.",
+          "instructions": "Count the tiny gear pieces in the scene while ignoring the buttons. Select the total you see.",
+          "winText": "The group’s gear count is right, revealing which shelf tin holds the wrapped object.",
+          "scale2": "For 2 players, show the shelf in two zoomed sections and allow a second look.",
+          "scale6": "For 6 players, divide the shelves into three sections and combine each team’s count; shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The crowded shelves hold small clock parts among toy wheels and decorations, so the group needs a careful count.",
+          "data": {
+            "asset": "gear",
+            "decoy": "button",
+            "question": "How many tiny clock gears are tucked among the toy parts?",
+            "answer": 12
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Glowstone’s Safe Nest",
+          "kind": "mix",
+          "story": "Juniper remembers wrapping the glowstone to stop it scratching a toy. The note beside the shelf says to cushion it with soft cloth, keep it dry, and tie the bundle with red ribbon.",
+          "instructions": "Pick the three materials that meet every part of the note: soft cushioning, dry, and a red tie.",
+          "winText": "Select the three materials that satisfy every part of Juniper’s note.",
+          "scale2": "For 2 players, remove one incorrect ingredient from the list.",
+          "scale6": "For 6 players, split into two teams and require both to agree on the same three choices.",
+          "meterReward": 12,
+          "why": "The bundle’s safe materials matter for understanding how the delicate glowstone can be protected.",
+          "data": {
+            "prompt": "Choose exactly three materials: something soft to cushion the stone, something dry to sleeve it, and a red tie to hold the bundle.",
+            "clue": "Juniper’s note reads: 'Soft first, dry next, red ribbon last. No wet paste, no metal wrap, and no crumbs.'",
+            "ingredients": [
+              {
+                "name": "felt",
+                "asset": "scarf",
+                "correct": true
+              },
+              {
+                "name": "dry paper sleeve",
+                "asset": "note",
+                "correct": true
+              },
+              {
+                "name": "red ribbon",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "wet paste",
+                "asset": "potion",
+                "correct": false
+              },
+              {
+                "name": "metal wrap",
+                "asset": "gear",
+                "correct": false
+              },
+              {
+                "name": "cookie crumbs",
+                "asset": "cookie",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Roll the Gear Cart",
+          "kind": "route",
+          "story": "The recovered parts are ready, but the handcart cannot reach the repair bench through the crowded gallery. Its floor tiles swivel when nudged, and the lanterns cast friendly gold puddles across the path.",
+          "instructions": "Rotate or slide the path tiles to connect the toy shelves to the clock repair bench. Make one continuous route for the gear cart.",
+          "winText": "Connect the shelf entrance to the repair bench with an unbroken path.",
+          "scale2": "For 2 players, use a 4-by-4 path grid and provide one correctly oriented starter tile.",
+          "scale6": "For 6 players, use a 6-by-6 grid; split into small teams to plan routes before moving tiles.",
+          "meterReward": 14,
+          "why": "The recovered parts must travel through the busy gallery to reach the clock’s repair bench.",
+          "data": {
+            "gridSize": 5,
+            "from": "toy shelves",
+            "to": "repair bench"
+          }
+        }
+      ],
+      "clue": "Juniper wrapped the glowstone in a soft, dry sleeve tied with red ribbon and tucked it beside a toy bird. The missing gears and light were kept safe, not stolen.",
+      "twist": "Juniper lifts the toy bird and finds the glowstone bundle underneath its felt nest. She had wrapped it to stop it scratching a toy, then forgotten which shelf she used; the bird’s tiny gears had rattled nearby and made the clock seem deliberately tampered with.",
+      "vote": {
+        "question": "What should happen before the final repair?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Thank Juniper and check the bundle together",
+            "outcome": "The friends confirm the glowstone is intact and give Juniper a warm, grateful round of applause.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Tamsin lead the careful reassembly",
+            "outcome": "Tamsin lays out the gears in order, each on its own folded cloth.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask the toy bird to supervise",
+            "outcome": "The bird chirps 'Quite right!' at every step, including the wrong ones.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Countdown Chimes",
+      "zone": "tower",
+      "locationName": "The Bellweather Clock Loft",
+      "ambience": "aurora",
+      "event": "The friends reunite the tiny gears, place the glowstone behind the faceplate, and wipe the clock glass until the lanterns shine in it like little golden moons. Outside, a soft aurora ripples over the frosted rooftops as the hands begin to move again. The first proper chime rings through the workshop, and the whole crew cheers—Click adds a bright, slightly late 'Tick-tick!'",
+      "recap": "In Juniper’s gallery, you traced the small parts through the toys and pieced together how the delicate bundle had been kept safe. With the friends’ work bringing the clock closer to readiness, it’s time to gather in the loft for the Christmas countdown.",
+      "goal": "Bring the friends together in the clock loft and finish the work needed to welcome the Christmas countdown.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Tap the Christmas Chime",
+          "kind": "rhythm",
+          "story": "Tamsin plays the restored clock’s celebratory chime, a simple pattern the friends have heard at every gathering. The clock seems ready to start the holiday countdown if everyone can keep the beat.",
+          "instructions": "Tap along to the named chime for 12 beats at 100 BPM. Hit at least 9 beats to restart the countdown.",
+          "winText": "Land nine or more taps on the beat as the clock joins in.",
+          "scale2": "For 2 players, require 7 accurate taps and slow the tempo to 85 BPM.",
+          "scale6": "For 6 players, take turns in two teams; the group needs 10 accurate taps at the standard tempo.",
+          "meterReward": 16,
+          "why": "The familiar Christmas chime gives the friends a shared beat for welcoming the clock’s return.",
+          "data": {
+            "song": "Bellweather Christmas Chime",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Light Through the Clockwork",
+          "kind": "maze",
+          "story": "The glowstone casts a little golden beam through the open clock, illuminating a winding passage between the gears. It points towards the master gear that will lock the restored mechanism into place.",
+          "instructions": "Guide the beam through the clockwork maze to reach the master gear. Follow the open passages from the entrance to the goal.",
+          "winText": "Reach the master gear and set the clock’s final locking wheel.",
+          "scale2": "For 2 players, use a 7-by-7 maze with one extra path hint.",
+          "scale6": "For 6 players, use an 11-by-11 maze and let teams plan separate sections before the group moves.",
+          "meterReward": 16,
+          "why": "A golden beam through the clockwork can guide the group towards the part that locks the mechanism in place.",
+          "data": {
+            "size": 9,
+            "goalName": "master gear",
+            "goalAsset": "gear"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast to Good Timing",
+          "kind": "pitch",
+          "story": "With the clock ticking brightly again, Mara hands around warm mugs and asks the friends to toast the repair crew. Even Click has been given a thimble-sized cup, which it is treating with great seriousness.",
+          "instructions": "Write a festive toast celebrating teamwork, the restored clock and the coming Christmas gathering.",
+          "winText": "Share a toast of 12 or more words to earn the final cheer and start the party.",
+          "scale2": "For 2 players, accept a toast of 8 or more words and let both players contribute a line.",
+          "scale6": "For 6 players, have each player add one phrase; combine them into a shared toast of at least 18 words.",
+          "meterReward": 18,
+          "why": "A shared toast gives the crew a warm moment to celebrate their teamwork and the gathering ahead.",
+          "data": {
+            "prompt": "Raise a toast to friends who mend, laugh, and keep Christmas time together.",
+            "criteria": "Warm festive tone; mentions friendship or teamwork; celebrates the clock ticking again or the shared Christmas gathering.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The glowstone was safely wrapped and hidden by Juniper beside a toy bird; the gears were carefully removed during a confusing repair test. No one meant to stop the celebration—the clock’s missing parts simply got separated by good intentions and muddled shelf memory.",
+      "twist": "The clock strikes the hour, then keeps ticking—steady, bright, and just a little proud of itself. Mara declares the party officially underway, Juniper hangs the red ribbon beside the faceplate as a reminder, and Click chirps the countdown one beat late for the rest of the evening.",
+      "vote": {
+        "question": "How should the friends celebrate the first chime?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Start the shared Christmas party now",
+            "outcome": "Lanterns glow, cocoa is poured, and the restored clock keeps time for a room full of laughing friends.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Give every repairer a tiny gear medal",
+            "outcome": "The crew accepts the medals; Pip immediately checks whether his medal has a smaller medal inside.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Let Click conduct one carol",
+            "outcome": "Click conducts enthusiastically and begins the song on the last note.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The clock chimes again, its hands bright around the recovered glowstone. With the gears back in place and the friends’ Gathering Cheer at 70 or more, the countdown resumes just in time for the Bellweather Christmas party. The workshop fills with carols, cocoa, and the occasional perfectly timed chirp from Click.",
+    "softLoseText": "The clock is repaired, but the party begins before the countdown is quite ready. The friends laugh, light the lanterns by hand, and celebrate together anyway; tomorrow, they agree, they’ll give the clock a proper punctuality lesson."
+  },
+  "rewards": [
+    "Glowstone Clockface: a warm golden clock-face effect for the shared board.",
+    "Jingle-Jester Moustache: a harmless paper-moustache decoration for mugs and props.",
+    "Bellweather Gear Badge: a brass gear pin for each player who helped restore the clock.",
+    "Click’s Late Chime: a tiny wind-up robin companion that chirps one beat after everyone else."
+  ]
+}

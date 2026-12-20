@@ -1,0 +1,786 @@
+{
+  "id": 40,
+  "title": "The Frozen Fountain Wish",
+  "theme": "light",
+  "tagline": "When the town fountain freezes mid-wish, six friends discover the sweetest magic is the kind everyone shares.",
+  "setting": {
+    "name": "Bellweather Square",
+    "description": "A snug mountain town where friends gather for Christmas beneath pine garlands and window stars. At its centre, a stone wishing fountain catches lantern light—until a sudden freeze silences its little silver stream."
+  },
+  "hook": "On the first evening of Bellweather’s Christmas week, the wishing fountain freezes solid halfway through its annual first pour. The town’s little wishes—mended mittens, courage for a song, a warm seat for a lonely traveller—seem to have stopped coming true. Six friends follow scattered coins and a trail of frost-warm clues to discover that the fountain’s heart has been choked by a well-meant attempt to grant one enormous wish all at once. With the festival only days away, they must thaw the fountain and help the town remember how to wish together.",
+  "premise": {
+    "who": "You and your friends gather in Bellweather Square for Christmas week, beneath pine garlands and window stars. When the stone wishing fountain freezes mid-pour, your cosy celebration becomes a town-wide helping mission.",
+    "stakes": "If the fountain stays frozen, Bellweather’s little wishes may stay unanswered and the festival could lose its heart. The town’s celebration—and its sense that every neighbour belongs—hangs in the balance.",
+    "goal": "Over five days, follow the wishcoins and the fountain’s clues, learn how its old warmth works, and help neighbours answer small wishes together. Then bring everyone’s hopes into one shared Christmas wish."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#C9DFF0",
+    "accent": "#B94737",
+    "glow": "#F6C96B"
+  },
+  "meter": {
+    "name": "Fountainwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Wishcoins",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "glimmer-reader",
+      "name": "Glimmer-Reader",
+      "ability": "Once each day, your keen eye earns one free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Friends who love spotting the small detail everyone else missed.",
+      "storyRole": "You’re the friend who spots the tiny glint beneath the snow while everyone else is admiring the garlands. Your eye for overlooked details matters when the fountain’s story is scattered across the square."
+    },
+    {
+      "id": "square-side-sociable",
+      "name": "Square-Side Sociable",
+      "ability": "Once each day, ask three extra questions of the town’s NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who enjoy a good conversation and a better follow-up.",
+      "storyRole": "You’re the group’s cheerful follow-up questioner, able to turn a quick hello into a proper conversation. That knack helps neighbours’ small wishes find the friends who can answer them."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa-Keeper",
+      "ability": "Once each day, take a cosy or brave break to restore 10 Fountainwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that a pause and a warm mug can fix almost anything.",
+      "storyRole": "You’re the friend who knows when to put the search on pause and pass around something warm. A steady mug and a little encouragement can keep the group kind and clear-headed through a frosty day."
+    },
+    {
+      "id": "keepsake-maker",
+      "name": "Keepsake-Maker",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting evidence and keeping the group’s discoveries tidy.",
+      "storyRole": "You’re the group’s keeper of little discoveries, saving the detail everyone will want to remember later. Your notes and snapshots help the scattered fountain clues stay together."
+    },
+    {
+      "id": "chime-caller",
+      "name": "Chime-Caller",
+      "ability": "Once each day, double your meter reward on a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a knack for timing, patterns, and celebratory noise.",
+      "storyRole": "You’re the friend who can find a beat in a jumble of sounds and get everyone tapping along. That sense of timing matters when the old fountain responds to a steady rhythm."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern-Scout",
+      "ability": "Gain 20% extra time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🏮",
+      "bestFor": "Players who are quick on their feet and never leave a corner unexplored.",
+      "storyRole": "You’re the quick-footed friend who checks the dim corner and the snow-dusted edge of the square. Your alertness helps the group explore thoroughly without leaving a useful detail behind."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Fountain Keeper",
+      "personality": "Patient, practical, and fiercely proud of keeping the fountain running; secretly worries she has forgotten an important maintenance step.",
+      "speechStyle": "Gentle questions and tidy lists; says, “One little thing at a time.”",
+      "knowledge": "The fountain froze from the heart outward, not from the exposed rim. Its old mechanism needs gentle warmth delivered in a steady pulse.",
+      "secret": "She kept a tiny spare fountain key in her apron and is embarrassed that she misplaced it in her pantry.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "With a tidy list close at hand and “One little thing at a time” ready for any muddle, Mara Bellweather keeps the fountain. You know her from the square, where she tends its old stonework.",
+      "wants": "She wants Bellweather’s fountain to keep serving the town’s Christmas wishes and worries that its careful upkeep may be slipping.",
+      "look": {
+        "kind": "human",
+        "primary": "#A83A2F",
+        "secondary": "#EACB8A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tavi-reed",
+      "name": "Tavi Reed",
+      "title": "Clock-Tower Tinkerer",
+      "personality": "Brilliant, excitable, and apologetically prone to taking things apart before breakfast.",
+      "speechStyle": "Fast, bright bursts; often says, “Aha! Or—wait—aha later.”",
+      "knowledge": "The tower’s warming lantern can send heat down an old channel, but only if its chimes are played in the right pattern.",
+      "secret": "Tavi borrowed a brass gear from the fountain to test a clockwork toy, then returned it before anyone noticed.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "A bright idea can send Tavi Reed reaching for a screwdriver before breakfast; “Aha! Or—wait—aha later” is practically a workshop bell. You know the clock-tower tinkerer from around Bellweather.",
+      "wants": "Tavi wants the clock tower’s workings to do their job beautifully this Christmas, without turning a small adjustment into a whole-day project.",
+      "look": {
+        "kind": "human",
+        "primary": "#437B68",
+        "secondary": "#E9C873",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "juniper-quill",
+      "name": "Juniper Quill",
+      "title": "Pondside Letter-Writer",
+      "personality": "Dreamy, observant, and always writing a note to someone who is already standing beside her.",
+      "speechStyle": "Soft, lyrical sentences; calls every useful clue “a very promising comma.”",
+      "knowledge": "The marked coins carry small, specific wishes. The fountain’s silver stream used to answer them one by one, as neighbours helped.",
+      "secret": "She wrote a wish asking for a quieter place to compose poems, then regretted it when her friends offered to build her a snug reading nook.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Juniper Quill is the pondside letter-writer who sometimes writes a note to the person beside her; a useful detail is always “a very promising comma.” She is an old friend from Bellweather’s pond and square.",
+      "wants": "She hopes this Christmas brings room for quiet writing as well as the company of friends.",
+      "look": {
+        "kind": "human",
+        "primary": "#6577A8",
+        "secondary": "#E8E1D4",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Woodland Reindeer",
+      "personality": "A curious, friendly reindeer who loves bells, crunchy apples, and standing exactly where a path is needed.",
+      "speechStyle": "Expressive snorts and hoof taps; communicates mostly by nudging the right object.",
+      "knowledge": "Bramble carried a little wishcoin from the pond to the forest clearing and remembers that its edge was warm beneath the frost.",
+      "secret": "He has been stealing the ribbon from the town’s decoration basket to make a very lopsided nest.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "A friendly Woodland Reindeer with a fondness for crunchy apples and bells, Bramble has an uncanny knack for standing exactly where a path is needed. You first got to know him from the forest and the friends’ wanderings around town.",
+      "wants": "Bramble would like a crunchy apple, a few good bells, and a Christmas trail with plenty of interesting places to pause.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8A5B3D",
+        "secondary": "#E7D1A6",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    },
+    {
+      "id": "pip-sorrell",
+      "name": "Pip Sorrell",
+      "title": "Baker of Star Loaves",
+      "personality": "Shy, generous, and secretly excellent at telling terrible jokes.",
+      "speechStyle": "Quietly starts with “Well, perhaps…” and finishes with a pun.",
+      "knowledge": "A marked coin says its maker wished to share a new kind of bread at the festival. Its message mentions rosemary, apple, and a pinch of salt.",
+      "secret": "Pip has been hiding a tray of misshapen star loaves until they look “presentable.” They are delicious already.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Sorrell, the Baker of Star Loaves, starts softly with “Well, perhaps…” and finishes with a pun. You know the shy, generous baker from the market, where warm bread makes conversation easier.",
+      "wants": "He wants to share something special with the town this Christmas and hopes it will be welcomed as warmly as it smells.",
+      "look": {
+        "kind": "human",
+        "primary": "#D27A4B",
+        "secondary": "#F2D8AA",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "odo-fern",
+      "name": "Odo Fern",
+      "title": "Forest Herbalist",
+      "personality": "Cheerful, theatrical, and far too proud of a kettle that whistles three different notes.",
+      "speechStyle": "Dramatic announcements, then a wink: “A sensible pinch, not a heroic handful!”",
+      "knowledge": "The safe warming drink is made from mint, berry, and honey; too much spice makes the fountain’s old stone pipes sulk.",
+      "secret": "Odo once tried to teach the kettle a fourth whistle. It now sounds like a surprised duck.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Odo Fern, the Forest Herbalist, can make a kettle’s whistle sound like a small performance, then wink: “A sensible pinch, not a heroic handful!” He is a familiar face from the forest and his warming cups.",
+      "wants": "He wants everyone to enjoy a comforting Christmas drink—and for his kettle to keep its enthusiastic whistling to a manageable number of notes.",
+      "look": {
+        "kind": "human",
+        "primary": "#6C8C57",
+        "secondary": "#D7B66A",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Ribbon Bandit",
+    "pranks": [
+      "Secretly ties a tiny red ribbon around one friend’s cocoa mug handle; it is always found before the drink cools.",
+      "Moves a single snowflake decoration from one garland to another and leaves a note reading, “It wanted a change of view.”",
+      "Leaves a trail of harmless, paper bootprints leading to a basket of star-shaped biscuits.",
+      "Swaps the labels on two empty jam jars, then adds a cheerful note: “The mystery is deliciously solved.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Fountain Falls Quiet",
+      "zone": "market",
+      "locationName": "Bellweather’s Lantern-Laced Square",
+      "ambience": "afternoon",
+      "event": "Bells ring across Bellweather Square as the Christmas garlands sway above the market stalls, but the wishing fountain gives one sad little glug and freezes solid. Frost feathers its stone lips while the last cocoa steam curls away in the cold. Mara Bellweather finds a bright coin locked beneath the ice—and a note from someone who wished for “a little courage, shared.”",
+      "goal": "Investigate the frozen fountain, search the lantern-laced square, and find where its wishcoins are waiting.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Keeper’s Rhyme",
+          "kind": "riddle",
+          "story": "Mara taps the fountain’s iced rim and recites the rhyme carved into its old stone base. “One little thing at a time,” she says, then raises an eyebrow at the rhyme’s rather pointed final line.",
+          "instructions": "Solve the riddle by typing the answer. Listen closely to the rhyme’s final line: it describes the small thing at the heart of every candle.",
+          "winText": "Win by naming the thing the rhyme describes.",
+          "scale2": "With 2 players, the rhyme is read aloud twice and the hint is available immediately.",
+          "scale6": "With 6 players, split into two groups to suggest answers; agree on one answer before submitting.",
+          "meterReward": 8,
+          "why": "Mara’s rhyme offers the first small clue to the fountain’s old workings, and its final line deserves a careful listen.",
+          "data": {
+            "riddle": "I am a thread, but not for a sleeve; I drink up a flame so its light can breathe. What am I?",
+            "answer": "wick",
+            "accept": [
+              "wick",
+              "the wick",
+              "candle wick",
+              "a wick"
+            ],
+            "hint": "Think of what sits inside a candle and carries its flame."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Square Sweep",
+          "kind": "hidden",
+          "story": "The freeze scattered the fountain’s little light-catching pieces across the square. Between a toppled basket, a snow-dusted bench, and a very suspiciously tidy pile of hats, Mara asks you to find what the fountain needs.",
+          "instructions": "Search the square for the named objects and highlight each one when found. You win by finding all listed fountain parts.",
+          "winText": "Find the seven objects: a bell, a lantern, a crystal, a ribbon, a key, a candle, and a snowflake.",
+          "scale2": "With 2 players, reveal one extra object highlight and give the pair a longer search timer.",
+          "scale6": "With 6 players, split into three pairs, each assigned a different cluttered corner; the timer is shorter.",
+          "meterReward": 8,
+          "why": "The freeze has scattered useful pieces across the square, so finding them may show what the fountain needs.",
+          "data": {
+            "room": "A snowy town square with a frozen fountain, market baskets, benches, garlands, and a windblown decoration stand.",
+            "items": [
+              {
+                "name": "Brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Glass lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "Warmth crystal",
+                "asset": "crystal"
+              },
+              {
+                "name": "Red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Spare key",
+                "asset": "key"
+              },
+              {
+                "name": "Stubby candle",
+                "asset": "candle"
+              },
+              {
+                "name": "Carved snowflake",
+                "asset": "snowflake"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Under-Ice Message",
+          "kind": "cipher",
+          "story": "A silver gleam catches beneath the fountain’s clear ice. Juniper spots letters scratched backward on a plate below the surface and declares them “a very promising comma.”",
+          "instructions": "Decode the scrambled message using the cipher hint, then submit the plaintext. The message points to where the marked coins can be found.",
+          "winText": "Win by decoding the message scratched on the plate beneath the ice.",
+          "scale2": "With 2 players, show the cipher hint at the start and allow an extra attempt.",
+          "scale6": "With 6 players, split into decoding pairs and compare solutions before submitting.",
+          "meterReward": 8,
+          "why": "Juniper’s backward letters point the friends towards the next part of the search.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "COINS SLEEP BELOW",
+            "hint": "The letters of each word are written backward."
+          }
+        }
+      ],
+      "clue": "The fountain did not freeze from the outside in: its heart went cold first. Its keeper’s rhyme points to a wick, and the hidden message says the coins sleep below. Clue token: First Warmth.",
+      "twist": "As the market closes, a line of frost curls around the fountain’s base like a question mark. Beneath it, a coin glows faintly—warm at its centre, though the surrounding ice is hard as glass.",
+      "vote": {
+        "question": "How should the friends begin the search for the fountain’s missing warmth?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask the fountain keeper to walk them through the old mechanism.",
+            "outcome": "Mara shares her careful maintenance notes and trusts the group with the square’s spare lantern.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the square together before the snow covers more clues.",
+            "outcome": "The friends sweep the market stalls in a cheerful flurry and find several useful traces.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic town meeting and appoint a committee for every mitten.",
+            "outcome": "The meeting lasts so long that the cocoa gets lukewarm, but everyone laughs and signs the minutes.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Coins Beneath the Ice",
+      "zone": "lake",
+      "locationName": "Lantern Shore on Mirrorpond",
+      "ambience": "dusk",
+      "event": "At dusk, lanterns sway along Mirrorpond’s snowy shore, their reflections wobbling beneath the frozen surface. Juniper recognises the bright coin from the square: each marked coin holds a small wish in its lettering. A cluster glimmers under the ice, mixed with ordinary silver coins—and one has a tiny bite-shaped nick that Bramble insists is not his.",
+      "recap": "The fountain froze mid-wish, and the friends searched Bellweather’s square with Mara’s rhyme and Juniper’s message for guidance. Their first clues sent them looking below for coins.",
+      "goal": "Recover the marked wishcoins at Mirrorpond and learn what their small wishes say.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Wishcoin Dig",
+          "kind": "dig",
+          "story": "The snow has drifted over safe patches of pond ice, hiding where the marked coins were gathered. Tavi points to the old shore map: “No drilling, no heroics, just careful tapping.”",
+          "instructions": "Tap snow-covered tiles on the grid to uncover the wishcoin treasure while avoiding the marked hazards. Find the treasure to win.",
+          "winText": "Uncover the wishcoins hidden beneath the snow without exhausting the search.",
+          "scale2": "With 2 players, reduce the number of hazards and give extra taps.",
+          "scale6": "With 6 players, split into three pairs and let each pair choose a separate grid section; the shared team has fewer spare taps.",
+          "meterReward": 10,
+          "why": "The snow-covered shore may hide the wishcoins the square’s message pointed towards.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "locket",
+            "treasureName": "Cluster of Wishcoins",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Who Wished It?",
+          "kind": "match",
+          "story": "The coins’ frosty lettering is smudged, but each wish has a voice its maker would recognise. Juniper lays out a few notes beside the coins and invites the friends to match wish to wisher.",
+          "instructions": "Drag each wish to the one townsperson whose known habits or words fit it best. Each pairing has one clear match.",
+          "winText": "Match all six wishes to their makers.",
+          "scale2": "With 2 players, show one matching pair as an example and allow a longer turn timer.",
+          "scale6": "With 6 players, make three pairs of investigators; each pair solves two matches, then the group checks all six.",
+          "meterReward": 10,
+          "why": "Matching each wish to its maker can show how the town’s neighbours fit into the fountain’s story.",
+          "data": {
+            "theme": "Bellweather’s small Christmas wishes",
+            "pairs": [
+              {
+                "a": "A quiet nook for writing poems",
+                "b": "Juniper Quill"
+              },
+              {
+                "a": "A bread recipe brave enough to share",
+                "b": "Pip Sorrell"
+              },
+              {
+                "a": "A steady chime for the old warming mechanism",
+                "b": "Tavi Reed"
+              },
+              {
+                "a": "A tidy fountain with every part accounted for",
+                "b": "Mara Bellweather"
+              },
+              {
+                "a": "A crunchy apple with no ribbon attached",
+                "b": "Bramble"
+              },
+              {
+                "a": "A kettle that can whistle three tunes",
+                "b": "Odo Fern"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Marked Coins, Silver Decoys",
+          "kind": "count",
+          "story": "The friends carry their haul to a clear patch of shore, where the ice makes every coin look like a tiny moon. Tavi warns that ordinary coins will not answer the fountain’s call; only coins stamped with a wish-mark count.",
+          "instructions": "Count the wish-marked coins—the little locket-clasped ones—among the ordinary silver buttons. Submit the number of marked coins you see.",
+          "winText": "Win by counting every wish-marked coin and none of the plain silver buttons.",
+          "scale2": "With 2 players, reduce the scene clutter and give extra time to count.",
+          "scale6": "With 6 players, split into three pairs to count separate regions; the group submits one agreed total.",
+          "meterReward": 8,
+          "why": "Separating wish-marked coins from ordinary silver helps the friends understand which wishes matter here.",
+          "data": {
+            "asset": "locket",
+            "decoy": "button",
+            "question": "How many wish-marked locket coins are shown? (Ignore the plain silver buttons.)",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "There are seven marked coins among the decoys. Their wishes are small and personal—not one grand request—and each has a friend who can help make it real. Clue token: Small Wishes.",
+      "twist": "A lantern reflection briefly forms a clear path across the ice, ending at a sealed maintenance hatch by the shore. Inside is a note in Tavi’s quick handwriting: “The warming channel leads upward—to the tower!”",
+      "vote": {
+        "question": "What should the friends do with the recovered wishcoins tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep them together and take them to the clock tower at first light.",
+            "outcome": "Juniper wraps the coins in her spare scarf, and the group agrees to protect every wish.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Read the wishes aloud and ask their makers what help they need.",
+            "outcome": "The shore fills with shy smiles and practical offers; several wishes are already half-granted.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Make a ceremonial coin pyramid and crown the top coin “Captain Silver.”",
+            "outcome": "The pyramid slides over with a tiny clink, and Captain Silver is appointed anyway.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Warmth-Winding Tower",
+      "zone": "tower",
+      "locationName": "The Clocktower’s Copper Heart",
+      "ambience": "morning",
+      "event": "Morning light pours through the clock tower’s frosted windows, catching every gear in a pale gold halo. Tavi opens a little copper door behind the clock face: a network of heat paths runs all the way down to the fountain. “Good news,” they say. “It’s intact. Bad news: it’s a puzzle, and I named one of the levers Pickles.”",
+      "recap": "At Mirrorpond, the friends found marked wishcoins mixed among ordinary silver and learned that the wishes were small and personal. A note pointed them towards the clock tower and its warming channel.",
+      "goal": "Trace the tower’s warming path and work out how to guide gentle heat towards the fountain.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Lantern to Fountain",
+          "kind": "route",
+          "story": "The tower’s warming lantern is bright again, but its heat path has been twisted by years of tinkering. Tavi points from the lantern to a small fountain symbol and hopes nobody asks about the lever labelled Pickles.",
+          "instructions": "Rotate or slide the tiles to link the warming lantern to the fountain core.",
+          "winText": "Connect the tower’s warming lantern to the fountain core with an unbroken path.",
+          "scale2": "With 2 players, use a smaller board and allow a few extra tile moves.",
+          "scale6": "With 6 players, split into teams to inspect separate rows, then use a shorter shared timer to agree on the route.",
+          "meterReward": 12,
+          "why": "Connecting the warming lantern to the fountain core shows whether the tower can carry heat where it is needed.",
+          "data": {
+            "gridSize": 5,
+            "from": "Warming Lantern",
+            "to": "Fountain Core"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Copper Chime Pattern",
+          "kind": "sequence",
+          "story": "A row of chimes hangs above the mechanism’s warmth valve. Mara recalls that the old fountain responds to a steady rhythm, while Tavi is already making a hopeful face at the chimes.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in the same order. Complete all rounds to open the warmth valve.",
+          "winText": "Repeat the growing pattern accurately through five rounds.",
+          "scale2": "With 2 players, use fewer rounds and replay each pattern once before the response.",
+          "scale6": "With 6 players, have each pair handle a round together; the pattern grows faster between rounds.",
+          "meterReward": 12,
+          "why": "The old warmth valve responds to a steady chime, making the tower’s pattern worth learning.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Crystals by Temperature",
+          "kind": "sort",
+          "story": "Four heat crystals glow at different temperatures, and the fountain’s stone cannot take a sudden blast. Mara asks the group to arrange them carefully, coldest first, so the thaw comes gently.",
+          "instructions": "Drag the crystals into order from coldest to warmest, using the temperature written beside each one.",
+          "winText": "Order all four crystals from coldest to warmest.",
+          "scale2": "With 2 players, show the temperature labels and allow an extra rearrangement.",
+          "scale6": "With 6 players, split into three pairs to discuss the crystals; agree on one final order before the shorter timer ends.",
+          "meterReward": 10,
+          "why": "Arranging the crystals from cold to warm helps protect the fountain stone during a gradual thaw.",
+          "data": {
+            "prompt": "Arrange these crystals from coldest to warmest.",
+            "items": [
+              "Frostglass — just above freezing",
+              "Mistpearl — cool as morning mist",
+              "Hearth-glow — pleasantly warm",
+              "Sunstone — hottest, but safe for the stone pipe"
+            ]
+          }
+        }
+      ],
+      "clue": "The old mechanism is sound: it needs a connected heat path, the right chime pattern, and a gradual thaw from coldest crystal to warmest. The fountain was not sabotaged; it was overwhelmed by a wish trying to happen all at once. Clue token: Gentle Heat.",
+      "twist": "Warmth travels down the copper channel, and the fountain’s ice gives a soft, hopeful crackle. The water still cannot flow, but a single silver bubble rises inside the frozen bowl and pops like a tiny bell.",
+      "vote": {
+        "question": "How should the group handle the thawing fountain core?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Mara’s slow, careful warming order.",
+            "outcome": "The core warms evenly; a narrow silver seam appears without cracking the stone.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Tavi adjust the chimes while everyone watches the warmth gauge.",
+            "outcome": "Tavi’s pattern works, and the whole tower joins in the final note.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Pickles the lever to make the executive decision.",
+            "outcome": "Nobody knows which lever Pickles is, but Tavi apologises to three of them just in case.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Wishes Along the Pine Trail",
+      "zone": "forest",
+      "locationName": "The Frostberry Clearing",
+      "ambience": "afternoon",
+      "event": "The fountain’s core is gently thawing, so the friends follow the marked coins’ wishes into the pine trail. Snow hangs from the branches like lace, and Bramble trots ahead with a ribbon tied to one antler. In a clearing, Pip admits the wish for a shared bread was his—and that he has been hiding his star loaves because “they look like cheerful potatoes.”",
+      "recap": "In the clock tower, the friends found an intact heat path that needed a steady chime and a gradual warming order. The fountain began to thaw gently, and the marked wishes led the group onto the pine trail.",
+      "goal": "Follow the wishes into the clearing and help neighbours share warmth, food, and welcome.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "A Path for Bramble",
+          "kind": "maze",
+          "story": "Bramble has wandered along the pine trail to bring a wishcoin to a traveller who needs a warm welcome. His tracks vanish among snow-laden pines, where lanterns mark the safe route.",
+          "instructions": "Walk the maze to reach Bramble at the clearing and deliver the wishcoin. Avoid dead ends and reach the named goal to win.",
+          "winText": "Guide the friends through the pine maze to Bramble in the Frostberry Clearing.",
+          "scale2": "With 2 players, use a smaller maze and provide an extra trail marker.",
+          "scale6": "With 6 players, split into two route-planning teams; the shared timer is shorter and the group must agree on each move.",
+          "meterReward": 12,
+          "why": "Reaching Bramble in the clearing lets the friends carry a wish along the pine trail and find the right way through.",
+          "data": {
+            "size": 9,
+            "goalName": "Bramble at the Frostberry Clearing",
+            "goalAsset": "pawprint"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "A Toast for Pip",
+          "kind": "pitch",
+          "story": "Pip’s star loaves smell of rosemary and warm apples, but he is still hiding the tray under a blanket. He asks the friends for a few kind words before he carries them back to the town.",
+          "instructions": "Write a short toast encouraging Pip to share his bread. The AI judge looks for warmth, support for sharing, and a specific festive detail.",
+          "winText": "Win by writing at least five words that kindly encourage Pip and celebrate sharing his star loaves.",
+          "scale2": "With 2 players, accept a shorter toast and let each player contribute one line.",
+          "scale6": "With 6 players, each player contributes one phrase; combine them into a toast before the shorter writing timer ends.",
+          "meterReward": 10,
+          "why": "A kind toast may help Pip feel ready to share his bread with the town.",
+          "data": {
+            "prompt": "Write a brief, encouraging Christmas toast for Pip and his star loaves.",
+            "criteria": "At least 5 words; warmly encourages Pip to share; mentions friendship, the town, Christmas, or a concrete detail such as rosemary, apples, or star-shaped bread.",
+            "minWords": 5
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Odo’s Warming Cup",
+          "kind": "mix",
+          "story": "Odo Fern arrives with a kettle that whistles like a surprised duck. A traveller’s wishcoin asks for a warming drink, and Odo offers a clue for a recipe that will soothe without scorching.",
+          "instructions": "Odo’s clue: one fresh herb, one berry fruit, one sweetener. Pick exactly those three; ignore the decoys.",
+          "winText": "Win by brewing Odo’s gentle warming drink with exactly the right three ingredients.",
+          "scale2": "With 2 players, remove one tempting decoy and show Odo’s clue a second time.",
+          "scale6": "With 6 players, split into three pairs to choose one ingredient category each; submit one shared recipe.",
+          "meterReward": 10,
+          "why": "Odo’s warming cup offers a gentle way to welcome someone and keep the fountain’s thaw from turning into a scorch.",
+          "data": {
+            "prompt": "Choose exactly three ingredients for Odo’s gentle warming drink.",
+            "clue": "Use one fresh leaf of mint, one handful of berry, and one spoonful of honey. No spice, no citrus, and certainly no ribbon.",
+            "ingredients": [
+              {
+                "name": "Fresh mint",
+                "asset": "acorn",
+                "correct": true
+              },
+              {
+                "name": "Winter berry",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Honey jar",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon stick",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Lemon slice",
+                "asset": "star",
+                "correct": false
+              },
+              {
+                "name": "Peppercorn",
+                "asset": "ember",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The friends’ wishes are fulfilled through small acts: Pip shares his bread, Bramble helps a traveller, and Odo makes a gentle warming drink. The fountain needs warmth in a steady rhythm—and a town ready to help one another. Clue token: Shared Kindness.",
+      "twist": "Back in the square, the fountain’s silver seam has widened into a thin trickle. The water makes a happy plink against the bowl, then pauses as if waiting for the whole town to join in.",
+      "vote": {
+        "question": "What should the town prepare for the fountain’s first full flow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set a place for every neighbour and bring the small wishes together.",
+            "outcome": "Friends string lanterns, lay out warm bread, and make sure nobody has to celebrate alone.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Invite everyone to bring one useful little kindness to the square.",
+            "outcome": "The preparations become a joyful jumble of blankets, music, cups, and excellent bread.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Bramble to be official ribbon inspector.",
+            "outcome": "Bramble takes the job seriously and immediately inspects the ribbon on his own antler.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Big Shared Wish",
+      "zone": "hall",
+      "locationName": "The Gilded Lantern Festival Hall",
+      "ambience": "aurora",
+      "event": "The friends gather in the festival hall beside the now-thawing fountain, where pine garlands frame the windows and a hundred lanterns sway over mugs of cocoa. The clues fit at last: no one stole the fountain’s magic; a single oversized wish was pushed through its little heart faster than it could carry. Tonight the town will ask for one big wish together—not for something to keep, but for a place where every friend can belong.",
+      "recap": "Along the pine trail, the friends helped bring small wishes to life: Bramble welcomed a traveller, Pip shared his bread, and Odo made a warming drink. Back in the square, the fountain began to trickle, as if waiting for the town to join in.",
+      "goal": "Bring the town’s little wishes together and help Bellweather make room for one shared Christmas wish.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Lantern-Lighting Chant",
+          "kind": "rhythm",
+          "story": "The town’s lantern-lighting chant sends a steady pulse from the festival hall to the fountain. Juniper starts the familiar refrain, and the friends find the beat together.",
+          "instructions": "Tap along with the named chant’s beat to send a steady pulse of light to the fountain. Match the beat for at least 10 of 12 taps to win.",
+          "winText": "Tap accurately on at least 10 of the 12 beats of “One Little Light.”",
+          "scale2": "With 2 players, use fewer beats and a slower tempo.",
+          "scale6": "With 6 players, split into two tapping lines and use a shorter response window; the group needs at least 10 accurate taps total.",
+          "meterReward": 12,
+          "why": "A steady lantern-lighting chant gives the hall and fountain a shared pulse as the town gathers.",
+          "data": {
+            "song": "One Little Light",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "One Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "Three helpers describe how the fountain thawed, but one account cannot match what the friends have learned. Mara lays the wishcoins on the table, and Tavi asks the group to check the details before anyone names a culprit.",
+          "instructions": "Find the one lie. Clues: the warming path carried heat gently, and the marked wishes were small and personal.",
+          "winText": "Win by naming the one helper whose account does not fit the clues.",
+          "scale2": "With 2 players, show the relevant clues beside the statements and allow a second read.",
+          "scale6": "With 6 players, assign one statement to each pair; compare evidence before the group votes on the lie.",
+          "meterReward": 10,
+          "why": "Checking the helpers’ accounts against the clues helps the friends understand the fountain’s thaw without rushing to blame anyone.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "We warmed the fountain gradually, starting with the cooler crystal.",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Reed",
+                "statement": "We poured all the heat into the core at once, because the coins asked for one giant wish.",
+                "isLie": true
+              },
+              {
+                "name": "Juniper Quill",
+                "statement": "The marked coins carried small wishes, and the neighbours helped answer them.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tavi’s account is false: the group arranged crystals from coldest to warmest and used a steady chime pattern. The wishcoins showed small, personal requests, not one giant wish. Tavi admits they were repeating an old, incorrect theory they once heard—not hiding a prank or causing the freeze."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Draw the Town’s Big Wish",
+          "kind": "sketch",
+          "story": "The fountain is ready to flow, and the friends ask the town what one big wish could hold all the little ones inside it. The answer rises in lantern light: a welcoming place where everyone has a friend, a seat, and something warm to share.",
+          "instructions": "Draw the town’s big wish: a flowing fountain, a shared celebration, and friends welcoming one another.",
+          "winText": "Win by drawing a flowing fountain and at least two details of a shared Christmas celebration.",
+          "scale2": "With 2 players, each draws one part of the shared scene and the game combines them.",
+          "scale6": "With 6 players, divide the drawing into sections—fountain, friends, food, lanterns, and decorations—and combine them before the shorter timer ends.",
+          "meterReward": 15,
+          "why": "Drawing the town’s big wish gives everyone a way to picture the welcoming celebration they are creating together.",
+          "data": {
+            "subject": "Bellweather’s shared Christmas wish: a welcoming gathering around the flowing fountain",
+            "features": [
+              "flowing fountain",
+              "at least two friends together",
+              "lanterns or warm lights",
+              "shared food or cocoa",
+              "a welcoming place or open seat"
+            ]
+          }
+        }
+      ],
+      "clue": "The final reveal: the fountain’s heart was overwhelmed by heat and a grand wish pushed through too quickly—not by a culprit. Its magic works best when warmth is steady and the wishes are shared, small acts between friends. Clue token: The Shared Wish.",
+      "twist": "The friends speak the town’s wish together, one voice after another: “May there always be room for one more.” The fountain bursts into a bright, gentle spray, scattering warm drops that sparkle like stars; Pip’s star loaves vanish from the tray so quickly that he finally stops worrying about their shape.",
+      "vote": {
+        "question": "What should the friends do with the fountain’s first full stream?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite everyone to make one small wish, then help someone else with theirs.",
+            "outcome": "The town’s wishes ripple outward in a chain of kindness, and the fountain shines brighter with every helping hand.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Share the stream’s first blessing with the festival hall and its open seats.",
+            "outcome": "Neighbours bring cocoa, bread, music, and spare chairs until the hall feels like one big home.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Ask Bramble to choose the first wish by nose.",
+            "outcome": "Bramble nudges a wishcoin towards the apple basket. The town grants him a crunchy apple and a standing ovation.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The fountain flows again, carrying a gentle silver ribbon of water beneath the lanterns. Bellweather celebrates with Pip’s star loaves, Odo’s duck-whistling kettle, and a circle of friends who make room for every wish—and for one more chair.",
+    "softLoseText": "The fountain’s water returns, though its stream stays small and shy for now. The friends still bring the wishes together, share cocoa beneath the lanterns, and promise to finish the fountain’s tune next Christmas; the town celebrates the kindness already set flowing."
+  },
+  "rewards": [
+    "Lantern-Laced Scarf cosmetic",
+    "Wishcoin Pin cosmetic",
+    "Fountain-Sparkle Footstep trail",
+    "Bramble’s Lopsided Ribbon Antler cosmetic",
+    "Star-Loaf Baker’s Apron cosmetic"
+  ]
+}

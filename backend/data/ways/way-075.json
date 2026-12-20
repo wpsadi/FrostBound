@@ -1,0 +1,796 @@
+{
+  "id": 75,
+  "title": "The Lantern Thief",
+  "theme": "dark",
+  "tagline": "Five nights until the feast. One frightened shadow has stolen the village’s lights—and the friends must discover why.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug mountain village of slate roofs, snow-laden pines, and crooked lanes. Frost feathers the cottage windows; cocoa steams beside every shutter. Each evening, friends gather for a Christmas feast in the old Lantern Hall, where brass hooks and evergreen garlands are ready—but the street lanterns are disappearing one by one."
+  },
+  "hook": "On the first night of the Christmas gathering, every lantern in Gloamwick goes dark except one. A small shape darts across the square, carrying a stolen light, and whispers ripple through the snow like something speaking beneath it. By morning, strange shadow-creatures press against the cottage windows, while the villagers’ lanterns keep vanishing. The friends follow faint glimmers to a cave beneath the frozen lake—and learn that the thief may be less a menace than a creature terrified of being left in the dark.",
+  "premise": {
+    "who": "You and your friends have gathered in Gloamwick for Christmas, ready for cocoa and a feast beneath the old Lantern Hall’s evergreen garlands. When the village lights begin disappearing, your cosy reunion turns into a five-night search through foggy lanes and frosted caves.",
+    "stakes": "Without the lanterns, Gloamwick’s Christmas streets grow dark and the villagers are too uneasy to celebrate together. The friends must find a way to bring back the warmth without frightening the shadowy visitors.",
+    "goal": "Over five days, follow the trail from the blackout square to the caverns beneath the frozen lake, gathering clues and understanding what the missing lights mean. Then help Gloamwick make room for a brighter, kinder Christmas."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11172F",
+    "accent": "#53649C",
+    "glow": "#7FFFE1"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Shards",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "whisper-listener",
+      "name": "Whisper Listener",
+      "ability": "Once each day, hear a free hint whispered about any activity, as if the frost itself were being unusually helpful.",
+      "abilityKind": "reveal",
+      "emoji": "👂",
+      "bestFor": "Players who enjoy clues and solving the mystery.",
+      "storyRole": "You’re the friend who notices the hush between snowflakes and listens when the frost seems to murmur. That knack matters when Gloamwick’s trail is full of quiet clues."
+    },
+    {
+      "id": "neighborly-natterbox",
+      "name": "Neighbourly Natterbox",
+      "ability": "Ask three extra questions of NPCs each day; they answer with whatever they know by that day.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who like meeting the village’s memorable residents.",
+      "storyRole": "You’re the group’s cheerful question-asker, able to put a nervous neighbour at ease over a steaming mug. Your knack matters when the village’s residents each have a piece of the story."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, share a cosy, brave break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who want to steady the group after a tricky challenge.",
+      "storyRole": "You’re the friend who remembers that brave hearts run better on cocoa and a proper pause. Your knack matters when cold caves and tricky moments threaten to dampen the group’s spirits."
+    },
+    {
+      "id": "clue-collector",
+      "name": "Clue Collector",
+      "ability": "Pin a private note or photo of any clue to the shared board for everyone to revisit.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping the team’s evidence organised.",
+      "storyRole": "You’re the group’s careful keeper of notes and snapshots, making sure a useful detail doesn’t vanish into the snow. Your knack matters as the trail winds from stalls to mirrors."
+    },
+    {
+      "id": "chime-champion",
+      "name": "Chime Champion",
+      "ability": "Double the Hearthglow reward from one sequence or rhythm activity each day.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who love timing and memory challenges.",
+      "storyRole": "You’re the friend with a steady ear for a melody, even when a Christmas chime gets cheeky. Your knack matters when the adventure asks the group to listen closely and keep time."
+    },
+    {
+      "id": "gloam-scout",
+      "name": "Gloam Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight each day.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy exploring cluttered scenes and moving quickly.",
+      "storyRole": "You’re the quick-eyed wanderer who spots a glimmer in the clutter and keeps moving through the fog. Your knack matters when the search leads into crowded stalls and winding paths."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marnie-bellweather",
+      "name": "Marnie Bellweather",
+      "title": "Market Bell-Mender",
+      "personality": "Dramatic, warm-hearted, and convinced every problem needs a jingle.",
+      "speechStyle": "Sings the ends of sentences; says “A tune tells the truth!”",
+      "knowledge": "She noticed the last lantern’s chime echoed twice, though only one lantern was visible.",
+      "secret": "She secretly borrows lanterns to test new bell tones, but returned every one she took.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market, Marnie Bellweather gives every worry a grand entrance and sings the ends of her sentences. You meet the warm-hearted Market Bell-Mender beside stalls dressed for Christmas.",
+      "wants": "She wants the village’s Christmas to have a proper tune—and would prefer its troubles not to be so deeply unmusical.",
+      "look": {
+        "kind": "human",
+        "primary": "#B65B58",
+        "secondary": "#E6C997",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tovin-wick",
+      "name": "Tovin Wick",
+      "title": "Cottage Candle-Maker",
+      "personality": "Careful and fussy, but sweet once someone praises his labels.",
+      "speechStyle": "Speaks in tidy lists and corrects his own guesses.",
+      "knowledge": "Day 2: The shadow-creatures shy away from warm embers, but leave no footprints where the snow is powdery.",
+      "secret": "He has been hiding a batch of lopsided candles until he can fix them before the feast.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Tovin Wick keeps his Cottage Candle-Maker’s life in tidy lists, and sometimes corrects his own guesses before anyone else can. His shuttered cottage smells of beeswax and cosy details.",
+      "wants": "He hopes Gloam Lane stays warm and welcoming through Christmas, with every little preparation in order.",
+      "look": {
+        "kind": "human",
+        "primary": "#46678A",
+        "secondary": "#E3C68B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-sootwhisk",
+      "name": "Pip Sootwhisk",
+      "title": "Tunnel-Minded Pine Marten",
+      "personality": "Curious, fast, and very proud of a collection of buttons that are all nearly identical.",
+      "speechStyle": "Chatters in quick bursts and ends with “probably!”",
+      "knowledge": "Day 3: A narrow crack beneath the pines leads to the cave; the faint glows there move towards the lake, not away from it.",
+      "secret": "Pip has been pinching buttons from coats, then returning them to the wrong pockets as a harmless prank.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Pip Sootwhisk is a quick, curious Pine Marten who chatters in bursts and finishes thoughts with “probably!” He treats every snowy path as an expedition and every pocket as a possible snack drawer.",
+      "wants": "He wants a Christmas adventure with plenty to discover—and hopes the forest won’t make him miss a good snack.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8A573C",
+        "secondary": "#E9C9A5",
+        "accessory": "scarf",
+        "species": "marten"
+      }
+    },
+    {
+      "id": "edda-frostglass",
+      "name": "Edda Frostglass",
+      "title": "Cave-Mirror Keeper",
+      "personality": "Patient, observant, and fond of asking questions instead of answering them.",
+      "speechStyle": "Softly poetic; often says “Look twice.”",
+      "knowledge": "Day 4: The mirrors reveal a little shadow-creature carrying lanterns towards a dry nook. It flinches whenever a reflection makes it look alone.",
+      "secret": "She has been polishing one mirror with her own scarf because she cannot find the right cloth.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Patient Cave-Mirror Keeper Edda Frostglass prefers a question to a quick answer and softly reminds everyone, “Look twice.” The glinting mirrors beneath the lake have taught her to.",
+      "wants": "She wants the cavern’s reflections to be seen clearly and hopes the friends take their time with what they find.",
+      "look": {
+        "kind": "human",
+        "primary": "#4A7180",
+        "secondary": "#C7E7E4",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "orrin-wisp",
+      "name": "Orrin Wisp",
+      "title": "Old Lantern-Keeper",
+      "personality": "Gentle, absent-minded, and prone to making tea for inanimate objects.",
+      "speechStyle": "Whispers to lanterns and calls everyone “dear spark.”",
+      "knowledge": "Day 5: Long ago, a little cave-dweller was found shivering in the tower’s lamp room; the old keeper left it a lantern and a note promising it could always come back.",
+      "secret": "He has kept the note all these years, hoping the little creature would return.",
+      "knowsFromDay": 5,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Old Lantern-Keeper Orrin Wisp whispers to lanterns and calls people “dear spark.” You know him from Gloamwick’s light-keeping traditions, and may find him tending the tower.",
+      "wants": "He hopes the village can share a gentle, bright Christmas, with everyone feeling welcome by the firelight.",
+      "look": {
+        "kind": "human",
+        "primary": "#70618B",
+        "secondary": "#C9D9D5",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "title": "A Shy Cave Creature",
+      "personality": "A small, shy cave creature who startles at its own shadow and hoards lights to keep the dark away.",
+      "speechStyle": "Whispery and echoing; repeats the last kind word it hears.",
+      "knowledge": "Nix took the lanterns to build a nest of light in the cave, believing the village would soon turn them all off for the winter.",
+      "secret": "Nix is the frightened creature behind the theft and the shadow-creatures; the creatures are dancing reflections cast by its lantern nest.",
+      "knowsFromDay": 5,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Nix is a shy little cave creature who keeps to the shadows beyond the village; its whispery words sometimes echo the last kind thing it hears. The friends’ search brings them towards Nix’s shadowy world.",
+      "wants": "Nix wants to feel safe when the dark gathers, though Christmas in a bright, busy village may seem a little daunting.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#33486D",
+        "secondary": "#8DFFF0",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Prankster",
+    "pranks": [
+      "Tuck a tiny bell into a friend’s mitten so it jingles when they wave.",
+      "Leave a cocoa mug wearing a paper scarf and a solemn note: “I am dressed for the weather.”",
+      "Turn one market sign around to point towards the snack stall, then put it back before anyone gets lost."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Last Lantern",
+      "zone": "market",
+      "locationName": "Gloamwick’s Blackout Square",
+      "ambience": "dusk",
+      "event": "Snow hushes the market square, where empty hooks sway above stalls dressed in evergreen and ribbon. One lantern still burns, its teal flame trembling as a small shadow slips past with a faint, musical chime. Marnie Bellweather clutches her bell hammer and announces that the missing lights are “a deeply unmusical inconvenience.”",
+      "goal": "Search Gloamwick’s Blackout Square, listen closely, and trace a route out of the market.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Where the Light Was",
+          "kind": "hidden",
+          "story": "Search the market’s piled baskets, striped awnings, and frosted stall windows for objects left near the empty lantern hooks. Marnie insists the thief must have dropped something “dramatically useful.”",
+          "instructions": "Find the named objects hidden in the cluttered market scene. Collect at least five of the six items.",
+          "winText": "You find at least five clues hidden among the stalls.",
+          "scale2": "Use five items and allow extra search time; the scout’s highlight reveals one more item.",
+          "scale6": "Use ten scattered copies and split into two search teams; shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The market’s empty hooks and cluttered stalls may preserve small details from the night the lanterns went dark.",
+          "data": {
+            "room": "Frosted market stalls beneath empty lantern hooks",
+            "items": [
+              {
+                "name": "The bell with a teal thread tied through its handle",
+                "asset": "bell"
+              },
+              {
+                "name": "A lantern wick dusted with cave crystals",
+                "asset": "lantern"
+              },
+              {
+                "name": "A tiny pawprint pressed into frost",
+                "asset": "pawprint"
+              },
+              {
+                "name": "A shard of pale blue glass",
+                "asset": "shard"
+              },
+              {
+                "name": "A note that reads ‘NOT ALONE’",
+                "asset": "note"
+              },
+              {
+                "name": "A mitten with a soot smudge on the thumb",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Last Lantern’s Chime",
+          "kind": "sequence",
+          "story": "The lone lantern hums through its bent brass frame; its notes wobble like a sleepy carol. Marnie taps the stall counter to help everyone keep time.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in the same order. Complete three rounds, beginning with a two-note pattern.",
+          "winText": "Repeat all three chime patterns correctly.",
+          "scale2": "Use two rounds and allow a longer replay pause.",
+          "scale6": "Split into two teams that alternate rounds; add one round and shorten the replay pause.",
+          "meterReward": 10,
+          "why": "The lone lantern’s wavering chime gives the friends a sound to study amid the hushed square.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 3,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Marnie’s Market Riddle",
+          "kind": "riddle",
+          "story": "Marnie leans over a crate of unsold gingerbread and offers a riddle in her grandest stage voice. A pale glimmer has been seen near one of the village streets.",
+          "instructions": "Type the object or place the riddle describes. The answer is the route the thief took from the square.",
+          "winText": "Name the way the lantern-thief took out of the square.",
+          "scale2": "Reveal the hint immediately and allow extra answer time.",
+          "scale6": "Let the team confer, but require two players to agree before submitting.",
+          "meterReward": 8,
+          "why": "Marnie’s riddle points the friends towards a way beyond the market without needing a map through the fog.",
+          "data": {
+            "riddle": "I wear green needles but never a coat; I hush every footfall beneath winter’s throat. Past the last cottage, where roots twist and twine, what road does a lantern-thief take from the square?",
+            "answer": "pine lane",
+            "accept": [
+              "pine lane",
+              "the pine lane",
+              "pine trail",
+              "the pine trail",
+              "pine path",
+              "pine road",
+              "forest path",
+              "forest trail",
+              "forest road",
+              "woods",
+              "the woods",
+              "forest",
+              "the forest",
+              "pines",
+              "the pines",
+              "pine"
+            ],
+            "hint": "Think of the path leading from the village towards the trees."
+          }
+        }
+      ],
+      "clue": "The shard, pawprint, and teal thread all point towards the pine trail. The bell’s doubled echo suggests the lanterns were carried somewhere enclosed.",
+      "twist": "That night, three cottages lose their window-glow at once. Outside each shutter, shadow-creatures gather in a ring—but when a friend lifts a candle, the creatures scatter like startled moths.",
+      "vote": {
+        "question": "How should the friends prepare for the shadow-creatures tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set warm embers in covered jars by the doors",
+            "outcome": "The cottage windows glow softly, and the shadows keep a polite distance.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Marnie to ring a calm, steady chime",
+            "outcome": "The chime makes the creatures sway in time; one steals a gingerbread crumb and vanishes.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hang a dozen mismatched socks as decoys",
+            "outcome": "The shadows pause to inspect the socks. One seems to give a sock an approving nod.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Shadows at the Shutters",
+      "zone": "cottage",
+      "locationName": "The Shuttered Cottages of Gloam Lane",
+      "ambience": "night",
+      "event": "The friends’ lanterns cast long shadows over Gloam Lane, where frost has painted fern shapes across every window. Something skitters just beyond the shutters, accompanied by the soft clink of a bell. Tovin Wick offers a neat row of protective embers, then labels one jar “Definitely Not Soup.”",
+      "recap": "At Blackout Square, the friends searched around the empty lantern hooks, heard the last lantern’s strange chime, and followed Marnie’s riddle towards the pines. That night, shadow-creatures gathered outside cottage shutters and scattered from candlelight.",
+      "goal": "Keep the cottages bright, compare the neighbours’ accounts, and decide which trail sounds trustworthy.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Embers Before the Snow",
+          "kind": "catch",
+          "story": "Protective embers drift through the fog above the cottage roofs while shadow-wisps swirl around them. Tovin says every ember you catch will help brighten the homes until morning.",
+          "instructions": "Catch the falling ember items and avoid the shadow shards. Catch eight embers within 45 seconds.",
+          "winText": "Catch at least eight embers before the timer runs out.",
+          "scale2": "Lower the target to six and extend the timer by 15 seconds.",
+          "scale6": "Raise the target to twelve and shorten the timer by 10 seconds; split players across two catch lanes.",
+          "meterReward": 12,
+          "why": "The drifting embers offer a warm way to help the cottage windows hold their glow through the night.",
+          "data": {
+            "catchItem": "ember",
+            "avoidItem": "shard",
+            "target": 8,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Neighbours’ Night Watch Quiz",
+          "kind": "quiz",
+          "story": "The neighbours gather in the candlelit cottage kitchen, where cocoa steam fogs the window and someone has drawn a smiley face in the condensation. Their questions test what the group has learned so far.",
+          "instructions": "Choose one answer for each of four questions. Pass at least three to earn the neighbours’ trust.",
+          "winText": "Answer at least three questions correctly.",
+          "scale2": "Use three questions and require two correct.",
+          "scale6": "Use five questions and require four correct; players may divide questions between them.",
+          "meterReward": 10,
+          "why": "The neighbours’ recollections help the friends compare what they have already noticed around Gloamwick.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the last lantern’s echo suggest?",
+                "options": [
+                  "It echoed twice, though only one lantern showed",
+                  "It sounded like a dog barking",
+                  "It came from the bell tower only",
+                  "It stopped when the wind blew"
+                ],
+                "answer": 0,
+                "explain": "The chime seemed to echo twice, suggesting an enclosed place."
+              },
+              {
+                "q": "What frightened the shadow-creatures away?",
+                "options": [
+                  "A loud sneeze",
+                  "Warm embers",
+                  "A silver spoon",
+                  "A snowball"
+                ],
+                "answer": 1,
+                "explain": "Tovin observed that the creatures shy away from warm embers."
+              },
+              {
+                "q": "What clue pointed towards the pine trail?",
+                "options": [
+                  "A wet boot",
+                  "A tiny pawprint in frost",
+                  "A red ribbon",
+                  "A broken mug"
+                ],
+                "answer": 1,
+                "explain": "A tiny pawprint was pressed into frost near the vanished lanterns."
+              },
+              {
+                "q": "Which colour was the thread on the bell?",
+                "options": [
+                  "Teal",
+                  "Orange",
+                  "Gold",
+                  "Violet"
+                ],
+                "answer": 0,
+                "explain": "The bell had a teal thread tied through its handle."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "One Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "Three witnesses offer accounts of the night’s tracks—Marnie, Tovin, and Pip Sootwhisk, a chattering pine marten who scampers in from the woods—though the fog has left everyone a little muddled. Compare their claims with the evidence: the creatures leave no footprints where the snow is powdery.",
+          "instructions": "Read each resident’s statement and select the one false account. Exactly one is a lie; use the powdery-snow clue to spot it.",
+          "winText": "Identify the one account that cannot be true.",
+          "scale2": "Show two statements at a time and allow an extra review of the clue.",
+          "scale6": "Have two teams independently identify the lie, then compare their evidence.",
+          "meterReward": 10,
+          "why": "Sorting through clashing stories can keep the friends from following a misleading account into the snow.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marnie Bellweather",
+                "statement": "I saw a little shape cross the square, and the snow there was packed hard by the stalls.",
+                "isLie": false
+              },
+              {
+                "name": "Tovin Wick",
+                "statement": "I followed tiny tracks over the powdery snow all the way to the cottages.",
+                "isLie": true
+              },
+              {
+                "name": "Pip Sootwhisk",
+                "statement": "Near the woods, I found a pawprint where the snow was packed beneath the pine roots.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tovin’s claim is impossible: the shadow-creatures leave no footprints in powdery snow. Marnie describes packed market snow, and Pip’s print was beneath packed pine roots."
+          }
+        }
+      ],
+      "clue": "The false account reveals that the creatures’ apparent tracks are deliberate decoys. The true trail follows hard-packed snow towards the pine roots, where a narrow crack descends underground.",
+      "twist": "At midnight, a ribbon of teal light slides under the friends’ door and curls into the shape of a tiny paw. On it, in hurried soot letters, are the words: “PLEASE DON’T TURN THEM OUT.”",
+      "vote": {
+        "question": "What should the friends do with the message?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Answer gently: “We’re looking for you, not chasing you.”",
+            "outcome": "The teal light steadies, and a shy chime answers from the direction of the forest.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Leave a warm ember beside the door",
+            "outcome": "The ember glows steadily; the paw-shaped light lingers beside it for a moment.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Send a dramatic sock puppet to negotiate",
+            "outcome": "The puppet gets a tiny bow from the darkness, then falls over into a cocoa mug.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Under the Pines",
+      "zone": "forest",
+      "locationName": "The Rootglass Trail",
+      "ambience": "fog",
+      "event": "Fog hangs between the pines like damp lace, and the trail markers blink faint teal beneath their crusts of snow. Pip Sootwhisk darts ahead, then pops back out of a snowdrift with a pinecone stuck to his whiskers. “The cave is this way, probably!” he says, pointing confidently in three directions.",
+      "recap": "On Gloam Lane, the friends helped protect the cottages with embers and heard the neighbours’ accounts. A message in teal light asked them not to turn the lights out, urging a gentler search.",
+      "goal": "Follow the faint glows beneath the pines and investigate the way into the cave.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Follow the Faint Glows",
+          "kind": "route",
+          "story": "The forest markers have been turned out of place, but their teal faces still glow through the fog. Connect the path from the old pine trail to the concealed cave entrance.",
+          "instructions": "Rotate and slide the tiles to link Pine Trail to Cave Entrance.",
+          "winText": "Connect Pine Trail to Cave Entrance with an unbroken path.",
+          "scale2": "Use a 4×4 grid and allow extra time to adjust tiles.",
+          "scale6": "Use a 6×6 grid; split into route-planning and tile-moving teams, with a shorter timer.",
+          "meterReward": 14,
+          "why": "The dim trail markers are the friends’ best guide through the fog towards the concealed entrance.",
+          "data": {
+            "gridSize": 5,
+            "from": "Pine Trail",
+            "to": "Cave Entrance"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Buried Lantern Shard",
+          "kind": "dig",
+          "story": "A clearing lies beneath the roots, marked by blue glimmers and scattered ice-rimed pinecones. Pip says the lantern shard is buried somewhere safe, which he insists is “a very trustworthy word.”",
+          "instructions": "Tap snow tiles on the 6×6 clearing grid to uncover the treasure. Avoid the frozen hazards and find the lantern shard.",
+          "winText": "Find the buried shard without tapping more than three hazards.",
+          "scale2": "Use a 5×5 grid and reduce hazards to four.",
+          "scale6": "Use a 7×7 grid and add two hazards; divide the grid into search zones.",
+          "meterReward": 14,
+          "why": "A lantern shard buried beneath the roots could help the friends understand the glow along the trail.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "shard",
+            "treasureName": "Teal Lantern Shard",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Cave’s Scratched Message",
+          "kind": "cipher",
+          "story": "Inside the crack, the rock walls shine like dark glass. A message has been scratched into a crystal with one shaky claw; the letters seem to have been shifted by a careful hand.",
+          "instructions": "Decode the cave message using the clue. Every letter was shifted three places forward in the alphabet, so step each one back three.",
+          "winText": "Decode the three-word message scratched into the crystal.",
+          "scale2": "Reveal the hint and let players decode one word at a time.",
+          "scale6": "Divide the plaintext among the team and let everyone compare decoded words.",
+          "meterReward": 15,
+          "why": "The scratched cave message gives the friends a chance to read what someone left on the dark-glass walls.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "I FEAR DARK",
+            "hint": "Move every letter three places backward in the alphabet; A wraps around to X."
+          }
+        }
+      ],
+      "clue": "The scratched message—“I FEAR DARK”—and the lantern shard show that the thief is gathering light to ward off fear, not to extinguish the village for mischief.",
+      "twist": "The cave entrance sighs open beneath the roots. Far below the lake, several stolen lanterns glow in a cluster—and a small shadow curls around them like a creature guarding a nest.",
+      "vote": {
+        "question": "How should the friends approach the cave?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carry warm embers and speak softly",
+            "outcome": "The clustered lanterns stop flickering, and the little shadow does not retreat.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Bring the chime pattern from the square",
+            "outcome": "The cave echoes the melody back, note for note, with one bashful extra ding.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Enter wearing ridiculous paper moustaches",
+            "outcome": "The shadow turns its head. Everyone agrees the moustaches are excellent, though not especially persuasive.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Mirrors Below",
+      "zone": "lake",
+      "locationName": "The Underlake Mirror Cavern",
+      "ambience": "aurora",
+      "event": "Beneath the frozen lake, a cavern opens around a sheet of still, dark water. Reflections of the friends’ lanterns drift across the ceiling while crystal ridges hum like glasses being gently tapped. Edda Frostglass waits beside a row of mirrors and says, “Look twice. The first reflection is usually showing off.”",
+      "recap": "The friends followed the teal markers under the pines, found a lantern shard, and deciphered a frightened message in the cave. Beyond the opening, stolen lanterns glimmered around a small shadow.",
+      "goal": "Cross the mirror cavern carefully and learn what its reflected lights can show.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Reach the First Mirror",
+          "kind": "maze",
+          "story": "A maze of narrow ledges skirts the black water and leads to the first mirror. The glowing mirror marks the safe goal beyond the winding cave passages.",
+          "instructions": "Walk the 9×9 cave maze to reach the glowing mirror. Stay on the open paths and avoid the water’s edge.",
+          "winText": "Reach the mirror at the maze’s goal.",
+          "scale2": "Use a 7×7 maze and a slower movement timer.",
+          "scale6": "Use an 11×11 maze; form a navigator and movement team, with a slightly shorter timer.",
+          "meterReward": 14,
+          "why": "The ledges around the dark water lead deeper into a cavern where the mirrors may offer a clearer view.",
+          "data": {
+            "size": 9,
+            "goalName": "First Mirror",
+            "goalAsset": "mirror"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Match the Light-Beams",
+          "kind": "match",
+          "story": "Five coloured beams cross the cavern, each landing on a different mirror. Edda’s note reads: “Sea-green finds the wave, fire-gold the flame, ice-blue the snowflake, starlight silver the star, and twilight violet the moon.”",
+          "instructions": "Drag each beam to the mirror Edda’s note sends it to. Match all five pairs using her note and the etched symbols.",
+          "winText": "Match every beam to the correct mirror.",
+          "scale2": "Use four pairs and allow extra time to read the labels.",
+          "scale6": "Use seven pairs and split the matches among players before a team review.",
+          "meterReward": 12,
+          "why": "Matching the beams to their mirrors helps the friends make sense of the cavern’s strange arrangement of light.",
+          "data": {
+            "theme": "Cavern beams and the mirrors they strike",
+            "pairs": [
+              {
+                "a": "Teal beam",
+                "b": "The mirror etched with a wave"
+              },
+              {
+                "a": "Violet beam",
+                "b": "The mirror etched with a crescent"
+              },
+              {
+                "a": "Amber beam",
+                "b": "The mirror etched with a flame"
+              },
+              {
+                "a": "Blue beam",
+                "b": "The mirror etched with a snowflake"
+              },
+              {
+                "a": "Silver beam",
+                "b": "The mirror etched with a star"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Reflection Order",
+          "kind": "sort",
+          "story": "A beam can cross the cavern only if the mirrors are turned in the order Edda observed. She recites the route twice, then pauses to allow a small burp of crystal dust from the ceiling.",
+          "instructions": "Sort the mirrors into the reflection sequence Edda recites: wave first, crescent second, flame third, snowflake fourth, star fifth.",
+          "winText": "Put the five mirrors in the stated reflection order.",
+          "scale2": "Use the first four mirrors and allow an extra review of the rule.",
+          "scale6": "Add two decoy mirrors and let players sort in pairs, then reconcile the order.",
+          "meterReward": 12,
+          "why": "The order of the reflections matters if the friends are to follow the light through the cavern.",
+          "data": {
+            "prompt": "Order the mirrors by the beam’s path: wave, then crescent, then flame, then snowflake, then star.",
+            "items": [
+              "Wave Mirror",
+              "Crescent Mirror",
+              "Flame Mirror",
+              "Snowflake Mirror",
+              "Star Mirror"
+            ]
+          }
+        }
+      ],
+      "clue": "The beam reveals a dry nook beyond the final mirror, lined with the missing lanterns. A note in the nook is in Orrin’s handwriting: “For the little one who fears the dark—there will always be a light to come home to.”",
+      "twist": "A small creature steps into the beam and flinches at its own reflection. The lanterns around it flare, then dim; the friends realise it is trying to keep the cave bright enough to feel safe.",
+      "vote": {
+        "question": "What should the friends promise the creature?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A lantern of its own and a place at the feast",
+            "outcome": "The creature leans towards the glow and repeats, very softly, “A place.”",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "A nightly shared lantern walk with the friends",
+            "outcome": "The creature gives a cautious nod; the cave’s reflections brighten a little.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "A very small hat for its lantern",
+            "outcome": "The creature looks puzzled, then accepts the hat. The hat immediately slides off.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "A Light of Its Own",
+      "zone": "tower",
+      "locationName": "The Lantern-Keeper’s Rooftop Tower",
+      "ambience": "night",
+      "event": "The friends climb to the old lantern-keeper’s tower, where frost rims every stair rail and the village shines below in patches of teal. Nix waits beside a nest of stolen lanterns, curled around Orrin’s old promise-note. Orrin brings a new lantern, and the friends make room for one more chair at the Christmas feast.",
+      "recap": "Below the lake, the friends reached the mirrors and followed their beams through the cavern. In a dry nook, they found the missing lanterns and a note promising that a little one would always have a light to come home to.",
+      "goal": "Climb to the rooftop tower, meet the moment with warmth, and prepare a lantern for Christmas.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Lantern-Keeper’s Call",
+          "kind": "rhythm",
+          "story": "Orrin remembers a steady calling chant that once calmed the little cave-dweller. The lantern flame flickers in time as the friends prepare to answer it together.",
+          "instructions": "Tap along with the named calling chant, keeping the beat for at least nine of its twelve beats at 100 BPM.",
+          "winText": "Tap accurately on at least nine beats.",
+          "scale2": "Use eight beats and require six accurate taps.",
+          "scale6": "Use sixteen beats and require twelve accurate taps; split into two tapping teams.",
+          "meterReward": 14,
+          "why": "Orrin’s old calling chant gives the friends a steady way to make themselves heard above the tower’s winter hush.",
+          "data": {
+            "song": "Orrin’s Lantern Call",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "An Invitation in Warm Words",
+          "kind": "pitch",
+          "story": "Nix has never been invited to a feast and does not know what a place at the table means. The friends write a short invitation that promises belonging, a lantern of its own, and room for its quirks.",
+          "instructions": "Welcome Nix to the Christmas feast and promise a lantern and friendship.",
+          "winText": "Write at least 12 words and include a kind invitation, a lantern of Nix’s own, and a promise to celebrate together.",
+          "scale2": "Require eight words and judge for welcome plus a shared lantern promise.",
+          "scale6": "Each player contributes one sentence; combine them into a single invitation of at least 20 words.",
+          "meterReward": 15,
+          "why": "A kind invitation can make a Christmas gathering feel less strange to someone who has never had a place at one.",
+          "data": {
+            "prompt": "Invite Nix to the Christmas feast as a friend, promising a lantern of its own and a place among the group.",
+            "criteria": "Reward warmth, an explicit welcome to the Christmas feast, a lantern promised to Nix, and friendship or shared celebration.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Light the New Lantern",
+          "kind": "sequence",
+          "story": "The new lantern waits with its wick unlit while the returned lights are arranged around the tower. Marnie taps the old chime pattern, and Nix watches with hopeful, shining eyes.",
+          "instructions": "Listen to the growing pattern of bells and repeat it in order. Complete four rounds beginning with a two-note pattern.",
+          "winText": "Repeat all four rising chime patterns correctly to light Nix’s lantern.",
+          "scale2": "Use three rounds and allow extra replay time.",
+          "scale6": "Use five rounds and alternate players between rounds; shorten the replay pause slightly.",
+          "meterReward": 18,
+          "why": "The new lantern and familiar chime bring the friends’ five-night journey to a warm, bright close.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "Nix took the lanterns because it feared the dark and believed the village would soon turn out every light. Orrin’s old note proves that the villagers once welcomed it—and the friends’ promise lets it believe them again.",
+      "twist": "Nix returns every lantern to its hook, keeping only the new one gifted by the friends. Teal light blooms across Gloamwick as the shadow-creatures resolve into harmless reflections; the village doors swing open, and cocoa, gingerbread, and laughter spill into the snow.",
+      "vote": {
+        "question": "How should the friends celebrate with Nix?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Nix to light the square together",
+            "outcome": "Nix lights each lantern while the friends sing Marnie’s slightly off-key chime song.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Start the feast with a toast and a spare chair",
+            "outcome": "Nix sits proudly beside the cocoa pot and discovers that gingerbread has corners worth licking.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Hold a shadow-puppet contest",
+            "outcome": "Nix wins by making a puppet that looks exactly like a surprised turnip.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Hearthglow at 70 or higher and at least 8 Glimmer Shards, Nix returns the stolen lanterns and receives one of its own. The friends restore every light in Gloamwick, welcome Nix to the Christmas feast, and celebrate beneath a warm canopy of teal lanterns.",
+    "softLoseText": "Even if the friends fall short, their clues and kindness reach Nix. Orrin helps return the lanterns one by one, and the village holds a smaller, candlelit feast while the friends promise to keep Nix company until every shadow feels friendly."
+  },
+  "rewards": [
+    "Teal Lantern Trail: a soft glowing footprint effect for the group.",
+    "Gloamwick Cocoa Cape: a deep-blue cape trimmed with steaming mug-shaped embroidery.",
+    "Nix’s Little Lantern: a cosmetic shoulder companion that glows brighter when friends gather."
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+ "id": 56,
+ "lang": "hinglish",
+ "at": 1797764169040,
+ "fields": {
+  "title": {
+   "h": "a50c7cadd898",
+   "t": "The Shadow Elf"
+  },
+  "tagline": {
+   "h": "c7ec8f0d26fc",
+   "t": "Candlelight mein chhupi ek mystery—jahan nazar aana, yaad rakha jaana aur table par sabke liye jagah banana matter karta hai."
+  },
+  "setting.description": {
+   "h": "2ccad0355ece",
+   "t": "Pahaadon ke beech basa ek chhupa sa gaon, jahan khidkiyon par paale ke pankh jamte hain, tang galiyon mein lantern jhoolte hain, aur dost har sardi Christmas manane ke liye ikattha hote hain. Purani workshop mein Pip Thimblewick rehta hai, ek apprentice toymaker, jiska saaya abhi-abhi uske bina hi chal pada hai."
+  },
+  "hook": {
+   "h": "2782151a75ef",
+   "t": "Christmas gathering ki pehli raat, Pip ka saaya workshop ki deewar se chhootkar candlelight mein tezi se sarakta hai, aur peeche soot ki lakeer aur rahasyamayi tareeke se khule ribbons chhod jaata hai. Subah tak, gaon ke toys idhar-udhar bikhre aur toote hote hain, aur kuch bilkul aam footprints doston ko shak ke ghere mein la dete hain. Saaya Christmas barbaad nahi karna chahta: woh bas bechaini se chahta hai ki koi un kahaaniyon ko yaad kare jo usne Pip ke saath share ki thi. Sach jaanne, unhe phir milane aur lantern ceremony ko zinda karne ke liye tumhare paas paanch din hain."
+  },
+  "premise.who": {
+   "h": "689ea8bcb44a",
+   "t": "Tum aur tumhare dost Christmas manane ke liye Gloamglass Village mein ikattha ho rahe ho—paale se saji khidkiyon, jhoolte lanterns aur Pip Thimblewick ki workshop ke garam, bikhre samaan ke beech. Jab Pip ka saaya deewar se phisal kar nikal jaata hai, tumhari cozy mulaqat candlelight wali gaon ki mystery ban jaati hai."
+  },
+  "premise.stakes": {
+   "h": "88b9a7444b10",
+   "t": "Agar tum nakaam rahe, toh Christmas lantern ceremony ki chamak feeki pad sakti hai, aur Pip ki purani kahaaniyan ansuni reh sakti hain. Toys aur gathering ab bhi matter karte hain—par yeh bhi zaroori hai ki kisi ko alag-thalag mehsoos na ho."
+  },
+  "premise.goal": {
+   "h": "b8754f9459b6",
+   "t": "Paanch din tak, gaon ke uljhe hue nishaan follow karo, pata lagao ki saaya kya maang raha hai, aur Pip ko uske liye dobara jagah banane mein help karo. Phir Christmas lantern ceremony ke liye doston ko saath lao."
+  },
+  "meter.name": {
+   "h": "33814a6faec7",
+   "t": "Gathering Glow"
+  },
+  "tokenName": {
+   "h": "a33773912695",
+   "t": "Memory Shards"
+  },
+  "roles.0.name": {
+   "h": "fb9bbba6455c",
+   "t": "Lantern Reader"
+  },
+  "roles.0.ability": {
+   "h": "8ec72859deea",
+   "t": "Har din ek baar, kisi bhi puzzle par free hint maango; tumhara lantern pal bhar ke liye jawab ka aakaar dikha dega."
+  },
+  "roles.0.bestFor": {
+   "h": "945faba88181",
+   "t": "Aise players jinhe clues solve karna aur patterns dhoondhna pasand hai."
+  },
+  "roles.0.storyRole": {
+   "h": "da538e1ab34a",
+   "t": "Tum group ke lantern reader ho, aur jab koi uljha hua pattern apna ek aur chhota sa hissa khol deta hai, tum sabse zyada khush hote ho. Yahan, ek steady glow workshop ke ajeeb nishaan kam daraavne bana sakta hai."
+  },
+  "roles.1.name": {
+   "h": "6748576ec137",
+   "t": "Parlour Listener"
+  },
+  "roles.1.ability": {
+   "h": "a2ffd5c6b470",
+   "t": "Har din NPC se teen extra sawaal poochho; sabse halki fusfusahat bhi tumhare kaanon tak pahunch jaati hai."
+  },
+  "roles.1.bestFor": {
+   "h": "0ab1641a5986",
+   "t": "Aise players jinhe gaon waalon se baatein karna aur kahaaniyan compare karna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "0d4f9329fc23",
+   "t": "Tum group ke parlour listener ho, woh dost jo cups ki khanak ke beech halki si baat bhi pakad leta hai. Fuspusaahaton aur aadhi-suni kahaaniyon se bhare gaon mein, yeh khoobi sabki awaaz ko jagah dilati hai."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa Keeper"
+  },
+  "roles.2.ability": {
+   "h": "5f5500566014",
+   "t": "Har din ek baar, thoda cozy aur himmat bhara break lo aur 10 Gathering Glow restore karo."
+  },
+  "roles.2.bestFor": {
+   "h": "95af2bbb052c",
+   "t": "Aise players jo group ka hausla banaye rakhte hain aur sabko sambhalte hain."
+  },
+  "roles.2.storyRole": {
+   "h": "2e20de923cb2",
+   "t": "Tum group ke cocoa keeper ho, jab dhund aur ghabrahat chhaane lage toh ek garam sa break dene ke liye taiyaar. Tumhara shaant rehna doston ke liye saath milkar aage badhna aasaan banata hai."
+  },
+  "roles.3.name": {
+   "h": "5b9abec07ad2",
+   "t": "Memory Binder"
+  },
+  "roles.3.ability": {
+   "h": "52b269f7781a",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo, taaki dhund mein koi detail kho na jaaye."
+  },
+  "roles.3.bestFor": {
+   "h": "96174aff8b84",
+   "t": "Aise players jinhe clues jama karna aur team ko organised rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "92bff315a336",
+   "t": "Tum group ke memory binder ho, woh dost jo dhyaan se record rakhta hai jab baaki log agla clue dhoondhne nikalte hain. Kahaaniyon aur yaad rakhe jaane ki is kahaani mein, tumhare notes group ko zaroori baatein yaad rakhne mein help karte hain."
+  },
+  "roles.4.name": {
+   "h": "26f426086176",
+   "t": "Bell Keeper"
+  },
+  "roles.4.ability": {
+   "h": "0e8c16233630",
+   "t": "Sequence, rhythm ya catch activities par apna meter reward double karo; tumhari timing bilkul sahi bajti hai."
+  },
+  "roles.4.bestFor": {
+   "h": "9a312fc45995",
+   "t": "Aise players jinhe patterns aur beats ki achhi samajh hai."
+  },
+  "roles.4.storyRole": {
+   "h": "74caaf28606f",
+   "t": "Tum group ke bell keeper ho, tumhari beat par achhi pakad hai aur doston ko ek saath taal mein laane ki khoobi bhi. Aise gaon mein yeh kaam aata hai, jahan Christmas ki halchal ke saath bells, rhythms aur sahi timing chalti hain."
+  },
+  "roles.5.name": {
+   "h": "e9b5f1a21885",
+   "t": "Glimmer Scout"
+  },
+  "roles.5.ability": {
+   "h": "b62c296d059a",
+   "t": "Timed activities ke liye 20% zyada waqt pao aur har din ek extra hidden-item highlight."
+  },
+  "roles.5.bestFor": {
+   "h": "6eac9ad46c9d",
+   "t": "Aise players jinhe raunak bhare scenes explore karna aur chhoti details dhoondhna pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "c033c7563af5",
+   "t": "Tum group ke glimmer scout ho, busy room ke us kone ki taraf khinchte ho jahan koi chhoti si detail candlelight mein chamak uthti hai. Tumhari chaukanni nazar toys, dhund aur lanterns ke beech chhupi mystery ke liye ekdum sahi hai."
+  },
+  "npcs.0.title": {
+   "h": "78af74a682ce",
+   "t": "Apprentice Toymaker"
+  },
+  "npcs.0.personality": {
+   "h": "7940ea700c98",
+   "t": "Meharbaan, thoda ghabraya hua, aur haath mein screwdriver ho toh kaafi zyada bahadur."
+  },
+  "npcs.0.speechStyle": {
+   "h": "b0a8693d77f7",
+   "t": "Jaldi-jaldi bolta hai, phir paas ki cheez se maafi maangta hai: “Oh! Maaf karna, chhote hinge.”"
+  },
+  "npcs.0.bio": {
+   "h": "19ff67f2bdcd",
+   "t": "Meharbaan aur thoda ghabraya hua apprentice toymaker, Pip screwdriver paas rakhta hai aur hinge ke squeak karne par usse maafi maangta hai. Christmas ke liye tum uske hearthlit workshop mein uske saath ikattha hue ho."
+  },
+  "npcs.0.wants": {
+   "h": "2316c8fc9991",
+   "t": "Woh chahta hai ki gathering ke liye gaon ke toys taiyaar hon aur Christmas celebration garamjoshi bhara aur sabka swaagat karne wala lage."
+  },
+  "npcs.1.title": {
+   "h": "c3524b1fe172",
+   "t": "Market Stall Keeper"
+  },
+  "npcs.1.personality": {
+   "h": "d49bd2d5ae8d",
+   "t": "Furtila, bade dil wala fixer, jo dikhawa karta hai ki use kisi ki fikr nahi."
+  },
+  "npcs.1.speechStyle": {
+   "h": "ab907e2ea40d",
+   "t": "Zyaadatar advice ke end mein kehta hai, “Bas, itna kaafi hai,” chahe bilkul bhi kaafi na ho."
+  },
+  "npcs.1.bio": {
+   "h": "1eb74241a61b",
+   "t": "Band toy stalls par, tez-tarraar Market Stall Keeper Mara Bellweather muffler theek karte hue practical help deti hai, phir kehti hai, “Bas, itna kaafi hai.” Tum usse gaon ke bazaar waalon ke beech milte ho."
+  },
+  "npcs.1.wants": {
+   "h": "93bfed909d31",
+   "t": "Woh Christmas ke liye bazaar ko achhe se sambhaal kar rakhna chahti hai aur use fikr hai ki gaon ki holiday ki bhaag-daud taiyaariyon se aage nikal jayegi."
+  },
+  "npcs.2.title": {
+   "h": "b57ded912489",
+   "t": "Clock-Tower ki Dekhbhaal Karne Wala"
+  },
+  "npcs.2.personality": {
+   "h": "e39166c4079a",
+   "t": "Ek sanjeeda, buzurg raven jo chupke se puzzles aur chamakdaar buttons ka deewana hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "044b68ee4c3c",
+   "t": "Aam cheezon ke liye bhi badi-badi announcements karta hai: “Haaye, kettle khaali hai.”"
+  },
+  "npcs.2.bio": {
+   "h": "308b996f42fa",
+   "t": "Clock-Tower ki Dekhbhaal Karne Wala ek sanjeeda buzurg raven hai, jo aam cheezon ke baare mein bhi badi-badi announcements karta hai—khaali kettle ke baare mein bhi. Doston ki Christmas talaash ke dauraan tum tower par Bramble se baat kar sakte ho."
+  },
+  "npcs.2.wants": {
+   "h": "e773cbbce857",
+   "t": "Bramble chahta hai ki clock tower sab theek rahe aur use umeed hai ki holiday ki halchal uske kaam-kaaj mein khalal nahi dalegi."
+  },
+  "npcs.3.title": {
+   "h": "e81a02e872d9",
+   "t": "Jungle ki Kahaaniyan Sunane Wali"
+  },
+  "npcs.3.personality": {
+   "h": "3b14d9b30069",
+   "t": "Sabr wali, dhyaan se dekhne wali, aur har practical kaam ko kisi legend jaisa bana dene ki shaukeen."
+  },
+  "npcs.3.speechStyle": {
+   "h": "ce95243ad1f3",
+   "t": "Narm paheliyon mein baat karti hai, phir agar tum do baar poochho toh seedha jawaab de deti hai."
+  },
+  "npcs.3.bio": {
+   "h": "3387f6057b83",
+   "t": "Sabr wali Forest Storykeeper Juniper Vale practical kaamon ko legends jaisa bana deti hai, phir agar tum do baar poochho toh seedha jawaab deti hai. Christmas adventure ke dauraan woh doston ka apni chaandni se roshan clearing mein swagat karti hai."
+  },
+  "npcs.3.wants": {
+   "h": "6c44be6d372a",
+   "t": "Woh chahti hai ki Christmas ki mehfil mein gaon ki kahaaniyon ke liye bhi jagah ho aur use umeed hai ki sabko apni baat share karne ka swagat mehsoos hoga."
+  },
+  "npcs.4.title": {
+   "h": "56f14369ae8b",
+   "t": "Festival Hall ka Lantern Jalane Wala"
+  },
+  "npcs.4.personality": {
+   "h": "907e7661a17a",
+   "t": "Ek saavdhaan, dheemi awaaz mein bolne wala maker, jo har lantern ki charmarahat pehchaanta hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "ff12a0278300",
+   "t": "Dheemi awaaz mein saans ke neeche ginta hai: “Ek wick, do wick, arre baap re, teen.”"
+  },
+  "npcs.4.bio": {
+   "h": "c11767851dc1",
+   "t": "Festival Hall Lamplighter Tallow Reed dheemi awaaz mein bolta hai aur saans ke neeche apni wicks ginta hai: “Ek wick, do wick, arre baap re, teen.” Christmas ki taiyaari karte doston ke saath tum use lanterns ke beech paate ho."
+  },
+  "npcs.4.wants": {
+   "h": "e5fa5c254d75",
+   "t": "Woh chahta hai ki jashn ke liye festival hall ke lanterns taiyaar hon aur use fikr hai ki har lau ki sahi dekhbhaal honi chahiye."
+  },
+  "trickster.name": {
+   "h": "a877b574d193",
+   "t": "Maujood Soot-Mozon Wala Dost"
+  },
+  "trickster.pranks.0": {
+   "h": "13db2d4560a9",
+   "t": "Jab koi na dekh raha ho, toh do doston ke muffler ke siron ko pyaar se bow mein baandh do aur ek note chhod do, “Mufflers ne sulah kar li hai.”"
+  },
+  "trickster.pranks.1": {
+   "h": "a4cd9eed78d8",
+   "t": "Cocoa ke bartan par ek chhota sa kaagaz ka crown rakho aur use “Baron Hot-Chocolate, Bhaap ka Rakhwaala” ghoshit karo."
+  },
+  "trickster.pranks.2": {
+   "h": "6d551a84daf8",
+   "t": "Ek mitten ko ulta kar do aur usmein surprise sceptre ke taur par candy cane chhupa do."
+  },
+  "trickster.pranks.3": {
+   "h": "f050443feff0",
+   "t": "Teen lakdi ke toys ko aise sajao jaise woh bahut hi serious committee meeting kar rahe hon."
+  },
+  "days.0.title": {
+   "h": "38d115570a7b",
+   "t": "Saaya Chupke Se Nikal Jaata Hai"
+  },
+  "days.0.locationName": {
+   "h": "a551d1689e00",
+   "t": "Pip’s Hearthlit Workshop"
+  },
+  "days.0.event": {
+   "h": "8169c3a35072",
+   "t": "Pala workshop ki khidkiyon par fern ke naqsh bana deta hai, aur cocoa ki bhaap aadhe range hue toys ke jungle ke beech ghoomti hai. Pip apne saaye ko naya dance step dikhane ke liye bulaata hai—par woh silhouette jhukkar salaam karta hai, chhota sa haath hilaata hai, aur workbench ke neeche daud jaata hai. Deewaar ke andar kahin se ek baar ghanti bajti hai, aur har lakdi ka toy darwaaze ki taraf mud jaata hai."
+  },
+  "days.0.goal": {
+   "h": "ebb46dc23065",
+   "t": "Pip’s Hearthlit Workshop mein bhaage hue saaye ke nishaan dhoondo aur dhyaan se suno ki workshop ki ghantiyan aur soot tumhe kya bata sakte hain."
+  },
+  "days.0.clue": {
+   "h": "6d2f8013c333",
+   "t": "Yaad ka Tukda 1: Saaye ka paighaam hai, “JAB TUM NAHI DEKHTE, TAB MAIN NAACHTA HOON.” Uske nishaan shararati hain, nuksaan pahunchane wale nahi: feather, spool aur bell ko bas hilaaya gaya tha, barbaad nahi kiya. Pip ko yaad hai ki usne hearth ke paas saaye ko kahaaniyan sunaayi thi."
+  },
+  "days.0.twist": {
+   "h": "a789e4997400",
+   "t": "Ek toy soldier apne aap workbench par march karta hai, Pip ke cocoa ke paas rukta hai aur mug ko salute karta hai. Subah, soot ke pairon ke nishaan bazaar ke stalls ki taraf jaate hain—aur unke peeche ek aam boot ka nishaan bhi hai."
+  },
+  "days.0.vote.question": {
+   "h": "ea500d85635e",
+   "t": "Saaye ke pehle paighaam par doston ko kya karna chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "67960f696739",
+   "t": "Ek garam lantern chhodkar use baat karne ke liye bulao"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "354b5519f58a",
+   "t": "Dost workshop ki khidki ke paas ek lantern rakh dete hain. Uski roshni sthir ho jaati hai, aur saaye ke pairon ke nishaan uske paas aakar ruk jaate hain."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "d77a6ef4398a",
+   "t": "Soot ke nishaan saath milkar follow karo"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "2e57a0703e12",
+   "t": "Group nishaanon ke peeche gali tak jaata hai, jahaan kisi ne soot mein muskurata chehra banaaya hai."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "9c90a6aa644e",
+   "t": "Pip se saaye ka dance karne ko kaho"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "1f032e86e006",
+   "t": "Pip naatakiya ghoomta hai, ek plush sheep ko gira deta hai, aur maafi maangte hue uske saamne jhukta hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "ebf5abc6c637",
+   "t": "Soot Mein Workshop ke Nishaan"
+  },
+  "days.0.activities.0.story": {
+   "h": "5071648fc850",
+   "t": "Hearth ke kinaare thande pad gaye hain, aur bikhre hue tools ke beech soot ke pankh ud rahe hain. Bhaagte hue saaye ne jo chhote nishaan chhode, unhe dhoondo."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "31ceea8373d9",
+   "t": "Bikhri hui 3D workshop mein diye gaye objects aur nishaan dhoondo. Search poori karne ke liye 9 mein se kam se kam 7 listed items dhoondo."
+  },
+  "days.0.activities.0.winText": {
+   "h": "2d6090272d65",
+   "t": "Jeetne ke liye listed 9 objects mein se kam se kam saat dhoondo."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "dfb4d6bac61e",
+   "t": "Do players ke saath, workshop ka bikhra samaan kam hota hai aur dhoondhne ka timer zyada lamba hota hai."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "823d820ce0c9",
+   "t": "Chhe players ke saath, do search teams mein bant jao; zyada samaan bikhra hoga, lekin har team ko ek shared highlight milega."
+  },
+  "days.0.activities.0.why": {
+   "h": "df40036ffb1b",
+   "t": "Workshop ko bikhri hui haalat mein chhoda gaya hai, aur idhar-udhar pade nishaan dost ko samajhne mein madad kar sakte hain ki shadow kaise nikal bhaaya."
+  },
+  "days.0.activities.0.data.room": {
+   "h": "45874c2c752f",
+   "t": "Pip’s workshop, jahan chulhe ke aas-paas soot ka gola hai, candle ke hooks hil rahe hain, lakdi ka ghoda jhool raha hai, aur khidkiyon par paale ki lakeerein hain."
+  },
+  "days.0.activities.1.title": {
+   "h": "fbb12c8950bc",
+   "t": "Soot-Script ki Chetavni"
+  },
+  "days.0.activities.1.story": {
+   "h": "474de1f915f0",
+   "t": "Khidki par soot ki ek lakeer aisi lagti hai jaise kisi aise haath ne akshar likhe hon jisne kabhi chalk pakdi hi na ho. Pip shadow ke tedhe-medhe capital letters pehchaan leta hai, haalaanki woh kehta hai ki shadow hamesha se hi dikhawa karta aaya hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "935d0c208653",
+   "t": "Cipher hint ka use karke uljhe hue message ko decode karo. Jawaab shadow ke apne shabdon mein ek chhota sa phrase hai."
+  },
+  "days.0.activities.1.winText": {
+   "h": "a303802f7322",
+   "t": "Shadow ka poora soot message decode karke jeeto."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "25d611283298",
+   "t": "Do players ke saath, hint yeh bhi batata hai ki message mein kitne words hain."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "4003b093863b",
+   "t": "Chhe players ke saath, phrase ko do hisson mein baanto aur submit karne se pehle decoding ke ideas compare karo."
+  },
+  "days.0.activities.1.why": {
+   "h": "1d932aa5d9fa",
+   "t": "Soot ka tedha-medha message group ko shadow ke iraadon ka andaaza lagane ke bajaye uske apne shabd sunne ka mauka deta hai."
+  },
+  "days.0.activities.1.data.hint": {
+   "h": "563e523af422",
+   "t": "Soot ka har nishaan ek letter ke liye hai; pehla word sirf ek letter ka hai."
+  },
+  "days.0.activities.2.title": {
+   "h": "347407c05195",
+   "t": "Workshop Bell ka Pattern"
+  },
+  "days.0.activities.2.story": {
+   "h": "907455aa6abb",
+   "t": "Shadow ke bhaagne se theek pehle Pip ne bells ke notes ki ek ladi suni. Purani handbell abhi bhi bench par chamak rahi hai, jaise woh kahaani dobara sunane ke liye bechain ho."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "c33fc3425251",
+   "t": "Bells par bajti hui badhti sequence suno, phir usi order mein dohrao. Jeetne ke liye paanchon rounds poore karo."
+  },
+  "days.0.activities.2.winText": {
+   "h": "50ddcf5f63f4",
+   "t": "Paanchon rounds mein bell pattern sahi-sahi dohra kar jeeto."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "6f237bc78d95",
+   "t": "Do players ke saath, pattern chhota shuru hota hai aur har sequence do baar bajti hai."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "ddc3c7cb268f",
+   "t": "Chhe players ke saath, rounds dohrane ki baari lo; shuruaati sequence chhoti hoti hai, lekin rounds tezi se aage badhte hain."
+  },
+  "days.0.activities.2.why": {
+   "h": "39b1b8aa7947",
+   "t": "Shadow ke bhaagne se pehle Pip ne bell pattern suna tha, aur use dohrane se us ajeeb pal ki koi baat yaad aa sakti hai."
+  },
+  "days.1.title": {
+   "h": "96e34d174fa2",
+   "t": "Khilone Ilzaam Lagate Hain"
+  },
+  "days.1.locationName": {
+   "h": "e2c7f4fac661",
+   "t": "The Shuttered Toy Stalls"
+  },
+  "days.1.event": {
+   "h": "d85046bacc72",
+   "t": "Market ke chhapparon par kohre ki boondein hain, aur har shutter ke upar latki chhoti peetal ki bells kaanp rahi hain, haalaanki hawa nahi chal rahi. Toy stall ke andar, chabi se chalne wale sipahi toote hue music box ke chaaron taraf gol-gol march kar rahe hain. Kisi ne dhool mein doston ke kichad bhare bootprints chhode hain—haalaanki unmein se aadhe kasam khaate hain ki woh kabhi stall mein aaye hi nahi."
+  },
+  "days.1.recap": {
+   "h": "ce2983d88955",
+   "t": "Pip’s workshop mein, tumne soot se dhake bikhre samaan ko talaasha, ek chetavni decode ki aur bell pattern suna. Shadow ke footprints market ki taraf ja rahe the, jahan aam bootprints ne doston ko shak ke ghere mein la diya."
+  },
+  "days.1.goal": {
+   "h": "9b1bafec744f",
+   "t": "Shuttered toy stalls ko dhyaan se dekho, khilonon aur unke nishaanon ka muqaabla karo, aur market ki alag-alag kahaaniyon ko suljhao."
+  },
+  "days.1.clue": {
+   "h": "b7b08e6d84a8",
+   "t": "Yaadgaar ka Tukda 2: Khilonon ke saath kisi itni chhoti cheez ne chhedchhaad ki ki woh saamne ka shutter khole bina bench tak pahunch sakti thi. Kichad bhare bootprints asli hain, lekin shadow ke patle soot prints se match nahi karte. Nuksaan tod-phod ke bajaye bhadde tareeke se cheezein khangaalne jaisa lagta hai."
+  },
+  "days.1.twist": {
+   "h": "cc8379504118",
+   "t": "Theek kiya hua music box apne aap ek dheema sur bajata hai. Uske dhakkan par, paala likhta hai: “WAHAAN UPAR JAHAN ROSHNI MUDTI HAI.” Clock tower ke lantern chamber se peetal ki ek chaabi gayab hai."
+  },
+  "days.1.vote.question": {
+   "h": "3e228a889e5d",
+   "t": "Galatfehmi paida karne wale bootprints ke baare mein group ko kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "01cd0df47401",
+   "t": "Sabke boots ka shaanti se muqaabla karo"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "0d933871dea0",
+   "t": "Dost ko usi market lane se aaye kichad bhare kai talwe milte hain. Nishaan uljhaate hain, lekin kisi ke doshi hone ka saboot nahi hain."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "6ee34b75a53d",
+   "t": "Bramble se tower tak le chalne ko kaho"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "d8ca9ebf5f60",
+   "t": "Bramble sanjeeda andaaz mein ek ailaan karta hai, phir unhe seedha latakti hui bell ki rassi ke andar le jaata hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "16c80f65b2ee",
+   "t": "Har boot ko ek line mein rakho"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "4ebc67ddb481",
+   "t": "Boots ko jaanch ke liye line mein laga diya jaata hai; aakhir tak ek boot ne kaagaz ki chhoti si moochh pehen rakhi hoti hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "5416aa97a6ca",
+   "t": "Gudiyon ke Beech Sipahi"
+  },
+  "days.1.activities.0.story": {
+   "h": "0a52955952b0",
+   "t": "Mara ne khilonon ko ginti ke liye line mein lagaya hai, lekin market ke kohre ne har paint ki hui shakal ko thoda shakki bana diya hai. Shutters khulne se pehle, lakdi ki gudiyon ke beech chabi se chalne wale sipahiyon ko gino."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "586c75812520",
+   "t": "Sirf chabi se chalne wale toy soldiers gino, nutcracker doll ke decoys ko chhodkar. Tumhe jitne sipahi dikh rahe hain, unki kul tadaad submit karo."
+  },
+  "days.1.activities.0.winText": {
+   "h": "a691a420ce57",
+   "t": "Chabi se chalne wale sipahiyon ki bilkul sahi tadaad daal kar jeeto."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "faea94ef1cfe",
+   "t": "Do players ke saath, decoy dolls kam dikhte hain aur scene zyada der tak sthir rehta hai."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "7b7b32106fb4",
+   "t": "Chhe players ke saath, scene ko hisson mein baanto; toy display jaldi dobara saj jaata hai."
+  },
+  "days.1.activities.0.why": {
+   "h": "ac23f09f3e62",
+   "t": "Gudiyon ke chaaron taraf ghoomte chabi se chalne wale sipahi stall ko bechain sa bana dete hain, aur dhyaan se ginti karne par doston ko scene ki zyada saaf tasveer milti hai."
+  },
+  "days.1.activities.0.data.question": {
+   "h": "fae135af5fe3",
+   "t": "Kitne wind-up toy soldiers stall mein hain?"
+  },
+  "days.1.activities.1.title": {
+   "h": "8dcb53b972bc",
+   "t": "Toy Bench par nishaan"
+  },
+  "days.1.activities.1.story": {
+   "h": "fee1e29f7936",
+   "t": "Chaar toote hue toys ek lamp ke neeche rakhe hain, jismein garam brass aur purani dhool ki khushboo hai. Mara kehti hai har tool apna alag nishaan chhodta hai, aur woh nishaanon ko lekar kaafi particular hai."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "538b108887df",
+   "t": "Har toote hue toy ko uske unique tool mark tak drag karo. Har mark us toy ke saath paired hai jise woh damage kar sakta hai."
+  },
+  "days.1.activities.1.winText": {
+   "h": "d0ce17f66776",
+   "t": "Jeetne ke liye chaaron toys ko unke alag-alag tool marks se match karo."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "740598a07173",
+   "t": "Do players ke saath, matches ek baar mein do pairs mein dikhaye jaate hain."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "2a41ef6f53d0",
+   "t": "Chhe players ke saath, pairs mein bant jao aur answers saath mein check karne se pehle alag sets match karne ki race lagao."
+  },
+  "days.1.activities.1.why": {
+   "h": "9de918601cfc",
+   "t": "Toote hue toys aur unhe banane wale tool marks se pata lag sakta hai ki kisi ne laaparwahi se cheezein ulat-pulat ki hain ya jaanbujhkar nuksaan pahunchaya hai."
+  },
+  "days.1.activities.1.data.theme": {
+   "h": "16f6d8864d8e",
+   "t": "Toy ka damage aur use banane wale tools"
+  },
+  "days.1.activities.1.data.pairs.0.a": {
+   "h": "5b65ef1545ba",
+   "t": "Music box ka toota hinge"
+  },
+  "days.1.activities.1.data.pairs.0.b": {
+   "h": "8f4f2069130a",
+   "t": "Flathead screwdriver ka kharoch wala nishaan"
+  },
+  "days.1.activities.1.data.pairs.1.a": {
+   "h": "24775a4e72ed",
+   "t": "Teddy ki udhdi hui silai"
+  },
+  "days.1.activities.1.data.pairs.1.b": {
+   "h": "7cb235218390",
+   "t": "Curved needle ka chhed"
+  },
+  "days.1.activities.1.data.pairs.2.a": {
+   "h": "8dd664e52d56",
+   "t": "Train ke wheel par kharoch"
+  },
+  "days.1.activities.1.data.pairs.2.b": {
+   "h": "09583f9102d2",
+   "t": "Teen daanton wale gear ka khurachne ka nishaan"
+  },
+  "days.1.activities.1.data.pairs.3.a": {
+   "h": "778669dca384",
+   "t": "Toy soldier ka phata coat"
+  },
+  "days.1.activities.1.data.pairs.3.b": {
+   "h": "de56573e23ff",
+   "t": "Chhoti scissors ka kata nishaan"
+  },
+  "days.1.activities.2.title": {
+   "h": "6434f9f73434",
+   "t": "Market ki teen kahaaniyan"
+  },
+  "days.1.activities.2.story": {
+   "h": "a533b96fffa3",
+   "t": "Mara, tower ki dekhbhaal karne wala Bramble, aur Tallow—teeno band stall ke baare mein apni-apni baat batate hain. Unke lafz tameez bhare hain, par unki nazar baar-baar kichad wale nishaanon ki taraf jaati hai."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "d679084940af",
+   "t": "Ek jhooth pakdo: yeh kichad wale footprints se match nahi karta, jo Mara ne ‘band’ shop ke andar jaate hue dekhe the."
+  },
+  "days.1.activities.2.winText": {
+   "h": "a6c800409937",
+   "t": "Jeetne ke liye us gawah ko pehchaano jo jhooth bolkar kehta hai ki shop mein koi nahi gaya."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "e0b68455674d",
+   "t": "Do players ke saath, kichad wale nishaan highlight hote hain aur statements ko bina timer ke dobara dekha ja sakta hai."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "a66718303e10",
+   "t": "Chhe players ke saath, group ke chunne se pehle har player ko ek gawah se sawaal poochhne ka mauka milta hai."
+  },
+  "days.1.activities.2.why": {
+   "h": "8e63fe53c0e5",
+   "t": "Market ki teen baatein aapas mein nahi milti, isliye doston ko har kahaani ko saamne dikh rahi cheezon se tolna hoga."
+  },
+  "days.1.activities.2.data.suspects.0.statement": {
+   "h": "b9dc04827ff9",
+   "t": "Maine suraj nikalne se pehle apna masalon ka stall khola tha, aur maine geele nishaan toy shop ki dehleez paar karte dekhe."
+  },
+  "days.1.activities.2.data.suspects.1.statement": {
+   "h": "8d273b2b67da",
+   "t": "Main hall mein lantern ki battiyan kaat raha tha; jab main square se guzra, tab market ki ghantiyan khamosh thi."
+  },
+  "days.1.activities.2.data.suspects.2.statement": {
+   "h": "c5d529c1c8c6",
+   "t": "Toy shop poori raat band thi. Koi andar nahi gaya, aur kichad ke koi nishaan bhi nahi the."
+  },
+  "days.1.activities.2.data.reveal": {
+   "h": "26a5b1e56cec",
+   "t": "Bramble jhooth bol raha hai: Mara ki pehle wali baat aur saaf dikhte geele footprints sabit karte hain ki koi shop ke andar gaya tha. Bramble tower ki chhat se dekh raha tha aur usne shadow ki shararat ko break-in samajh liya; usne yeh baat chhupayi ki woh wahan tha, kyunki woh ek chamkeela button dhoondh raha tha."
+  },
+  "days.2.title": {
+   "h": "c340909ab5cd",
+   "t": "Tower mein ek roshni ki kiran"
+  },
+  "days.2.locationName": {
+   "h": "9267492f6260",
+   "t": "The Clocktower Lantern Chamber"
+  },
+  "days.2.event": {
+   "h": "ffef938f81bc",
+   "t": "Neeli-hari aurora mein clocktower karahta hai, uske gears aise tik-tik karte hain jaise koi deewar ke paar fusfusa raha ho. Lantern chamber mein mirrors bhare pade hain, aur har ek khaali kamre ka alag hissa dikhata hai. Phir ek mirror mein shadow hilti hai, jabki wahan koi khada nahi—aur sheeshe ke peeche se do baar thapthapati hai."
+  },
+  "days.2.recap": {
+   "h": "95458d903e61",
+   "t": "Market mein, doston ne soldiers gine, damage ki tulna ki aur teen baatein suni. Bootprints uljhaane wale the, pakka saboot nahi; phir music box se ek sur baja, paale jaisa sandesh upar ki taraf ishara karne laga, aur pata chala ki brass tower ki chaabi gayab hai."
+  },
+  "days.2.goal": {
+   "h": "82e32674abf8",
+   "t": "The Clocktower Lantern Chamber ko explore karo aur uski bhatakti roshni ko shadow ke nishaan par daalne ka tareeka dhoondo."
+  },
+  "days.2.clue": {
+   "h": "dc62ad07bb84",
+   "t": "Memory Shard 3: Shadow koi alag creature nahi hai jo bahar se aaya ho. Yeh Pip ki apni shadow hai, aur uski awaaz mein bol sakti hai. Jab usse poochha jaata hai ki woh kyun bhaagi, toh woh sirf itna kehti hai: “Usse poochho ki hum ek-doosre se kya kaha karte the.”"
+  },
+  "days.2.twist": {
+   "h": "f55cd73c3a21",
+   "t": "Lantern ki kiran shadow ko ek pal ke liye rok leti hai, phir woh chhootkar deewar par ek chhoti si tasveer chhod jaati hai: Pip aur ek chhoti shadow saath mein kitaab padhte hue. Aurora feeki pad jaati hai, aur shadow jungle ke raaste par gayab ho jaati hai."
+  },
+  "days.2.vote.question": {
+   "h": "9b51e91ef159",
+   "t": "Yeh jaanne ke baad ki shadow Pip ki hai, group ko uske paas kaise jaana chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "8318d1c59fa3",
+   "t": "Pip ko unki kahaaniyan yaad karne ke liye waqt do"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "4fe36782981e",
+   "t": "Pip bujhe hue lantern ke paas baithta hai aur pehli kahaani yaad karne lagta hai jo unhone saath baanti thi."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "0eaa58d98e9e",
+   "t": "Naram roshniyon ke saath use clearing mein bulao"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "a918e19be87e",
+   "t": "Dost raaste ke kinaare lantern rakhte jaate hain, har lantern ke handle se ek chhota kaagaz ka taara bandha hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "5ed6a86a6f64",
+   "t": "Use trap karne ke liye ise ek bade mirror mein phansao"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "159241b8425e",
+   "t": "Mirror sabke fikarmand chehre reflect karta hai—aur ek bahut hairaan hat bhi."
+  },
+  "days.2.activities.0.title": {
+   "h": "5d6930d8aee1",
+   "t": "Mirror Path ghumaao"
+  },
+  "days.2.activities.0.story": {
+   "h": "fa5710f1f3ad",
+   "t": "Tower ki khidki se lantern ki beam andar chamakti hai, lekin mirror tiles ka maze uski reflection ko galat direction mein bhej deta hai. Roshni ko chamber se shadow ki chhupne ki jagah tak guide karo."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "8992759b262e",
+   "t": "Mirror tiles ko rotate karo taaki khidki ki roshni shadow ki chhupne ki jagah tak pahunche."
+  },
+  "days.2.activities.0.winText": {
+   "h": "6dc60825de0a",
+   "t": "Khidki ki beam ko shadow ke kone tak jodkar jeeto."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "55c7c383b655",
+   "t": "Do players ke saath, grid mein branching tiles kam hote hain aur beam ki agli direction pehle se dikh jaati hai."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "7ecea76c81a6",
+   "t": "Chhe players ke saath, grid ko zones mein baanto; zyada mirror tiles judte hain, lekin players tiles ko ek saath rotate kar sakte hain."
+  },
+  "days.2.activities.0.why": {
+   "h": "0fb926b52c34",
+   "t": "Mirrors tower ki lantern beam ko alag-alag dishaon mein bikhair dete hain, aur uski reflection ko guide karne se pata chal sakta hai ki shadow kahan intezaar kar raha hai."
+  },
+  "days.2.activities.0.data.from": {
+   "h": "275cfceea061",
+   "t": "Clocktower ki khidki"
+  },
+  "days.2.activities.0.data.to": {
+   "h": "320b5dfa710c",
+   "t": "Shadow ka mirror wala kona"
+  },
+  "days.2.activities.1.title": {
+   "h": "af049759ce1b",
+   "t": "Brass Shutter Key"
+  },
+  "days.2.activities.1.story": {
+   "h": "0468e677b4e2",
+   "t": "Tower ki baahari ledge barik, hawa se jami barf ke neeche dabi hui hai. Kahin uske neeche brass shutter key chhupi hai, jabki naazuk barf ki paratein patle glass ki tarah chatak rahi hain."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "ad79f19f0cac",
+   "t": "Brass key dhoondhne ke liye 6-by-6 ledge grid par snow tiles tap karo. Naazuk barf ki paraton se bacho aur jeetne ke liye khazaana dhoondh nikalo."
+  },
+  "days.2.activities.1.winText": {
+   "h": "090624b1fd50",
+   "t": "Brass shutter key dhoondhkar jeeto."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "9e25d845f6ac",
+   "t": "Do players ke saath, kuch taps ke baad key wali tile halki si chamakti hai aur barf ke khatre kam dikhte hain."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "bffb21af1d16",
+   "t": "Chhe players ke saath, grid ko search sectors mein baanto; barf ki extra paratein aati hain, lekin har player ek tile jaldi hata sakta hai."
+  },
+  "days.2.activities.1.why": {
+   "h": "d4cef707ff46",
+   "t": "Tower ke lantern shutter ko apni brass key chahiye, aur dhoondhne ke liye barfili baahari ledge hi sahi jagah hai."
+  },
+  "days.2.activities.1.data.treasureName": {
+   "h": "63a9477276ef",
+   "t": "Brass Shutter Key"
+  },
+  "days.2.activities.2.title": {
+   "h": "f30c0cea3c68",
+   "t": "Shadow ki Paheli"
+  },
+  "days.2.activities.2.story": {
+   "h": "27113145eeb5",
+   "t": "Shutter khulta hai, aur lantern ki beam ek safed rang ki deewar ke saamne bhaagte hue ko pakad leti hai. Woh theatre performer ki tarah apni baahein failata hai aur aisi awaaz mein bolta hai jo Pip jaisi lagti hai, bas thodi narm."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "f02d9554f4eb",
+   "t": "Tukbandi wali paheli padho aur jawab type karo. Socho, suraj dhalte waqt tumhare aas-paas kya badalta hai."
+  },
+  "days.2.activities.2.winText": {
+   "h": "9851138e6095",
+   "t": "Paheli mein jo cheez batayi gayi hai, uska naam bata kar jeeto."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "345dd84e0f58",
+   "t": "Do players ke saath, paheli dobara kheli ja sakti hai aur hint thoda zyada seedha hota hai."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "ddc6472a6ad9",
+   "t": "Chhe players ke saath, group ke final jawab chunne se pehle har koi ek baar apna guess bhej sakta hai."
+  },
+  "days.2.activities.2.why": {
+   "h": "a938a4ece0ec",
+   "t": "Shadow ek paheli poochhna chahta hai, aur uska jawab dene se dost samajh sakte hain ki unka saamna kis cheez se ho raha hai."
+  },
+  "days.2.activities.2.data.riddle": {
+   "h": "9e04415fbe75",
+   "t": "Shaam ko failta hoon jab din ki roshni dheemi pad jaaye,\nTum jahan bhi jao, tumhare kadmon ki nakal karoon.\nPar andhere kamre mein mera kahin nishaan nahi—\nTumhari shakal ke peeche chale, par sach mein azaad na ho—woh kya hai?"
+  },
+  "days.2.activities.2.data.hint": {
+   "h": "293baaa4bda9",
+   "t": "Yeh ek andheri aakriti hai jo tumhari outline ki nakal karti hai."
+  },
+  "days.3.title": {
+   "h": "3dccc4f3b056",
+   "t": "Clearing ki Kahaaniyan"
+  },
+  "days.3.locationName": {
+   "h": "da8c7c324e12",
+   "t": "Juniper’s Moonlit Clearing"
+  },
+  "days.3.event": {
+   "h": "2af69b22e877",
+   "t": "Clearing mein pine ke ras aur thande seb ki khushboo hai, aur barf se ladi shaakhon ke neeche lanterns ka ghera chamak raha hai. Shadow Pip ke paas nazar aata hai, sabse oonche fir se bhi lamba, lekin woh bhaagta nahi. “Main har kahaani ke liye yahan tha,” woh kehta hai, “phir usne kahaaniyan sunana band kar diya.” Pip nazrein jhuka leta hai; Juniper chupchaap use ek garam mitten deti hai."
+  },
+  "days.3.recap": {
+   "h": "2b564cc070b8",
+   "t": "Tower mein, tumne beam ko mirrors ke beech se guide kiya, barfili ledge par dhoondha aur shadow ki paheli ka jawab diya. Tumhe pata chala ki woh Pip ka apna shadow tha; un dono ke saath kitab padhne ki tasveer chhodne ke baad, woh jungle ke raaste par gayab ho gaya."
+  },
+  "days.3.goal": {
+   "h": "cf18d826fcb9",
+   "t": "Pines ke neeche ikattha ho, shadow ki yaad ke lamhon ko jodo, aur aisa vaada karo jisse Christmas ke jashn mein uske liye apnapan ki jagah bane."
+  },
+  "days.3.clue": {
+   "h": "6d7bce0bb108",
+   "t": "Memory Shard 4: Shadow bhaag gaya kyunki use bhula diye jaane ka darr tha, kisi ko nuksaan pahunchane ki wajah se nahi. Pip waada karta hai ki woh phir se unki kahaaniyan sunayega, aur dost unhe Juniper ki gaon wali storybook mein likhne par raazi hote hain. Shadow kehta hai ki agar lantern ki rasam mein Pip ke paas uske liye jagah hogi, toh woh laut aayega."
+  },
+  "days.3.twist": {
+   "h": "eac39a9494e7",
+   "t": "Shadow Pip ki taraf haath badhata hai, lekin chaand baadal ke peeche chhup jaata hai aur uski aakriti dhundhli pad jaati hai. Ek narm hawa ka jhonka lanterns ko khadkaata hai, aur unki jhoolti roshni mein aakhri guzarish likh deta hai: “Gaana, candle, ghanti aur hamara ribbon le aana.”"
+  },
+  "days.3.vote.question": {
+   "h": "47c3cd67162f",
+   "t": "Doston ko kal ki rasam ka hissa banane ke liye kya vaada karna chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "1bcc31e34559",
+   "t": "Shadow ki kahaaniyan shared storybook mein jodo"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "8a603a775e0a",
+   "t": "Juniper ek naya panna kholti hai aur Pip ko likhne ke liye pehli line deti hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "cf6c6498e8fe",
+   "t": "Group portrait mein shadow ke liye jagah banao"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "8a0b4ec0cc57",
+   "t": "Dost aisa pose practice karte hain jismein Pip ke paas shadow ke aakaar ki ek saaf jagah khaali rahe."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "1175524a1756",
+   "t": "Har ek lantern ko ek silly nickname do"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "54a868868153",
+   "t": "Lanterns ke naam “Sir Flickerbottom” aur “Dame Wobblewick” jaise ho jaate hain."
+  },
+  "days.3.activities.0.title": {
+   "h": "0cdbaf016a12",
+   "t": "Jo Shadow Apne Paas Rakhna Chahta Tha"
+  },
+  "days.3.activities.0.story": {
+   "h": "d5a0ee9d1f6d",
+   "t": "Juniper ne pine ki ek daali ke neeche bikhre hue clues jama kar liye hain, aur shadow lanterns ke ghere ke kinaare se dekh raha hai. Doston ne un yaadon ke baare mein kya seekha hai, jinhe woh sambhaal kar rakhna chahta hai, iska jawab do."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "bcf297ae210d",
+   "t": "Workshop, market, tower aur clearing ke clues ka use karke jawab do."
+  },
+  "days.3.activities.0.winText": {
+   "h": "f4759f1536f8",
+   "t": "Chaar mein se kam se kam teen sawaalon ka sahi jawab dekar jeeto."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "77b139d63d89",
+   "t": "Do players ke saath, har sawaal ko milkar review kar sakte ho aur pass hone ke liye do sahi jawaabon ki zaroorat hogi."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "a3785a321d36",
+   "t": "Chhe players ke saath, do teams banao; har team aadhe sawaalon ke jawab degi, phir lock in karne se pehle jawaabon ki tulna karo."
+  },
+  "days.3.activities.0.why": {
+   "h": "3e3e192d5954",
+   "t": "Juniper ne clues jama kar liye hain, aur unhe saath mein review karne se doston ko samajhne mein madad milti hai ki shadow kya sambhaal kar rakhne ki koshish kar raha tha."
+  },
+  "days.3.activities.0.data.questions.0.q": {
+   "h": "8006ae272820",
+   "t": "Shadow ne workshop mein kya message chhoda tha?"
+  },
+  "days.3.activities.0.data.questions.0.options.0": {
+   "h": "c8e4fbb991db",
+   "t": "Jab tum nazar hataate ho, main naachta hoon"
+  },
+  "days.3.activities.0.data.questions.0.options.1": {
+   "h": "55b5b47661da",
+   "t": "Tower mein koi bell nahi hai"
+  },
+  "days.3.activities.0.data.questions.0.options.2": {
+   "h": "66fec4ff7c88",
+   "t": "Market band hai"
+  },
+  "days.3.activities.0.data.questions.0.options.3": {
+   "h": "7dd20be9ccab",
+   "t": "Mere liye ek nayi hat lao"
+  },
+  "days.3.activities.0.data.questions.0.explain": {
+   "h": "f8136992ccd7",
+   "t": "Soot-script warning ka secret code suljhane par yeh nikla: “JAB TUM NAZAR HATAATE HO, MAIN NAACHTA HOON.”"
+  },
+  "days.3.activities.0.data.questions.1.q": {
+   "h": "541e8cc747d0",
+   "t": "Market ke bootprints se kya saabit hua?"
+  },
+  "days.3.activities.0.data.questions.1.options.0": {
+   "h": "a1c937e92986",
+   "t": "Pip ne har toy tod diya"
+  },
+  "days.3.activities.0.data.questions.1.options.1": {
+   "h": "11342eaaccdd",
+   "t": "Shadow ke boots bade the"
+  },
+  "days.3.activities.0.data.questions.1.options.2": {
+   "h": "c9ffffc825c2",
+   "t": "Koi shop mein aaya tha, lekin prints se shadow ki pehchaan nahi hui"
+  },
+  "days.3.activities.0.data.questions.1.options.3": {
+   "h": "f3aaf1a1bf9a",
+   "t": "Market poori raat khaali tha"
+  },
+  "days.3.activities.0.data.questions.1.explain": {
+   "h": "c1ffcf9f90f5",
+   "t": "Prints asli the, lekin shadow ke patle soot marks se alag the."
+  },
+  "days.3.activities.0.data.questions.2.q": {
+   "h": "e4d36a556c17",
+   "t": "Shadow ne apni paheli ka kya jawab diya?"
+  },
+  "days.3.activities.0.data.questions.2.options.0": {
+   "h": "29838b995420",
+   "t": "Ek mirror"
+  },
+  "days.3.activities.0.data.questions.2.options.1": {
+   "h": "31b4d8666e58",
+   "t": "Ek shadow"
+  },
+  "days.3.activities.0.data.questions.2.options.2": {
+   "h": "ea291daf0ded",
+   "t": "Ek candle"
+  },
+  "days.3.activities.0.data.questions.2.options.3": {
+   "h": "61c4752b43e2",
+   "t": "Ek raven"
+  },
+  "days.3.activities.0.data.questions.2.explain": {
+   "h": "a7eb0f7daa72",
+   "t": "Paheli mein ek aise shadow ka zikr tha jo kisi ke peeche chalta hai aur andhere mein gaayab ho jaata hai."
+  },
+  "days.3.activities.0.data.questions.3.q": {
+   "h": "37fb4c42da1e",
+   "t": "Shadow kyun bhaag gaya?"
+  },
+  "days.3.activities.0.data.questions.3.options.0": {
+   "h": "2c8a74f8d934",
+   "t": "Woh festival ke lanterns churaana chahta tha"
+  },
+  "days.3.activities.0.data.questions.3.options.1": {
+   "h": "6e3f08f48ba6",
+   "t": "Woh tower ke gears se darr gaya tha"
+  },
+  "days.3.activities.0.data.questions.3.options.2": {
+   "h": "6e0ba0d9b64a",
+   "t": "Woh chahta tha ki Pip ko saza mile"
+  },
+  "days.3.activities.0.data.questions.3.options.3": {
+   "h": "d3eddb9134c8",
+   "t": "Use darr tha ki unki saath baanti kahaaniyan bhula di jaayengi"
+  },
+  "days.3.activities.0.data.questions.3.explain": {
+   "h": "0abb967aa203",
+   "t": "Shadow ne maana ki woh chahta tha ki Pip ke saath baanti hui yaadon ko yaad rakha jaaye."
+  },
+  "days.3.activities.1.title": {
+   "h": "492e40405430",
+   "t": "Shadow ke Yaad Rakhe Hue Pal"
+  },
+  "days.3.activities.1.story": {
+   "h": "740ca0a8ba3e",
+   "t": "Pip ko ab shuruaat yaad aa rahi hai: dhoop se roshan deewar par pehli chhoti si silhouette, phir saalon tak uske isharo ki nakal aur saath baanti kahaaniyan. Un palon ko pehle din se, jab woh Pip ke paas tha, lekar uske tanha bhaagne tak, sahi kram mein lagao."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "2b1f46c81c5c",
+   "t": "Palon ko kram mein lagao: pehli mulaqat, pehli saath baanti kahaani, saalon tak Pip ke isharo ki nakal, Pip kahaaniyan sunaana band karta hai, shadow bhaag nikalta hai."
+  },
+  "days.3.activities.1.winText": {
+   "h": "959b0af47977",
+   "t": "Yaad rakhe gaye paanchon palon ko diye gaye kram mein rakhkar jeeto."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "a8de8d7cd8b8",
+   "t": "Do players ke saath, pehle aur aakhri pal ko jagah par pin karke anchors bana diya jaata hai."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "da6168cdb32c",
+   "t": "Chhe players ke saath, har player ek section ko kram mein lagata hai, phir group sab sections ko mila kar ek timeline banata hai."
+  },
+  "days.3.activities.1.why": {
+   "h": "90c638f3c5ad",
+   "t": "Pip aur shadow ke saath baante hue palon ko kram mein lagane se group ko unki kahaani dhyaan se sunne mein madad milti hai."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "3160fb922fab",
+   "t": "Shadow ki yaadon ke lamhon ko sabse pehle se sabse aakhir tak sahi order mein rakho: Pip ke paas pehla din, pehli saanjhi kahaani, saalon tak Pip ki nakal karna, Pip ka kahaaniyan sunana band karna, shadow ka bach nikalna."
+  },
+  "days.3.activities.2.title": {
+   "h": "de97325910f9",
+   "t": "Pine ke Pedon Tale Ek Vaada"
+  },
+  "days.3.activities.2.story": {
+   "h": "3e2c5a4819b0",
+   "t": "Shadow lantern ke ghere ke kinaare se sunta hai, uski outline hawa ke jhonke mein candle ki lau ki tarah kaanp rahi hai. Pip aisa vaada karna chahta hai jo bilkul uske jaisa lage—kisi kitaab se copy ki hui formal speech jaisa nahi."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "9da0510d1fc2",
+   "t": "12+ words ka vaada likho: shadow ki kahaaniyon ko zinda kaise rakhoge, aur Christmas ke liye ek pyaara sa invite."
+  },
+  "days.3.activities.2.winText": {
+   "h": "22a5544e6d2b",
+   "t": "Tab jeeto jab group ek pyaara, specific vaada likhe jisme kahaaniyon ko yaad rakhne ya share karne ka zikr ho aur shadow ka wapas aane par swagat ho."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "e4585e2fd9ad",
+   "t": "Do players ke saath, kam se kam 8 words ka vaada kaafi hai; players use revise karne ke liye extra time le sakte hain."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "ad184f704ba7",
+   "t": "Chhe players ke saath, har insaan ek phrase dega, phir group unhe jodkar ek vaada banayega."
+  },
+  "days.3.activities.2.why": {
+   "h": "1cae2d1b68ee",
+   "t": "Shadow sun raha hai, aur Pip aur doston ka vaada dikha sakta hai ki unke beech uski kahaaniyon ke liye jagah hai."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "7610beaf5fe2",
+   "t": "Shadow ko ek vaada likho, jisme samjhao ki dost aur Pip unki kahaaniyon ko yaad kaise rakhenge."
+  },
+  "days.3.activities.2.data.criteria": {
+   "h": "2fa158a5a19d",
+   "t": "Pyaar bhare andaaz, saanjhi kahaaniyon ko dobara sunane ya likhkar rakhne ka saaf vaada, shadow ko Pip ke dost ki tarah welcome karne wale invite, aur lanterns, cocoa ya gift swap jaisi kisi specific festive detail ke liye score milega."
+  },
+  "days.4.title": {
+   "h": "ec40f688c2de",
+   "t": "Lanterns Humein Saath Laate Hain"
+  },
+  "days.4.locationName": {
+   "h": "32bcf82e91fe",
+   "t": "Gloamglass Festival Hall"
+  },
+  "days.4.event": {
+   "h": "2cb78154b88d",
+   "t": "Festival hall candlelight, paper stars aur darwaza khulte hi hilne lagne wali garlands se jagmaga raha hai. Dost ginger biscuits aur steaming cocoa se saji tables ke ird-gird ikattha hain, jabki Pip laal ribbon ka ek sira pakde hue hai. Jaise hi reunion chant shuru hota hai, hall ke door wale sire par uska shadow dikhta hai—phir woh Pip ke bilkul saath kadam badhata hai."
+  },
+  "days.4.recap": {
+   "h": "893922e811c0",
+   "t": "Juniper’s clearing mein, doston ne clues dekhe aur shadow ki yaadon ko sahi order mein rakha. Pip ne vaada kiya ki woh unki kahaaniyan phir sunayega, aur group ne unhe likhne ka faisla kiya; lantern ki roshni mein ek gaane, candle, bell aur ribbon ki request aayi."
+  },
+  "days.4.goal": {
+   "h": "ac22e2122660",
+   "t": "Gloamglass Festival Hall mein ceremony taiyaar karo aur uske lantern ko Pip aur intezaar karte shadow tak le jao."
+  },
+  "days.4.clue": {
+   "h": "32d63c4b2450",
+   "t": "Memory Shard 5: Lantern un tak pahunchta hai, Pip aur shadow phir milte hain. Pip unki pehli saanjhi kahaani sabke saamne sunata hai, phir sabki madad se uska ek naya ending jodta hai. Juniper use gaon ke storybook mein likhti hai, aur shadow page par aise phailta hai jaise koi utsuk reader aur paas jhuk raha ho."
+  },
+  "days.4.twist": {
+   "h": "6b655c72a7ee",
+   "t": "Shadow aur Pip saath jhukkar salaam karte hain, dono ke kadam bilkul ek jaise hain. Hall ka har lantern aur tez chamakne lagta hai, haalaanki Tallow ka kehna hai ki yeh “sirf sahi wick maintenance ki wajah se” hai. Group Christmas supper ke liye baithta hai; portrait mein shadow bhi shaamil hai aur cocoa pot par ek nanha paper crown rakha hai."
+  },
+  "days.4.vote.question": {
+   "h": "5b02db8b6522",
+   "t": "Doston ko is reunion ka jashn kaise manana chahiye?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "5e3d26617e7d",
+   "t": "Lanterns ke ird-gird baari-baari ek kahaani sunao"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "20dd4fea1eb0",
+   "t": "Group naya storybook mazedaar yaadon se bhar deta hai, jisme Baron Hot-Chocolate ke paper crown ki kahaani bhi hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "49a6e2cb8457",
+   "t": "Shadow ke saath milkar Christmas portrait banao"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "4bcce6f57dc7",
+   "t": "Sab portrait mein aa jaate hain aur do bilkul ek jaise silhouettes ke liye kaafi jagah chhodte hain."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "185ccf4be5c8",
+   "t": "Toy-soldier dance contest rakho"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "b188093601ac",
+   "t": "Soldiers gol-gol march karte hain; ek ko chakkar aa jaata hai aur use pyaar se biscuits ke paas bitha diya jaata hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "5ea58fe59c0f",
+   "t": "Reunion Chant"
+  },
+  "days.4.activities.0.story": {
+   "h": "4e9f6f3f553d",
+   "t": "Tallow ke lantern-keepers apna ek jaisa chant shuru karte hain, ek naram beat jo Pip aur uske shadow ko phir se ek hi kadam milane mein madad karega. Hall ke purane floorboards dostana charmarahat ke saath taal pakadte hain."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "8dc143fbfbce",
+   "t": "12 beats tak chant ki taal par tap karo. Apne taps beat par rakho aur reunion rhythm poori karne ke liye kam se kam 9 taps sahi karo."
+  },
+  "days.4.activities.0.winText": {
+   "h": "5495250b7d5f",
+   "t": "12 mein se kam se kam 9 beats par sahi tap karke jeeto."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "186a95b3004b",
+   "t": "Do players ke saath, chant dheema hota hai aur timing window zyada lambi milti hai."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "63704067a6eb",
+   "t": "Chhe players ke saath, beats ko baari-baari ke turns mein baanto; chant thoda tez hai, lekin har player kam beats par tap karta hai."
+  },
+  "days.4.activities.0.why": {
+   "h": "f30e8619be0e",
+   "t": "Ek steady chant Pip aur uske shadow ko phir se saath aate waqt ek hi kadam milane mein madad kar sakta hai."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "2ac0691e104d",
+   "t": "Paas ke Lanterns aur Door ke Lanterns"
+  },
+  "days.4.activities.1.title": {
+   "h": "86088909d366",
+   "t": "Ceremony ke Liye Teen Cheezein"
+  },
+  "days.4.activities.1.story": {
+   "h": "8f833971720d",
+   "t": "Tallow ceremony ke liye ajeeb-o-gareeb samaan ki tray rakhta hai, jisme kuch bahut hi lubhaavne decorations bhi hain. Shadow ne ek aakhri saaf clue chhoda hai: “Chamke ek lau, bulaaye ek ghanti, jode ek bandhan.”"
+  },
+  "days.4.activities.1.instructions": {
+   "h": "f696f72c4f97",
+   "t": "Clue mein bataye gaye items chuno: lau ke liye ek candle, bajane ke liye ek silver bell, jodne ke liye ek ribbon."
+  },
+  "days.4.activities.1.winText": {
+   "h": "96ea0a790081",
+   "t": "Clue mein maangi gayi teeno cheezein hi chun kar jeeto, aur koi decoy nahi."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "1a1a7212c91c",
+   "t": "Do players ke saath, tray par decoys ko sahi ingredients se thoda extra faasla dekar rakha gaya hai."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "dc45ca086e30",
+   "t": "Chhe players ke saath, tray ko sections mein baanto; group apni choices final karne se pehle har player ek ingredient nominate kar sakta hai."
+  },
+  "days.4.activities.1.why": {
+   "h": "7af1ccf88486",
+   "t": "Ceremony ke liye kuch saadhaaran cheezein soch-samajhkar chunni hain, har cheez shadow ki request ke kaam ki ho."
+  },
+  "days.4.activities.1.data.prompt": {
+   "h": "6270f99b119f",
+   "t": "Ceremony ke teen ingredients chuno: chamakne ke liye ek lau, bulaane ke liye ek ghanti, aur jodne ke liye ek bandhan."
+  },
+  "days.4.activities.1.data.clue": {
+   "h": "2e4524377284",
+   "t": "Ek candle se flame jalti hai, silver bell bajti hai, aur ribbon do doston ko saath baandhti hai. Star, ornament, aur wreath sirf decorations hain."
+  },
+  "days.4.activities.2.title": {
+   "h": "083b3689c88f",
+   "t": "Lantern ko Ghar Tak Le Chalo"
+  },
+  "days.4.activities.2.story": {
+   "h": "1f9ea59b4deb",
+   "t": "Hall ki lantern ki roshni curtain screens, toy shelves, aur garlands ke maze par phaili hui hai. Ceremony wali lantern ko ghumavdaar raaste se le jao, jab tak woh Pip aur intezaar karte shadow tak na pahunch jaaye."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "3e44600a1600",
+   "t": "Lantern ko 9-by-9 maze se le jaakar Pip ke intezaar karte shadow tak pahunchao. Khule raaston par chalo aur dead ends se bacho, jab tak lantern pahunch na jaaye."
+  },
+  "days.4.activities.2.winText": {
+   "h": "c40f75ec230d",
+   "t": "Maze ke aakhir mein lantern ko Pip ke intezaar karte shadow tak le jaakar jeeto."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "3a8326bb8ba8",
+   "t": "Do players ke saath, maze mein dead ends kam hote hain aur halki stars ki trail pehle turns ka raasta dikhati hai."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "f813e8017e3a",
+   "t": "Chhe players ke saath, har junction par players baari-baari control le sakte hain; maze mein kuch extra loops jud jaate hain, lekin map sabke liye shared hota hai."
+  },
+  "days.4.activities.2.why": {
+   "h": "0dc11c2e7d9f",
+   "t": "Lantern ko hall se hote hue Pip aur intezaar karte shadow tak apna raasta dhoondhna hoga, aur saath mein gathering ka welcome bhi le jaana hoga."
+  },
+  "days.4.activities.2.data.goalName": {
+   "h": "4b1a57010f00",
+   "t": "Pip aur uska intezaar karta shadow"
+  },
+  "finale.winText": {
+   "h": "c46ae911ff5a",
+   "t": "Doston ka Gathering Glow 70 ya usse zyada hota hai, aur lantern ceremony kaamyab hoti hai. Pip aur uska shadow phir se mil jaate hain, har toy repair ho jaata hai, aur gaon Christmas ko garma-garam khaane, saath milkar storybook padhne, aur portrait mein sabke liye jagah ke saath manata hai."
+  },
+  "finale.softLoseText": {
+   "h": "0fd71a459f32",
+   "t": "Ceremony mein Pip aur uska shadow phir se mil jaate hain, lekin Gathering Glow itna kam hai ki hall ke lanterns poori roshni se nahi chamak paate. Iske bajaay dost candle ki garam roshni mein paas-paas ghera bana kar jashn manate hain, aur vaada karte hain ki agle winter mein kahaaniyon ko saath rakhenge; toys safe hain, cocoa garam hai, aur koi bhi chhootta nahi."
+  },
+  "rewards.0": {
+   "h": "f714f657fbb5",
+   "t": "Soot-Spark Lantern: chhota teal lantern skin, jo bina nuksaan wali sparkle trail chhodta hai."
+  },
+  "rewards.1": {
+   "h": "42468cdbd310",
+   "t": "Shadow-Step Emote: Pip aur player bilkul ek saath bow karte hain."
+  },
+  "rewards.2": {
+   "h": "274c52a2152d",
+   "t": "Gloamglass Storybook: lobby ki shared decoration, jismein adventure ke dauraan jama kiye gaye clues bhare hain."
+  },
+  "rewards.3": {
+   "h": "885b44bdb186",
+   "t": "Cocoa ke Liye Paper Crown: running gag se inspired ek chhota sa pehenne wala crown."
+  }
+ }
+}

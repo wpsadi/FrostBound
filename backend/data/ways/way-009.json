@@ -1,0 +1,792 @@
+{
+  "id": 9,
+  "title": "The Melted Ice Compass",
+  "theme": "light",
+  "tagline": "When the hills melt Juno’s masterpiece, the friends follow its clues—and discover the treasure has been waiting at home all along.",
+  "setting": {
+    "name": "Frostmoor Hills",
+    "description": "A snowy hillside village of steaming mugs, ski boots by the chalet fire, an ice-sculpture garden, a ribbon-marked forest trail, a frozen waterfall and an old observatory. Every Christmas, the friends gather here for Juno’s treasure hunt and gift swap."
+  },
+  "hook": "Juno’s annual treasure hunt has a spectacular new guide: a compass carved from clear ice, with each point hiding part of a route to a box of gifts for the whole group. Then a startlingly warm wind sweeps over Frostmoor, and the compass melts overnight into a puddle with four letter-etched chunks bobbing in it. Juno is snowed in at the airport, but manages one text: “Rebuild it and it’ll still point the way. Trust the hills!” The friends must recover the crystals, follow the route and reach the treasure by Christmas Eve—before the next warm wind turns their clues to slush.",
+  "premise": {
+    "who": "You and your friends gather in Frostmoor Hills for your Christmas tradition: Juno’s annual treasure hunt and gift swap, with steaming mugs nearby and ski boots warming by the chalet fire. This year, Juno’s clear-ice compass melted before the hunt could begin.",
+    "stakes": "If the clues turn to slush before Christmas Eve, the group may miss the treasure and the gifts meant for everyone. Even a wrong turn, though, can make a fine story beside the fire.",
+    "goal": "Spend five days recovering the crystals, following the route and rebuilding the compass. Use its bearings to find the treasure together before Christmas Eve."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9CBE0",
+    "accent": "#B9473E",
+    "glow": "#F5C96A"
+  },
+  "meter": {
+    "name": "Warmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Ice Crystals",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-navigator",
+      "name": "The Navigator",
+      "ability": "Once per day, ask for a free hint on any activity: your map seems to straighten and point towards the truth.",
+      "abilityKind": "reveal",
+      "emoji": "🧭",
+      "bestFor": "Map lovers and clue spotters",
+      "storyRole": "You’re the friend who can’t resist straightening a map, even when everyone else is already wearing their mittens. That knack matters as the group traces a route through Frostmoor’s snowy landmarks."
+    },
+    {
+      "id": "the-stargazer",
+      "name": "The Stargazer",
+      "ability": "Once per day, ask three extra questions of the Frostmoor locals; the night sky always gives you something to talk about.",
+      "abilityKind": "chatter",
+      "emoji": "🔭",
+      "bestFor": "Curious players who enjoy NPC chatter",
+      "storyRole": "You’re the curious friend who looks up whenever the conversation runs out of road. Your questions help draw the Frostmoor locals into the Christmas hunt and its winding trail."
+    },
+    {
+      "id": "the-morale-boss",
+      "name": "The Morale Boss",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Warmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group cheerful",
+      "storyRole": "You’re the friend who knows a cocoa break is a respectable part of any plan, especially one involving cold fingers and clues. Your cheerful pauses help keep the group cosy through the hunt."
+    },
+    {
+      "id": "the-weather-watcher",
+      "name": "The Weather Watcher",
+      "ability": "Once per day, pin a private note or photo of any clue to the shared board, preserving it before the warm wind can blur it.",
+      "abilityKind": "snapshot",
+      "emoji": "🌨️",
+      "bestFor": "Organisers and detail collectors",
+      "storyRole": "You’re the detail-minded friend who notices when a clue might not last in the warm air. Your careful notes and snapshots help the group keep its discoveries straight."
+    },
+    {
+      "id": "the-sculptor",
+      "name": "The Sculptor",
+      "ability": "Once per day, double the Warmth reward from a sequence, rhythm or catch activity; your hands know how to shape a good moment.",
+      "abilityKind": "double",
+      "emoji": "🧊",
+      "bestFor": "Creative players and rhythm keepers",
+      "storyRole": "You’re the friend who can turn a jumble of pieces into something lovely—and make a rhythm feel like a group effort. That creative touch suits an adventure built around an ice compass."
+    },
+    {
+      "id": "the-hiker",
+      "name": "The Hiker",
+      "ability": "Once per day, gain 20% more time in a timed activity and one extra hidden-item highlight; you know how to pick a trail through a snowdrift.",
+      "abilityKind": "scout",
+      "emoji": "🥾",
+      "bestFor": "Explorers who like searches and timed challenges",
+      "storyRole": "You’re the trail-loving friend who spots a sensible path through snow before anyone has to test it with both boots. Your steady eye helps the group search and keep moving."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "juno-vale",
+      "name": "Juno Vale",
+      "title": "Annual Hunt-Maker",
+      "personality": "Inventive, affectionate and gloriously overcommitted to elaborate plans.",
+      "speechStyle": "Fast texts, lots of exclamation marks and the sign-off “Trust the hills!”",
+      "knowledge": "She carved the compass, planted the route clues and planned the hunt. Her notes say the first bearing leads to the old stone well; the restored compass should point west at the end.",
+      "secret": "She hid a spare brass compass in a chalet boot, but didn’t want anyone to mistake it for the ice compass.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Juno Vale, the Annual Hunt-Maker, sends fast, exclamation-filled texts signed “Trust the hills!” and is the friend who brings you all back to Frostmoor for the yearly hunt.",
+      "wants": "She wants this Christmas’s treasure hunt and gift swap to feel special for the whole group.",
+      "look": {
+        "kind": "human",
+        "primary": "#B9473E",
+        "secondary": "#E8D8B8",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "marta-bell",
+      "name": "Marta Bell",
+      "title": "Sculpture-Garden Keeper",
+      "personality": "Meticulous, kind and quietly delighted when her practical advice saves the day.",
+      "speechStyle": "Precise little observations, often ending with “There, now.”",
+      "knowledge": "The warm wind came from the south. The compass’s first etched chunk letters can be rearranged into WELL, and its shadow should be read with the morning sun.",
+      "secret": "She borrowed a chipped ice shard to test a new sculpture varnish, then returned it before anyone noticed.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the Sculpture Garden, keeper Marta Bell gives precise little observations and often finishes with “There, now.” She knows the friends through Frostmoor’s yearly Christmas gathering.",
+      "wants": "She wants the garden to be cosy and welcoming, even when winter makes its sculptures a little impractical.",
+      "look": {
+        "kind": "human",
+        "primary": "#597C62",
+        "secondary": "#E9D9BD",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Ribbon-Trail Fox",
+      "personality": "Inquisitive, nimble and far too pleased with every discovery.",
+      "speechStyle": "Quick chirps, pauses for dramatic sniffing, and the refrain “Found it!”",
+      "knowledge": "The ribbons lead east through the woods. Juno hung a bell there, and its pattern points the group towards the frozen waterfall.",
+      "secret": "He dragged a ribbon into his den to line his bed, making one trail marker disappear; it is harmless and can be returned.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip, the Ribbon-Trail Fox, is quick on his paws, pauses for a dramatic sniff, and chirps “Found it!” around the woods where the friends follow Juno’s hunt.",
+      "wants": "He wants to explore the trail and be included in the friends’ cheerful Christmas bustle.",
+      "look": {
+        "kind": "animal",
+        "primary": "#B96D3C",
+        "secondary": "#F0D7AE",
+        "accessory": "scarf",
+        "species": "fox"
+      }
+    },
+    {
+      "id": "oren-pike",
+      "name": "Oren Pike",
+      "title": "Observatory Caretaker",
+      "personality": "Patient, dreamy and a little too fond of explaining the stars.",
+      "speechStyle": "Measured sentences and astronomic comparisons for ordinary things.",
+      "knowledge": "The repaired route points south at the waterfall, then leads uphill to the observatory. The telescope holds the last clue; a clear compass rose has eight points.",
+      "secret": "He polished the telescope so thoroughly that a tiny label reading WEST came off and stuck to his sleeve.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Oren Pike, caretaker of Frostmoor Observatory, speaks in measured sentences and compares everyday things to the stars; the friends know him from their Christmas visit to the hilltop.",
+      "wants": "He hopes the observatory stays a peaceful place to look up, even with a busy holiday week underway.",
+      "look": {
+        "kind": "human",
+        "primary": "#526B9A",
+        "secondary": "#D4E0E8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tilda-snow",
+      "name": "Tilda Snow",
+      "title": "Chalet Cook and Trail Poet",
+      "personality": "Warm, observant and certain that any problem improves with a snack.",
+      "speechStyle": "Rhymes when excited; calls everyone “dear snowshoe.”",
+      "knowledge": "The treasure is in the chalet, and the four route cards together make the code. The compass points west from the observatory, straight home.",
+      "secret": "She hid a tin of ginger biscuits for the group in the chalet pantry and has been pretending not to know where they went.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Chalet cook and trail poet Tilda Snow rhymes when excited and calls everyone “dear snowshoe.” She welcomes the friends at The Hearthlight Chalet each Christmas.",
+      "wants": "She wants everyone fed, warm and ready for the festivities, preferably with a snack in hand.",
+      "look": {
+        "kind": "human",
+        "primary": "#D98952",
+        "secondary": "#F4E4C9",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Secret Snowshoe",
+    "pranks": [
+      "Once per day, secretly turn one compass point the wrong way; leave it pointing somewhere harmless, like the cocoa cupboard.",
+      "Swap two route cards on the shared board and leave a tiny snowflake doodle as your calling card.",
+      "Tie a soft ribbon around one player’s boot so it makes a cheerful swishing sound until they notice."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Puddle",
+      "zone": "market",
+      "locationName": "Sculpture Garden by the Stone Steps",
+      "ambience": "morning",
+      "event": "Frost pearls the garden railings, but Juno’s magnificent ice compass is now a wide puddle, its four letter-etched chunks bobbing between floating pine needles. Marta arrives with a wool blanket over one arm and declares that the slush is “architecturally disappointing.” Somewhere nearby, a brass bucket knocks softly against the old stone well.",
+      "goal": "Rescue the ice chunks, read their message and trace the first route from the sculpture garden.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Chunk Rescue",
+          "kind": "catch",
+          "story": "Clear ice chunks and glittering chips drift around the puddle, tapping together like tiny glass bells. A ribbon of warm air curls past the garden gate, so there’s no time to dawdle.",
+          "instructions": "Catch the falling ice pieces and avoid the candy canes before the timer runs out. Together, rescue 8 pieces in 45 seconds.",
+          "winText": "Rescue the required number of ice chunks before they melt.",
+          "scale2": "Give the pair 60 seconds and set the target to 3 chunks.",
+          "scale6": "Set the target to 5 chunks and shorten the timer by 15 seconds; split into two teams to call out catches.",
+          "meterReward": 12,
+          "why": "The floating chunks are pieces of Juno’s melted ice compass, and the warm air makes rescuing them urgent.",
+          "data": {
+            "catchItem": "crystal",
+            "avoidItem": "candycane",
+            "target": 8,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Letters in the Ice",
+          "kind": "cipher",
+          "story": "Four ice chunks bob beside the stone steps, their letters jumbled by the slush; a brass bucket gives the old well a cheerful little bonk. Marta wipes her mittens on a wool blanket and says, “Architecturally soggy—but the clues are still legible!”",
+          "instructions": "Decode the message and enter the place it names. Use the hint if the melted letters make your eyes feel as slippery as the puddle.",
+          "winText": "Enter the decoded message naming the place where the first route card waits.",
+          "scale2": "Play together with unlimited discussion and take an extra minute to study the hint before submitting.",
+          "scale6": "Split into two teams to decode the message, then compare answers and agree on one submission.",
+          "meterReward": 10,
+          "why": "The jumbled letters point towards the first stop on Juno’s hunt and give the group a place to begin.",
+          "data": {
+            "cipherType": "anagram",
+            "plaintext": "FIND OLD WELL",
+            "hint": "The letters are out of order. Look for a four-letter stone structure where a bucket might be lowered."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Shadow Stick",
+          "kind": "route",
+          "story": "A straight stick stands in the snow beside the garden, its shadow stretching between two little marker stones. The friends use the morning sun’s steady direction to orient the village route.",
+          "instructions": "Rotate the tiles to link the sculpture garden entrance to the old stone well. The shadow points north.",
+          "winText": "Make a continuous path from the garden entrance to the stone well.",
+          "scale2": "Use a 4-by-4 route grid and give the pair extra time to orient the shadow.",
+          "scale6": "Use a 6-by-6 grid; split the group into route-planners and tile-turners.",
+          "meterReward": 14,
+          "why": "The morning shadow gives the friends a reliable way to orient the route from the garden.",
+          "data": {
+            "gridSize": 4,
+            "from": "Sculpture garden gate",
+            "to": "Old stone well"
+          }
+        }
+      ],
+      "clue": "The morning shadow confirms north; the first bearing leads to the old stone well. Collect the first route card and blue ice crystals.",
+      "twist": "The friends lower Marta’s brass bucket into the well and find the first route card, plus a jar of blue ice crystals. The card’s tiny arrow points east, and a ribbon caught on the bucket handle flutters towards the darkening woods.",
+      "vote": {
+        "question": "What should the friends do with the recovered crystals tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Store them in the chalet’s cold pantry",
+            "outcome": "Marta packs the crystals in sawdust and marks the jar with a careful little snowflake.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tilda to make a padded ice cradle",
+            "outcome": "Tilda adds folded wool to the box and slips in a ginger biscuit for “structural support.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Pip guard them",
+            "outcome": "Pip sits very solemnly beside the jar, tail wagging hard enough to rattle it.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Well and the Woods",
+      "zone": "forest",
+      "locationName": "Ribbonbough Trail",
+      "ambience": "afternoon",
+      "event": "The route card leads east into a forest where snow has swallowed most of Juno’s ribbons. Fir branches bow low over the path, shaking loose powder whenever anyone bumps them, and Pip appears with one red ribbon stuck to his tail. In the distance, a bell gives a single bright note.",
+      "recap": "At the Sculpture Garden, the friends rescued ice chunks, decoded a message and used the morning shadow to orient the route. Their first route card and blue crystals led east, towards the darkening woods.",
+      "goal": "Follow the eastward trail through the woods and learn where its bell leads.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Ribbon Trail",
+          "kind": "maze",
+          "story": "Juno’s red and gold ribbons wind through the trees, but some have disappeared under fresh snow. The group needs to follow the trail to the waterfall without taking a scenic loop around the same pine twice.",
+          "instructions": "Walk the maze from the forest entrance to the frozen waterfall, following the marked ribbon route. Reach the goal to win.",
+          "winText": "Find a clear path from the forest entrance to the frozen waterfall.",
+          "scale2": "Use a 7-by-7 maze and allow 60 extra seconds.",
+          "scale6": "Use a 12-by-12 maze; divide into two teams to scout separate branches before choosing a route.",
+          "meterReward": 14,
+          "why": "Juno’s ribbons are the group’s guide through the forest towards the frozen waterfall.",
+          "data": {
+            "size": 9,
+            "goalName": "Frozen waterfall",
+            "goalAsset": "snowflake"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Crystals Under the Boughs",
+          "kind": "hidden",
+          "story": "Snowy branches hide Juno’s trail clues beneath the firs. Pine sap scents the air, and every bump sends a soft powdery *whuff* down someone’s collar; Pip trots by with a red ribbon tangled in his tail.",
+          "instructions": "Find the six named objects in the forest, including the blue crystal. Ignore the extra pinecones.",
+          "winText": "Find at least five of the six named hidden objects.",
+          "scale2": "For two players, require four objects and give the pair extra time to search.",
+          "scale6": "For six players, split into three pairs, add more scene clutter, and require all six objects.",
+          "meterReward": 12,
+          "why": "The trail’s hidden objects include crystals and clues that help the friends piece together their next leg.",
+          "data": {
+            "room": "Ribbonbough Trail, beneath snow-laden fir branches",
+            "items": [
+              {
+                "name": "blue crystal",
+                "asset": "crystal"
+              },
+              {
+                "name": "bell",
+                "asset": "bell"
+              },
+              {
+                "name": "red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "folded route map",
+                "asset": "map"
+              },
+              {
+                "name": "silver compass shard",
+                "asset": "shard"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Echo Call",
+          "kind": "sequence",
+          "story": "A bell Juno tied high in the trees answers the wind with a pattern of clear, chiming notes. Pip cocks his head, listens, and then looks pointedly at the group as if they’re taking too long.",
+          "instructions": "Listen to the growing bell pattern and repeat it in order. Complete 4 rounds, beginning with a 2-note pattern, to locate the bell.",
+          "winText": "Repeat the bell’s pattern through all four rounds.",
+          "scale2": "Use 3 rounds and allow the pair extra time between patterns.",
+          "scale6": "Use 5 rounds; teammates take turns repeating the pattern, one note each.",
+          "meterReward": 14,
+          "why": "The bell’s repeated notes carry a pattern that points the group onward through the woods.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The eastward route is restored. The bell’s pattern points to the frozen waterfall, where the next crystals are caught in the ice.",
+      "twist": "The bell rings out the next bearing, but a snow-laden tree has fallen across the main trail. The group squeezes beneath a branch instead, while Pip returns the borrowed ribbon with the air of a generous benefactor.",
+      "vote": {
+        "question": "How should the friends get past the fallen tree?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take Pip’s narrow side trail",
+            "outcome": "The group follows tiny pawprints past a thicket and rejoins the waterfall path.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Build a careful snow step over the trunk",
+            "outcome": "Everyone takes a turn packing snow; Tilda judges the finished step “quite crumbly, but brave.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Try the trail with everyone holding hands",
+            "outcome": "The line makes it through, though one mitten ends up on the wrong hand.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Frozen Waterfall",
+      "zone": "lake",
+      "locationName": "Starfall Cascade",
+      "ambience": "afternoon",
+      "event": "The waterfall stands frozen in a curtain of blue glass, with crystals glittering inside like stars caught mid-blink. Oren’s little trail marker is tucked behind an icicle shaped exactly like a question mark. The friends wrap their scarves higher and start planning a careful climb.",
+      "recap": "The friends followed the eastward route into Ribbonbough Trail, found objects beneath the firs and listened for the bell’s pattern. Its bearing led towards the frozen waterfall, though a fallen tree made the path less straightforward.",
+      "goal": "Climb carefully, gather what the frozen waterfall holds and mend the map onward.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Ice Climb Plan",
+          "kind": "sort",
+          "story": "The ice steps rise from the snowy bank in uneven tiers, each one marked with a height scratched into the frost. Before climbing, arrange them from lowest to highest so nobody has to make an unnecessary leap.",
+          "instructions": "Drag the steps into ascending height order, as shown by the numbers on their tags.",
+          "winText": "Put every step in order from lowest to highest.",
+          "scale2": "Use four steps and allow the pair extra time to check the numbers.",
+          "scale6": "Use seven steps; split into two teams and compare the two proposed orders.",
+          "meterReward": 10,
+          "why": "Ordering the icy steps helps the group plan a careful ascent instead of making a slippery guess.",
+          "data": {
+            "prompt": "Arrange these tagged ice steps from the lowest number to the highest number.",
+            "items": [
+              "Step 1",
+              "Step 2",
+              "Step 3",
+              "Step 4",
+              "Step 5",
+              "Step 6"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Whole Crystals",
+          "kind": "count",
+          "story": "Behind the waterfall, the ice holds bright crystal shapes in every size. Some are chipped shards that only look complete in the sparkling light.",
+          "instructions": "Count the whole crystals, not the broken shards, in the frozen waterfall scene. Enter the number you see.",
+          "winText": "Count the whole crystals correctly.",
+          "scale2": "Show fewer shapes and give the pair a little more time to count.",
+          "scale6": "Add extra decoy shards; split into pairs and compare counts before answering.",
+          "meterReward": 12,
+          "why": "The whole crystals trapped in the waterfall are distinct from the broken shards and matter to the hunt.",
+          "data": {
+            "asset": "crystal",
+            "decoy": "shard",
+            "question": "How many whole crystals are trapped in the ice?",
+            "answer": 8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Map Mend",
+          "kind": "match",
+          "story": "A torn trail map is tucked into a dry nook behind the falls, its paper still crisp and faintly smelling of cedar. The pieces show landmarks where the trail turns: a split pine, a little bridge and the observatory hill.",
+          "instructions": "Drag the map fragments together by matching the landmarks on their torn edges. Join all the unique pairs to reveal the observatory route.",
+          "winText": "Match every pair of connecting map landmarks.",
+          "scale2": "Use four pairs with especially distinct landmarks.",
+          "scale6": "Use six pairs; split the fragments between two teams before combining matches.",
+          "meterReward": 14,
+          "why": "Matching the torn landmarks restores the trail map and shows how to continue from the falls.",
+          "data": {
+            "theme": "Trail-map landmarks",
+            "pairs": [
+              {
+                "a": "Split pine trunk",
+                "b": "Twin pine crowns"
+              },
+              {
+                "a": "Red footbridge",
+                "b": "Three bridge planks"
+              },
+              {
+                "a": "Round pond",
+                "b": "A single duck"
+              },
+              {
+                "a": "Stone steps",
+                "b": "Seven stair marks"
+              },
+              {
+                "a": "Observatory dome",
+                "b": "Brass telescope"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The route’s southern point is restored. The mended map leads uphill to the old observatory.",
+      "twist": "At the observatory, the friends find a forecast pinned beneath a brass paperweight: another warm wind is expected tomorrow afternoon. The paperweight has a tiny compass engraved on its base, and its west point is scratched shiny from frequent use.",
+      "vote": {
+        "question": "How should the group prepare for tomorrow’s warm wind?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carry the crystals uphill early",
+            "outcome": "The group packs the crystals before dawn and lays out the safest route.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Wrap the crystals in Tilda’s wool blankets",
+            "outcome": "Tilda reluctantly parts with her best blanket and immediately starts knitting another.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Oren to give the forecast a stern look",
+            "outcome": "Oren studies the clouds gravely; the clouds remain unmoved, but the group feels better.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Observatory",
+      "zone": "tower",
+      "locationName": "Frostmoor Observatory",
+      "ambience": "aurora",
+      "event": "Green aurora ribbons ripple above the observatory dome, and frost feathers the telescope windows from the corners inward. Oren opens the roof with a careful crank; it complains like an old accordion, then reveals a sky full of sharp winter stars. A folded note waits beneath the eyepiece, its corner already damp from the arriving warm air.",
+      "recap": "At Starfall Cascade, the friends planned their climb, counted whole crystals and mended a map that led uphill. At the observatory, they found a forecast warning of another warm wind on the way.",
+      "goal": "Use the stars, keep the crystals moving and rebuild the compass frame.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Star Map",
+          "kind": "sketch",
+          "story": "Through the telescope, eight bright stars mark the shape of a compass rose. Their light winks whenever the dome turns, as if the sky is enjoying the puzzle.",
+          "instructions": "Join the stars into a compass rose: four main directions plus four diagonals.",
+          "winText": "Draw a recognizable compass rose with eight points.",
+          "scale2": "Give the pair a steady view of the full star field and extra drawing time.",
+          "scale6": "Let each pair draw one section, then choose the clearest shared compass rose.",
+          "meterReward": 14,
+          "why": "The bright stars above the observatory offer a clear shape to guide the compass rebuild.",
+          "data": {
+            "subject": "An eight-pointed compass rose made by connecting the stars",
+            "features": [
+              "Eight distinct points",
+              "Four longer cardinal points",
+              "Four shorter diagonal points",
+              "A clear central meeting point",
+              "Symmetrical rose shape"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Race the Melt",
+          "kind": "rhythm",
+          "story": "The final crystals must reach the summit before the warm wind sweeps over the hill. Tilda starts a steady carrying chant while lanterns sway along the path and cocoa steam trails after the group.",
+          "instructions": "Tap in time with Tilda’s chant to keep a steady carrying pace to the observatory.",
+          "winText": "Keep the rhythm through at least 10 of 12 beats and lose no more than one crystal.",
+          "scale2": "Set the chant to 80 BPM and allow the pair to retry one missed beat.",
+          "scale6": "Set the chant to 130 BPM; split into two carrying teams and alternate beats.",
+          "meterReward": 16,
+          "why": "The group must carry the crystals steadily before the warm wind reaches the hill.",
+          "data": {
+            "song": "Carry the blue, keep the beat, home by starlight, warm our feet",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Compass Rebuild",
+          "kind": "mix",
+          "story": "The ice frame waits beneath the telescope, its carved slots glowing faintly where the right crystals belong. Their colours are not decoration: the inscription reads, “Blue north and south, gold east and west.”",
+          "instructions": "Blue crystals go in the north and south slots, gold in east and west. Pick all four.",
+          "winText": "Place blue crystals north and south, and gold crystals east and west.",
+          "scale2": "Show only the four compass slots and their matching crystal choices.",
+          "scale6": "Add tempting decoy colours and have each pair check one direction before confirming.",
+          "meterReward": 18,
+          "why": "The frame’s carved slots need the right crystals in the right directions to bring the compass back together.",
+          "data": {
+            "prompt": "Use the carved rule: blue goes north and south; gold goes east and west.",
+            "clue": "The inscription on the compass frame names the colour for each pair of opposite slots.",
+            "ingredients": [
+              {
+                "name": "Blue north crystal",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Blue south crystal",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Gold east crystal",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Gold west crystal",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Red north crystal",
+                "asset": "crystal",
+                "correct": false
+              },
+              {
+                "name": "Green east crystal",
+                "asset": "crystal",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The compass is rebuilt and points west: back to the friends’ own chalet. Juno’s notes confirm that the route’s four bearings are the key to the treasure.",
+      "twist": "The compass needle swings west and settles with a satisfied little click. The group follows it to the chalet door, where the fire is crackling and the windows are softly rimmed with frost; somewhere inside, the treasure box waits.",
+      "vote": {
+        "question": "Where should the friends begin searching at the chalet?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the compass west from the front hall",
+            "outcome": "The first bearing leads to the cosy reading nook, where a route-card symbol is tucked beneath a cushion.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the boot room first",
+            "outcome": "The group finds Juno’s spare brass compass and one very surprised mitten.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Check the pantry for Tilda’s biscuits",
+            "outcome": "Tilda’s secret tin is found immediately, and everyone agrees this is still useful detective work.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Treasure at Home",
+      "zone": "cottage",
+      "locationName": "The Hearthlight Chalet",
+      "ambience": "night",
+      "event": "On Christmas Eve, Juno finally arrives with snow on her shoulders and a suitcase that squeaks every time she turns left. The friends follow the rebuilt compass through the chalet, past cocoa cups steaming on the mantel and four route cards laid out like a little map of their week. The last clue is under a snowflake-shaped mat, where someone has scuffed the word WEST into the floorboards.",
+      "recap": "At the observatory, the friends made a star map, kept a carrying rhythm and rebuilt the compass. Its needle pointed west towards the chalet, where the fire was already crackling.",
+      "goal": "Follow the compass through the chalet, check the route claims and uncover the final code clue.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Chalet Hunt",
+          "kind": "hidden",
+          "story": "The compass bearings point through six cosy rooms, where the treasure box has been camouflaged among stockings, blankets and festive clutter. A ribbon peeks from somewhere it absolutely should not be.",
+          "instructions": "Search the chalet for the eight objects, using the compass bearings to pick where to look. The treasure box is camouflaged among them.",
+          "winText": "Find at least six of the listed objects and corner the treasure box.",
+          "scale2": "Allow four searches and give the pair one extra hidden-item highlight.",
+          "scale6": "Add clutter and split the chalet into three two-player search teams.",
+          "meterReward": 14,
+          "why": "The compass bearings help narrow the chalet search for the treasure box hidden among festive clutter.",
+          "data": {
+            "room": "Six rooms of the chalet: boot room, kitchen, reading nook, guest room, music room and hearth room",
+            "items": [
+              {
+                "name": "treasure box",
+                "asset": "present"
+              },
+              {
+                "name": "blue scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "brass compass",
+                "asset": "compass"
+              },
+              {
+                "name": "frosted window",
+                "asset": "snowflake"
+              },
+              {
+                "name": "ginger biscuit tin",
+                "asset": "cookie"
+              },
+              {
+                "name": "wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "hanging bell",
+                "asset": "bell"
+              },
+              {
+                "name": "lantern",
+                "asset": "lantern"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Which Way, Juno?",
+          "kind": "fib",
+          "story": "Juno gathers everyone around the compass, while the friends compare their memories of the route. One claim cannot fit the clues, though the speaker delivers it with suspicious confidence.",
+          "instructions": "Read the statements and identify the one that contradicts the route clues. Exactly one statement is false.",
+          "winText": "Identify the one route claim that contradicts the clues.",
+          "scale2": "Use three statements and let the pair review the four route-card directions.",
+          "scale6": "Use five statements; each pair first votes privately, then the whole group discusses.",
+          "meterReward": 14,
+          "why": "Comparing the group’s memories with the route clues helps sort out which claim fits the journey.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Juno",
+                "statement": "The rebuilt compass pointed west from the observatory, back to the chalet.",
+                "isLie": false
+              },
+              {
+                "name": "Marta",
+                "statement": "The first route card led us to the old stone well.",
+                "isLie": false
+              },
+              {
+                "name": "Oren",
+                "statement": "The compass pointed east from the observatory, away from the chalet.",
+                "isLie": true
+              },
+              {
+                "name": "Tilda",
+                "statement": "The frozen waterfall clue sent us uphill to the observatory.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Oren is the lie-spotter’s answer: the compass pointed west from the observatory, as the rebuilt needle and Juno’s clue confirmed. Oren admits he mixed up east and west while thinking about the stars; nobody tampered with the route."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Beneath the Snowflake Mat",
+          "kind": "dig",
+          "story": "A cluster of marked snow tiles sits just inside the chalet door, where melting boots have left little crescent puddles. Beneath the correct tile is the final code clue for the treasure box.",
+          "instructions": "Dig the marked snow tiles, avoiding icy decoys, to find the code clue that ties the four bearings together.",
+          "winText": "Uncover the code clue before the snow gives way three times.",
+          "scale2": "Use a 5-by-5 grid with fewer hazards and allow the pair one extra code attempt.",
+          "scale6": "Use a 7-by-7 grid with more hazards; split into pairs to suggest tiles before digging.",
+          "meterReward": 18,
+          "why": "The clue beneath the mat brings the four route cards together for the treasure box.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "key",
+            "treasureName": "The route-card code clue",
+            "hazards": 5
+          }
+        }
+      ],
+      "clue": "The four route cards give the code’s order: north, east, south, west. The final clue beneath the snowflake mat confirms the sequence; the box opens to a gift for every friend and a photo album of every past hunt.",
+      "twist": "The treasure box clicks open, releasing a puff of cedar scent and a tumble of ribbon bows. Inside are gifts for every friend and a photo album full of past hunts—including one picture of Juno wearing the compass as a very lopsided hat. She hands the carving tools to a new friend: next year, they set the hunt.",
+      "vote": {
+        "question": "Who should design next year’s hunt?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Choose a new hunt-maker by group vote",
+            "outcome": "The chosen friend accepts the carving tools, while everyone else offers highly unsolicited advice.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Plan it together over cocoa",
+            "outcome": "The group begins sketching a hunt that involves fewer warm winds and significantly more biscuits.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Let Pip pick the first clue",
+            "outcome": "Pip presents his stolen ribbon with great ceremony; it is unclear whether this is a clue or a bed-making preference.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With the compass rebuilt, the route cards solved and Warmth at 70 or more, the friends open the treasure box and celebrate Christmas Eve together. Juno’s photo album proves the best part of the hunt was never the shortest route—it was all of them getting there together.",
+    "softLoseText": "Even if the compass takes a few wrong turns or Warmth falls short, the friends make a longer, snowier circuit of Frostmoor and find the box before bedtime. Everyone still gets a gift, a mug of cocoa and a place in the album; the group earns the Scenic Route badge."
+  },
+  "rewards": [
+    "Ice Compass ornament",
+    "Snow Hare companion",
+    "True North badge",
+    "Ski Goggles cosmetic",
+    "Golden Compass Rose for a perfect run"
+  ]
+}

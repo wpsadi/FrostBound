@@ -1,0 +1,843 @@
+{
+  "id": 15,
+  "title": "The Snow Globe Shrink",
+  "theme": "light",
+  "tagline": "A tiny friend, a world in a globe, and one very large Christmas party to get back to.",
+  "setting": {
+    "name": "Pinebell Village",
+    "description": "A snug mountain village where friends gather for a Christmas feast in the old observatory’s lantern-lit hall. Frost feathers the cottage windows, market awnings wear little snow caps, and the frozen lake reflects every swaying garland. This year’s newest decoration—a snow globe made by the retired village wondermaker—has accidentally become a very small world."
+  },
+  "hook": "At the first Christmas setup, apprentice toymaker Pip Thistlewick reaches to dust a snow globe—and vanishes into its swirling miniature blizzard, shrinking to the height of a cookie crumb. A muffled voice soon crackles from inside the glass: Pip is fine, thank goodness, but the globe’s magic has sealed them in until the spell is reversed. The friends have five days to trace the globe’s clues, reconstruct its shake-pattern, and gather the ingredients for a safe return. Pip promises stories from the inside; the globe appears to contain a suspicious number of tiny, perfectly furnished cottages.",
+  "premise": {
+    "who": "You and your friends are gathering in Pinebell Village to prepare a Christmas feast in the old observatory’s lantern-lit hall. When apprentice toymaker Pip Thistlewick shrinks inside a snow globe, your cosy setup turns into a five-day rescue.",
+    "stakes": "Pip is safe inside the globe, but its magic has sealed them in until the spell is reversed. If you run short on time, your friend could miss the feast—and the party may be left decorating around one very important empty chair.",
+    "goal": "Spend five days following the globe’s clues, learning how its magic works, and preparing a safe way to bring Pip home. Then welcome your friend back to the Christmas celebration you’ve been planning together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D5E8",
+    "accent": "#B7353A",
+    "glow": "#FFD36A"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Globe-glints",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "glass-whisperer",
+      "name": "Glass Whisperer",
+      "ability": "Once per day, ask for a free hint on any activity; your role’s little lens finds the detail everyone else overlooked.",
+      "abilityKind": "reveal",
+      "emoji": "🔍",
+      "bestFor": "Players who love clues and careful looking.",
+      "storyRole": "You’re the friend who leans close to the glass when everyone else is looking at the snow. Your little lens and patient eye matter in a village where even a tiny detail can point the way."
+    },
+    {
+      "id": "cocoa-conversationalist",
+      "name": "Cocoa Conversationalist",
+      "ability": "Ask three extra NPC questions per day; a warm mug and a patient ear can loosen even the tightest secret.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy talking to the village.",
+      "storyRole": "You’re the friend who keeps a warm mug ready and makes room for one more story. Your patient listening matters when the people of Pinebell Village each have their own way of helping."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth-Keeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who like keeping the group encouraged.",
+      "storyRole": "You’re the friend who notices when everyone needs a breath, a laugh, or another log on the fire. Your knack for lifting spirits matters when a Christmas setup becomes a rescue mission."
+    },
+    {
+      "id": "board-keeper",
+      "name": "Board Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board; your tidy scrapbook never loses a detail.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who want to organise evidence.",
+      "storyRole": "You’re the friend who saves the note, labels the sketch, and somehow remembers where the spare pencil went. Your tidy scrapbook matters when clues arrive in a jumble of workshop clutter and frosty scribbles."
+    },
+    {
+      "id": "jingle-jumper",
+      "name": "Jingle-Jumper",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities once per day; you have excellent timing and questionable dancing.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who like quick, rhythmic challenges.",
+      "storyRole": "You’re the friend who can find a beat in a chime, a shuffle, or a questionable dance step. Your excellent timing—and occasional questionable footwork—matters when the globe answers in patterns."
+    },
+    {
+      "id": "pocket-pathfinder",
+      "name": "Pocket Pathfinder",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight; your pockets contain a compass, three crumbs, and no explanation.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like exploring and searching.",
+      "storyRole": "You’re the friend who checks the path, the pockets, and the crumb situation before setting off. Your exploring instincts matter in a village of snowy lanes, hidden corners, and tiny things easy to miss."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pip-thistlewick",
+      "name": "Pip Thistlewick",
+      "title": "Apprentice Toymaker, Currently Tiny",
+      "personality": "Inventive, generous, and cheerfully indignant about being mistaken for a snowflake.",
+      "speechStyle": "Fast, bright exclamations; calls friends “towering legends.”",
+      "knowledge": "Trapped inside the globe, Pip can describe its miniature cottages, lanterns, and the sequence of chimes heard when the globe shook.",
+      "secret": "Pip had secretly been building tiny paper furniture inside the globe as a gift for the friends; the furniture is not the cause of the spell.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Pip Thistlewick, the village’s apprentice toymaker, is suddenly a very small voice inside the snow globe. Their bright exclamations and habit of calling you “towering legends” make even a glass wall feel chatty.",
+      "wants": "Pip wants to get back to full size and join the friends for Christmas, preferably before anyone mistakes them for a snowflake.",
+      "look": {
+        "kind": "human",
+        "primary": "#3C8B70",
+        "secondary": "#D94A45",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Retired Wondermaker",
+      "personality": "Brisk, brilliant, and secretly sentimental about every object she has ever made.",
+      "speechStyle": "Clipped instructions followed by a sudden, very specific anecdote.",
+      "knowledge": "Made the globe and knows the reversal needs a star-glint, a winter berry, and a bell-chime; the globe’s magic responds to a three-part shake pattern.",
+      "secret": "She left her old workshop key inside the globe’s display cabinet and has been pretending she lost it in order to encourage everyone to inspect the globe carefully.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Retired wondermaker Mara Bellweather made the snow globe and knows its craft better than anyone in Pinebell Village. Expect brisk instructions, followed by an oddly precise little anecdote from her workshop days.",
+      "wants": "Mara wants the friends to handle her creation carefully and hopes this Christmas won’t involve any more surprises than necessary.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B4C91",
+        "secondary": "#E5B957",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "title": "Market Lantern-Tender",
+      "personality": "A dramatic, affectionate snowman who treats every minor mishap as a stage-worthy mystery.",
+      "speechStyle": "Grand pronouncements, followed by “and I say that with a carrot.”",
+      "knowledge": "Saw Mara carry the globe to the cottage and noticed a ribbon tied around its base; can identify the globe’s tiny lanterns.",
+      "secret": "Nix borrowed a lantern from the display to warm a frozen carrot and forgot to return it.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Market lantern-tender Nix keeps the village stalls bright and treats every small mishap like opening night. You know Nix from the market, where grand pronouncements often end with, “and I say that with a carrot.”",
+      "wants": "Nix wants the market to shine for the Christmas gathering and would love a little less drama—though only a little.",
+      "look": {
+        "kind": "snowman",
+        "primary": "#F5F6F2",
+        "secondary": "#4B7F54",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "tumble",
+      "name": "Tumble",
+      "title": "Village Sled Dog",
+      "personality": "Loyal, nosy, and deeply convinced every mystery is solved by sniffing a mitten.",
+      "speechStyle": "Short barks translated by the friends; every sentence ends in an enthusiastic “woof.”",
+      "knowledge": "Tracked a scent of winter berries from the forest to Mara’s old tower workshop; Pip’s tiny notes mention the same berry scent.",
+      "secret": "Tumble hid one of Mara’s wool mittens under the cottage bench because it smelled like biscuits.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Tumble is the village sled dog, a loyal, nosy companion you’re likely to find around the cottages or forest paths. Friends translate Tumble’s short barks, each one ending in an enthusiastic “woof.”",
+      "wants": "Tumble wants the friends nearby, the Christmas festivities underway, and a chance to inspect every mitten in the village.",
+      "look": {
+        "kind": "animal",
+        "primary": "#A96E45",
+        "secondary": "#F0D4A8",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "luma-reed",
+      "name": "Luma Reed",
+      "title": "Lake Rink Keeper",
+      "personality": "Patient, observant, and quietly competitive at curling.",
+      "speechStyle": "Gentle questions, calm pauses, and precise little observations.",
+      "knowledge": "The globe’s spell is not a punishment: it is a protective shrinking charm that needs its original maker’s ingredients and a farewell chant to release safely.",
+      "secret": "Luma wrote the farewell chant on a note but tucked it into a cookbook instead of the spellbook, because the tune reminded her of baking.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Patient, observant Luma Reed keeps the lake rink and knows the friends from their time around the ice. Her gentle questions and precise little observations pair nicely with a quiet pause between skating laps.",
+      "wants": "Luma wants the rink ready for Christmas fun and hopes everyone can enjoy a peaceful evening on the ice.",
+      "look": {
+        "kind": "elf",
+        "primary": "#4B8D80",
+        "secondary": "#E6B9C7",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "odo-wicks",
+      "name": "Odo Wicks",
+      "title": "Observatory Caretaker",
+      "personality": "A soft-spoken tinkerer with a fondness for harmless practical jokes and very loud socks.",
+      "speechStyle": "Whispers, then adds a tiny sound effect: “plink,” “whoosh,” or “uh-oh.”",
+      "knowledge": "The old observatory records confirm that the globe’s spell uses the word GLOW, and that the final charm is buried beneath the snow by the lantern post.",
+      "secret": "Odo tied a bell to the globe stand so he would hear if anyone moved it; the bell’s jingle startled Pip during the accident, but did not cause it.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Observatory caretaker Odo Wicks looks after the old tower and its round-windowed rooms. He speaks softly, wears very loud socks, and adds a tiny “plink” or “whoosh” when the moment calls for it.",
+      "wants": "Odo wants the observatory in good order for the Christmas gathering and would be pleased if its equipment behaved itself for once.",
+      "look": {
+        "kind": "human",
+        "primary": "#456A9A",
+        "secondary": "#D5A85D",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle-Jumper",
+    "pranks": [
+      "Swap two harmless labels on the cocoa tins, then leave a note: “A bold new flavour: cinnamon-ish.”",
+      "Add tiny paper bootprints leading to the snack table; they always stop at the gingerbread.",
+      "Make a lantern sway in time with someone humming, then insist the lantern has excellent taste in music."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Very Small Emergency",
+      "zone": "cottage",
+      "locationName": "Mara’s Frosted Workshop",
+      "ambience": "morning",
+      "event": "The cottage windows are lacework with frost, and the air smells of pine shavings, orange peel, and cocoa gone a little skin-cold. As friends hang the last ribbon, a snow globe gives a bright, impossible chime; Pip shrinks to a speck inside it, waves from behind the glass, and shouts, “I’m fine! The furniture is enormous!”",
+      "goal": "Search Mara’s workshop, listen for what Pip can tell you, and start learning how the globe’s magic behaves.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Workshop Clutter Search",
+          "kind": "hidden",
+          "story": "Mara’s workbench is a cheerful disaster of ribbon curls, carved toys, and sawdust that sparkles in the windowlight. Find the globe and the scattered notes that might explain Pip’s predicament.",
+          "instructions": "Search the room for every listed object and tap each one when found. Work together; the extra highlight can reveal one hidden object.",
+          "winText": "Find the snow globe, Pip’s note, the spellbook, and the other listed workshop objects.",
+          "scale2": "For 2 players, use the same room with a slower clutter animation and one extra hint highlight.",
+          "scale6": "For 6 players, split into two search teams and add a few harmless decoy objects to the room.",
+          "meterReward": 12,
+          "why": "Mara’s crowded workbench holds the globe and the notes that may help the friends understand what happened to Pip.",
+          "data": {
+            "room": "Mara’s workshop: frost-edged window, pegboard of tools, cocoa mug rings, pine shavings, and a tiny ladder leaning against the globe stand.",
+            "items": [
+              {
+                "name": "Snow globe",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "Spellbook",
+                "asset": "book"
+              },
+              {
+                "name": "Pip’s note",
+                "asset": "note"
+              },
+              {
+                "name": "Brass key",
+                "asset": "key"
+              },
+              {
+                "name": "Red mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Silver bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Ribbon spool",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Lantern",
+                "asset": "lantern"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Who’s in the Globe?",
+          "kind": "riddle",
+          "story": "A rhyme is scratched into the globe’s wooden base, as if its maker expected this exact sort of trouble. The final line has been smudged by a cocoa thumbprint.",
+          "instructions": "Read the riddle and type the name or description it points to. A gentle hint is available if the rhyme leaves you stumped.",
+          "winText": "Name the friend waving from inside the globe.",
+          "scale2": "For 2 players, reveal the final rhyming word after one incorrect guess.",
+          "scale6": "For 6 players, let each player suggest one answer before the group submits its choice.",
+          "meterReward": 8,
+          "why": "A rhyme on the globe’s wooden base is a chance to make sure you know who is waving from behind the glass.",
+          "data": {
+            "riddle": "I mend small trains and carve toy trees, / I tie bright bows with nimble ease. / Now in a glassy winter trick, / Who waves and says, “I’m still quite quick?”",
+            "answer": "pip",
+            "accept": [
+              "pip",
+              "pip thistlewick",
+              "the apprentice",
+              "the toymaker",
+              "apprentice pip"
+            ],
+            "hint": "The person inside is the village’s young toymaker, whose name begins with P."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Lanterns in Miniature",
+          "kind": "count",
+          "story": "Through the swirling snow, Pip stands beside a row of tiny cottages. Their little lanterns are glowing gold—though Pip insists one is “more of a dramatic night-light.”",
+          "instructions": "Count the glowing lanterns visible around Pip and enter the total. Ignore the stars in the globe’s sky.",
+          "winText": "The group’s count matches the miniature lanterns around Pip.",
+          "scale2": "For 2 players, briefly brighten the lanterns one after another before hiding them again.",
+          "scale6": "For 6 players, dim the scene sooner and have each player call out a section to count.",
+          "meterReward": 7,
+          "why": "Pip’s tiny view of the cottages offers a first close look at the miniature world inside the globe.",
+          "data": {
+            "asset": "lantern",
+            "decoy": "star",
+            "question": "How many glowing lanterns are around Pip?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "The first notes say the globe’s magic was triggered by a startled shake, not a deliberate spell. Pip reports hearing bells in a repeated pattern just before the snow began.",
+      "twist": "The globe gives three soft chimes from inside. A tiny paper sign appears in the snow: “PLEASE STOP ROTATING THE WORLD.”",
+      "vote": {
+        "question": "Where should the group investigate tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the tiny cottages",
+            "outcome": "The friends trace the miniature rooftops through the globe’s glass and mark a likely route.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara about her old records",
+            "outcome": "Mara produces a notebook, after claiming she was “about to do that anyway.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Shake the globe to see what happens",
+            "outcome": "The globe wobbles, Pip spins gently in a snowdrift, and everyone agrees this is not a research method.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Message Under the Snow",
+      "zone": "tower",
+      "locationName": "The Observatory’s Glass Attic",
+      "ambience": "afternoon",
+      "event": "In the observatory attic, sunbeams turn the frost on the round windows into a hundred tiny rainbows. A magnifying lens reveals writing inside the globe, while outside, Odo’s lanterns sway in a draft and make the whole room look like it is politely nodding.",
+      "recap": "Pip shrank inside the snow globe at Mara’s workshop, but assured the friends they were fine. The first notes pointed to a startled shake and repeated chimes, while a tiny sign asked everyone to stop rotating the world.",
+      "goal": "Follow the miniature lane, read the message Pip left, and connect their observations to familiar places in Pinebell Village.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Cottage-Lane Maze",
+          "kind": "maze",
+          "story": "A pinprick of Pip’s lantern-light appears on the globe’s map, far inside a maze of miniature cottages and snowbanks. Guide the light to the ice wall where Pip says a message was etched.",
+          "instructions": "Rotate or slide tiles to link the starting lane to the message marker.",
+          "winText": "Connect the starting path to the etched message at the far cottage.",
+          "scale2": "For 2 players, use fewer blocked tiles and allow an extra route adjustment.",
+          "scale6": "For 6 players, assign tile rows to teams and shorten the planning timer slightly.",
+          "meterReward": 14,
+          "why": "A route through the tiny cottages can lead the friends to a message Pip left on the ice.",
+          "data": {
+            "size": 7,
+            "goalName": "Etched Ice Message",
+            "goalAsset": "rune"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Inside-Out Inscription",
+          "kind": "cipher",
+          "story": "The message is written on the globe’s inner glass, where letters appear backward from the outside. A draft taps the window in a rhythm that sounds suspiciously like punctuation.",
+          "instructions": "Decode the scrambled inscription using the cipher clue, then enter the plaintext. The answer is a short instruction from Pip.",
+          "winText": "Decode Pip’s inside-out instruction.",
+          "scale2": "For 2 players, display one additional example letter for the cipher.",
+          "scale6": "For 6 players, split the alphabet between teams and compare possible decodings.",
+          "meterReward": 14,
+          "why": "The inscription is turned around on the inner glass, so reading it correctly matters for finding the next clue.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "LOOK BENEATH LANTERN",
+            "hint": "Each word on the glass is written backwards; read every word from its last letter to its first, keeping the words in place. They point to where the next clue rests."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Tiny Clues, Big Places",
+          "kind": "match",
+          "story": "The attic’s magnifier brings Pip’s tiny notes into focus, each describing a familiar place or object in the village. The friends must pair each clue with its match before the ink freezes again.",
+          "instructions": "Drag each written clue onto the unique place or object it describes. Every clue has exactly one logical match.",
+          "winText": "Match all six descriptions to their correct locations or objects.",
+          "scale2": "For 2 players, show one correct pair as an example.",
+          "scale6": "For 6 players, split the pairs between small teams, then check them together.",
+          "meterReward": 10,
+          "why": "Pairing Pip’s descriptions with village places helps turn small observations into a clearer picture of their world.",
+          "data": {
+            "theme": "Pip’s inside-the-globe observations",
+            "pairs": [
+              {
+                "a": "Where friends gather for cocoa",
+                "b": "Cottage"
+              },
+              {
+                "a": "The stalls smell of spice and orange",
+                "b": "Market"
+              },
+              {
+                "a": "A path of pine needles and pawprints",
+                "b": "Forest"
+              },
+              {
+                "a": "A smooth place for skating",
+                "b": "Lake"
+              },
+              {
+                "a": "A high room with round windows",
+                "b": "Tower"
+              },
+              {
+                "a": "A bright hanging light beside the tiny lane",
+                "b": "Lantern"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The reversed inscription reads LOOK BENEATH LANTERN. Under the attic lantern is a record of the globe’s three chimes—and a note: “The pattern is a word, not a lock combination.”",
+      "twist": "A tiny paper snowball rolls out from the globe and stops against Mara’s boot. Inside is a miniature drawing of a door labelled GLOW.",
+      "vote": {
+        "question": "Which lead should guide tomorrow’s test?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Study the three-chime record",
+            "outcome": "The group copies the chime marks onto the shared board and prepares to repeat them.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Odo about the GLOW drawing",
+            "outcome": "Odo remembers the old observatory records and promises to search them.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Try every possible magic word",
+            "outcome": "The globe responds with one very unimpressed puff of snow.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Word in the Rattle",
+      "zone": "lake",
+      "locationName": "Mirror-Ice Rink",
+      "ambience": "dusk",
+      "event": "Dusk turns the lake to blue glass, while lanterns bob along the rink rail and their reflections wobble like golden fish. The friends set the globe on a cushion, tap its recorded chime pattern, and watch the snow inside arrange itself into a glowing word.",
+      "recap": "At the observatory, the friends traced a lane through Pip’s miniature cottages and decoded an inside-out message. A record beneath a lantern held three chimes, and a tiny drawing marked a door with the word GLOW.",
+      "goal": "Repeat the globe’s chimes, study what the revealed word means, and put the recorded events in order.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Chimes of the Globe",
+          "kind": "sequence",
+          "story": "Pip’s notes describe a growing sequence of chimes heard each time the globe was gently shaken. Repeat the pattern and let the globe finish spelling its secret.",
+          "instructions": "Repeat each growing chime sequence in order. No real shaking needed.",
+          "winText": "Repeat all 5 rounds, beginning with a 3-chime pattern.",
+          "scale2": "For 2 players, slow the chimes and allow one replay each round.",
+          "scale6": "For 6 players, let each player take turns entering one portion of the pattern; shorten the pause between rounds.",
+          "meterReward": 18,
+          "why": "Pip’s account of the chimes gives the friends a way to hear how the globe’s pattern unfolds.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "What Does GLOW Mean?",
+          "kind": "quiz",
+          "story": "The chimes reveal GLOW, but the friends check the record before declaring a victory. Luma’s rink-side notebook and Pip’s observations settle what the word is meant to do, and Mara briskly reminds everyone that her reversal recipe needs a star-glint, a winter berry, and a bell-chime.",
+          "instructions": "Answer the questions using the clues and notes so far.",
+          "winText": "Answer at least 3 of 4 questions correctly.",
+          "scale2": "For 2 players, use three questions and pass with two correct.",
+          "scale6": "For 6 players, divide questions among pairs, then compare answers before submitting.",
+          "meterReward": 12,
+          "why": "The word revealed in the snow needs to be understood before the friends can decide what to prepare.",
+          "data": {
+            "questions": [
+              {
+                "q": "What word did the chime pattern reveal?",
+                "options": [
+                  "GLOW",
+                  "SNOW",
+                  "BELL",
+                  "PIP"
+                ],
+                "answer": 0,
+                "explain": "The snow in the globe arranged itself into GLOW."
+              },
+              {
+                "q": "What did the reversed inscription tell the friends to look beneath?",
+                "options": [
+                  "A mitten",
+                  "A lantern",
+                  "A cocoa mug",
+                  "A pinecone"
+                ],
+                "answer": 1,
+                "explain": "The message read LOOK BENEATH LANTERN."
+              },
+              {
+                "q": "What did Pip say started the shrinking spell?",
+                "options": [
+                  "A deliberate spell",
+                  "A startled shake",
+                  "A dropped key",
+                  "A gust of wind"
+                ],
+                "answer": 1,
+                "explain": "Pip’s first notes say the spell began with a startled shake."
+              },
+              {
+                "q": "Which item is part of the safe reversal ingredients Mara described?",
+                "options": [
+                  "A winter berry",
+                  "A silver spoon",
+                  "A paper crown",
+                  "A frozen mitten"
+                ],
+                "answer": 0,
+                "explain": "Mara’s ingredient list includes a winter berry."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Rebuild the Shake Record",
+          "kind": "sort",
+          "story": "The rink’s frosty boards carry four little marks copied from the globe’s record. Odo says the notes were written in the order the shakes happened, not in the order the ink dried—which, he whispers, was “a whole different incident.”",
+          "instructions": "Put the recorded shake events in the exact order stated by the timeline rule. The events below are shuffled; drag them into place.",
+          "winText": "Order the four recorded events from first to last, exactly as Pip’s record states.",
+          "scale2": "For 2 players, reveal the first event and let the pair order the remaining three.",
+          "scale6": "For 6 players, each player may move one tile before the group locks in the sequence.",
+          "meterReward": 10,
+          "why": "Putting the recorded events in order helps the friends compare Pip’s account with what the globe has shown.",
+          "data": {
+            "prompt": "Pip’s record says: first the bell rang; next the snow swirled; then three chimes sounded; last, the word appeared. Put the events in that order, from first to last.",
+            "items": [
+              "Bell rang",
+              "Snow swirled",
+              "Three chimes sounded",
+              "Glowing word appeared"
+            ]
+          }
+        }
+      ],
+      "clue": "GLOW is the globe’s release word, but it must be spoken after the reversal potion is prepared and the farewell chant is tapped. Mara confirms the recipe: a star-glint, winter berry, and bell-chime.",
+      "twist": "Pip’s tiny voice floats across the lake: “I have invented indoor sledding!” A paper sled zooms down a miniature hill and parks neatly beside the globe’s little front door.",
+      "vote": {
+        "question": "How should the friends prepare for the recipe hunt?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gather the recipe ingredients together",
+            "outcome": "The friends mark the star-glints, winter berries, and bell-chime needed for the potion.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Luma for the farewell chant",
+            "outcome": "Luma searches her notes and remembers exactly where she hid the tune.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Build Pip a tiny sled first",
+            "outcome": "Pip accepts the miniature sled with a delighted wave; it does not help the spell, but it is excellent craftsmanship.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Reversal Recipe",
+      "zone": "forest",
+      "locationName": "Berryglass Trail",
+      "ambience": "morning",
+      "event": "The forest is full of crisp pine scent and soft snow that squeaks beneath boots; berry bushes glitter red under a thin lace of ice. Mara’s recipe is clear, though she claims her handwriting has always looked “like a squirrel trying to file taxes.”",
+      "recap": "At the rink, the friends repeated the globe’s chimes and watched the snow reveal GLOW. Their notes pointed to a safe reversal recipe, while Pip stayed busy inventing indoor sledding on a miniature hill.",
+      "goal": "Gather the recipe’s needed ingredients and make a kind case for bringing Pip back to the Christmas gathering.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Choose the True Ingredients",
+          "kind": "mix",
+          "story": "Mara lays out winter ingredients on a stump beneath the lanterns. Her recipe note tells the friends exactly which three belong in a safe reversal potion.",
+          "instructions": "Select only the ingredients supported by the recipe clue. There are tempting decoys, so use the written directions rather than guessing.",
+          "winText": "Choose only the ingredients the recipe names; leave every decoy behind.",
+          "scale2": "For 2 players, highlight the number of correct ingredients without revealing which ones.",
+          "scale6": "For 6 players, each player may defend one ingredient choice before the group submits.",
+          "meterReward": 15,
+          "why": "Mara’s recipe note is the friends’ guide to choosing what belongs in a careful reversal potion.",
+          "data": {
+            "prompt": "Mara’s recipe says: “Catch one star-glint, add one winter berry, and finish with the clear note of a bell. Nothing else goes in the reversal potion.”",
+            "clue": "The potion requires exactly three things: a star-glint, one winter berry, and a bell-chime.",
+            "ingredients": [
+              {
+                "name": "Star-glint",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Winter berry",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Bell-chime",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Snowflake",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Candle wax",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Cocoa bean",
+                "asset": "mug",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Catch the Star-Glints",
+          "kind": "catch",
+          "story": "The berry bushes reflect little falling sparks of light, each a star-glint knocked loose from the bright morning sky. Fat snowflakes tumble after them, thrown by a friendly gust and absolutely not by anyone standing behind a pine tree.",
+          "instructions": "Catch the falling star-glints and avoid the fat snowflakes. Reach the target before time runs out to fill the potion vial.",
+          "winText": "Catch 12 star-glints in 45 seconds while avoiding snowflakes.",
+          "scale2": "For 2 players, use a slower fall speed and a 60-second timer.",
+          "scale6": "For 6 players, split into two catching teams, add more falling items, and keep the timer at 45 seconds.",
+          "meterReward": 18,
+          "why": "The star-glints will fill one part of the potion the friends are preparing on the trail.",
+          "data": {
+            "catchItem": "star",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Plea for Pip",
+          "kind": "pitch",
+          "story": "Mara can prepare the potion, but the globe’s old magic listens best when the friends explain why Pip belongs back with them. The forest hushes, except for one squirrel making the unmistakable sound of chewing.",
+          "instructions": "Write a kind plea to the wondermaker to restore Pip to full size. Mention friendship, the Christmas gathering and one thing Pip will bring.",
+          "winText": "Write at least 25 words that make a warm, specific case for restoring Pip.",
+          "scale2": "For 2 players, use a 15-word minimum and allow a shared response.",
+          "scale6": "For 6 players, invite everyone to contribute one sentence to a group plea.",
+          "meterReward": 12,
+          "why": "The globe’s old magic listens best when the friends explain why Pip belongs with them for Christmas.",
+          "data": {
+            "prompt": "Ask Mara to restore Pip so they can celebrate Christmas with the friends. Mention what Pip means to the group and one particular way Pip will help at the party.",
+            "criteria": "Score for a sincere appeal, a clear mention of friendship or belonging, a Christmas celebration detail, and a specific contribution Pip can make. Do not promise unsafe experiments.",
+            "minWords": 25
+          }
+        }
+      ],
+      "clue": "The potion is ready. Odo finds the farewell chant in Luma’s cookbook, where it was tucked between a gingerbread recipe and a note reading “less nutmeg, more patience.”",
+      "twist": "The finished potion glows warmly, but the globe’s snow still swirls. A final charm is needed, buried near the village lantern post; Pip’s paper sign reads, “I can wait. I have a whole tiny chair now.”",
+      "vote": {
+        "question": "What should the group do before the final release?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Search for the buried charm",
+            "outcome": "The group marks the lantern post and prepares a careful, shared search.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Practice the farewell chant together",
+            "outcome": "The friends learn the tune; Tumble sings the last note as a bark and looks proud.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Pour the potion into the globe now",
+            "outcome": "The potion bubbles harmlessly against the glass and makes a tiny foam moustache on the globe’s stand.",
+            "meterDelta": -4
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Pip Comes Home",
+      "zone": "hall",
+      "locationName": "The Lantern-Lit Assembly Hall",
+      "ambience": "aurora",
+      "event": "The friends find the charm beneath the lantern post as green aurora ribbons drift over the village roofs. In the assembly hall, cocoa steams, paper stars sway from the rafters, and the globe glows while everyone taps the farewell chant together. The glass blooms with light—and Pip steps out full-sized, hair full of snow, carrying a tiny chair and a very long list of miniature-world complaints.",
+      "recap": "On the Berryglass Trail, the friends chose the recipe’s ingredients and gathered star-glints, then made their plea for Pip. The potion was ready, and the group learned they still needed a final charm and a farewell chant.",
+      "goal": "Find the final charm, tap out Pip’s farewell chant, and share stories as you welcome your friend home.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Dig for the Final Charm",
+          "kind": "dig",
+          "story": "Fresh snow has covered the lantern post’s little mound, but a gold glimmer gives away the charm’s hiding place. Carefully clear the snow without disturbing the harmless, noisy patches of crunchy pinecones.",
+          "instructions": "Tap tiles on the snow grid to uncover the glowing charm. Avoid hazards and find the treasure before the search is complete.",
+          "winText": "Find the glowing charm in the snowfield.",
+          "scale2": "For 2 players, reduce the grid to a gentler 5-by-5 search with fewer hazards.",
+          "scale6": "For 6 players, use the full grid and let players call out tiles simultaneously in turns.",
+          "meterReward": 15,
+          "why": "The final charm is the missing piece the friends need before they can complete the return in the assembly hall.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "rune",
+            "treasureName": "The Glow Charm",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Pip’s Farewell Chant",
+          "kind": "rhythm",
+          "story": "Luma’s chant is simple enough to learn and lovely enough to make even Mara stop pretending she dislikes singing. The lanterns sway along with the beat, and Pip keeps time with a tiny chair like a drum.",
+          "instructions": "Tap along with the chant’s beat as it plays. Keep steady time through the whole pattern; the release works when enough beats land together.",
+          "winText": "Tap accurately on at least 9 of the 12 beats.",
+          "scale2": "For 2 players, slow the chant to 85 BPM and allow 10 required beats out of 12.",
+          "scale6": "For 6 players, let friends share the beat in two alternating groups; keep the same 12 beats.",
+          "meterReward": 16,
+          "why": "Luma’s farewell chant gives the friends a shared rhythm for the moment they hope to welcome Pip back.",
+          "data": {
+            "song": "Pip’s Lantern-Lane Farewell",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Pip’s Globe Tales: Spot the Fib",
+          "kind": "fib",
+          "story": "Back at full size, Pip regales the hall with stories of tiny cottages, lantern-lit snowdrifts, and a door that apparently needed “only a modest amount of dramatic knocking.” One claim does not fit the clues gathered on the way.",
+          "instructions": "Read the four statements and identify the single false one. Use the globe’s clues and Pip’s earlier notes to catch the inconsistency.",
+          "winText": "Spot the one statement that contradicts the clues gathered on the way.",
+          "scale2": "For 2 players, show the earlier clue beside each statement as a reminder.",
+          "scale6": "For 6 players, ask each player to defend one statement before the group chooses.",
+          "meterReward": 18,
+          "why": "Pip’s stories offer a cheerful way to compare what they experienced inside the globe with the clues the friends gathered.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip",
+                "statement": "“I saw seven lanterns around the tiny cottages.”",
+                "isLie": false
+              },
+              {
+                "name": "Mara",
+                "statement": "“Pip deliberately cast the shrinking spell to explore the globe.”",
+                "isLie": true
+              },
+              {
+                "name": "Odo",
+                "statement": "“The release word revealed by the chimes was GLOW.”",
+                "isLie": false
+              },
+              {
+                "name": "Luma",
+                "statement": "“A winter berry belongs in the reversal recipe.”",
+                "isLie": false
+              }
+            ],
+            "reveal": "Mara’s claim is false: Pip’s first notes and Day 1 account say the spell began with a startled shake, not a deliberate casting. The other statements match the lantern count, chime word, and recipe clues."
+          }
+        }
+      ],
+      "clue": "With the Glow Charm in place, the friends tap Pip’s chant and speak GLOW. The globe opens in a whirl of harmless snow; Pip returns to full size, and the last clue becomes the answer: the only missing thing was their friend.",
+      "twist": "The party begins beneath the swaying paper stars. Pip tells stories of tiny snowball lanes and a cottage where every chair was a “life-sized throne,” then unveils the miniature furniture as a gift for the friends. Tumble steals one gingerbread biscuit, is immediately caught, and declares the evidence “inconclusive.”",
+      "vote": {
+        "question": "How should the friends celebrate Pip’s return?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Pip tell the first globe story",
+            "outcome": "Everyone gathers close as Pip recounts the tiny lanterns, the snowdrift, and the door that knocked back.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Toast the whole rescue team",
+            "outcome": "Mugs clink, cocoa steam curls into the rafters, and even Mara admits the group did good work.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Hold a tiny-chair parade",
+            "outcome": "Pip leads a parade of miniature furniture around the hall; Tumble wears a chair as a hat for three proud seconds.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight and the needed Globe-glints gathered, Pip is restored, the reversal recipe is completed, and the friends celebrate together in the lantern-lit hall. Pip shares stories from the globe world and presents the tiny furniture made for the group.",
+    "softLoseText": "If the friends finish below 70 Hearthlight, they still find the safe release and bring Pip home. The party starts a little late, the cocoa needs reheating, and Pip cheerfully tells the globe stories while everyone helps finish the decorations."
+  },
+  "rewards": [
+    "Glow-Charm Backpack Pin",
+    "Miniature Snow-Globe Lantern",
+    "Pip’s Tiny Chair Hall Decoration",
+    "Aurora Cocoa Mug"
+  ]
+}

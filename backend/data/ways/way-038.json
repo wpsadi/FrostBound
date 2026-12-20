@@ -1,0 +1,837 @@
+{
+  "id": 38,
+  "title": "The Great Sugar-Salt Switcheroo",
+  "theme": "light",
+  "tagline": "A pinch of confusion, a heap of teamwork, and one very lumpy Christmas bake-off.",
+  "setting": {
+    "name": "Hearthglass Village",
+    "description": "A snug mountain village where friends gather for Christmas under strings of lanterns. The old glass-roofed Festival Hall smells of pine, orange peel, and—today, disastrously—salted gingerbread."
+  },
+  "hook": "On the morning of Hearthglass’s friends’ bake-off, the first tasting produces a cookie so salty it makes the village’s usually unflappable judge hiccup. The sugar and salt jars have been switched, and the party’s shared feast is only five days away. Clues point towards the rival bakers, a curious set of pantry labels, and an apprentice who keeps rehearsing an apology to a broom. Uncover what happened, help the apprentice make it right, and turn the bake-off into a feast nobody has to win alone.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Hearthglass Village, where lanterns glow over the old Festival Hall and a friendly bake-off is meant to lead into your shared feast. Then one very salty cookie gives the celebration a decidedly crunchy start.",
+    "stakes": "If the mix-up isn’t sorted out, the village’s Christmas feast could be short on trustworthy labels, tasty samples, and cheerful bakers. The celebration can still go on, but nobody wants to serve another cookie that makes the judge hiccup.",
+    "goal": "Across five days, follow the bake-off’s clues, help the apprentice put things right, and bring the bakers together. Your destination is a shared Christmas feast—not a contest someone has to win alone."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D7E5",
+    "accent": "#B74738",
+    "glow": "#F4C96B"
+  },
+  "meter": {
+    "name": "Gathered Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Recipe Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "crumb-detective",
+      "name": "Crumb Detective",
+      "ability": "Once each day, ask for a free hint on any activity; it arrives as a friendly kitchen nudge.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Friends who love spotting the tiny detail everyone else missed.",
+      "storyRole": "You’re the friend who spots the little detail everyone else has swept aside, from a curious crumb to a clue tucked by the jars. Your kitchen-minded nudges help the group decide where to look next."
+    },
+    {
+      "id": "stallside-socialite",
+      "name": "Stallside Socialite",
+      "ability": "Ask three extra questions of NPCs each day; even the quietest baker may have a story to share.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy talking to the whole village.",
+      "storyRole": "You’re the group’s easygoing conversation-starter, happy to linger by a stall and ask how a baker’s day is going. Your knack for drawing people out helps the friends gather perspectives around the village."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Gathered Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Groups who like a warm pause when the day gets hectic.",
+      "storyRole": "You’re the friend who knows a warm mug and a quiet pause can rescue a bustling day. When the bake-off grows hectic, you help everyone catch their breath and find their cheer again."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so the group can compare details later.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who keep excellent records.",
+      "storyRole": "You’re the group’s careful record-keeper, saving notes and snapshots before the details blur into flour dust. Your tidy shared board helps everyone compare what they’ve noticed."
+    },
+    {
+      "id": "mixing-maestro",
+      "name": "Mixing Maestro",
+      "ability": "Double the Gathered Cheer reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Friends with sharp timing and a steady stirring hand.",
+      "storyRole": "You’re the friend with a steady stirring hand and an ear for a good beat. Your rhythm helps the group turn mixing, tapping, and timing into teamwork."
+    },
+    {
+      "id": "pantry-pathfinder",
+      "name": "Pantry Pathfinder",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧤",
+      "bestFor": "Players who search every nook and notice every crumb.",
+      "storyRole": "You’re the friend who checks behind the sacks and spots the nook everyone else missed. That patient eye is handy in crowded pantries where small details can hide in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-mallow",
+      "name": "Mara Mallow",
+      "title": "Bake-Off Host and Hall Keeper",
+      "personality": "Warm, practical, and fiercely protective of everyone’s right to eat a second cookie.",
+      "speechStyle": "Uses cheerful kitchen metaphors: “Let’s not whisk ourselves into a fuss.”",
+      "knowledge": "She set out the salt and sugar jars before dawn and remembers their ribbon colours, but not who moved them afterward.",
+      "secret": "She secretly entered her own cinnamon-pear loaf in the bake-off, despite insisting she is only the host.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mara Mallow keeps the Festival Hall running and hosts the bake-off, with an apron ready for any kitchen emergency. She greets the friends with a cheerful warning not to “whisk ourselves into a fuss.”",
+      "wants": "This Christmas, she wants everyone to have a fair, friendly bake-off—and enough good cookies to justify a second one.",
+      "look": {
+        "kind": "human",
+        "primary": "#B74738",
+        "secondary": "#F4C96B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-pockets",
+      "name": "Pip Pockets",
+      "title": "Apprentice Label-Printer",
+      "personality": "Earnest, quick-footed, and prone to practising conversations with furniture.",
+      "speechStyle": "Starts sentences with “In theory…” and ends them with a tiny, hopeful “ta-da?”",
+      "knowledge": "Printed the pantry labels and carried a basket of jars through the cottage pantry on the day of the switch.",
+      "secret": "They accidentally swapped the jars while carrying them and have been too embarrassed to confess. They meant to fix it before anyone noticed.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Pip Pockets is the earnest apprentice who prints the pantry labels, and the friends can find them around the cottage pantry. They start with “In theory…” and sometimes practise difficult conversations with furniture.",
+      "wants": "Pip wants the Christmas preparations to go smoothly and hopes to feel more confident around the bakers.",
+      "look": {
+        "kind": "human",
+        "primary": "#528B70",
+        "secondary": "#E8B75A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble-crumb",
+      "name": "Bramble Crumb",
+      "title": "Competitive Gingerbread Baker",
+      "personality": "Dramatic, generous with samples, and secretly delighted when anyone compliments his piping.",
+      "speechStyle": "Speaks as though narrating a grand tournament: “The cinnamon has entered the arena!”",
+      "knowledge": "His gingerbread is always decorated with a tiny three-dot icing trail; he tasted one salty cookie and can identify the extra sugar batch by its cloying finish.",
+      "secret": "He has been borrowing Mara’s star-shaped cookie cutter without asking and is worried it will be spotted in his stall.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Bramble Crumb brings competitive flair to the bake-off and hands around generous samples at the market. He announces his baking as if the cinnamon itself has entered a grand tournament.",
+      "wants": "This Christmas, he wants his gingerbread to earn a little admiration—and the bake-off to be worthy of its dramatic entrance.",
+      "look": {
+        "kind": "human",
+        "primary": "#7A3B32",
+        "secondary": "#E5C3A0",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Preserves Maker and Jam Expert",
+      "personality": "Calm, observant, and amused by the village’s tendency to blame every mishap on “mysterious kitchen forces.”",
+      "speechStyle": "Speaks in gentle comparisons: “That jar was as misplaced as a mitten at the lake.”",
+      "knowledge": "Her berry jam sample was not affected by the swap; she noticed the sugar labels had been printed in the wrong batch order.",
+      "secret": "She has been secretly making a very small batch of onion jam as a prank for her brother, who claims to like every preserve.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Juniper Vale makes preserves and knows her way around the market’s tasting tables. Calmly amused by kitchen mishaps, she compares misplaced things to “a mitten at the lake.”",
+      "wants": "She wants her preserves to be enjoyed and hopes the Christmas bake-off can stay friendly, even when the village gets muddled.",
+      "look": {
+        "kind": "elf",
+        "primary": "#754D87",
+        "secondary": "#B8D8A8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tumble",
+      "name": "Tumble",
+      "title": "Hall’s Resident Snow-Dusted Cat",
+      "personality": "Proud, curious, and convinced every ribbon is a personal invitation to play.",
+      "speechStyle": "Communicates through chirps, tail flicks, and perfectly timed sits on important paperwork.",
+      "knowledge": "Saw a basket wobble near the pantry door and later batted a loose ribbon beneath a shelf.",
+      "secret": "He has hidden three recipe cards under the hall’s warm bench because they make excellent nap mats.",
+      "knowsFromDay": 4,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Tumble is the Festival Hall’s snow-dusted cat, often found near the friends and any paperwork that looks comfortable. Ribbons get a curious tail flick; important documents sometimes get a perfectly timed sit.",
+      "wants": "This Christmas, Tumble wants warm places to nap, interesting ribbons to investigate, and perhaps a sample or two.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D5D0C7",
+        "secondary": "#C9824B",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "odo-bellweather",
+      "name": "Odo Bellweather",
+      "title": "Market Bell-Ringer and Sample Runner",
+      "personality": "Kind, forgetful, and able to find a song in almost any task.",
+      "speechStyle": "Adds a tiny bell-like “ting!” to the end of important announcements.",
+      "knowledge": "He saw Pip carry a basket towards the cottage pantry, then return with one loose ribbon dangling from the handle.",
+      "secret": "He has been secretly practising a two-note fanfare for the winning baker, though the contest may not have a winner.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Odo Bellweather runs samples and rings the market bell, so the friends are likely to hear him before they see him. He finds a song in almost any task and gives important announcements a tiny “ting!”",
+      "wants": "Odo hopes to keep the market cheerful and make sure the Christmas tasting brings people together.",
+      "look": {
+        "kind": "human",
+        "primary": "#426F87",
+        "secondary": "#F2D6A1",
+        "accessory": "top-hat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Crumb Bandit",
+    "pranks": [
+      "Leaves a tiny floury pawprint beside the group’s clue board, then draws a smiling face around it.",
+      "Swaps two harmless wooden tasting spoons and watches the bakers accuse the spoons of wandering.",
+      "Hides a felt berry in a flour sack; it springs out when the sack is lifted, wearing a paper crown.",
+      "Adds a neat paper moustache to the portrait of the village’s most serious mixing bowl."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "A Pinch Too Far",
+      "zone": "hall",
+      "locationName": "The Lantern-and-Lattice Festival Hall",
+      "ambience": "morning",
+      "event": "Frost feathers the tall hall windows while lanterns sway above rows of flour-dusted tables. Mara’s first cookie makes Bramble’s eyebrows climb so high they nearly meet his hat: the bake-off’s sugar and salt jars have been switched. A little sugar sparkles on the salt tin’s rim, and a red ribbon lies curled beneath the prep table.",
+      "goal": "Search the Festival Hall, examine the jar note, and get the bake-off’s first clues together.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Great Prep-Table Search",
+          "kind": "hidden",
+          "story": "Mara clears a space between the rolling pins and the cooling racks. Somewhere in the crowded kitchen are the swapped jars and a few small details that may explain how they got there.",
+          "instructions": "Search the cluttered prep table and pantry display for the named objects. Find at least 6 of the 8 listed items before time runs out.",
+          "winText": "Find six or more listed objects, including the salt tin and sugar jar, to earn the clue.",
+          "scale2": "With two players, the search timer is longer and the first two objects glow briefly after a short pause.",
+          "scale6": "With six players, split into two search teams and find all eight objects before the shorter team timer ends.",
+          "meterReward": 12,
+          "why": "The crowded prep table holds the switched jars among the kitchen clutter, giving the friends a first close look at the mix-up.",
+          "data": {
+            "room": "Festival Hall prep table, with flour sacks, copper pans, a steaming cocoa mug, and frosting on the window latch",
+            "items": [
+              {
+                "name": "Salt tin",
+                "asset": "mug"
+              },
+              {
+                "name": "Sugar jar",
+                "asset": "cookie"
+              },
+              {
+                "name": "Red ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Tasting spoon",
+                "asset": "key"
+              },
+              {
+                "name": "Recipe note",
+                "asset": "note"
+              },
+              {
+                "name": "Copper bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Pine sprig",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Lost mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Note by the Jars",
+          "kind": "cipher",
+          "story": "A folded note is tucked beneath the salt tin, its corner dusted with sugar. The writing looks scrambled, as if the message took a tumble through a flour cloud.",
+          "instructions": "Decode the short message using the cipher clue. Enter the plaintext words in order to reveal what the note asks you to inspect.",
+          "winText": "Decode the note and find out what it asks you to inspect.",
+          "scale2": "With two players, the hint appears after one unsuccessful attempt and the entry timer is extended.",
+          "scale6": "With six players, split the message between two teams; both halves must be entered before the shorter timer ends.",
+          "meterReward": 10,
+          "why": "The folded note by the jars points the group towards something worth checking before the next tasting.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CHECK THE LABELS",
+            "hint": "Each letter has been moved three steps forward in the alphabet (A became D); move each one three steps back."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Sacks in the Pantry Display",
+          "kind": "count",
+          "story": "The pantry display is a tidy little mountain of supplies: someone has packed the salt into red Christmas stockings to tell it apart, while snow globes sit between them as decorations. Count carefully: a few stockings are tucked behind the wreath stand.",
+          "instructions": "Count the stockings of salt in the display and ignore the snow-globe decorations. Enter the number of stockings.",
+          "winText": "The group’s count matches every salt stocking in the display.",
+          "scale2": "With two players, the sacks are shown in two slower-moving groups with a longer answer timer.",
+          "scale6": "With six players, the sacks appear in a wider display; split the view into sections and call out your counts before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "Counting the pantry display helps the friends get a clearer picture of the supplies gathered for the bake-off.",
+          "data": {
+            "asset": "stocking",
+            "decoy": "snowglobe",
+            "question": "How many salt-filled stockings are in the pantry display?",
+            "answer": 5
+          }
+        }
+      ],
+      "clue": "The jars’ ribbon colours do not match their printed labels. The red ribbon is on the sugar jar, and the note specifically says to check the labels.",
+      "twist": "Mara finds a tiny icing moustache on the portrait of her favourite mixing bowl. Tumble sits beside it, purring like a very innocent kettle.",
+      "vote": {
+        "question": "What should the friends do before the next tasting?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Put the jars aside and check every sample together",
+            "outcome": "The bakers agree to taste from clearly marked bowls, and the group gains confidence in its shared investigation.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask each baker to describe their signature sample",
+            "outcome": "A lively round of tasting notes begins; a few details are useful, and Bramble performs a dramatic crumb solo.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a ceremonial apology for the offended mixing bowl",
+            "outcome": "The bowl receives a paper crown and a tiny seat at the table. Everyone laughs, though the investigation waits a moment.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Samples and Suspicions",
+      "zone": "market",
+      "locationName": "The Frost-Lace Village Market",
+      "ambience": "afternoon",
+      "event": "Market stalls glow beneath striped awnings, and steam curls from mugs into the blue winter air. Each baker offers a sample with a very different look: Bramble’s icing trails, Juniper’s glossy berry dots, and Mara’s golden pears. Odo’s bell rings whenever somebody says “just one more taste,” which is happening often.",
+      "recap": "At the Festival Hall, the first cookie turned out disastrously salty, and the sugar and salt jars were found switched. A note directed the friends to check the labels, while a ribbon on the sugar jar gave them another detail to keep in mind.",
+      "goal": "Compare the market samples, listen to the bakers, and gather details that can guide tomorrow’s pantry visit.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Match the Bake to Its Baker",
+          "kind": "match",
+          "story": "The tasting table is crowded with crumbly plates and handwritten recipe cards. Match each sample’s unmistakable style or signature ingredient to the baker who made it.",
+          "instructions": "Drag each sample to the baker it uniquely matches, using the descriptions on the cards. Match all six pairs to finish.",
+          "winText": "Correctly match all six sample clues to their bakers.",
+          "scale2": "With two players, show four pairs first, then the remaining two, with extra time for each set.",
+          "scale6": "With six players, form three pairs of players; each pair handles two sample matches before the shared timer ends.",
+          "meterReward": 12,
+          "why": "Matching each bake to its maker gives the friends a fair way to compare the samples and their distinctive styles.",
+          "data": {
+            "theme": "Bake-off samples and their makers",
+            "pairs": [
+              {
+                "a": "Three-dot icing trail gingerbread",
+                "b": "Bramble Crumb"
+              },
+              {
+                "a": "Glossy berry preserve tart",
+                "b": "Juniper Vale"
+              },
+              {
+                "a": "Cinnamon-pear loaf",
+                "b": "Mara Mallow"
+              },
+              {
+                "a": "Two-note bell-shaped biscuits",
+                "b": "Odo Bellweather"
+              },
+              {
+                "a": "Tiny pawprint shortbread",
+                "b": "Tumble"
+              },
+              {
+                "a": "Ribbon-edged practice label cookie",
+                "b": "Pip Pockets"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Sugar-Sweet Sample",
+          "kind": "riddle",
+          "story": "A baker’s rhyme is written on the back of a tasting card, beside a sample that tastes sweet enough to make your teeth request a blanket. The answer will name the ingredient that was used far too generously.",
+          "instructions": "Solve the rhyming riddle and type a short answer. The answer is the ingredient that was used too generously in one sample.",
+          "winText": "Name the ingredient behind the overly sweet sample.",
+          "scale2": "With two players, the hint becomes available after one attempt and the answer timer is longer.",
+          "scale6": "With six players, have each small team suggest an answer; the group must enter one shared answer before time runs out.",
+          "meterReward": 8,
+          "why": "The sweet sample’s tasting rhyme helps the group distinguish a baking detail from the wider jar confusion.",
+          "data": {
+            "riddle": "I sparkle in bowls, make berries shine bright; too much in a tart makes your teeth hold on tight. What am I?",
+            "answer": "sugar",
+            "accept": [
+              "sugar",
+              "white sugar",
+              "granulated sugar",
+              "the sugar"
+            ],
+            "hint": "It is the sweet ingredient that belongs in cookies, but not by the scoopful."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Tasting-Table Quiz",
+          "kind": "quiz",
+          "story": "The bakers compare notes while Odo rings his bell for every correct observation, including one about his hat. Juniper mutters that the sugar labels were printed in the wrong batch order, and Odo mentions seeing Pip carry a basket of jars towards the pantry. Use what everyone has said and the samples you have tasted to answer the questions.",
+          "instructions": "Answer the four multiple-choice questions using the market statements and tasting clues. Choose one answer for each question.",
+          "winText": "Answer at least three of the four questions correctly to earn the market clue.",
+          "scale2": "With two players, the questions appear one at a time and the group gets a longer timer for each.",
+          "scale6": "With six players, split into two teams, answer two questions each, then compare before submitting within the shorter timer.",
+          "meterReward": 10,
+          "why": "The market quiz brings together what the bakers have said, so the friends can keep their observations straight.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which baker’s sample is marked by a three-dot icing trail?",
+                "options": [
+                  "Mara Mallow",
+                  "Bramble Crumb",
+                  "Juniper Vale",
+                  "Odo Bellweather"
+                ],
+                "answer": 1,
+                "explain": "Bramble decorates his gingerbread with a tiny three-dot icing trail."
+              },
+              {
+                "q": "Which ingredient does the tasting-card rhyme point to?",
+                "options": [
+                  "Salt",
+                  "Flour",
+                  "Sugar",
+                  "Cinnamon"
+                ],
+                "answer": 2,
+                "explain": "The rhyme describes something that sparkles in bowls and is too sweet by the scoopful: sugar."
+              },
+              {
+                "q": "What did Juniper notice about the pantry labels?",
+                "options": [
+                  "They were printed in the wrong batch order",
+                  "They had berry jam on them",
+                  "They were all blank",
+                  "They were tied to Odo’s bell"
+                ],
+                "answer": 0,
+                "explain": "Juniper noticed the sugar labels had been printed in the wrong batch order."
+              },
+              {
+                "q": "What did Odo see Pip carrying towards the pantry?",
+                "options": [
+                  "A basket of jars",
+                  "A tray of tarts",
+                  "A bundle of firewood",
+                  "A bag of bells"
+                ],
+                "answer": 0,
+                "explain": "Odo saw Pip carry a basket towards the cottage pantry."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Juniper confirms that the sugar labels were printed in the wrong batch order. Odo saw Pip carry a basket of jars towards the pantry, with a loose ribbon dangling from it.",
+      "twist": "Bramble discovers that the star-shaped cutter he borrowed from Mara has been placed in his own hat. He claims the hat is innocent; the hat declines to comment.",
+      "vote": {
+        "question": "Which lead should the group follow tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Visit the cottage pantry and inspect the label batches",
+            "outcome": "Juniper offers a neat list of batch numbers, making the next search easier.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to walk through the jar route at their own pace",
+            "outcome": "Pip agrees, though they practise saying “I have a small confession” to a sack of flour first.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Re-taste every sample, including the bell biscuits",
+            "outcome": "The group gathers more opinions and Odo’s biscuits vanish with suspicious efficiency.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Labels Out of Order",
+      "zone": "cottage",
+      "locationName": "The Sugar-Shelf Cottage Pantry",
+      "ambience": "morning",
+      "event": "The cottage pantry is warm enough to fog its little round window, and every shelf smells of cinnamon, paper, and dry apples. Label strips hang like laundry over the worktable, each stamped with a batch number. One label is missing, and a square of floor tile near the storage cupboard sounds hollow when tapped.",
+      "recap": "At the market, the friends compared the bakers’ samples and learned that the sugar labels were printed in the wrong batch order. Odo had also seen Pip carry a basket of jars towards the pantry, with a loose ribbon dangling from it.",
+      "goal": "Trace the labels and jar route through the cottage pantry, and look carefully for what’s missing.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Put the Label Batches in Order",
+          "kind": "sort",
+          "story": "Pip’s label strips have been scattered between jars, recipe cards, and a sleepy flour scoop. Their batch numbers tell a clear story once you place them in the right order.",
+          "instructions": "Order the labels by batch number, smallest to largest.",
+          "winText": "Order the labels by batch number to reveal that sugar and salt labels were printed in neighbouring batches.",
+          "scale2": "With two players, show four labels at a time and allow a longer timer for each set.",
+          "scale6": "With six players, split the labels into two sets; both teams must order their set before the shorter timer ends.",
+          "meterReward": 12,
+          "why": "Putting the label batches in order helps the friends understand how the pantry labels fit together.",
+          "data": {
+            "prompt": "Place the labels in ascending order by the batch number printed in each name, from smallest to largest.",
+            "items": [
+              "Batch 101: SUGAR",
+              "Batch 102: SALT",
+              "Batch 103: BUTTER",
+              "Batch 104: FLOUR",
+              "Batch 105: CINNAMON"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Shelves to the Storage Cupboard",
+          "kind": "route",
+          "story": "A stack of pantry shelves has been nudged out of line, blocking the straight route from Pip’s label-printing desk to the jar cupboard. A little diagram shows where the path should run.",
+          "instructions": "Rotate or slide the pantry tiles to link the label-printing desk to the jar-storage cupboard.",
+          "winText": "Connect the label desk to the jar cupboard to trace the route the jars took.",
+          "scale2": "With two players, use a 4-by-4 layout and allow extra time for each tile move.",
+          "scale6": "With six players, use the full 5-by-5 layout; divide the shelves among teams and finish before the shorter timer ends.",
+          "meterReward": 14,
+          "why": "Tracing a route from the label desk to the cupboard helps the group picture how jars could move through the pantry.",
+          "data": {
+            "gridSize": 5,
+            "from": "Label-printing desk",
+            "to": "Jar-storage cupboard"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Missing Label Under the Tiles",
+          "kind": "dig",
+          "story": "A floor tile gives a hollow thunk. Beneath the pantry’s snowy dust and crumbly grout, a missing paper label is tucked beside a tiny red thread.",
+          "instructions": "Tap pantry-floor tiles to find the hidden label. Avoid marked loose tiles; don’t use too many taps.",
+          "winText": "Uncover the missing sugar label to earn the third-day clue.",
+          "scale2": "With two players, use a 5-by-5 grid and reveal one safe tile after a short pause.",
+          "scale6": "With six players, use a 6-by-6 grid with more hazards; divide the grid into zones and search quickly as a team.",
+          "meterReward": 14,
+          "why": "The hollow tile may conceal a missing label, giving the friends another piece to compare with what they already know.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "tag",
+            "treasureName": "Missing sugar label",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The batch sequence places SUGAR at 101 and SALT at 102, and the missing sugar label was found beneath a tile beside red thread. The labels were not maliciously rewritten: two jars were carried together after their labels were printed.",
+      "twist": "A paper snowflake stuck to the pantry window reads “I AM NOT A CLUE,” in Pip’s careful handwriting. Nobody believes it, least of all the snowflake.",
+      "vote": {
+        "question": "What is the kindest next step?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Pip to explain the jar route without pressure",
+            "outcome": "The group makes room for an honest conversation and promises to listen before deciding what happened.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Gather the clues and ask Mara to join the conversation",
+            "outcome": "Mara brings a tray of warm rolls and says every good recipe has room for a correction.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Leave a friendly note saying the pantry is safe to talk in",
+            "outcome": "A cocoa mug and an encouraging note are left by the cottage door; someone adds a smiley face in flour.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "A Confession in the Woodshed",
+      "zone": "forest",
+      "locationName": "Pinecone Woodshed Clearing",
+      "ambience": "dusk",
+      "event": "The woodshed clearing glows with lanterns hung from low pine branches, and the snow makes every footstep sound like a soft drum. Pip has arranged three jars on a stump and is speaking to a broom as if it were the entire bake-off committee. When the friends arrive, Pip takes a breath, then asks whether an apology can include a diagram.",
+      "recap": "In the cottage pantry, the friends found that the sugar and salt labels came from neighbouring batches, and uncovered a missing sugar label beneath a tile. The evidence showed the jars had been carried together after the labels were printed.",
+      "goal": "Compare Pip’s account with the clues, then help the bakers take a kind next step.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Claim Doesn’t Fit",
+          "kind": "fib",
+          "story": "Pip has written three statements about the jar mix-up, but one detail conflicts with the clues already collected. Compare the claims with the batch labels, the red thread, and Odo’s account.",
+          "instructions": "Read each statement and select the single lie. Exactly one statement is false; use the earlier clues to identify it.",
+          "winText": "Spot the one claim that Odo’s account and the pantry clues contradict.",
+          "scale2": "With two players, show the earlier clues beside the statements and give more time to compare them.",
+          "scale6": "With six players, split into two teams to test the statements against different clues, then submit one shared choice before the shorter timer ends.",
+          "meterReward": 14,
+          "why": "Checking the statements against the clues the friends have gathered helps them sort out what fits the jar route.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip Pockets",
+                "statement": "I carried a basket of jars towards the cottage pantry, and a ribbon slipped loose.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Pockets",
+                "statement": "The labels for sugar and salt were printed in neighbouring batches.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Pockets",
+                "statement": "I never brought the basket anywhere near the pantry.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Odo saw Pip carry the jar basket towards the pantry, and the red thread and missing label were found there. The false claim is the third one. Pip admits they swapped the jars by mistake while carrying them together, then panicked and hoped to fix it quietly."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw the Jar Pip Remembers",
+          "kind": "sketch",
+          "story": "Pip remembers the jar that slipped against the basket but cannot describe it without making increasingly elaborate hand gestures. Draw the jar as Pip recalls it, including the details that distinguish it from its twin.",
+          "instructions": "In 12+ words: draw a squat jar, a readable SALT label and a red ribbon tied round its neck.",
+          "winText": "Include at least two of the three requested features: a squat jar, a SALT label, and a red ribbon.",
+          "scale2": "With two players, the judge accepts two features and the drawing timer is longer.",
+          "scale6": "With six players, split into two drawing teams and combine the best details before the shorter timer ends.",
+          "meterReward": 12,
+          "why": "Putting Pip’s remembered jar into a drawing gives the group a clear, shared way to discuss the details.",
+          "data": {
+            "subject": "The jar Pip carried: a squat jar with a paper SALT label and a red ribbon tied around its neck.",
+            "features": [
+              "squat jar",
+              "SALT label",
+              "red ribbon"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Kind Apology for the Bakers",
+          "kind": "pitch",
+          "story": "Pip wants to face Mara and the other bakers, but the words keep getting tangled like ribbon in a drawer. Help write a short apology that owns the mistake and offers a way to put things right.",
+          "instructions": "In 12+ words: admit it honestly, show care for the bakers, and offer to help remake the samples.",
+          "winText": "Write an apology that admits the accidental jar swap, shows care, and offers to help fix the bake-off.",
+          "scale2": "With two players, use a minimum of 8 words and allow extra writing time.",
+          "scale6": "With six players, have each small team contribute one sentence; join them into a single apology before the shorter timer ends.",
+          "meterReward": 14,
+          "why": "A thoughtful apology can help the bakers face the mix-up together and make room for a kinder bake-off.",
+          "data": {
+            "prompt": "Write Pip’s kind apology to Mara and the bakers. Own the accidental swap, recognise the trouble it caused, and offer to help remake the samples together.",
+            "criteria": "A sincere admission of the accidental sugar-and-salt jar swap; empathy for the bakers and their ruined samples; a concrete offer to help relabel and bake again together.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Pip confesses: while carrying the jars together, they bumped in the basket and got set back on the shelf with their ribbons crossed. They hid the missing label beneath a loose tile while trying to work out how to fix everything before anyone noticed.",
+      "twist": "Mara accepts Pip’s apology, then asks the broom if it would like to help with the relabelling. Pip says the broom has excellent listening skills.",
+      "vote": {
+        "question": "How should the friends make things right?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Relabel the jars together and invite every baker to the lake finale",
+            "outcome": "Pip joins the team, and the bakers agree to turn the final bake into a shared celebration.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Pip lead a careful pantry re-check with Mara",
+            "outcome": "Every jar gets a clear label and a bright ribbon; Mara keeps the spare labels in a very obvious tin.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Give the broom an honorary kitchen-helper badge",
+            "outcome": "The broom receives a ribbon and a name tag. Pip is touched; the broom remains professionally quiet.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "One Table, Many Hands",
+      "zone": "lake",
+      "locationName": "The Frostflower Lake Festival Rink",
+      "ambience": "aurora",
+      "event": "Under green-and-gold aurora ribbons, the frozen lake is dressed with lanterns, wooden mixing tables, and blankets around steaming cocoa pots. The bakers arrive with their corrected jars, and Pip brings a fresh sheet of labels large enough to read from the far end of the rink. Nobody is keeping score today: the friends are baking one enormous savoury Christmas pie together, with Tumble supervising from a cushion shaped suspiciously like a mitten.",
+      "recap": "At Pinecone Woodshed Clearing, Pip explained the jar mix-up and apologised to Mara and the bakers. They accepted the apology, and the group set out to put things right together.",
+      "goal": "Make a shared Christmas pie with the bakers, and celebrate the team effort at the lake.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Choose the Team Pie Ingredients",
+          "kind": "mix",
+          "story": "Mara has a clear recipe card for a savoury pie, but the ingredient basket is full of tempting distractions. Choose the ingredients named in the recipe clue and leave the sweets for the dessert table.",
+          "instructions": "Pick the three the recipe needs: flour for crust, salt for seasoning, butter for flakiness. Skip sweet or decorative decoys.",
+          "winText": "Choose flour, salt, and butter to make the team’s savoury pie.",
+          "scale2": "With two players, show five options at a time and allow a longer selection timer.",
+          "scale6": "With six players, split into two ingredient teams; each team selects part of the recipe before the shorter timer ends.",
+          "meterReward": 14,
+          "why": "Choosing ingredients for the shared pie lets the bakers put their corrected pantry labels to practical, delicious use.",
+          "data": {
+            "prompt": "For the savoury pie crust, choose flour to make the dough, salt to season it, and butter to make it flaky. The recipe needs no sugar, jam, or decorations.",
+            "clue": "Flour makes the dough, salt seasons it, and butter makes the crust flaky.",
+            "ingredients": [
+              {
+                "name": "Flour",
+                "asset": "gingerbread",
+                "correct": true
+              },
+              {
+                "name": "Salt",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "Butter",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Sugar",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Berry jam",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "Cinnamon stick",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "Icing ribbon",
+                "asset": "ribbon",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Merry Mixing Chant",
+          "kind": "rhythm",
+          "story": "Odo starts a steady chant while the bakers stir in a wide wooden bowl. The lake breeze keeps trying to steal the rhythm, so the friends tap along and keep the crust from becoming a very enthusiastic puddle.",
+          "instructions": "Tap along to the steady beat of “Stir, Fold, Pass the Bowl”.",
+          "winText": "Tap accurately on at least 10 of 12 beats to finish the crust together.",
+          "scale2": "With two players, the chant plays more slowly and the timing window is wider.",
+          "scale6": "With six players, split the beats among three pairs; the group needs at least 10 accurate taps before the shorter round ends.",
+          "meterReward": 14,
+          "why": "A steady mixing chant helps everyone keep the bowl moving together in the lakeside breeze.",
+          "data": {
+            "song": "Stir, Fold, Pass the Bowl",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Chimes for the Shared Recipe",
+          "kind": "sequence",
+          "story": "Juniper hangs five little chimes above the mixing table, each tuned to a different recipe step. She plays a growing pattern to signal when to fold, stir, rest, and pass the bowl.",
+          "instructions": "Listen to the growing chime pattern and repeat it in order without missing a note.",
+          "winText": "Repeat the chime pattern through all five rounds to complete the shared recipe.",
+          "scale2": "With two players, begin with a two-note pattern and allow an extra replay before each response.",
+          "scale6": "With six players, divide the pattern between small teams and complete all rounds within the shorter response timer.",
+          "meterReward": 16,
+          "why": "Following Juniper’s chime pattern gives the group a coordinated way to finish the shared recipe.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Pip accidentally swapped the sugar and salt jars while carrying them together, then hid the loose label and became too embarrassed to speak up. The clues were never pointing to sabotage—only to a friend who needed help saying, “I made a mistake.”",
+      "twist": "The finished pie is perfectly savoury, except for one corner that Tumble has inspected so thoroughly it now has a tiny pawprint garnish. The bakers declare it the official tasting corner.",
+      "vote": {
+        "question": "How should the friends celebrate their finished bake?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share the feast and give Pip the first slice",
+            "outcome": "The whole group sits together under the aurora, and Pip gets the first slice—plus a second one for excellent label handwriting.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Give each baker a friendly ribbon for a different strength",
+            "outcome": "Every baker receives a ribbon for something they shared: patience, flavour, kindness, or excellent bowl-holding.",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Let Tumble choose the first slice",
+            "outcome": "Tumble chooses the cushion instead, so the friends share the pie while the cat supervises from his throne.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With Gathered Cheer at 70 or higher and at least 8 Recipe Clues collected, the friends finish the shared pie, relabel the pantry, and celebrate beneath the aurora. Pip’s honest confession becomes part of the story everyone tells whenever a jar wears the wrong ribbon.",
+    "softLoseText": "If the group falls short, the party still happens: the bakers serve cocoa, fruit, and the few pies that came out right while Mara leads a friendly relabelling session. The mystery is solved, Pip is forgiven, and next year’s bake-off gets much larger labels."
+  },
+  "rewards": [
+    "Lantern-Lace Apron cosmetic",
+    "Aurora Crumb Trail footstep effect",
+    "Tumble’s Pawprint Cookie emote",
+    "Shared-Table Baker’s Badge"
+  ]
+}

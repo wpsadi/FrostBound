@@ -1,0 +1,797 @@
+{
+  "id": 66,
+  "title": "The Black Ice Lake",
+  "theme": "dark",
+  "tagline": "Five nights, a whole circle of friends’ worth of courage—and one very lonely spirit beneath the ice.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A snug lakeside village where Christmas means crowded kitchens, shared songs, and a gift swap nobody remembers to label properly. Tonight the lake has turned ink-black; beneath its glassy surface, pale faces blink like reflections that forgot to copy the stars."
+  },
+  "hook": "At dusk, the village lake freezes black from shore to shore, and faces appear beneath the ice—still, pale, and unmistakably belonging to the villagers who vanished moments earlier. A cold blue glow pulses under the surface while the village bells ring a tune nobody remembers teaching them. The friends discover the missing villagers are alive inside a frozen dream, and the lake’s strange magic is tied to a spirit who has been alone for longer than anyone can remember. To bring everyone home before Christmas Eve’s shared feast, the friends must cross the lake, listen carefully, and offer the one thing no spell can make: company.",
+  "premise": {
+    "who": "You and your friends are gathered in Gloamwick for your Christmas gift swap, with crowded kitchens and shared songs waiting after the lakefront festivities. At dusk, the lake turns ink-black and the villagers vanish beneath its glassy ice.",
+    "stakes": "The villagers are alive inside a frozen dream, but Christmas Eve’s shared feast is drawing near. If you cannot find a way to reach them, Gloamwick’s celebration will be missing far too many familiar faces.",
+    "goal": "Over five days, follow the lake’s strange magic, learn what the villagers need, and find a way to bring everyone home. Make room in your Christmas celebration for whoever has been listening from the cold."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10152E",
+    "accent": "#51447C",
+    "glow": "#79F4E7"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Dreamglass Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, ask your lantern for a free hint on any activity; it flickers towards the detail you should notice.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy spotting the important detail in a mystery.",
+      "storyRole": "You’re the group’s lantern-minded detail spotter, always watching how light behaves in the fog or on the ice. That knack matters when the lake’s magic seems to leave small things unsaid."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Ask three extra NPC questions per day; your easy, friendly conversation puts even nervous stallkeepers at ease.",
+      "abilityKind": "chatter",
+      "emoji": "🧣",
+      "bestFor": "Players who like gathering stories and comparing what everyone knows.",
+      "storyRole": "You’re the friend who can turn a cautious stallside chat into a warm conversation, usually before anyone notices the cold. That ease helps the group gather local perspectives without making the market feel like an interrogation."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, share a cosy or brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group warm, steady, and cheering.",
+      "storyRole": "You’re the group’s keeper of warm cups and steadier spirits, quick to suggest a pause when the night grows long. A little comfort can help your friends keep their courage through Gloamwick’s eerie winter."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so the group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who love making connections across several days.",
+      "storyRole": "You’re the friend who saves the small details—a frost-mark, a phrase, a peculiar reflection—so they don’t get lost in the shuffle. Your careful notes help the group compare what the lake shows across several days."
+    },
+    {
+      "id": "chime-keeper",
+      "name": "Chime Keeper",
+      "ability": "Double your Hearthlight reward on sequence or rhythm activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear for patterns and beats.",
+      "storyRole": "You’re the group’s rhythm-finder, the one who hears a pattern in a bell or a tune everyone else calls noise. That ear may be useful around a village whose chimes seem to have their own ideas."
+    },
+    {
+      "id": "frost-scout",
+      "name": "Frost Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy searching and moving quickly through a scene.",
+      "storyRole": "You’re the friend who checks the snow, scans the edges, and keeps moving when a path looks uncertain. Your sharp eyes and quick feet matter on Gloamwick’s hidden, frost-glazed routes."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-venn",
+      "name": "Mara Venn",
+      "title": "Lighthouse Keeper",
+      "personality": "Practical, compassionate, and guilty that she stopped checking the old lighthouse.",
+      "speechStyle": "Clipped sentences, followed by a thoughtful 'there now.'",
+      "knowledge": "She saw a blue light travel from the lighthouse to the lake just before the villagers vanished. The black ice formed in a sequence: a hairline crack, a ring, then a complete seal.",
+      "secret": "She has been secretly leaving warm lanterns on the lighthouse steps, hoping someone—or something—would come in from the cold.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Mara Venn keeps the old lighthouse and speaks in brisk little sentences, often adding a thoughtful “there now.” You know her as one of Gloamwick’s steady neighbours.",
+      "wants": "This Christmas, she wants the village to feel safe and settled again, with everyone able to enjoy the gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#42617B",
+        "secondary": "#E8D4A8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tovin-bell",
+      "name": "Tovin Bell",
+      "title": "Chime Repairer",
+      "personality": "Nervous, musical, and delighted by any excuse to tap a rhythm on a mug.",
+      "speechStyle": "Speaks in little rhythms: 'Tap-tap, then tell me.'",
+      "knowledge": "The chime pattern heard near the lake is the same three-note opening villagers use for their Christmas gathering chant. He knows the missing villagers took no belongings except the keepsakes they carried that day.",
+      "secret": "He hid a cracked handbell because he was embarrassed that his repair made it sound like a duck.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tovin Bell repairs the village chimes and taps rhythms on mugs whenever a tune catches his ear. Shutterbell Square sounds a little brighter whenever he has been at work.",
+      "wants": "He hopes the bells will play something cheerful enough to bring everyone together for the holiday.",
+      "look": {
+        "kind": "human",
+        "primary": "#98605B",
+        "secondary": "#E7C777",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nessa-pike",
+      "name": "Nessa Pike",
+      "title": "Market Baker",
+      "personality": "Warm, observant, and cheerfully competitive about cinnamon.",
+      "speechStyle": "Every observation arrives with a food comparison.",
+      "knowledge": "Frost covered the market from the lake outward, not from the village inward. The villagers’ faces beneath the ice look peaceful, as if asleep, and a little keepsake could help guide them back.",
+      "secret": "She has been testing an experimental pepper-cookie recipe and does not want the gift-swap table to discover it.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Nessa Pike is the market baker, cheerfully competitive about cinnamon and apt to compare every observation to something tasty. She knows you and your friends from the square’s busy Christmas market.",
+      "wants": "She wants the market to feel lively again—and is determined that her holiday baking should win the friendly cinnamon contest.",
+      "look": {
+        "kind": "human",
+        "primary": "#A94F46",
+        "secondary": "#F1D7AA",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Lighthouse Gull",
+      "personality": "Bossy, curious, and deeply committed to shiny objects.",
+      "speechStyle": "Squawks, then repeats one word as if it were a legal argument.",
+      "knowledge": "Pip saw a small, glowing figure sitting alone in the lighthouse lantern room. It held no weapon—only a chipped blue candle—and watched the village singing from far away.",
+      "secret": "Pip has stolen one silver button from every coat hung near the market stove.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Pip is the lighthouse gull: bossy, curious, and ready to repeat a squawked word as if it settles the matter. You’ll find the bird near the lighthouse, keeping a keen eye on the village.",
+      "wants": "This Christmas, Pip wants shiny things to admire and a comfortable place to supervise the goings-on.",
+      "look": {
+        "kind": "animal",
+        "primary": "#EFF1EA",
+        "secondary": "#647D8A",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "ivo-reed",
+      "name": "Ivo Reed",
+      "title": "Pine-Trail Guide",
+      "personality": "Patient, outdoorsy, and fond of treating every walk like a grand expedition.",
+      "speechStyle": "Gentle, descriptive, and prone to naming every tree.",
+      "knowledge": "The safe path to the lake’s centre follows the old trail markers. The spirit’s frost followed the crossing markers in the same order as the first ice: crack, ring, seal.",
+      "secret": "He has been practising a dramatic entrance for the Christmas feast and keeps tripping over his own scarf.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Ivo Reed guides walkers along the pine trails, treating every stroll like a grand expedition and giving the trees their due introductions. He has a name for every pine on Gloamwick’s winter paths.",
+      "wants": "He wants everyone to enjoy the winter walks safely and make it to the Christmas gathering in good spirits.",
+      "look": {
+        "kind": "human",
+        "primary": "#58714B",
+        "secondary": "#D5C291",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Tinsel Menace",
+    "pranks": [
+      "Secretly swaps two friends’ cocoa mugs, then leaves a tiny paper crown on each.",
+      "Hangs a bell on a coat sleeve so it jingles dramatically whenever its wearer gestures.",
+      "Arranges pinecones in the shape of a very lopsided snowman outside someone’s door."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Faces in the Black",
+      "zone": "lake",
+      "locationName": "The Inkglass Shore",
+      "ambience": "dusk",
+      "event": "At twilight, the lake turns black as a polished button, and every lantern along the shore throws a wavering gold stripe across it. Beneath the ice, pale faces open their eyes; someone’s woolly hat floats just under the surface, perfectly dry. The village bells play three soft notes, then stop as if waiting for an answer.",
+      "goal": "Search the Inkglass Shore, study the ice, and work out how many dreamers lie beneath it.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Shoreline Search",
+          "kind": "hidden",
+          "story": "Snow has gathered in the reeds, on the boathouse sill, and in the furrows of a half-buried sled. Seven small objects glint where the vanished villagers were last seen.",
+          "instructions": "Search the 3D shoreline room and select the seven listed objects hidden among the clutter. Find at least five to win.",
+          "winText": "Find five or more of the hidden shoreline objects.",
+          "scale2": "With two players, reveal one extra object highlight and allow more search time.",
+          "scale6": "With six players, split the shoreline into search sections and add extra clutter objects.",
+          "meterReward": 10,
+          "why": "The scattered shoreline objects may help you understand what happened where the villagers were last seen.",
+          "data": {
+            "room": "Snow-dusted boathouse shore",
+            "items": [
+              {
+                "name": "a bell tangled in reeds",
+                "asset": "bell"
+              },
+              {
+                "name": "a mitten beside the sled",
+                "asset": "mitten"
+              },
+              {
+                "name": "a lantern under the dock",
+                "asset": "lantern"
+              },
+              {
+                "name": "a note frozen to a post",
+                "asset": "note"
+              },
+              {
+                "name": "a pinecone in the boat",
+                "asset": "pinecone"
+              },
+              {
+                "name": "a scarf on a bench",
+                "asset": "scarf"
+              },
+              {
+                "name": "a snowglobe in a crate",
+                "asset": "snowglobe"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Ice’s Rhyme",
+          "kind": "riddle",
+          "story": "A rhyme has appeared beneath the clear lip of ice, its letters shining like frost on a window. The final line trembles each time a face blinks below.",
+          "instructions": "Read the rhyme and type the object it describes. A gentle hint is available if the answer feels slippery.",
+          "winText": "Type an accepted answer that solves the riddle.",
+          "scale2": "With two players, show the hint after one unsuccessful attempt.",
+          "scale6": "With six players, let each player propose one answer before the group submits.",
+          "meterReward": 8,
+          "why": "The strange rhyme offers a way to think about the ice and the dreamlike faces beneath it.",
+          "data": {
+            "riddle": "I hold a face but have no eyes,\nI show the stars beneath the skies.\nA touch can make my surface gleam—\nWhat lets you see a frozen dream?",
+            "answer": "mirror",
+            "accept": [
+              "mirror",
+              "the mirror",
+              "a mirror",
+              "mirrors",
+              "looking glass",
+              "looking-glass",
+              "glass",
+              "ice mirror",
+              "ice",
+              "the ice",
+              "black ice",
+              "frozen lake",
+              "reflection"
+            ],
+            "hint": "Think of something that shows you an image without being a picture."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Count the Dreamers",
+          "kind": "count",
+          "story": "Under the black ice, the dreamers’ pale faces drift in and out of view inside small oval mirrors of ice, among round snowglobe-bright reflections of lantern light. Count the mirror-faces—not the round reflections.",
+          "instructions": "Count the oval mirrors that hold the dreamers’ faces, ignoring the round snowglobe reflections, and enter the total.",
+          "winText": "Enter the exact number of face-holding mirrors.",
+          "scale2": "With two players, slow the drifting scene and give each player a closer view.",
+          "scale6": "With six players, split the scene into sections and add more reflections to check.",
+          "meterReward": 7,
+          "why": "Counting the faces gives the friends a clearer sense of how many villagers need help.",
+          "data": {
+            "asset": "mirror",
+            "decoy": "snowglobe",
+            "question": "How many face-holding mirrors are beneath the ice?",
+            "answer": 6
+          }
+        }
+      ],
+      "clue": "Six villagers are visible beneath the ice, peaceful and motionless. The shoreline objects show they vanished without a struggle: a dropped mitten, a bell, and a note reading, 'THE DREAMS HOLD THEM.'",
+      "twist": "A blue shimmer travels under the lake and stops beneath the abandoned lighthouse. For one breath, a tiny figure appears there, watching the friends—then the lighthouse lantern turns itself towards the village.",
+      "vote": {
+        "question": "How should the friends spend the last hour before night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Light a ring of lanterns along the shore",
+            "outcome": "The warm lights steady the group and make the ice’s edge easier to watch.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ring the village bells in welcome",
+            "outcome": "The bells answer with the same three-note tune from the lake, giving everyone a useful lead.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic staring contest with the ice",
+            "outcome": "Nobody blinks first, but the friends get very cold noses and the lake remains unimpressed.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Market That Went Quiet",
+      "zone": "market",
+      "locationName": "Shutterbell Square",
+      "ambience": "fog",
+      "event": "Morning arrives in a fog so thick the market stalls look like boats in a sea of milk. Frost feathers the shutter hinges; one forgotten kettle still gives off a ribbon of cinnamon-scented steam. Nessa finds the vanished villagers’ keepsakes arranged on the square’s central table, each pointing towards the lake.",
+      "recap": "At the Inkglass Shore, you found signs of a sudden disappearance and saw pale dreamers beneath the ice. The village bells gave three soft notes, and a blue shimmer travelled towards the abandoned lighthouse.",
+      "goal": "Gather the market’s stories and make sense of the keepsakes and frost-marked words.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Market Witnesses",
+          "kind": "quiz",
+          "story": "The stallkeepers’ stories and the clues at the lake fit together like a Christmas garland with one suspiciously long end. Mara recalls a blue light leaving the lighthouse just before the villagers vanished; Nessa swears the frost crept across the market from the lake outward and thinks a keepsake they carried could guide them home; Tovin says the bells’ three notes are the opening of the Christmas gathering chant. Use what the friends have learned to separate useful facts from foggy guesses.",
+          "instructions": "Answer using the story and market clues.",
+          "winText": "Answer at least three of the five questions correctly.",
+          "scale2": "With two players, show each explanation after its question and allow one retry.",
+          "scale6": "With six players, divide the questions among pairs, then compare answers before submitting.",
+          "meterReward": 10,
+          "why": "The stallkeepers’ memories can help the friends compare what they saw with the clues from the shore.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did the first strange blue light appear?",
+                "options": [
+                  "At the abandoned lighthouse",
+                  "Inside the bakery oven",
+                  "Beneath the market fountain",
+                  "On the forest trail"
+                ],
+                "answer": 0,
+                "explain": "Mara saw the blue light travel from the lighthouse to the lake."
+              },
+              {
+                "q": "How did the frost spread through the market?",
+                "options": [
+                  "From the square inward",
+                  "From the lake outward",
+                  "From the bakery chimney downward",
+                  "From the mountain road inward"
+                ],
+                "answer": 1,
+                "explain": "Nessa observed that frost came from the lake towards the village."
+              },
+              {
+                "q": "What did the three-note chime resemble?",
+                "options": [
+                  "The market opening bell",
+                  "The old lighthouse alarm",
+                  "The Christmas gathering chant",
+                  "A lullaby from the toy shop"
+                ],
+                "answer": 2,
+                "explain": "Tovin recognised the chime as the chant’s opening notes."
+              },
+              {
+                "q": "What does the villagers’ stillness suggest?",
+                "options": [
+                  "They are asleep in a frozen dream",
+                  "They have gone to the forest",
+                  "They are hiding in the market",
+                  "They have become reflections"
+                ],
+                "answer": 0,
+                "explain": "Their peaceful faces and the message point to a frozen dream."
+              },
+              {
+                "q": "What kind of object might help guide the villagers back?",
+                "options": [
+                  "A shiny new market sign",
+                  "A keepsake they carried",
+                  "A piece of lighthouse glass",
+                  "A pinecone from the trail"
+                ],
+                "answer": 1,
+                "explain": "Nessa says a small keepsake can help guide them home."
+              }
+            ],
+            "passRatio": 0.6
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Keepsakes and Owners",
+          "kind": "match",
+          "story": "The market table holds familiar things recovered from the shore: a bent handbell, a folded chant sheet, and a little silver button of the kind Pip, the bossy lighthouse gull, loves to pinch. Match each keepsake to the person (or bird) whose habits make its owner unmistakable.",
+          "instructions": "Drag each keepsake to its uniquely matching villager using the market clues. Match all six pairs to win.",
+          "winText": "Correctly pair all six keepsakes with their owners.",
+          "scale2": "With two players, reveal one confirmed pair before the rest are matched.",
+          "scale6": "With six players, let each player claim one or two pairs, then check the full table together.",
+          "meterReward": 9,
+          "why": "Matching familiar keepsakes to their owners may show how personal belongings matter to the missing villagers.",
+          "data": {
+            "theme": "Keepsakes from the vanished villagers",
+            "pairs": [
+              {
+                "a": "Tovin Bell",
+                "b": "a bent handbell"
+              },
+              {
+                "a": "Nessa Pike",
+                "b": "a cinnamon cookie tin"
+              },
+              {
+                "a": "Mara Venn",
+                "b": "a lighthouse lantern key"
+              },
+              {
+                "a": "Ivo Reed",
+                "b": "a pinecone trail marker"
+              },
+              {
+                "a": "Pip the Gull",
+                "b": "a shiny silver button"
+              },
+              {
+                "a": "the village choir",
+                "b": "a folded chant sheet"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Words in the Frost",
+          "kind": "cipher",
+          "story": "A stall’s frost-covered wooden back has cracked in neat letter-shaped lines. Tovin taps the marks in a familiar rhythm and asks the friends to read what the cold has written.",
+          "instructions": "The frost used a Caesar shift. Use the hint to work out which way to step each letter, then type the message.",
+          "winText": "Decode the frost’s four-word message.",
+          "scale2": "With two players, provide the hint immediately and allow extra decoding time.",
+          "scale6": "With six players, let different players test possible shifts, then agree on one message.",
+          "meterReward": 12,
+          "why": "The frost-written message may put the lake’s troubling transformation into clearer words.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "KEEPSAKES GUIDE THEM HOME",
+            "hint": "Every letter has been nudged three places forward; move each one back three."
+          }
+        }
+      ],
+      "clue": "The villagers are trapped in a frozen dream, not frozen solid. Their keepsakes can anchor a return, and the frost spread outward from the lake; the blue light began at the lighthouse.",
+      "twist": "When the friends leave the square, a line of frost writes itself across the baker’s shutter: 'I DID NOT MEAN TO KEEP THEM.' A moment later, the words soften into harmless droplets.",
+      "vote": {
+        "question": "What should the friends do with the keepsakes tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Catalogue each one and carry them safely",
+            "outcome": "The group keeps the clues in order and agrees to bring the most familiar keepsake to the lake’s centre.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tovin to play the three-note chant",
+            "outcome": "The tune makes the frost briefly glow, confirming that sound matters to the dream.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Build a tiny keepsake museum in the square",
+            "outcome": "It is a charming display, though the labels are mostly guesses and one mitten is displayed as a hat.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "A Crossing Made of Echoes",
+      "zone": "forest",
+      "locationName": "The Pineglass Approach",
+      "ambience": "night",
+      "event": "The forest pines lean over the trail, their branches combed with snow and their lanterns swaying though the air is still. Somewhere ahead, chimes answer one another across the fog, and a narrow crossing appears on the black ice. Its gate is sealed beneath four frost-markers that glimmer in sequence.",
+      "recap": "At Shutterbell Square, you learned the villagers were held in a frozen dream and that keepsakes might help guide them back. A quiet message appeared on the baker’s shutter before softening into droplets.",
+      "goal": "Find a safe way to the crossing and follow the signs that guide you through the pines.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Trail to the Crossing",
+          "kind": "route",
+          "story": "Old trail tiles lie beneath the snow like a path puzzle the forest has been waiting to spring on someone. Join the shore path to the safe crossing without routing through the dark, cracked ice.",
+          "instructions": "Rotate and slide the path tiles to connect the shore entrance to the lake-crossing exit. Keep the connected route continuous to win.",
+          "winText": "Create one unbroken safe route from the shore path to the crossing.",
+          "scale2": "With two players, give the board one fewer movable tile and show the entrance and exit clearly.",
+          "scale6": "With six players, split the board into sections and add extra tiles to coordinate.",
+          "meterReward": 12,
+          "why": "A safe route through the snow-covered trail is needed to reach the lake’s crossing together.",
+          "data": {
+            "gridSize": 5,
+            "from": "Pine Trail Shore Gate",
+            "to": "Marked Lake Crossing"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Chimes Through the Trees",
+          "kind": "sequence",
+          "story": "A pattern rings from the dark pines: bright chime, low chime, bright chime. The crossing gate shivers with every note, as if it is listening for the friends to answer.",
+          "instructions": "Listen to the growing chime pattern and repeat it in the same order. Complete all four rounds to open the gate.",
+          "winText": "Repeat the growing pattern correctly through four rounds.",
+          "scale2": "With two players, begin with a two-note pattern and allow an extra replay each round.",
+          "scale6": "With six players, assign each player a turn at the pattern and add a little less replay time.",
+          "meterReward": 12,
+          "why": "The crossing’s chimes seem to answer a tune, and listening closely could help you pass.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Markers of the First Frost",
+          "kind": "sort",
+          "story": "Four frost-markers are scattered beside the crossing, each showing a different stage of the lake’s strange freezing. Mara’s observation and Ivo’s trail knowledge reveal the order.",
+          "instructions": "Order the markers as the lake froze: first crack, widening ring, final seal. The spare marker goes last.",
+          "winText": "Arrange all four frost-markers in the order the lake froze.",
+          "scale2": "With two players, reveal the first marker and give more time to order the remaining three.",
+          "scale6": "With six players, let each pair defend one ordering before the group locks it in.",
+          "meterReward": 8,
+          "why": "Ordering the frost-markers helps the friends understand the sequence of the lake’s freezing.",
+          "data": {
+            "prompt": "Put the events in the order they happened at the lake: first the ice cracked, then a ring spread, then the surface sealed; the blue glow appeared after the seal.",
+            "items": [
+              "First crack",
+              "Widening ring",
+              "Final seal",
+              "Blue glow"
+            ]
+          }
+        }
+      ],
+      "clue": "The crossing opens to the lake’s centre. The ice formed in three steps—crack, ring, seal—and the blue glow followed the seal. The chimes respond to the same welcoming tune the villagers used together.",
+      "twist": "Halfway across the new path, the friends hear a quiet voice from beneath the ice ask, 'Is the singing still any good?' Then the sound vanishes, leaving a single warm note hanging in the fog.",
+      "vote": {
+        "question": "How will the friends cross the last stretch?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Walk together and keep the chant going",
+            "outcome": "Their voices hold the crossing steady, and the final frost-marker lights up.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Send a lantern ahead, one careful step at a time",
+            "outcome": "The lantern reveals safe ice and a trail of tiny blue footprints.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Race the fog to the centre",
+            "outcome": "Everyone arrives at once, slightly breathless, with one scarf tied around the wrong person.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Lonely Light",
+      "zone": "tower",
+      "locationName": "The Abandoned Lighthouse",
+      "ambience": "aurora",
+      "event": "The abandoned lighthouse stands above the lake with frost on every window and a green aurora trembling across its glass. Inside, the lantern room smells faintly of candlewax and old cedar; a small spirit waits beside a chipped blue candle. It looks at the friends, then at the lit village below, and says, 'I only wanted the singing to stay.'",
+      "recap": "You crossed the forest approach by following its old markers and answering the chimes. On the ice, a quiet voice asked whether the village was still singing, then disappeared into the fog.",
+      "goal": "Meet the lighthouse’s lonely visitor with care and find a welcoming way forward.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Catch the Blue Frost-Flames",
+          "kind": "catch",
+          "story": "The spirit’s candle sheds little blue frost-flames that flutter down the stairwell like glowing moths. Dark ice-shards tumble after them, less threatening than they are badly aimed.",
+          "instructions": "Catch falling blue ember-flames and avoid black shards as they drop. Reach the target number of catches before the timer ends.",
+          "winText": "Catch at least 12 blue flames in 60 seconds without collecting the black shards.",
+          "scale2": "With two players, slow the falling objects and extend the timer.",
+          "scale6": "With six players, split the catch area among players, add more falling items, and shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "The blue candle’s fluttering frost-flames fill the lighthouse stairwell as the friends move through the eerie room.",
+          "data": {
+            "catchItem": "ember",
+            "avoidItem": "shard",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Claim Rings False",
+          "kind": "fib",
+          "story": "The spirit and the witnesses each make a claim about the night the lake froze. One statement does not fit the clues collected so far; the friends must find the line that rings false.",
+          "instructions": "Spot the one lie of four. Check where the frost began, what the chimes matched, and the words heard at the lighthouse.",
+          "winText": "Identify the single statement that rings false.",
+          "scale2": "With two players, reveal the clue that contradicts the lie after one unsuccessful guess.",
+          "scale6": "With six players, have each pair check one statement against the evidence before voting.",
+          "meterReward": 10,
+          "why": "Comparing the witnesses’ claims with what you have learned helps separate a mistaken statement from the others.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Venn",
+                "statement": "I saw the blue light travel from the lighthouse towards the lake.",
+                "isLie": false
+              },
+              {
+                "name": "Nessa Pike",
+                "statement": "The frost spread from the lake outward across the market.",
+                "isLie": false
+              },
+              {
+                "name": "Ivo Reed",
+                "statement": "The chime pattern matched the villagers’ gathering chant.",
+                "isLie": false
+              },
+              {
+                "name": "The Lighthouse Spirit",
+                "statement": "I meant to make the villagers frightened and keep them away from one another.",
+                "isLie": true
+              }
+            ],
+            "reveal": "The spirit’s claim is false: it wanted the villagers’ singing to stay, not to frighten them away. The clues show the villagers are peaceful in a dream, and the spirit’s own words reveal its loneliness. The frost was a clumsy attempt to hold the joyful moment still."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "An Invitation Across the Ice",
+          "kind": "pitch",
+          "story": "The spirit has listened to the village from its lighthouse for years, but it has never been asked to join the celebration. The friends want to make a real invitation, not a lecture.",
+          "instructions": "Write 20+ kind words: acknowledge the spirit’s loneliness, offer company, suggest one way it can join Christmas.",
+          "winText": "Submit a warm invitation of at least 20 words that offers company and a place at the celebration.",
+          "scale2": "With two players, allow a shared sentence-by-sentence draft and a shorter minimum of 15 words.",
+          "scale6": "With six players, give each player one line to contribute, then assemble the group’s invitation.",
+          "meterReward": 12,
+          "why": "A sincere invitation could offer the lighthouse visitor a place in Gloamwick’s Christmas gathering.",
+          "data": {
+            "prompt": "Invite the lighthouse spirit to join the friends’ Christmas gathering.",
+            "criteria": "A successful appeal is kind, names the spirit’s loneliness without blame, offers genuine company, and gives it a specific way to join the celebration.",
+            "minWords": 20
+          }
+        }
+      ],
+      "clue": "The frost spirit is not cruel. It froze the villagers in a dream because it longed to keep their singing close; the black ice is an enchantment held by loneliness, and the villagers can return when the spirit is welcomed rather than feared.",
+      "twist": "The spirit accepts the invitation but admits it has forgotten how to enter a room without making the windows freeze. It gives the friends its chipped blue candle and asks, very quietly, whether anyone knows a good Christmas chant.",
+      "vote": {
+        "question": "What should the friends offer the spirit first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A place at the feast and a part in the song",
+            "outcome": "The spirit’s candle glows warmly, and the dreamers’ faces turn towards the sound.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "A cosy lantern and a seat by the hearth",
+            "outcome": "The spirit laughs at the word 'cosy' and carefully warms one corner of the lighthouse.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "A formal welcome speech with three bows",
+            "outcome": "The spirit bows back so enthusiastically that its hood slips over its face.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "A Table for Everyone",
+      "zone": "lake",
+      "locationName": "The Starwake Floe",
+      "ambience": "aurora",
+      "event": "Beneath the winter stars, the lake’s central floe glows with blue light, and the faces below turn towards the friends. The spirit stands beside them with its chipped candle, listening as the village chant rises across the ice. When the friends reach out with the recovered keepsake and make room in their circle, the black surface fills with warm, golden reflections.",
+      "recap": "At the abandoned lighthouse, you met a spirit longing to keep the village’s singing close. It accepted your invitation, offered its chipped blue candle, and asked if anyone knew a good Christmas chant.",
+      "goal": "Recover the keepsake, carry the welcome across the ice, and make room in the circle for everyone.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Dig for the Anchor Keepsake",
+          "kind": "dig",
+          "story": "A drift of clean snow covers the floe, hiding the keepsake that can anchor the dreamers’ return. The spirit remembers only that it was left near a small candle and hopes nobody mistakes a frozen snowball for treasure.",
+          "instructions": "Tap snow tiles on the floe’s grid to uncover the anchor keepsake while avoiding the scattered ice-hazards. Find the treasure to win.",
+          "winText": "Uncover the anchor keepsake without running out of safe tiles.",
+          "scale2": "With two players, reduce the number of hazards and highlight one safe tile.",
+          "scale6": "With six players, add a few hazards and let players take turns choosing tiles.",
+          "meterReward": 14,
+          "why": "The keepsake hidden in the snow may help anchor the dreamers’ return to the village.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "locket",
+            "treasureName": "a locket holding the village chant",
+            "hazards": 7
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Welcome Chant",
+          "kind": "rhythm",
+          "story": "The locket opens to reveal the villagers’ familiar gathering chant, its paper smelling faintly of cedar and cinnamon. The spirit listens with both hands around its candle, waiting for a beat it can join.",
+          "instructions": "Tap along with the named chant at the steady beat. Match at least 10 of its 12 beats to carry the welcome across the ice.",
+          "winText": "Hit at least 10 of 12 beats in time.",
+          "scale2": "With two players, slow the chant and require eight successful beats.",
+          "scale6": "With six players, give each player two beats to lead, then shorten the lead-in.",
+          "meterReward": 14,
+          "why": "The gathering chant gives the spirit and friends a shared way to welcome one another across the ice.",
+          "data": {
+            "song": "Gloamwick, Come In from the Cold",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Candles in a Circle",
+          "kind": "sequence",
+          "story": "The spirit arranges candlelight in a pattern that looks like a little house with its door left open. The friends repeat the glowing pattern together, leaving one candle unlit in the circle so the spirit can choose where it belongs.",
+          "instructions": "Watch the growing candle pattern and repeat it in the same order. Complete all five rounds to wake the dreamers and welcome the spirit.",
+          "winText": "Repeat the candle pattern correctly through five rounds.",
+          "scale2": "With two players, begin with two lights and allow an extra replay each round.",
+          "scale6": "With six players, assign each player a turn and add a slightly longer pattern.",
+          "meterReward": 16,
+          "why": "A circle of candlelight can make a place for the spirit as the friends bring the dreamers home.",
+          "data": {
+            "instrument": "candles",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The locket anchors the villagers’ return, the chant carries the welcome, and the shared candle pattern gives the spirit a place in the circle. The mystery is solved: loneliness made the spirit’s magic hold the villagers in a frozen dream, and kindness gives it a way to let go.",
+      "twist": "The black ice turns clear from the centre outward. The villagers wake with a blink, a laugh, and an immediate complaint about the cold; Pip steals a silver button right off the lighthouse keeper’s coat. The spirit joins the friends at the feast, where it learns that a little frost on the window is charming—and a little frost on the pudding is not.",
+      "vote": {
+        "question": "What should the friends do to celebrate the restored village?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set a place for the spirit and sing together",
+            "outcome": "Every villager joins the chant, and the spirit’s blue candle glows like a tiny new star.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Hold the gift swap beside the warm hearth",
+            "outcome": "The spirit receives a knitted scarf and gives everyone perfectly shaped snowflake charms.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Have a friendly snowball toss outside",
+            "outcome": "The spirit makes the snowballs float gently in midair; nobody is hit, but everyone is surprised.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The dreamers wake, the spirit is welcomed as a friend, and Gloamwick’s Christmas gathering begins beneath clear, star-bright ice. With 70 or more Hearthlight, the whole village joins the chant, and the spirit’s blue candle becomes a new annual lantern at the lake.",
+    "softLoseText": "The dreamers still wake safely and the spirit is welcomed, but the group arrives at the feast a little late. The cocoa has gone lukewarm, the pudding has acquired one harmless layer of frost, and the spirit insists on helping warm it—by setting the serving spoon on fire with a tiny, polite blue flame."
+  },
+  "rewards": [
+    "Black-Ice Lantern: a swaying blue lantern with a friendly frost glow.",
+    "Dreamglass Keepsake Pin: a clear pin holding a tiny star-shaped reflection.",
+    "Gloamwick Gatherer Scarf: a soft scarf patterned with pine boughs and little candle flames."
+  ]
+}

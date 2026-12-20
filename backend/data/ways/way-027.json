@@ -1,0 +1,795 @@
+{
+  "id": 27,
+  "title": "The Polar Bear Picnic Puzzle",
+  "theme": "light",
+  "tagline": "A missing basket, suspicious crumbs, and one fox who may simply need a friend.",
+  "setting": {
+    "name": "Frostwhistle Tundra",
+    "description": "A snug winter settlement tucked beside a glittering glacier, where friends hold an annual Christmas picnic on the first still day after snowfall. Fir boughs frame the paths, lanterns sway on blue-painted posts, and every window wears a fringe of fernlike frost."
+  },
+  "hook": "The Frostwhistle friends have spread their picnic blanket beneath the aurora, but the great Christmas basket—packed with berry buns, honey cakes, and thermoses of cocoa—has vanished. A trail of paw prints and crumbs wanders away from the clearing, while the local polar bears insist they were “merely supervising the sandwiches.” The clues point towards a lonely arctic fox who has been watching the celebration from afar. Before anyone accuses a neighbour, the friends must follow the trail, solve the glacier’s slippery puzzle, and discover whether the basket was stolen—or shared with someone who needed an invitation.",
+  "premise": {
+    "who": "You and your friends are gathered in Frostwhistle Tundra for your annual Christmas picnic, where lanterns glow against the snow and cocoa is meant to be shared. When the great picnic basket vanishes, the celebration turns into a cosy, crumb-strewn search.",
+    "stakes": "If the trail goes cold, your Christmas feast may be smaller and a lonely neighbour may stay outside the circle. The friends’ trust matters as much as the berry buns.",
+    "goal": "Across five days, follow the prints and crumbs, untangle the glacier clues, and learn what happened to the basket. Then bring everyone together for a Christmas picnic with room at the table."
+  },
+  "cast": [
+    {
+      "name": "Pipkin",
+      "who": "A small arctic fox who has been watching the Christmas celebration from afar, Pipkin becomes part of the friends’ picnic story."
+    }
+  ],
+  "palette": {
+    "sky": "#B9D9E8",
+    "accent": "#B94A42",
+    "glow": "#F6C96B"
+  },
+  "meter": {
+    "name": "Picnic Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Trail Trinkets",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "tundra-listener",
+      "name": "Tundra Listener",
+      "ability": "Once per day, ask the snow for a free hint on any activity; it answers with a soft flurry and a useful nudge.",
+      "abilityKind": "reveal",
+      "emoji": "👂",
+      "bestFor": "Players who enjoy riddles and spotting small details.",
+      "storyRole": "You’re the friend who pauses to hear what the snow and the little details might be saying. Your knack matters on a trail where a quiet nudge can help the group choose its next step."
+    },
+    {
+      "id": "friendly-interviewer",
+      "name": "Friendly Interviewer",
+      "ability": "Once per day, ask three extra NPC questions; even the most reticent neighbour tends to talk over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who like gathering stories and comparing testimony.",
+      "storyRole": "You’re the friend who makes room for one more story, usually by warming your hands around a mug. Your easy questions help neighbours feel welcome in a mystery that calls for listening before judging."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Picnic Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group steady and encourage a pause.",
+      "storyRole": "You’re the friend who notices when everyone needs a breather and can make a pause feel like part of the celebration. Your cosy steadiness keeps the search friendly, even when the snow gets stubborn."
+    },
+    {
+      "id": "clue-cartographer",
+      "name": "Clue Cartographer",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like documenting the trail and connecting clues.",
+      "storyRole": "You’re the friend who saves the little details before a gust or a lively debate carries them off. Your notes help everyone see how the trail’s scattered pieces fit together."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the meter reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear for patterns and timing.",
+      "storyRole": "You’re the friend with an ear for rhythms, jingles, and the group’s shared beat. That knack comes in handy when the winter path seems to have its own festive soundtrack."
+    },
+    {
+      "id": "snowshoe-scout",
+      "name": "Snowshoe Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🥾",
+      "bestFor": "Players who enjoy exploring and searching every corner.",
+      "storyRole": "You’re the friend who checks the corners, the drifts, and the tempting path just beyond the lantern glow. Your curiosity matters when the clues are easy to overlook under fresh snow."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Picnic Captain",
+      "personality": "A kindly polar bear who takes hosting very seriously but keeps losing his own mittens.",
+      "speechStyle": "Grand announcements, followed by a sheepish “Oh—there it is.”",
+      "knowledge": "The basket stood beside the blanket before the group sang the opening carol. Bram heard no dragging or breaking, only a little bell jingle after the song.",
+      "secret": "He stashed an extra jar of honey beneath his chair and forgot to tell anyone.",
+      "knowsFromDay": 1,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "The kindly polar-bear Picnic Captain makes grand announcements, then pats his scarf with a sheepish “Oh—there it is.” You know him as the host of the annual Christmas picnic.",
+      "wants": "Bramble wants the friends’ Christmas picnic to feel festive and well hosted, preferably with everyone’s mittens accounted for.",
+      "look": {
+        "kind": "animal",
+        "primary": "#F3EEE2",
+        "secondary": "#B94A42",
+        "accessory": "scarf",
+        "species": "bear"
+      }
+    },
+    {
+      "id": "mallow",
+      "name": "Mallow",
+      "title": "Bun Baker",
+      "personality": "A quick-footed hare who is proud of her baking and suspicious of anyone who calls a bun “just bread.”",
+      "speechStyle": "Fast, cheerful, and emphatic; says “crumbs!” instead of “goodness!”",
+      "knowledge": "A few berry crumbs led east from the clearing. The crumbs were pressed into the snow, not scattered by wind.",
+      "secret": "She practised a surprise carol behind the market stall and dropped a bag of flour there.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "A quick-footed hare and proud Bun Baker, Mallow calls a bun “just bread” at your peril. Her berry-bun table at the Christmas picnic is guarded with a rolling pin and a winning smile.",
+      "wants": "Mallow wants her baking to be appreciated as proper Christmas picnic fare, not demoted to ordinary bread.",
+      "look": {
+        "kind": "animal",
+        "primary": "#C9A27E",
+        "secondary": "#D46D78",
+        "accessory": "apron",
+        "species": "rabbit"
+      }
+    },
+    {
+      "id": "tavi",
+      "name": "Tavi",
+      "title": "Glacier Guide",
+      "personality": "A patient, clever arctic fox who knows every safe crossing and pretends not to like company.",
+      "speechStyle": "Dry little jokes, quiet observations, and a thoughtful pause before every answer.",
+      "knowledge": "The trail crossed the eastern ice. Tavi saw a small fox-sized paw print beside larger ones, but says it looked like someone walked alongside the basket rather than carrying it.",
+      "secret": "Tavi has been leaving polished shells near the picnic site as gifts, then hiding before anyone can thank them.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "The patient Glacier Guide knows the safe crossings and favours a dry little joke over a long speech. You know Tavi as a familiar guide around Frostwhistle’s snowy paths.",
+      "wants": "Tavi hopes the friends’ Christmas celebration can be comfortable for everyone, even those who are shy about joining in.",
+      "look": {
+        "kind": "animal",
+        "primary": "#CF7442",
+        "secondary": "#F4E8D5",
+        "accessory": "scarf",
+        "species": "fox"
+      }
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "title": "Lantern Tender",
+      "personality": "A snowman who is delighted by everything, especially his own terrible puns.",
+      "speechStyle": "Cheery wordplay and a habit of announcing, “That’s snow joke!”",
+      "knowledge": "The little bell jingle came from the basket’s brass clasp. It rang again near the glacier’s old blue marker, then stopped.",
+      "secret": "He tied a bell to his own scarf to make his entrance more dramatic.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "The snowman Lantern Tender greets nearly everything with a pun and a delighted “That’s snow joke!” Nix is an old friend from the lantern-lit paths around the settlement.",
+      "wants": "Nix wants every Christmas picnic path to glow warmly—and every pun to land, even if the snow disagrees.",
+      "look": {
+        "kind": "snowman",
+        "primary": "#F5F7F4",
+        "secondary": "#3B7180",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "sella",
+      "name": "Sella",
+      "title": "Market Mapmaker",
+      "personality": "A meticulous human who keeps tidy maps and untidy pockets full of string.",
+      "speechStyle": "Measured, precise, and always says “north is a suggestion” when her compass spins.",
+      "knowledge": "The prints lead from the picnic clearing east to the glacier, then bend north towards a sheltered blue-ice hollow. They do not continue towards the village.",
+      "secret": "She borrowed Bramble’s compass to repair its loose lid and forgot to return it.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Sella, the Market Mapmaker, keeps tidy maps and pockets full of untidy string; when her compass spins, she says, “north is a suggestion.” You first got to know her from the market and its trail maps.",
+      "wants": "Sella wants the friends to have a clear, welcoming route for their Christmas gathering, even when the compass has other ideas.",
+      "look": {
+        "kind": "human",
+        "primary": "#477B68",
+        "secondary": "#E9C76A",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Glacier Bell Minder",
+      "personality": "A tiny automaton built by the village clockmaker, endlessly curious about ordinary things.",
+      "speechStyle": "Careful, slightly formal sentences; calls crumbs “edible evidence.”",
+      "knowledge": "From the ridge, Pip saw Tavi and the basket disappear into the blue-ice hollow together. Tavi returned alone to fetch a lantern, then hurried back.",
+      "secret": "Pip collects buttons because their shapes make a satisfying click when sorted.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Pip, the tiny Glacier Bell Minder, uses careful, slightly formal words and calls crumbs “edible evidence.” Pip is a familiar face from the glacier’s lookout and bell duties.",
+      "wants": "Pip wants to understand the small everyday details of the Christmas picnic—and perhaps sort a few interesting things along the way.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#78A7A0",
+        "secondary": "#E8B95B",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Picnic Label Prankster",
+    "pranks": [
+      "Swap two harmless picnic labels, then leave a tiny note saying, “The berry buns have been promoted to chief sandwiches.”",
+      "Add a trail of paper snowflakes that ends at the cocoa thermos with the message, “This clue is warm.”",
+      "Give one player a mitten with a bell tucked inside; it jingles at the least dramatic moment."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Blanket",
+      "zone": "lake",
+      "locationName": "Moonmilk Picnic Shore",
+      "ambience": "morning",
+      "event": "Frost lace feathers the lake-side windows of the little warming hut, and steam curls from the cocoa mugs in plump cinnamon-scented spirals. Bramble lifts the picnic blanket for the traditional first toast—and finds only a basket-shaped dent in the snow, plus one very smug-looking pinecone. “Nobody panic,” he says, patting his empty scarf pocket. “I have misplaced my mittens before, and this is nearly the same size.”",
+      "goal": "Search Moonmilk Picnic Shore and find where the Christmas basket’s trail begins.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Clearing Clutter Search",
+          "kind": "hidden",
+          "story": "The picnic clearing is still dressed for the feast: lanterns sway, napkins flap, and snow has drifted over everything from spare mugs to Bramble’s spare spare scarf.",
+          "instructions": "Find at least 7 of the 9 listed items hidden in the picnic clutter.",
+          "winText": "Find at least seven listed objects, including the brass bell and the berry-stained note.",
+          "scale2": "For 2 players, use 7 listed objects and give the team extra search time.",
+          "scale6": "For 6 players, add extra harmless clutter and split into two search teams; keep the same 7-object target.",
+          "meterReward": 10,
+          "why": "The clearing’s lanterns, napkins and scarves may hold what the vanished basket left behind.",
+          "data": {
+            "room": "A snowy picnic clearing with a striped blanket, tipped cocoa thermos, fir garlands, a half-buried sled, and blue lanterns.",
+            "items": [
+              {
+                "name": "Brass basket bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Berry-stained note",
+                "asset": "note"
+              },
+              {
+                "name": "Red mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "Cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "Pinecone napkin weight",
+                "asset": "pinecone"
+              },
+              {
+                "name": "Green scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "Silver key",
+                "asset": "key"
+              },
+              {
+                "name": "Tiny snowglobe",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "Wrapped present",
+                "asset": "present"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Basket Without Footprints",
+          "kind": "riddle",
+          "story": "A curl of steam escapes the empty thermos as though it knows a secret. Bramble swears the missing thing left a clue in the snow, but the clue is shaped suspiciously like a riddle.",
+          "instructions": "Read the riddle and type the thing it describes.",
+          "winText": "Name the missing thing the riddle describes.",
+          "scale2": "For 2 players, reveal the hint after one unsuccessful guess.",
+          "scale6": "For 6 players, have each player suggest one answer, then agree on a single team guess.",
+          "meterReward": 8,
+          "why": "Bramble’s riddle gives the friends a playful way to focus on what is missing before they follow the trail.",
+          "data": {
+            "riddle": "I carry a feast, yet I have no feet; I travel with friends and keep buns neat. What am I?",
+            "answer": "basket",
+            "accept": [
+              "basket",
+              "picnic basket",
+              "hamper",
+              "picnic hamper"
+            ],
+            "hint": "It is the very thing that is missing, and it has a handle."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Paw-Print Decorations",
+          "kind": "count",
+          "story": "Someone scattered little paw-print decorations around the blanket for the Christmas picnic. They look real enough to fool Bramble, who has just complimented one on its “excellent posture.”",
+          "instructions": "Count only the red felt paw-prints on the blanket and garland. Ignore real tracks in the snow.",
+          "winText": "Count every felt paw-print decoration and leave the snowflakes out.",
+          "scale2": "For 2 players, highlight one edge of the scene and allow extra counting time.",
+          "scale6": "For 6 players, split the clearing into three sections and combine everyone’s counts.",
+          "meterReward": 6,
+          "why": "Felt paw-prints look like real tracks, so counting them keeps the picnic’s ornaments straight.",
+          "data": {
+            "asset": "pawprint",
+            "decoy": "snowflake",
+            "question": "How many red felt paw-print decorations are there?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The brass bell from the basket was found at the clearing’s eastern edge. A berry-stained note has two clear words: “EAST” and “ICE.” The basket was carried away; it was not dragged.",
+      "twist": "Bramble spots large polar-bear prints heading east, mixed with smaller tracks. He admits the small prints could belong to an arctic fox, but adds, “Or to an unusually ambitious mitten.”",
+      "vote": {
+        "question": "What should the friends do before the trail gets covered by fresh snow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the eastern prints together",
+            "outcome": "The group marks the trail with lanterns and saves a little time.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mallow to inspect the crumbs first",
+            "outcome": "Mallow finds berry crumbs pointing east, but insists they are “obviously artisanal.”",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold an emergency mitten meeting",
+            "outcome": "Everyone compares mittens; Bramble finds one of his in his own hood.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Trail of Crumbs",
+      "zone": "forest",
+      "locationName": "Singing Fir Crossing",
+      "ambience": "afternoon",
+      "event": "The trail crosses a fir-lined path where the branches wear sugared caps of snow and tiny lanterns swing whenever the wind remembers to breathe. Berry crumbs sparkle on the packed track, and a three-note jingle skips ahead from somewhere beyond the trees. Mallow kneels to inspect one crumb and whispers, “A high-quality crumb. Terrible news.”",
+      "recap": "At Moonmilk Picnic Shore, the friends found a basket-shaped dent and began following clues east. Now the trail leads through the firs, where berry crumbs and a faint jingle offer fresh reasons to compare notes.",
+      "goal": "Follow the crumbs and lantern route towards the sheltered blue-ice hollow.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Jingle-Track Sequence",
+          "kind": "sequence",
+          "story": "The basket’s loose brass clasp is still jingling somewhere ahead, repeating a pattern whenever the wind nudges it. The fir trees seem to be playing along.",
+          "instructions": "Listen to the growing pattern played on bells, then repeat it in the same order. Complete 4 rounds, beginning with a 2-bell pattern.",
+          "winText": "Repeat the pattern correctly through all four rounds.",
+          "scale2": "For 2 players, use 3 rounds and allow one replay per pattern.",
+          "scale6": "For 6 players, split into two teams; each team must repeat two rounds, with a shorter pause between turns.",
+          "meterReward": 12,
+          "why": "The repeating jingle carries through the firs, giving the friends a chance to listen for a clue amid the winter hush.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Whose Prints, Whose Crumbs?",
+          "kind": "match",
+          "story": "The snow holds several tidy tracks, each with its own little trail of food. Tavi says, “A print is a story, if you stop trying to make it a confession.”",
+          "instructions": "Match each track-and-crumb clue to its animal using paw shape and food trail.",
+          "winText": "Match all five clues to their correct animals.",
+          "scale2": "For 2 players, begin with four pairs and reveal one paw-shape hint.",
+          "scale6": "For 6 players, divide the pairs among three mini-teams, then check all matches together.",
+          "meterReward": 10,
+          "why": "Matching tracks to crumbs helps the friends distinguish the animals sharing the path from anyone they might mistakenly blame.",
+          "data": {
+            "theme": "Tracks and trail snacks",
+            "pairs": [
+              {
+                "a": "Broad five-toed paw beside a crushed fish cake",
+                "b": "Polar bear"
+              },
+              {
+                "a": "Small four-toed paw beside a berry crumb",
+                "b": "Arctic fox"
+              },
+              {
+                "a": "Long split hoof beside clipped fir tips",
+                "b": "Village deer"
+              },
+              {
+                "a": "Tiny hopping prints beside a carrot shaving",
+                "b": "Snow hare"
+              },
+              {
+                "a": "Three-pronged claw marks beside a feather",
+                "b": "Raven"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Lanterns Across the Tundra",
+          "kind": "route",
+          "story": "Sella pins a map to a fir trunk, but the wind keeps trying to turn it into a hat. The route is marked by landmarks the friends have already seen: the picnic shore, the fir crossing, the blue marker, and the sheltered hollow.",
+          "instructions": "Rotate or slide the tiles to link Moonmilk Shore to Blue-Ice Hollow.",
+          "winText": "Connect Moonmilk Shore to Blue-Ice Hollow with one continuous path.",
+          "scale2": "For 2 players, use a 4-by-4 board and show the first path tile correctly placed.",
+          "scale6": "For 6 players, use a 6-by-6 board and assign one player to call each row’s tile changes.",
+          "meterReward": 12,
+          "why": "Sella’s map links familiar landmarks to the hollow, helping the friends choose a route through the snowy tundra.",
+          "data": {
+            "gridSize": 5,
+            "from": "Moonmilk Shore",
+            "to": "Blue-Ice Hollow"
+          }
+        }
+      ],
+      "clue": "The tracks match a polar bear, an arctic fox, and a hare. Berry crumbs and a small fox print travel beside the basket’s trail, not behind it. The trail bends east, then north towards the sheltered blue-ice hollow.",
+      "twist": "Nix rolls up wearing three bells on his scarf and announces, “I have found the missing jingle!” The bell is his, not the basket’s. The real brass clasp gives one faint chime from somewhere beyond the glacier marker.",
+      "vote": {
+        "question": "Which route should the group take towards the blue-ice hollow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the marked eastern path",
+            "outcome": "The friends keep to firm snow and preserve the small fox prints.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Let Tavi guide the crossing",
+            "outcome": "Tavi acts casual, then quietly clears the safest drifted step.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Follow Nix’s jingling scarf",
+            "outcome": "The group loops past the warming hut. Nix calls it “a scenic detour.”",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Glacier’s Sliding Secret",
+      "zone": "lake",
+      "locationName": "Glasswhistle Glacier",
+      "ambience": "fog",
+      "event": "Fog softens the glacier into a pale blue maze, while long cracks shine like ribbons beneath the ice. On a safe ledge, the friends discover a sliding panel puzzle cut into the frozen face; its carved paw marks point in different directions. Tavi studies it for a moment and says, “The ice isn’t asking who took the basket. It’s asking whether we can get there without arguing about left.”",
+      "recap": "The friends followed the fir-crossing trail towards the blue-ice hollow, with mixed animal tracks and crumbs travelling beside the basket’s route. A jingle beyond the glacier marker has kept the search moving.",
+      "goal": "Navigate the glacier clues and work out what the trail is asking the friends to understand.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Blue-Ice Maze",
+          "kind": "maze",
+          "story": "The carved path through the glacier folds around frost pillars, with the brass-bell symbol gleaming at the far side. Lantern light makes the safe route shimmer beneath the ice.",
+          "instructions": "Guide the group along the open passages to the far-side marker.",
+          "winText": "Reach the brass bell at the far side of the maze.",
+          "scale2": "For 2 players, use a 7-by-7 maze and reveal one safe turn.",
+          "scale6": "For 6 players, use a 12-by-12 maze and let each player direct one section before the team decides.",
+          "meterReward": 14,
+          "why": "The carved glacier passages point towards the brass-bell marker, a useful landmark as the friends navigate the ice safely.",
+          "data": {
+            "size": 9,
+            "goalName": "Brass Bell Marker",
+            "goalAsset": "bell"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "How the Clues Unfolded",
+          "kind": "sort",
+          "story": "Sella lays out the group’s notes on a flat stone, weighting each corner with a pinecone. “The order matters,” she says, while one pinecone rolls away to pursue its own theory.",
+          "instructions": "Order the cards as the friends learned them: empty clearing, eastern tracks, marked glacier route, hollow sighting.",
+          "winText": "Place the four discoveries in the stated chronological order.",
+          "scale2": "For 2 players, use three cards and remove the hollow sighting card.",
+          "scale6": "For 6 players, give each player one card to place; the group has to agree on the final sequence.",
+          "meterReward": 8,
+          "why": "Putting the discoveries in order helps the group keep its shared account of the trail clear and fair.",
+          "data": {
+            "prompt": "Put these discoveries in the order the friends learned them: the missing basket was noticed first; the mixed tracks and crumbs were found second; the east-then-north route to the hollow was mapped third; Pip’s sighting of Tavi with the basket came fourth.",
+            "items": [
+              "The basket was missing from Moonmilk Shore",
+              "Mixed bear and fox tracks followed berry crumbs",
+              "The trail bent east, then north to Blue-Ice Hollow",
+              "Pip saw Tavi and the basket enter the hollow"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Scratched in the Ice",
+          "kind": "cipher",
+          "story": "A narrow ledge holds a message scratched into the glacier, each letter filled with a dusting of snow. The marks look like a simple mirror trick, not a warning.",
+          "instructions": "Decode the reversed message to discover what lies beyond the ice. Read the plaintext from the message’s letters, which are written backward.",
+          "winText": "Decode the scratched message and learn what lies beyond the ice.",
+          "scale2": "For 2 players, reveal that the message is reversed after the first attempt.",
+          "scale6": "For 6 players, have two teams decode independently and compare their answers.",
+          "meterReward": 12,
+          "why": "The snow-filled letters scratched into the ice may offer a message that changes how the friends read the clues.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "FOX NEEDS FRIENDS",
+            "hint": "The letters face the wrong way; read each word from its last letter to its first."
+          }
+        }
+      ],
+      "clue": "The ice message reads “FOX NEEDS FRIENDS.” Pip reports seeing Tavi and the basket enter the hollow together; Tavi returned for a lantern, then went straight back. The trail suggests help, not escape.",
+      "twist": "A gust clears the fog and reveals a tiny scarf tied to the hollow’s outer marker. Tavi recognises it as the spare scarf they left there last week, then admits, “I thought no one would notice.”",
+      "vote": {
+        "question": "How should the friends approach the hollow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring a lantern and knock gently",
+            "outcome": "A warm glow answers from inside, and the group hears the basket’s clasp chime.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Leave a berry bun at the entrance",
+            "outcome": "The bun disappears almost immediately; everyone agrees that is encouraging evidence.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Shout “basket inspection!”",
+            "outcome": "The echo repeats “inspection!” three times, and a snow puff lands on Bramble’s hat.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Hollow and the Fox",
+      "zone": "forest",
+      "locationName": "Blue-Ice Hollow",
+      "ambience": "dusk",
+      "event": "The hollow glows with a gentle blue light, its ice walls reflecting the friends’ lanterns like a row of tiny Christmas windows. The missing basket sits neatly on a folded blanket, and Tavi is beside it, offering a berry bun to a small arctic fox curled in a nest of dry grass. Tavi’s ears tip back. “I borrowed the picnic,” they say. “I should have asked. The fox looked hungry, and I thought an invitation would sound too big.”",
+      "recap": "At the glacier, the friends arranged their discoveries and read an ice message asking them to think about friendship. Pip also reported a sighting at the hollow, giving the group a reason to approach carefully.",
+      "goal": "Reach the hollow’s trail marker, compare the neighbours’ accounts, and prepare a welcoming snack.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Find the Trail Marker",
+          "kind": "dig",
+          "story": "A snow drift has covered the hollow’s trail marker, so the friends can’t safely retrace their route yet. Beneath the soft snow are buried signs and a few harmless patches of slick blue ice.",
+          "instructions": "Tap tiles on the 6-by-6 snow grid. Dodge slippery hazard tiles; use nearby clues to search.",
+          "winText": "Uncover the lantern trail marker.",
+          "scale2": "For 2 players, use a 5-by-5 grid with fewer hazards.",
+          "scale6": "For 6 players, keep the 6-by-6 grid and divide it into three search zones.",
+          "meterReward": 14,
+          "why": "The buried trail marker can help the friends find their way around the hollow’s drifted paths.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "lantern",
+            "treasureName": "The Hollow Trail Marker",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "Bramble, Mallow, and Tavi each explain what they saw, while Pip listens with a solemn little click. The group has already learned that the basket was carried, the fox tracks travelled beside it, and Tavi returned for a lantern.",
+          "instructions": "Read each suspect’s statement. Exactly one is a lie; the earlier clues expose it.",
+          "winText": "Spot the one account that the earlier clues contradict.",
+          "scale2": "For 2 players, remove one true statement and compare the remaining two.",
+          "scale6": "For 6 players, have each player point to the clue that supports or contradicts a statement before voting.",
+          "meterReward": 12,
+          "why": "Comparing Bramble’s, Mallow’s, and Tavi’s accounts with earlier discoveries helps the friends sort a mistaken claim from the rest.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Bramble",
+                "statement": "“The basket was dragged all the way here; I can tell because it left a deep groove.”",
+                "isLie": true
+              },
+              {
+                "name": "Mallow",
+                "statement": "“Berry crumbs were pressed into the snow along the trail.”",
+                "isLie": false
+              },
+              {
+                "name": "Tavi",
+                "statement": "“I went back for a lantern after bringing the basket to the hollow.”",
+                "isLie": false
+              }
+            ],
+            "reveal": "Bramble’s claim is contradicted by Day 1: the basket was carried, not dragged, and no deep groove crossed the clearing. Mallow’s crumbs were found on the trail, and Pip saw Tavi return for a lantern. Bramble was not being sneaky—he mistook a drift shadow for a groove."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Picnic for Two More",
+          "kind": "mix",
+          "story": "Tavi has gathered a few simple ingredients for the fox, but the hollow’s little fire is out and the basket’s labels have blown away. The friends can make the sharing plate together before the evening chill settles.",
+          "instructions": "The fox likes sweet, small, plant-based snacks and something warm to drink. Pick only what fits.",
+          "winText": "Choose the treats that match the fox’s tastes, plus something warm to drink.",
+          "scale2": "For 2 players, show four choices and let the team make one shared selection.",
+          "scale6": "For 6 players, have each player nominate one ingredient, then agree on the three best choices.",
+          "meterReward": 10,
+          "why": "Choosing a small sweet snack and a warm drink gives the friends a practical way to make their welcome feel genuine.",
+          "data": {
+            "prompt": "The fox prefers small sweet plant treats, a crumbly oat snack, and a warm drink. The basket has berry buns, oat cookies, cocoa, fish cakes, pickled turnip, and a frozen lemon.",
+            "clue": "Choose one small sweet plant treat, one crumbly oat snack, and one warm drink.",
+            "ingredients": [
+              {
+                "name": "Berry buns",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Oat cookies",
+                "asset": "cookie",
+                "correct": true
+              },
+              {
+                "name": "Warm cocoa",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "Fish cakes",
+                "asset": "gingerbread",
+                "correct": false
+              },
+              {
+                "name": "Pickled turnip",
+                "asset": "carrot",
+                "correct": false
+              },
+              {
+                "name": "Frozen lemon",
+                "asset": "snowflake",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The basket was borrowed by Tavi, who brought it to share with a lonely fox. The fox’s small prints ran beside the basket’s trail, and the basket was carried carefully. Tavi went back for a lantern rather than trying to hide the picnic.",
+      "twist": "The fox, whose name is Pipkin, accepts a berry bun and immediately tucks half beneath the blanket “for later.” Bramble offers an apology for the accusation; Pipkin answers with a tiny sneeze that sends one oat crumb onto Bramble’s nose.",
+      "vote": {
+        "question": "What should the group do about Tavi’s unasked borrowing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Tavi and Pipkin to the picnic",
+            "outcome": "Tavi’s shoulders relax, and Pipkin gives the basket a cautious, approving sniff.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Ask Tavi to help replenish the shared snacks",
+            "outcome": "Tavi agrees at once and offers the hidden berry buns they had set aside.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Make Tavi wear a “Basket Borrower” badge",
+            "outcome": "Tavi wears it proudly for three seconds, then pins it on Bramble by mistake.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Picnic We Share",
+      "zone": "hall",
+      "locationName": "Firglass Festival Hall",
+      "ambience": "aurora",
+      "event": "By morning, the basket is back on its red-and-green blanket, surrounded by berry buns, oat cookies, and mugs whose cocoa steam curls into heart shapes. The festival hall’s lanterns sway overhead, while frost on the tall windows catches the aurora in green and rose. Tavi arrives with Pipkin tucked in a warm scarf, and Bramble raises his mug: “To friends who show up—and friends who finally ask before borrowing the buns.”",
+      "recap": "At Blue-Ice Hollow, the friends found the basket and learned why Tavi had carried it there: to share food with Pipkin. With the misunderstanding cleared, the group can bring the picnic back together.",
+      "goal": "Celebrate Christmas with a shared picnic that welcomes Pipkin and leaves room for friendship.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Picnic Chant",
+          "kind": "rhythm",
+          "story": "Mallow starts a cheerful marching chant as everyone carries the basket from the hall doors to the long picnic table. Even the lanterns seem to sway on the beat.",
+          "instructions": "Tap along with the beat of the Christmas picnic chant. Hit at least 10 of its 12 beats to keep the group’s walking rhythm together.",
+          "winText": "Tap accurately on at least 10 beats.",
+          "scale2": "For 2 players, lower the target to 8 beats and give a little more timing leeway.",
+          "scale6": "For 6 players, split into two tapping teams and require each team to hit at least 8 beats.",
+          "meterReward": 14,
+          "why": "A chant gives the friends a cheerful beat as they carry the basket towards the festival table together.",
+          "data": {
+            "song": "Berry Buns on Snowy Boards",
+            "beats": 12,
+            "required": 10,
+            "bpm": 104
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Draw the Shared Feast",
+          "kind": "sketch",
+          "story": "The friends want a keepsake picture for the hall wall: the whole group gathered around the basket, with Pipkin included and absolutely no one wearing a basket as a hat.",
+          "instructions": "Draw the friends’ Christmas picnic with the arctic fox: fox, basket, festive food and snow.",
+          "winText": "Create a drawing that includes the fox, a picnic basket, at least one festive treat, and snow.",
+          "scale2": "For 2 players, allow both players to add details to one shared drawing with extra drawing time.",
+          "scale6": "For 6 players, divide the canvas into sections, then let one player add the final shared border.",
+          "meterReward": 12,
+          "why": "A shared picture lets the group remember the Christmas feast as a table with room for its newest guest.",
+          "data": {
+            "subject": "Friends and a little arctic fox sharing a Christmas picnic beside snowy windows",
+            "features": [
+              "A small arctic fox",
+              "A picnic basket",
+              "Berry buns or cookies",
+              "Snow or frosted windows",
+              "At least two friends sharing the food"
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Table",
+          "kind": "pitch",
+          "story": "Bramble polishes his mug on his scarf and invites everyone to say something kind about the picnic’s newest guest. Tavi pretends not to listen, but keeps edging closer to the cocoa.",
+          "instructions": "Toast Pipkin warmly: an invitation, a picnic detail, and a promise to share or ask next time.",
+          "winText": "Write a toast of at least 12 words that welcomes Pipkin and celebrates sharing.",
+          "scale2": "For 2 players, write one toast together and allow time to revise it.",
+          "scale6": "For 6 players, let each player contribute one line, then read the combined toast aloud.",
+          "meterReward": 14,
+          "why": "A warm toast gives the friends a chance to welcome Pipkin and put their promise to share into words.",
+          "data": {
+            "prompt": "Welcome Pipkin to the Christmas picnic and toast the friends who make room at the table.",
+            "criteria": "Warmly welcomes Pipkin, mentions the shared picnic or a festive treat, and celebrates friendship or asking before borrowing. Keep it kind and cheerful.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Tavi carried the basket to Blue-Ice Hollow to share food with Pipkin, who had been watching the Christmas picnic alone. The tracks and crumbs were a trail of company, not a getaway.",
+      "twist": "Pipkin presents the friends with the saved half of a berry bun, now slightly flattened but ceremoniously placed on a tiny plate. Bramble declares it “the smallest and finest Christmas centrepiece in Frostwhistle,” and no one is allowed to eat it until after the group photo.",
+      "vote": {
+        "question": "What new tradition should the friends keep for next Christmas?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Set an extra place at every picnic",
+            "outcome": "A little place card for “Whoever Needs a Friend” is added to the basket.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Let Pipkin choose the first bun",
+            "outcome": "Pipkin chooses the largest one, then shares it in impressively tiny bites.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Appoint Bramble keeper of all baskets",
+            "outcome": "Bramble accepts solemnly, then discovers he has been holding the basket upside down.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With at least 9 Trail Trinkets and 70 or more Picnic Cheer, the friends welcome Tavi and Pipkin, return the basket to the feast, and turn the missing-basket mystery into a new Christmas tradition: leave an extra place for anyone who needs one.",
+    "softLoseText": "If the group finishes below 70 Picnic Cheer or short of 9 Trail Trinkets, the picnic still happens. The friends find the basket, share the food with Tavi and Pipkin, and promise to revisit the clues together over cocoa next winter."
+  },
+  "rewards": [
+    "Frostwhistle Friend scarf cosmetic",
+    "Blue-Ice Lantern trail effect",
+    "Pipkin’s Berry-Bun Basket decoration",
+    "Firglass Picnic Table group emote"
+  ]
+}

@@ -1,0 +1,12 @@
+.svg { overflow: visible; display: block; }
+.bob { animation: bob 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes bob { 0%, 100% { transform: translateY(0) scaleY(1) } 50% { transform: translateY(-2.5px) scaleY(1.015) } }
+.eyes { animation: blink 5.2s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes blink { 0%, 93%, 100% { transform: scaleY(1) } 95% { transform: scaleY(0.1) } }
+.tail { animation: tail 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: 0% 0%; }
+@keyframes tail { 0%, 100% { transform: rotate(-6deg) } 50% { transform: rotate(9deg) } }
+.hop { animation: hop 0.55s cubic-bezier(0.3, 1.6, 0.5, 1); transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes hop { 0% { transform: translateY(0) scale(1, 1) } 30% { transform: translateY(-10px) scale(0.94, 1.08) } 65% { transform: translateY(0) scale(1.08, 0.92) } 100% { transform: translateY(0) scale(1, 1) } }
+.breath { fill: rgba(255, 255, 255, 0.7); animation: breath 4.6s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
+@keyframes breath { 0%, 70% { opacity: 0; transform: translate(0, 0) scale(0.4) } 78% { opacity: 0.7 } 100% { opacity: 0; transform: translate(10px, -8px) scale(1.6) } }
+@media (prefers-reduced-motion: reduce) { .bob, .eyes, .tail, .hop, .breath { animation: none !important; } }

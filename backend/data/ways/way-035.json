@@ -1,0 +1,813 @@
+{
+  "id": 35,
+  "title": "The Snowflake Counting Contest",
+  "theme": "light",
+  "tagline": "One empty plinth, a blizzard of suspiciously perfect snowflakes, and a trophy with a talent for taking the scenic route.",
+  "setting": {
+    "name": "Hearthglass Village",
+    "description": "A snug mountain village where friends hold an annual snowflake-counting contest before their Christmas feast. The contest’s little silver trophy is usually displayed in the Frostglass Hall, beneath windows etched with ice ferns and garlands that smell faintly of pine."
+  },
+  "hook": "On the morning of the contest, the silver snowflake trophy has vanished from its velvet cushion—and the empty plinth is wearing a tiny paper moustache. Judge Juniper insists she put the trophy away safely, while three contestants remember seeing it in three different places. Follow the snowflake patterns, untangle a few confidently incorrect stories, and find the trophy before the friends’ Christmas celebration turns into a very polite argument about who gets to hold an empty cushion.",
+  "premise": {
+    "who": "You and your friends are gathered in Hearthglass Village for Christmas and its annual snowflake-counting contest, where cocoa steams beside the Frostglass Hall’s pine garlands. When the silver trophy vanishes, your festive plans acquire a small paper moustache.",
+    "stakes": "If you cannot sort out the confusion, the contest may become a very polite argument over who gets to hold an empty cushion. The Christmas feast will still come, but the village’s favourite tradition deserves its proper sparkle.",
+    "goal": "Across five days, follow the trail of snowflake patterns, compare what people remember, and bring the friends’ celebration back to the contest hall. Then make the restored gathering feel like Christmas again—with designs, a toast, and plenty of cocoa."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D7E8",
+    "accent": "#B8443E",
+    "glow": "#FFD47A"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frost Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "the-bright-eyed-sleuth",
+      "name": "The Bright-Eyed Sleuth",
+      "ability": "Once per day, ask for a free hint on any activity; a little extra clarity can melt a stubborn puzzle.",
+      "abilityKind": "reveal",
+      "emoji": "🔎",
+      "bestFor": "Players who like noticing details and connecting clues.",
+      "storyRole": "You’re the Bright-Eyed Sleuth, the friend who spots the detail everyone else walked past while admiring the garlands. In a village full of delicate patterns and confident explanations, your knack for noticing can help the group make sense of the scene."
+    },
+    {
+      "id": "the-cocoa-conversationalist",
+      "name": "The Cocoa Conversationalist",
+      "ability": "Ask three extra NPC questions per day; people talk more when you remember their favourite biscuit.",
+      "abilityKind": "chatter",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy chatting with the village characters.",
+      "storyRole": "You’re the Cocoa Conversationalist, the friend who remembers that a warm drink and a favourite biscuit can make a chat feel easy. As you talk with the village characters, your knack helps the group keep conversations friendly and useful."
+    },
+    {
+      "id": "the-hearth-keeper",
+      "name": "The Hearth-Keeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "🔥",
+      "bestFor": "Players who like supporting the group and keeping spirits high.",
+      "storyRole": "You’re the Hearth-Keeper, the friend who notices when spirits need warming as much as mittens do. Your knack for a cosy pause or brave encouragement helps everyone stay together through the Christmas bustle."
+    },
+    {
+      "id": "the-keepsake-keeper",
+      "name": "The Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, so nobody has to rely on a foggy memory.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who love documenting clues and organising the board.",
+      "storyRole": "You’re the Keepsake Keeper, the friend who saves the little details before they vanish into a pocket or a snowdrift. As the group gathers clues, your knack for keeping notes and pictures clear helps everyone remember what they found."
+    },
+    {
+      "id": "the-rhythm-rime-master",
+      "name": "The Rhythm Rime-Master",
+      "ability": "Double the Hearthglow reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who enjoy timing, patterns, and quick reactions.",
+      "storyRole": "You’re the Rhythm Rime-Master, the friend who can hear a pattern in chimes, tapping mittens, or a lively contest tune. Snowflakes have their own repeating shapes here, so your sense of timing fits the village rather nicely."
+    },
+    {
+      "id": "the-snowpath-scout",
+      "name": "The Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like exploring and searching at their own pace.",
+      "storyRole": "You’re the Snowpath Scout, the friend happy to look under the bench, around the garland, and possibly behind the cocoa tin. Your patient eye for tucked-away details matters in a hall where small clues can hide in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "juniper-vale",
+      "name": "Juniper Vale",
+      "title": "Contest Judge",
+      "personality": "Meticulous, warm-hearted, and mortified by untidy paperwork; keeps apologising to furniture.",
+      "speechStyle": "Carefully numbered sentences, followed by a flustered “—oh, bother.”",
+      "knowledge": "She last saw the trophy on its plinth after polishing it. She later carried a covered case towards the sleigh yard, believing it held spare scorecards.",
+      "secret": "She accidentally packed the trophy into the judge’s sleigh with her scorecards, then forgot the case was there.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Contest Judge Juniper Vale keeps her paperwork in careful order and numbers her thoughts before they leave her mouth. You know her from the village contest, where even the furniture gets a flustered apology.",
+      "wants": "She wants this Christmas’s contest to run neatly and the friends to enjoy the tradition.",
+      "look": {
+        "kind": "human",
+        "primary": "#A8443D",
+        "secondary": "#E4C78F",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pip-tallow",
+      "name": "Pip Tallow",
+      "title": "Paper-Snowflake Artist",
+      "personality": "Bubbly and theatrical; makes a flourish even when handing over a napkin.",
+      "speechStyle": "“Ta-da!” and “Behold!” appear in nearly every explanation.",
+      "knowledge": "Pip made the paper moustache as a joke and left the hall before the trophy went missing. Their mitten has a six-point snowflake stitched on it.",
+      "secret": "They borrowed the display ribbon to dress up a paper snowflake for a joke, and were too embarrassed to admit it.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Paper-Snowflake Artist Pip Tallow gives even a napkin handoff a theatrical flourish, usually with a bright “Ta-da!” Pip is an old friend from the village contest and its flurry of handmade decorations.",
+      "wants": "Pip wants the contest to be memorable, preferably with a design that earns a gasp and not just polite clapping.",
+      "look": {
+        "kind": "human",
+        "primary": "#577A5A",
+        "secondary": "#E1B34F",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mara-frostbell",
+      "name": "Mara Frostbell",
+      "title": "Pattern Collector",
+      "personality": "Quietly competitive and very observant; knows every snowflake in her catalogue by nickname.",
+      "speechStyle": "Soft, precise sentences, often followed by “if you look closely.”",
+      "knowledge": "Her catalogue shows that the trophy’s engraved snowflake has eight equal arms. She saw Juniper carrying a long covered case towards the yard.",
+      "secret": "She has been secretly practising her entry so much that she recognises patterns faster than anyone—and worries people think she is showing off.",
+      "knowsFromDay": 2,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Pattern Collector Mara Frostbell speaks softly and notices the tiny differences between nearly identical flakes. You first got to know her through the contest, where her carefully kept catalogue is never far from her elbow.",
+      "wants": "She wants her snowflake collection to be appreciated and the Christmas contest to do its patterns justice.",
+      "look": {
+        "kind": "elf",
+        "primary": "#476B8A",
+        "secondary": "#F1E4CC",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "Sleigh-Yard Pony",
+      "personality": "Patient, nosy, and fond of stealing scarves when nobody is looking.",
+      "speechStyle": "Expressive snorts, hoof taps, and the occasional extremely meaningful stare.",
+      "knowledge": "A covered case was placed in the judge’s sleigh. Bramble heard a metallic “clink” when it was loaded.",
+      "secret": "Bramble dragged a spare scarf into the straw nest and refuses to explain why it was delicious-looking.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Bramble is the patient, nosy Sleigh-Yard Pony, known for expressive snorts and an interest in unattended scarves. The pony is a familiar face from the village yard, where a hoof tap can sound like a whole opinion.",
+      "wants": "Bramble wants a comfortable Christmas at the yard, with warm company and—ideally—something scarf-shaped to investigate.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8A674F",
+        "secondary": "#D7C3A2",
+        "accessory": "scarf",
+        "species": "hoofed"
+      }
+    },
+    {
+      "id": "odo-bellweather",
+      "name": "Odo Bellweather",
+      "title": "Lantern Mender",
+      "personality": "Cheerfully practical and incapable of telling a short story about a long ladder.",
+      "speechStyle": "“Small thing, really,” before describing an elaborate contraption.",
+      "knowledge": "He saw a narrow case pass through the hall at dusk, but it was wrapped in a red blanket and looked like a bundle of lantern poles.",
+      "secret": "He fixed the trophy plinth’s squeaky hinge and has not told Juniper because he enjoys the hinge’s new “tiny goose” sound.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Lantern Mender Odo Bellweather is cheerfully practical, though his “small thing, really” stories may involve a very long ladder. He is an old friend from his work keeping Hearthglass Village glowing through winter.",
+      "wants": "He wants the village lanterns to shine through the Christmas festivities and his neighbours to feel welcome beneath them.",
+      "look": {
+        "kind": "human",
+        "primary": "#C17A37",
+        "secondary": "#405A63",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "nella-pinecone",
+      "name": "Nella Pinecone",
+      "title": "Market Cocoa Seller",
+      "personality": "Blunt, generous, and secretly sentimental about the village’s contest.",
+      "speechStyle": "Short practical advice, then a surprise poetic observation about steam or snow.",
+      "knowledge": "Juniper ordered cocoa for the sleigh-yard team and said, “The case is packed.” Nella assumed she meant the scorecards.",
+      "secret": "She has been saving the first cup of cocoa for the eventual trophy winner, and keeps changing the name on the mug.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Market Cocoa Seller Nella Pinecone gives blunt advice, then surprises you with something poetic about steam. You first got to know her from the market, where her Christmas cocoa arrives hot and generously poured.",
+      "wants": "She wants everyone to have a good cup of cocoa and the village’s beloved contest to feel worth celebrating.",
+      "look": {
+        "kind": "human",
+        "primary": "#704A3A",
+        "secondary": "#F3D79D",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Mistletoe Menace",
+    "pranks": [
+      "Swap the labels on two cocoa mugs, then leave a tiny apology note in impeccable calligraphy.",
+      "Add a paper snowflake moustache to a harmless statue and claim it has entered the contest.",
+      "Make a lantern sway in time with someone’s footsteps, as if it is applauding them.",
+      "Leave a trail of tiny snowflake stamps that ends at a plate of biscuits."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Velvet Plinth",
+      "zone": "hall",
+      "locationName": "Frostglass Contest Hall",
+      "ambience": "morning",
+      "event": "Frost feathers the tall windows, and the hall smells of pine resin, orange peel, and the cocoa Nella has left steaming by the door. Juniper pulls back the velvet cloth to reveal an empty plinth; a paper moustache is stuck to its front, and somewhere above you a lantern gives one guilty little sway.",
+      "goal": "Search Frostglass Contest Hall, read the note beneath the plinth, and work out who could have reached the display.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "A Hall Full of Little Clues",
+          "kind": "hidden",
+          "story": "Juniper asks you to search the contest hall before anyone tidies away the evidence. The snow-dusted floor has a way of hiding things in plain sight.",
+          "instructions": "Find the named objects among the clutter in the room. Work together to spot each one; the scout’s extra highlight reveals one more item.",
+          "winText": "Find at least 6 of the 8 listed objects.",
+          "scale2": "Use 6 objects and allow extra search time.",
+          "scale6": "Use all 8 objects; split the room into two search teams and shorten the timer slightly.",
+          "meterReward": 10,
+          "why": "A careful search of the frosty hall may turn up details that help the friends understand what happened before anyone tidies the place.",
+          "data": {
+            "room": "The contest hall: frosty windowpanes, a velvet-covered table, curling pine garlands, paper scraps, and a little cocoa steam drifting past the trophy plinth.",
+            "items": [
+              {
+                "name": "A snowflake catalogue with a red ribbon bookmark",
+                "asset": "book"
+              },
+              {
+                "name": "A mitten with a stitched six-point snowflake",
+                "asset": "mitten"
+              },
+              {
+                "name": "A brass key beside the scorecards",
+                "asset": "key"
+              },
+              {
+                "name": "A folded note under the velvet cloth",
+                "asset": "note"
+              },
+              {
+                "name": "A paper moustache stuck to the plinth",
+                "asset": "mask"
+              },
+              {
+                "name": "A lantern reflecting in the window",
+                "asset": "lantern"
+              },
+              {
+                "name": "A silver tag on the floor",
+                "asset": "tag"
+              },
+              {
+                "name": "A pinecone tucked into a garland",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 6
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Note Beneath the Plinth",
+          "kind": "cipher",
+          "story": "A folded note has been wedged beneath the empty cushion. Its handwriting is Juniper’s, though the ink has smudged where a warm mug rested on it.",
+          "instructions": "Decode the scrambled message using the cipher hint. Enter the plaintext as shown by the solved message.",
+          "winText": "Decode the note’s message and find the next place to look.",
+          "scale2": "Give the group an extra hint and more time to decode.",
+          "scale6": "Split into two decoding teams; each team checks the other’s answer.",
+          "meterReward": 10,
+          "why": "The folded note beneath the velvet cushion could point the friends towards the next place to look.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CASE BY THE SLEIGH",
+            "hint": "Read each word backward; the spaces are already in the right places."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Who Could Reach the Plinth?",
+          "kind": "riddle",
+          "story": "Juniper admits that only the contestants and the judge had access to the display before the doors opened. The plinth stands high, yet the paper moustache appears to have been attached by someone standing flat on the floor.",
+          "instructions": "Read the riddle and type an accepted answer. Think of someone who could reach the display without climbing onto the table.",
+          "winText": "Describe the kind of person who could reach the plinth from the floor.",
+          "scale2": "Accept a gentle hint after one attempt.",
+          "scale6": "Let everyone submit a guess, then discuss one shared answer.",
+          "meterReward": 8,
+          "why": "Thinking about who could reach the plinth helps the friends consider the scene without jumping to conclusions.",
+          "data": {
+            "riddle": "I need no ladder to peer at a prize, / I wear no crown, yet stand head-high. / The plinth is tall; the clue is small— / Who could place a moustache there at all?",
+            "answer": "tall person",
+            "accept": [
+              "tall person",
+              "a tall person",
+              "someone tall",
+              "a tall guest",
+              "tall contestant",
+              "a tall contestant",
+              "tall friend",
+              "tall people"
+            ],
+            "hint": "The riddle asks about height, not a key or a special permission."
+          }
+        }
+      ],
+      "clue": "The note beneath the plinth reads “CASE BY THE SLEIGH.” Juniper confirms she carried a covered case out of the hall, but says she cannot remember what was packed inside.",
+      "twist": "A gust lifts the hall’s scorecards and scatters them beneath the benches. One card has a faint silver smudge shaped like an eight-armed snowflake.",
+      "vote": {
+        "question": "How should the group follow the first lead?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Juniper to retrace her packing route",
+            "outcome": "Juniper walks everyone through the hall and promises not to number every step aloud.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the silver smudge towards the yard",
+            "outcome": "The group spots faint glitter on the snowy lane; it is a useful lead, though Pip calls it “glittery detective theatre.”",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Question the paper moustache",
+            "outcome": "The moustache offers no testimony, but the group gives it a tiny judge’s sash.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Snowflakes on the Wind",
+      "zone": "lake",
+      "locationName": "Mirrorpond Counting Rink",
+      "ambience": "afternoon",
+      "event": "At Mirrorpond, the ice shines like a blue window under a veil of drifting snow. Mara lays out her catalogue while flakes tumble from the clouds, and Bramble the pony tries to eat one page before being distracted by a scarf.",
+      "recap": "The friends found a note beneath the plinth and learned that Juniper had carried a covered case out of the hall, though she could not recall what was packed inside. A silver smudge on a scorecard offered another detail to follow.",
+      "goal": "Compare the flakes at Mirrorpond and identify the snowflake pattern that matters to the contest.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Catch the Rare Flakes",
+          "kind": "catch",
+          "story": "Mara needs a fresh sample of the unique flakes drifting above the rink. Wrapping-paper scraps have escaped from the market and are tumbling among them.",
+          "instructions": "Catch the falling snowflakes and avoid the drifting scraps of wrapping paper. Keep catching until the target is reached or time runs out.",
+          "winText": "Catch 12 snowflakes without collecting wrapping-paper scraps.",
+          "scale2": "Set the target to 8 catches and give more time.",
+          "scale6": "Set the target to 18 catches, split into two catch teams, and use a slightly shorter timer.",
+          "meterReward": 12,
+          "why": "Collecting fresh flakes gives Mara material to compare while the wind sends wrapping scraps spinning across the rink.",
+          "data": {
+            "catchItem": "snowflake",
+            "avoidItem": "ribbon",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Catalogue Count",
+          "kind": "count",
+          "story": "Mara’s catalogue page is full of delicate patterns, each drawn in blue pencil. Some are nearly twins, but only the matching flakes have the same number of arms and the same central dot.",
+          "instructions": "Count the snowflakes that match the catalogue sample; ignore the star-shaped decoys. Enter the number you see.",
+          "winText": "Count every matching snowflake and leave the stars out.",
+          "scale2": "Show fewer decoys and give extra counting time.",
+          "scale6": "Show a larger catalogue spread; divide it into sections among the group.",
+          "meterReward": 10,
+          "why": "Counting flakes that match Mara’s sample helps the friends tell a true pattern from a convincing lookalike.",
+          "data": {
+            "asset": "snowflake",
+            "decoy": "star",
+            "question": "How many snowflakes match Mara’s sample, ignoring the stars?",
+            "answer": 9
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Mitten-to-Pattern Match",
+          "kind": "match",
+          "story": "The contestants each wore a patterned mitten while they worked on their entries. Mara has sketched the motifs with her notes: Pip’s is the six-point flake with a dot, stitched on the mitten found in the hall; her own flakes are fork-tipped and fussy; Odo likes things square and sturdy; Nella’s motif curls like cocoa steam; Juniper’s copies the trophy’s hollow-centred eight; and Bramble’s scarf was chewed into a lopsided six.",
+          "instructions": "Drag each snowflake pattern to the contestant whose mitten bears that exact motif. Every pattern has one unique match.",
+          "winText": "Match all six patterns to their owners.",
+          "scale2": "Use four pairs and reveal one solved pair as an example.",
+          "scale6": "Keep all six pairs; split the patterns among two teams before checking together.",
+          "meterReward": 12,
+          "why": "Matching mitten motifs to their wearers gives the friends a clearer picture of the contest’s distinctive designs.",
+          "data": {
+            "theme": "Contestants’ mitten patterns",
+            "pairs": [
+              {
+                "a": "Six equal arms and one central dot",
+                "b": "Pip Tallow"
+              },
+              {
+                "a": "Eight thin arms with a tiny fork at every tip",
+                "b": "Mara Frostbell"
+              },
+              {
+                "a": "Four broad arms and a square centre",
+                "b": "Odo Bellweather"
+              },
+              {
+                "a": "Eight equal arms with a hollow centre",
+                "b": "Juniper Vale"
+              },
+              {
+                "a": "Five short arms with one curled tip",
+                "b": "Nella Pinecone"
+              },
+              {
+                "a": "Six uneven arms, one longer than the rest",
+                "b": "Bramble’s borrowed scarf"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The matching patterns confirm that the trophy’s engraving has eight equal arms with a hollow centre. Mara saw Juniper carrying a long covered case towards the sleigh yard.",
+      "twist": "A fresh flurry buries the rink’s chalk markings. Bramble stamps out a neat eight-point pattern, then stands in the middle of it as if expecting applause.",
+      "vote": {
+        "question": "Who should help catalogue the next clue?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Mara compare the patterns",
+            "outcome": "Mara shares her tidy catalogue and a small, relieved smile when everyone admires the drawings.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Bramble to retrace the sleigh-yard route",
+            "outcome": "Bramble leads the group by hoofprints and takes a scarf as an advance payment.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a mitten fashion show",
+            "outcome": "The patterns are reviewed with considerable flair, though the judge’s scarf wins by being a scarf.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Eight Arms, One Pattern",
+      "zone": "tower",
+      "locationName": "Lanternspire Sketch Loft",
+      "ambience": "dusk",
+      "event": "In the loft above the lantern mender’s workshop, warm light wobbles across the rafters and frost makes delicate lace on the round windows. Odo has pinned the contestants’ sketches to a corkboard; one lantern keeps turning towards the drawing with the hollow centre.",
+      "recap": "At Mirrorpond, the friends compared the contestants’ mitten patterns and learned that the trophy’s engraving has eight equal arms with a hollow centre. Mara also remembered seeing Juniper carry a long covered case towards the sleigh yard.",
+      "goal": "Organise the sketches, review the pattern evidence, and follow the repeating chime in Lanternspire Sketch Loft.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Order the Symmetry Sketches",
+          "kind": "sort",
+          "story": "Odo has numbered the sketches by how many equal arms they show, but a gust mixed up his cards. He has asked you to arrange them before the lantern oil cools.",
+          "instructions": "Order the sketches by number of arms, fewest first. Break ties alphabetically by description.",
+          "winText": "Order every sketch from fewest arms to most, with ties settled alphabetically.",
+          "scale2": "Use four sketches and give extra sorting time.",
+          "scale6": "Use all six sketches; each pair of players sorts a section, then the group checks ties.",
+          "meterReward": 10,
+          "why": "Putting the sketches in order gives the friends a shared way to compare how each snowflake’s arms are arranged.",
+          "data": {
+            "prompt": "Sort by ascending number of arms. For equal counts, place the motif whose description comes first alphabetically.",
+            "items": [
+              "Four broad arms and a square centre",
+              "Five short arms with one curled tip",
+              "Six equal arms and one central dot",
+              "Six uneven arms, one longer than the rest",
+              "Eight equal arms with a hollow centre",
+              "Eight thin arms with a tiny fork at every tip"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Pattern Clue Quiz",
+          "kind": "quiz",
+          "story": "The catalogue, the notes, and a few NPC recollections now make a small but useful evidence pile. Juniper insists on calling it “the preliminary evidence pile, version two.”",
+          "instructions": "Choose one answer for each question using the clues collected so far. Discuss the evidence together before locking in each choice.",
+          "winText": "Answer at least 3 of the 4 questions correctly.",
+          "scale2": "Use three questions and allow a hint on one.",
+          "scale6": "Use all four questions; split them among pairs, then compare answers.",
+          "meterReward": 12,
+          "why": "A careful review of the group’s collected pattern details can show which observations fit together.",
+          "data": {
+            "questions": [
+              {
+                "q": "How many equal arms are engraved on the missing trophy?",
+                "options": [
+                  "Six",
+                  "Eight",
+                  "Four",
+                  "Ten"
+                ],
+                "answer": 1,
+                "explain": "The catalogue and Juniper’s sketch show eight equal arms."
+              },
+              {
+                "q": "What did the note beneath the plinth say?",
+                "options": [
+                  "MEET AT THE RINK",
+                  "CASE BY THE SLEIGH",
+                  "CHECK THE TOWER",
+                  "ASK THE PONY"
+                ],
+                "answer": 1,
+                "explain": "The reverse-cipher message decodes to CASE BY THE SLEIGH."
+              },
+              {
+                "q": "Who saw Juniper carrying a covered case towards the yard?",
+                "options": [
+                  "Pip",
+                  "Nella",
+                  "Mara",
+                  "Odo"
+                ],
+                "answer": 2,
+                "explain": "Mara saw the covered case on its way towards the sleigh yard."
+              },
+              {
+                "q": "Which contestant’s mitten has six equal arms and a central dot?",
+                "options": [
+                  "Juniper",
+                  "Pip",
+                  "Bramble",
+                  "Mara"
+                ],
+                "answer": 1,
+                "explain": "Pip’s mitten bears the six-arm pattern with a central dot."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Chime of Eight Arms",
+          "kind": "sequence",
+          "story": "Odo has arranged glass chimes in a ring to imitate a snowflake’s repeating arms. The last note sounds suspiciously like a kettle asking to be put down.",
+          "instructions": "Listen to the growing chime pattern, then repeat it in the same order. Each round adds a note; take turns calling or tapping the sequence.",
+          "winText": "Repeat the pattern through 5 rounds.",
+          "scale2": "Play 3 rounds with a shorter starting pattern.",
+          "scale6": "Play 6 rounds; rotate who repeats each round and keep the timer brisk.",
+          "meterReward": 12,
+          "why": "Repeating Odo’s snowflake-like chime gives the friends a chance to listen closely to a pattern built from sound.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The pattern evidence narrows the important object to Juniper’s eight-armed, hollow-centred engraving. Odo remembers a covered case passing towards the sleigh yard at dusk, and Bramble remembers a metallic clink from inside it.",
+      "twist": "A warm draft fogs every loft window at once. When it clears, one window bears a perfect eight-armed frost pattern—and, in the corner, the faint shape of a pony’s nose.",
+      "vote": {
+        "question": "What is the best next step?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check the judge’s sleigh yard",
+            "outcome": "The group follows the case trail and Bramble’s memory without accusing anyone of anything.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Odo to inspect the lantern route",
+            "outcome": "Odo sketches a clever route and adds several unnecessary ladder details.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Declare the frost pattern the culprit",
+            "outcome": "The window is asked to return the trophy; it remains chilly and uncooperative.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Case in the Sleigh",
+      "zone": "forest",
+      "locationName": "Pinebell Sleigh Yard",
+      "ambience": "morning",
+      "event": "The sleigh yard sits among snow-laden pines, where lanterns swing over neat stacks of blankets and straw. Juniper opens the judge’s sleigh and finds a long case tucked beneath the scorecards; a bright silver edge glints through a crack, and everyone goes very quiet except Bramble, who snorts as if to say, “Told you.”",
+      "recap": "The friends narrowed their attention to the trophy’s eight-armed engraving and heard that a covered case had made its way towards the sleigh yard. Bramble remembered a metallic clink, while a frost pattern in the loft offered an amusing bit of decoration.",
+      "goal": "Search the sleigh yard, compare the stories about the case, and trace its route through the snowy lanes.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dig for the Silver Tag",
+          "kind": "dig",
+          "story": "Before opening the case, Juniper wants the inventory tag that slipped into the snow beside the sleigh. The yard’s fresh powder hides the little silver marker among harmless pinecone bumps.",
+          "instructions": "Tap snow tiles on the grid to uncover the tag. Avoid the hidden packed-ice patches; they cost a turn but are not dangerous.",
+          "winText": "Find the silver tag beneath the snow.",
+          "scale2": "Use a 5×5 grid with fewer hazards.",
+          "scale6": "Use a 7×7 grid and 10 hazards; let players call out separate search areas.",
+          "meterReward": 10,
+          "why": "Finding the silver inventory tag gives Juniper and the friends a useful way to identify what belongs with the case.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "tag",
+            "treasureName": "Silver inventory tag",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Story Doesn’t Fit",
+          "kind": "fib",
+          "story": "Everyone gives an account of how the case reached the sleigh. Juniper listens with her hands folded, while Pip is already preparing a dramatic reenactment involving a blanket. Nella, warming her hands on a cocoa urn, mentions that Pip hurried past her market stall well before dusk.",
+          "instructions": "Read each suspect’s statement and identify the single lie. Use the earlier clues about who saw the case and what was heard inside it.",
+          "winText": "Spot the one account that the earlier clues contradict.",
+          "scale2": "Use three statements and reveal one supporting clue.",
+          "scale6": "Keep all four statements; split into two detective teams and compare evidence.",
+          "meterReward": 14,
+          "why": "Comparing each account with earlier observations helps the friends sort out which story does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Juniper Vale",
+                "statement": "I carried a covered case towards the sleigh yard after packing scorecards; I did not realise the trophy was inside.",
+                "isLie": false
+              },
+              {
+                "name": "Mara Frostbell",
+                "statement": "I saw Juniper take a long covered case towards the yard before dusk.",
+                "isLie": false
+              },
+              {
+                "name": "Bramble",
+                "statement": "I heard a metallic clink when the covered case was loaded into the sleigh.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Tallow",
+                "statement": "I never saw Juniper with any case, and I was in the hall all evening.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Mara saw Juniper carrying the case towards the yard, and the note pointed to a case by the sleigh. Pip claims to have been in the hall all evening, but Nella saw Pip leave for the market before dusk; Pip is covering up the borrowed display ribbon, not the trophy. Juniper’s explanation fits the clues: the trophy was packed by mistake."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Snowy Lane Connection",
+          "kind": "route",
+          "story": "The case is here, but the inventory tag shows the sleigh’s route was briefly rerouted through the village lanes. Odo spreads a route board over a crate, pinning its corners with four very patient pinecones.",
+          "instructions": "Rotate or slide the tiles to link the Contest Hall to the Judge’s Sleigh.",
+          "winText": "Connect Frostglass Contest Hall to Juniper’s Sleigh.",
+          "scale2": "Use a 4×4 route and give more time for tile turns.",
+          "scale6": "Use a 6×6 route and let two teams plan alternate paths before choosing one.",
+          "meterReward": 12,
+          "why": "Tracing the snowy lane connection helps the friends piece together how the case travelled from the contest hall to the sleigh.",
+          "data": {
+            "gridSize": 5,
+            "from": "Frostglass Contest Hall",
+            "to": "Juniper’s Sleigh"
+          }
+        }
+      ],
+      "clue": "The silver tag fits the case, the route leads from the contest hall to Juniper’s sleigh, and the evidence confirms the trophy was packed by mistake with the scorecards. Pip’s lie concerned being in the hall, not taking the trophy.",
+      "twist": "Juniper opens the case: the silver trophy is safe beneath a stack of scorecards. It has acquired a paper moustache, a woolly scarf, and a note reading “PLEASE DO NOT POLISH UNTIL AFTER COCOA.”",
+      "vote": {
+        "question": "How should the group handle the discovery?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Return the trophy to the hall and invite Pip to explain the joke",
+            "outcome": "Pip admits to the moustache and borrowed ribbon, then offers to help polish the trophy after cocoa.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Juniper make a new packing checklist",
+            "outcome": "Juniper creates a checklist with only three items and still numbers them.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give Bramble the honorary sleigh marshal badge",
+            "outcome": "Bramble wears the badge on the scarf and looks deeply pleased.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Snowflake Counting Contest",
+      "zone": "hall",
+      "locationName": "Frostglass Christmas Festival Hall",
+      "ambience": "aurora",
+      "event": "Aurora light ripples over Frostglass Hall as friends crowd beneath pine garlands, the restored trophy shining on its velvet cushion. Cocoa steams in mismatched mugs, the windows glitter with frost, and Juniper announces that the contest will begin as soon as everyone stops trying to wear the trophy as a hat.",
+      "recap": "In the sleigh yard, the friends connected the case to the contest hall and confirmed that the trophy had been packed by mistake with the scorecards. Juniper opened the case to find the trophy safe, dressed with a paper moustache and scarf.",
+      "goal": "Open the Christmas contest with a song, create a snowflake design, and raise a toast with the friends.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Contestants’ Snowflake Song",
+          "kind": "rhythm",
+          "story": "Pip leads a celebratory chant to open the award ceremony, with a tune that sounds like mittens clapping in a cheerful snowstorm. The trophy’s little plinth chime waits for the final beat.",
+          "instructions": "Tap along with the named song’s beat. Keep time through the full chant; the group needs to hit the required number of beats together.",
+          "winText": "Hit at least 10 of the 12 beats.",
+          "scale2": "Use 8 beats and a slower tempo.",
+          "scale6": "Use all 12 beats; split into two tapping groups and keep the tempo lively.",
+          "meterReward": 14,
+          "why": "Pip’s celebratory chant brings everyone together to mark the contest’s festive return.",
+          "data": {
+            "song": "Eight Arms Around the Hearth",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Draw a Winning Snowflake",
+          "kind": "sketch",
+          "story": "Every friend gets a chance to contribute a final snowflake design to the festival board. Mara offers a pencil; Pip offers three pencils and a flourish.",
+          "instructions": "Draw a snowflake for the contest. The judge looks for six to eight clear arms, a visible centre, and a distinct repeating pattern.",
+          "winText": "Draw a design with a visible centre, repeating arms, and a clear snowflake silhouette.",
+          "scale2": "Judge the group’s single shared sketch, with no time pressure.",
+          "scale6": "Let two teams sketch designs, then pin both on the board for the village to admire.",
+          "meterReward": 12,
+          "why": "A shared snowflake design lets the friends put their own creativity at the heart of the celebration.",
+          "data": {
+            "subject": "A distinctive Christmas snowflake design",
+            "features": [
+              "A clear snowflake silhouette with six or eight arms",
+              "A visible central point or small central shape",
+              "Repeating, balanced details on the arms",
+              "A unique detail that makes the design memorable"
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Toast to the Winning Snowflake",
+          "kind": "pitch",
+          "story": "Before the award is presented, Juniper invites everyone to explain why their chosen design belongs beside the trophy. Nella passes around cocoa, including the mug she has secretly relabelled three times.",
+          "instructions": "In 8+ words, toast a snowflake design and the friends behind the contest: warm, a standout reason, a festive close.",
+          "winText": "Deliver a friendly toast that names a design feature, celebrates the group, and ends with a cheerful Christmas wish.",
+          "scale2": "Write one shared toast together, with extra time to polish it.",
+          "scale6": "Have each player contribute a line, then read the combined toast aloud.",
+          "meterReward": 14,
+          "why": "A toast gives the friends a warm moment to celebrate their design and the teamwork that brought them here.",
+          "data": {
+            "prompt": "Give a short award-ceremony toast explaining why the winning snowflake deserves the trophy and celebrating the friends who found it.",
+            "criteria": "A warm, festive toast of at least 8 words; mention a distinctive snowflake feature, the friends’ teamwork, and a cheerful Christmas celebration.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "The silver trophy is safely returned to its cushion. The final contest is about the friends’ designs and shared effort, not who came closest to guessing the mishap.",
+      "twist": "Juniper awards the trophy to the village’s favourite snowflake design, then gives everyone a tiny paper moustache badge for “distinguished service to the plinth.” Bramble receives an honorary scarf and immediately attempts to eat the badge.",
+      "vote": {
+        "question": "What should the group do after the awards?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share cocoa and take a group portrait",
+            "outcome": "Everyone crowds beneath the aurora-lit windows; the trophy is held upright, mostly.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Hang the winning snowflake in the hall",
+            "outcome": "The design joins the garlands, where its shadow makes a second, even tinier snowflake.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hold one last paper-moustache parade",
+            "outcome": "Pip leads a dignified march that lasts eleven seconds before everyone giggles.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthglow and at least 8 Frost Clues, the trophy is returned and the Snowflake Counting Contest opens in time for the Christmas celebration. The friends award the prize, share cocoa beneath the frosted windows, and keep the paper moustache as an official contest tradition.",
+    "softLoseText": "If Hearthglow falls below 70 or the group gathers fewer than 8 Frost Clues, Juniper still finds the trophy in the sleigh case before the feast. The contest becomes a relaxed, friendly exhibition instead of a scored competition; nobody minds, and the trophy gets to enjoy a very long cocoa break."
+  },
+  "rewards": [
+    "Paper-Moustache Plinth Badge",
+    "Aurora Snowflake Trail",
+    "Hearthglass Contest Scarf",
+    "Silver Eight-Arm Trophy Emote"
+  ]
+}

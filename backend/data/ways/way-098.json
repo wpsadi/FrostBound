@@ -1,0 +1,794 @@
+{
+  "id": 98,
+  "title": "The Hidden Room in the Chalet",
+  "theme": "dark",
+  "tagline": "Old friends, one impossible floor plan, and a wall that knocks back.",
+  "setting": {
+    "name": "Mothglass Chalet",
+    "description": "A steep-roofed timber chalet tucked into the fir-dark mountains, rented by five friends for a Christmas gathering. Frost feathers the windowpanes; lanterns sway on the porch; inside, cocoa steam curls past a floor plan that shows a room no one can find."
+  },
+  "hook": "The five friends arrive at Mothglass Chalet with a basket of oranges, a stack of board games, and exactly five guest keys—then discover the displayed floor plan has a sixth room. At midnight, something knocks from inside the bedroom wall: three times, a pause, then twice. The chalet’s owner, Orla Venn, has vanished, but careful measurements suggest she may be very close indeed. Find the hidden room, solve its gentle enchantment, and bring Orla out in time for the Christmas feast.",
+  "premise": {
+    "who": "You and your friends have rented Mothglass Chalet for a Christmas gathering, arriving with oranges, board games, and five guest keys. Frosted windows, swinging porch lanterns, and a floor plan with one room too many make unpacking unusually interesting.",
+    "stakes": "If you cannot make sense of the chalet’s oddities, your Christmas feast may be delayed—and someone who should be sharing it could remain out of reach. The house is eerie, but its mysteries are gentle, and there is time to help.",
+    "goal": "Over five days, compare the chalet’s plan with its rooms, measurements, and curious signals until you can open the way to its hidden space. Then make sure the Christmas gathering ends around a warm, welcoming table."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10172E",
+    "accent": "#53658F",
+    "glow": "#71E6D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once each day, your little lantern can reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a nudge before a puzzle gets too chilly.",
+      "storyRole": "You’re the Lamplighter, the friend who carries a steady little lantern and knows when to coax a detail out of the gloom. That knack matters in a chalet where the light swings and the walls seem to keep their own counsel."
+    },
+    {
+      "id": "parlor-host",
+      "name": "Parlour Host",
+      "ability": "Once each day, your warm welcome earns the group three extra NPC questions.",
+      "abilityKind": "chatter",
+      "emoji": "🫖",
+      "bestFor": "Friends who enjoy chatting with every curious local.",
+      "storyRole": "You’re the Parlour Host, the friend who can make a stranger feel welcome before the kettle finishes its whistle. Your easy conversation helps the group gather local perspectives without turning Christmas into an interrogation."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, call a cosy cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who remember that a pause can be part of the plan.",
+      "storyRole": "You’re the Cocoa Keeper, the friend who knows a pause can be as useful as a plan. When frost, puzzles, and midnight knocks pile up, you remember to warm the group’s hands and spirits."
+    },
+    {
+      "id": "memory-keeper",
+      "name": "Memory Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Friends who collect details and spot patterns later.",
+      "storyRole": "You’re the Memory Keeper, the friend who notices small details and keeps them from drifting away like fog. Your notes and snapshots help the group compare what the chalet shows them from one day to the next."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell-Ringer",
+      "ability": "Once each day, double the Hearthlight reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear and a steady tapping finger.",
+      "storyRole": "You’re the Bell-Ringer, the friend with a good ear and a finger that taps out a beat on any convenient tabletop. That steady rhythm may come in handy when the chalet starts speaking in knocks and chimes."
+    },
+    {
+      "id": "attic-scout",
+      "name": "Attic Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Friends who like searching every corner and checking the clock.",
+      "storyRole": "You’re the Attic Scout, the friend who checks rafters, trunks, and suspiciously tidy corners. Your patience for searching matters in a steep-roofed chalet full of old paper, quilts, and shadows."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "orla-venn",
+      "name": "Orla Venn",
+      "title": "Chalet Owner and Retired Toymaker",
+      "personality": "Gentle, clever, and fond of making a mystery out of ordinary things; currently hidden in the enchanted room and safe.",
+      "speechStyle": "Speaks in warm riddles and apologises to furniture when bumping into it.",
+      "knowledge": "Designed the chalet’s concealed room as a quiet reading nook; knows how its old knock-and-response latch works.",
+      "secret": "She entered the room to retrieve her late partner’s songbook, and an old spring-latch clicked shut behind her. She is awake, safe, and has been knocking for help.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Chalet owner and retired toymaker Orla Venn greets visitors with warm riddles and apologises to furniture when she bumps it. You know her as the host of your Christmas stay at Mothglass Chalet.",
+      "wants": "Orla hopes the chalet feels welcoming and that everyone can enjoy a peaceful, well-fed Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#596A8D",
+        "secondary": "#C9B8A2",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "marek-bellweather",
+      "name": "Marek Bellweather",
+      "title": "Caretaker",
+      "personality": "Practical, fussy about drafts, secretly delighted by a good puzzle.",
+      "speechStyle": "Counts aloud, then says, “That’s the sensible number.”",
+      "knowledge": "Found the floor plan years ago and knows the wall behind the bedrooms is thicker than it should be.",
+      "secret": "He hid the caretaker’s note behind the plan because he thought it would make a fun arrival puzzle, not realising Orla was trapped.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Caretaker Marek Bellweather counts things aloud, then declares, “That’s the sensible number.” He is on hand at Mothglass Chalet to help you settle into your Christmas stay.",
+      "wants": "Marek wants the chalet snug and orderly, with no drafts sneaking into the Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#8B5A48",
+        "secondary": "#D6C7A2",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tilda-quill",
+      "name": "Tilda Quill",
+      "title": "Local Archivist",
+      "personality": "Dramatic, observant, and theatrical about every creak.",
+      "speechStyle": "Whispers “for the record” before stating the obvious.",
+      "knowledge": "Has old chalet measurements and knows the original floor plan marks a narrow service passage.",
+      "secret": "She borrowed an old plan for her archive exhibit and returned it with a corner folded; she is embarrassed, but did not hide Orla.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Local Archivist Tilda Quill whispers “for the record” before stating the obvious, as if every creak deserves a footnote. You can ask her about the chalet’s history during your Christmas visit.",
+      "wants": "Tilda wants to preserve the local stories and make her Christmas archive work worthy of a dramatic whisper.",
+      "look": {
+        "kind": "human",
+        "primary": "#6B4E82",
+        "secondary": "#E1D3C1",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Marek’s Sled Dog",
+      "personality": "Cheerful, nosy, and devoted to warm mittens.",
+      "speechStyle": "Communicates in snorts, tail thumps, and very judgmental head tilts.",
+      "knowledge": "Pawprints in the snow show someone walked from the chalet wall to the attic window and back; Pip knows the trail is old, not fresh.",
+      "secret": "Pip once buried Marek’s measuring tape and still considers this an excellent joke.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Marek’s sled dog Pip communicates with snorts, tail thumps, and a head tilt of startling judgment. You’ll find this cheerful, mitten-loving companion with Marek around the chalet.",
+      "wants": "Pip wants warm mittens, friendly company, and the occasional treat during the Christmas bustle.",
+      "look": {
+        "kind": "animal",
+        "primary": "#A8754C",
+        "secondary": "#F0E5D1",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    },
+    {
+      "id": "sella-nix",
+      "name": "Sella Nix",
+      "title": "Night Baker",
+      "personality": "Kind, sharp-eyed, and always carrying a biscuit for emergencies.",
+      "speechStyle": "Ends serious observations with “and that’s before the ginger snaps.”",
+      "knowledge": "Heard the wall’s three-knock, pause, two-knock pattern while delivering a late tray; says it sounded deliberate, not like pipes.",
+      "secret": "She left a tray of ginger snaps on the porch and blames the missing one on “a highly organised mouse.”",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Night Baker Sella Nix keeps a biscuit handy for emergencies and ends serious observations with “and that’s before the ginger snaps.” Her baking rounds pass your chalet just as the first trays cool.",
+      "wants": "Sella wants everyone to have something warm and sweet to share this Christmas, preferably before the ginger snaps run out.",
+      "look": {
+        "kind": "human",
+        "primary": "#B95756",
+        "secondary": "#E8D8BD",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "eren-vale",
+      "name": "Eren Vale",
+      "title": "Mountain Surveyor",
+      "personality": "Patient, exact, and unexpectedly sentimental about old buildings.",
+      "speechStyle": "Uses careful measurements and calls every mistake “a charming approximation.”",
+      "knowledge": "Can help compare the chalet’s exterior walls with the interior rooms; the unexplained width belongs behind the bedroom corridor.",
+      "secret": "He once measured the chalet but kept his notes private because he hoped to publish a local-building guide.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Mountain Surveyor Eren Vale measures carefully and calls every mistake “a charming approximation.” You can turn to him for a surveyor’s perspective while you explore the chalet and its surroundings.",
+      "wants": "Eren hopes to understand the old mountain buildings better and keep the Christmas visit safe and comfortable.",
+      "look": {
+        "kind": "human",
+        "primary": "#406D70",
+        "secondary": "#D6D0C2",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Moth in the Mittens",
+    "pranks": [
+      "Turns one guest’s mitten inside out and leaves a tiny paper moth inside.",
+      "Makes the cocoa spoons appear to be holding a serious meeting around the sugar bowl.",
+      "Adds a paper crown to the portrait of the chalet’s sternest-looking coat hook."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Sixth Room",
+      "zone": "cottage",
+      "locationName": "Mothglass Chalet Entry Hall",
+      "ambience": "dusk",
+      "event": "Snow whispers against the chalet windows as the five friends stamp their boots on the entry mat. Five brass keys hang beneath five name tags, but the framed floor plan shows six rooms—and one is drawn beyond the north bedroom wall. The kettle gives a single, thoughtful whistle, as if it has noticed too.",
+      "goal": "Inspect the entry hall’s plan and keys, arrange the listed rooms, and decipher the caretaker’s note.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Five Keys and a Missing Room",
+          "kind": "hidden",
+          "story": "The entry hall is a jumble of damp scarves, travel bags, and lantern glow. Find the displayed plan, the five guest keys, and the little details that suggest the chalet was prepared for exactly five friends.",
+          "instructions": "Search the cluttered room and tap each named object you spot.",
+          "winText": "Find the floor plan, all five guest keys, and enough other listed objects to meet the required total.",
+          "scale2": "Use the extra highlight and a longer timer; the required finds stay the same.",
+          "scale6": "Split into two search teams, add a few harmless clutter objects, and use a shorter timer.",
+          "meterReward": 10,
+          "why": "The crowded entry hall holds the plan and guest keys that first make the chalet’s layout seem impossible.",
+          "data": {
+            "room": "Mothglass Chalet entry hall",
+            "items": [
+              {
+                "name": "framed floor plan",
+                "asset": "map"
+              },
+              {
+                "name": "guest key one",
+                "asset": "key"
+              },
+              {
+                "name": "guest key two",
+                "asset": "key"
+              },
+              {
+                "name": "guest key three",
+                "asset": "key"
+              },
+              {
+                "name": "guest key four",
+                "asset": "key"
+              },
+              {
+                "name": "guest key five",
+                "asset": "key"
+              },
+              {
+                "name": "caretaker’s note",
+                "asset": "note"
+              },
+              {
+                "name": "brass lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "wool scarf",
+                "asset": "scarf"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Room by Room",
+          "kind": "sort",
+          "story": "The floor plan is smudged with cocoa and the inked rooms have been cut into movable labels. Put them in the order the plan says they run from the front door towards the back wall.",
+          "instructions": "Drag the room labels into plan order: entry, parlour, kitchen, north bedroom, attic stair.",
+          "winText": "Place every room label in the plan’s front-to-back order.",
+          "scale2": "Fix Entry in place and allow extra time to discuss the sequence.",
+          "scale6": "Split the labels between teammates; the timer is shorter, but everyone can call out the order.",
+          "meterReward": 8,
+          "why": "Putting the plan’s rooms in order lets you compare its tidy labels with the space it leaves unexplained.",
+          "data": {
+            "prompt": "Arrange the rooms from front to back as the floor plan labels them: Entry, Parlour, Kitchen, North Bedroom, Attic Stair. The narrow unlabelled strip beyond the North Bedroom wall is not a room label.",
+            "items": [
+              "Entry",
+              "Parlour",
+              "Kitchen",
+              "North Bedroom",
+              "Attic Stair"
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Caretaker’s Cipher",
+          "kind": "cipher",
+          "story": "Behind the impossible plan, the friends find a folded note in Marek’s tidy handwriting. Its message is scrambled, though a faint ring of candle wax frames the word WALLS.",
+          "instructions": "Decode the message with the cipher clue, then enter the plaintext.",
+          "winText": "Decode Marek’s folded note.",
+          "scale2": "Reveal one extra letter and allow extra time.",
+          "scale6": "Pairs work on separate words, then combine answers; use a shorter timer.",
+          "meterReward": 12,
+          "why": "The caretaker’s folded note may offer a useful way to think about the chalet’s peculiar layout.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "WALLS KEEP SECRETS",
+            "hint": "Read each word from its last letter to its first."
+          }
+        }
+      ],
+      "clue": "The floor plan and the caretaker’s note agree: the north wall hides a space, and the note says, “WALLS KEEP SECRETS.” Collect one Glimmer Clue token.",
+      "twist": "As the friends turn out the entry lamps, three soft knocks sound from the north bedroom wall. A pause. Then two more. From the coat rack, Marek’s spare scarf slides gently to the floor, though no one is near it.",
+      "vote": {
+        "question": "What should the friends do before settling in for the night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take turns listening beside the bedroom wall",
+            "outcome": "The group keeps watch together and learns the strange sound is rhythmic, not a settling beam.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Marek for the old building plans",
+            "outcome": "Marek agrees to look for the survey notes after breakfast and brings everyone another blanket.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a very serious spoon-dowsing ceremony with the cocoa spoons",
+            "outcome": "The spoons point firmly at the biscuit tin, but the group laughs hard enough to warm the hall.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Three, Pause, Two",
+      "zone": "cottage",
+      "locationName": "The Bedroom Corridor at Midnight",
+      "ambience": "night",
+      "event": "At midnight the corridor is blue with moonlight, and the wallpaper’s painted snowflakes seem to drift whenever the lantern swings. The knocking comes again—three, a pause, two—and a cold little breath of fog curls from the seam behind the coat pegs. Nobody is frightened enough to stop holding their mug with both hands.",
+      "recap": "The entry plan showed a room beyond the north bedroom wall, and the caretaker’s note spoke of walls keeping secrets. As the lamps went out, the wall answered with three knocks, a pause, and two more.",
+      "goal": "Study the corridor’s knocks, frost, and whisper to understand what the house is trying to communicate.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Knock, Pause, Knock",
+          "kind": "rhythm",
+          "story": "The wall repeats its strange little message through the dark corridor. Listen for the rhythm, then tap it back before the next gust rattles the window latch.",
+          "instructions": "Tap three knocks, a pause, then two knocks, in time with the beat.",
+          "winText": "Tap at least 6 of the 8 beats accurately, including the pause between the three knocks and the final two.",
+          "scale2": "Use a slower tempo and a wider timing window.",
+          "scale6": "Two teams alternate the pattern at a quicker tempo.",
+          "meterReward": 10,
+          "why": "Repeating the corridor’s odd beat lets the group listen closely to a signal that does not sound like random settling.",
+          "data": {
+            "song": "Three, pause, two — wall’s reply",
+            "beats": 8,
+            "required": 6,
+            "bpm": 84
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Fresh Prints in the Frost",
+          "kind": "count",
+          "story": "A thin frost has appeared on the wallpaper, where tiny mitten prints gleam between painted snowflakes. Count only the real prints; the decorative flakes are trying very hard to be helpful.",
+          "instructions": "Count the fresh mitten prints. Ignore the snowflake decorations.",
+          "winText": "The group’s count matches the real mitten prints on the wallpaper.",
+          "scale2": "Keep the scene visible longer and brighten the print outlines.",
+          "scale6": "Assign each teammate a section, then combine counts before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "The frost’s small marks give you something concrete to inspect in a corridor full of shifting shadows.",
+          "data": {
+            "asset": "mitten",
+            "decoy": "snowflake",
+            "question": "How many fresh mitten prints appear on the wallpaper?",
+            "answer": 9
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Wall’s Whisper",
+          "kind": "riddle",
+          "story": "A whisper slides along the plaster, soft as a page turning by itself. It asks a riddle in a voice that sounds very much like someone trying not to wake the house.",
+          "instructions": "Type the answer to the wall’s riddle. Accepted spelling variants count.",
+          "winText": "Name the thing the wall’s whisper describes.",
+          "scale2": "Show the hint sooner and allow extra time to type.",
+          "scale6": "Let everyone propose an answer before the group submits one.",
+          "meterReward": 10,
+          "why": "The wall’s riddle invites you to connect its whisper with the chalet’s familiar objects and sounds.",
+          "data": {
+            "riddle": "I have a face but never frown, two hands that never clap. I tell you when the cocoa’s done, yet never take a nap. What am I?",
+            "answer": "clock",
+            "accept": [
+              "clock",
+              "the clock",
+              "clocks",
+              "timepiece"
+            ],
+            "hint": "Look at the round thing in the entry hall that Marek checks before every meal."
+          }
+        }
+      ],
+      "clue": "The mitten prints are fresh but harmless, and the wall’s riddle points to a clock. The knocking is a signal: three, pause, two—not random settling. Collect one Glimmer Clue token.",
+      "twist": "A second answer comes from inside the wall: two gentle taps, then a muffled thump that sounds suspiciously like someone dropping a book. The corridor clock ticks backward for one minute, then gives a sheepish chime and resumes.",
+      "vote": {
+        "question": "How should the friends answer the wall tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Repeat three knocks, pause, then two",
+            "outcome": "The wall answers with two hopeful taps, as if someone heard and understood.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Leave a note and a biscuit by the seam",
+            "outcome": "By morning the note is gone and the biscuit has one neat bite missing.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Challenge the wall to a knock-off",
+            "outcome": "The friends lose spectacularly to the plaster, but the echo makes everyone giggle.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Missing Measure",
+      "zone": "forest",
+      "locationName": "Firshadow Trail Behind the Chalet",
+      "ambience": "fog",
+      "event": "Morning fog wraps the firs in soft grey scarves, and the friends pace the chalet’s outside walls with Eren’s measuring cord. Their footprints make a crooked loop around the snowbank; Pip follows, stops at the north foundation, and sits on the exact spot where the cord comes up short. The dog looks pleased with this contribution.",
+      "recap": "The friends identified the wall’s repeated knock and found fresh mitten prints in the frosted corridor. The wall answered their attention with more gentle taps, while the chalet clock briefly lost its sense of direction.",
+      "goal": "Compare the chalet’s outer route and wall lengths with its rooms, and investigate the snowy foundation.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Trace the Hidden Wall",
+          "kind": "route",
+          "story": "Eren marks the chalet’s corners on a snowy route map, but the fog has blurred the path between them. Connect the marked corners to trace the north wall behind the missing room.",
+          "instructions": "Rotate or slide the tiles to link the west porch to the north foundation marker.",
+          "winText": "Connect West Porch to North Foundation in one continuous path that follows the marked chalet corners.",
+          "scale2": "Begin with two path tiles already aligned and allow extra time.",
+          "scale6": "Split the map between teammates, then check that the two halves join; use a shorter timer.",
+          "meterReward": 12,
+          "why": "Tracing the chalet’s corners through the fog gives the group a clearer view of its outside shape.",
+          "data": {
+            "gridSize": 4,
+            "from": "West Porch",
+            "to": "North Foundation"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Walls That Add Up",
+          "kind": "match",
+          "story": "The exterior measurements look tidy until Eren compares them with the rooms inside. Pair each wall length with the interior room it can account for, and see which stretch refuses to fit.",
+          "instructions": "Drag each measured wall to its matching room, using the lengths given.",
+          "winText": "Match every measured wall to the room span it accounts for, and spot the stretch that does not add up.",
+          "scale2": "Show the West-to-Parlour pair as an example and allow more time.",
+          "scale6": "Split the four pairs among teammates and use a shorter timer.",
+          "meterReward": 10,
+          "why": "Matching measurements to rooms helps explain why the chalet’s interior and exterior do not quite agree.",
+          "data": {
+            "theme": "Chalet wall lengths to interior spans",
+            "pairs": [
+              {
+                "a": "West wall: 6 m",
+                "b": "Parlour: 6 m"
+              },
+              {
+                "a": "South wall: 4 m",
+                "b": "Entry: 4 m"
+              },
+              {
+                "a": "East wall: 5 m",
+                "b": "Kitchen: 5 m"
+              },
+              {
+                "a": "North wall: 11 m",
+                "b": "Bedroom and attic stair combined: 9 m"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Brass Rod",
+          "kind": "dig",
+          "story": "A brass glint peeks from the snow beside the north foundation, where the measurements leave a two-metre gap. Clear away the drift carefully; the buried object gives a tiny, bright hum whenever the lantern swings towards it.",
+          "instructions": "Tap snow tiles to find the brass measuring rod. Avoid the marked icy patches.",
+          "winText": "Find the measuring rod in the snow without uncovering too many icy hazards.",
+          "scale2": "Reveal one safe tile and allow extra taps.",
+          "scale6": "Split the grid into sections, but each team shares a smaller tap budget.",
+          "meterReward": 14,
+          "why": "The glint by the north foundation offers a chance to examine the place where the measurements come up short.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "compass",
+            "treasureName": "brass measuring rod",
+            "hazards": 5
+          }
+        }
+      ],
+      "clue": "The north wall is two metres longer than its rooms account for. Eren’s measurements, the old plan, and the buried brass rod all point to a concealed space behind the bedroom corridor. Collect one Glimmer Clue token.",
+      "twist": "Pip trots away with the measuring cord, then drops it neatly at the attic stair. It is tied in a bow. A faint knock answers from somewhere above the friends’ heads.",
+      "vote": {
+        "question": "Where should the friends investigate next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check the attic notebook for the wall’s mechanism",
+            "outcome": "The group follows the knock upward and finds a notebook with a list of bell chimes.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Eren to redraw the measurements",
+            "outcome": "Eren makes a beautiful diagram with a tiny drawing of Pip in the margin.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Pip lead the expedition, cord and all",
+            "outcome": "Pip leads them in a triumphant circle around the chalet and receives a biscuit.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Bookcase That Hums",
+      "zone": "tower",
+      "locationName": "Mothglass Chalet Attic Eaves",
+      "ambience": "dusk",
+      "event": "Under the steep roof, the attic smells of cedar, candle smoke, and old paper; frost clings to the little round window like lace. Orla’s notebook sits open beside a row of mismatched books, its page marked with five bell symbols and a careful drawing of the north bedroom wall. One bookcase spine gives a tiny shiver when the friends say her name.",
+      "recap": "Measurements around the chalet left part of the north wall unaccounted for, and the friends uncovered a brass measuring rod in the snow. A knock then sounded above them, sending the investigation towards the attic.",
+      "goal": "Use the attic notebook and passage to prepare a careful way to approach the hidden room.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Notebook’s Bell Pattern",
+          "kind": "sequence",
+          "story": "The attic notebook records a sequence of chimes beside the bookcase diagram. Repeat the growing pattern to learn which spine is the first safe press.",
+          "instructions": "Listen to each growing sequence of attic bells and repeat it in order.",
+          "winText": "Repeat all four growing rounds, beginning with two chimes and finishing with the full pattern.",
+          "scale2": "Start with a shorter pattern and allow more replay time.",
+          "scale6": "Alternate turns for each sequence and add one extra round.",
+          "meterReward": 14,
+          "why": "The notebook’s bell symbols may help you understand how the attic bookcase is meant to be approached.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Notebook or Nonsense?",
+          "kind": "quiz",
+          "story": "The notebook’s margins are crowded with measurements, doodled bells, and one drawing of a mug wearing a hat. Use the evidence the friends have gathered to choose the true answers.",
+          "instructions": "Answer each question from the notebook, the measurements and the earlier knock pattern.",
+          "winText": "Answer at least 3 of the 4 questions correctly.",
+          "scale2": "Remove one incorrect option from each question and allow extra time.",
+          "scale6": "Divide the questions among teammates, then compare answers before submitting.",
+          "meterReward": 12,
+          "why": "Checking the notebook against what the group has already observed helps separate useful records from fanciful margins.",
+          "data": {
+            "questions": [
+              {
+                "q": "What knock pattern has the wall repeated?",
+                "options": [
+                  "Three, pause, two",
+                  "Two, pause, three",
+                  "Four quick knocks",
+                  "One long scrape"
+                ],
+                "answer": 0,
+                "explain": "The group heard three knocks, a pause, then two."
+              },
+              {
+                "q": "How much north wall remains unexplained by the measured rooms?",
+                "options": [
+                  "One metre",
+                  "Two metres",
+                  "Five metres",
+                  "Nine metres"
+                ],
+                "answer": 1,
+                "explain": "The north wall exceeds the accounted-for rooms by two metres."
+              },
+              {
+                "q": "What did the friends uncover in the snow beside the north foundation?",
+                "options": [
+                  "A brass measuring rod",
+                  "A ribbon spool",
+                  "A silver spoon",
+                  "A bell rope"
+                ],
+                "answer": 0,
+                "explain": "The brass measuring rod was dug from the snow beside the north foundation."
+              },
+              {
+                "q": "Which room label lies between the Kitchen and Attic Stair on the plan?",
+                "options": [
+                  "Entry",
+                  "Parlour",
+                  "North Bedroom",
+                  "Market"
+                ],
+                "answer": 2,
+                "explain": "The front-to-back plan places North Bedroom there."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Narrow Attic Passage",
+          "kind": "maze",
+          "story": "Behind a stack of winter quilts, a narrow attic passage winds between trunks and rafters towards a brass lever. The books tremble when the friends step too heavily, so a careful route is best.",
+          "instructions": "Walk the maze to the brass bookcase lever, avoiding unstable stacks.",
+          "winText": "Reach the brass lever at the far end of the attic passage without disturbing the unstable stacks.",
+          "scale2": "Use a smaller maze and one checkpoint.",
+          "scale6": "Use a larger maze; teammates can guide the route, but the timer is shorter.",
+          "meterReward": 14,
+          "why": "Finding a careful route through the narrow eaves brings you closer to the bookcase without disturbing the attic.",
+          "data": {
+            "size": 7,
+            "goalName": "brass bookcase lever",
+            "goalAsset": "gear"
+          }
+        }
+      ],
+      "clue": "The notebook’s bell sequence identifies the bookcase mechanism, and the quiz confirms the unexplained two-metre gap. The lever should open the hidden room without forcing the wall. Collect one Glimmer Clue token.",
+      "twist": "The brass lever turns with a soft click, but the bookcase only shifts an inch. From behind it comes a whisper: “Three, pause, two… please.” A little dust drifts from the seam like the chalet has sighed with relief.",
+      "vote": {
+        "question": "How should the friends prepare to open the hidden room?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Answer the wall’s knock pattern together",
+            "outcome": "The bookcase settles into place, ready for the right knock-and-response.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Bring warm blankets and cocoa to the doorway",
+            "outcome": "The friends prepare a soft landing and a very welcome mug for whoever is inside.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Ask Pip to pull the lever with his teeth",
+            "outcome": "Pip gives the lever a polite lick; the friends wisely take over.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Orla’s Room",
+      "zone": "hall",
+      "locationName": "The Hidden Room and Candlelit Dining Hall",
+      "ambience": "aurora",
+      "event": "The bookcase swings open beneath a ribbon of green aurora light, revealing a small room lined with quilts, old toys, and a little window looking onto the firs. Orla Venn is inside, safe and awake, wrapped in a blanket and holding a songbook; the spring-latch clicked shut when she came in to fetch it. She grins at the friends and says, “I was beginning to suspect the wall was a better host than I am.”",
+      "recap": "The attic notebook and measurements pointed towards a concealed space, and the friends found a lever beside the bookcase. A voice from beyond the seam asked for the familiar knock, so the group prepared to answer with care.",
+      "goal": "Compare the gathered accounts, open the latch with care, and welcome Orla back to the Christmas gathering.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Whose Story Fits?",
+          "kind": "fib",
+          "story": "Three friends explain what they believe happened, but one account contradicts the knocking pattern the group heard. Sort the honest statements from the single lie before opening the final latch.",
+          "instructions": "Find the one lie using earlier evidence.",
+          "winText": "Identify the one account that contradicts the knock pattern you heard.",
+          "scale2": "Highlight the earlier knock pattern and allow extra time.",
+          "scale6": "Have teammates inspect different statements before choosing together.",
+          "meterReward": 12,
+          "why": "Comparing the accounts with the pattern you have heard helps the group judge which story fits the evidence.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marek",
+                "statement": "I hid the caretaker’s note behind the floor plan, but I never went into the wall.",
+                "isLie": false
+              },
+              {
+                "name": "Tilda",
+                "statement": "The wall knocked twice, paused, then three times; that was the pattern I heard.",
+                "isLie": true
+              },
+              {
+                "name": "Eren",
+                "statement": "My measurements leave two metres of north wall unaccounted for.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Tilda’s reversed pattern is the lie: the wall knocked three times, paused, then twice. The mismatch comes from her hearing an echo in the corridor, not from any plan to harm Orla. The other clues show Orla entered the room herself and was caught by its old spring-latch."
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Knock That Opens",
+          "kind": "rhythm",
+          "story": "Orla remembers the old latch’s answer: the hidden room listens for the same little rhythm that carried through the wall. The friends gather around the brass plate while lantern light trembles on its polished edge.",
+          "instructions": "Tap the remembered pattern: three knocks, pause, two knocks, to release the final latch.",
+          "winText": "Tap at least 8 of the 10 beats accurately, including the three knocks, pause, and two-knock response.",
+          "scale2": "Use a slower tempo and a wider timing window.",
+          "scale6": "Two teams alternate the pattern at a quicker tempo.",
+          "meterReward": 16,
+          "why": "The brass plate and remembered rhythm give the friends a careful way to communicate with the hidden room.",
+          "data": {
+            "song": "Orla’s knock-and-response",
+            "beats": 10,
+            "required": 8,
+            "bpm": 90
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Promise by Lamplight",
+          "kind": "pitch",
+          "story": "The door opens fully, and warm air smells of cinnamon, cedar, and the last of Orla’s cocoa. Before she steps out, she asks the friends to promise that this room will remain a quiet nook—and that nobody will make the bookcase perform at parties.",
+          "instructions": "Promise Orla the friends will help her leave safely and welcome her back. Mention care and a festive detail.",
+          "winText": "Write at least 12 words promising a safe exit and a warm welcome for Orla.",
+          "scale2": "The word minimum is 8 words; one friend may write the promise for the group.",
+          "scale6": "Each friend contributes a sentence, and the group submits one shared promise.",
+          "meterReward": 14,
+          "why": "A kind promise helps make the return to the candlelit celebration feel safe and genuinely welcoming.",
+          "data": {
+            "prompt": "Write a warm, reassuring promise to Orla about helping her leave the hidden room safely and welcoming her back to the Christmas celebration.",
+            "criteria": "Must promise a safe, unhurried exit, reassure Orla that she is welcome, and include at least one concrete cosy festive detail such as cocoa, candlelight, quilts, music, or dinner. Keep the tone kind and gently funny.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The pattern, measurements, notebook, and statements resolve the mystery: Orla entered her own hidden reading room, and an old spring-latch trapped her inside. The friends release her safely. Collect the final Glimmer Clue token.",
+      "twist": "The bookcase is propped open with Marek’s scarf, and the five friends escort Orla into the dining hall. Their feast begins beneath swaying lanterns, with cinnamon buns, warm cocoa, and the chalet’s newly discovered room left open for anyone who needs a quiet moment. Orla raises her mug: “To good friends, good measurements, and doors that open from both sides.”",
+      "vote": {
+        "question": "What should the friends do first now that Orla is safely out?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Welcome Orla to the table and share the feast",
+            "outcome": "The friends celebrate together, and Orla tells the story of the chalet’s hidden nook over cocoa.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Make the hidden room a shared reading nook",
+            "outcome": "Everyone helps add quilts, lanterns, and a sign that reads “Knock Three, Pause, Two.”",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Hold a ceremonial trial of the bookcase",
+            "outcome": "The bookcase is acquitted; it receives a tiny paper badge and a strict instruction to stay open.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight and at least 8 Glimmer Clues, the friends solve the hidden-room mystery, free Orla, and celebrate Christmas together in the candlelit dining hall.",
+    "softLoseText": "Even if Hearthlight falls short, the friends still find Orla, open the latch, and share a gentle Christmas feast. The mystery takes longer, the cocoa gets reheated twice, and the bookcase receives a conspicuous “please behave” ribbon."
+  },
+  "rewards": [
+    "Mothglass Lantern Glow: a teal shimmer around the player’s lantern.",
+    "North-Wall Cartographer: a stitched map patch for coats and backpacks.",
+    "Orla’s Bell-Chime: a gentle three-pause-two sound for the shared home space.",
+    "Hidden-Nook Quilt: a soft, star-patterned furniture decoration for the chalet."
+  ]
+}

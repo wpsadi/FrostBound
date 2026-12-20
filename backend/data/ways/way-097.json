@@ -1,0 +1,816 @@
+{
+  "id": 97,
+  "title": "The Last Train of Winter",
+  "theme": "dark",
+  "tagline": "A vanished train crew, a sabotaged line, and one very stubborn season—put the clues together before the last bell rings.",
+  "setting": {
+    "name": "The Frostline",
+    "description": "A little mountain railway links the candlelit village of Brindlewick to Spring Station, a glass-roofed stop tucked beyond a frozen lake. Friends who gathered for Christmas aboard the Frostline’s last train now find the railway wrapped in blue fog, its passengers mysteriously enchanted, and winter refusing to loosen its grip."
+  },
+  "hook": "At Brindlewick’s Christmas gathering, the old Frostline train gives one hollow whistle—and every passenger vanishes from the waiting room, leaving their steaming cocoa cups behind. The train sits beneath a stopped clock, its rails swallowed by snow; a note in the conductor’s ledger says it must reach Spring Station before the final winter bell. Someone has sabotaged the route, and the spell is turning the missing passengers into harmless, glassy snow-statues aboard the train. Find the saboteur, repair the line, and bring everyone home for the party.",
+  "premise": {
+    "who": "You and your friends have gathered for Christmas in candlelit Brindlewick, ready for one last ride on the Frostline. After a hollow whistle leaves the waiting room empty and the cocoa steaming, you set out together to bring the enchanted passengers home.",
+    "stakes": "If the Frostline cannot reach Spring Station before the final winter bell, the passengers may remain harmless snow-statues and winter may keep its hold on the valley. Christmas with your friends is waiting on the other side of the fog.",
+    "goal": "Over five days, follow the railway’s clues, restore its broken route, and reach the signal tower. Help the train arrive at Spring Station so the passengers can be restored and you can celebrate Christmas together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111B3A",
+    "accent": "#644B8F",
+    "glow": "#76F3D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frostline Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter",
+      "ability": "Once each day, your lantern reveals a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like a nudge when a puzzle gets foggy.",
+      "storyRole": "You’re the Lamplighter, the friend who raises a lantern whenever a puzzle gets foggy. Your steady glow helps the group spot a useful detail amid the Frostline’s shifting shadows."
+    },
+    {
+      "id": "platform-friend",
+      "name": "Platform Friend",
+      "ability": "Ask three extra questions of the railway’s townsfolk each day.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Curious players who want to coax every useful detail from an NPC.",
+      "storyRole": "You’re the Platform Friend, the one who always has one more question for railway folk. Your friendly curiosity can coax the small, practical details your group needs for the journey."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who enjoy keeping the whole group’s spirits up.",
+      "storyRole": "You’re the Cocoa Keeper, the friend who knows a warm mug and a kind word can steady a cold platform. You keep the group’s spirits from frosting over when the railway gets eerie."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like collecting and comparing evidence.",
+      "storyRole": "You’re the Clue Curator, the friend who saves the scrap of paper everyone else nearly walks past. Your neat notes help the group compare what the railway has shown you."
+    },
+    {
+      "id": "signal-drummer",
+      "name": "Signal Drummer",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who love timing and pattern games.",
+      "storyRole": "You’re the Signal Drummer, the friend who hears patterns in bells, beats, and clattering wheels. Your sense of rhythm matters when the Frostline needs a steady signal."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching carefully and taking their time.",
+      "storyRole": "You’re the Snowpath Scout, the patient friend who checks every snowy corner before declaring it empty. Your careful eye helps the group search the railway without rushing past a detail."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-vale",
+      "name": "Mara Vale",
+      "title": "Frostline Conductor",
+      "personality": "Steady, kind, and privately delighted by dramatic entrances; has a habit of polishing the same brass button when thinking.",
+      "speechStyle": "Measured sentences, then an abrupt little whistle: “Well. That’s a turn.”",
+      "knowledge": "Knows the timetable, the train’s signal-bell pattern, and that its destination is Spring Station.",
+      "secret": "She borrowed the stationmaster’s spare key to oil a sticky lock and forgot to return it before the journey.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mara Vale conducts the Frostline with measured words and a brass button she polishes when thinking; you know her as the steady voice guiding your Christmas journey.",
+      "wants": "She wants the train to reach Spring Station and the enchanted passengers safely restored.",
+      "look": {
+        "kind": "human",
+        "primary": "#263D60",
+        "secondary": "#D4B77A",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "ivo-pell",
+      "name": "Ivo Pell",
+      "title": "Railway Engineer",
+      "personality": "Inventive and fussy about straight lines; carries a pocketful of bolts and names each wrench.",
+      "speechStyle": "Precise, fast, and full of tiny corrections: “Technically, that’s a very good guess.”",
+      "knowledge": "Knows the rail repair order, the repair supplies needed, and that the damaged switch uses a distinctive crescent emblem.",
+      "secret": "He slipped the stationmaster’s spare key from Mara’s coat (she had borrowed it and forgotten to return it), opened the switch cabinet and scattered coal to stall the train, hoping winter—and the Christmas gathering—would last a little longer; the enchantment grew far beyond what he meant. He only admits this once the evidence is laid out. He is also secretly building a tiny model train for the station’s Christmas display and is embarrassed by its squeaky whistle.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Railway Engineer Ivo Pell keeps a pocketful of bolts and names each wrench; he’s part of the Frostline crew whose repair know-how your friends need on the journey.",
+      "wants": "He wants the railway running smoothly again, preferably with every tool in its proper place.",
+      "look": {
+        "kind": "human",
+        "primary": "#7B523B",
+        "secondary": "#E2D7C4",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "nessa-quill",
+      "name": "Nessa Quill",
+      "title": "Carriage Pianist",
+      "personality": "Romantic, observant, and easily distracted by a good rhyme; leaves little melodies everywhere.",
+      "speechStyle": "Sings the last word of a sentence when she is nervous. “The tracks went quiet… quiet…”",
+      "knowledge": "Knows the passengers’ customary places and can identify the old winter-train chant.",
+      "secret": "She slipped out of the carriage to retrieve a sheet of music blown under a bench, and would rather not admit it.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Nessa Quill is the Frostline’s carriage pianist, often leaving little melodies in her wake; her music brightens the journey for everyone aboard.",
+      "wants": "She hopes the train’s familiar songs and Christmas gathering can bring everyone comfort.",
+      "look": {
+        "kind": "human",
+        "primary": "#674B86",
+        "secondary": "#C4EEF0",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "tobin-wisp",
+      "name": "Tobin Wisp",
+      "title": "Black-Pine Signal Keeper",
+      "personality": "Earnest, jumpy, and incapable of telling a spooky story without apologising to the dark.",
+      "speechStyle": "Whispers loudly: “I don’t want to alarm you, but—oh, sorry, I did.”",
+      "knowledge": "Saw fresh bootprints and a supply sled near the sabotaged track; black coal was scattered beside it.",
+      "secret": "He keeps a pocket-sized collection of oddly shaped pinecones and was in the woods hunting for a star-shaped one.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Black-Pine Signal Keeper Tobin Wisp whispers loudly, then apologises to the dark; he knows the railway woods and is one of the friends you’ll turn to along the route.",
+      "wants": "He wants a safe, clear railway through the woods—and hopes the trees will stop sounding quite so much like trains.",
+      "look": {
+        "kind": "human",
+        "primary": "#476453",
+        "secondary": "#B9D2E5",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "Lake-Railway Magpie",
+      "personality": "A clever magpie who collects shiny things, dislikes being called a crow, and knows the tracks better than most humans.",
+      "speechStyle": "Short declarations, occasional mimicry: “Key! Key! Not mine!”",
+      "knowledge": "Found a brass key near the broken rails and remembers seeing the saboteur carrying coal rather than repair tools.",
+      "secret": "The key was briefly in Pip’s nest, beside a stolen button and a very shiny spoon.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Pip is a clever Lake-Railway Magpie who collects shiny things and objects to being called a crow; the sharp-eyed bird keeps watch over the tracks.",
+      "wants": "Pip wants to keep collecting bright treasures and make sure everyone knows they are not a crow.",
+      "look": {
+        "kind": "animal",
+        "primary": "#26354D",
+        "secondary": "#E6EDF4",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "ona-bellweather",
+      "name": "Ona Bellweather",
+      "title": "Spring Station Keeper",
+      "personality": "Warm and practical, with a soft spot for eerie old railway stories and overfilled pastry tins.",
+      "speechStyle": "Friendly questions and decisive advice: “Right then, who’s hungry, and who’s lying?”",
+      "knowledge": "Knows that the seasonal signal must be rung at the tower lantern; the train’s arrival will restore the passengers and restart the seasons.",
+      "secret": "She has been saving the last batch of ginger biscuits for the Christmas party and has already eaten one.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Spring Station Keeper Ona Bellweather pairs practical advice with a soft spot for eerie railway tales; you’ll find her at the station, likely near an overfilled pastry tin.",
+      "wants": "She wants the station ready for the train and its Christmas visitors, with enough treats to go around.",
+      "look": {
+        "kind": "human",
+        "primary": "#A65C58",
+        "secondary": "#F1D8A6",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Jester",
+    "pranks": [
+      "Moves a player’s cocoa mug a few inches and leaves a tiny paper sign reading “It has migrated south.”",
+      "Tucks a felt snowflake into someone’s hood, where it flutters out during a dramatic clue reveal.",
+      "Rearranges the group’s mittens into a tiny audience facing the clue board."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Whistle With No Passengers",
+      "zone": "hall",
+      "locationName": "Brindlewick’s Snowbound Station",
+      "ambience": "fog",
+      "event": "The station clock hangs at 11:59, its hands furred with frost, while the last train gives a whistle from an empty platform. Cocoa steams in abandoned mugs, and behind the carriage windows, five pale silhouettes sit perfectly still—snow-statues with scarves and worried little expressions. Conductor Mara’s voice crackles through the brass speaking tube: “They’re enchanted, not hurt. We have until the final winter bell.”",
+      "goal": "Find out where the Frostline must go and what the station has left for you to discover.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Stationmaster’s Riddle",
+          "kind": "riddle",
+          "story": "A riddle is scratched into the stationmaster’s frozen desk, just beneath a little doodle of a train wearing a scarf. Its answer names the place the train must reach to turn the seasons again.",
+          "instructions": "Read the riddle and type the answer. The answer is a place, not a person.",
+          "winText": "Solve the riddle by naming the train’s destination.",
+          "scale2": "With two players, the frost thins around the final rhyming line and the answer accepts common spelling variants.",
+          "scale6": "With six players, split into two riddle-reading teams; both can submit a guess, and the group gets one shared hint.",
+          "meterReward": 8,
+          "why": "The frozen desk’s riddle points your friends towards the destination the train needs to reach.",
+          "data": {
+            "riddle": "I wait where winter’s last rails end,\\nWhere glass roofs catch the dawn like gold.\\nReach me, and the seasons mend—\\nWhat station wakes the sleeping cold?",
+            "answer": "spring station",
+            "accept": [
+              "spring station",
+              "the spring station",
+              "spring",
+              "spring stop"
+            ],
+            "hint": "The destination is named for the season that follows winter."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Waiting-Room Keepsakes",
+          "kind": "hidden",
+          "story": "The abandoned waiting room smells of cedar, cold metal, and cocoa that has gone just a little skin-like. Find the five objects the last passengers left behind before the fog swallowed them.",
+          "instructions": "Search the cluttered room and collect the named objects. Ignore the jingle of the empty ticket punch; it is not one of the keepsakes.",
+          "winText": "Find all five hidden objects: a key, a letter, a scarf, a clock, and a bell.",
+          "scale2": "With two players, highlight one extra object and give the search a little more time.",
+          "scale6": "With six players, divide into search pairs; add three harmless decoy objects and shorten the timer slightly.",
+          "meterReward": 7,
+          "why": "The abandoned keepsakes offer a glimpse of the passengers’ last moments in the waiting room.",
+          "data": {
+            "room": "A dim railway waiting room: frost-laced windows, a slatted luggage rack, a toppled umbrella stand, a bench with one spring squeaking, and a ticket counter under a blue lantern. Cocoa steam curls over the sill; a paper snowflake keeps turning though the room is still.",
+            "items": [
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "folded passenger letter",
+                "asset": "letter"
+              },
+              {
+                "name": "blue wool scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "pocket clock",
+                "asset": "clock"
+              },
+              {
+                "name": "small brass bell",
+                "asset": "bell"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Ledger’s Warning",
+          "kind": "cipher",
+          "story": "Mara opens the conductor’s ledger; its pages whisper against one another though no breeze touches them. A message has been scrambled in the margin, written in the engineer’s neat block letters.",
+          "instructions": "Decode the message using the cipher hint, then enter the words. Spaces separate the words.",
+          "winText": "Decode and enter the full warning.",
+          "scale2": "With two players, show the cipher alphabet’s first and last letters as a gentle extra hint.",
+          "scale6": "With six players, split the message into two halves and compare solutions before submitting.",
+          "meterReward": 8,
+          "why": "The ledger’s scrambled warning puts the railway’s urgent destination into words.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE TRAIN MUST REACH SPRING",
+            "hint": "The ledger’s words are written backward, letter by letter."
+          }
+        }
+      ],
+      "clue": "The ledger confirms the train must reach Spring Station. Its passenger list names five people, but the station clock stopped before their disappearance; the enchantment is tied to the railway, not the gathering.",
+      "twist": "The silhouettes behind the carriage glass are unmistakably the missing friends. Frost draws a tiny moustache on one statue’s window reflection, and the figure’s frozen grin seems to answer with a wink.",
+      "vote": {
+        "question": "How should the group prepare for the journey into the black-pine woods?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pack repair tools and warm lanterns",
+            "outcome": "Ivo hands over a sensible tool roll and pretends not to be pleased that you noticed his labels.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to keep the train warm",
+            "outcome": "Mara brews cocoa in the engine cab; the mugs rattle in a cosy, reassuring rhythm.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic farewell for the statues",
+            "outcome": "Everyone gives the glassy passengers a grand bow. Pip bows too, then steals a button.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Coal in the Snow",
+      "zone": "forest",
+      "locationName": "The Black-Pine Railway Woods",
+      "ambience": "blizzard",
+      "event": "Snow gusts between the black pines, hiding the railway until its iron rails gleam through like a grin. A supply sled lies on its side beside the track, its bolts tumbling downhill while suspicious chunks of black coal bounce after them. Tobin whispers, “The woods are making a very convincing train noise,” and the trees promptly creak in perfect imitation.",
+      "recap": "At the snowbound station, the riddle and ledger pointed towards Spring Station, while the waiting room’s keepsakes showed how abruptly the passengers vanished. The silhouettes behind the carriage glass were unmistakably your missing friends.",
+      "goal": "Gather the proper repair supplies and learn what the snowy woods can tell you about the damaged railway.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Ivo’s Repair Kit",
+          "kind": "mix",
+          "story": "An engineer’s note is frozen to a pine trunk, with a neat little diagram and one cocoa ring stamped over the word “supplies.” Choose exactly the items named in the note; the tempting extras will not repair a rail.",
+          "instructions": "Select the correct repair ingredients from the options. Use the clue text to distinguish tools from decoys.",
+          "winText": "Pack exactly the supplies the engineer’s note calls for, and no decoys.",
+          "scale2": "With two players, remove one tempting decoy and reveal the first letter of each correct item.",
+          "scale6": "With six players, split into two supply teams; add two extra decoys and require agreement before locking in.",
+          "meterReward": 9,
+          "why": "Ivo’s frozen note lays out what the repair crew needs to work on the railway.",
+          "data": {
+            "prompt": "Engineer’s note: “Bring the iron bolts to fasten the joint, a lantern to see the marks, and the rail wrench to turn the switch. Coal is not a tool, however dramatically it rolls.”",
+            "clue": "The note names three useful supplies: one fastener, one light, and one tool for turning the switch.",
+            "ingredients": [
+              {
+                "name": "iron bolts",
+                "asset": "gear",
+                "correct": true
+              },
+              {
+                "name": "lantern",
+                "asset": "lantern",
+                "correct": true
+              },
+              {
+                "name": "rail wrench",
+                "asset": "key",
+                "correct": true
+              },
+              {
+                "name": "black coal",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "ginger biscuit",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "wool mitten",
+                "asset": "mitten",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Bolts and Black Coal",
+          "kind": "catch",
+          "story": "The sabotaged sled is spilling its load down the slope, and every bouncing bolt makes a sound like a tiny, offended bell. Catch the useful iron bolts before the coal chunks thud into the snowbank.",
+          "instructions": "Catch the iron bolts as they fall and avoid the black coal chunks. Reach the target before the timer ends.",
+          "winText": "Catch 12 bolts in 45 seconds without collecting coal.",
+          "scale2": "With two players, slow the fall and extend the timer by 15 seconds.",
+          "scale6": "With six players, split into two catching lanes; raise the target to 18 bolts and shorten the timer by 5 seconds.",
+          "meterReward": 10,
+          "why": "The tumbling sled load threatens to bury useful supplies beneath the snow.",
+          "data": {
+            "catchItem": "gear",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "What the Woods Remember",
+          "kind": "quiz",
+          "story": "Tobin’s lantern throws long shadows across the ledger copy and the fresh bootprints he spotted beside the overturned sled. The woods seem to hold their breath while the group sorts fact from fog.",
+          "instructions": "Answer the multiple-choice questions using the ledger, Ivo’s note, and what Tobin saw. Pick one answer for each.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "With two players, give each question 10 extra seconds and reveal one wrong option after the first choice.",
+          "scale6": "With six players, answer in two teams; each team may discuss but gets one shared submission per question.",
+          "meterReward": 10,
+          "why": "The ledger, repair note, and tracks give your group a way to separate facts from the woods’ unsettling echoes.",
+          "data": {
+            "questions": [
+              {
+                "q": "What destination is named in the ledger?",
+                "options": [
+                  "Winter Market",
+                  "Spring Station",
+                  "Black-Pine Depot",
+                  "The Lake Platform"
+                ],
+                "answer": 1,
+                "explain": "The ledger says the train must reach Spring Station."
+              },
+              {
+                "q": "Which item is not a repair supply named in Ivo’s note?",
+                "options": [
+                  "Iron bolts",
+                  "A lantern",
+                  "A rail wrench",
+                  "Black coal"
+                ],
+                "answer": 3,
+                "explain": "The note explicitly says coal is not a tool."
+              },
+              {
+                "q": "What was scattered beside the supply sled?",
+                "options": [
+                  "Black coal",
+                  "Blue berries",
+                  "Glass beads",
+                  "Ginger biscuits"
+                ],
+                "answer": 0,
+                "explain": "The sled left black coal chunks beside the track."
+              },
+              {
+                "q": "What did Tobin report seeing near the track?",
+                "options": [
+                  "Fresh bootprints",
+                  "A flock of geese",
+                  "A broken clock hand",
+                  "A trail of feathers"
+                ],
+                "answer": 0,
+                "explain": "Tobin saw fresh bootprints in the snow."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The coal is fresh and deliberately scattered; bootprints lead from the sabotaged supply sled towards the lake crossing. The correct repair kit is bolts, a lantern, and a rail wrench—someone wanted useful supplies buried under a theatrical mess. Tobin snaps a photograph of the bootprints before the snow can fill them.",
+      "twist": "A coal chunk rolls to Mara’s boot and reveals a stamped brass key beneath it. Pip swoops down, snatches the key, then immediately drops it into a mitten as if nothing happened.",
+      "vote": {
+        "question": "What should the friends do with the recovered station key?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it on the shared clue board",
+            "outcome": "The key is pinned beside the ledger copy, where everyone can inspect its unusual crescent-shaped tooth.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Let Mara carry it under watch",
+            "outcome": "Mara accepts it with a solemn nod, then asks whether anyone has seen her other glove.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Give it to Pip for safekeeping",
+            "outcome": "Pip hides it in a nest of pinecones. The group finds it immediately; Pip looks deeply impressed.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Crossing Under Glass",
+      "zone": "lake",
+      "locationName": "The Frozen Lake Crossing",
+      "ambience": "aurora",
+      "event": "The lake shines beneath the aurora, green and violet light sliding over broken rails visible under the clear ice. Ivo kneels beside a switch housing, wiping frost off a crescent-shaped mark, while the train waits at the western shore with its lamps blinking patiently. A muffled knock answers from beneath the carriage windows: the passengers are still there, still safe, and very keen to be less statue-shaped.",
+      "recap": "In the Black-Pine Railway Woods, your group sorted repair supplies from decoys and followed the snowy trail of coal and bootprints towards the lake. A brass key turned up beneath the coal, and Pip briefly claimed it before dropping it into a mitten.",
+      "goal": "Make a safe crossing over the frozen lake and prepare the damaged switch for repair.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Bridge the Broken Rails",
+          "kind": "route",
+          "story": "The crossing’s path tiles have been scattered across the ice, and the train needs one continuous route from the western approach to the far-side junction. The aurora makes every rail edge glow, though one tile seems determined to point at a snowbank.",
+          "instructions": "Rotate or slide the tiles to link the western shore entrance to the far-side rail junction.",
+          "winText": "Connect the western approach to the far-side rail junction.",
+          "scale2": "With two players, start with one row correctly aligned and provide a longer solve timer.",
+          "scale6": "With six players, divide the grid into two halves; each half-team aligns its tiles, then join the routes under a shorter timer.",
+          "meterReward": 13,
+          "why": "The train needs a continuous path across the broken rails to reach the far-side junction.",
+          "data": {
+            "gridSize": 5,
+            "from": "western shore approach",
+            "to": "far-side rail junction"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Draw the Crescent Switch",
+          "kind": "sketch",
+          "story": "Ivo describes the missing switch emblem while sketching it in the air with a wrench. The right drawing will let the repair crew identify the safe lever without touching the other, very tempting lever marked “probably fine.”",
+          "instructions": "Draw the rail-switch emblem for the AI judge. Include the crescent shape, two short rail lines beneath it, and a small central bolt.",
+          "winText": "Draw a clear crescent above two parallel rail lines, with a bolt mark in the middle.",
+          "scale2": "With two players, show a faint outline to trace and allow a second drawing attempt.",
+          "scale6": "With six players, split into two sketch teams; compare their drawings and submit the clearer one.",
+          "meterReward": 10,
+          "why": "The switch’s crescent emblem can help the repair crew identify the right part of the crossing.",
+          "data": {
+            "subject": "A railway switch emblem",
+            "features": [
+              "A crescent moon shape",
+              "Two short parallel rail lines beneath the crescent",
+              "A small central bolt or dot",
+              "A clear, simple emblem that reads as a rail switch"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Four Steps to a Sound Track",
+          "kind": "sort",
+          "story": "Ivo lays out the repair procedure on a slate, each step written in chalk that squeaks like a mouse in a scarf. The sequence matters: a rail cannot be fastened before it is in place.",
+          "instructions": "Order the repairs: nothing aligns under snow, a rail goes in before it’s fastened, and switches are tested once the track is sound.",
+          "winText": "Put the four repair steps in Ivo’s working order.",
+          "scale2": "With two players, the first step is fixed in place and the remaining three can be rearranged.",
+          "scale6": "With six players, split into two teams to order the steps; use a shorter timer for the final group decision.",
+          "meterReward": 8,
+          "why": "Ivo’s repair order matters because each step must be ready before the next can be done.",
+          "data": {
+            "prompt": "Put the steps in Ivo’s repair order: each step must be ready before the next one can be done.",
+            "items": [
+              "Clear the snow",
+              "Align the rails",
+              "Fasten the bolts",
+              "Test the switch"
+            ]
+          }
+        }
+      ],
+      "clue": "The crescent emblem matches the switch housing, and the repair steps are clear. The recovered key fits the stationmaster’s lock; its crescent-shaped tooth matches the mark on the switch cabinet. Someone with access to the station’s spare key could have opened it.",
+      "twist": "The repaired rail gives a bright little chime. Aboard the waiting train, a snow-statue passenger raises one hand and leaves a perfect palm-print on the inside of the window. It melts instantly into a tiny heart.",
+      "vote": {
+        "question": "Who should hold the key while the group investigates the passengers’ alibis?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it with the group’s clue keeper",
+            "outcome": "The key stays visible on the shared board, beside the crescent switch mark.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to explain her spare key",
+            "outcome": "Mara admits she borrowed it to oil a lock and forgot to return it—then it went missing from her coat pocket before departure.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Ask Pip to guard it",
+            "outcome": "Pip guards the key with great dignity and one eye closed. The key remains where it was.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Carriage of Uneasy Stories",
+      "zone": "hall",
+      "locationName": "The Last Train’s Dim Passenger Carriage",
+      "ambience": "night",
+      "event": "Inside the carriage, candlelight shivers over empty seats and frost flowers on the windows. Nessa’s music sheet lies beneath a bench, Ivo’s little model train squeaks in a luggage rack, and a neat row of muddy bootprints stops beside the stationmaster’s key cabinet. The passengers’ voices drift from the glass in soft, sleepy whispers: “Find the one story that cannot fit.”",
+      "recap": "At the frozen lake, your friends connected the crossing, identified the crescent switch emblem, and set out the repair steps. A passenger left a tiny heart on the inside of a frosted window, and the station key’s crescent-shaped tooth matched the switch cabinet mark.",
+      "goal": "Compare the railway friends’ accounts with the clues you have gathered and decide how to move forward.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "One Story Rings False",
+          "kind": "fib",
+          "story": "Four railway friends give statements about the night the track was sabotaged. The earlier clues make one claim impossible: compare their words with the station key, the coal, and the track marks.",
+          "instructions": "Read all four statements and identify the single lie. Exactly one statement is false; the others can fit the clues.",
+          "winText": "Choose the one statement the station-key evidence disproves.",
+          "scale2": "With two players, highlight the statement mentioning the station key and allow extra time to compare it with the clues.",
+          "scale6": "With six players, split into two evidence teams and require both teams to agree before submitting.",
+          "meterReward": 12,
+          "why": "The different accounts need to be weighed against what your group has learned about the railway.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Vale",
+                "statement": "I borrowed the spare station key and forgot to return it. It vanished from my coat pocket at the station—and the only person who touched my coat was Ivo, hanging it up for me.",
+                "isLie": false
+              },
+              {
+                "name": "Ivo Pell",
+                "statement": "I never borrowed or used the station key that night.",
+                "isLie": true
+              },
+              {
+                "name": "Nessa Quill",
+                "statement": "I stepped out for my music sheet, but I was away from the carriage only a minute.",
+                "isLie": false
+              },
+              {
+                "name": "Tobin Wisp",
+                "statement": "I saw coal beside the track and fresh bootprints leading back towards the train.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Ivo’s claim that he never borrowed the key conflicts with Mara’s account and the crescent-marked switch cabinet the key fits. The key opened the cabinet; the coal and bootprints place the saboteur at the track. Ivo admits he slipped the key from Mara’s coat and used it, intending to delay the train."
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Found Beside the Track",
+          "kind": "match",
+          "story": "The carriage floor is scattered with small personal items collected near the damaged rail. Match each passenger to the item that uniquely belongs to them, using the clues and their known habits.",
+          "instructions": "Drag each person to their matching item. Each item has exactly one owner; use the story clues to make the matches.",
+          "winText": "Match each railway friend to the belonging that is unmistakably theirs.",
+          "scale2": "With two players, reveal one correct pair and leave the other three to solve.",
+          "scale6": "With six players, give each pair of players one owner to solve, then combine the matches.",
+          "meterReward": 9,
+          "why": "The carriage’s scattered belongings connect the railway friends with familiar personal items.",
+          "data": {
+            "theme": "Passengers and their personal railway-side belongings",
+            "pairs": [
+              {
+                "a": "Mara Vale, who polishes her uniform",
+                "b": "A brass coat button"
+              },
+              {
+                "a": "Ivo Pell, the engineer who names his tools",
+                "b": "A small gear from a model train"
+              },
+              {
+                "a": "Nessa Quill, the carriage pianist",
+                "b": "A folded sheet of music"
+              },
+              {
+                "a": "Tobin Wisp, the signal keeper who collects pinecones",
+                "b": "A star-shaped pinecone"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Bootprints on the Carriage Floor",
+          "kind": "count",
+          "story": "Tobin pins up his photograph of the bootprints at the sabotaged track, then lays a strip of carriage carpet beside it, complete with muddy prints and one tiny, suspiciously artistic zigzag. Count the prints that match the saboteur’s boot tread; the zigzag is just Pip’s idea of decoration.",
+          "instructions": "Count the muddy bootprints in the scene. Ignore the painted pawprint decoys.",
+          "winText": "Report the exact number of muddy bootprints.",
+          "scale2": "With two players, briefly highlight the boot tread pattern and extend the viewing time.",
+          "scale6": "With six players, split the scene into two halves; each team counts its half and adds the totals, with a shorter timer.",
+          "meterReward": 8,
+          "why": "The muddy tread marks on the carriage floor may help your group make sense of the railway’s tracks.",
+          "data": {
+            "asset": "boot",
+            "decoy": "pawprint",
+            "question": "How many muddy bootprints match the railway boot tread?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "Ivo admits he borrowed the station key and used it to open the switch cabinet. He did not mean to trap his friends forever: he thought that if the train could not arrive, winter would stay long enough for the Christmas gathering he feared would end too soon. The enchantment took his panicked sabotage farther than he intended.",
+      "twist": "Ivo gives up the coal pouch and the passengers’ frozen window reflections brighten. “I was trying to keep one perfect night,” he says. “I made a very bad railway-shaped choice.” Mara puts a reassuring hand on his shoulder; the train’s whistle answers softly.",
+      "vote": {
+        "question": "How should the friends respond to Ivo’s confession?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Ivo help repair the line and make amends",
+            "outcome": "Ivo joins the repair crew, labels every tool, and writes “DO NOT SABOTAGE” on the toolbox lid.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to supervise the repair work",
+            "outcome": "Mara agrees and gives Ivo the gentlest possible look that still says “I am watching you.”",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Make him conduct a one-minute apology poem",
+            "outcome": "Ivo rhymes “switch” with “sandwich” and insists it counts. The group laughs, and he joins the repair crew anyway.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Signal That Turns the Seasons",
+      "zone": "tower",
+      "locationName": "The High Signal Tower Above Spring Station",
+      "ambience": "aurora",
+      "event": "Dawn gathers beyond the tower windows, pale gold against the last blue shadows, while the repaired train glides towards Spring Station below. The five enchanted passengers shimmer behind the glass, their scarf ends stirring as if a warm breeze has found them. Ivo stands beside the signal lantern with a toolbox and a deep breath: “I’d like to fix what I broke—and then celebrate, if that’s all right.”",
+      "recap": "Inside the dim passenger carriage, your friends compared the railway crew’s stories with the clues from the route and sorted familiar belongings from the carriage floor. Ivo admitted he had borrowed the station key and used it on the switch cabinet, then joined the effort to make amends.",
+      "goal": "Reach the signal lantern and guide the Frostline through its final approach to Spring Station.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Arrival Bell Pattern",
+          "kind": "sequence",
+          "story": "Mara taps out the old arrival signal on the tower’s hanging bells. The pattern will guide the train through the final fog and gently break the harmless spell holding its passengers still.",
+          "instructions": "Listen to the growing bell pattern, then repeat it in the same order. Each round adds a note.",
+          "winText": "Repeat the full pattern through all four rounds.",
+          "scale2": "With two players, use three rounds and play each pattern slightly more slowly.",
+          "scale6": "With six players, split into two bell teams; each team repeats alternating rounds, with a brisker final tempo.",
+          "meterReward": 15,
+          "why": "The arrival bells carry a familiar signal through the last stretch of fog.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Keep the Train’s Heartbeat",
+          "kind": "rhythm",
+          "story": "The old winter-train chant is painted on the tower’s wall, its letters wobbling where frost has crept between the stones. Tap along so the engine can keep a steady pace through the last stretch.",
+          "instructions": "Tap in time with the chant’s beat. Keep the rhythm as it plays and meet the required number of accurate beats.",
+          "winText": "Hit at least 10 of the 12 beats.",
+          "scale2": "With two players, reduce the tempo and allow two extra beats of timing tolerance.",
+          "scale6": "With six players, split into two rhythm teams; require 9 accurate beats out of 12 and shorten the countdown slightly.",
+          "meterReward": 12,
+          "why": "A steady train rhythm can help the Frostline keep its pace towards the station.",
+          "data": {
+            "song": "The Frostline’s Last Whistle",
+            "beats": 12,
+            "required": 10,
+            "bpm": 100
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Through the Signal-Tower Maze",
+          "kind": "maze",
+          "story": "The signal lantern sits at the tower’s top, beyond a maze of narrow stairs, frosted landings, and doors that open onto entirely unhelpful broom closets. Guide Mara up to the lantern and set the final signal.",
+          "instructions": "Walk through the tower maze to reach the signal lantern. Follow the open passages and avoid turning back into sealed stairwells.",
+          "winText": "Reach the signal lantern at the top of the tower.",
+          "scale2": "With two players, remove a dead-end passage and give the team more time to find the route.",
+          "scale6": "With six players, split into two navigation teams; add a few extra turns and use a shorter timer.",
+          "meterReward": 15,
+          "why": "The signal lantern waits at the top of the tower, where the final signal can be set.",
+          "data": {
+            "size": 7,
+            "goalName": "signal lantern",
+            "goalAsset": "lantern"
+          }
+        }
+      ],
+      "clue": "The arrival bell pattern, winter-train chant, and signal lantern complete the route’s old safety sequence. When the lantern is lit, the train reaches Spring Station; the spell will release the passengers and let the seasons turn normally again.",
+      "twist": "The bell rings once, clean and bright. The snow-statues soften into the five missing friends, who tumble out of the carriage in a confused knot of scarves and apologies. Ivo starts the train’s whistle again—this time on purpose—and the first warm breeze of spring steals his hat.",
+      "vote": {
+        "question": "How should the friends celebrate the rescued passengers and the turning seasons?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold a Christmas feast at Spring Station",
+            "outcome": "Everyone shares cocoa, ginger biscuits, and stories beneath the glass roof as the first thaw sparkles outside.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Take one gentle ride through the newly open valley",
+            "outcome": "The Frostline rolls past snowdrops and pine trees; Pip rides on the luggage rack and claims it was a railway inspection.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Stage an extremely serious group portrait",
+            "outcome": "The photographer asks everyone to look solemn; the reunited passengers immediately grin, and the picture becomes the party invitation.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthlight, the Frostline reaches Spring Station with the rescued friends aboard. The signal lantern shines, the snow-statues become themselves again, and winter gives way in its proper time. Everyone celebrates Christmas together beneath the station’s glass roof, with cocoa, ginger biscuits, and Ivo’s now non-sabotaged model train making one proud, squeaky lap.",
+    "softLoseText": "If Hearthlight is below 70, the train arrives a little late and the thaw takes its time. The passengers are still restored, safe, and reunited; the Christmas gathering simply moves indoors around the stove while friends take turns telling the story of the world’s most confusing railway delay."
+  },
+  "rewards": [
+    "Frostline Friend scarf cosmetic",
+    "Aurora Signal lantern trail",
+    "Tiny Squeaky Model Train shoulder companion",
+    "Spring Station group portrait frame"
+  ]
+}

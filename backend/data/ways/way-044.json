@@ -1,0 +1,804 @@
+{
+  "id": 44,
+  "title": "The Sleepy Reindeer Games",
+  "theme": "light",
+  "tagline": "A dash of oats, a chorus of chimes, and six very determined coaches can save the village’s friendliest winter tradition.",
+  "setting": {
+    "name": "Pinewhistle Village",
+    "description": "A snug mountain village where Christmas means friends gathering to share food, songs, and the annual Reindeer Games. Lanterns glow along snow-soft streets; the reindeer athletes nap in a stable beside the lodge, while market stalls smell of cinnamon, hay, and hot apple cider."
+  },
+  "hook": "The morning before the Reindeer Games, every athlete is curled up in the straw, snoring in a different rhythm—one gives a tiny trumpet-like toot at the end of every breath. Their energy oats have been tampered with, but nobody is hurt, and the Games can still happen if the friends find the clean feed and get the team ready. Market clues point to a deliberate mix-up, though the reason is more embarrassing than sinister. By the final day, the reindeer will be racing, the friends will be coaching, and one cheerful culprit will have to admit exactly what went wrong.",
+  "premise": {
+    "who": "You and your friends gather in Pinewhistle Village for Christmas and its annual Reindeer Games, where lantern-lit streets, hot apple cider, and a stable full of snoring athletes promise a cosy holiday together.",
+    "stakes": "The reindeer are safe, but their energy oats have been tampered with. If you cannot find the clean feed and help the team get ready, the village’s friendliest winter tradition may be delayed or miss its festive spark.",
+    "goal": "Over five days, follow the market clues, recover the clean feed, and help the reindeer prepare at their own pace. Then coach the Games together and keep Christmas warm, welcoming, and full of cheer."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#DCEAF0",
+    "accent": "#B83A32",
+    "glow": "#F2C66D"
+  },
+  "meter": {
+    "name": "Team Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Jingle Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-lookout",
+      "name": "Lantern Lookout",
+      "ability": "Once each day, your lantern reveals a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like spotting details and nudging a puzzle along.",
+      "storyRole": "You’re the group’s detail-spotter, happiest when a lantern beam catches something everyone else missed. Your knack helps your friends keep moving when a puzzle needs a little nudge."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Once each day, ask three extra questions of the village’s NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who love interviewing everyone and catching their little tells.",
+      "storyRole": "You’re the friendly question-asker who can turn a quick stop at a stall into a proper chat. Your curiosity helps your friends hear the villagers’ perspectives as you investigate."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Team Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that a warm drink and a deep breath can help.",
+      "storyRole": "You’re the friend who knows a warm drink and a deep breath can rescue any chilly afternoon. Your cosy breaks help everyone keep their spirits up through the search."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like keeping the group’s discoveries tidy and visible.",
+      "storyRole": "You’re the group’s keeper of tidy notes, quick sketches, and details worth remembering. Your knack makes it easier for your friends to compare what they discover along the way."
+    },
+    {
+      "id": "chime-captain",
+      "name": "Chime Captain",
+      "ability": "Double your Team Cheer reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with quick fingers, a good ear, and a fondness for a dramatic flourish.",
+      "storyRole": "You’re the rhythm-loving friend with a sharp ear and a flair for a dramatic flourish. Your musical knack comes in handy when the reindeer need to practise together."
+    },
+    {
+      "id": "trail-scout",
+      "name": "Trail Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who like searching every corner and keeping an eye on the clock.",
+      "storyRole": "You’re the friend who checks every corner and still remembers which way the path turns. Your careful eye helps the group search thoroughly and stay on schedule."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-mallow",
+      "name": "Mara Mallow",
+      "title": "Stable Keeper",
+      "personality": "Warm, practical, and unflappable; carries a pocketful of apple slices for emergencies of every size.",
+      "speechStyle": "Calls everyone “dear heart” and speaks in calm, tidy sentences.",
+      "knowledge": "The reindeer are drowsy but perfectly well. Their feed smells of chamomile, and the stable’s brass lantern was moved before dawn.",
+      "secret": "She secretly knits tiny wool socks for the reindeer’s hooves, though she insists they are “strictly for muddy days.”",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Apple slices peek from Mara Mallow’s pockets, ready for emergencies of every size; as the stable keeper, she welcomes you and your friends into the reindeer’s straw-scented home.",
+      "wants": "She wants the drowsy team to be comfortable and Christmas preparations to stay calm and practical.",
+      "look": {
+        "kind": "human",
+        "primary": "#B83A32",
+        "secondary": "#E8C98B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-tallow",
+      "name": "Pip Tallow",
+      "title": "Herb Stallholder",
+      "personality": "Fast-talking, theatrical, and proud of knowing every plant by its smell.",
+      "speechStyle": "Begins most remarks with “Aha!” and ends them with a wink.",
+      "knowledge": "Sold chamomile to a customer who said they were making bedtime biscuits; the bundle was wrapped in green paper with a crooked gold star.",
+      "secret": "He has been trying to grow peppermint in a teacup and keeps insisting the tiny leaves are “a forest in progress.”",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "“Aha!” Pip Tallow begins, usually ending with a wink; the fast-talking herb stallholder knows you and your friends from the market, where every plant gets a sniff-test.",
+      "wants": "He wants his herb stall to have a lively Christmas market and hopes the villagers appreciate his plant knowledge.",
+      "look": {
+        "kind": "human",
+        "primary": "#56815A",
+        "secondary": "#F1D184",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nella-nib",
+      "name": "Nella Nib",
+      "title": "Feed Merchant",
+      "personality": "Precise and brisk, with a soft spot for anything fluffy.",
+      "speechStyle": "Counts things aloud under her breath; says “There, properly labelled” when satisfied.",
+      "knowledge": "Sold the clean energy oats to someone who asked for a small sack and a route to the old woodland feed shed. Her receipt shows the sack was paid for, not stolen.",
+      "secret": "She is saving for a blue ribbon to put on her pet goat’s Sunday collar.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At her feed stall, Nella Nib counts under her breath before declaring, “There, properly labelled”; she knows you and your friends as fellow visitors to the busy village market.",
+      "wants": "She wants the feed orders and labels to be in good order, with no market confusion during the Christmas rush.",
+      "look": {
+        "kind": "human",
+        "primary": "#537497",
+        "secondary": "#E3D7BC",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "brindle",
+      "name": "Brindle",
+      "title": "Retired Reindeer Coach",
+      "personality": "Boisterous, competitive, and secretly tender-hearted; demonstrates every instruction with a grand leap that is more of a hop.",
+      "speechStyle": "Barks out “Hooves high!” and “No nibbling the finish banner!”",
+      "knowledge": "The Games’ starting chimes were changed last year; this year’s team needs a calm, familiar warm-up. The clean oats are safe in the feed shed.",
+      "secret": "He practises victory speeches in the mirror and always thanks his left boot first.",
+      "knowsFromDay": 4,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Brindle’s grand coaching leaps land more like enthusiastic hops, and his barked “Hooves high!” carries across the rink; you and your friends know him as a retired Reindeer Coach.",
+      "wants": "He wants the team to enjoy a confident, well-practised Games and worries that the warm-up should feel familiar.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8B5A3C",
+        "secondary": "#D9B07A",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    },
+    {
+      "id": "tansy-bellweather",
+      "name": "Tansy Bellweather",
+      "title": "Village Baker",
+      "personality": "Cheerful, nosy in a generous way, and forever dusted with flour.",
+      "speechStyle": "Rhymes by accident, then apologises for it.",
+      "knowledge": "Saw someone carry a small sack towards the woodland trail before sunrise. They stopped to tie a ribbon around it so it would not be confused with the other feed.",
+      "secret": "Her “plain” gingerbread has a secret pinch of black pepper, which she swears makes the icing taste sweeter.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Flour dusts Tansy Bellweather’s nose as readily as her baking, and her accidental rhymes come with an apology; you and your friends know her from the village bakery and market.",
+      "wants": "She wants the Christmas market to be cheerful and hopes everyone has enough treats to share.",
+      "look": {
+        "kind": "human",
+        "primary": "#D08B5B",
+        "secondary": "#F5E4C6",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "wicket",
+      "name": "Wicket",
+      "title": "Stable’s Bell-Ringer",
+      "personality": "A bright-eyed magpie who collects shiny buttons and mimics useful sounds at inconvenient moments.",
+      "speechStyle": "Repeats a short phrase twice, then adds an enthusiastic “krrk!”",
+      "knowledge": "He heard the phrase “quiet oats, quiet start” near the stable, then a door latch click and footsteps heading towards the market.",
+      "secret": "He has hidden three brass buttons in the straw and will return them only for a suitably grand compliment.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": false,
+      "bio": "Bright-eyed Wicket is a magpie who collects shiny buttons and repeats useful phrases twice before an enthusiastic “krrk!”; you and your friends know him as the stable’s bell-ringer.",
+      "wants": "He wants to keep the stable lively, collect appealing buttons, and earn the occasional grand compliment.",
+      "look": {
+        "kind": "animal",
+        "primary": "#202B35",
+        "secondary": "#E5C85E",
+        "accessory": "none",
+        "species": "bird"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "Merry Button",
+    "pranks": [
+      "Tucks a tiny jingle bell into the cocoa-sugar tin so it rings whenever someone reaches for a spoon.",
+      "Replaces one stable sign with a carefully lettered “Nap-athletes: please whisper.”",
+      "Leaves a trail of harmless paper hoofprints that ends at a plate of gingerbread."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Great Stable Snooze",
+      "zone": "cottage",
+      "locationName": "The Hearthside Reindeer Stable",
+      "ambience": "morning",
+      "event": "Frost feathers the stable windows, and the lanterns sway gently above the straw. Inside, the reindeer are asleep in a heap, their snoring forming an almost convincing three-note carol; Mara Mallow holds up an empty feed scoop and says, “Well, dear hearts, I don’t think this is the usual sort of rest day.”",
+      "goal": "Help the sleepy reindeer rest safely, inspect the stable, and prepare a gentle welcome for the team.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Mara’s Gentle Riddle",
+          "kind": "riddle",
+          "story": "Mara has left a verse on the stable door, written between two smudges of oats. Solve it to learn what the team needs before anyone starts leaping about.",
+          "instructions": "Type the answer to the riddle; spelling variants are accepted. The answer is a familiar kind of rest, not a special potion or magic trick.",
+          "winText": "Solve the riddle to learn what the drowsy team needs while the friends investigate.",
+          "scale2": "With two players, Mara offers the first line again and gives extra time to type.",
+          "scale6": "With six players, split into two groups to suggest answers; the group chooses one final answer together.",
+          "meterReward": 8,
+          "why": "Mara’s verse sets a kind, quiet tone for caring for the drowsy athletes before anyone expects them to leap into action.",
+          "data": {
+            "riddle": "I come when the lights grow low,\\nI help tired eyes close slow.\\nI am not a blanket, though I visit your bed—\\nWhat am I, when you rest your head?",
+            "answer": "sleep",
+            "accept": [
+              "sleep",
+              "a nap",
+              "nap",
+              "rest",
+              "slumber"
+            ],
+            "hint": "It is what a tired reindeer might do in a cosy straw bed."
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Stable-Side Search",
+          "kind": "hidden",
+          "story": "The stable is a cosy jumble of hay nets, brushed harnesses, mugs, and blankets. Search the clutter for the items Mara needs to compare the morning’s routine with the odd new snooze.",
+          "instructions": "Find the named objects in the 3D stable; tap each one when you spot it. You need to find at least 5 of the 7 objects.",
+          "winText": "Find at least five objects, including the lantern and the feed tag, to give the friends a useful picture of the stable.",
+          "scale2": "With two players, highlight one extra hidden object and allow more searching time.",
+          "scale6": "With six players, divide the stable into left and right search teams; there are more distractions and a shorter timer.",
+          "meterReward": 10,
+          "why": "A careful look through the stable gives the friends a picture of its ordinary morning routine.",
+          "data": {
+            "room": "A timber stable with frost-laced windows, a slowly swinging lantern, neat hay bales, a steaming mug, and a very untidy saddle rack.",
+            "items": [
+              {
+                "name": "Brass lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "Feed tag",
+                "asset": "tag"
+              },
+              {
+                "name": "Folded blanket",
+                "asset": "scarf"
+              },
+              {
+                "name": "Apple for the team",
+                "asset": "berry"
+              },
+              {
+                "name": "Old stable key",
+                "asset": "key"
+              },
+              {
+                "name": "Wicket’s shiny button",
+                "asset": "button"
+              },
+              {
+                "name": "Pinecone from the doorstep",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "A Pep Talk for Drowsy Champions",
+          "kind": "pitch",
+          "story": "Brindle’s old training bell gives a sleepy little ding, and the reindeer’s ears twitch. The friends have one chance to make the team feel welcome without asking anyone to race before breakfast.",
+          "instructions": "In 8+ words, cheer on the reindeer with encouragement, friendship or a warm-up. Kind, specific words beat shouting.",
+          "winText": "Write an encouraging pep talk that makes the reindeer feel included and ready to try a gentle warm-up.",
+          "scale2": "With two players, write one shared pep talk with extra time to revise it.",
+          "scale6": "With six players, each player adds a line; the team submits the best combined version before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "A patient pep talk lets the reindeer know they belong in the Games whenever they feel ready.",
+          "data": {
+            "prompt": "Write a friendly pep talk inviting the reindeer to join the Games when they feel ready.",
+            "criteria": "Reward encouragement, friendship, patience, and a gentle invitation to practise together. Do not demand that the reindeer race while tired.",
+            "minWords": 8
+          }
+        }
+      ],
+      "clue": "The reindeer are safe, but their feed smells faintly of chamomile. A brass lantern and feed tag were moved before dawn. Collect 2 Jingle Clues: the riddle answer and the stable search point towards an unusual change in their routine.",
+      "twist": "Wicket repeats “quiet oats, quiet start” twice, then drops a tiny green-paper scrap from his beak. Someone seems to have planned a very quiet morning—but Wicket’s habit of stealing shiny things makes him an unreliable messenger.",
+      "vote": {
+        "question": "What should the friends do before the market opens?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to preserve a sample of the oats",
+            "outcome": "Mara seals a scoop in a clean jar, ready for comparison tomorrow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow Wicket’s paper trail to the door",
+            "outcome": "The group finds a green-paper corner, but it sticks to someone’s boot and goes on a little walk of its own.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let the reindeer sleep and prepare a quiet welcome",
+            "outcome": "The reindeer get an undisturbed rest, and the stable feels calmer.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Chamomile at the Market",
+      "zone": "market",
+      "locationName": "Candlewick Village Market",
+      "ambience": "morning",
+      "event": "The market’s striped awnings wear white caps of snow, and every stall sends a ribbon of steam into the cold air. Pip Tallow swears he sold chamomile for biscuits, Nella Nib insists the proper oats went somewhere sensible, and Tansy Bellweather has flour on her nose and a story that begins, “Before dawn, I saw a sack go by…”",
+      "recap": "At the stable, you and your friends found the reindeer safe but unusually sleepy, and the feed had a faint chamomile scent. Wicket repeated a curious phrase and dropped a scrap of green paper, giving the group a reason to ask around the market.",
+      "goal": "Compare the market’s purchases and stories to learn where the clean feed may have gone.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Green Paper, Quiet Oats",
+          "kind": "cipher",
+          "story": "A note found beneath the herb scales is written in a simple letter code. Decode it to learn where to look next.",
+          "instructions": "Decode the message using the hint; spaces stay in place. The answer is a short location clue.",
+          "winText": "Decode the note to learn where the clean oats may be hidden.",
+          "scale2": "With two players, show the first decoded letter and give extra time.",
+          "scale6": "With six players, split the message into halves and compare solutions before submitting one phrase.",
+          "meterReward": 12,
+          "why": "The note beneath the herb scales may point the friends towards the next place to search.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "CHECK OLD SHED",
+            "hint": "Each letter has been shifted three places forward in the alphabet; move each cipher letter three places back."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Stall-to-Sale Matching",
+          "kind": "match",
+          "story": "Nella produces a stack of receipts, while Pip produces a stack of unrelated napkins and calls them “administrative inspiration.” Match each purchase to the stallholder who sold it.",
+          "instructions": "Drag each item to the vendor who sold it, using the vendor descriptions and receipts. Match all six pairs correctly.",
+          "winText": "Match every purchase to its unique seller; the chamomile receipt and the small oat sack are the most important.",
+          "scale2": "With two players, reveal one correct match and allow extra time for the remaining pairs.",
+          "scale6": "With six players, split into pairs and solve separate receipt groups; the full board has extra decoy details and a shorter timer.",
+          "meterReward": 10,
+          "why": "Matching purchases to stalls helps the group sort market records from tempting assumptions.",
+          "data": {
+            "theme": "Market receipts and familiar goods",
+            "pairs": [
+              {
+                "a": "Chamomile bundle",
+                "b": "Pip Tallow’s herb tray"
+              },
+              {
+                "a": "Small clean-oats sack",
+                "b": "Nella Nib’s feed scales"
+              },
+              {
+                "a": "Pepper gingerbread",
+                "b": "Tansy Bellweather’s bakery counter"
+              },
+              {
+                "a": "Blue ribbon spool",
+                "b": "Pip Tallow’s craft-ribbon peg"
+              },
+              {
+                "a": "Apple basket",
+                "b": "Nella Nib’s produce crate"
+              },
+              {
+                "a": "Brass bell polish",
+                "b": "Tansy Bellweather’s little repair shelf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Market Clue Check",
+          "kind": "quiz",
+          "story": "The vendors agree to answer questions, though Pip insists on making a dramatic face after every answer. Pip recalls wrapping his chamomile bundle in green paper with a crooked gold star; Nella waves a paid receipt for one small sack of clean oats; and Tansy remembers the sack heading up the woodland trail towards the old feed shed. Use what the friends have learned to separate a useful clue from a tempting assumption.",
+          "instructions": "Four options per question.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "With two players, remove one incorrect option from each question and allow extra time.",
+          "scale6": "With six players, divide the questions among small groups, then discuss answers together; the timer is shorter.",
+          "meterReward": 12,
+          "why": "Checking the vendors’ details together gives the friends a clearer account of the feed and its journey.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the feed sample smell like?",
+                "options": [
+                  "Chamomile",
+                  "Peppermint",
+                  "Cinnamon",
+                  "Pine smoke"
+                ],
+                "answer": 0,
+                "explain": "Mara noticed the unmistakable sleepy-herb scent."
+              },
+              {
+                "q": "What did the green wrapping have on it?",
+                "options": [
+                  "A blue crescent",
+                  "A crooked gold star",
+                  "A red bell",
+                  "A white pawprint"
+                ],
+                "answer": 1,
+                "explain": "Pip described the green paper with a crooked gold star."
+              },
+              {
+                "q": "How were the clean oats obtained?",
+                "options": [
+                  "They were taken without payment",
+                  "They were sold in a small sack",
+                  "They were traded for gingerbread",
+                  "They were left at the lake"
+                ],
+                "answer": 1,
+                "explain": "Nella’s receipt showed the small sack was paid for."
+              },
+              {
+                "q": "Where did Tansy see a sack being carried?",
+                "options": [
+                  "Towards the old woodland feed shed",
+                  "Into the clock tower",
+                  "Across the frozen lake",
+                  "Behind the bakery oven"
+                ],
+                "answer": 0,
+                "explain": "Tansy saw someone take it towards the woodland trail."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The tampered feed contains chamomile, and the clean energy oats were bought in a small sack and carried towards the old woodland feed shed. Collect 2 Jingle Clues: the cipher and market matches make the shed a fair next stop.",
+      "twist": "Pip produces a green-paper receipt with a crooked gold star and realises it came from his own wrapping roll. “Aha! That proves only that I own paper,” he says, a little too quickly. It is a lead, not a confession.",
+      "vote": {
+        "question": "Who should lead the walk to the old shed?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nella, with her feed ledger",
+            "outcome": "Nella can identify the clean sacks and their weights as soon as the group finds them.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Tansy, following her dawn memory",
+            "outcome": "Tansy remembers the trail turn by a lopsided pine and keeps everyone laughing en route.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Pip, carrying his entire wrapping roll",
+            "outcome": "Pip insists it is evidence; a gust of wind decorates the trail with festive paper.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Woodland Feed Shed",
+      "zone": "forest",
+      "locationName": "Pinecone Bend Trail and the Old Feed Shed",
+      "ambience": "afternoon",
+      "event": "Snow hushes the pine trail, except where a squirrel chatters at the friends for walking too slowly. At the old shed, tags lie scattered in the drift and a neat ribbon knot marks one small stack of feed; inside, the air smells of oats, cedar boards, and the faintest trace of chamomile from a sack left nearby.",
+      "recap": "At Candlewick Village Market, you and your friends learned that chamomile had been sold and that clean oats were bought in a small sack. A decoded note pointed towards the old shed, while a green-paper receipt added a lead without settling the question.",
+      "goal": "Find the clean feed at the woodland shed and bring it safely back towards the stable.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Sacks in Proper Order",
+          "kind": "sort",
+          "story": "Nella’s tags have slipped off several sacks, but each tag still shows its weight. Put the sacks in the order the feed ledger requires.",
+          "instructions": "Sort the sacks from lightest to heaviest using the kilogram weight written on each tag.",
+          "winText": "Place all six sacks in ascending weight order, from the lightest to the heaviest.",
+          "scale2": "With two players, show the lightest sack and allow extra sorting time.",
+          "scale6": "With six players, split into two teams and sort separate sets, then combine them; the timer is shorter.",
+          "meterReward": 10,
+          "why": "Sorting the tagged sacks helps the friends understand the feed stock before they choose what to recover.",
+          "data": {
+            "prompt": "Sort the sacks from lightest to heaviest by the kilogram number on each tag.",
+            "items": [
+              "2 kg apple mash",
+              "4 kg oat mix",
+              "6 kg clean oats",
+              "8 kg hay pellets",
+              "10 kg barley",
+              "12 kg winter grain"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Snow-Tile Cache Search",
+          "kind": "dig",
+          "story": "A drift has swallowed the path to the clean-oats stack, leaving only the shed’s roof and a ribbon tip visible. Dig through the marked snow tiles carefully; a few conceal stubborn pine roots and frozen puddles.",
+          "instructions": "Tap tiles on the 6-by-6 snow grid to find the clean-oats cache. Avoid marked hazards; safe taps glimmer warmer near it.",
+          "winText": "Uncover the clean energy oats before using too many taps on harmless but chilly hazards.",
+          "scale2": "With two players, reveal one safe tile and reduce the number of hazards.",
+          "scale6": "With six players, split the grid into search zones; there are more hazards and less time per zone.",
+          "meterReward": 12,
+          "why": "The snow-covered cache must be searched carefully to uncover the clean oats.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "present",
+            "treasureName": "Clean Energy Oats",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "A Safe Trail Home",
+          "kind": "route",
+          "story": "The clean oats are heavy, and the old trail has windblown branches across it. Connect the cache to the stable by turning the trail pieces into one continuous route.",
+          "instructions": "Rotate or slide the forest tiles. Avoid blocked snowbank tiles.",
+          "winText": "Connect the woodland feed shed to the Hearthside Reindeer Stable so the oats can be delivered safely.",
+          "scale2": "With two players, provide one pre-aligned path tile and extra time.",
+          "scale6": "With six players, assign tile sections to small teams; the grid has extra turns and a shorter timer.",
+          "meterReward": 10,
+          "why": "A continuous safe trail gives the group a practical way to carry the recovered feed home.",
+          "data": {
+            "gridSize": 5,
+            "from": "Old Woodland Feed Shed",
+            "to": "Hearthside Reindeer Stable"
+          }
+        }
+      ],
+      "clue": "The clean oats are recovered, paid for, and marked with Nella’s standard weight tags. The green ribbon was tied as a practical marker so nobody would mistake them for the chamomile-mixed feed. Collect 2 Jingle Clues: the oat cache and its marked route establish that someone meant to substitute the sacks, not spoil them.",
+      "twist": "Inside the shed is a note in careful handwriting: “I only wanted the team to have one slow morning.” It is unsigned, but the letters lean sharply to the right. Brindle reads it aloud and says, “Hooves high! That handwriting has excellent posture.”",
+      "vote": {
+        "question": "What is the kindest next step for the sleepy team?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Offer the clean oats and let Mara set a gentle feeding plan",
+            "outcome": "Mara checks the feed and gives the reindeer a small, safe serving with fresh water.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Tell Brindle to start warm-ups immediately",
+            "outcome": "Brindle gives a stirring speech; the reindeer answer with one synchronised yawn.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Save the recovered sacks for tomorrow’s practice",
+            "outcome": "The team gets another restful evening, and the clean feed is kept dry and secure.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "Warm Hooves, Bright Chimes",
+      "zone": "lake",
+      "locationName": "Silvergleam Frozen Lake Rink",
+      "ambience": "afternoon",
+      "event": "The lake has been cleared into a broad rink, its snowy banks dotted with lanterns that bob in the breeze. The reindeer have eaten their proper oats and are awake enough to argue—politely—over who gets the red practice scarf; Brindle raises a chime and announces, “Hooves high! Today we practise together, not to win.”",
+      "recap": "You and your friends recovered the clean oats at the woodland shed and established that someone had meant to substitute the sacks, not spoil them. An unsigned note asked for one slow morning, but its handwriting was not enough to identify its writer.",
+      "goal": "Help the reindeer regain their confidence with calm signals, a steady warm-up, and cheerful practice.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Chime-Pattern Practice",
+          "kind": "sequence",
+          "story": "Brindle plays a growing pattern on five clear chimes so the reindeer can remember the Games’ starting signal. The team repeats each pattern together, one note at a time.",
+          "instructions": "Repeat the chime pattern in order; each round adds notes. Finish all five for the reindeer’s starting signal.",
+          "winText": "Repeat every growing chime pattern accurately through the final round.",
+          "scale2": "With two players, begin with a two-note pattern and give more replay time between rounds.",
+          "scale6": "With six players, split into two listening teams that alternate rounds; the patterns grow faster.",
+          "meterReward": 15,
+          "why": "Practising the familiar starting chimes helps the team build confidence through a signal they can share.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Reindeer Warm-Up Chant",
+          "kind": "rhythm",
+          "story": "Mara makes up a chant about stretching, sipping water, and not eating the finish banner. The reindeer add a hoofbeat; the friends keep the rhythm steady.",
+          "instructions": "Tap along to the chant, aiming for 10 of its 12 beats. Keep the steady tempo; don’t rush.",
+          "winText": "Hit at least ten beats in time so the whole team can warm up together.",
+          "scale2": "With two players, lower the target to eight hits and give extra time to practise the beat.",
+          "scale6": "With six players, split into two tapping groups; the group target stays high and the timer is shorter.",
+          "meterReward": 12,
+          "why": "A steady chant gives friends and reindeer a simple rhythm for warming up together.",
+          "data": {
+            "song": "Hooves High, Hearts Warm",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Carrots in the Snowfall",
+          "kind": "catch",
+          "story": "A basket tips on a snowy gust, sending carrots tumbling through the air with a few icicles mixed in. The reindeer cheer from the rink edge, very interested in the carrots and not at all interested in the icicles.",
+          "instructions": "Catch carrots, dodge icicles. You have 60 seconds.",
+          "winText": "Catch 12 carrots without collecting the falling icicles.",
+          "scale2": "With two players, reduce the target to 9 carrots and slow the snowfall.",
+          "scale6": "With six players, split into lanes, raise the target to 18 carrots, and shorten the timer.",
+          "meterReward": 12,
+          "why": "Gathering carrots for the waiting team turns practice into a cheerful, cooperative moment.",
+          "data": {
+            "catchItem": "carrot",
+            "avoidItem": "shard",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "Brindle confirms the team responds best to calm, familiar signals, while the proper oats have restored their energy. The note’s handwriting resembles Brindle’s tidy training cards, but that is not proof: several villagers learned the same lettering in school. Collect 2 Jingle Clues for the warm-up successes and the note’s handwriting comparison.",
+      "twist": "Brindle admits the note is his—but explains he wrote it as a reminder to himself after the reindeer’s schedule became too packed. He did not move the feed. He also confesses that he has been practising his victory speech to a mirror, which is how he knows his handwriting leans right.",
+      "vote": {
+        "question": "How should the friends prepare for tomorrow’s Games?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make the reindeer coaches’ partners, not contestants under pressure",
+            "outcome": "The team chooses its own pace, and the friends volunteer as coaches and helpers.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Add a surprise sprint to the schedule",
+            "outcome": "Brindle loves the idea; Mara vetoes it while holding up a very persuasive water bucket.",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Invite the village to cheer from the lantern path",
+            "outcome": "The friends string lanterns along the safe route and make room for spectators.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Games Begin—and the Truth Comes Out",
+      "zone": "hall",
+      "locationName": "Lanternlight Reindeer Games Hall",
+      "ambience": "aurora",
+      "event": "Lanterns turn the grand hall gold, and green aurora light shimmers through its high frosted windows. The reindeer enter at their own pace while the friends take their places as coaches; then Wicket swoops down with a familiar green-paper scrap, and Pip Tallow finally exhales: “Aha. I did it—and I am very sorry.”",
+      "recap": "At Silvergleam Frozen Lake Rink, the reindeer were awake and practising together after receiving proper oats. The note’s handwriting resembled Brindle’s training cards, but he explained that he wrote it as a reminder to himself and had not moved the feed.",
+      "goal": "Coach the reindeer through a friendly Games day and help the group bring its investigation to a considerate close.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Lantern-Path Maze",
+          "kind": "maze",
+          "story": "A friendly maze has been laid out with ribbon gates and lantern markers; no reindeer is rushed, and every turn leads somewhere safe. Guide the team to the finish-line banner, where the friends are waiting with warm apple slices.",
+          "instructions": "Walk the reindeer through the 9-by-9 maze to reach the finish-line banner. Follow open paths and avoid the harmless hay-bale dead ends.",
+          "winText": "Reach the Games’ finish banner together, with every reindeer on the path.",
+          "scale2": "With two players, reveal one connecting corridor and allow extra time.",
+          "scale6": "With six players, split into route-planning and steering teams; the maze has extra branches and a shorter timer.",
+          "meterReward": 15,
+          "why": "Guiding the team through a friendly lantern maze brings the coaches and reindeer together at the finish banner.",
+          "data": {
+            "size": 9,
+            "goalName": "Finish-Line Banner",
+            "goalAsset": "star"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Which Coach Is Bluffing?",
+          "kind": "fib",
+          "story": "Each coach makes a claim about the feed mix-up, and one statement contradicts the clues the friends collected. Listen carefully: this is a chance to solve the mystery kindly, not to embarrass anyone.",
+          "instructions": "Read all four statements; exactly one is false. Use the receipt, the note and earlier clues to catch it.",
+          "winText": "Identify the one coach whose claim contradicts the clues.",
+          "scale2": "With two players, highlight the chamomile receipt clue and allow extra time to discuss the statements.",
+          "scale6": "With six players, split into clue-checking pairs before making one group selection; the timer is shorter.",
+          "meterReward": 15,
+          "why": "Comparing each coach’s statement with the clues gives the friends a chance to resolve the mix-up fairly.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip Tallow",
+                "statement": "I never bought chamomile this week; I only sold it to someone else.",
+                "isLie": true
+              },
+              {
+                "name": "Nella Nib",
+                "statement": "The clean oats were sold in a small sack, and my receipt records the sale.",
+                "isLie": false
+              },
+              {
+                "name": "Brindle",
+                "statement": "I wrote the note asking for one slow morning, but I did not move either feed sack.",
+                "isLie": false
+              },
+              {
+                "name": "Tansy Bellweather",
+                "statement": "I saw a sack being carried towards the woodland feed shed before sunrise.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip bought chamomile and mixed a little into the energy oats, hoping the reindeer would get one unhurried morning before the Games. He wrapped the clean oats in his green paper to keep them separate, then hid them in the old shed; his purchase receipt, the crooked gold star, and the recovered sacks confirm it. Brindle’s note made Pip think the team needed a slow day, but the mix-up went too far. Pip apologises, Mara checks the feed, and the friends forgive him after he promises to label every sack in letters large enough for Wicket to read."
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Bright Emblem for the Team",
+          "kind": "sketch",
+          "story": "The Games’ banner is still blank, so the friends make a team emblem while the reindeer choose their favourite lantern colours. Even Brindle leaves room for the left boot he thanks in every speech.",
+          "instructions": "Draw a team emblem: a reindeer, a lantern, and a friendship sign like linked scarves or joined hoofprints. Keep it simple.",
+          "winText": "Draw an emblem with at least three of the requested features to launch the Games in a spirit of friendship.",
+          "scale2": "With two players, make one shared emblem and allow time to add details together.",
+          "scale6": "With six players, each player contributes one feature to a shared emblem; the drawing timer is shorter.",
+          "meterReward": 15,
+          "why": "Making a shared emblem gives the team a bright symbol of friendship for its Games day.",
+          "data": {
+            "subject": "A cheerful emblem for the Pinewhistle Reindeer Games",
+            "features": [
+              "A reindeer",
+              "A lantern",
+              "A friendship symbol such as linked scarves, joined hoofprints, or a heart",
+              "A festive banner or star"
+            ]
+          }
+        }
+      ],
+      "clue": "Mystery solved: Pip mixed chamomile into the energy oats to give the reindeer a quiet morning, then hid the clean oats at the woodland shed so the Games would not be cancelled. It was a well-meant plan with a badly labelled ending. Collect the final Jingle Clues by spotting the lie and drawing the team emblem.",
+      "twist": "Pip hangs the crooked-star wrapping roll beside the Games’ sign as a reminder to label things clearly. Wicket steals the first ribbon bow, Brindle thanks his left boot, and the reindeer choose a gentle obstacle course with the friends coaching every turn.",
+      "vote": {
+        "question": "How should the friends celebrate the Games’ finish?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Give every reindeer and friend a ribbon, whether they raced or cheered",
+            "outcome": "The hall fills with applause, and every participant leaves with a ribbon and a warm apple slice.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Award a special prize for the silliest snore",
+            "outcome": "The reindeer vote for the trumpet-toothed snorer, who accepts with a very proud yawn.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Let Brindle deliver his full victory speech to the mirror",
+            "outcome": "Brindle gives the speech to the mirror, then turns it around so everyone can join the applause.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The reindeer choose a joyful, low-pressure Games, with the friends coaching, cheering, and sharing the finish line. The proper oats are back in their bin, the chamomile is safely in the tea tin, Pip has learned to label his good intentions, and Pinewhistle celebrates Christmas together beneath the lantern-lit aurora.",
+    "softLoseText": "The Games are gentler and a little less organised than planned: a ribbon gets tied around the wrong hoof, the finish banner goes up backwards, and the reindeer take a very dignified extra nap. Everyone is safe, the oats are sorted, and the village promises to try again after cocoa and gingerbread."
+  },
+  "rewards": [
+    "Crooked-Star Paper Trail: a green-and-gold trail effect for the shared clue board.",
+    "Lantern Coach’s Scarf: a warm red scarf cosmetic with tiny brass bells.",
+    "Hooves High Emblem: the group’s custom reindeer-and-friends team banner."
+  ]
+}

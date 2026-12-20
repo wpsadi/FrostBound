@@ -1,0 +1,831 @@
+{
+  "id": 64,
+  "title": "The Masked Masquerade Ball",
+  "theme": "dark",
+  "tagline": "Five nights, one vanishing crown, and a waltz that remembers every step.",
+  "setting": {
+    "name": "Gloamglass Manor",
+    "description": "A candlelit manor above the winter village of Bellweather, where frost feathers the windows, teal lanterns sway in the drafts, and friends gather each Christmas for a masked ball. Its old clock tower can hold a harmless enchantment in place—but only until midnight on the fifth night."
+  },
+  "hook": "At Gloamglass Manor, your friends have spent weeks preparing a Christmas masquerade: sugared pears, a lopsided pine garland, and a gift swap with rules nobody can remember. Then the host’s heirloom star-crown vanishes from its velvet cushion, and five guests are found enchanted—frozen like porcelain figures, vanished into mirrors, or fast asleep in their chairs. The manor’s clock is counting down to the fifth midnight, when the spell will loosen, but the missing crown may be its anchor. Follow the costume clues, untangle the dance-floor alibis, and unmask the prankster-thief before the final waltz. Everyone will be restored; the question is whether the Christmas feast starts on time or with everyone wearing the tablecloths.",
+  "premise": {
+    "who": "You and your friends have spent weeks preparing a Christmas masquerade at candlelit Gloamglass Manor, above the frost-feathered village of Bellweather. When the star-crown vanishes and guests become enchanted, your party plans turn into a friendly, foggy mystery.",
+    "stakes": "If you fail to untangle the mystery before the fifth midnight, the enchantment may keep the guests trapped and the Christmas feast may begin with an empty table—and someone wearing the tablecloths.",
+    "goal": "Over five days, follow costume clues, compare dance-floor stories, and piece together the manor’s enchantment. Restore the missing heirlooms and free the guests in time to celebrate together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11172F",
+    "accent": "#563C78",
+    "glow": "#68F0D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-lantern-reader",
+      "name": "The Lantern Reader",
+      "ability": "Once per day, ask the manor’s glow to reveal a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a nudge when a puzzle gets foggy.",
+      "storyRole": "You’re the friend who watches the manor’s teal glow for a useful glimmer when the fog of a puzzle rolls in. Your eye for a well-timed hint can help the group keep moving through the candlelit mystery."
+    },
+    {
+      "id": "the-parlour-sleuth",
+      "name": "The Parlour Sleuth",
+      "ability": "Once per day, ask three extra NPC questions.",
+      "abilityKind": "chatter",
+      "emoji": "🕵️",
+      "bestFor": "Players who love comparing stories and catching verbal tics.",
+      "storyRole": "You’re the friend who listens for the little differences between one story and the next. In a masquerade full of masks and polished manners, your knack for asking questions helps the group compare accounts."
+    },
+    {
+      "id": "the-hearthkeeper",
+      "name": "The Hearthkeeper",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that everyone solves better after a breather.",
+      "storyRole": "You’re the friend who notices when everyone is running low on cheer, not just clues. Your instinct for a warm cocoa pause matters in a manor where the clock keeps counting and the rooms grow chilly."
+    },
+    {
+      "id": "the-memory-keeper",
+      "name": "The Memory Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📸",
+      "bestFor": "Players who like keeping evidence where the whole group can see it.",
+      "storyRole": "You’re the friend who saves the tiny details others might forget: a phrase, a sketch, a glint in the frost. Keeping the group’s discoveries together helps the mystery stay clear through five busy days."
+    },
+    {
+      "id": "the-waltz-caller",
+      "name": "The Waltz Caller",
+      "ability": "Double the Hearthlight reward from sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🎼",
+      "bestFor": "Friends with quick timing and a good ear.",
+      "storyRole": "You’re the friend with a quick ear and a ready sense of rhythm, apt to get a room stepping together. Your knack matters wherever the manor’s waltz or chimes ask everyone to find the beat."
+    },
+    {
+      "id": "the-frost-scout",
+      "name": "The Frost Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who spot tiny details beneath the snow and tinsel.",
+      "storyRole": "You’re the friend who spots what hides beneath snow, tinsel, and ballroom clutter. In this foggy Christmas mystery, your patience for small details can bring the group closer to what it needs."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mirelle-voss",
+      "name": "Mirelle Voss",
+      "title": "Host of Gloamglass Manor",
+      "personality": "Warm, exacting, and quietly theatrical; corrects crooked place cards even during a crisis.",
+      "speechStyle": "Polished phrases, followed by a dry little aside: “A crisis is no excuse for uneven napkins.”",
+      "knowledge": "She arranged the crown on its cushion before the ball and saw the black-feathered figure cross the ballroom as the waltz began.",
+      "secret": "She secretly keeps a second, much less impressive brass crown for party games; it is not the stolen heirloom.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mirelle Voss hosts the Christmas ball at Gloamglass Manor, where she greets you with polished warmth and quietly straightens crooked place cards—even when the room is full of commotion.",
+      "wants": "She wants the celebration to feel elegant and welcoming, with every guest comfortable and every napkin properly squared.",
+      "look": {
+        "kind": "human",
+        "primary": "#49345F",
+        "secondary": "#D6C9E8",
+        "accessory": "crown"
+      }
+    },
+    {
+      "id": "pip-purl",
+      "name": "Pip Purl",
+      "title": "Costume-Stall Keeper",
+      "personality": "Bubbly, nosy, and incapable of letting a loose thread go unremarked.",
+      "speechStyle": "Fast and bright, with frequent “thread the needle!” exclamations.",
+      "knowledge": "A raven-clasp costume was altered at the market stalls, and its wearer asked for a very deep hood.",
+      "secret": "Pip borrowed a silver mask for a mirror selfie and returned it late; the delay makes the timing look suspicious.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the Moonlit Masquerade Market, costume-stall keeper Pip Purl brings bright chatter, quick hands, and an eye that never lets a loose thread escape notice; you meet her among the velvet hoods and masks.",
+      "wants": "She wants the market’s costume stalls to sparkle for the Christmas ball—and hopes no one mistakes a stray hem for a grand scandal.",
+      "look": {
+        "kind": "human",
+        "primary": "#A83A2F",
+        "secondary": "#F2C46D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "orren-quill",
+      "name": "Orren Quill",
+      "title": "Clockmaker and Keeper of the Tower",
+      "personality": "Fussy, clever, and deeply fond of tiny gears; apologises to clocks when winding them.",
+      "speechStyle": "Precise observations and muttered “tick, tick, quite right.”",
+      "knowledge": "The crown’s enchantment responds to a three-beat waltz; the tower mechanism cannot identify anyone wearing a mask.",
+      "secret": "He stopped the clock for six minutes to fix a squeak, then restarted it without telling Mirelle.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orren Quill tends the clock tower at Gloamglass Manor, where you can find him among tiny gears and careful adjustments; he even apologises to clocks when winding them.",
+      "wants": "He wants the tower clock to keep good time through the Christmas festivities, without a single squeak to spoil the chimes.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#527A87",
+        "secondary": "#D4A968",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "sable-finch",
+      "name": "Sable Finch",
+      "title": "Costume Singer and Skating Champion",
+      "personality": "Dramatic, generous, and always trying to turn ordinary news into a chorus.",
+      "speechStyle": "Sings the last few words of sentences, even when nobody asked.",
+      "knowledge": "She danced with Pip for the first verse and saw a dark cloak head towards the ballroom’s mirror alcove.",
+      "secret": "She hid a cracked music-box key in her boot because she hoped to repair it as a surprise for the party.",
+      "knowsFromDay": 2,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Costume singer and skating champion Sable Finch joins you at the Mirror-Skating Pavilion, turning ordinary remarks into little sung finales whether or not the moment calls for a chorus.",
+      "wants": "She wants the Christmas ball to have music, skating, and enough good cheer to bring everyone onto the floor.",
+      "look": {
+        "kind": "elf",
+        "primary": "#285D55",
+        "secondary": "#E3B9CE",
+        "accessory": "antlers"
+      }
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "title": "Manor Groundskeeper’s Moth-Eared Hound",
+      "personality": "Gentle, solemn, and easily distracted by warm pastries.",
+      "speechStyle": "Mostly expressive snuffles; somehow always arrives with a pine needle on his nose.",
+      "knowledge": "He followed a trail of black feathers from the ballroom towards the old pine clearing, then came back carrying a ribbon.",
+      "secret": "He stole a ginger biscuit from the cooling rack and is trying to look innocent.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Moss, the manor groundskeeper’s moth-eared hound, pads around the grounds and joins you in the clearing; he is gentle and solemn, though warm pastries can interrupt even his most serious snuffle.",
+      "wants": "He wants a peaceful Christmas at the manor, a snug patch of snow to investigate, and—if fortune smiles—a biscuit.",
+      "look": {
+        "kind": "animal",
+        "primary": "#8B6048",
+        "secondary": "#D9C6A5",
+        "accessory": "scarf",
+        "species": "dog"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Phantom",
+    "pranks": [
+      "Leaves a tiny paper crown on one player’s cocoa mug, then insists the mug has been promoted.",
+      "Moves a harmless feather from one clue display to another and leaves a note: “It wanted a better view.”",
+      "Makes the manor’s toy soldier salute whenever someone says “suspicious.”",
+      "Switches two identical cushions and claims they have “changed seats to avoid gossip.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Velvet Cushion",
+      "zone": "hall",
+      "locationName": "The Ballroom of a Thousand Candleflames",
+      "ambience": "night",
+      "event": "The Christmas masquerade begins beneath chandeliers furred with frost, while candlelight turns the ballroom windows into black mirrors. Host Mirelle Voss lifts the velvet cover from the heirloom star-crown’s display cushion—and finds only a neat circular dent, one black feather, and a smear of glitter. Somewhere upstairs, the clock gives a single, very offended chime.",
+      "goal": "Search the candlelit ballroom and gather the first clues before the manor’s clock chimes again.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Ballroom’s Leftovers",
+          "kind": "hidden",
+          "story": "The guests have scattered in alarm, leaving the ballroom crowded with masks, ribbons, and party clutter. Search carefully: the thief left more than one trace in the candlelit mess.",
+          "instructions": "Find at least 5 of the 7 listed objects hidden round the room.",
+          "winText": "Find at least five objects from the list.",
+          "scale2": "Show one additional hint highlight and extend the search timer.",
+          "scale6": "Split into two teams searching opposite sides of the ballroom; shorten the timer.",
+          "meterReward": 10,
+          "why": "The ballroom has been left in a flurry of masks and party clutter, and a careful search may preserve details from the crown’s disappearance.",
+          "data": {
+            "room": "The Ballroom of a Thousand Candleflames: gilt chairs, melted candle drips, a crooked pine garland, and a mirror alcove.",
+            "items": [
+              {
+                "name": "black feather",
+                "asset": "feather"
+              },
+              {
+                "name": "raven mask",
+                "asset": "mask"
+              },
+              {
+                "name": "silver ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "dropped glove",
+                "asset": "mitten"
+              },
+              {
+                "name": "tiny bell",
+                "asset": "bell"
+              },
+              {
+                "name": "folded note",
+                "asset": "note"
+              },
+              {
+                "name": "cracked ornament",
+                "asset": "ornament"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "A Note Beneath the Cushion",
+          "kind": "cipher",
+          "story": "A folded note was tucked beneath the crown’s empty cushion, its ink silvered by the manor’s strange frost. The message seems intended for anyone clever enough to read it.",
+          "instructions": "Decode the scrambled message using the clue in the hint. The group wins when it enters the exact plaintext.",
+          "winText": "Decode the note beneath the cushion.",
+          "scale2": "Give the pair the hint immediately and allow one extra attempt.",
+          "scale6": "Let each half of the group decode independently, then compare answers.",
+          "meterReward": 12,
+          "why": "A folded note waits beneath the empty cushion, and its silvered ink may point towards the kind of secret hidden in the ball’s festivities.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "THE WALTZ HIDES SECRETS",
+            "hint": "Read each word backward; the spaces are already in the right places."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Silver in the Portrait",
+          "kind": "count",
+          "story": "A portrait of the ball’s guests has been propped beside the mantel. Its silver masks gleam only when the firelight flickers, half-hidden among painted candle sconces.",
+          "instructions": "Count the silver masks in the portrait; ignore the candle sconces. The group wins by entering the exact number.",
+          "winText": "Enter the exact number of silver masks.",
+          "scale2": "Enlarge the portrait and give the pair extra inspection time.",
+          "scale6": "Divide the portrait into six sections and combine each player’s count.",
+          "meterReward": 8,
+          "why": "Silver masks catch firelight differently from black ones. Compare with the ballroom.",
+          "data": {
+            "asset": "mask",
+            "decoy": "candle",
+            "question": "How many silver masks are in the portrait?",
+            "answer": 8
+          }
+        }
+      ],
+      "clue": "The feather is black and trimmed with silver thread; the note says the waltz hides secrets. Eight silver masks appear in the portrait, but the crown vanished before the first dance ended.",
+      "twist": "A ripple passes through the mirror alcove. Three masked dancers appear inside its glass, perfectly still, while the dancers themselves are nowhere in the ballroom. Their reflections are trapped, not harmed, and the clock begins ticking backward.",
+      "vote": {
+        "question": "What should the group do before the clock’s next chime?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mirelle to secure the ballroom and preserve the scene",
+            "outcome": "The group calmly marks the feather, cushion, and mirror alcove before anyone disturbs them.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Send everyone searching at once",
+            "outcome": "The search is enthusiastic; someone returns with a shoe, a tart, and no useful evidence.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Follow the ticking sound towards the tower",
+            "outcome": "The trail reaches a locked stairwell, but Orren’s winding key is lying outside it.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Threads in the Frost",
+      "zone": "market",
+      "locationName": "The Moonlit Masquerade Market",
+      "ambience": "fog",
+      "event": "Fog curls between the village costume stalls, beading on velvet hoods and turning every lantern halo into a little moon. Pip Purl insists the missing crown has left “a very rude fashion trail,” then discovers that one of the silver ribbons is tied around the wrong mannequin. From the market’s frozen fountain comes a whisper: “Find the partner, find the hand.”",
+      "recap": "At the ball, the star-crown was gone from its cushion, leaving a feather, glitter, and a folded note; the clock began ticking backward as three guests vanished into the mirror. The group carried the first clues into the foggy market, where costumes and arrival times may help sort the night’s stories.",
+      "goal": "Compare the market’s costume details, arrival order, and riddle before deciding what the fashion trail means.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Costume Scraps and Their Owners",
+          "kind": "match",
+          "story": "Pip lays out costume scraps beside sketches of the ball’s guests. Every scrap has one unmistakable match: a distinctive colour, accessory, or familiar detail.",
+          "instructions": "Drag each scrap to the uniquely matching guest using the pair list. The group wins by matching all six pairs.",
+          "winText": "Match every costume detail to its wearer.",
+          "scale2": "Show one completed example and let the pair retry a mismatched pair.",
+          "scale6": "Divide the six pairs among three pairs of players, then check them together.",
+          "meterReward": 10,
+          "why": "Matching the costume scraps to familiar details can help the group distinguish market handiwork from what guests wore at the ball.",
+          "data": {
+            "theme": "Masquerade costume clues",
+            "pairs": [
+              {
+                "a": "Black feather",
+                "b": "Raven hood"
+              },
+              {
+                "a": "Silver ribbon",
+                "b": "Mirelle’s lilac sleeve"
+              },
+              {
+                "a": "Brass gear cufflink",
+                "b": "Orren’s clockwork coat"
+              },
+              {
+                "a": "Green skating badge",
+                "b": "Sable’s dance shoes"
+              },
+              {
+                "a": "Ginger biscuit crumb",
+                "b": "Moss’s muzzle"
+              },
+              {
+                "a": "Blue thimble",
+                "b": "Pip’s apron pocket"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Who Arrived Before the Chime?",
+          "kind": "sort",
+          "story": "A market runner remembers the guests’ arrival times from the steaming cocoa stall. The order is written on a damp card, but the correct rule is simple: arrange the clues from earliest to latest.",
+          "instructions": "Order the arrival clues earliest to latest, using each item’s printed time.",
+          "winText": "Order all five guests by their printed arrival times.",
+          "scale2": "Keep the times visible and remove one item from the first attempt.",
+          "scale6": "Split into two groups to order separate halves, then merge the timelines.",
+          "meterReward": 8,
+          "why": "The cocoa-stall arrival times provide a shared timeline to compare with the friends’ growing collection of accounts.",
+          "data": {
+            "prompt": "Arrange the arrival clues from earliest to latest using the time printed on each one.",
+            "items": [
+              "Pip — 7:10",
+              "Sable — 7:18",
+              "Mirelle — 7:24",
+              "Orren — 7:31",
+              "Moss — 7:40"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Vendor’s Raven Riddle",
+          "kind": "riddle",
+          "story": "An old vendor peers over a rack of masks, where one raven clasp catches the lantern glow. She offers a riddle in exchange for a promise not to put a price tag on her cat.",
+          "instructions": "Type the answer to the riddle. The group wins with any accepted answer naming the clasp’s owner.",
+          "winText": "Name the owner of the raven clasp.",
+          "scale2": "Offer the hint after the first guess.",
+          "scale6": "Let everyone submit a guess, then choose one final group answer.",
+          "meterReward": 10,
+          "why": "The vendor’s raven riddle points the group towards a costume detail that matters to the trail through the market.",
+          "data": {
+            "riddle": "I stitch the dark where feathers meet, / I trade in hems and masks so neat. / My apron hides a thimble blue— / Whose raven clasp is stitched by you?",
+            "answer": "pip purl",
+            "accept": [
+              "pip",
+              "pip purl",
+              "the costume keeper",
+              "the stall keeper",
+              "costume stall keeper",
+              "the costume stall keeper",
+              "costume-stall keeper"
+            ],
+            "hint": "The owner is the quick-talking keeper of the costume stalls."
+          }
+        }
+      ],
+      "clue": "Pip’s stall ledger confirms she altered a raven-hood costume and requested a deep hood. Yet Pip arrived at 7:10, before the crown display was prepared, and Sable says Pip danced with her during the first verse.",
+      "twist": "The frost on the market fountain blooms into the shape of a raven. In the water’s reflection, Pip’s mask appears—but the figure wearing it has Orren’s brass cufflink. The reflection winks, then the fountain freezes solid.",
+      "vote": {
+        "question": "How should the friends treat Pip’s suspicious costume trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip to show the alteration ledger",
+            "outcome": "Pip opens the ledger, grumbles about ink stains, and reveals a useful sketch of the clasp.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Accuse Pip in front of the whole market",
+            "outcome": "Pip bows dramatically and sells the crowd a “limited edition accusation scarf.”",
+            "meterDelta": -3
+          },
+          {
+            "id": "c",
+            "label": "Compare the costume scraps before deciding",
+            "outcome": "The group separates what belongs to Pip’s stall from what was actually worn at the ball.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Dance That Left No Prints",
+      "zone": "lake",
+      "locationName": "The Mirror-Skating Pavilion",
+      "ambience": "aurora",
+      "event": "The frozen lake glows teal beneath a ribbon of aurora, and the pavilion’s polished boards reflect the dancers who have not yet returned from their mirrors. Sable marks the waltz paths with a mitten while the ice answers each step with a soft, glassy chime. The path that passes nearest the crown display crosses the mirror alcove—not the ballroom doors.",
+      "recap": "In the market, costume scraps and arrival times sharpened the group’s picture of the ball, while a raven riddle added another thread to follow. A frozen fountain reflection left the market whispering, and the friends carried their questions to the pavilion, where Sable remembers the dance.",
+      "goal": "Trace the dancers’ routes across the pavilion and use the group’s memories to study the paths towards the mirrors.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Paths Across the Pavilion",
+          "kind": "route",
+          "story": "The dancers’ remembered routes have been scratched into the pavilion’s frosted floor. Reconnect the tiles from the Ballroom Door to the Mirror Alcove to trace the path that passed close to the crown.",
+          "instructions": "Rotate or slide the tiles to link Ballroom Door to Mirror Alcove.",
+          "winText": "Connect Ballroom Door to Mirror Alcove with a continuous path.",
+          "scale2": "Use a 4-by-4 board and pre-place the starting tile.",
+          "scale6": "Use a 5-by-5 board and split tile adjustments across the group.",
+          "meterReward": 12,
+          "why": "The frosted floor preserves a route between the ballroom door and mirror alcove, letting the group retrace where dancers passed.",
+          "data": {
+            "gridSize": 5,
+            "from": "Ballroom Door",
+            "to": "Mirror Alcove"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Masquerade Recall",
+          "kind": "quiz",
+          "story": "Sable and Mirelle compare notes while the aurora paints their masks green. Answer questions about the costume clues and the partners already named; every answer helps narrow the field.",
+          "instructions": "Choose one answer for each question. The group passes by answering at least four of five correctly.",
+          "winText": "Answer at least four questions correctly.",
+          "scale2": "Use four questions instead of five and allow discussion before each answer.",
+          "scale6": "Split into two teams, then compare answers before locking them in.",
+          "meterReward": 12,
+          "why": "Reviewing the costume and dance details together helps the friends keep their growing set of stories straight.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which costume had the raven clasp?",
+                "options": [
+                  "Pip’s altered raven hood",
+                  "Mirelle’s lilac sleeve",
+                  "Sable’s skating shoes",
+                  "Moss’s red scarf"
+                ],
+                "answer": 0,
+                "explain": "Pip’s stall ledger and the vendor’s riddle tie her alteration to the raven hood."
+              },
+              {
+                "q": "Who danced with Pip during the first verse?",
+                "options": [
+                  "Orren",
+                  "Sable",
+                  "Mirelle",
+                  "Moss"
+                ],
+                "answer": 1,
+                "explain": "Sable said she danced with Pip during the first verse."
+              },
+              {
+                "q": "What did the note beneath the cushion say?",
+                "options": [
+                  "THE CLOCK FORGOT CHRISTMAS",
+                  "THE WALTZ HIDES SECRETS",
+                  "THE RAVEN OWNS THE CROWN",
+                  "THE MIRROR KNOWS YOUR NAME"
+                ],
+                "answer": 1,
+                "explain": "The decoded note read THE WALTZ HIDES SECRETS."
+              },
+              {
+                "q": "What marked the trail from the ballroom?",
+                "options": [
+                  "White feathers",
+                  "Black feathers",
+                  "Red berries",
+                  "Silver bells"
+                ],
+                "answer": 1,
+                "explain": "The feather found by the cushion and the trail described by Moss were black."
+              },
+              {
+                "q": "Which guest knows the clock’s three-beat enchantment?",
+                "options": [
+                  "Pip",
+                  "Moss",
+                  "Orren",
+                  "Sable"
+                ],
+                "answer": 2,
+                "explain": "Orren is the clockmaker and explained how the crown’s enchantment responds to a three-beat waltz."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Powder for Hidden Footprints",
+          "kind": "mix",
+          "story": "A pale shimmer lies over the skating pavilion, but ordinary snow cannot show who crossed it. Sable remembers an old stage trick: a pinch of silver dust will reveal invisible tracks if mixed with exactly the right ingredients.",
+          "instructions": "Pick the three ingredients the clue names. No decoys.",
+          "winText": "Select exactly the three ingredients the old recipe describes.",
+          "scale2": "Remove one decoy and show the ingredient clue while choosing.",
+          "scale6": "Have players nominate ingredients in turn; the group must agree on three.",
+          "meterReward": 12,
+          "why": "If ordinary snow hides the tracks, the pavilion’s old stage trick may reveal where a dancer crossed.",
+          "data": {
+            "prompt": "Choose the three ingredients for the footprint powder.",
+            "clue": "The old recipe calls for one frozen ingredient, one reflective ingredient, and ash from the black feather. It uses no flowers, sugar, or clock oil.",
+            "ingredients": [
+              {
+                "name": "Frost salt",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "Silver dust",
+                "asset": "crystal",
+                "correct": true
+              },
+              {
+                "name": "Black feather ash",
+                "asset": "feather",
+                "correct": true
+              },
+              {
+                "name": "Rose sugar",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Clock oil",
+                "asset": "gear",
+                "correct": false
+              },
+              {
+                "name": "Pine resin",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The invisible powder reveals two overlapping tracks: one dancer approached the mirror alcove from the clock-tower stair, while another left towards the pine clearing. Orren knew the crown’s three-beat charm, but the second set of prints wore soft costume shoes, not his metal-toed clockmaker boots.",
+      "twist": "A mirror crackles like thin lake ice. Sable’s reflection steps out, bows, and points towards the distant pines before dissolving into teal sparks. Sable herself remains safely on the pavilion bench, asleep beneath a borrowed cloak.",
+      "vote": {
+        "question": "Which trail should the group follow next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the soft-shoe prints towards the pines",
+            "outcome": "The powder trail continues from the lake towards the dark clearing.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search Orren’s tower for clock tools",
+            "outcome": "The group finds a squeaky gear and a note reminding Orren to oil it.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Try to wake Sable with a dramatic chorus",
+            "outcome": "Sable remains enchanted, but everyone now knows the chorus to a very silly skating song.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Second Heirloom",
+      "zone": "forest",
+      "locationName": "The Black-Pine Lantern Clearing",
+      "ambience": "blizzard",
+      "event": "The forest clearing is wrapped in blue fog, and lanterns sway though the pine branches are still. A second heirloom—a silver music-box key meant to lead the Christmas waltz—is missing from its locked case; fresh black feathers dust the snow nearby. Moss pads ahead, then sits on a snowbank with the air of a hound who has solved the case and would prefer a biscuit.",
+      "recap": "At the pavilion, the friends traced a route towards the mirror alcove and found that the powder could show overlapping tracks, including soft-shoe prints heading towards the pines. Sable’s reflection pointed that way before she fell safely asleep beneath a borrowed cloak.",
+      "goal": "Search the lantern clearing for the missing heirloom and gather details about the masked figure’s path.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dig Through the Whispering Snow",
+          "kind": "dig",
+          "story": "The missing music-box key was carried into the clearing, where brittle enchanted ice patches glint beneath the powder. Search the snow tiles carefully and keep clear of the crackling hazards.",
+          "instructions": "Tap snow tiles to find the buried key. Three brittle-ice hazards and you’re out.",
+          "winText": "Uncover the silver music-box key.",
+          "scale2": "Use a 5-by-5 grid with fewer hazards and two free safe taps.",
+          "scale6": "Use a 7-by-7 grid and let two players search simultaneously.",
+          "meterReward": 15,
+          "why": "The missing music-box key was carried into the clearing, where enchanted ice makes a careful search through the whispering snow worthwhile.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "silver music-box key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Feathers in the Flurry",
+          "kind": "catch",
+          "story": "The wind lifts feathers into the air, where black ones match the trail and white ones have been scattered to confuse searchers. Catch only the dark feathers before the flurry fades.",
+          "instructions": "Catch falling black feathers and avoid white feathers. The group wins by catching 12 black feathers within 60 seconds.",
+          "winText": "Catch 12 black feathers without collecting white decoys.",
+          "scale2": "Extend the timer and reduce the number of white decoys.",
+          "scale6": "Split into two catch teams and shorten the timer.",
+          "meterReward": 15,
+          "why": "Sorting the dark feathers from the pale decoys can help the group follow the trail without confusing it with the flurry.",
+          "data": {
+            "catchItem": "feather",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Sketch the Figure in the Pines",
+          "kind": "sketch",
+          "story": "A lantern keeper glimpsed the masked figure slipping away during the waltz. The group reconstructs the sighting from the details in the clues, while the fog tries very hard to turn every tree into a person.",
+          "instructions": "Draw the figure. Include at least three listed features.",
+          "winText": "Draw a masked figure with a deep dark cloak, raven clasp, and black feather.",
+          "scale2": "Show a simple silhouette guide and give the pair more drawing time.",
+          "scale6": "Let each player add one feature to a shared drawing.",
+          "meterReward": 12,
+          "why": "Reconstructing the lantern keeper’s glimpse gives the friends a shared picture of the figure seen among the pines.",
+          "data": {
+            "subject": "The masked figure glimpsed leaving the waltz for the pine clearing",
+            "features": [
+              "deep dark cloak",
+              "raven clasp",
+              "black feather",
+              "silver-trimmed mask",
+              "soft costume shoes"
+            ]
+          }
+        }
+      ],
+      "clue": "The music-box key was wrapped in a strip of silver ribbon matching Pip’s costume alteration. Inside its hollow handle is a note: “Three beats, then the mirror opens.” The powder shows the thief’s soft shoes returning towards the manor, and Moss’s nose is dusted with the same black feather ash.",
+      "twist": "The manor’s second heirloom has vanished, but the missing guests’ reflections now glow faintly behind the mirror glass. A voice from the tower says, “At midnight, the masks will remember.” The spell is weakening; everyone trapped is still safe and can be restored tomorrow.",
+      "vote": {
+        "question": "What is the best plan for the final night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the key and evidence to the clock tower",
+            "outcome": "Orren prepares the mechanism, and Mirelle gathers every guest for the unmasking.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Set a harmless feather trail as bait",
+            "outcome": "The group lays a loop of feathers; Moss follows it twice and looks pleased with himself.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Hold a very early party in the clearing",
+            "outcome": "The cocoa is lovely, but the clock refuses to count down without its key.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Midnight, Unmasked",
+      "zone": "tower",
+      "locationName": "The Clock Tower’s Midnight Gallery",
+      "ambience": "aurora",
+      "event": "At the fifth midnight, every guest gathers beneath the tower’s glass dome, where frost writes little stars across the panes. The friends fit the silver key into the clock, and the familiar three-beat waltz rolls through the gears; one by one, reflections step out of the mirrors and the enchanted guests wake, stretch, and ask whether anyone saved them a tart. The masked figure turns towards the group at last.",
+      "recap": "In the clearing, the group found the music-box key and a note pointing to the three-beat waltz; the powder showed soft shoes returning towards the manor. As the spell weakened, the friends brought their evidence to the clock tower for the fifth midnight.",
+      "goal": "Use the waltz, the tower’s chimes, and the gathered statements to resolve the mystery before the feast.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Three Beats to Midnight",
+          "kind": "rhythm",
+          "story": "Orren winds the clock while the group recalls the waltz that opened the mirror spell. Its steady three-beat rhythm must be tapped together to reveal the final clue.",
+          "instructions": "Tap on the beat of the named waltz; the group wins by landing at least 10 of 12 beats in time. The rhythm is a steady three-beat measure.",
+          "winText": "Tap at least 10 of 12 beats in time to the waltz.",
+          "scale2": "Use eight beats and lower the tempo.",
+          "scale6": "Split into two groups of three beats each, then perform together.",
+          "meterReward": 15,
+          "why": "The clock’s enchantment is tied to a waltz, so the gallery’s final clue depends on the friends finding its steady beat together.",
+          "data": {
+            "song": "The Glasshouse Christmas Waltz",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Tower’s Chime Pattern",
+          "kind": "sequence",
+          "story": "The final gallery doors are sealed by a sequence of five glowing chimes. Orren nods to each player in turn, as if the gears are taking attendance.",
+          "instructions": "Listen to the growing chime pattern and repeat it in order. The group wins by completing all five rounds.",
+          "winText": "Repeat the chime pattern through all five rounds.",
+          "scale2": "Use four rounds and begin with a two-chime pattern.",
+          "scale6": "Have players take turns repeating each round, with the whole group confirming the final pattern.",
+          "meterReward": 15,
+          "why": "The glowing chimes seal the gallery doors, and their pattern is part of the tower’s careful midnight ritual.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Alibi Rings False",
+          "kind": "fib",
+          "story": "With the clock stopped at midnight, the guests remove their masks. Mirelle lays out their statements beside the clues: only one claim contradicts the dance-partner evidence, the soft shoe prints, and the missing key.",
+          "instructions": "Read the four statements and identify the single lie; the reveal explains how the evidence proves it.",
+          "winText": "Name the one guest whose statement contradicts the evidence.",
+          "scale2": "Show the dance-partner clue beside the statements before choosing.",
+          "scale6": "Assign one statement to each player or pair, then vote on the single contradiction.",
+          "meterReward": 20,
+          "why": "Comparing the guests’ statements with the group’s earlier dance and footprint clues can settle which account does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mirelle Voss",
+                "statement": "I stayed in the ballroom after the first verse and never wore a deep hood.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Purl",
+                "statement": "Sable danced with me during the first verse, and my raven hood was altered at the market.",
+                "isLie": false
+              },
+              {
+                "name": "Sable Finch",
+                "statement": "I saw the cloak head towards the mirror alcove, then later towards the pines.",
+                "isLie": false
+              },
+              {
+                "name": "Orren Quill",
+                "statement": "I danced with Sable during the first verse, and my boots left the soft prints in the clearing.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Sable confirms she danced with Pip during the first verse, not Orren. The clearing prints were made by soft costume shoes, not Orren’s metal-toed boots. Orren secretly borrowed Pip’s deep raven hood, used the three-beat clock charm to draw the crown and music-box key into the mirror, and staged the theft to prove the manor’s old enchantment could still be repaired. He never meant to keep either heirloom; he planned to return them once the friends solved the clues. His well-meant mystery trapped the guests’ reflections, but the friends’ waltz and silver key release everyone safely."
+          }
+        }
+      ],
+      "clue": "The final evidence fits together: the first note points to the waltz, the raven hood was altered by Pip, the tracks were soft-shod, and Orren’s alibi contradicts Sable’s dance memory. Orren confesses, returns the crown and music-box key, and apologises to the clock for making it part of a mystery.",
+      "twist": "The crown’s last glimmer washes over the mirror gallery. Every enchanted guest steps free, completely unharmed; the mirrors now show only ordinary reflections, including Moss with a biscuit balanced on his nose. The clock strikes twelve, and the masquerade turns into a Christmas feast with cocoa, music, and an impromptu gift swap.",
+      "vote": {
+        "question": "How should the friends celebrate the solved mystery?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Orren to explain, then welcome him back to the feast",
+            "outcome": "Orren apologises, the guests accept, and the clock gets an ornamental biscuit as a peace offering.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Make the thief wear the ridiculous spare crown",
+            "outcome": "Orren wears Mirelle’s brass party crown over his glasses for the first dance.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold the waltz again with everyone’s masks off",
+            "outcome": "The rescued guests lead the dance, and nobody has to guess who stepped on whose shoe.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight and at least 9 Glimmer Clues, the friends restore the crown and music-box key, free every guest from the mirror enchantment, and begin the Christmas feast beneath the tower’s glowing glass dome.",
+    "softLoseText": "If Hearthlight or clues fall short, the clock still releases every guest at midnight, but the friends reach the feast late. The crown is found safely beside the music box, the cocoa has gone lukewarm, and Moss has somehow been elected honorary toastmaster."
+  },
+  "rewards": [
+    "Raven-Clasp Masquerade Mask",
+    "Teal Aurora Lantern Trail",
+    "Clockwork Waltz Emote",
+    "Moss’s Biscuit-Nose Portrait Frame",
+    "Gloamglass Frost-Glass Ballroom Decoration"
+  ]
+}

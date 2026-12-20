@@ -1,0 +1,838 @@
+{
+  "id": 81,
+  "title": "The Witch of Pine Hollow",
+  "theme": "dark",
+  "tagline": "A band of friends, one suspiciously smug merchant, and a whole village’s Christmas joy bottled in glass.",
+  "setting": {
+    "name": "Pine Hollow",
+    "description": "A snug mountain village tucked between black pines and a glassy lake. Frost feathers the cottage windows; market lanterns sway in the fog; cinnamon, woodsmoke, and cocoa steam mingle in the air. Beneath the oldest pine lives Brindle, a practical, prickly witch whose crooked little house is warmer than it looks."
+  },
+  "hook": "On the first night of the Christmas feast, all of Pine Hollow forgets how to laugh at the same moment, right in the middle of a joke. The fiddler forgets the tune, the baker forgets her gingerbread, and the square’s lanterns gutter blue. Everyone blames Brindle, the witch who lives under the pines, but the only trail leads west, and the glass bottles in Brindle’s hollow have the villagers’ names on them. Find out what was taken, who took it, and how to bring the joy home before the feast is over.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Pine Hollow, a snug mountain village of foggy lanterns, black pines, and cocoa-steamed windows. When the feast’s laughter vanishes, you set out together to help the village.",
+    "stakes": "If the missing Christmas joy stays bottled away, the feast may be quiet and the village’s treasured memories may fade. Everyone is safe, but Pine Hollow needs its warmth back.",
+    "goal": "Across five days, follow the trail from Bluebell Market Square through the pines and clocktower to the feast hall. Gather the Memory Shards, make sense of the villagers’ stories, and help Pine Hollow celebrate together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11152F",
+    "accent": "#543B78",
+    "glow": "#73F0D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, ask the glow in your lantern for a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who like puzzles and want a gentle nudge when the fog gets thick.",
+      "storyRole": "You’re the friend who turns a lantern towards the puzzling bit instead of squinting harder. Your calm curiosity matters in Pine Hollow, where fog, blue flames, and half-heard rumours can make a clue feel slippery."
+    },
+    {
+      "id": "porch-listener",
+      "name": "Porch Listener",
+      "ability": "Once per day, ask three extra questions of the village’s talkative locals.",
+      "abilityKind": "chatter",
+      "emoji": "👂",
+      "bestFor": "Players who love character stories and collecting gossip.",
+      "storyRole": "You’re the group’s friendly porch-sitter, happy to let a local finish a story before asking the next question. Around a village full of talkative neighbours, that patient ear can separate useful details from festive fuss."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who keep the group steady when a mystery turns spooky.",
+      "storyRole": "You’re the friend who remembers that courage works better after a warm drink and a moment to breathe. When the trail gets spooky, you help the group stay steady without letting the cocoa go cold."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who enjoy keeping the team’s evidence organised.",
+      "storyRole": "You’re the group’s careful scrapbooker, preserving the little details others might lose in the fog. Your notes and snapshots help everyone keep the village’s tangled trail straight."
+    },
+    {
+      "id": "chime-keeper",
+      "name": "Chime Keeper",
+      "ability": "Once per day, double the Hearthlight reward from a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who love remembering patterns and keeping a beat.",
+      "storyRole": "You’re the friend who taps out a rhythm on the table and remembers which note came next. That knack suits a village of bells, clockwork, and songs that need a little help finding their way home."
+    },
+    {
+      "id": "pine-scout",
+      "name": "Pine Scout",
+      "ability": "Once per day, gain 20% more time on a timed activity and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who are quick-eyed explorers.",
+      "storyRole": "You’re the quick-eyed explorer who notices the half-hidden path while everyone else is admiring the snow. In Pine Hollow’s dark pines and crowded corners, a sharp gaze can keep the group moving."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "brindle-moss",
+      "name": "Brindle Moss",
+      "title": "Witch of Pine Hollow",
+      "personality": "Blunt, deeply kind, and allergic to being thanked; leaves biscuits outside doors anyway. In the hardest frosts she knits little scarves for the youngest pine saplings and will deny it to your face.",
+      "speechStyle": "Dry little pauses; calls everyone “dear disaster.” Sample: “Sit down, dear disaster. Not on the toad. The toad was there first.”",
+      "knowledge": "Her bottles hold stolen Christmas memories, but she did not steal them. She has been keeping them safe from a spell that would drain them away. If pressed for small talk she grumbles that the toad by her hearth is called Sir Reginald, that he is “an excellent listener”, and that Mara’s ‘funny batches’ of gingerbread are suspiciously perfect.",
+      "secret": "She took the memories from the village square after spotting them being siphoned into a silver flask; she hoped to trace the spell’s source before telling anyone.",
+      "knowsFromDay": 1,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Practical and prickly, Brindle leaves biscuits on doorsteps and pretends not to hear when anyone thanks her. Her crooked house under the oldest pine is much warmer than it looks, and someone keeps tying tiny knitted scarves round the saplings outside it.",
+      "wants": "She wants the village to have a peaceful Christmas, even if everyone insists on making a fuss about it.",
+      "look": {
+        "kind": "human",
+        "primary": "#30254A",
+        "secondary": "#70D7C2",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "pell-vellum",
+      "name": "Pell Vellum",
+      "title": "Merchant of Bright Things",
+      "personality": "Charming, vain, and always polishing something that is already shiny. Carries seven pocket mirrors, one for each day of the week, and checks his smile in every spoon.",
+      "speechStyle": "Flowery sales patter, ending with “a bargain for the heart!” Sample: “Behold! Frost-forged, moon-buffed, and barely breathed upon—a bargain for the heart!”",
+      "knowledge": "His private loft in the clock tower is west of the market; he bought unusual glass bottles and a silver flask recently. In unguarded moments he admits he cannot quite remember his own childhood Christmases, and changes the subject to the excellent shine on his boots.",
+      "secret": "He has been siphoning the village’s Christmas joy into baubles to sell as “everlasting holiday cheer.” He means to keep the joy for himself, not hurt anyone.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Pell Vellum, Pine Hollow’s Merchant of Bright Things, can turn “good morning” into a sales pitch before you’ve finished saying it. He has seven pocket mirrors, one for each day of the week, and every pitch ends with “a bargain for the heart!”",
+      "wants": "He wants his bright wares to catch every eye this Christmas and hopes the village will admire his taste.",
+      "look": {
+        "kind": "human",
+        "primary": "#643B76",
+        "secondary": "#D5B665",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "mara-mallow",
+      "name": "Mara Mallow",
+      "title": "Market Baker",
+      "personality": "Effervescent, nosy, and instantly concerned if anyone has eaten lunch. Measures every recipe in “a pinch and a worry.”",
+      "speechStyle": "Speaks in pastry metaphors; calls a bad idea “a burnt biscuit.” Sample: “That plan’s a burnt biscuit, love. Have you eaten? You look like a crumpet with troubles.”",
+      "knowledge": "She forgot her own gingerbread recipe when the joy vanished. Brindle later returned a bottle labelled MARA, but Mara never saw it. Gossip she trades for compliments: Tovin talks to the tower clock as if it were a fussy aunt, Wick has stolen eleven of her currant buns this winter, and Auntie Lune owns more teapots than anyone has ever counted.",
+      "secret": "She secretly makes extra gingerbread for Brindle and pretends it is “a batch that came out funny.”",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Market Baker Mara Mallow greets you with a pastry metaphor and an immediate worry about whether you’ve had lunch. Her gingerbread stall smells of cinnamon and gossip, and she measures everything in “a pinch and a worry.”",
+      "wants": "She wants everyone to get a proper Christmas treat—and worries when anyone is left hungry.",
+      "look": {
+        "kind": "human",
+        "primary": "#B95645",
+        "secondary": "#F0C77B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "tovin-tick",
+      "name": "Tovin Tick",
+      "title": "Clock mender",
+      "personality": "Fussy, sweet, and delighted by any excuse to explain gears. Has named every cog in the tower after a fussy aunt and greets each of them by name.",
+      "speechStyle": "Ticks his tongue between sentences and says “one toothed fact at a time.” Sample: “Tk. One toothed fact at a time. The big cog is Aunt Hester, and Aunt Hester will not be rushed.”",
+      "knowledge": "He repaired the clock tower stair tiles and saw Pell carry a silver flask upstairs after lantern-lighting. He will also say, unprompted, that the tower’s big bell has rung a quarter-note flat ever since Wick nested in it.",
+      "secret": "He stopped the tower clock for ten minutes to retrieve his tiny lost screwdriver; he fears being blamed for the missing joy too.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Clock mender Tovin Tick is happiest when explaining gears, clicking his tongue between thoughts and offering “one toothed fact at a time.” Every cog in the clocktower is named after one of his fussy aunts, and he says good morning to each of them.",
+      "wants": "He wants the clocktower to keep its Christmas rhythm and hopes no one minds a small gear lecture.",
+      "look": {
+        "kind": "human",
+        "primary": "#47627A",
+        "secondary": "#D5D9DC",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "wick",
+      "name": "Wick",
+      "title": "Pine Hollow’s owl",
+      "personality": "A solemn-looking owl who is, in fact, a shameless snack thief. Has perfected a wise, slow blink that he uses mostly to distract people from their sandwiches.",
+      "speechStyle": "Short hoots and blunt observations, translated by whoever is nearest. Sample: “Hoo.” (Translation: “That is my crumpet now.”)",
+      "knowledge": "He saw someone carry lantern-shaped parcels west from the market, and recognises Pell’s silver flask by its jingling clasp. He knows which cottage windowsills cool their mince pies first, and ranks them.",
+      "secret": "He stole a ribbon from Pell’s parcel and is wearing it under one wing.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Wick is Pine Hollow’s solemn-looking owl, and his slow, wise blink is mostly there to stop you noticing your sandwich has gone. Whoever is standing nearest gets to translate his short, blunt hoots.",
+      "wants": "He wants the winter nights to stay interesting—and any unattended snack to stay unattended only briefly.",
+      "look": {
+        "kind": "animal",
+        "primary": "#775B48",
+        "secondary": "#E6D4AF",
+        "accessory": "scarf",
+        "species": "owl"
+      }
+    },
+    {
+      "id": "auntie-lune",
+      "name": "Auntie Lune",
+      "title": "Keeper of the feast hall",
+      "personality": "Warm, composed, and impossible to hurry; can settle an argument with a cup of tea. Owns a teapot for every quarrel she has ever ended, and the shelf is enormous.",
+      "speechStyle": "Gentle questions, then a soft “There now.” Sample: “Is that so? Well. Tea first, then the end of the world. There now.”",
+      "knowledge": "The village joy is made of shared memories; it can be returned safely if the stolen baubles are brought together and welcomed rather than claimed. She tells a story about the year Brindle and Mara both brought the same gingerbread to the feast and argued over whose was lumpier.",
+      "secret": "She has been saving a chair for Brindle at the feast for years, though Brindle keeps saying she is “busy being ominous.”",
+      "knowsFromDay": 5,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Auntie Lune keeps the feast hall and can end any squabble with a pot of tea and a gentle “There now.” She owns a teapot for every quarrel she has ever settled, and the shelf has needed propping up twice.",
+      "wants": "She wants the feast hall to feel welcoming, with good tea and room for everyone at the table.",
+      "look": {
+        "kind": "human",
+        "primary": "#355B55",
+        "secondary": "#EACB9E",
+        "accessory": "scarf"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle-Sock Friend",
+    "pranks": [
+      "Quietly swaps two harmless decorative baubles, then leaves a note reading “The ornaments have formed a committee.”",
+      "Adds a tiny paper crown to a teammate’s cocoa mug.",
+      "Tucks a mitten onto a snowman and claims it has “excellent taste.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Rumours in the Blue Lanterns",
+      "zone": "market",
+      "locationName": "Bluebell Market Square",
+      "ambience": "fog",
+      "event": "The market lanterns swing in the fog, their blue flames reflecting in puddles between the stalls. Mara forgets the name of her gingerbread, then stares at the empty tray as if it has personally betrayed her. A bell rings once from the west road, though nobody is standing near it.",
+      "goal": "Sort the market’s facts from its rumours and follow the first signs of the fading Christmas joy.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Rumours, Recipes, and Reality",
+          "kind": "quiz",
+          "story": "The villagers are talking over one another beneath the market awnings. Separate what they actually know from what the fog has made them imagine.",
+          "instructions": "Answer four questions using the opening scene and what the villagers say.",
+          "winText": "Get at least three of the four questions right to earn the market’s first Memory Shard.",
+          "scale2": "With two players, the group can retry one missed question after a short discussion.",
+          "scale6": "With six players, split into two three-person rumour teams; each team answers two questions, then compare notes.",
+          "meterReward": 10,
+          "why": "The market is full of overlapping stories, so you need to tell what villagers actually saw from what the fog and worry have added.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did Mara forget?",
+                "options": [
+                  "Her gingerbread recipe",
+                  "The market’s name",
+                  "How to bake bread",
+                  "Where she lives"
+                ],
+                "answer": 0,
+                "explain": "Mara forgot her gingerbread recipe."
+              },
+              {
+                "q": "What colour are the market lantern flames?",
+                "options": [
+                  "Gold",
+                  "Blue",
+                  "Green",
+                  "Red"
+                ],
+                "answer": 1,
+                "explain": "The flames are blue in the fog."
+              },
+              {
+                "q": "Which direction did the bell sound come from?",
+                "options": [
+                  "East",
+                  "South",
+                  "North",
+                  "West"
+                ],
+                "answer": 3,
+                "explain": "The bell rang from the west road."
+              },
+              {
+                "q": "What is established as fact, rather than rumour?",
+                "options": [
+                  "Brindle took every memory",
+                  "A bell rang near the west road",
+                  "Pell is a witch",
+                  "The village has no feast"
+                ],
+                "answer": 1,
+                "explain": "The westward bell is heard directly; the accusations are not proof."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "Count the Dark Lanterns",
+          "kind": "count",
+          "story": "The market’s lanterns have gone dark, and the stallholders have set out candles to make up for the lost glow. Count the lanterns among the candles to see how much of the square’s light has been drained.",
+          "instructions": "Look over the stall display and count only the lanterns; ignore the candles. Enter your count to finish the activity.",
+          "winText": "Enter the number of lanterns correctly to find a Memory Shard tucked beneath the lantern stand.",
+          "scale2": "With two players, the lanterns stay still and the scene gives extra time to count.",
+          "scale6": "With six players, divide the display into six sections and use a shorter shared timer.",
+          "meterReward": 8,
+          "why": "The lanterns’ strange dimness makes the square’s missing glow visible even before anyone knows what it means.",
+          "data": {
+            "asset": "lantern",
+            "decoy": "candle",
+            "question": "How many lanterns are on the market display?",
+            "answer": 6
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Westward Message",
+          "kind": "cipher",
+          "story": "Under a market stall, a note is scratched with letters that look almost familiar. The message is short, as if its writer had to leave in a hurry.",
+          "instructions": "Decode the scrambled message using the hint, then enter the exact words. The decoded sentence points to the next place to investigate.",
+          "winText": "Decode the message to reveal where the stolen joy went.",
+          "scale2": "With two players, the hint reveals the cipher’s direction as well as its type.",
+          "scale6": "With six players, split into pairs and compare decoded words before submitting.",
+          "meterReward": 10,
+          "why": "A hurried note beneath a stall may point the friends towards the next part of the trail.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "THE JOY WENT WEST",
+            "hint": "Each letter has been shifted forward three places in the alphabet; shift it back three."
+          }
+        }
+      ],
+      "clue": "The market’s blue lanterns and the westward bell are real; the witch accusation is only rumour. A Memory Shard bears the faint imprint of a silver flask clasp.",
+      "twist": "As night falls, a line of blue sparks crawls west over the snow and goes out at the first pine. Someone in the crowd swears it was Brindle. Up on the lantern post, Wick hoots twice, and the nearest friend translates: “Parcel. Not witch.” Then he steals a gingerbread man and flies away, very pleased with himself.",
+      "vote": {
+        "question": "How should the friends spend the evening before following the trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Mara to keep the market open for questions",
+            "outcome": "Mara brings gingerbread and remembers one more detail about the blue light.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the westward sparks together",
+            "outcome": "The group finds a safe trail marker, though the fog makes everyone walk into a hay bale once.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Hold a dramatic witch trial for a snowman",
+            "outcome": "The snowman is declared innocent; the village laughs, but the real trail grows colder.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Bottles Beneath the Pines",
+      "zone": "forest",
+      "locationName": "Brindle’s Lantern-Hollow",
+      "ambience": "night",
+      "event": "Pine branches knit overhead, turning the moon into a pale coin. Brindle’s crooked door opens before anyone knocks; inside, bottles glow softly on shelves, each labelled with a villager’s name. “Do not drink the memories,” she says, “unless you want to remember being a turnip.”",
+      "recap": "Bluebell Market Square forgot how to laugh. The friends sorted gossip from fact, counted lanterns that had gone dark and decoded a hurried note: the joy went west. A line of blue sparks crept off towards the pines, and Wick the owl hooted that the crowd had the wrong witch.",
+      "goal": "Explore Brindle’s lantern-lit hollow and learn what the labelled bottles mean.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Names in the Hollow",
+          "kind": "hidden",
+          "story": "Brindle’s hollow is crowded with jars, scarves, pinecones, and suspiciously tidy cobwebs. Search for the labelled bottles without disturbing the little charms hanging from the rafters.",
+          "instructions": "Find the named objects in the room, including the memory bottles and the items Brindle mentions. Tap each object as you spot it.",
+          "winText": "Find at least eight of the ten listed objects to locate the Memory Shard hidden behind the bottle shelf.",
+          "scale2": "With two players, highlight one extra object and allow a longer search.",
+          "scale6": "With six players, split into three pairs, each searching a different half of the hollow; shorten the timer slightly.",
+          "meterReward": 12,
+          "why": "Finding your way among the crowded shelves lets you inspect the hollow without tangling with its dangling charms.",
+          "data": {
+            "room": "Brindle’s crowded lantern-lit hollow, with shelves of bottles, a rocking chair, drying herbs, and tiny carved birds.",
+            "items": [
+              {
+                "name": "Mara’s labelled memory bottle",
+                "asset": "potion"
+              },
+              {
+                "name": "A silver clasp",
+                "asset": "locket"
+              },
+              {
+                "name": "Brindle’s chipped mug",
+                "asset": "mug"
+              },
+              {
+                "name": "A pinecone with a painted face",
+                "asset": "pinecone"
+              },
+              {
+                "name": "A blue lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "A folded note",
+                "asset": "note"
+              },
+              {
+                "name": "A wool scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "A brass key",
+                "asset": "key"
+              },
+              {
+                "name": "A little candle",
+                "asset": "candle"
+              },
+              {
+                "name": "A wooden teddy",
+                "asset": "teddy"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Bottle That Isn’t a Curse",
+          "kind": "riddle",
+          "story": "Brindle taps a rhyme on the glass with one crooked fingernail. She says the answer will identify the bottle holding a clue, not a curse.",
+          "instructions": "Read the rhyme and type the answer. Use the hint if you need a nudge; several simple word forms are accepted.",
+          "winText": "Name what holds a flame without burning and Brindle will let you inspect the clue bottle.",
+          "scale2": "With two players, Brindle repeats the final line once.",
+          "scale6": "With six players, let each pair suggest one answer, then choose together.",
+          "meterReward": 8,
+          "why": "Brindle’s rhyme points to a familiar object that helps the group approach the bottle clue carefully.",
+          "data": {
+            "riddle": "I have a mouth but never speak, / I cradle flame when nights are bleak. / I glow beside a winter door— / What am I, with a handle or more?",
+            "answer": "lantern",
+            "accept": [
+              "lantern",
+              "a lantern",
+              "the lantern",
+              "lanterns"
+            ],
+            "hint": "It is one of the things counted in the market square, and it carries a light."
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Memory Bottles, Familiar Faces",
+          "kind": "match",
+          "story": "The labels on Brindle’s bottles shimmer with half-remembered scenes. Match each named bottle to the person whose lost Christmas memory it contains.",
+          "instructions": "Drag each memory bottle to the one villager it describes. Use the market details and bottle labels.",
+          "winText": "Make all four correct pairs to reveal that the bottles contain memories, not curses.",
+          "scale2": "With two players, remove one pair at a time from the board after matching it correctly.",
+          "scale6": "With six players, split into three pairs and let each pair solve one or two matches before checking together.",
+          "meterReward": 12,
+          "why": "Matching the labels to familiar villagers can reveal what kind of memories the bottles hold.",
+          "data": {
+            "theme": "Villagers’ Christmas memories, safely bottled",
+            "pairs": [
+              {
+                "a": "MARA — the smell of gingerbread cooling on a windowsill",
+                "b": "Mara Mallow"
+              },
+              {
+                "a": "TOVIN — the first clock he ever repaired, ticking through a snowfall",
+                "b": "Tovin Tick"
+              },
+              {
+                "a": "AUNTIE LUNE — a feast table with every chair filled",
+                "b": "Auntie Lune"
+              },
+              {
+                "a": "PELL — the first silver bauble he sold at the market",
+                "b": "Pell Vellum"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The labelled bottles contain villagers’ Christmas memories. Brindle says she took them only after someone began siphoning them away; the silver clasp resembles the one on Pell’s decorative parcels.",
+      "twist": "Brindle admits she kept the bottles a secret in case the thief noticed. Then a bottle in the corner, labelled PELL, flares the brightest blue on the shelf. The witch takes it down, frowns at it for a long time and says, very quietly, “Well. That’s not right at all.”",
+      "vote": {
+        "question": "What should the group do with the bottled memories tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leave them sealed and ask Brindle to explain the labels",
+            "outcome": "Brindle tells the group the memories are safe and offers a key to her workroom.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Take one bottle to the village for inspection",
+            "outcome": "The bottle hums gently in a mitten; everyone agrees this was not the best transport plan.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Open every bottle at once",
+            "outcome": "A chorus of harmless remembered carols fills the hollow, and everyone forgets the last verse.",
+            "meterDelta": -4
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Witch’s Workroom",
+      "zone": "cottage",
+      "locationName": "Brindle’s Emberglass Workroom",
+      "ambience": "aurora",
+      "event": "In Brindle’s workroom, candle flames lean towards a cupboard that has no handle. Potion labels describe a trail of memories—first the market, then the clock, then the feast—and Brindle’s handwriting grows more urgent near the end. “I was keeping them from going out,” she says, and for once makes no joke.",
+      "recap": "Under the pines, Brindle’s crooked door opened before anyone knocked. Inside, shelves of bottles glowed with the villagers’ lost Christmas memories, every one of them labelled. She said she was keeping them safe, not keeping them. One bottle, labelled PELL, burned brighter than all the rest.",
+      "goal": "Follow the workroom’s notes and open its hidden cupboard without disturbing the memories.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Memory Trail",
+          "kind": "sort",
+          "story": "Brindle’s notes describe the order in which the memories were taken. Put the labelled moments in that order to see where the thief went next.",
+          "instructions": "Arrange the four memory labels from the first event to the last, following the sequence described in Brindle’s notes in the prompt.",
+          "winText": "Place all four labels in the stated chronological order to uncover the cupboard’s first clue.",
+          "scale2": "With two players, the labels show small time markers to make the order easier to compare.",
+          "scale6": "With six players, split into two teams of three; each team orders half, then join the halves.",
+          "meterReward": 10,
+          "why": "Putting the remembered moments in order helps you trace how the strange events unfolded.",
+          "data": {
+            "prompt": "Order these moments from earliest to latest: first Pell displayed his silver bauble at the market; next the market lanterns turned blue; then Brindle bottled the fading memories; last the westward bell rang. Arrange the items in exactly that order.",
+            "items": [
+              "Pell displayed his silver bauble at the market",
+              "The market lanterns turned blue",
+              "Brindle bottled the fading memories",
+              "The westward bell rang"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "A Safe-Reveal Mixture",
+          "kind": "mix",
+          "story": "A note says the cupboard will open only if the bottled truth is revealed gently. Brindle has set out tempting ingredients, including one jar she labels “absolutely not soup.”",
+          "instructions": "Pick only what Brindle’s note names: a pine sprig, a candle ember, and one snowflake. Skip the decoys.",
+          "winText": "Select the three ingredients named in the note to reveal the message sealed inside the potion.",
+          "scale2": "With two players, the decoys are spaced farther apart and the clue is repeated once.",
+          "scale6": "With six players, assign each pair two or three options to inspect, then agree on the exact three ingredients.",
+          "meterReward": 12,
+          "why": "The cupboard calls for a careful mixture, and choosing gently keeps the workroom’s mystery from becoming a mess.",
+          "data": {
+            "prompt": "Choose the three ingredients named in the note to safely reveal the truth sealed in the potion.",
+            "clue": "“A pine sprig for the path, one candle ember for warmth, and a snowflake for the hush. No sugar, no silver, no berries.”",
+            "ingredients": [
+              {
+                "name": "Pine sprig",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Candle ember",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Snowflake",
+                "asset": "snowflake",
+                "correct": true
+              },
+              {
+                "name": "Sugar cookie",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Silver button",
+                "asset": "button",
+                "correct": false
+              },
+              {
+                "name": "Frosted berry",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "Blue ribbon",
+                "asset": "ribbon",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Cabinet’s Candle Song",
+          "kind": "sequence",
+          "story": "The hidden cupboard has no lock, only five candle sockets and a memory of a tune Brindle’s mother used to hum. Follow the lights exactly; the cupboard listens for a pattern, not a password.",
+          "instructions": "Watch the candle pattern, then repeat it. It starts with two lights and grows each round.",
+          "winText": "Repeat all five growing candle patterns correctly to open the cupboard and reveal Brindle’s proof.",
+          "scale2": "With two players, start with a shorter pattern and allow a replay before each attempt.",
+          "scale6": "With six players, pass the pattern around so each player repeats one round; shorten the timer between turns.",
+          "meterReward": 14,
+          "why": "The candles remember a tune, and matching its pattern may persuade the handleless cupboard to open.",
+          "data": {
+            "instrument": "candles",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The labels give the theft’s order: Pell displayed a silver bauble, the lanterns turned blue, Brindle bottled the fading memories, then the bell rang west. The cupboard’s message reads: “PELL’S FLASK DRAINS JOY; BRINDLE KEPT THE REST.”",
+      "twist": "The cupboard swings open and every candle in the room leans west at once, like flowers turning to the sun. Brindle finally takes a gingerbread biscuit from Mara’s basket, insists she is only holding it “for evidence”, and then eats the evidence.",
+      "vote": {
+        "question": "How should the friends use the workroom’s proof?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Take the cupboard message to the clock tower together",
+            "outcome": "Brindle lends the group a charm that makes the tower’s foggy passages visible.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Tovin to inspect the clock tower route first",
+            "outcome": "Tovin brings a map and three unnecessary gear explanations, all of them useful.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Leave the proof under a pinecone for Pell to find",
+            "outcome": "A squirrel finds it first and appears extremely pleased with its promotion.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Merchant’s Loft",
+      "zone": "tower",
+      "locationName": "The Blueglass Clocktower Loft",
+      "ambience": "night",
+      "event": "The clock tower rises above the fog, every window blinking like a sleepy eye. In Pell’s private loft, shelves of baubles hold little blue lights that whisper familiar scraps of carols. Pell’s smile stays polished, but the silver flask in his hand is trembling.",
+      "recap": "In Brindle’s workroom the friends put the memory trail in order, mixed a gentle revealing potion and played a cupboard her mother’s candle song. The note inside named the culprit outright, every candle leaned west, and the witch finally ate a biscuit.",
+      "goal": "Navigate the clocktower, compare the competing stories, and keep the tumbling baubles safe.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Passage to the Storeroom",
+          "kind": "route",
+          "story": "The old tower’s rotating passages lead to Pell’s locked storeroom. The tiles bear faded route marks, and one gear-shaped window briefly shows the right way.",
+          "instructions": "Rotate or slide the tiles to link Market Stair to the storeroom door.",
+          "winText": "Connect Market Stair to Pell’s Storeroom to reach the stolen baubles.",
+          "scale2": "With two players, use a smaller 4×4 route layout and allow more time for tile moves.",
+          "scale6": "With six players, split into two teams to plan separate halves of the route; use a shorter shared timer.",
+          "meterReward": 14,
+          "why": "The old tower’s twisting passages stand between the friends and the storeroom they need to reach.",
+          "data": {
+            "gridSize": 5,
+            "from": "Market Stair",
+            "to": "Pell’s Storeroom"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Story Does Not Fit",
+          "kind": "fib",
+          "story": "Pell and the villagers offer competing explanations while the baubles whisper their stolen memories. Compare each statement with the earlier clues and find the one false claim.",
+          "instructions": "Read all four statements and identify the single lie. The lie contradicts the blue lanterns, the bottles, and the workroom message.",
+          "winText": "Identify the one false statement so the truth about the missing joy can come out.",
+          "scale2": "With two players, reveal one earlier clue before the choice is locked.",
+          "scale6": "With six players, each pair evaluates one statement and explains its verdict to the group.",
+          "meterReward": 15,
+          "why": "Checking each statement against what the group has already learned can show which account does not fit.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pell Vellum",
+                "statement": "“Those blue lights are ordinary lantern reflections; no joy was ever bottled.”",
+                "isLie": true
+              },
+              {
+                "name": "Brindle Moss",
+                "statement": "“I bottled the memories after the lanterns turned blue, to keep them from fading away.”",
+                "isLie": false
+              },
+              {
+                "name": "Tovin Tick",
+                "statement": "“I saw Pell take a silver flask into this tower.”",
+                "isLie": false
+              },
+              {
+                "name": "Mara Mallow",
+                "statement": "“My labelled bottle held the memory of gingerbread cooling on a windowsill.”",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pell’s claim is the only lie: the blue lanterns, named bottles, and cupboard message all confirm the joy was bottled. Brindle preserved the memories after the siphoning began; Tovin saw Pell with the flask; Mara’s bottle matched her lost memory."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Baubles on the Run",
+          "kind": "catch",
+          "story": "Pell fumbles the flask, and its baubles tumble down the loft’s open stairwell in a glittering, harmless cascade. Catch the stolen ornaments before they bounce into the fog, but dodge the ordinary trinkets tumbling after them.",
+          "instructions": "Catch the falling stolen baubles and avoid the decoy trinkets. Reach the target number of catches before time runs out.",
+          "winText": "Catch 12 stolen baubles without collecting the decoys to secure the memories for the feast.",
+          "scale2": "With two players, use a slower fall speed and a longer timer.",
+          "scale6": "With six players, split into two teams of three on separate lanes and shorten the timer.",
+          "meterReward": 12,
+          "why": "The baubles are bouncing towards the fog, so catching the precious ornaments helps keep the memories together.",
+          "data": {
+            "catchItem": "ornament",
+            "avoidItem": "button",
+            "target": 12,
+            "seconds": 60
+          }
+        }
+      ],
+      "clue": "Pell’s flask is the source of the theft. Brindle did not drain the joy; she preserved the named memories after the lanterns turned blue. The recovered baubles can return their memories, but only if the village welcomes them back together.",
+      "twist": "Pell admits he wanted to sell “everlasting cheer”, and says he honestly thought memories grew back like pine needles. Brindle tells him, “That is not how feelings work, dear disaster,” hands him a broom for the bauble dust, and then, after a moment, quietly passes him the bottle with his name on it.",
+      "vote": {
+        "question": "What should happen to Pell while the memories are gathered?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Have Pell help carry every bauble to the feast hall",
+            "outcome": "Pell carries them carefully; his polished shoes squeak at every step.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pell to apologise before the whole village",
+            "outcome": "His first apology sounds like a sales pitch; his second one is real.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Make Pell wear a bauble hat for the walk",
+            "outcome": "The hat is enormous, harmless, and briefly becomes the most popular thing in town.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "A Place at the Feast",
+      "zone": "hall",
+      "locationName": "The Hearthglow Feast Hall",
+      "ambience": "aurora",
+      "event": "The hall’s windows shine green and violet as the friends carry the recovered baubles inside. Brindle stands at the doorway with her hood dusted in snow, while the villagers’ memories begin to return in warm little flashes: a song, a recipe, a hand held across a table. Auntie Lune sets one more place, and nobody pretends it was an accident.",
+      "recap": "High in the clocktower the friends threaded the turning passages, caught out the one story that didn’t fit and dived after a stairwell full of tumbling baubles. Pell confessed, Brindle handed him a broom, and then she gave him something he hadn’t expected: the bottle with his name on it.",
+      "goal": "Gather the village at the feast hall and help everyone welcome the restored Christmas joy together.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Welcome, Welcome, Witch of Pine Hollow",
+          "kind": "rhythm",
+          "story": "The village’s welcome chant has been forgotten, but the feast musicians find its beat again. Keep the rhythm steady while Brindle crosses the hall with the restored memories.",
+          "instructions": "Tap along with the named chant on the beat. Land at least 11 of the 14 beats to keep the welcome music together.",
+          "winText": "Hit 11 or more beats to welcome Brindle and help the recovered joy settle safely into the hall.",
+          "scale2": "With two players, lower the required hits to 9 and slow the chant slightly.",
+          "scale6": "With six players, divide the beats among three pairs and use a slightly shorter timer.",
+          "meterReward": 15,
+          "why": "A shared welcome chant gives Brindle a place in the hall and helps the village find its festive voice again.",
+          "data": {
+            "song": "Brindle Comes to Supper",
+            "beats": 14,
+            "required": 11,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Last Memory in the Snow",
+          "kind": "dig",
+          "story": "One tiny joy token has slipped from the bauble basket into the drift outside the hall. Search the soft snow before it melts into the lantern glow.",
+          "instructions": "Tap snow tiles on the grid to uncover the hidden star. Avoid the icy decoy patches and use the clue to narrow your search.",
+          "winText": "Find the star beneath the snow to return the final memory to its owner.",
+          "scale2": "With two players, use a 5×5 grid with fewer hazards and extra time.",
+          "scale6": "With six players, use the full grid but let each pair search a separate section before combining results.",
+          "meterReward": 12,
+          "why": "One last joy token has slipped into the snow, and the feast is not quite complete until it is found.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "star",
+            "treasureName": "The final joy token, a small star that remembers shared laughter",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for Brindle",
+          "kind": "pitch",
+          "story": "Auntie Lune offers the first cup of cocoa to the friends, then quietly leaves a place beside the fire for Brindle. Someone must persuade the village that the witch belongs at the feast—not as a suspect, but as a friend.",
+          "instructions": "Write a toast of 12+ words: welcome Brindle, name one clue that proved she protected the memories, and invite everyone to celebrate.",
+          "winText": "Deliver a warm toast that welcomes Brindle, names evidence of her good intent, and invites the village to share the feast.",
+          "scale2": "With two players, each person contributes one sentence to a shared toast; the AI judge checks the combined speech.",
+          "scale6": "With six players, have three pairs draft short lines, then combine them into one toast of at least 12 words.",
+          "meterReward": 15,
+          "why": "A warm toast can welcome Brindle as a friend and invite the whole village to share the celebration.",
+          "data": {
+            "prompt": "Give a festive toast welcoming Brindle to the village feast.",
+            "criteria": "The toast warmly welcomes Brindle, references evidence that she preserved rather than stole the memories (such as the labelled bottles or the cupboard message), and invites the group to celebrate together. Reward specific, kind, lightly funny details.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The final Memory Shard fits the recovered baubles. Together they return the village’s Christmas joy—not as a thing to own, but as memories the friends share.",
+      "twist": "Pell opens the bottle labelled with his own name, and everyone sees why it glowed brightest. It holds his first Christmas memory: a small boy at his gran’s market stall selling a tin star for a penny and a hug. He gave that one away years ago, and he has been trying to buy the feeling back ever since. Brindle takes her chair, Pell washes the cocoa mugs without being asked, Wick steals Pell’s marshmallow, and every lantern burns gold again.",
+      "vote": {
+        "question": "What should the friends do to begin the feast?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Raise cocoa cups and sing the welcome chant together",
+            "outcome": "The hall fills with voices; even Pell finds the right note on the second try.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Give Brindle the first slice of gingerbread",
+            "outcome": "She claims she is testing it for curses, then asks for a second slice. Mara winks: it is from one of her ‘funny batches’.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Let Wick officially judge the feast decorations",
+            "outcome": "Wick awards every wreath a suspicious look and one stolen ribbon.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight, the friends return every memory and the blue lanterns turn gold one by one, as if someone is walking down the square lighting them. Brindle sits in the chair Auntie Lune has kept for her for years. Pell gives away his finest bauble for a penny and a hug, and Pine Hollow laughs again, all together and in the middle of a joke, under the aurora.",
+    "softLoseText": "The friends still return every memory, but the welcome takes a little longer. The feast starts late, the cocoa goes lukewarm, and Brindle declares the lumpy gingerbread “surprisingly effective.” Everyone is safe, forgiven where it has been earned, and together for Christmas, and next year Auntie Lune means to put the chair out early."
+  },
+  "rewards": [
+    "Blueglass Memory Lantern: a lantern skin that glows teal when players stand together.",
+    "Brindle’s Hood Pin: a tiny pinecone charm with a candle-bright centre.",
+    "Pine Hollow Feast Scarf: a deep-violet scarf threaded with gold stars.",
+    "Wick’s Ribbon: a crooked red ribbon that occasionally flutters on its own."
+  ]
+}

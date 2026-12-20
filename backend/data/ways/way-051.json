@@ -1,0 +1,833 @@
+{
+  "id": 51,
+  "title": "The Midnight Manor Lockdown",
+  "theme": "dark",
+  "tagline": "Five guests, two enchanted sleepers, and one ornament with a grudge.",
+  "setting": {
+    "name": "Gloamglass Manor",
+    "description": "A snowbound mountain manor where frost feathers the windowpanes, blue lanterns sway in drafts that have no source, and every clock runs seven minutes slow. Friends gather here each Christmas Eve for a candlelit supper, a ridiculous gift swap, and the traditional contest to see who can make the most overdramatic toast."
+  },
+  "hook": "Five guests arrive at Gloamglass Manor for Christmas, bringing odd gifts and older grudges than anyone admits. At midnight, the front doors seal in a lacework of ice—and the brass clock gives one soft, backward chime. By morning, guest Elian is frozen in a perfectly harmless enchanted sleep, a strange ornament is missing, and someone has left a note in the frost: “A promise kept late is still a promise.” Find the truth before the manor claims another sleeper, then give an old hurt a better ending.",
+  "premise": {
+    "who": "You and your friends gather at Gloamglass Manor for your candlelit Christmas supper, ridiculous gift swap, and annual overdramatic-toast contest. Outside, snow hushes the mountain; inside, every clock is seven minutes slow.",
+    "stakes": "The manor’s enchantment has already left a guest sleeping, and its icy lockdown threatens the warm, welcoming Christmas gathering you came to share. Find the truth before anyone else is caught in its spell.",
+    "goal": "Across five days, explore the manor, piece together its unsettling Christmas mystery, and help the friends within it find a kinder way forward. Keep the hearth bright enough for a celebration together."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10172F",
+    "accent": "#5C477E",
+    "glow": "#8EF0DE"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Frost Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-lamplighter",
+      "name": "The Lamplighter",
+      "ability": "Once per day, coax a free hint from any activity: a little truth in the dark.",
+      "abilityKind": "reveal",
+      "emoji": "🕯️",
+      "bestFor": "Groups who like a nudge when a puzzle gets foggy.",
+      "storyRole": "You’re the friend who likes coaxing a little clarity from a shadowy corner. At a manor full of candlelight and whispered mysteries, your steady eye helps the group find its next step."
+    },
+    {
+      "id": "the-parlour-sleuth",
+      "name": "The Parlour Sleuth",
+      "ability": "Ask three extra NPC questions each day; even a nervous guest has a second sentence.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Groups who love interviews and character clues.",
+      "storyRole": "You’re the friend who can keep a conversation going past the first careful answer. Your knack for asking again helps the group hear what guests mean, not just what they manage to say."
+    },
+    {
+      "id": "the-hearthkeeper",
+      "name": "The Hearthkeeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "🔥",
+      "bestFor": "Groups who want a friendly buffer after a tricky round.",
+      "storyRole": "You’re the friend who notices when everyone needs warmth, a pause, or a brave little laugh. With the manor’s chilly enchantment pressing in, your cosy steadiness keeps spirits up."
+    },
+    {
+      "id": "the-keepsake-maker",
+      "name": "The Keepsake Maker",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Groups who like comparing details and keeping a tidy case board.",
+      "storyRole": "You’re the friend who saves the small details others might overlook. As clues pile up among the manor’s old records and Christmas curios, you help the group keep its memories together."
+    },
+    {
+      "id": "the-bellringer",
+      "name": "The Bellringer",
+      "ability": "Double the Hearthglow reward from one sequence or rhythm activity each day.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Groups who enjoy musical memory and timing games.",
+      "storyRole": "You’re the friend who remembers a tune after one listen and can persuade a group to find the beat together. In a manor full of chiming clocks and old Christmas music, that knack matters."
+    },
+    {
+      "id": "the-passage-scout",
+      "name": "The Passage Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Groups who like searching and brisk challenges.",
+      "storyRole": "You’re the friend who spots a side route, a tucked-away corner, or the one lantern everyone else missed. The manor is full of shifting passages and dim rooms, so your curiosity leads the way."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "elian-voss",
+      "name": "Elian Voss",
+      "title": "The Bookbinder",
+      "personality": "Gentle, observant, and prone to apologising to furniture he bumps into. First to fall into enchanted sleep.",
+      "speechStyle": "Soft, precise sentences; says “if you please” even to a stubborn door.",
+      "knowledge": "Knows the old manor song and remembers that its final verse was once sung as an apology.",
+      "secret": "He brought a repaired page from the manor's old Christmas guestbook, hoping to return it anonymously.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Elian Voss, the Bookbinder, speaks in soft, precise sentences and says “if you please” even to stubborn doors. You meet him among the guests at Gloamglass Manor’s Christmas gathering.",
+      "wants": "He hopes for a peaceful Christmas, with good company and a little time for books.",
+      "look": {
+        "kind": "human",
+        "primary": "#52627F",
+        "secondary": "#E7D9C4",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "mara-quill",
+      "name": "Mara Quill",
+      "title": "The Manor Archivist",
+      "personality": "Dramatic and sharp-eyed; adores a mystery, especially when she has already alphabetised it.",
+      "speechStyle": "Grand declarations followed by a dry little “obviously.”",
+      "knowledge": "The records say the silver-bell ornament belonged to the old winter gathering; a promise about it was left unfinished.",
+      "secret": "She has been hiding a cracked teacup because she broke it during an overenthusiastic file search.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mara Quill, the Manor Archivist, loves a mystery enough to alphabetise it before breakfast, then adds a dry “obviously.” She knows the manor well and joins you among the Christmas guests.",
+      "wants": "She wants the Christmas gathering to be memorable—and its many details properly recorded.",
+      "look": {
+        "kind": "human",
+        "primary": "#493C70",
+        "secondary": "#D5C7E8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tomas-reed",
+      "name": "Tomas Reed",
+      "title": "The Clock-Mender",
+      "personality": "Patient, fidgety, and fascinated by mechanisms. Carries a tiny screwdriver for emergencies and jam jars.",
+      "speechStyle": "Ticks off thoughts on his fingers and makes quiet clock noises when concentrating.",
+      "knowledge": "The midnight seal was triggered by a three-note chime, not by the lock itself.",
+      "secret": "He adjusted the foyer clock to run seven minutes slow so the annual toast would not start before the cocoa was ready.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Tomas Reed, the Clock-Mender, carries a tiny screwdriver and ticks thoughts off on his fingers when concentrating. You can find him among the guests, keeping a close eye on the manor’s clocks.",
+      "wants": "He wants the manor’s clocks to behave and the Christmas festivities to start at the right moment.",
+      "look": {
+        "kind": "human",
+        "primary": "#3D6970",
+        "secondary": "#B6D7D1",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Kitchen Magpie",
+      "personality": "A clever magpie who collects shiny things, including buttons, teaspoons, and compliments.",
+      "speechStyle": "Bright squawks, repeated words, and the occasional perfectly timed “Not me!”",
+      "knowledge": "Saw someone carry a silver-bell ornament towards the west passage, though the lantern light made the coat look dark.",
+      "secret": "Stole a spoon to admire its shine and tucked it in a boot. It is not the missing ornament.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Pip, the Kitchen Magpie, collects shiny things and brightens the kitchen with repeated squawks and the occasional perfectly timed “Not me!” This clever bird is part of the manor’s lively Christmas crowd.",
+      "wants": "Pip wants a cheerful Christmas, a few compliments, and perhaps one more glinting treasure.",
+      "look": {
+        "kind": "animal",
+        "primary": "#303645",
+        "secondary": "#9DE8D9",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "oren-vale",
+      "name": "Oren Vale",
+      "title": "The Guest of the Green Scarf",
+      "personality": "Warm, courteous, and visibly uncomfortable whenever the old manor traditions are discussed.",
+      "speechStyle": "Careful, polished phrases; begins answers with “To be fair…”",
+      "knowledge": "His family once hosted the manor's winter gathering, and a quarrel over an unfinished Christmas promise ended it.",
+      "secret": "He is the one carrying the cursed ornament. He hoped to make amends privately, but the spell mistook his silence for keeping the grudge alive.",
+      "knowsFromDay": 3,
+      "zone": "lake",
+      "isSuspect": true,
+      "bio": "Oren Vale, the Guest of the Green Scarf, offers polished, careful phrases that often begin, “To be fair…” He has been to every Christmas at Gloamglass Manor and still cannot find the downstairs cloakroom.",
+      "wants": "He hopes the gathering will go smoothly and worries that old traditions may make the evening awkward.",
+      "look": {
+        "kind": "human",
+        "primary": "#456158",
+        "secondary": "#E1C982",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nessa-bell",
+      "name": "Nessa Bell",
+      "title": "The Lantern Keeper",
+      "personality": "Cheerfully superstitious and practical enough to bring spare wicks for a ghost.",
+      "speechStyle": "Breezy sayings, usually involving weather or soup.",
+      "knowledge": "The manor's curse answers to a sincere shared toast, not to force; the silver-bell ornament is its focus.",
+      "secret": "She practices ghost stories in the mirror and jumps at her own dramatic pauses.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Nessa Bell, the Lantern Keeper, brings spare wicks for a ghost and peppers her breezy sayings with weather or soup. She’s among the guests helping the manor feel bright at Christmas.",
+      "wants": "She wants the lanterns burning warmly and everyone to feel safe and welcome.",
+      "look": {
+        "kind": "human",
+        "primary": "#835B50",
+        "secondary": "#F1C8A7",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Mistletoe Menace",
+    "pranks": [
+      "Secretly swap two harmless gift tags, then reveal the correction with an exaggerated bow.",
+      "Leave a tiny paper snowflake in a friend's boot with a note reading “I saw nothing.”",
+      "Make one lantern seem to “wink” by briefly dimming it, then claim it is practising for the party."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Door That Chimed Back",
+      "zone": "cottage",
+      "locationName": "The Frosted Foyer",
+      "ambience": "night",
+      "event": "Snow hisses against Gloamglass Manor's tall windows as five guests stamp slush from their boots and hang coats beside a brass umbrella stand shaped like a sleepy fox. At midnight, the front doors lace over with blue ice; the foyer clock strikes once, then answers itself with three backward notes. A little curl of frost writes itself on the glass: “A promise kept late is still a promise.”",
+      "goal": "Discover what happened at the sealed doors and gather the guests’ first clues.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Guests and Their Keepsakes",
+          "kind": "match",
+          "story": "Five guests have crowded the entry bench with travel tokens and Christmas gifts. Match each person to the object that unmistakably belongs to them.",
+          "instructions": "Drag each guest to their keepsake, using the descriptions and habits. All five pairs must be right.",
+          "winText": "Every guest is paired with the right keepsake, and the crowded bench finally looks almost organised.",
+          "scale2": "With two players, show four pairs instead of five and allow extra time to compare details.",
+          "scale6": "Split into two teams and match all five pairs on a shorter timer; both teams must agree on the final board.",
+          "meterReward": 8,
+          "why": "Matching each guest to a familiar keepsake gives the group a vivid first impression of the people gathered at the manor.",
+          "data": {
+            "theme": "The five guests and the travel tokens they brought to the manor",
+            "pairs": [
+              {
+                "a": "Elian, the bookbinder",
+                "b": "A ribbon-tied book"
+              },
+              {
+                "a": "Mara, the archivist",
+                "b": "A pair of reading glasses"
+              },
+              {
+                "a": "Tomas, the clock-mender",
+                "b": "A tiny brass gear"
+              },
+              {
+                "a": "Oren, the guest in the green scarf",
+                "b": "A green wool scarf"
+              },
+              {
+                "a": "Nessa, the lantern keeper",
+                "b": "A glass lantern"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Snow-Streaked Entry Log",
+          "kind": "sort",
+          "story": "A gust has flipped the entry log onto the floor, where five arrival times are smudged but still readable. Put the guests back in the order they arrived.",
+          "instructions": "Drag the arrival entries into chronological order, earliest to latest. The times are printed on the entries, so no guessing is needed.",
+          "winText": "The log is back in order, from the earliest knock to the last-minute arrival.",
+          "scale2": "With two players, use four entries and allow more sorting time.",
+          "scale6": "With six players, divide the entries among two teams; each team orders its half, then combine them on a shorter timer.",
+          "meterReward": 7,
+          "why": "Putting the snow-smudged entry log in order gives everyone a shared picture of who arrived when.",
+          "data": {
+            "prompt": "Order the guests by the times written in the entry log, earliest arrival first.",
+            "items": [
+              "Elian — 8:10",
+              "Mara — 8:25",
+              "Tomas — 8:40",
+              "Nessa — 8:55",
+              "Oren — 9:10"
+            ]
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Warning in the Ice",
+          "kind": "cipher",
+          "story": "The frozen front door hides a message beneath its glittering crust. Tomas says the letters look “shifted, like the hands of a clock.”",
+          "instructions": "Decode the message using the cipher clue. The plaintext is the warning the door is trying to give you.",
+          "winText": "You read the door's warning before the ice can swallow the last letters.",
+          "scale2": "With two players, reveal one extra letter as a starter and allow extra time.",
+          "scale6": "With six players, split the alphabet into sections for a quick team solve; combine the letter guesses before the timer ends.",
+          "meterReward": 9,
+          "why": "The icy writing is the manor’s first warning, and deciphering it may help explain the strange chime.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "THREE BELLS SEAL DOORS",
+            "hint": "Each letter has been moved forward by three places; move it back three."
+          }
+        }
+      ],
+      "clue": "The backward three-note chime triggered the door seal. Oren arrived last, carrying a green scarf; the entry log shows he was the last guest through the door.",
+      "twist": "The foyer clock strikes thirteen without moving its hands. In the east guest room, Elian is found tucked beneath a blanket of harmless blue frost, peacefully asleep; a silver-bell ornament is missing from the display case.",
+      "vote": {
+        "question": "How should the friends respond to the sealed doors?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Tomas's clockwork checks",
+            "outcome": "The group checks the locks and clock together, learning that the chime—not a broken door—is involved.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Make a brave cocoa patrol",
+            "outcome": "Everyone takes warm mugs through the foyer; the spirits seem less bold around a group.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Challenge the door to a staring contest",
+            "outcome": "The door wins without blinking. The guests laugh, though the ice creeps a little farther.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Room Held in Blue",
+      "zone": "cottage",
+      "locationName": "The East Guest Room",
+      "ambience": "fog",
+      "event": "Morning light turns the frost on Elian's windows into a blue stained-glass pattern. He sleeps soundly, breathing evenly, while his cocoa sits untouched and the spoon balances on its saucer as if caught mid-stir. A faint line of sparkling frost leads from his bedside to a bookcase that has never quite sat flush with the wall.",
+      "recap": "At midnight, the foyer doors sealed in blue ice and the clock answered itself with backward notes. By morning, Elian was safely asleep beneath harmless frost, and a silver-bell ornament was missing.",
+      "goal": "Explore Elian’s room and work out what the strange night left behind.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Search Elian's Room",
+          "kind": "hidden",
+          "story": "The room smells of cedar, cold cocoa, and the lavender soap Elian packed. Search the tidy little room for objects that explain how his enchanted sleep began.",
+          "instructions": "Find the hidden objects in the clutter: at least four of eight. The frosted key, disturbed blanket and silver thread matter most.",
+          "winText": "The search turns up at least four clues, perhaps including a silver thread caught where it should not be.",
+          "scale2": "With two players, highlight one clue at the start and give the search more time.",
+          "scale6": "With six players, split the room into search zones and use a shorter timer; report finds to the shared board.",
+          "meterReward": 12,
+          "why": "A careful search of Elian’s room may show what he was doing before the frost reached him.",
+          "data": {
+            "room": "Elian's East Guest Room",
+            "items": [
+              {
+                "name": "Frosted key",
+                "asset": "key"
+              },
+              {
+                "name": "Silver-bell ornament sketch",
+                "asset": "ornament"
+              },
+              {
+                "name": "Disturbed blanket",
+                "asset": "scarf"
+              },
+              {
+                "name": "Unfinished cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "Lavender ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "Old guestbook",
+                "asset": "book"
+              },
+              {
+                "name": "Silver thread",
+                "asset": "button"
+              },
+              {
+                "name": "Pinecone paperweight",
+                "asset": "pinecone"
+              }
+            ],
+            "required": 4
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Alibis by the Hearth",
+          "kind": "quiz",
+          "story": "The guests gather beside a fireplace that crackles green at the edges, each offering a detail from the strange night. The room's clues make it possible to separate what is known from what is merely spooky.",
+          "instructions": "Choose the best answer to each question using the arrival log and the room clues. You pass by answering at least three questions correctly.",
+          "winText": "The alibis line up, and the strange night starts to make sense.",
+          "scale2": "With two players, ask three questions and accept two correct answers.",
+          "scale6": "With six players, split into teams, ask all four questions on a shorter timer, and compare answers before submitting.",
+          "meterReward": 10,
+          "why": "Comparing the guests’ recollections with the night’s events helps the group sort solid details from uneasy guesses.",
+          "data": {
+            "questions": [
+              {
+                "q": "What sound sealed the manor doors?",
+                "options": [
+                  "A single drumbeat",
+                  "Three backward chime notes",
+                  "A raven's call",
+                  "A clock striking thirteen"
+                ],
+                "answer": 1,
+                "explain": "The door's warning and Tomas's inspection point to the three-note chime."
+              },
+              {
+                "q": "Who arrived last according to the entry log?",
+                "options": [
+                  "Elian",
+                  "Mara",
+                  "Tomas",
+                  "Oren"
+                ],
+                "answer": 3,
+                "explain": "Oren's entry is marked 9:10, the latest time."
+              },
+              {
+                "q": "What trail led away from Elian's bedside?",
+                "options": [
+                  "Golden crumbs",
+                  "Blue sparkling frost",
+                  "Wet bootprints",
+                  "Green feathers"
+                ],
+                "answer": 1,
+                "explain": "A line of blue frost led to the bookcase."
+              },
+              {
+                "q": "What was untouched in Elian's room?",
+                "options": [
+                  "His cocoa",
+                  "His book",
+                  "His scarf",
+                  "His key"
+                ],
+                "answer": 0,
+                "explain": "The cocoa sat unfinished beside him."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Elian's Bedside Riddle",
+          "kind": "riddle",
+          "story": "A note rests beneath Elian's pillow, its edges crisp with frost but its ink still legible. The riddle points to the place where he was last seen awake.",
+          "instructions": "Type the short answer that fits the riddle. You win when you identify the room feature Elian visited.",
+          "winText": "The answer points to where Elian was last awake—and what might lie behind it.",
+          "scale2": "With two players, show the gentle hint sooner and allow extra time to type.",
+          "scale6": "With six players, let each player suggest one answer before the group submits its choice.",
+          "meterReward": 8,
+          "why": "Elian’s bedside riddle points towards where he was last awake and gives the search a place to begin.",
+          "data": {
+            "riddle": "I hold a hundred journeys tight, yet never leave my wooden wall. Pull my spine and find the night; what am I?",
+            "answer": "bookcase",
+            "accept": [
+              "bookcase",
+              "bookshelf",
+              "the bookcase",
+              "shelf",
+              "bookshelves"
+            ],
+            "hint": "Look for the place that holds Elian's books—and might hide a way through."
+          }
+        }
+      ],
+      "clue": "A silver thread and blue frost lead behind the bookcase. Elian was awake there shortly before the three-note chime; the passage goes towards the manor's old records.",
+      "twist": "From behind the bookcase, a tiny chime answers the clock. On the old guestbook's cover, an unfamiliar line appears in frost: “The promise was mine to make.”",
+      "vote": {
+        "question": "Which lead should the group pursue first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Open the hidden bookcase passage",
+            "outcome": "The group finds an old panel and gains confidence that the mystery is inside the manor.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask every guest for a careful timeline",
+            "outcome": "The guests compare their memories over cocoa, and small contradictions become easier to notice.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask Pip to interrogate the spoon",
+            "outcome": "Pip performs an excellent interrogation. The spoon refuses to talk, but everyone gets a laugh.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Passage That Remembers",
+      "zone": "tower",
+      "locationName": "The Turning Gallery",
+      "ambience": "aurora",
+      "event": "The hidden passage climbs behind the library shelves and bends towards a sealed chapel door, its panels turning whenever a lantern swings. Green aurora light leaks through the cracks, making the carved holly leaves look as if they are breathing. Mara finds an old record tucked into a hinge: the manor's Christmas gathering ended after an apology was promised and never spoken.",
+      "recap": "In Elian’s room, the group found signs leading behind the bookcase and towards old records. A note appeared on the guestbook, while a tiny chime answered from beyond the hidden passage.",
+      "goal": "Follow the manor’s turning passage and compare the old record with the guests’ accounts.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "A Route Through the Turning Gallery",
+          "kind": "route",
+          "story": "The manor's passage tiles rotate with a soft wooden clunk. Connect the library entrance to the chapel exit without losing the route in the shifting walls.",
+          "instructions": "Rotate or slide the tiles to link the Library to the Chapel.",
+          "winText": "The last tile clicks into place, and the passage opens towards the old records.",
+          "scale2": "With two players, use a smaller 4-by-4 layout and provide extra time.",
+          "scale6": "With six players, split the tiles between two teams and use a shorter timer before joining the sections.",
+          "meterReward": 13,
+          "why": "The passage shifts beneath the manor, so finding a route is the only way to reach what lies beyond its turning walls.",
+          "data": {
+            "gridSize": 4,
+            "from": "Library",
+            "to": "Chapel"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Three Notes Remember",
+          "kind": "sequence",
+          "story": "A row of silver chimes hangs behind the chapel panel, cloudy with age. Their pattern is the same one that woke the manor's old magic.",
+          "instructions": "Listen to the chimes as they play a growing pattern, then repeat each sequence in order. Win by completing all rounds.",
+          "winText": "The final pattern rings true, and the chapel panel unlocks with a sigh of dust.",
+          "scale2": "With two players, use three rounds and begin with two notes.",
+          "scale6": "With six players, let teammates take turns repeating the sequence and shorten the response timer.",
+          "meterReward": 12,
+          "why": "The old chimes carry a pattern the manor seems to remember, and hearing it may reveal how the passage responds.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "One Account Does Not Ring True",
+          "kind": "fib",
+          "story": "The old guestbook says the winter gathering stopped after a promise of an apology. Three guests offer stories about the quarrel, but one detail contradicts the record.",
+          "instructions": "Exactly one guest is lying. Find the impossible statement using the old guestbook’s date and wording.",
+          "winText": "You catch the one account that contradicts the old guestbook.",
+          "scale2": "With two players, present three accounts and reveal the guestbook date before submitting.",
+          "scale6": "With six players, split into teams to cross-check the accounts against the record, then submit one shared answer.",
+          "meterReward": 14,
+          "why": "The guestbook and the guests’ stories do not sit neatly together, so the group must check each account against the record.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara",
+                "statement": "The guestbook says the apology was promised for the following Christmas.",
+                "isLie": false
+              },
+              {
+                "name": "Tomas",
+                "statement": "The three-note chime was added after the quarrel, to mark the promised apology.",
+                "isLie": false
+              },
+              {
+                "name": "Oren",
+                "statement": "The record says the apology had already been spoken that same night.",
+                "isLie": true
+              },
+              {
+                "name": "Nessa",
+                "statement": "The gathering ended before anyone could make the promised apology.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Oren's account conflicts with the guestbook: the apology was promised for the following Christmas and was never recorded as spoken. Oren is protecting an old family story, but the evidence does not yet prove he caused the enchantment."
+          }
+        }
+      ],
+      "clue": "The old record names the unfinished apology as the heart of the grudge. Oren's account falsely claims it had already been spoken; the silver-bell ornament is tied to the three-note chime.",
+      "twist": "A portrait in the chapel blinks—then sneezes a puff of harmless frost. Beneath it, a fresh silver thread trails towards the ballroom display, and Oren's green scarf is briefly seen around a corner.",
+      "vote": {
+        "question": "How should the group handle Oren's contradictory account?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask him gently about the old record",
+            "outcome": "Oren admits the story is personal and promises to explain when the group has the whole evidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Keep comparing evidence before confronting anyone",
+            "outcome": "The group avoids a rush to blame and adds the contradiction to the shared board.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Hold a trial for the portrait",
+            "outcome": "The portrait gets a tiny paper wig; the real evidence, fortunately, stays on the board.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Second Silent Bell",
+      "zone": "hall",
+      "locationName": "The Candlelit Ballroom",
+      "ambience": "dusk",
+      "event": "A second circle of blue frost blooms around the ballroom display, where candle flames lean towards an empty velvet hook. Nessa is found asleep in a chair, smiling as though someone has just offered her excellent soup; she is safe, warm, and impossible to wake. The silver-bell ornament now hangs from Oren's green scarf, its tiny bell ringing without moving.",
+      "recap": "The turning gallery led the group deeper into the manor’s past, where an old record described an apology left unfinished. Oren’s account did not match it, and a fresh trail drew attention towards the ballroom.",
+      "goal": "Study the ballroom’s ornaments and find a way to ease the growing frost.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Count the Cursed Ornaments",
+          "kind": "count",
+          "story": "The ballroom display is full of bright decoys: tiny silver bells and ornaments that look suspiciously alike. Count only the round ornaments marked with the same three-notch crescent as the cursed one.",
+          "instructions": "Count only the crescent-marked ornaments, ignoring the little bell decoys. Submit the exact number to win.",
+          "winText": "You count the marked ornaments correctly and spot the pattern's repeated crescent.",
+          "scale2": "With two players, show fewer ornaments and allow more counting time.",
+          "scale6": "With six players, assign sections of the display to teams; combine counts on a shorter timer.",
+          "meterReward": 12,
+          "why": "Counting the distinctive ornaments helps the group tell the ballroom’s meaningful decorations from its shiny distractions.",
+          "data": {
+            "asset": "ornament",
+            "decoy": "bell",
+            "question": "How many crescent-marked ornaments hang in the display? (Ignore the little bells.)",
+            "answer": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw the Three-Notch Bell",
+          "kind": "sketch",
+          "story": "Mara describes the ornament before anyone touches it: “Silver, bell-shaped, with a crescent scratched in three places, and a thread tied through the clapper.” Sketch it so the group can compare the drawing with the original.",
+          "instructions": "Draw Mara’s silver bell: a bell shape, a crescent, three notches, and a thread or clapper.",
+          "winText": "Your sketch captures the ornament's distinctive mark clearly enough to compare it with the one on Oren's scarf.",
+          "scale2": "With two players, focus on the bell shape, crescent, and three notches; allow extra drawing time.",
+          "scale6": "With six players, let partners add details in turns and use a shorter drawing timer.",
+          "meterReward": 12,
+          "why": "A careful sketch gives everyone a clear description to compare with the ornament in the ballroom.",
+          "data": {
+            "subject": "A silver-bell Christmas ornament with its identifying marks",
+            "features": [
+              "bell-shaped silver ornament",
+              "crescent mark",
+              "exactly three notches",
+              "thread through or beside the clapper"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Mixture for the Frost",
+          "kind": "mix",
+          "story": "Nessa's lantern book has fallen open to a recipe written in the margin: “For a spell that feeds on silence, bring warmth, evergreen, and a ringing note.” A row of tempting pantry odds and ends waits beside the candle.",
+          "instructions": "Pick the three ingredients that fit the clue: warmth, evergreen and a ringing note.",
+          "winText": "The right three ingredients go into the bowl, and the blue frost loosens at the edges.",
+          "scale2": "With two players, show five ingredients and allow extra time to reread the clue.",
+          "scale6": "With six players, have teams select ingredients simultaneously, then use a shorter timer to agree on the final three.",
+          "meterReward": 15,
+          "why": "Nessa’s lantern-book recipe offers a practical way to respond to the frost using familiar Christmas ingredients.",
+          "data": {
+            "prompt": "Choose the three ingredients named by Nessa's clue: warmth, evergreen, and a ringing note.",
+            "clue": "Warmth means a candle; evergreen means a pinecone; a ringing note means a bell. The other items are decoys.",
+            "ingredients": [
+              {
+                "name": "Candle",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": true
+              },
+              {
+                "name": "Bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Snowflake",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Mug",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "Raven feather",
+                "asset": "feather",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The ornament's three-notch crescent matches the sketch and the silver thread from Elian's room. It is on Oren's scarf. Nessa's recipe proves the spell weakens when warmth, evergreen, and a ringing note are brought together.",
+      "twist": "The protective mixture makes the ballroom candles burn gold again. Oren takes the ornament from his scarf and says, “I thought carrying it would make the apology easier. I did not mean for anyone to sleep.”",
+      "vote": {
+        "question": "Who should carry the ornament while the group prepares to break its curse?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Have Oren carry it with friends beside him",
+            "outcome": "Oren agrees, no longer alone with the old hurt; the ornament's chime softens.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Place it on a cushioned tray and keep watch together",
+            "outcome": "The group keeps the ornament safe while making clear that no one has to face the curse alone.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Give it a tiny scarf and call it the guest of honour",
+            "outcome": "The ornament looks absurdly dignified. Oren laughs, and the room feels warmer.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Toast That Unfroze the House",
+      "zone": "hall",
+      "locationName": "The Gloamglass Ballroom",
+      "ambience": "aurora",
+      "event": "The friends carry the silver-bell ornament into the ballroom, where the windows glow with a green-and-teal aurora and the frost has drawn tiny holly leaves around every pane. Elian and Nessa still sleep gently beneath warm blankets, while cocoa steams in cups arranged for everyone—including two that are waiting patiently. Oren stands beside the ornament, ready at last to tell the whole story.",
+      "recap": "In the candlelit ballroom, the group studied the ornament and prepared a mixture that warmed the room. Oren admitted he had carried it and said he never meant for anyone to sleep.",
+      "goal": "Gather the friends, face the old promise together, and restore a joyful Christmas gathering.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Ring the Manor's Old Chant",
+          "kind": "rhythm",
+          "story": "The chapel record gives the old Christmas chant, a rhythm that once brought guests together before the grudge split them apart. The silver-bell ornament waits for the final beat.",
+          "instructions": "Tap along with the named chant as the beats play. Hit at least the required number of beats in time to open the curse's final seal.",
+          "winText": "The last beat rings cleanly; every candle answers with a warm, steady flame.",
+          "scale2": "With two players, require fewer successful taps and allow a slightly slower tempo.",
+          "scale6": "With six players, divide the beats among partners and use a shorter response window.",
+          "meterReward": 18,
+          "why": "The manor’s old chant is tied to its Christmas gathering, and its familiar rhythm brings the group together at a crucial moment.",
+          "data": {
+            "song": "Three Bells, One Hearth",
+            "beats": 12,
+            "required": 9,
+            "bpm": 90
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Through the Darkened Hall",
+          "kind": "maze",
+          "story": "When the chant opens the seal, the ballroom rearranges into a maze of shadowy corridors and softly swaying lanterns. Follow the safe path to the ornament's old place beneath the manor clock.",
+          "instructions": "Walk through the maze to reach the silver-bell ornament at the clock alcove. Avoid dead ends and follow the glowing lantern trail.",
+          "winText": "You reach the clock alcove together, where the ornament belongs beside the old guestbook.",
+          "scale2": "With two players, use a smaller maze and leave an extra lantern hint visible.",
+          "scale6": "With six players, split the maze into route sections and use a shorter timer; join the routes before moving.",
+          "meterReward": 16,
+          "why": "The darkened ballroom rearranges around you, so finding the way through matters before the gathering can continue.",
+          "data": {
+            "size": 7,
+            "goalName": "Silver-bell ornament",
+            "goalAsset": "ornament"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Unfinished Promise",
+          "kind": "pitch",
+          "story": "At the clock alcove, the old guestbook opens to the page where a family promised an apology and then stayed away. Oren steps forward, ready to say what the record never could.",
+          "instructions": "Write a toast of 15+ words: name Oren’s inherited grudge, own the unfinished apology, welcome everyone back to Christmas.",
+          "winText": "The group's toast names the hurt without passing it on; the silver bell rings, the curse breaks, and both sleepers wake.",
+          "scale2": "With two players, allow a shorter toast of at least 8 words and let each person contribute one sentence.",
+          "scale6": "With six players, invite each player to add one line and combine them into a single shared toast.",
+          "meterReward": 20,
+          "why": "A kind, honest toast gives the friends a chance to acknowledge the unfinished promise and welcome one another together.",
+          "data": {
+            "prompt": "Give a warm Christmas reconciliation toast that names the old grudge and welcomes the sleepers back.",
+            "criteria": "Must mention Oren or his family's old grudge, acknowledge that the apology was left unfinished, offer forgiveness or a fresh start, and warmly welcome Elian and Nessa. Keep it kind, specific, and celebratory.",
+            "minWords": 15
+          }
+        }
+      ],
+      "clue": "Oren reveals that his family promised an apology after the old gathering ended, but shame kept the promise unspoken. He brought the silver-bell ornament to return it and meant to apologise privately; carrying it in silence fed the enchantment. The curse was a lonely old spell, not a deliberate attack.",
+      "twist": "Oren speaks the apology aloud, then offers the group the ornament's ribbon to tie around the guestbook. The silver bell rings once, warmly; Elian and Nessa wake, blink at the cocoa, and ask whether the gift swap has started yet. The doors swing open, the snow settles, and Gloamglass Manor glows like a lantern.",
+      "vote": {
+        "question": "How should the friends begin the restored Christmas gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share a welcome toast around the hearth",
+            "outcome": "Everyone is welcomed back, and the last blue shadows fade from the manor.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Start the gift swap, with no guessing the giver",
+            "outcome": "The room fills with laughter, paper ribbons, and enthusiastic guesses that are immediately declared incorrect.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Let Pip choose the first song",
+            "outcome": "Pip chooses a two-note melody and repeats it with great confidence until everyone joins in.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The group reaches 70 Hearthglow or more, shares the apology the manor waited years to hear, and breaks the spell. Elian and Nessa wake safely, the doors open, and the friends celebrate Christmas together beneath the aurora-lit windows.",
+    "softLoseText": "The manor's frost softens but does not fully lift before the evening ends. Everyone stays warm and safe, and the sleepers remain peacefully enchanted while the friends share cocoa and promise to return tomorrow with another song, another clue, and a much better apology."
+  },
+  "rewards": [
+    "Gloamglass Aurora Lantern",
+    "Silver-Bell Ornament Backpack Charm",
+    "Frosted Foyer Window Frame",
+    "The Three Bells, One Hearth Emote"
+  ]
+}

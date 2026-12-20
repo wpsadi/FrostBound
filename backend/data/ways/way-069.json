@@ -1,0 +1,836 @@
+{
+  "id": 69,
+  "title": "The Echo in the Frostglass",
+  "theme": "dark",
+  "tagline": "A century-old Christmas wrong is still waiting to be made right.",
+  "setting": {
+    "name": "Bellweather House",
+    "description": "A shuttered lakeside village manor whose grand winter hall still smells faintly of orange peel and extinguished candles. Frost feathers its tall windows from the inside; whenever the old clock strikes, a shimmering Christmas gathering flickers across the glass. It is no ghost and no monster: Elsie grew up, moved away, and lived a long and happy life. This is only the house’s frost-memory of one unkind night—a memory that has forgotten how to let go."
+  },
+  "hook": "On the first evening of your friends’ Christmas gathering, the abandoned hall fills with a party from exactly one hundred years ago: clinking glasses, swaying lanterns, and a child missing from the family portrait. Then the music stops, every candle turns blue, and a pale figure whispers, “You left me outside.” The shimmering scenes replay across the village, revealing that the child, Elsie Bell, was denied the place and keepsake promised to her. Find what was lost, learn why the adults failed her, and give Elsie the welcome she deserved before Christmas Eve ends.",
+  "premise": {
+    "who": "You and your friends have gathered at Bellweather House for Christmas, where orange peel scents the shuttered hall and frost inside the windows stages a party from a century ago.",
+    "stakes": "If you fail, Elsie’s lonely Christmas echo may linger in the frozen glass, and the welcome she was denied will remain unfinished. Everyone stays safe, but the house’s festive warmth may be harder to find.",
+    "goal": "Across five days, follow the shimmering gathering’s trail through the village, uncover the story behind Elsie’s missing place and keepsake, and offer her the welcome she deserved before Christmas Eve ends."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#111A3B",
+    "accent": "#614A85",
+    "glow": "#71F0D0"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "the-lantern-listener",
+      "name": "The Lantern Listener",
+      "ability": "Once per day, ask your lantern for a free hint on any activity; its glass glows around one useful detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like nudges before the fog gets thick.",
+      "storyRole": "You’re the friend who pauses to watch how the lanternlight moves across the frost. That patient eye matters when the hall’s memories are shy about showing their details."
+    },
+    {
+      "id": "the-parlour-sleuth",
+      "name": "The Parlour Sleuth",
+      "ability": "Once per day, ask three extra questions of the NPCs; even a very reserved echo may answer.",
+      "abilityKind": "chatter",
+      "emoji": "🕵️",
+      "bestFor": "Curious players who enjoy interviewing everyone.",
+      "storyRole": "You’re the group’s question-asker, politely curious even when the answer comes from an echo. Your knack for keeping a conversation going helps the friends hear every voice around the old gathering."
+    },
+    {
+      "id": "the-cocoa-keeper",
+      "name": "The Cocoa Keeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "The friend who remembers that tea, snacks, and a pause can fix a lot.",
+      "storyRole": "You’re the friend who knows a warm cup and a well-timed pause can steady a chilly expedition. That comforting presence helps keep spirits bright as the Christmas mystery grows stranger."
+    },
+    {
+      "id": "the-memory-keeper",
+      "name": "The Memory Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, so no important detail gets lost in the mist.",
+      "abilityKind": "snapshot",
+      "emoji": "📷",
+      "bestFor": "Players who like collecting evidence and comparing details.",
+      "storyRole": "You’re the group’s careful note-taker, saving the details that might otherwise vanish into the mist. Your habit of comparing observations helps the friends keep the story straight."
+    },
+    {
+      "id": "the-bell-ringer",
+      "name": "The Bell Ringer",
+      "ability": "Once per day, double your meter reward on a sequence or rhythm activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear and a confident tapping finger.",
+      "storyRole": "You’re the friend with a confident tapping finger and an ear for a pattern. That steady rhythm comes in handy when the old Christmas gathering starts answering in chimes."
+    },
+    {
+      "id": "the-snowpath-scout",
+      "name": "The Snowpath Scout",
+      "ability": "Once per day, gain 20% more time on a timed activity and highlight one extra hidden item.",
+      "abilityKind": "scout",
+      "emoji": "🥾",
+      "bestFor": "Players who spot small details while everyone else is looking at the chandelier.",
+      "storyRole": "You’re the sharp-eyed friend who notices what everyone else misses while admiring the chandelier. Your attention to small details helps the group make its way through frosty rooms and snowy paths."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "elsie-bell",
+      "name": "Elsie Bell",
+      "title": "The Echoing Guest",
+      "personality": "A lonely, polite child’s frost-echo who startles at loud noises but adores jokes about terrible fruitcake.",
+      "speechStyle": "Softly formal; often says, “If it’s not too much trouble…”",
+      "knowledge": "She remembers the Christmas gathering, the silver bells, and being promised a blue glass locket. She knows she was sent outside before the gift distribution.",
+      "secret": "She never wanted the locket for its value; she had planned to give it to her little brother, who was ill with a winter fever and asleep upstairs; he was well again by New Year and grew up to be her favourite partner in mischief.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "A softly formal child’s frost-echo, Elsie Bell startles at loud noises but appreciates a truly dreadful fruitcake joke. She is the pale figure whose Christmas gathering flickers in Bellweather House’s frosted windows.",
+      "wants": "This Christmas, she wants a little kindness and a place in the gathering she remembers.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#B7D7E5",
+        "secondary": "#E8F3F7",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "marta-quill",
+      "name": "Marta Quill",
+      "title": "The Market Archivist",
+      "personality": "Bright, practical, and fiercely protective of old records; keeps spare pencils tucked into her sleeves.",
+      "speechStyle": "Quick and precise; says, “Ink first, panic later.”",
+      "knowledge": "She can identify the market parcels and the distribution list. From Day 2, she reveals that Elsie’s name was written on the list, then crossed out.",
+      "secret": "She secretly keeps a bundle of unsent letters from the old village post, including one apology addressed to Elsie.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Quick with a pencil tucked into her sleeve, Marta Quill keeps the old market records and knows the friends through their search for the village’s Christmas story. “Ink first, panic later,” she says, even when the lanterns flicker.",
+      "wants": "She wants the old records treated carefully and hopes the market can feel lively again this Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#527A8E",
+        "secondary": "#D7B875",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tomas-bell",
+      "name": "Tomas Bell",
+      "title": "The Clock-Tower Caretaker",
+      "personality": "A gentle tinkerer who apologises to machines when they squeak and carries tiny screwdrivers everywhere.",
+      "speechStyle": "Thoughtful pauses; says, “Let’s hear what the gears remember.”",
+      "knowledge": "He knows the clock’s chimes marked the night’s events. From Day 3, he confirms that Elsie was sent outside at 8:10, after the parcels were sorted.",
+      "secret": "His great-grandmother was among the adults at the party. She left a written confession that she heard Elsie knocking but was afraid to challenge the host.",
+      "knowsFromDay": 3,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Tomas Bell is the gentle caretaker of the frozen clock tower, forever apologising when a gear squeaks. At the tower, he listens closely before speaking.",
+      "wants": "He wants the tower’s old clock to mark a peaceful Christmas, without startling anyone on the stairs.",
+      "look": {
+        "kind": "human",
+        "primary": "#6B566E",
+        "secondary": "#B9A88B",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "title": "The Estate Magpie",
+      "personality": "A bold, shiny-object enthusiast who has never met a button it didn’t want to borrow.",
+      "speechStyle": "Chirps, head tilts, and emphatic “KRA!” punctuate every conversation.",
+      "knowledge": "Pip saw the adults hide a small blue locket near the old pine hollow. From Day 4, it points towards the buried keepsake.",
+      "secret": "Pip once stole a silver spoon from Marta’s stall and returned it wearing a pinecone as a hat.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Pip is a bold estate magpie who chirps “KRA!” at shiny buttons and anything that might improve a hat. The friends meet this enthusiastic feathered local among the estate grounds.",
+      "wants": "This Christmas, Pip is hoping for more interesting things to admire—and perhaps a few that nobody minds being borrowed.",
+      "look": {
+        "kind": "animal",
+        "primary": "#282B37",
+        "secondary": "#C7A85A",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "nell-vane",
+      "name": "Nell Vane",
+      "title": "The Former Party Steward",
+      "personality": "A warm, fussy host who offers blankets before introductions and insists every chair needs a cushion.",
+      "speechStyle": "Affectionate scolding; says, “A proper welcome includes a second biscuit.”",
+      "knowledge": "She remembers the family’s gift swap and the unfair distribution. From Day 2, she admits Elsie was deliberately left off the guest list by the gathering’s organiser.",
+      "secret": "She tried to bring Elsie a parcel, but the adults told her not to make a scene. She has regretted obeying ever since.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Nell Vane, a former party steward, offers blankets before introductions and insists every chair deserves a cushion. She remembers the old gathering well and brings biscuits whenever she can.",
+      "wants": "She wants this Christmas gathering to feel properly welcoming, with enough cushions and a second biscuit for everyone.",
+      "look": {
+        "kind": "human",
+        "primary": "#873C52",
+        "secondary": "#E0C89A",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "orin-pike",
+      "name": "Orin Pike",
+      "title": "The Pine-Hollow Guide",
+      "personality": "A quiet woodsman with a dry sense of humour and a pocket full of peppermints.",
+      "speechStyle": "Short, wry sentences; says, “Trees keep their own minutes.”",
+      "knowledge": "He knows the estate paths and that the old pine hollow was used to hide keepsakes from the winter weather. From Day 4, he confirms the locket was put there for safekeeping, not stolen.",
+      "secret": "He left a peppermint trail for the search party and is embarrassed that Pip ate most of it.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "A quiet woodsman with peppermints in his pocket, Orin Pike guides the friends through the estate’s pine hollow. His short, wry observations include, “Trees keep their own minutes.”",
+      "wants": "He wants everyone to find their way through the winter woods safely, preferably with their scarves still on.",
+      "look": {
+        "kind": "human",
+        "primary": "#405E4E",
+        "secondary": "#B8B9A4",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jinglefoot",
+    "pranks": [
+      "Moves one harmless ornament from a shelf to a character’s hat, then leaves a tiny bell where it used to be.",
+      "Makes the cocoa mugs whisper “boo” when lifted, followed by a very polite “sorry.”",
+      "Leaves bootprints in a circle around a snowman that appears to have borrowed someone’s scarf."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Gathering Behind the Glass",
+      "zone": "hall",
+      "locationName": "The Blue-Lantern Winter Hall",
+      "ambience": "fog",
+      "event": "Frost crawls up the abandoned hall’s windows, and a hundred-year-old Christmas gathering shimmers into view on the other side. A frost-pale child stands outside the family portrait while silver bells ring without being touched. Then the figure looks straight at you and whispers, “You left me outside.”",
+      "goal": "Explore the shimmering gathering at Bellweather House and find out why a child is missing from the family portrait.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Feast-Table Echo Hunt",
+          "kind": "hidden",
+          "story": "The shimmering supper table is crowded with frost-bright dishes, dusty ribbons, and things that do not belong to the meal. Five objects on it match the gathering’s surviving inventory.",
+          "instructions": "Find the five named objects in the hall: a silver bell, family letter, blue ribbon, candle and wooden toy-soldier.",
+          "winText": "Find all five listed objects to recover the first Memory Shard.",
+          "scale2": "With 2 players, highlight one object briefly at the start and give 30 extra seconds.",
+          "scale6": "With 6 players, split into two search teams and add three harmless clutter objects; keep the five targets unchanged.",
+          "meterReward": 10,
+          "why": "The shimmering supper table holds traces of the gathering, and its scattered belongings may help you understand the scene.",
+          "data": {
+            "room": "The candlelit winter hall, with frost-laced windows, a long table set for too many guests, and a portrait whose faces flicker like reflections in dark water.",
+            "items": [
+              {
+                "name": "silver bell",
+                "asset": "bell"
+              },
+              {
+                "name": "family letter",
+                "asset": "letter"
+              },
+              {
+                "name": "blue ribbon",
+                "asset": "ribbon"
+              },
+              {
+                "name": "candle",
+                "asset": "candle"
+              },
+              {
+                "name": "wooden toy-soldier",
+                "asset": "toy-soldier"
+              },
+              {
+                "name": "cracked mug",
+                "asset": "mug"
+              },
+              {
+                "name": "green mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Portrait’s Missing Name",
+          "kind": "cipher",
+          "story": "A message forms in the fogged portrait glass, its letters shivering as if the writer is cold. The echo’s handwriting has been scrambled by a century of frost.",
+          "instructions": "Decode the scrambled message using the cipher hint. The plaintext is a short clue about the child missing from the portrait.",
+          "winText": "Decode the message to learn whom the adults left outside.",
+          "scale2": "With 2 players, show the hint immediately and allow unlimited retries.",
+          "scale6": "With 6 players, split into two decoding teams; each team gets one hint, and the first correct answer wins.",
+          "meterReward": 10,
+          "why": "A message shivering across the portrait glass may put a name to the child outside the picture.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "ELSIE LEFT OUT",
+            "hint": "The frost has shifted every letter three places forward; move each letter three places back."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Bells Set for Nobody",
+          "kind": "count",
+          "story": "The shimmering table resets itself, and a line of silver bells appears along its edge. Their ringing pauses whenever the image of Elsie looks towards the empty chair.",
+          "instructions": "Count the silver bells in the scene, ignoring other decorations. Enter the exact number you see.",
+          "winText": "Count every silver bell exactly to learn how many guests were expected.",
+          "scale2": "With 2 players, show the scene for 20 extra seconds.",
+          "scale6": "With 6 players, show the scene for 10 fewer seconds and let players compare counts before locking in.",
+          "meterReward": 8,
+          "why": "The silver bells beside the empty chair connect the shimmering celebration to the guests it expected.",
+          "data": {
+            "asset": "bell",
+            "decoy": "ornament",
+            "question": "How many silver bells were set out for the guests?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "The first Memory Shard shows the name ELSIE and seven bells. A folded guest list includes her name in faded ink, but it has been crossed out.",
+      "twist": "The hall’s portrait turns its face towards the clock tower. For one heartbeat, the child’s reflection is not outside the gathering, but standing among the guests—then the glass fogs over again.",
+      "vote": {
+        "question": "Who should you ask about the crossed-out guest list first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Marta, who keeps the old market records",
+            "outcome": "Marta agrees to bring her archive book tomorrow and looks more worried than surprised.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Nell, the former party steward",
+            "outcome": "Nell offers biscuits and promises to tell what she remembers, though she insists the biscuits are not evidence.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Question the portrait until it answers",
+            "outcome": "The portrait gives a dramatic shiver and whispers “rude,” but no useful detail.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Parcel That Wasn’t There",
+      "zone": "market",
+      "locationName": "The Shuttered Market Square",
+      "ambience": "night",
+      "event": "The market stalls creak awake beneath strings of dim blue lanterns, replaying a winter charity distribution from a hundred years ago. Parcels pass from hand to hand, but whenever Elsie reaches for one, the scene skips like a scratched record. Somewhere nearby, a paper list rustles though there is no wind.",
+      "recap": "At Bellweather House, a shimmering Christmas party appeared behind the frosted windows, and its child guest whispered that she had been left outside. The portrait and guest-list echoes pointed your friends towards the shuttered market.",
+      "goal": "Search the market’s replayed Christmas distribution for the story behind the child’s missing place.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Parcel for Every Name",
+          "kind": "match",
+          "story": "The market’s shimmering ledger pairs six villagers with the parcels they were meant to receive. One name has no gift beside it, even though the clues show that a parcel was prepared.",
+          "instructions": "Drag each recipient to their parcel: Ada—mittens; Bram—a book; Cora—a scarf; Denny—a toy train; Elsie—a blue glass locket; Fenn—a mug.",
+          "winText": "Make all six correct matches and identify Elsie’s missing parcel.",
+          "scale2": "With 2 players, reveal one correct match and allow 30 extra seconds.",
+          "scale6": "With 6 players, divide the six pairs between three pairs of players and shorten the timer by 15 seconds.",
+          "meterReward": 10,
+          "why": "Matching recipients to their parcels helps reveal how the old market distribution was meant to work.",
+          "data": {
+            "theme": "Recipients and their intended Christmas parcels",
+            "pairs": [
+              {
+                "a": "Ada",
+                "b": "mittens"
+              },
+              {
+                "a": "Bram",
+                "b": "book"
+              },
+              {
+                "a": "Cora",
+                "b": "scarf"
+              },
+              {
+                "a": "Denny",
+                "b": "toy train"
+              },
+              {
+                "a": "Elsie",
+                "b": "blue glass locket"
+              },
+              {
+                "a": "Fenn",
+                "b": "mug"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Market Replay",
+          "kind": "quiz",
+          "story": "Marta’s archive sketches show the parcels moving down the stall line. The shimmering scene plays again, and you can pause it at each moment to compare the record with what you have learned.",
+          "instructions": "Answer five questions using the replay and the Day 1 clues.",
+          "winText": "Answer at least three of the five questions correctly to earn a Memory Shard.",
+          "scale2": "With 2 players, lower the pass threshold to two correct answers.",
+          "scale6": "With 6 players, divide the questions among three pairs and keep the five-question pass threshold.",
+          "meterReward": 10,
+          "why": "The market replay lets you compare the paper trail with what the friends saw in the hall.",
+          "data": {
+            "questions": [
+              {
+                "q": "What name was crossed off the old guest list?",
+                "options": [
+                  "Marta",
+                  "Elsie",
+                  "Nell",
+                  "Ada"
+                ],
+                "answer": 1,
+                "explain": "The first shard and the portrait both reveal Elsie’s name."
+              },
+              {
+                "q": "How many silver bells were set for the gathering?",
+                "options": [
+                  "Five",
+                  "Six",
+                  "Seven",
+                  "Nine"
+                ],
+                "answer": 2,
+                "explain": "The Day 1 scene contains seven silver bells."
+              },
+              {
+                "q": "Which parcel was meant for Elsie?",
+                "options": [
+                  "A blue glass locket",
+                  "A book",
+                  "A mug",
+                  "A toy train"
+                ],
+                "answer": 0,
+                "explain": "The matching list identifies the blue glass locket as Elsie’s intended parcel."
+              },
+              {
+                "q": "Who keeps the old market records?",
+                "options": [
+                  "Orin",
+                  "Tomas",
+                  "Marta",
+                  "Pip"
+                ],
+                "answer": 2,
+                "explain": "Marta is the market archivist."
+              },
+              {
+                "q": "What did the echo say about the gathering?",
+                "options": [
+                  "The bells are broken",
+                  "You left me outside",
+                  "The parcels were lost",
+                  "The clock is too loud"
+                ],
+                "answer": 1,
+                "explain": "Elsie whispered, “You left me outside.”"
+              }
+            ],
+            "passRatio": 0.6
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Riddle of the Empty Hand",
+          "kind": "riddle",
+          "story": "Nell’s old paper ledger has a riddle written in the margin. As you read, the ink beads up like drops of water and a tiny bell rings from inside the book.",
+          "instructions": "Type the answer to the riddle. The answer is the person the distribution overlooked.",
+          "winText": "Name the one the distribution overlooked to reveal where the grievance began.",
+          "scale2": "With 2 players, display the first line again after 15 seconds.",
+          "scale6": "With 6 players, let each pair submit one answer before the final vote.",
+          "meterReward": 8,
+          "why": "A riddle tucked into the old ledger may help focus attention on the person the distribution overlooked.",
+          "data": {
+            "riddle": "A name was penned, then rubbed away; a parcel waited, cold as clay. Outside the song, beyond the light—who held an empty hand that night?",
+            "answer": "elsie",
+            "accept": [
+              "elsie",
+              "little elsie",
+              "the child",
+              "the girl",
+              "elsie bell"
+            ],
+            "hint": "Look for the name already found on the portrait and the guest list."
+          }
+        }
+      ],
+      "clue": "Marta confirms Elsie’s name was on the distribution list before someone crossed it out. The locket was prepared for her, and Nell remembers being told not to make a fuss when Elsie was left outside.",
+      "twist": "The market’s paper lanterns flare blue. A shimmering hand knocks from inside the locked archive cabinet—three times, pauses, then three more—before the sound becomes a clock ticking.",
+      "vote": {
+        "question": "What should the group do with the archive evidence tonight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Marta to preserve it and bring it to the tower",
+            "outcome": "Marta wraps the list in oilcloth and tucks it safely into her satchel.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Invite Nell to tell the story in her own words",
+            "outcome": "Nell agrees, then brings enough biscuits for a small marching band.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Hang the crossed-out list in the market window",
+            "outcome": "The wind turns it upside down, where it resembles a very stern fish.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Clock Remembers",
+      "zone": "tower",
+      "locationName": "The Frozen Clock Tower",
+      "ambience": "aurora",
+      "event": "The tower’s narrow stairs are glazed with frost, and the clock hands jerk backward whenever the chimes sound. Three memories spill out of the bell chamber in the wrong order: a parcel wrapped, a child knocking, and an empty chair beside a Christmas tree. Tomas lays a hand on the gears and whispers, “Let’s hear what the gears remember.”",
+      "recap": "At the shuttered market, the old distribution replay and a ledger riddle connected Elsie’s name to a prepared parcel. The friends left with questions about the evening’s events and headed for the clock tower.",
+      "goal": "Use the tower’s memories and chimes to put the gathering’s events in order.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Put the Night in Order",
+          "kind": "sort",
+          "story": "The tower projects four moments from the gathering, each marked by the time written on its little shimmering clock face. The memories must be put in the order they happened.",
+          "instructions": "Sort the memories from earliest to latest using their printed times; the midnight memory belongs wherever midnight falls.",
+          "winText": "Place all four memories in chronological order to unlock the tower’s next echo.",
+          "scale2": "With 2 players, keep the times visible while sorting and allow unlimited adjustments.",
+          "scale6": "With 6 players, assign one memory to each pair, then have the full group agree on the final sequence.",
+          "meterReward": 10,
+          "why": "Ordering the tower’s projected memories will give the friends a clearer view of how the evening unfolded.",
+          "data": {
+            "prompt": "Put the memories in order from earliest to latest, using the times printed on each memory.",
+            "items": [
+              "7:40 — A blue locket is wrapped and placed beside the parcels.",
+              "8:10 — Elsie knocks at the side door while the guests sing.",
+              "8:30 — The adults notice the empty chair after the gift distribution.",
+              "The shimmering portrait appears at midnight."
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Chimes Repeat",
+          "kind": "sequence",
+          "story": "Tomas winds the memory mechanism, and five bells answer from somewhere inside the walls. The tower plays a growing pattern, one chime at a time.",
+          "instructions": "Listen to each growing sequence of clock chimes, then repeat it in the same order. Complete four rounds, beginning with a two-chime pattern.",
+          "winText": "Repeat all four patterns to open the final memory panel.",
+          "scale2": "With 2 players, begin with a one-chime pattern and give 20% more time between repeats.",
+          "scale6": "With 6 players, have players take turns repeating rounds and reduce the response timer by 15%.",
+          "meterReward": 12,
+          "why": "The clock’s repeating chimes carry another piece of the night’s rhythm through the frozen tower.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Three Witnesses, One Wrong Clock",
+          "kind": "fib",
+          "story": "The bell chamber shows three witnesses describing the same night. One statement contradicts the times you just placed in order.",
+          "instructions": "Read each statement and find the single lie by comparing it with the sorted memories. Exactly one statement is false.",
+          "winText": "Identify the single statement that contradicts the tower’s timeline.",
+          "scale2": "With 2 players, display the ordered timeline beside the statements.",
+          "scale6": "With 6 players, let each pair investigate one statement, then decide together.",
+          "meterReward": 10,
+          "why": "Comparing the witnesses’ accounts with the tower’s timeline helps the group sort mistaken memories from the sequence of events.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Marta",
+                "statement": "The locket was wrapped at 7:40, before Elsie knocked.",
+                "isLie": false
+              },
+              {
+                "name": "Nell",
+                "statement": "The guests noticed the empty chair at 8:30.",
+                "isLie": false
+              },
+              {
+                "name": "Tomas",
+                "statement": "Elsie knocked at 8:40, after the empty chair was noticed.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Tomas’s statement is the lie. The tower memories show Elsie knocked at 8:10 and the empty chair was noticed at 8:30. Tomas admits he misread a damaged clock face; he was not hiding the truth, but the times confirm that the adults heard Elsie before they noticed her absence."
+          }
+        }
+      ],
+      "clue": "The ordered memories prove Elsie knocked at 8:10, while the guests were singing and before they noticed her empty chair at 8:30. The wrapped locket was already prepared at 7:40. The adults had a chance to let her in.",
+      "twist": "For a moment, the clock face clears: behind its glass stands Elsie, holding a hand out towards the forest. A small blue glimmer answers from beyond the tower window, then disappears among the pines.",
+      "vote": {
+        "question": "How should you approach the next memory?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Go together to the old estate woods",
+            "outcome": "The group agrees to stay within sight of one another; even Pip gets a tiny safety lantern.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Orin to guide you to the pine hollow",
+            "outcome": "Orin pretends not to be pleased, then checks that everyone has a scarf.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Challenge the clock to a staring contest",
+            "outcome": "The clock wins. It has had a hundred years to practise.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Keepsake Under the Snow",
+      "zone": "forest",
+      "locationName": "The Lanternwood Pine Hollow",
+      "ambience": "blizzard",
+      "event": "Snow hushes the woods behind the estate, turning every branch into a silver sleeve. Orin finds a hollow beneath an old pine, while Pip watches from a low bough with a stolen ribbon in its beak. A blue glimmer pulses under the snow, warm as a memory and just as difficult to reach.",
+      "recap": "In the clock tower, your friends sorted the night’s memories and heard the clock repeat its chimes. A blue glimmer beyond the window drew their attention towards the estate woods and the old pine hollow.",
+      "goal": "Follow the winter paths and search the pine hollow for the keepsake linked to Elsie’s story.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dig for the Blue Locket",
+          "kind": "dig",
+          "story": "The old pine hollow is buried beneath soft snow, tangled roots, and a few objects the forest has been collecting for a century. The locket is close, but the brittle ground makes careless digging a nuisance.",
+          "instructions": "Tap tiles on the 6-by-6 snow grid to find the blue glass locket. Five frozen-root hazards; use nearby clues.",
+          "winText": "Uncover the locket before triggering three hazards.",
+          "scale2": "With 2 players, reduce hazards to three and reveal one safe neighbouring tile.",
+          "scale6": "With 6 players, add two hazards and let players divide the grid into three search zones.",
+          "meterReward": 12,
+          "why": "The snow-covered hollow may hold a keepsake from the old gathering, so careful searching matters.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "locket",
+            "treasureName": "Elsie’s blue glass locket",
+            "hazards": 5
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Trail to the Hollow",
+          "kind": "route",
+          "story": "A fresh drift blocks the old estate trail, and the forest paths have been rearranged by a century of sliding snow. Orin points out the starting lantern and the pine hollow marked on his map.",
+          "instructions": "Rotate or slide the snowy tiles to link the Estate Gate to Pine Hollow.",
+          "winText": "Connect the Estate Gate to Pine Hollow with a complete path.",
+          "scale2": "With 2 players, remove one dead-end tile and allow unlimited rotations.",
+          "scale6": "With 6 players, divide the tiles between two teams and shorten the move timer by 15 seconds.",
+          "meterReward": 10,
+          "why": "Connecting the Estate Gate to Pine Hollow gives the friends a clear way through the rearranged snowbound trail.",
+          "data": {
+            "gridSize": 5,
+            "from": "Estate Gate",
+            "to": "Pine Hollow"
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Keepsakes in the Snowfall",
+          "kind": "catch",
+          "story": "The storm scatters wrapped keepsakes across the trail. The locket’s blue glint is easy to spot, but red parcels tumble past in the gusts and must be avoided.",
+          "instructions": "Catch 12 blue locket-shaped keepsakes as they fall, and avoid the red present boxes. You have 45 seconds.",
+          "winText": "Catch at least 12 locket keepsakes without collecting a present-box decoy.",
+          "scale2": "With 2 players, lower the target to eight catches and add 15 seconds.",
+          "scale6": "With 6 players, raise the target to 18 catches and shorten the timer to 35 seconds; split into catcher and spotter teams.",
+          "meterReward": 10,
+          "why": "The falling keepsakes echo the storm-swept search and help the friends stay focused on what they are seeking.",
+          "data": {
+            "catchItem": "locket",
+            "avoidItem": "present",
+            "target": 12,
+            "seconds": 45
+          }
+        }
+      ],
+      "clue": "The blue glass locket is recovered from the pine hollow. Its clasp contains a tiny folded note in Elsie’s handwriting: “For my brother, when he wakes.” The adults had hidden it here to keep it safe from the snow, then forgot to bring it back inside.",
+      "twist": "The locket opens by itself. A soft, sleepy voice from inside says, “I kept your seat warm,” and the forest’s lanterns all swing towards the frozen lake.",
+      "vote": {
+        "question": "What should you do with the locket before the final gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep it safe and bring it to the lake",
+            "outcome": "The group wraps the locket in a scarf; Pip tries to offer a pinecone as additional protection.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Invite Nell to help prepare Elsie’s welcome",
+            "outcome": "Nell begins setting out chairs and insists there should be one extra biscuit.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Let Pip guard the locket alone",
+            "outcome": "Pip salutes, then immediately gets distracted by a shiny spoon.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "A Seat in the Circle",
+      "zone": "lake",
+      "locationName": "The Frozen Lake Lantern-Rink",
+      "ambience": "aurora",
+      "event": "Under green and violet aurora, your friends gather on the frozen lake with lanterns reflected like a second, upside-down sky. Elsie appears at the edge of the light, still wearing her old scarf, while the recovered locket glows in your hands. The clock tower strikes midnight, and the friends begin the song she was left outside to hear.",
+      "recap": "In the pine hollow, your friends recovered the blue glass locket and found Elsie’s note inside. Its gentle voice and glow pointed towards the frozen lake, where the last gathering awaits.",
+      "goal": "Gather beneath the aurora and give Elsie the welcome her Christmas story has been waiting for.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Carol Comes Home",
+          "kind": "rhythm",
+          "story": "The friends remember the gentle Christmas carol that drifted through the side door a century ago. Its rhythm is simple, but the frozen lake echoes every missed beat.",
+          "instructions": "Tap along with the named carol’s steady beat. Hit at least 10 of its 12 beats to bring Elsie’s final memory into focus.",
+          "winText": "Tap accurately on at least 10 beats to summon the final echo.",
+          "scale2": "With 2 players, require eight accurate beats and slow the tempo slightly.",
+          "scale6": "With 6 players, divide the beats among three pairs and require nine accurate taps; shorten the response window.",
+          "meterReward": 12,
+          "why": "The old carol’s familiar beat helps bring the gathering’s final memory into focus.",
+          "data": {
+            "song": "The Lanterns Stay Lit",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Gentle Farewell Offering",
+          "kind": "mix",
+          "story": "The final memory asks for a small welcome, not a grand ceremony. The note in the locket names three simple things Elsie wished she could share with her brother.",
+          "instructions": "Choose the three ingredients named by the clue: a warm drink, a light for the dark, and a keepsake to give.",
+          "winText": "Select exactly the three items Elsie’s note asks you to share.",
+          "scale2": "With 2 players, remove one tempting decoy before choosing.",
+          "scale6": "With 6 players, split into three pairs; each pair must agree on one ingredient before the group submits.",
+          "meterReward": 12,
+          "why": "Choosing a simple sharing of warmth, light, and keepsake gives the friends a thoughtful offering for Elsie.",
+          "data": {
+            "prompt": "Choose the three items Elsie’s note asks you to share: one warm drink, one little light, and the keepsake she meant to give her brother.",
+            "clue": "The note says: “A warm drink for cold hands; a light so the dark feels smaller; and the blue keepsake I saved for him.”",
+            "ingredients": [
+              {
+                "name": "mug of cocoa",
+                "asset": "mug",
+                "correct": true
+              },
+              {
+                "name": "candle",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "blue glass locket",
+                "asset": "locket",
+                "correct": true
+              },
+              {
+                "name": "silver bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "candy cane",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "toy train",
+                "asset": "train",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for Elsie",
+          "kind": "pitch",
+          "story": "The lake becomes a mirror beneath the aurora, showing Elsie as she might have looked if someone had opened the door. The friends have one last chance to give her words that feel like a real welcome.",
+          "instructions": "Write a toast of 12+ words: welcome Elsie, admit it was unfair to leave her outside, wish her peace with her brother.",
+          "winText": "Give Elsie a warm, thoughtful toast that welcomes her and helps her release the past.",
+          "scale2": "With 2 players, lower the minimum to eight words and allow one shared toast.",
+          "scale6": "With 6 players, each pair writes a short line; combine the three lines into one toast.",
+          "meterReward": 15,
+          "why": "A sincere toast lets the friends welcome Elsie and give voice to the care her story deserves.",
+          "data": {
+            "prompt": "Write a Christmas farewell toast for Elsie and the brother she saved the locket for.",
+            "criteria": "Reward a warm welcome, recognition that Elsie was unfairly left outside, mention of her brother or the locket, and a gentle wish for peace. Do not require rhyme.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The final memory reveals the truth: Elsie was not forgotten by accident. The gathering’s organiser crossed her name off because she was not considered part of the family, though she had been invited to help decorate and had prepared the locket for her brother. The adults heard her knock, and none opened the door. Returning the locket and welcoming Elsie now gives her the ending she was denied.",
+      "twist": "As the friends finish their toast, the blue glow leaves the locket and gathers around Elsie like a soft shawl. She smiles, says, “Thank you for saving me a seat,” and steps into the reflection beside her little brother, sitting up in bed with his fever broken and grinning at the locket. The frost lifts from the lake, and the empty chair becomes part of the circle.",
+      "vote": {
+        "question": "How should the friends celebrate after Elsie’s memory is at peace?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share cocoa and sing together on the lantern-rink",
+            "outcome": "The friends sing, laugh, and discover that the cocoa has a suspicious amount of cinnamon.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Bring the recovered locket to the village archive",
+            "outcome": "Marta makes a careful record of the story, with a new line added: “Elsie was welcomed home.”",
+            "meterDelta": 8
+          },
+          {
+            "id": "c",
+            "label": "Let Pip choose the party decorations",
+            "outcome": "Pip chooses every shiny object in reach, including two spoons and someone’s glasses.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthwarmth, the friends’ welcome lets Elsie release the old Christmas echo. The locket is returned to the story it was meant to complete, the lake becomes safe and still, and Bellweather House opens its doors for a warm Christmas celebration shared by friends and neighbours.",
+    "softLoseText": "Below 70 Hearthwarmth, the friends still find the locket and welcome Elsie, but the old echo lingers as a faint blue shimmer in the tower windows. Everyone is safe, the party goes ahead with extra cocoa and a promise to keep listening, and the echo’s story can be revisited another winter."
+  },
+  "rewards": [
+    "Blue-Lantern Scarf: a softly glowing scarf cosmetic.",
+    "Pip’s Pinecone Crown: a ridiculous wearable pinecone hat with one stolen button.",
+    "Memory Keeper’s Portrait Frame: a frosted shared-board frame for collected clues.",
+    "Elsie’s Bell Charm: a tiny silver bell that chimes gently near the lake."
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "id": 50,
+  "title": "The Grand Sleigh Launch Countdown",
+  "theme": "light",
+  "tagline": "Five days, one missing checklist, and a sleigh that absolutely must not launch with the tea kettle aboard.",
+  "setting": {
+    "name": "Hearthpine",
+    "description": "A snug mountain village where friends gather for Christmas beneath pine-green eaves and warm lanterns. At its heart stands the old toymaker’s launch sleigh, built for a Christmas Eve ride carrying the village’s gift-swap parcels to the far-flung cabins. The launch is a joyful tradition—not magic or a delivery service—and every friend helps prepare it."
+  },
+  "hook": "Four days before the Christmas Eve sleigh ride, the launch checklist vanishes from the planning room—and without it, nobody can safely finish the preparations. The beloved old toymaker, Tamsin Vale, swears she left it beside a mug of cocoa; now there’s only a cocoa ring and a suspiciously tidy patch of dust. Clues point towards a harmless prank, but the checklist’s pages have been scattered across Hearthpine, and the sleigh’s launch order is still a mystery. Find the pages, solve the mix-ups, and get the friends’ celebration ready before the countdown reaches zero.",
+  "premise": {
+    "who": "You and your friends gather in Hearthpine for Christmas, where the village’s old launch sleigh is meant to carry gift-swap parcels to far-flung cabins. With the ride just four days away, you’re helping ready the sleigh—and find the checklist that has vanished from Tamsin Vale’s cocoa-warm planning room.",
+    "stakes": "Without the checklist, the friends can’t safely finish preparing the sleigh, and the Christmas Eve ride may have to wait. The parcels and celebration are safe, but the countdown is ticking.",
+    "goal": "Over five days, find the scattered checklist pages, sort out the packing and harness instructions, and prepare the sleigh for its Christmas Eve ride. Then bring Hearthpine’s friends together for a warm celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#C7DDF0",
+    "accent": "#B64035",
+    "glow": "#F6C85F"
+  },
+  "meter": {
+    "name": "Hearthglow",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Checklist Stars",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, your lantern reveals a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a nudge when a puzzle gets knotty.",
+      "storyRole": "You’re the friend who angles the lantern towards a knotty question instead of letting the group squint at it in the cold. Your steady curiosity helps make Hearthpine’s scattered preparations easier to follow."
+    },
+    {
+      "id": "village-yapper",
+      "name": "Village Yapper",
+      "ability": "Once per day, ask three extra questions of the NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Curious friends who want every bit of gossip.",
+      "storyRole": "You’re the friend who can turn a quick hello at a stall into a friendly conversation. That curiosity helps the group gather useful context from the people of Hearthpine."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, share a cosy break to restore 10 Hearthglow.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who keep the group warm and steady.",
+      "storyRole": "You’re the friend who notices when everyone’s shoulders are creeping up towards their ears and calls a cocoa break. Keeping the group warm and steady matters during a busy countdown."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Friends who love keeping the evidence organised.",
+      "storyRole": "You’re the friend who saves the useful little details before they get buried under mittens, parcels, and opinions. Your tidy notes help the group keep its discoveries straight."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the Hearthglow reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with sharp timing and a good memory.",
+      "storyRole": "You’re the friend with a good ear for a beat and a knack for getting everyone in time together. That matters when the sleigh’s preparations call for careful listening and rhythm."
+    },
+    {
+      "id": "snowpath-scout",
+      "name": "Snowpath Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🥾",
+      "bestFor": "Friends who spot tiny details in busy places.",
+      "storyRole": "You’re the friend who spots a small detail in a busy scene and notices where the path is clear. Your sharp eyes are handy among market stalls, snowy clutter, and runway turns."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tamsin-vale",
+      "name": "Tamsin Vale",
+      "title": "Retired Toymaker and Launch Host",
+      "personality": "Warm, exacting, and unable to resist polishing a brass button while thinking.",
+      "speechStyle": "Speaks in practical little lists: “First the buckle, then the biscuit.”",
+      "knowledge": "She made the checklist and remembers that the first page described a brass launch key. She knows the friends’ harness team order is based on bell patterns, not animal size.",
+      "secret": "She secretly added a cocoa-spill warning to the checklist after one memorable launch rehearsal.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Retired toymaker and launch host, Tamsin Vale welcomes you to her planning room with cocoa nearby and a brass button polished whenever she’s thinking. She’s the friends’ guide as preparations begin.",
+      "wants": "She wants the Christmas Eve ride to be safe and cheerful, with every launch detail properly checked.",
+      "look": {
+        "kind": "human",
+        "primary": "#B64035",
+        "secondary": "#F1D6A2",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-rowan",
+      "name": "Pip Rowan",
+      "title": "Market Ribbon-Mender",
+      "personality": "Quick-witted, generous, and perpetually wearing one ribbon as a moustache.",
+      "speechStyle": "Adds a tiny flourish to every sentence: “Aha—very bow-shaped, that clue!”",
+      "knowledge": "Saw a paper page flutter towards the market lanterns. Knows the glow-safe ribbon recipe uses three materials and no wire.",
+      "secret": "She borrowed a scrap of red ribbon to mend a child’s mitten and forgot to tell anyone.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At Hearthpine’s lantern-lit market, ribbon-mender Pip Rowan greets the friends with quick wit—and a ribbon sometimes worn as a moustache. Her nimble hands are rarely far from a spool.",
+      "wants": "She wants the market’s Christmas decorations and gift parcels to look festive and stay neatly tied.",
+      "look": {
+        "kind": "human",
+        "primary": "#287A52",
+        "secondary": "#E9B748",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "brindle",
+      "name": "Brindle",
+      "title": "Harness-Shed Deer",
+      "personality": "A calm, nosy village deer who enjoys being brushed and dislikes untied knots.",
+      "speechStyle": "Communicates with snorts, hoof taps, and pointed looks at loose straps.",
+      "knowledge": "The harness order follows the bell pattern: first the pair with the softest chime, then the middle pair, then the brightest. Brindle recognises the same three-note pattern from the shed bells.",
+      "secret": "Brindle once walked off with a harness tag because it smelled faintly of apple.",
+      "knowsFromDay": 4,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Brindle is the calm, nosy deer of the pine-clearing harness shed, where the friends find them enjoying a brush and keeping an eye on loose knots. A pointed look is Brindle’s preferred reminder.",
+      "wants": "Brindle wants the harness straps tidy and the Christmas preparations calm enough for a comfortable brush.",
+      "look": {
+        "kind": "animal",
+        "primary": "#966344",
+        "secondary": "#E7D4B7",
+        "accessory": "scarf",
+        "species": "deer"
+      }
+    },
+    {
+      "id": "mara-bell",
+      "name": "Mara Bell",
+      "title": "Grand Hall Packing Captain",
+      "personality": "A cheerful organiser who labels everything, including her labels.",
+      "speechStyle": "Uses numbered lists out loud: “Item one: breathe. Item two: breathe festively.”",
+      "knowledge": "The packing order is small, soft parcels first, then medium parcels, then large parcels; the checklist says to keep the lantern crate last. She spotted a page tucked under a crate of parcels.",
+      "secret": "She made a decoy parcel filled with socks as a joke for the gift swap.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Grand Hall packing captain Mara Bell welcomes the friends among the gift parcels, labelling even the labels. Her cheerful numbered lists keep the packing floor bustling and mostly orderly.",
+      "wants": "She wants every gift accounted for and packed in a sensible order before the Christmas Eve ride.",
+      "look": {
+        "kind": "human",
+        "primary": "#564C82",
+        "secondary": "#F1C85B",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "ollie-thimble",
+      "name": "Ollie Thimble",
+      "title": "Workshop Foreman",
+      "personality": "Meticulous, good-hearted, and easily distracted by squeaky hinges.",
+      "speechStyle": "Whispers instructions as if the tools are listening: “The key goes where the warm light waits.”",
+      "knowledge": "The missing launch key is kept in the cottage lantern cupboard. When the draught took the checklist, he caught the first page and tucked it in the cupboard beside the key; the next pages blew towards the market.",
+      "secret": "He tested the sleigh’s bell and accidentally made it sound like a duck.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Workshop foreman Ollie Thimble is on hand as the friends begin their search, quietly giving instructions as if the tools might be listening. Squeaky hinges can still interrupt his train of thought.",
+      "wants": "He wants the workshop’s launch preparations to be careful, complete, and ready on time.",
+      "look": {
+        "kind": "human",
+        "primary": "#526777",
+        "secondary": "#D8C49E",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nessa-wren",
+      "name": "Nessa Wren",
+      "title": "Lake Runway Keeper",
+      "personality": "Patient, observant, and delighted by any excuse to make a chart.",
+      "speechStyle": "Uses lake-and-weather comparisons: “That theory is thin ice, but it may hold.”",
+      "knowledge": "The runway maze ends at the old candle beacon. The checklist’s final instruction says the launch key should be brought there only after the sleigh is packed and the harness is checked.",
+      "secret": "She hid a spare mitten in the runway shed because she knew someone would lose one.",
+      "knowsFromDay": 5,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "At the frozen-lake runway, keeper Nessa Wren meets the friends with a patient manner and a fondness for charts. She compares uncertain theories to thin ice, but leaves room for them to hold.",
+      "wants": "She wants a clear, well-prepared runway and a smooth Christmas Eve countdown.",
+      "look": {
+        "kind": "human",
+        "primary": "#3D7190",
+        "secondary": "#F3E5C4",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Juggler",
+    "pranks": [
+      "Swap two cocoa mugs so the handles point in opposite directions, then leave a note: “A handle mystery!”",
+      "Add tiny paper antlers to a lantern and insist it looks “more prepared for winter.”",
+      "Put a harmless jingle bell inside a friend’s scarf pocket; it jingles whenever they turn left.",
+      "Leave a perfectly serious-looking checklist that only says “CHECK: cocoa. CHECK: more cocoa.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Checklist Goes Missing",
+      "zone": "cottage",
+      "locationName": "Tamsin’s Cocoa-Warm Planning Room",
+      "ambience": "morning",
+      "event": "Frost feathers the planning-room windows, and cocoa steam curls around a wall map of Hearthpine. Tamsin lifts a mug to show the empty space where the launch checklist should be; a neat cocoa ring marks the table, and one brass button sits in its place. “First we find the list,” she says, “then we can all pretend the button was a clue on purpose.”",
+      "goal": "Search Tamsin’s planning room, solve the foreman’s clue, and follow the first checklist page’s trail.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Clutter of Clues",
+          "kind": "hidden",
+          "story": "The planning room is a cheerful avalanche of maps, toy parts, mittens, and half-finished garlands. Five useful objects are tucked into the clutter, each one connected to the missing checklist.",
+          "instructions": "Search the room and find the named objects hidden among the décor. You win when you locate all five checklist clues.",
+          "winText": "You find the button, map, key, note, and ribbon: the room’s mess has become a trail.",
+          "scale2": "For 2 players, highlight one object after a short search and give extra time.",
+          "scale6": "For 6 players, split into two search teams and add extra clutter props; each team must find part of the list.",
+          "meterReward": 8,
+          "why": "The planning room is a cheerful jumble of maps, toy parts, mittens and garlands. Pick out what’s useful.",
+          "data": {
+            "room": "Tamsin’s planning room: frosted windows, a creaking rocking horse, stacked map tubes, cocoa mugs, ribbon spools, and a mitten basket beneath a swaying lantern.",
+            "items": [
+              {
+                "name": "brass button",
+                "asset": "button"
+              },
+              {
+                "name": "folded village map",
+                "asset": "map"
+              },
+              {
+                "name": "small brass key",
+                "asset": "key"
+              },
+              {
+                "name": "foreman’s note",
+                "asset": "note"
+              },
+              {
+                "name": "red ribbon scrap",
+                "asset": "ribbon"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Foreman’s Riddle",
+          "kind": "riddle",
+          "story": "Ollie left a rhyming clue beside the empty checklist clip. The handwriting is tidy, but the last line leans sideways as if written while dodging a squeaky hinge.",
+          "instructions": "Read the riddle and type the place it describes. You win by entering the intended answer or an accepted variant.",
+          "winText": "You name the hiding place, where the first checklist page was tucked safely away.",
+          "scale2": "For 2 players, Ollie gives one extra gentle hint and allows more time to answer.",
+          "scale6": "For 6 players, split into small teams; each team suggests an answer, then vote on one.",
+          "meterReward": 7,
+          "why": "Ollie’s rhyming note points the group towards a place connected to the missing checklist and launch preparations.",
+          "data": {
+            "riddle": "I hold a little sun when winter skies are grey; / I guard a brass-toothed helper till the launch-day. / I’m not a hearth, yet warmth lives near my door— / look where the lanterns keep a little more.",
+            "answer": "lantern cupboard",
+            "accept": [
+              "lantern cupboard",
+              "the lantern cupboard",
+              "lantern cabinet",
+              "lamp cupboard",
+              "the lamp cupboard",
+              "lantern closet",
+              "lantern cupboards"
+            ],
+            "hint": "Think of a cupboard near the planning-room lanterns, not a place outdoors."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Ollie’s Workshop Cipher",
+          "kind": "cipher",
+          "story": "The foreman’s note is written in a simple letter-shift code. Ollie says he used it because “the tools are excellent at keeping secrets, but terrible at reading.”",
+          "instructions": "Decode the scrambled message using the hint. You win when the group reads the message aloud.",
+          "winText": "Decode the note to learn where the search goes next.",
+          "scale2": "For 2 players, reveal one decoded letter and allow extra time.",
+          "scale6": "For 6 players, split the message into parts; combine the decoded words to solve it.",
+          "meterReward": 8,
+          "why": "Decoding Ollie’s note gives the friends a clear direction for where to continue their search.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "NEXT PAGES AT MARKET",
+            "hint": "Each coded letter has been moved three places forward in the alphabet. To read the note, move each letter three places back."
+          }
+        }
+      ],
+      "clue": "The first checklist page is found in the lantern cupboard: it says the market wind carried other pages away, and a brass launch key must be collected before the final runway check. The button by the cocoa ring is from a coat, not a tool.",
+      "twist": "A sudden draft slips under the planning-room door and lifts two more paper scraps into the air. They flutter out towards the market like tiny, very officious birds.",
+      "vote": {
+        "question": "How should the friends begin the search for the scattered pages?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the scraps to the market together",
+            "outcome": "The group agrees on one route and shares warm lanterns along the way.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Ollie to inspect every squeaky hinge first",
+            "outcome": "Ollie is delighted; the hinges receive a thorough inspection and one gets a tiny scarf.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Hold a cocoa-and-clipboard planning huddle",
+            "outcome": "The extra cocoa is lovely, though the group spends a little time debating mug sizes.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Pages in the Market Wind",
+      "zone": "market",
+      "locationName": "Hearthpine’s Lantern-Lit Christmas Market",
+      "ambience": "afternoon",
+      "event": "The market square glows gold beneath strings of lanterns, and red awnings bob in the brisk wind. Cookie stalls smell of clove and orange peel while a runaway paper scrap skims over the cobbles. Pip catches it with a ribbon spool and announces, “Aha—very page-shaped, that clue!”",
+      "recap": "The friends searched Tamsin’s planning room, followed Ollie’s clues, and found the first checklist page in the lantern cupboard. A sudden draft sent more scraps towards the market.",
+      "goal": "Trace the windblown checklist pages through the market and work out where the recovered instructions belong.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Safe-Stall Route",
+          "kind": "route",
+          "story": "The pages were seen near five workshop zones, but market carts and snowy footpaths have made the route confusing. A route between the marked stalls will guide the friends safely to the places where pages were spotted.",
+          "instructions": "Rotate or slide the tiles to link the market entrance to the workshop-zone exit safely.",
+          "winText": "The route connects the market entrance to the workshop trail, showing where the checklist pages drifted.",
+          "scale2": "For 2 players, use fewer blocked tiles and allow extra time to rotate the paths.",
+          "scale6": "For 6 players, split the grid into sections; each team solves one section before joining them.",
+          "meterReward": 9,
+          "why": "A safe route through the market’s stalls and paths helps the friends reach the places where checklist pages were spotted.",
+          "data": {
+            "gridSize": 5,
+            "from": "Market entrance lantern",
+            "to": "Five-zone workshop trail"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Paper in the Air",
+          "kind": "catch",
+          "story": "A gust has caught checklist scraps and swirling snowflakes alike, sending both tumbling above the market stalls. Pip insists the paper is easier to catch if you “think like a very determined clothesline.”",
+          "instructions": "Catch falling checklist scraps and avoid the snowflakes. You win by catching 12 scraps within 60 seconds.",
+          "winText": "You catch enough scraps to recover a page marked with the grand hall’s packing notes.",
+          "scale2": "For 2 players, lower the catch target and extend the timer.",
+          "scale6": "For 6 players, split into two catching teams; add more falling scraps and shorten the timer.",
+          "meterReward": 9,
+          "why": "The scraps are still tumbling through the market air, and recovering one can bring the group another piece of the packing plan.",
+          "data": {
+            "catchItem": "note",
+            "avoidItem": "snowflake",
+            "target": 12,
+            "seconds": 60
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Pages Find Their Places",
+          "kind": "match",
+          "story": "Pip has spread the recovered pages beside the market stalls, but the wind mixed them up with notes about workshop tools. Match each page’s clue to the zone whose tools make the connection clear.",
+          "instructions": "Drag each checklist page clue to the one workshop zone it uniquely describes. You win when all pairs are matched correctly.",
+          "winText": "The pages point to the cottage, market, forest, and lake; one last packing page is waiting in the grand hall.",
+          "scale2": "For 2 players, show fewer pairs at once and allow extra matching time.",
+          "scale6": "For 6 players, split the pairs among teams and combine the matches on the shared board.",
+          "meterReward": 8,
+          "why": "Matching each page clue to its workshop zone helps the friends see where the remaining preparations lead.",
+          "data": {
+            "theme": "Checklist pages and their uniquely described workshop zones",
+            "pairs": [
+              {
+                "a": "Cocoa ring and brass key",
+                "b": "Cottage planning room"
+              },
+              {
+                "a": "Ribbon spools and lantern stalls",
+                "b": "Market square"
+              },
+              {
+                "a": "Harness straps and deer bells",
+                "b": "Pine clearing"
+              },
+              {
+                "a": "Candle beacon and icy runway",
+                "b": "Frozen lake"
+              },
+              {
+                "a": "Parcel crates and loading instructions",
+                "b": "Grand hall"
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The market pages confirm the checklist was not stolen: the wind scattered it. One page says packing happens in small, soft parcels first, then medium parcels, then large parcels, with the lantern crate last.",
+      "twist": "A snowball lands beside the last page and unfolds into a note: “Please stop catching me. I am a snowball.” It is signed with a very neat little bell drawing.",
+      "vote": {
+        "question": "Where should the friends take the recovered pages next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carry them straight to the grand hall",
+            "outcome": "Mara clears a dry, warm table for the packing plan.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to tie them together with ribbon",
+            "outcome": "The pages stay put, though Pip adds a decorative bow large enough to shade a mug.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let the pages ride in a market basket",
+            "outcome": "The basket is sturdy, but its squeaky handle makes the pages sound like a tiny parade.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Parcel Puzzle",
+      "zone": "hall",
+      "locationName": "The Grand Hall’s Gift-Packing Floor",
+      "ambience": "afternoon",
+      "event": "The grand hall’s polished floor shines between towers of parcels, and garlands sway whenever the side door opens. Mara has arranged wrapping paper by colour and labelled the labels, while a sleepy train toy whistles from inside an empty crate. The recovered checklist pages point to a packing order—but the gift parcels are in a cheerful muddle.",
+      "recap": "At the market, the friends traced the wind’s route, caught flying scraps, and matched pages to their workshop zones. The recovered instructions pointed them onward to the grand hall’s packing plan.",
+      "goal": "Put the gift parcels in their proper order and check that the packing plan is ready for the next safety check.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Loading Order",
+          "kind": "sort",
+          "story": "The checklist’s loading notes describe a careful order so the parcels sit snugly and nothing crushes the gingerbread tin. Mara is ready to supervise, though she has misplaced the label for her labels.",
+          "instructions": "Order the gifts: small soft parcels, then medium, then largest, with the lantern crate last.",
+          "winText": "The gifts are packed in the correct order, with the lantern crate safely last.",
+          "scale2": "For 2 players, use four items and allow extra time to compare their sizes.",
+          "scale6": "For 6 players, assign one group to each size category, then combine the categories in order.",
+          "meterReward": 8,
+          "why": "The friends need an orderly load so the gifts sit safely in the sleigh and the lantern crate has its proper place.",
+          "data": {
+            "prompt": "Pack by the size stamped on each label, smallest first; the lantern crate always goes last.",
+            "items": [
+              "mitten parcel — 10 cm",
+              "scarf parcel — 20 cm",
+              "cookie tin — 25 cm",
+              "teddy parcel — 30 cm",
+              "toy train box — 45 cm",
+              "lantern crate — always last"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Glow-Safe Ribbon",
+          "kind": "mix",
+          "story": "The parcels need a ribbon that gleams beneath the launch lanterns without snagging on harness buckles. Pip left a clue for the three ingredients she used in her strongest, softest ribbon blend.",
+          "instructions": "Choose the ingredients named by the clue from the available options. You win when exactly the three correct ingredients are selected.",
+          "winText": "Exactly the right three ingredients make a glow-safe bow for the parcels.",
+          "scale2": "For 2 players, remove one tempting decoy and give an extra clue.",
+          "scale6": "For 6 players, divide the options between teams; each team explains which ingredients fit the clue.",
+          "meterReward": 8,
+          "why": "A suitable ribbon will help the parcels look festive without snagging on the sleigh’s harness buckles.",
+          "data": {
+            "prompt": "Choose the three ingredients for Pip’s ribbon: it must be soft to touch, hold a gentle shine, and tie without a metal snag.",
+            "clue": "Pip’s note says: “Use the soft red ribbon for the base, a little beeswax to keep the bow smooth, and gold thread for the gentle shine. No wire or sharp metal.”",
+            "ingredients": [
+              {
+                "name": "soft red ribbon",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "beeswax",
+                "asset": "candle",
+                "correct": true
+              },
+              {
+                "name": "gold thread",
+                "asset": "button",
+                "correct": true
+              },
+              {
+                "name": "iron wire",
+                "asset": "gear",
+                "correct": false
+              },
+              {
+                "name": "pine needles",
+                "asset": "pinecone",
+                "correct": false
+              },
+              {
+                "name": "peppermint syrup",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "glass shards",
+                "asset": "shard",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Parcel Count",
+          "kind": "count",
+          "story": "Mara needs to know whether every gift has a place, but spare stockings are tangled in among the real parcels. One crate is full of socks and has been marked “definitely not socks,” which is not helping.",
+          "instructions": "Count the identical red parcels in the scene and ignore the stockings. You win by entering the exact number of matching parcels.",
+          "winText": "Your count of matching parcels is exact, confirming the packing list is complete.",
+          "scale2": "For 2 players, show fewer parcels and give extra time to count.",
+          "scale6": "For 6 players, divide the scene into sections and add more parcels and decoy crates.",
+          "meterReward": 7,
+          "why": "Counting the matching parcels gives Mara and the friends a practical check on the gift-packing floor.",
+          "data": {
+            "asset": "present",
+            "decoy": "stocking",
+            "question": "How many matching red parcels are in the scene?",
+            "answer": 12
+          }
+        }
+      ],
+      "clue": "The packing page confirms every gift has a place and names the final safety check: harness order follows the three-note bell pattern, not who is biggest or fastest.",
+      "twist": "When the last parcel is set down, the train toy gives one polite whistle. A tiny sock falls out of its crate, followed by Mara’s label: “Not a gift. Probably.”",
+      "vote": {
+        "question": "What should the friends do with the last open crate?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check it against the packing list",
+            "outcome": "The group confirms the gifts are accounted for and the lantern crate belongs last.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Use it as a cocoa warming station",
+            "outcome": "It works surprisingly well, but Mara labels it “crate, not kettle.”",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Let the train toy inspect it",
+            "outcome": "The toy whistles again, which everyone agrees is not a formal inspection.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Bells Choose the Team",
+      "zone": "forest",
+      "locationName": "Brindle’s Pine-Clearing Harness Shed",
+      "ambience": "dusk",
+      "event": "Pine boughs bow under soft snow around the harness clearing, where lanterns make the deer’s breath look like silver ribbons. Brindle stamps once when a strap hangs loose, then twice when someone calls the bell pattern a “jingle jumble.” Tamsin checks the page again: first the soft chime, then the middle chime, then the brightest.",
+      "recap": "The friends sorted and counted the grand hall’s parcels and prepared a ribbon for the load. The packing page called for one more check: the harness order follows a three-note bell pattern, not size or speed.",
+      "goal": "Confirm the harness order from its bell pattern and check the recovered instructions before the final runway preparations.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Brindle’s Bell Pattern",
+          "kind": "sequence",
+          "story": "Brindle recognises the checklist’s harness order by sound. The bell pattern grows with each round, and Brindle gives a patient hoof tap whenever someone gets a note right.",
+          "instructions": "Listen to the growing sequence played on the bells, then repeat it in the same order. You win by completing all rounds.",
+          "winText": "The complete pattern reveals the harness-team order: soft chime, middle chime, brightest chime.",
+          "scale2": "For 2 players, use fewer rounds and a shorter starting pattern.",
+          "scale6": "For 6 players, divide the pattern into sections and have each teammate repeat one section; add a round but shorten the timer.",
+          "meterReward": 10,
+          "why": "Brindle recognises the harness order by sound, so the friends must learn the bell pattern before the team is ready.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Harness Emblem",
+          "kind": "sketch",
+          "story": "The deer recognise their team markings, but the emblem has been rubbed faint by snow and brushing. Brindle poses with heroic patience while the friends redraw it.",
+          "instructions": "Draw a three-point pine branch, a small bell at its centre, and two ribbon loops beneath it.",
+          "winText": "The emblem’s three clear features earn Brindle’s approving hoof tap.",
+          "scale2": "For 2 players, the judge accepts two of the three features and allows more drawing time.",
+          "scale6": "For 6 players, split the emblem into features and assemble the team’s drawing; use a shorter drawing timer.",
+          "meterReward": 8,
+          "why": "The deer team’s emblem is part of the harness preparations, and the friends need to restore its visible markings.",
+          "data": {
+            "subject": "A festive harness emblem for the village deer team",
+            "features": [
+              "three-point pine branch",
+              "small bell at the centre",
+              "two ribbon loops beneath the branch"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Checklist Checkup",
+          "kind": "quiz",
+          "story": "Before the final launch day, the friends quiz one another on the recovered pages. Brindle listens closely and flicks an ear whenever someone says “fastest,” because speed was never the rule.",
+          "instructions": "Answer the five questions using the checklist and clues gathered so far. You win by getting at least four answers correct.",
+          "winText": "The friends verify the packing, key, and harness instructions without mixing up speed and sound.",
+          "scale2": "For 2 players, use four questions and accept three correct answers.",
+          "scale6": "For 6 players, split into teams and answer in rotation; add one extra question.",
+          "meterReward": 9,
+          "why": "Reviewing the pages together helps the friends check that the packing, key, and harness instructions are clear before Christmas Eve.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did the first checklist page say the wind carried?",
+                "options": [
+                  "Other checklist pages",
+                  "The launch key",
+                  "A crate of socks",
+                  "The lantern cupboard"
+                ],
+                "answer": 0,
+                "explain": "The first page said the wind had scattered the other pages."
+              },
+              {
+                "q": "Which item belongs last in the packing order?",
+                "options": [
+                  "Mitten parcel",
+                  "Cookie tin",
+                  "Lantern crate",
+                  "Scarf parcel"
+                ],
+                "answer": 2,
+                "explain": "The packing instructions say the lantern crate goes last."
+              },
+              {
+                "q": "What determines the harness-team order?",
+                "options": [
+                  "Who is tallest",
+                  "Who is fastest",
+                  "The three-note bell pattern",
+                  "Who has the fluffiest scarf"
+                ],
+                "answer": 2,
+                "explain": "The checklist says to follow the bell pattern, not size or speed."
+              },
+              {
+                "q": "Where is the brass launch key kept?",
+                "options": [
+                  "In the lake snow",
+                  "In the cottage lantern cupboard",
+                  "Under the market stall",
+                  "Inside the toy train"
+                ],
+                "answer": 1,
+                "explain": "Ollie’s clue points to the cottage lantern cupboard."
+              },
+              {
+                "q": "What is the final runway landmark?",
+                "options": [
+                  "The old candle beacon",
+                  "The grand hall clock",
+                  "The ribbon stall",
+                  "The harness shed"
+                ],
+                "answer": 0,
+                "explain": "The recovered lake page says the runway ends at the old candle beacon."
+              }
+            ],
+            "passRatio": 0.8
+          }
+        }
+      ],
+      "clue": "The checklist is complete: pack small to large with the lantern crate last, then follow the bell sequence to harness the team. The launch key waits in the lantern cupboard; take it to the lake only after both checks are complete.",
+      "twist": "The last bell gives a soft quack. Ollie admits he tested it earlier, then quietly places a paper duck beside it. Brindle sniffs the duck and appears to approve.",
+      "vote": {
+        "question": "How should the friends prepare for the final launch day?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carry the checklist and key together to the lake",
+            "outcome": "Nessa prepares the candle beacon and a clear path across the runway.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Give Brindle the checklist to guard",
+            "outcome": "Brindle guards it carefully, though the page gets one affectionate nose print.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Practice the bell pattern one more time",
+            "outcome": "The friends get it right—and the paper duck receives a solo.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "Christmas Eve Countdown",
+      "zone": "lake",
+      "locationName": "The Candlelit Frozen-Lake Launch Runway",
+      "ambience": "aurora",
+      "event": "On Christmas Eve, the frozen lake shines beneath a soft green aurora, and candle lanterns sway along the runway. The packed sleigh waits by Nessa’s beacon while friends bring the launch key, the complete checklist, and one suspiciously labelled sock crate. Brindle’s bells ring in the right order; Hearthpine’s friends gather close, ready to finish the countdown together.",
+      "recap": "In the pine-clearing harness shed, the friends learned the bell order and refreshed the harness emblem. Their checklist review confirmed the launch preparations and sent them towards the frozen lake for the final checks.",
+      "goal": "Find the launch key, steady the sleigh’s lights with the runway chant, and guide the sleigh to the candle beacon.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Find the Launch Key",
+          "kind": "dig",
+          "story": "A gust tugs at the checklist, the launch key slips from a mittened hand, and its brass glint vanishes into the drift covering the safe runway tiles. Nessa marks the spots where old ice has formed a harmless but slippery hazard.",
+          "instructions": "Tap snow tiles on the grid to uncover the launch key while avoiding marked ice hazards. You win when you find the key.",
+          "winText": "The key appears beneath a tidy drift beside the beacon, right where Nessa saw it skid.",
+          "scale2": "For 2 players, use a smaller search area and fewer hazards.",
+          "scale6": "For 6 players, divide the grid into search sectors and add more harmless hazards.",
+          "meterReward": 10,
+          "why": "The friends need the brass launch key for the final preparations, and the snowy runway is where they must search for it.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "The brass launch key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Launch Chant",
+          "kind": "rhythm",
+          "story": "The sleigh’s runway lights need a steady beat, and the friends’ old runway chant is just the right tempo. The chant begins “Pack it snug, ring it bright,” and everyone joins in as cocoa steam fogs the cold air.",
+          "instructions": "Tap in time with the named chant’s beat. You win by hitting at least 12 of its 14 beats.",
+          "winText": "The lights pulse together, and the sleigh settles into a smooth, steady hum.",
+          "scale2": "For 2 players, use ten beats and allow a little more timing tolerance.",
+          "scale6": "For 6 players, split the beat count between two teams, add a few beats, and shorten the timer.",
+          "meterReward": 10,
+          "why": "A steady chant gives the friends a shared beat as they ready the sleigh’s runway lights.",
+          "data": {
+            "song": "Pack It Snug, Ring It Bright",
+            "beats": 14,
+            "required": 12,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Path to the Candle Beacon",
+          "kind": "maze",
+          "story": "The runway maze winds between snowbanks, lanterns, and tidy stacks of safety cones. The beacon glows ahead, and Brindle waits at the start with a bell that sounds almost—but not quite—like a duck.",
+          "instructions": "Walk the maze to the glowing candle beacon at the far side of the runway.",
+          "winText": "The sleigh reaches the candle beacon. On the friends’ countdown, its lights glow, the bells ring, and the Christmas Eve ride begins.",
+          "scale2": "For 2 players, use a smaller maze and give extra time to reach the beacon.",
+          "scale6": "For 6 players, divide the maze into sections and have teammates guide the sleigh in turn.",
+          "meterReward": 12,
+          "why": "The candle beacon marks the runway’s destination, where the friends can bring the sleigh together for the countdown.",
+          "data": {
+            "size": 9,
+            "goalName": "Old candle launch beacon",
+            "goalAsset": "candle"
+          }
+        }
+      ],
+      "clue": "The final checklist page clicks into place: the key, packed gifts, and bell-ordered harness all agree. The missing checklist was scattered by a gust, not taken; the friends have solved every mix-up in time.",
+      "twist": "At the final countdown, the launch bell gives one last quack. Everyone laughs, including Ollie, who bows as if the bell has performed an encore.",
+      "vote": {
+        "question": "How should the friends celebrate after the sleigh ride?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share cocoa and the gift-swap parcels in the grand hall",
+            "outcome": "The friends return to a glowing hall, trade thoughtful gifts, and toast the teamwork that got the sleigh ready.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Give the duck-sounding bell its own place of honour",
+            "outcome": "The bell receives a tiny ribbon and a very enthusiastic round of applause.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Invite Brindle to lead the next countdown",
+            "outcome": "Brindle accepts with a dignified hoof tap and immediately tries to eat the paper schedule.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The checklist is whole, the parcels are packed, and the harness follows the right bell pattern. Hearthpine’s friends launch their Christmas Eve ride beneath the aurora, then return to a warm hall for cocoa, laughter, and a joyful gift swap. The bell quacks once more; this time, everyone knows it is part of the tradition.",
+    "softLoseText": "The countdown ends before every last detail is polished, so the friends postpone the ride until morning. Nobody minds: the parcels are safe, the cocoa is hot, and the group celebrates together beneath the lanterns while making a fresh checklist with much larger handwriting."
+  },
+  "rewards": [
+    "Lantern-Glow Scarf cosmetic",
+    "Brass Button Badge",
+    "Paper Duck Bell Emote",
+    "Hearthpine Aurora Sleigh Trail"
+  ]
+}

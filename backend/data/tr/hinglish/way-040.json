@@ -1,0 +1,1155 @@
+{
+ "id": 40,
+ "lang": "hinglish",
+ "at": 1797765772360,
+ "fields": {
+  "title": {
+   "h": "cb93af9a2f41",
+   "t": "The Frozen Fountain Wish"
+  },
+  "tagline": {
+   "h": "f254bcd1bd44",
+   "t": "Jab gaon ka fountain wish ke beech mein jam jaata hai, toh chhe dost discover karte hain ki sabse meethi magic woh hoti hai jo sab milkar share karte hain."
+  },
+  "setting.description": {
+   "h": "06526e6aaa78",
+   "t": "Pahaadon ke beech ek cozy gaon, jahan dost Christmas ke liye pine garlands aur khidkiyon ke stars ke neeche milte hain. Beechon-beech, patthar ka wishing fountain lantern ki roshni pakadta hai—jab tak achanak jamkar uski chhoti si chaandi jaisi dhaar ko khamosh nahi kar deta."
+  },
+  "hook": {
+   "h": "6aed0684583f",
+   "t": "Bellweather ke Christmas week ki pehli shaam, wishing fountain apne saalana pehle pour ke beech mein poori tarah jam jaata hai. Gaon ki chhoti wishes—sile hue mittens, gaane ke liye thodi himmat, kisi akele musafir ke liye garam seat—jaise poori hona band ho gayi hain. Chhe dost bikhre hue coins aur thand mein garam se lagne wale clues ke peeche chalte hain, aur pata lagate hain ki fountain ka dil ek bahut badi wish ko ek hi baar mein poora karne ki nek niyat wali koshish se jaam ho gaya hai. Festival bas kuch din door hai, unhe fountain ko pighlana hoga aur gaon waalon ko yaad dilana hoga ki saath milkar wish kaise karte hain."
+  },
+  "premise.who": {
+   "h": "25928f0369b8",
+   "t": "Tum aur tumhare dost Christmas week ke liye Bellweather Square mein, pine garlands aur khidkiyon ke stars ke neeche ikattha hote ho. Jab patthar ka wishing fountain beech pour mein jam jaata hai, tumhara cozy jashn poore gaon ki madad ka mission ban jaata hai."
+  },
+  "premise.stakes": {
+   "h": "53b2eae791c0",
+   "t": "Agar fountain jama raha, toh Bellweather ki chhoti wishes adhoori reh sakti hain aur festival apna dil kho sakta hai. Gaon ka jashn—aur yeh ehsaas ki har padosi apna hai—dono daav par hain."
+  },
+  "premise.goal": {
+   "h": "376aa29f2756",
+   "t": "Paanch din tak wishcoins aur fountain ke clues follow karo, samjho ki uski purani garmahat kaise kaam karti hai, aur padosiyon ki chhoti wishes milkar poori karne mein madad karo. Phir sabki umeedon ko ek shared Christmas wish mein jodo."
+  },
+  "meter.name": {
+   "h": "ad3e5d7b47e7",
+   "t": "Fountain ki garmahat"
+  },
+  "tokenName": {
+   "h": "c39e6090dc82",
+   "t": "Wishcoins"
+  },
+  "roles.0.name": {
+   "h": "752a288946d6",
+   "t": "Chamakte clues ka paathak"
+  },
+  "roles.0.ability": {
+   "h": "e9e511c09548",
+   "t": "Har din ek baar, tumhari teekhi nazar kisi bhi puzzle par ek free hint dilati hai."
+  },
+  "roles.0.bestFor": {
+   "h": "7aac3b32c734",
+   "t": "Aise dost jinhe woh chhoti detail dhoondhna pasand hai jo baaki sabse chhoot gayi."
+  },
+  "roles.0.storyRole": {
+   "h": "ac6a75c35612",
+   "t": "Tum woh dost ho jo sabke garlands ki tareef karte waqt barf ke neeche chhoti si chamak dekh leta hai. Chhuti hui details par tumhari nazar kaam aati hai, jab fountain ki kahaani poore square mein bikhri hoti hai."
+  },
+  "roles.1.name": {
+   "h": "19736ff6b9d8",
+   "t": "Square ka milansaar dost"
+  },
+  "roles.1.ability": {
+   "h": "0d8c233021c8",
+   "t": "Har din ek baar, gaon ke NPCs se teen extra sawaal poochho."
+  },
+  "roles.1.bestFor": {
+   "h": "202cca2e3ace",
+   "t": "Aise players jinhe achhi baatcheet aur uske baad ek aur sawaal karna pasand hai."
+  },
+  "roles.1.storyRole": {
+   "h": "40c8aaabf129",
+   "t": "Tum group ke khushmizaaj follow-up sawaal poochhne wale dost ho, jo chhoti si hello ko pakki baatcheet mein badal dete ho. Tumhari yeh ada padosiyon ki chhoti wishes ko un doston tak pahunchane mein madad karti hai jo unhe poora kar sakte hain."
+  },
+  "roles.2.name": {
+   "h": "6b51b7562622",
+   "t": "Cocoa sambhaalne wala"
+  },
+  "roles.2.ability": {
+   "h": "63fd425036f3",
+   "t": "Roz ek baar, cozy ya himmat bhara break lo aur 10 Fountain ki garmahat restore karo."
+  },
+  "roles.2.bestFor": {
+   "h": "0b54abaa9573",
+   "t": "Woh dost jo yaad rakhta hai ki thoda rukna aur garam mug lagbhag har cheez theek kar sakta hai."
+  },
+  "roles.2.storyRole": {
+   "h": "28a5399051cd",
+   "t": "Tum woh dost ho jo jaanta hai kab talaash ko rok kar sabko kuch garam dena chahiye. Ek garam mug aur thodi hausla-afzai group ko thande din mein meharbaan aur saaf soch wala rakh sakti hai."
+  },
+  "roles.3.name": {
+   "h": "3cdac66c73f5",
+   "t": "Yaadgaar banane wala"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "449130d36921",
+   "t": "Aise players jinhe saboot jama karna aur group ki khojon ko salike se rakhna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "9198beaf8a1e",
+   "t": "Tum group ki chhoti khojon ke rakhwaale ho, aur woh detail sambhaal kar rakhte ho jo sab baad mein yaad rakhna chahenge. Tumhare notes aur photos fountain ke bikhre clues ko saath rakhne mein madad karte hain."
+  },
+  "roles.4.name": {
+   "h": "8cbc1918bb07",
+   "t": "Ghanti ki lay pakadne wala"
+  },
+  "roles.4.ability": {
+   "h": "ec78c3b48d13",
+   "t": "Har din ek baar, sequence, rhythm ya catch puzzle par apna meter reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "f5bb0b54c590",
+   "t": "Aise dost jinhe timing, patterns aur jashn ke shor ki achhi samajh ho."
+  },
+  "roles.4.storyRole": {
+   "h": "4a9704341796",
+   "t": "Tum woh dost ho jo uljhi hui awaazon mein bhi beat dhoondh leta hai aur sabko saath mein thapki dene par laga deta hai. Purana fountain jab pakki rhythm par react karta hai, tab tumhari timing ki samajh kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "6931e4ede6ed",
+   "t": "Lantern ki talaash karne wala"
+  },
+  "roles.5.ability": {
+   "h": "dae726af67e4",
+   "t": "Timed puzzles mein 20% extra time aur ek extra hidden-item highlight pao."
+  },
+  "roles.5.bestFor": {
+   "h": "8c430a4e349a",
+   "t": "Aise players jo furti se chalte hain aur koi kona bina dekhe nahi chhodte."
+  },
+  "roles.5.storyRole": {
+   "h": "0267cd6c02c0",
+   "t": "Tum woh furtila dost ho jo dhundhle kone aur square ke barf-jame kinaare ko bhi check karta hai. Tumhari chaukasi group ko poori jagah explore karne mein madad karti hai, bina kisi kaam ki detail chhode."
+  },
+  "npcs.0.title": {
+   "h": "f75fb2eec934",
+   "t": "Fountain ki dekhbhaal karne wali"
+  },
+  "npcs.0.personality": {
+   "h": "ec619bd801ce",
+   "t": "Sabr wali, practical, aur fountain ko chalu rakhne par dil se garv; chupke se fikr karti hai ki shayad woh maintenance ka koi zaroori step bhool gayi hai."
+  },
+  "npcs.0.speechStyle": {
+   "h": "5fe8c0067fc3",
+   "t": "Naram sawaal aur tarteeb wali lists; kehti hai, “Ek waqt mein ek chhoti si baat.”"
+  },
+  "npcs.0.bio": {
+   "h": "4d97b839f101",
+   "t": "Haath mein tarteeb wali list aur har uljhan ke liye “Ek waqt mein ek chhoti si baat” taiyaar rakhkar, Mara Bellweather fountain ki dekhbhaal karti hai. Tum use square se jaante ho, jahan woh fountain ke purane pattharon ka khayal rakhti hai."
+  },
+  "npcs.0.wants": {
+   "h": "3b70d25e1940",
+   "t": "Woh chahti hai ki Bellweather ka fountain gaon ki Christmas wishes poori karta rahe, aur use fikr hai ki shayad uski saavdhaan dekhbhaal mein kami aa rahi hai."
+  },
+  "npcs.1.title": {
+   "h": "e2e4a653b023",
+   "t": "Clock-Tower ka tinkerer"
+  },
+  "npcs.1.personality": {
+   "h": "09ffb90f6de6",
+   "t": "Zabardast hunarmand, bahut joshila, aur maafi maangte hue bhi breakfast se pehle cheezein kholkar dekhne ki aadat wala."
+  },
+  "npcs.1.speechStyle": {
+   "h": "9f74a0eb6fb4",
+   "t": "Tez, chamakdaar bursts; aksar kehta hai, “Aha! Ya—ruk—baad mein aha.”"
+  },
+  "npcs.1.bio": {
+   "h": "bf725184f98f",
+   "t": "Ek chamakdaar idea Tavi Reed ko breakfast se pehle hi screwdriver uthane par majboor kar sakta hai; “Aha! Ya—ruk—baad mein aha” toh practically workshop ki ghanti hai. Bellweather ke aas-paas ka clock-tower tinkerer toh jaante hi ho."
+  },
+  "npcs.1.wants": {
+   "h": "a4d135e34ae0",
+   "t": "Tavi chahta hai ki is Christmas clock tower ka mechanism apna kaam khoobsurati se kare, aur ek chhoti si adjustment poore din ka project na ban jaaye."
+  },
+  "npcs.2.title": {
+   "h": "bbc2ece6c267",
+   "t": "Pondside Chitthi-Likhne Wali"
+  },
+  "npcs.2.personality": {
+   "h": "586960bb8879",
+   "t": "Khwabon mein khoyi, dhyaan se dekhne wali, aur hamesha us insaan ko note likhti hai jo pehle se uske paas khada hota hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "e00b1864a5d5",
+   "t": "Naram, shaayrana jumle; har kaam ke clue ko “ek bahut hi promising comma” kehti hai."
+  },
+  "npcs.2.bio": {
+   "h": "24da9b3edc06",
+   "t": "Juniper Quill pondside chitthi-likhne wali hai, jo kabhi-kabhi apne paas khade insaan ko hi note likh deti hai; koi kaam ka detail hamesha “ek bahut hi promising comma” hota hai. Woh Bellweather ke pond aur square ki purani dost hai."
+  },
+  "npcs.2.wants": {
+   "h": "d3b90f8d133a",
+   "t": "Use umeed hai ki is Christmas shaant hokar likhne ke liye bhi waqt milega aur doston ki company bhi."
+  },
+  "npcs.3.title": {
+   "h": "63d1aa56e6f4",
+   "t": "Jungle Ka Reindeer"
+  },
+  "npcs.3.personality": {
+   "h": "a2869a81d237",
+   "t": "Ek curious, friendly reindeer jise ghantiyan, kurkure seb, aur bilkul us jagah khada hona pasand hai jahan raasta chahiye."
+  },
+  "npcs.3.speechStyle": {
+   "h": "a131f99e4786",
+   "t": "Jazbaati phunkare aur khur thapthapana; zyadaatar sahi cheez ko naak se dhakka dekar baat karta hai."
+  },
+  "npcs.3.bio": {
+   "h": "05dd571ec775",
+   "t": "Kurkure seb aur ghantiyon ka shaukeen friendly Woodland Reindeer Bramble ko ajeeb si samajh hai ki raasta kahan chahiye—woh hamesha theek wahin khada milta hai. Tumhari usse pehli pehchaan jungle aur doston ke town mein ghoomne-phirne ke dauraan hui."
+  },
+  "npcs.3.wants": {
+   "h": "9cd34f4dbe64",
+   "t": "Bramble ko ek kurkura seb, kuch achhi ghantiyan, aur Christmas ka aisa trail chahiye jahan rukne ke liye kaafi dilchasp jagahen hon."
+  },
+  "npcs.4.title": {
+   "h": "b4dea80686e8",
+   "t": "Sitara Roti Banane Wala"
+  },
+  "npcs.4.personality": {
+   "h": "97b48d4043b6",
+   "t": "Sharmila, dil kholkar dene wala, aur chhupke se bahut hi bakwaas jokes sunane mein maahir."
+  },
+  "npcs.4.speechStyle": {
+   "h": "afa55524ef29",
+   "t": "Dheere se “Well, perhaps…” kehta hai aur baat pun par khatam karta hai."
+  },
+  "npcs.4.bio": {
+   "h": "d4cfa3b473e7",
+   "t": "Pip Sorrell, Sitara Roti Banane Wala, dheere se “Well, perhaps…” kehta hai aur baat pun par khatam karta hai. Tum is sharmile, dil kholkar dene wale baker ko market se jaante ho, jahan garam bread se baat karna aasaan ho jaata hai."
+  },
+  "npcs.4.wants": {
+   "h": "59e8afd6786b",
+   "t": "Woh is Christmas town ke saath kuch khaas baantna chahta hai aur umeed karta hai ki log uska utni hi pyaar se swagat karein jitni pyaari uski khushboo hai."
+  },
+  "npcs.5.title": {
+   "h": "d4546c8e8164",
+   "t": "Jungle Ka Jadi-Booti Wala"
+  },
+  "npcs.5.personality": {
+   "h": "0ea58395d4d9",
+   "t": "Khushmizaaj, naatakiya, aur us ketli par zaroorat se zyada garv karta hai jo teen alag sur mein seeti bajati hai."
+  },
+  "npcs.5.speechStyle": {
+   "h": "58a73a591a7b",
+   "t": "Dramatic announcements, phir aankh maarkar: “Bas samajhdari bhar ki chutki, koi hero wali mutthi nahi!”"
+  },
+  "npcs.5.bio": {
+   "h": "2a452ce13b5d",
+   "t": "Odo Fern, Jungle Ka Jadi-Booti Wala, ketli ki seeti ko chhote se performance jaisa bana sakta hai, phir aankh maarkar kehta hai: “Bas samajhdari bhar ki chutki, koi hero wali mutthi nahi!” Woh jungle aur apne garmahat bhare cups ki wajah se jaana-pehchaana chehra hai."
+  },
+  "npcs.5.wants": {
+   "h": "36277f2c11ed",
+   "t": "Woh chahta hai ki sab log sukoon dene wala Christmas drink enjoy karein—and uski ketli ki joshili seeti bas ginne layak suron tak hi rahe."
+  },
+  "trickster.name": {
+   "h": "b0382569c98c",
+   "t": "Ribbon Churane Wala"
+  },
+  "trickster.pranks.0": {
+   "h": "d9dbbed88006",
+   "t": "Chupke se ek dost ke cocoa mug ke handle par chhoti si laal ribbon baandh deta hai; drink thanda hone se pehle hi woh hamesha mil jaati hai."
+  },
+  "trickster.pranks.1": {
+   "h": "9a0eef3471f6",
+   "t": "Ek snowflake decoration ko ek garland se doosri garland par le jaata hai aur note chhodta hai, “Use nazara badalna tha.”"
+  },
+  "trickster.pranks.2": {
+   "h": "5e5389673f37",
+   "t": "Bina nuksaan wali kaagaz ki bootprints ki line chhodta hai, jo sitare ke shape wale biscuits ki tokri tak jaati hai."
+  },
+  "trickster.pranks.3": {
+   "h": "6934ca9e8628",
+   "t": "Do khaali jam jars ke labels badal deta hai, phir ek khushmizaaj note jodta hai: “Raaz ka mazedaar hal mil gaya.”"
+  },
+  "days.0.title": {
+   "h": "4f2ea691c780",
+   "t": "Fountain Khamosh Ho Jaata Hai"
+  },
+  "days.0.locationName": {
+   "h": "01bd84ae7c5f",
+   "t": "Bellweather’s Lantern-Laced Square"
+  },
+  "days.0.event": {
+   "h": "8a1fa5cf8ab2",
+   "t": "Bellweather Square mein ghantiyan bajti hain aur market stalls ke upar Christmas garlands jhoolti hain, lekin wishing fountain se udaas si glug ki awaaz aati hai aur woh bilkul jam jaata hai. Thand mein cocoa ki aakhri bhaap ghul jaati hai, jabki paale ke pankh uske pathar ke honton par jam jaate hain. Mara Bellweather ko barf ke neeche ek chamakta sikka band milta hai—aur kisi aise insaan ka note, jisne “thodi si himmat, jo baanti jaaye” ki wish maangi thi."
+  },
+  "days.0.goal": {
+   "h": "4527cf98f557",
+   "t": "Jami hui fountain ki jaanch karo, lanterns se saje square ko dhoondo, aur pata lagao ki uske wishcoins kahan intezaar kar rahe hain."
+  },
+  "days.0.clue": {
+   "h": "cf4d7716a7ae",
+   "t": "Fountain bahar se andar ki taraf nahi jami: pehle uska dil thanda hua. Uske rakhwaale ki tukbandi wick ki taraf ishara karti hai, aur chhupe hue message se pata chalta hai ki sikke neeche so rahe hain. Clue token: Pehli Garmahat."
+  },
+  "days.0.twist": {
+   "h": "3244cda26e9a",
+   "t": "Market band hote hi paale ki ek lakeer fountain ke base ke chaaron taraf sawaaliya nishaan jaisi ghoomti hai. Uske neeche ek sikka dheemi roshni deta hai—beech se garam, jabki aas-paas ki barf kaanch jaisi sakht hai."
+  },
+  "days.0.vote.question": {
+   "h": "61470b8147a2",
+   "t": "Fountain ki gum hui garmahat dhoondhne ke liye doston ko kaise shuruaat karni chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "4e43f9c07448",
+   "t": "Fountain ke rakhwaale se kaho ki woh purana mechanism samjhaate hue unhe saath le chale."
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "520b1a113760",
+   "t": "Mara apne dhyaan se banaye maintenance notes baantti hai aur group ko square ki extra lantern sambhaalne deti hai."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "bb5763db7687",
+   "t": "Barf aur clues ko dhakne se pehle sab milkar square dhoondo."
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "d9e38e5cb818",
+   "t": "Dost khushi-khushi market stalls ko chhaan maarte hain aur kai kaam ke nishaan dhoondh nikaalte hain."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "683a7d18ae19",
+   "t": "Ek dramatic town meeting bulao aur har mitten ke liye ek committee banao."
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "06efce212c1f",
+   "t": "Meeting itni lambi chalti hai ki cocoa thanda padne lagta hai, par sab hanskar minutes par sign kar dete hain."
+  },
+  "days.0.activities.0.title": {
+   "h": "939f5025d520",
+   "t": "Keeper ki Tukbandi"
+  },
+  "days.0.activities.0.story": {
+   "h": "94fb1b46a2eb",
+   "t": "Mara fountain ke barf-jame kinare par thapki deti hai aur uske purane patthar ke base par khudi tukbandi sunati hai. “Ek baar mein bas ek chhoti si cheez,” woh kehti hai, phir tukbandi ki kaafi teekhi aakhri line par bhaunh uthaati hai."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "98a974bb323b",
+   "t": "Jawab type karke paheli solve karo. Tukbandi ki aakhri line dhyaan se suno: yeh har candle ke beech ki chhoti si cheez ke baare mein batati hai."
+  },
+  "days.0.activities.0.winText": {
+   "h": "9d083cce4a0f",
+   "t": "Tukbandi mein jis cheez ka zikr hai, uska naam bata kar jeeto."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "3f0005ac2ea2",
+   "t": "2 players ke saath, tukbandi do baar zor se padhi jaati hai aur hint turant mil jaata hai."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "9e4fa582e98d",
+   "t": "6 players ke saath, jawab suggest karne ke liye do groups banao; submit karne se pehle ek jawab par agree karo."
+  },
+  "days.0.activities.0.why": {
+   "h": "3cbe1fc42544",
+   "t": "Mara ki tukbandi fountain ke purane kaam-kaaj ka pehla chhota clue deti hai, aur iski aakhri line dhyaan se sunne layak hai."
+  },
+  "days.0.activities.0.data.riddle": {
+   "h": "877607968a98",
+   "t": "Main ek dhaaga hoon, par aasteen ke liye nahi; lau ko peeta hoon, taaki roshni saans le. Main kya hoon?"
+  },
+  "days.0.activities.0.data.hint": {
+   "h": "6fd5d7036378",
+   "t": "Socho candle ke andar kya hota hai aur uski lau ko sambhaalta hai."
+  },
+  "days.0.activities.1.title": {
+   "h": "aa3118562085",
+   "t": "Square ki Talaashi"
+  },
+  "days.0.activities.1.story": {
+   "h": "0f24d92d6476",
+   "t": "Freeze ne fountain ke roshni pakadne wale chhote tukde poore square mein bikhra diye. Giri hui tokri, barf se dhaki bench aur bahut hi shakki tareeke se saaf-suthri topiyon ke dher ke beech, Mara tumse woh cheez dhoondhne ko kehti hai jiski fountain ko zaroorat hai."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "20abd81cd80d",
+   "t": "Square mein diye gaye objects dhoondo aur milne par har ek ko highlight karo. Jeetne ke liye list ke saare fountain parts dhoondo."
+  },
+  "days.0.activities.1.winText": {
+   "h": "7309db319dc9",
+   "t": "Saat objects dhoondo: ek ghanti, ek lantern, ek crystal, ek ribbon, ek chaabi, ek candle aur ek snowflake."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "c0a4404805cb",
+   "t": "2 players ke saath, ek extra object highlight dikhao aur jodi ko dhoondhne ke liye zyada waqt do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "a5bc18a3bf71",
+   "t": "6 players ke saath, teen jodiyan banao; har jodi ko alag bikhre hue kone ki talaash do. Timer chhota hoga."
+  },
+  "days.0.activities.1.why": {
+   "h": "ffa90ddbf16e",
+   "t": "Freeze ne kaam ke tukde square mein bikhra diye hain, toh unhe dhoondhne se pata chal sakta hai ki fountain ko kya chahiye."
+  },
+  "days.0.activities.1.data.room": {
+   "h": "4099b2d0e6ef",
+   "t": "Barfili town square mein jami hui fountain, bazaar ki tokriyan, benches, garlands aur hawa se hilta decor stand."
+  },
+  "days.0.activities.2.title": {
+   "h": "4ada0532e7fc",
+   "t": "Barf ke Neeche ka Sandesh"
+  },
+  "days.0.activities.2.story": {
+   "h": "d5a050186cbb",
+   "t": "Fountain ki saaf barf ke neeche chaandi si chamak dikhai deti hai. Juniper paani ke neeche ek plate par ulte khude letters dekhti hai aur unhe “ek bahut hi promising comma” kehti hai."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "cf6b0433bbda",
+   "t": "Cipher hint ka use karke uljha hua sandesh decode karo, phir saaf text submit karo. Sandesh batata hai ki nishaan wale sikke kahan mil sakte hain."
+  },
+  "days.0.activities.2.winText": {
+   "h": "6de5963eac72",
+   "t": "Barf ke neeche wali plate par khuda sandesh decode karke jeeto."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "9180ce1e9fd9",
+   "t": "2 players ke saath, shuru mein cipher hint dikhao aur ek extra koshish do."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "028ce508f8b7",
+   "t": "6 players ke saath, decoding pairs banao aur submit karne se pehle apne solutions compare karo."
+  },
+  "days.0.activities.2.why": {
+   "h": "298e7fc2222d",
+   "t": "Juniper ke ulte letters doston ko talaash ke agle hisse ki taraf le jaate hain."
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "9aa7af4ad314",
+   "t": "Har word ke letters ulte likhe gaye hain."
+  },
+  "days.1.title": {
+   "h": "1a6953f2f807",
+   "t": "Barf ke Neeche Sikke"
+  },
+  "days.1.locationName": {
+   "h": "693777385308",
+   "t": "Lantern Shore on Mirrorpond"
+  },
+  "days.1.event": {
+   "h": "59aa949a9e38",
+   "t": "Shaam dhale, Mirrorpond ke barfile kinaare par lanterns dolte hain, unki parchaiyan jami satah ke neeche hilti-dulti hain. Juniper square wala chamakdar sikka pehchaan leti hai: har nishaan wale sikke ke letters mein ek chhoti si wish chhupi hai. Barf ke neeche dher saare sikke chamakte hain, aam chaandi ke sikkon ke saath—aur ek par chhota sa daant-jaisa nishaan hai, jiske baare mein Bramble zidd karta hai ki woh uska nahi hai."
+  },
+  "days.1.recap": {
+   "h": "efdc7ee87ce0",
+   "t": "Fountain wish ke beech mein hi jam gayi, aur doston ne Mara ki tukbandi aur Juniper ke sandesh ki madad se Bellweather’s square ki talaash ki. Unke pehle clues ne unhe neeche sikke dhoondhne bheja."
+  },
+  "days.1.goal": {
+   "h": "67d99cbac0cd",
+   "t": "Mirrorpond se nishaan wale wishcoins nikaalo aur jaan lo ki unki chhoti wishes kya kehti hain."
+  },
+  "days.1.clue": {
+   "h": "5755736ef10c",
+   "t": "Decoys ke beech saat nishaan wale sikke hain. Unki wishes chhoti aur personal hain—koi ek badi si farmaish nahi—and har ek ka ek dost hai jo use sach karne mein madad kar sakta hai. Clue token: Chhoti Wishes."
+  },
+  "days.1.twist": {
+   "h": "30d0d034c6ec",
+   "t": "Lantern ki parchai pal bhar ke liye barf par ek saaf raasta banaati hai, jo kinaare ke paas ek band maintenance hatch tak jaata hai. Andar Tavi ki tezi se likhi ek note hai: “Garam paani ka channel upar jaata hai—to tower!”"
+  },
+  "days.1.vote.question": {
+   "h": "3bbd3dc98b61",
+   "t": "Doston ko aaj raat mile hue wishcoins ka kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "cd0e1dbd4127",
+   "t": "Unhe saath rakho aur subah hote hi clock tower le jao."
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "5be72fff9011",
+   "t": "Juniper sikke apne extra muffler mein lapet leti hai, aur group har wish ki hifazat karne par agree karta hai."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "f273e909e6fa",
+   "t": "Wishes zor se padho aur unke likhne waalon se poochho ki unhe kis madad ki zaroorat hai."
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "9408b801aabb",
+   "t": "Kinaare par jhijhakti muskaan aur kaam ki madad ke offers bhar jaate hain; kai wishes aadhi toh pehle hi poori ho chuki hain."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "afa7e170e1b6",
+   "t": "Riwaazi sikko ka pyramid banao aur sabse upar wale sikke ko “Captain Silver” ka taj pehnao."
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "c864639e65ce",
+   "t": "Pyramid halki si khanak ke saath dhad se gir jaata hai, phir bhi Captain Silver ko appoint kar diya jaata hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "58c87481980c",
+   "t": "Wishcoin ki Khudai"
+  },
+  "days.1.activities.0.story": {
+   "h": "12fa53987358",
+   "t": "Barf safe pond ice ke patches par jama ho gayi hai, aur chhupa diya hai ki marked coins kahan ikattha kiye gaye the. Tavi purane shore map ki taraf ishara karta hai: “Na drilling, na heroics, bas dhyaan se thapthapao.”"
+  },
+  "days.1.activities.0.instructions": {
+   "h": "ddc4442c0713",
+   "t": "Grid par barf se dhaki tiles ko tap karke wishcoin treasure dhoondo, aur marked hazards se bacho. Treasure dhoondh liya toh jeet tumhari."
+  },
+  "days.1.activities.0.winText": {
+   "h": "a450f1f47a48",
+   "t": "Search khatam hone se pehle barf ke neeche chhupe wishcoins dhoondo."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "6525075a23dc",
+   "t": "2 players ke saath, hazards ki ginti kam karo aur extra taps do."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "b4d5b60d28a6",
+   "t": "6 players ke saath, teen pairs banao aur har pair ko grid ka alag section chunne do; poori team ke paas spare taps kam honge."
+  },
+  "days.1.activities.0.why": {
+   "h": "dc002d7129aa",
+   "t": "Barf se dhaka shore shayad un wishcoins ko chhupa raha ho jin ki taraf square ke message ne ishara kiya tha."
+  },
+  "days.1.activities.0.data.treasureName": {
+   "h": "9748ee434632",
+   "t": "Wishcoins ka Jhund"
+  },
+  "days.1.activities.1.title": {
+   "h": "9c2b6b5e9fa0",
+   "t": "Yeh Wish Kisne Ki?"
+  },
+  "days.1.activities.1.story": {
+   "h": "3e232c8d0931",
+   "t": "Coins par likhe frosty akshar dhundhle hain, lekin har wish ki awaaz uska karne wala pehchaan lega. Juniper coins ke paas kuch notes rakhti hai aur doston ko wish ko uske karne wale se match karne ko kehti hai."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "9409878ef359",
+   "t": "Har wish ko us townsperson ke paas drag karo jiski jaani-pehchaani aadatein ya baatein usse sabse zyada match karti hain. Har jodi ka ek hi saaf match hai."
+  },
+  "days.1.activities.1.winText": {
+   "h": "89af9e9af1c7",
+   "t": "Chhe wishes ko unke karne walon se match karo."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "88b8fcdb94fe",
+   "t": "2 players ke saath, ek matching pair ko example ke taur par dikhao aur turn timer lamba rakho."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "80498cc3262b",
+   "t": "6 players ke saath, investigators ke teen pairs banao; har pair do matches solve kare, phir group sab chhe check kare."
+  },
+  "days.1.activities.1.why": {
+   "h": "1f235bd3104f",
+   "t": "Har wish ko uske karne wale se match karke pata chal sakta hai ki gaon ke padosiyon ka fountain ki kahaani se kya rishta hai."
+  },
+  "days.1.activities.1.data.theme": {
+   "h": "921f019a769e",
+   "t": "Bellweather ki chhoti Christmas wishes"
+  },
+  "days.1.activities.1.data.pairs.0.a": {
+   "h": "93f0c78f630e",
+   "t": "Poems likhne ke liye ek shaant sa kona"
+  },
+  "days.1.activities.1.data.pairs.0.b": {
+   "h": "f6deea694cee",
+   "t": "Juniper Quill"
+  },
+  "days.1.activities.1.data.pairs.1.a": {
+   "h": "f360240adc0c",
+   "t": "Share karne layak ek himmatwali bread recipe"
+  },
+  "days.1.activities.1.data.pairs.1.b": {
+   "h": "88b1be8a282e",
+   "t": "Pip Sorrell"
+  },
+  "days.1.activities.1.data.pairs.2.a": {
+   "h": "562915c423d4",
+   "t": "Purane warming mechanism ke liye ek surili, thehri hui chime"
+  },
+  "days.1.activities.1.data.pairs.2.b": {
+   "h": "06f09dc1af72",
+   "t": "Tavi Reed"
+  },
+  "days.1.activities.1.data.pairs.3.a": {
+   "h": "22680534b685",
+   "t": "Har part ka hisaab rakhne wala ek saaf-suthra fountain"
+  },
+  "days.1.activities.1.data.pairs.3.b": {
+   "h": "3158b6c86ece",
+   "t": "Mara Bellweather"
+  },
+  "days.1.activities.1.data.pairs.4.a": {
+   "h": "882f7cba2d73",
+   "t": "Ek crunchy apple, bina kisi ribbon ke"
+  },
+  "days.1.activities.1.data.pairs.4.b": {
+   "h": "8ec69a82b6af",
+   "t": "Bramble"
+  },
+  "days.1.activities.1.data.pairs.5.a": {
+   "h": "b461676348df",
+   "t": "Teen dhun baja sakne wali ek kettle"
+  },
+  "days.1.activities.1.data.pairs.5.b": {
+   "h": "0f2228da7e8d",
+   "t": "Odo Fern"
+  },
+  "days.1.activities.2.title": {
+   "h": "0692863dc7a8",
+   "t": "Marked Coins, Chandi ke Nakli Sikke"
+  },
+  "days.1.activities.2.story": {
+   "h": "7807ff0e6d47",
+   "t": "Dost apna haul shore ke ek saaf patch tak le jaate hain, jahan ice ki wajah se har coin ek chhote moon jaisa dikhta hai. Tavi chetavani deta hai ki aam coins fountain ki pukaar ka jawaab nahi denge; sirf wish-mark wale coins hi gine jaayenge."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "9c9a32cce639",
+   "t": "Wish-mark wale coins gino—woh chhote locket-clasp wale—jo aam silver buttons ke beech hain. Jitne marked coins dikh rahe hain, woh number submit karo."
+  },
+  "days.1.activities.2.winText": {
+   "h": "62e083a6bb24",
+   "t": "Har wish-mark wale coin ko gin kar aur ek bhi saada silver button na gin kar jeeto."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "f89e93dda142",
+   "t": "2 players ke saath, scene ki bheed kam karo aur ginti ke liye extra time do."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "40ecd088571c",
+   "t": "6 players ke saath, alag-alag regions ginne ke liye teen pairs banao; group milkar ek total submit kare."
+  },
+  "days.1.activities.2.why": {
+   "h": "1374f4ca5528",
+   "t": "Wish-mark wale coins ko aam silver se alag karne se doston ko samajhne mein madad milegi ki yahan kaunsi wishes maayne rakhti hain."
+  },
+  "days.1.activities.2.data.question": {
+   "h": "14b061bd71e2",
+   "t": "Kitne wish-mark wale locket coins dikh rahe hain? (Saade silver buttons ko ignore karo.)"
+  },
+  "days.2.title": {
+   "h": "c831bf6c8297",
+   "t": "Garmi Lapetne Wala Tower"
+  },
+  "days.2.locationName": {
+   "h": "44962d76c3ae",
+   "t": "The Clocktower’s Copper Heart"
+  },
+  "days.2.event": {
+   "h": "8df325c54148",
+   "t": "Subah ki roshni clock tower ki frost-jami khidkiyon se andar aati hai, aur har gear ke gird feeka sunehra halo bana deti hai. Tavi clock face ke peeche ek chhota copper door kholta hai: heat paths ka ek jaal fountain tak neeche jaata hai. “Achhi khabar,” woh kehte hain. “Yeh salamat hai. Buri khabar: yeh ek puzzle hai, aur maine ek lever ka naam Pickles rakha hai.”"
+  },
+  "days.2.recap": {
+   "h": "c8411a442acd",
+   "t": "Mirrorpond par, doston ne aam silver ke beech wish-mark wale coins dhoonde aur jaana ki wishes chhoti aur personal thi. Ek note ne unhe clock tower aur uske warming channel ki taraf ishara kiya."
+  },
+  "days.2.goal": {
+   "h": "ee8b811ddcd2",
+   "t": "Tower ke warming path ko trace karo aur socho ki gentle heat fountain tak kaise pahunchani hai."
+  },
+  "days.2.clue": {
+   "h": "9ffd9cd98c5c",
+   "t": "Purana mechanism bilkul theek hai: isse ek connected heat path, sahi chime pattern aur sabse thande crystal se sabse garam crystal tak dheere-dheere thaw karna hai. Fountain ko kisi ne sabotage nahi kiya tha; ek wish sab kuch ek hi baar mein sach karne ki koshish mein us par zyada load pad gaya. Clue token: Gentle Heat."
+  },
+  "days.2.twist": {
+   "h": "66231299cee7",
+   "t": "Copper channel se warmth neeche jaati hai, aur fountain ki barf mein halki si, hopeful chatak sunai deti hai. Paani abhi bhi nahi beh sakta, lekin jami hui bowl ke andar ek chhota sa silver bubble upar uthta hai aur nanhi si bell ki tarah pop hota hai."
+  },
+  "days.2.vote.question": {
+   "h": "b8b76b72456d",
+   "t": "Group ko thaw hote fountain core ko kaise sambhalna chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "0e029c3b2d58",
+   "t": "Mara ke dheere aur dhyaan se warming order ko follow karo."
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "356a56e026d1",
+   "t": "Core barabar garam hota hai; stone mein daraar kiye bina ek patli silver seam dikhne lagti hai."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "973cc47a4b34",
+   "t": "Sabko warmth gauge dekhne do aur Tavi ko chimes adjust karne do."
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "0c18682bbbdb",
+   "t": "Tavi ka pattern kaam karta hai, aur final note mein poora tower saath jud jaata hai."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "682ee6fd9543",
+   "t": "Pickles lever se executive decision karwao."
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "fb14987ec146",
+   "t": "Kisi ko nahi pata Pickles kaunsa lever hai, lekin Tavi ehtiyaatan unmein se teen se sorry bolta hai."
+  },
+  "days.2.activities.0.title": {
+   "h": "b75b5a3963fa",
+   "t": "Lantern se Fountain Tak"
+  },
+  "days.2.activities.0.story": {
+   "h": "25e14c36677c",
+   "t": "Tower ki warming lantern phir se chamak rahi hai, lekin saalon ki chhed-chaad se uska heat path tedha-medha ho gaya hai. Tavi lantern se ek chhote fountain symbol tak ishara karta hai aur umeed karta hai ki koi Pickles label wale lever ke baare mein nahi poochega."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "0b3ad290b86b",
+   "t": "Tiles ko ghumao ya slide karo, taaki warming lantern fountain core se jud jaaye."
+  },
+  "days.2.activities.0.winText": {
+   "h": "16346512c53c",
+   "t": "Tower ki warming lantern ko fountain core se ek bina-toote path ke zariye jodo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "cbe3d4be557e",
+   "t": "2 players ke saath chhota board use karo aur tiles chalane ke kuch extra moves do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "87dee5a03b90",
+   "t": "6 players ke saath alag-alag rows dekhne ke liye teams mein baanto, phir route tay karne ke liye chhota shared timer use karo."
+  },
+  "days.2.activities.0.why": {
+   "h": "c26a9cd8585a",
+   "t": "Warming lantern ko fountain core se jodne par pata chalega ki tower heat ko zaroorat wali jagah tak pahuncha sakta hai ya nahi."
+  },
+  "days.2.activities.0.data.from": {
+   "h": "65674209ec73",
+   "t": "Warming Lantern"
+  },
+  "days.2.activities.0.data.to": {
+   "h": "997c73ebb78b",
+   "t": "Fountain Core"
+  },
+  "days.2.activities.1.title": {
+   "h": "38de24160ab0",
+   "t": "Copper Chime Pattern"
+  },
+  "days.2.activities.1.story": {
+   "h": "dfb45e83a8c8",
+   "t": "Mechanism ke warmth valve ke upar chimes ki ek row latki hai. Mara ko yaad hai ki purana fountain ek steady rhythm par react karta hai, jabki Tavi pehle hi chimes ki taraf hopeful chehra bana raha hai."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "b4a10716fd6d",
+   "t": "Badhte hue chime pattern ko suno, phir usi order mein dohrao. Warmth valve kholne ke liye saare rounds poore karo."
+  },
+  "days.2.activities.1.winText": {
+   "h": "323db1c9437b",
+   "t": "Paanch rounds tak badhte hue pattern ko sahi-sahi dohrao."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "d931089b3d98",
+   "t": "2 players ke saath kam rounds use karo aur jawab dene se pehle har pattern ek baar phir sunao."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "87296ac19795",
+   "t": "6 players ke saath har pair ko milkar ek round sambhalne do; rounds ke beech pattern tezi se badhega."
+  },
+  "days.2.activities.1.why": {
+   "h": "9fe715c56705",
+   "t": "Purana warmth valve steady chime par react karta hai, isliye tower ka pattern seekhna kaam aayega."
+  },
+  "days.2.activities.2.title": {
+   "h": "de2c94864b6a",
+   "t": "Temperature ke Hisaab Se Crystals"
+  },
+  "days.2.activities.2.story": {
+   "h": "67ebc2a87065",
+   "t": "Chaar heat crystals alag-alag temperature par chamak rahe hain, aur fountain ka stone achanak tez heat nahi jhel sakta. Mara group se kehti hai ki unhein dhyaan se, pehle sabse thanda rakhte hue, sajayein taaki thaw dheere ho."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "65ebae10b2cb",
+   "t": "Crystals ko sabse thande se sabse garam tak order mein drag karo; har ek ke paas diya temperature dekho."
+  },
+  "days.2.activities.2.winText": {
+   "h": "eb36aaafa0e1",
+   "t": "Chaaron crystals ko sabse thande se sabse garam tak order karo."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "40dc1f5ba467",
+   "t": "2 players ke saath temperature labels dikhao aur ek extra rearrangement ki ijazat do."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "bfdc10b6b7c0",
+   "t": "6 players ke saath crystals par baat karne ke liye teen pairs mein baanto; chhota timer khatam hone se pehle ek final order par agree karo."
+  },
+  "days.2.activities.2.why": {
+   "h": "22cfeda62e68",
+   "t": "Crystals ko thande se garam tak sajane se dheere thaw ke dauraan fountain stone surakshit rehta hai."
+  },
+  "days.2.activities.2.data.prompt": {
+   "h": "eb07e34391a6",
+   "t": "In crystals ko sabse thande se sabse garam tak lagao."
+  },
+  "days.3.title": {
+   "h": "ca1a1d2e8882",
+   "t": "Pine Trail Par Wishes"
+  },
+  "days.3.locationName": {
+   "h": "7abb501a39f6",
+   "t": "The Frostberry Clearing"
+  },
+  "days.3.event": {
+   "h": "3bd78de2d4ad",
+   "t": "Fountain ka core dheere-dheere thaw ho raha hai, isliye dost nishaan lage coins ki wishes ko follow karte hue pine trail par chalte hain. Shaakhon se lace ki tarah barf latak rahi hai, aur Bramble ek antler par bandhi ribbon ke saath aage-aage daudta hai. Ek clearing mein, Pip maanta hai ki saath milkar bread khane ki wish uski thi—aur woh apne star loaves chhupa raha tha kyunki “woh khushmizaaj potatoes jaise dikhte hain.”"
+  },
+  "days.3.recap": {
+   "h": "7a819738fc8b",
+   "t": "Clock tower mein, doston ko heat path theek mila, jise steady chime aur dheere-dheere warming order ki zaroorat thi. Fountain dheere se thaw hone laga, aur nishaan lagi wishes group ko pine trail par le aayi."
+  },
+  "days.3.goal": {
+   "h": "716fe68c1818",
+   "t": "Wishes ko clearing tak follow karo aur padosiyon ko warmth, khaana aur apnapan baantne mein madad karo."
+  },
+  "days.3.clue": {
+   "h": "b1728345f2a9",
+   "t": "Doston ki wishes chhoti-chhoti madad se poori hoti hain: Pip apni bread baantta hai, Bramble ek musafir ki madad karta hai, aur Odo dheere se garam karne wala drink banata hai. Fountain ko steady rhythm mein warmth chahiye—aur ek aisa town jo ek-doosre ki madad ke liye taiyaar ho. Clue token: Shared Kindness."
+  },
+  "days.3.twist": {
+   "h": "dfbc22b773b2",
+   "t": "Square mein wapas aakar, fountain ki silver seam ab ek patli dhaar ban gayi hai. Paani bowl se takra kar khushi se plink karta hai, phir ruk jaata hai jaise poore town ke saath dene ka intezaar kar raha ho."
+  },
+  "days.3.vote.question": {
+   "h": "974f024d22cc",
+   "t": "Fountain ka pehla poora flow aane ke liye town ko kya taiyaari karni chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "2a75ea1bf38e",
+   "t": "Har neighbour ke liye jagah rakho aur chhoti-chhoti wishes ko ek saath lao."
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "53d33d16d701",
+   "t": "Dost lanterns latkaate hain, garam bread sajaate hain, aur pakka karte hain ki kisi ko bhi akele celebrate na karna pade."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "8cb2f6866d62",
+   "t": "Sabko square mein ek kaam ki chhoti si kindness laane ke liye bulao."
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "3f04682be9bd",
+   "t": "Taiyaari blankets, music, cups aur laajawaab bread ka khushnuma sa mix ban jaati hai."
+  },
+  "days.3.vote.options.2.label": {
+   "h": "30c682902c69",
+   "t": "Bramble ko official ribbon inspector banne ke liye kaho."
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "364a97956275",
+   "t": "Bramble yeh kaam bahut seriously leta hai aur turant apne hi antler par lagi ribbon inspect karta hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "b3b1840b951e",
+   "t": "Bramble ke liye ek raasta"
+  },
+  "days.3.activities.0.story": {
+   "h": "8654a208a8de",
+   "t": "Bramble pine trail par ek traveller ko wishcoin dene gaya hai, jise garmajoshi se welcome ki zaroorat hai. Uske tracks barf se lade pines ke beech gaayab ho jaate hain, jahan lanterns safe route dikhate hain."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "1189841f175f",
+   "t": "Maze se hokar clearing mein Bramble tak pahuncho aur wishcoin de do. Dead ends se bacho aur jeetne ke liye diye gaye goal tak pahuncho."
+  },
+  "days.3.activities.0.winText": {
+   "h": "612e85a24845",
+   "t": "Doston ko pine maze se Frostberry Clearing mein Bramble tak guide karo."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "a28dae47e69f",
+   "t": "2 players ke saath, chhota maze use karo aur ek extra trail marker do."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "fe7536d1ff9b",
+   "t": "6 players ke saath, do route-planning teams banao; shared timer chhota hoga aur group ko har move par sehmat hona hoga."
+  },
+  "days.3.activities.0.why": {
+   "h": "39874a26874d",
+   "t": "Clearing mein Bramble tak pahunchne se dost pine trail par ek wish le ja sakte hain aur sahi raasta dhoondh sakte hain."
+  },
+  "days.3.activities.0.data.goalName": {
+   "h": "d820d75b6ca3",
+   "t": "Frostberry Clearing mein Bramble"
+  },
+  "days.3.activities.1.title": {
+   "h": "9a763d57cf3b",
+   "t": "Pip ke liye ek toast"
+  },
+  "days.3.activities.1.story": {
+   "h": "920ee7dde939",
+   "t": "Pip ke star loaves mein rosemary aur garam apples ki khushboo hai, lekin woh abhi bhi tray ko blanket ke neeche chhupa raha hai. Woh doston se kuch pyaare shabd maangta hai, phir unhe town mein wapas le jaayega."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "0c9d05f4696c",
+   "t": "Pip ko apni bread share karne ke liye encourage karta hua ek chhota toast likho. AI judge garmajoshi, sharing ko support karne aur kisi khaas festive detail ko dekhta hai."
+  },
+  "days.3.activities.1.winText": {
+   "h": "24197a791a44",
+   "t": "Kam se kam paanch shabd likhkar jeeto, jo pyaar se Pip ko encourage karein aur uske star loaves share karne ka jashn manayein."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "b29f0c99f0a2",
+   "t": "2 players ke saath, chhota toast bhi accept karo aur har player ko ek line contribute karne do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "1bb19cee866b",
+   "t": "6 players ke saath, har player ek phrase contribute kare; chhota writing timer khatam hone se pehle unhe jodkar toast bana lo."
+  },
+  "days.3.activities.1.why": {
+   "h": "071cec749021",
+   "t": "Ek pyaara toast Pip ko town ke saath apni bread share karne ke liye taiyaar mehsoos karwa sakta hai."
+  },
+  "days.3.activities.1.data.prompt": {
+   "h": "b019a07f0a1d",
+   "t": "Pip aur uske star loaves ke liye ek chhota, hausla badhane wala Christmas toast likho."
+  },
+  "days.3.activities.1.data.criteria": {
+   "h": "397c1fb684f2",
+   "t": "Kam se kam 5 shabd; Pip ko bread share karne ke liye pyaar se encourage kare; dosti, town, Christmas, ya rosemary, apples, ya star-shaped bread jaisi koi khaas detail ka zikr ho."
+  },
+  "days.3.activities.2.title": {
+   "h": "c2a02996b3b1",
+   "t": "Odo ka garmahat bhara cup"
+  },
+  "days.3.activities.2.story": {
+   "h": "52f2b2b1f24c",
+   "t": "Odo Fern ek kettle ke saath aata hai jo hairaan batakh ki tarah seeti bajati hai. Ek traveller ki wishcoin garmahat dene wala drink maangti hai, aur Odo aisi recipe ka clue deta hai jo jalaye bina sukoon de."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "c13296c7c387",
+   "t": "Odo ka clue: ek taaza herb, ek berry fruit, ek sweetener. Bas yehi teen chuno; decoys ko chhod do."
+  },
+  "days.3.activities.2.winText": {
+   "h": "a1dead2423e0",
+   "t": "Bilkul sahi teen ingredients se Odo ka halka garmahat dene wala drink bana kar jeeto."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "6d45a3f74210",
+   "t": "2 players ke saath, ek lubhaavne decoy ko hata do aur Odo ka clue ek baar phir dikhao."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "3eb672d14ad0",
+   "t": "6 players ke saath, teen pairs banao aur har pair ko ek ingredient category chunne do; ek shared recipe submit karo."
+  },
+  "days.3.activities.2.why": {
+   "h": "f4bcec891426",
+   "t": "Odo ka garmahat bhara cup kisi ko welcome karne ka ek narm tareeka hai, aur fountain ke pighalne ko jhulasane mein badalne se rokta hai."
+  },
+  "days.3.activities.2.data.prompt": {
+   "h": "9411e0152372",
+   "t": "Odo ke halka garmahat dene wale drink ke liye bilkul teen ingredients chuno."
+  },
+  "days.3.activities.2.data.clue": {
+   "h": "7bffe21b10cb",
+   "t": "Mint ka ek taaza patta, berry ki ek mutthi, aur honey ka ek chammach use karo. Na spice, na citrus, aur bilkul bhi ribbon nahi."
+  },
+  "days.4.title": {
+   "h": "aa42fd3e3f3b",
+   "t": "Sabki milkar ek badi wish"
+  },
+  "days.4.locationName": {
+   "h": "28665a16bfc5",
+   "t": "The Gilded Lantern Festival Hall"
+  },
+  "days.4.event": {
+   "h": "ca4a6513dd0f",
+   "t": "Dost festival hall mein ab pighal rahe fountain ke paas ikattha hote hain. Khidkiyon ko pine garlands sajaati hain aur cocoa ke mugs ke upar sau lanterns jhoomte hain. Aakhirkaar clues jud jaate hain: kisi ne fountain ki magic nahi churayi thi; ek bahut badi wish ko uske chhote se dil mein itni tezi se dhakel diya gaya ki woh use sambhaal nahi paaya. Aaj raat town milkar ek badi wish maangega—kisi cheez ko apne paas rakhne ke liye nahi, balki aisi jagah ke liye jahan har dost apna ho."
+  },
+  "days.4.recap": {
+   "h": "ba1e38e1956d",
+   "t": "Pine trail par, doston ne chhoti wishes ko sach karne mein madad ki: Bramble ne ek traveller ka welcome kiya, Pip ne apni bread share ki, aur Odo ne garmahat dene wala drink banaya. Square mein wapas aakar, fountain se paani ki dhaar behne lagi, jaise woh town ke saath dene ka intezaar kar raha ho."
+  },
+  "days.4.goal": {
+   "h": "734a17199eff",
+   "t": "Town ki chhoti wishes ko ek saath lao aur Bellweather ko sabki ek shared Christmas wish ke liye jagah banane mein madad karo."
+  },
+  "days.4.clue": {
+   "h": "ca61e1f80ca8",
+   "t": "Aakhri sach: fountain ka dil garmi aur ek bahut badi wish ko bahut tezi se andar dhakelne se overwhelmed ho gaya tha—ismein koi culprit nahi tha. Uski magic tab sabse achhi chalti hai jab garmahat dheere-dheere bani rahe aur wishes doston ke beech chhoti acts ke roop mein share hon. Clue token: The Shared Wish."
+  },
+  "days.4.twist": {
+   "h": "b216adfa7d6d",
+   "t": "Dost gaon ki wish saath mein bolte hain, ek ke baad ek: “Yahan hamesha ek aur insaan ke liye jagah ho.” Fountain se chamakdaar, narm dhaar phoot padti hai, garam boondein sitaaron ki tarah chamakti hui bikhar jaati hain; Pip ke star loaves tray se itni jaldi gayab ho jaate hain ki aakhir woh unki shape ki fikr karna band kar deta hai."
+  },
+  "days.4.vote.question": {
+   "h": "0a2fdac4c2e8",
+   "t": "Fountain ki pehli poori dhaar ke saath dost kya karein?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "14f9cb82cfe5",
+   "t": "Sabko ek chhoti si wish maangne ke liye bulao, phir kisi aur ki wish poori karne mein help karo."
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "0e7ae55033e3",
+   "t": "Gaon ki wishes daya ki ek chain mein door tak failti hain, aur har madad karne wale haath ke saath fountain aur zyada chamakta hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "abc3d6c81c52",
+   "t": "Dhaar ka pehla aashirvaad festival hall aur uski khaali seats ke saath baanto."
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "9525736f8ff6",
+   "t": "Padosi cocoa, bread, music aur extra chairs le aate hain, jab tak hall ek bade ghar jaisa mehsoos nahi hota."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "c88b0958ca68",
+   "t": "Bramble ko naak se pehli wish chunne do."
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "57560b19bb96",
+   "t": "Bramble ek wishcoin ko apple ki tokri ki taraf dhakel deta hai. Gaon use ek kurkura apple aur khade hokar taaliyon ki goonj deta hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "4d930d5211e3",
+   "t": "Lantern Jalane ka Geet"
+  },
+  "days.4.activities.0.story": {
+   "h": "7d9e9528b53d",
+   "t": "Gaon ka lantern jalane wala geet festival hall se fountain tak ek lagataar roshni ki dhadkan bhejta hai. Juniper pehchaani hui dhun shuru karti hai, aur dost saath milkar beat pakad lete hain."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "e5104c0ef5d9",
+   "t": "Naam liye gaye geet ki beat ke saath tap karo, taaki fountain tak roshni ki lagataar dhadkan pahunche. Jeetne ke liye 12 mein se kam se kam 10 taps beat ke saath milao."
+  },
+  "days.4.activities.0.winText": {
+   "h": "a67b81650a51",
+   "t": "“One Little Light” ke 12 beats mein se kam se kam 10 par sahi tap karo."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "5e80c433a0c2",
+   "t": "2 players ke saath, kam beats aur dheema tempo use karo."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "b1420313c62c",
+   "t": "6 players ke saath, do tapping lines banao aur response window chhoti rakho; group ko total kam se kam 10 sahi taps chahiye."
+  },
+  "days.4.activities.0.why": {
+   "h": "c3ddfe5c962d",
+   "t": "Lantern jalane ka lagataar geet hall aur fountain ko ek saanjhi dhadkan deta hai, jab gaon waale ikattha hote hain."
+  },
+  "days.4.activities.0.data.song": {
+   "h": "a4cc5fefa085",
+   "t": "One Little Light"
+  },
+  "days.4.activities.1.title": {
+   "h": "8138f68340d2",
+   "t": "Ek Kahaani Mein Baat Nahi Banti"
+  },
+  "days.4.activities.1.story": {
+   "h": "ab1873bbce4e",
+   "t": "Teen helpers batate hain ki fountain kaise pighla, lekin ek baat dost jo seekh chuke hain usse match nahi karti. Mara wishcoins ko table par rakhti hai, aur Tavi group se kehta hai ki kisi ko doshi kehne se pehle details check karo."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "149ea65dc648",
+   "t": "Ek jhooth pehchaano. Clues: garam raaste ne narmi se heat pahunchayi, aur nishaan lagi wishes chhoti aur personal thi."
+  },
+  "days.4.activities.1.winText": {
+   "h": "07785439dd7d",
+   "t": "Jeetne ke liye us ek helper ka naam batao jiski baat clues se match nahi karti."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "2a179c3fc770",
+   "t": "2 players ke saath, relevant clues ko statements ke paas dikhao aur dobara padhne ka mauka do."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "f632275a4235",
+   "t": "6 players ke saath, har pair ko ek statement do; group ke jhooth par vote karne se pehle saboot compare karo."
+  },
+  "days.4.activities.1.why": {
+   "h": "215404b724e4",
+   "t": "Helpers ki baaton ko clues se check karne par dost samajh paate hain ki fountain kaise pighla, bina jaldi mein kisi ko dosh diye."
+  },
+  "days.4.activities.1.data.suspects.0.statement": {
+   "h": "e47adea749b9",
+   "t": "Humne fountain ko dheere-dheere garam kiya, thande crystal se shuru karke."
+  },
+  "days.4.activities.1.data.suspects.1.statement": {
+   "h": "500c58a541d3",
+   "t": "Humne saari heat ek hi baar mein core mein daal di, kyunki coins ne ek bahut badi wish maangi thi."
+  },
+  "days.4.activities.1.data.suspects.2.statement": {
+   "h": "b67421519d7f",
+   "t": "Nishaan lage coins mein chhoti wishes thi, aur padosiyon ne unhe poora karne mein help ki."
+  },
+  "days.4.activities.1.data.reveal": {
+   "h": "9ca1772a8e48",
+   "t": "Tavi ki baat galat hai: group ne crystals ko sabse thande se sabse garam tak lagaya aur ek lagataar chime pattern use kiya. Wishcoins mein chhoti, personal requests thi, ek bahut badi wish nahi. Tavi maanta hai ki woh ek purani, galat theory dohra raha tha jo usne kabhi suni thi—woh koi shararat chhupa nahi raha tha aur na hi freeze ka kaaran bana tha."
+  },
+  "days.4.activities.2.title": {
+   "h": "77e3475d324b",
+   "t": "Gaon ki Badi Wish Banao"
+  },
+  "days.4.activities.2.story": {
+   "h": "cdd2bfe3c1eb",
+   "t": "Fountain behne ke liye taiyaar hai, aur dost gaon se poochte hain ki ek badi wish mein saari chhoti wishes kaise sama sakti hain. Jawaab lantern ki roshni mein ubharta hai: ek aisi jagah jahan sabka ek dost, ek seat, aur baantne ke liye kuch garam ho."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "ae6e3c63d8da",
+   "t": "Gaon ki badi wish banao: behta fountain, saanjha jashn, aur ek-doosre ka swagat karte dost."
+  },
+  "days.4.activities.2.winText": {
+   "h": "e1626d9e42f2",
+   "t": "Jeetne ke liye behta fountain aur saanjhe Christmas jashn ki kam se kam do details banao."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "21ebd5cf234a",
+   "t": "2 players ke saath, har player saanjhe scene ka ek hissa banata hai aur game unhe jod deta hai."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "a1aa90508a74",
+   "t": "6 players ke saath, drawing ko sections mein baanto—fountain, dost, khana, lanterns, aur decorations—aur chhota timer khatam hone se pehle unhe jod do."
+  },
+  "days.4.activities.2.why": {
+   "h": "0aed32e32755",
+   "t": "Gaon ki badi wish banane se sabko us pyaare jashn ki tasveer sochne ka tareeka milta hai, jise woh milkar bana rahe hain."
+  },
+  "days.4.activities.2.data.subject": {
+   "h": "5de58c20534b",
+   "t": "Bellweather ki saanjhi Christmas wish: behta fountain ke paas ek apna-sa milan"
+  },
+  "days.4.activities.2.data.features.0": {
+   "h": "911e9793f6ed",
+   "t": "behta fountain"
+  },
+  "days.4.activities.2.data.features.1": {
+   "h": "c6deffa3ccd4",
+   "t": "saath mein kam se kam do dost"
+  },
+  "days.4.activities.2.data.features.2": {
+   "h": "f3eb3a3500af",
+   "t": "lanterns ya garam roshniyan"
+  },
+  "days.4.activities.2.data.features.3": {
+   "h": "d8a9f31c8c68",
+   "t": "baantne ke liye khana ya cocoa"
+  },
+  "days.4.activities.2.data.features.4": {
+   "h": "75c92efb67e3",
+   "t": "ek apni-si jagah ya khaali seat"
+  },
+  "finale.winText": {
+   "h": "92454e5b9737",
+   "t": "Fountain phir se behne laga hai, lanterns ke neeche paani ki ek narm si chaandi jaisi dhaar ke saath. Bellweather, Pip ke star loaves, Odo ki batakh ki seeti wali ketli, aur doston ke ek aise ghere ke saath jashn mana raha hai jo har wish ke liye—aur ek extra kursi ke liye bhi—jagah banata hai."
+  },
+  "finale.softLoseText": {
+   "h": "099399b55bd3",
+   "t": "Fountain ka paani laut aaya hai, lekin filhaal uski dhaar chhoti aur sharmili si hai. Dost phir bhi wishes ko saath laate hain, lanterns ke neeche cocoa baantte hain, aur agle Christmas tak fountain ki dhun poori karne ka vaada karte hain; gaon pehle se hi behne lagi daya ka jashn mana raha hai."
+  },
+  "rewards.0": {
+   "h": "a08366106f55",
+   "t": "Lantern-Laced Scarf cosmetic"
+  },
+  "rewards.1": {
+   "h": "43cfa54518e0",
+   "t": "Wishcoin Pin cosmetic"
+  },
+  "rewards.2": {
+   "h": "ab605a35dcc8",
+   "t": "Fountain-Sparkle Footstep trail"
+  },
+  "rewards.3": {
+   "h": "1f95426ab9af",
+   "t": "Bramble’s Lopsided Ribbon Antler cosmetic"
+  },
+  "rewards.4": {
+   "h": "acd4c9dbcbe8",
+   "t": "Star-Loaf Baker’s Apron cosmetic"
+  }
+ }
+}

@@ -1,0 +1,192 @@
+/* Papercut winter village — palette follows <html data-theme="cosy|spooky">. */
+.root {
+  --sky-1: #0e1230;
+  --sky-2: #2a2456;
+  --sky-3: #74466c;
+  --sky-4: #e8a07c;
+  --far: #6f6b9f;
+  --far-hi: #b3add6;
+  --mid: #434177;
+  --mid-snow: #9298c9;
+  --vil: #2b2b57;
+  --vil-snow: #cdd6f1;
+  --near: #181a3a;
+  --near-snow: #e9eefb;
+  --bank: #e3eaf8;
+  --bank-shade: #a7b3da;
+  --win: #ffcf73;
+  --win-glow: rgba(255, 160, 70, 0.55);
+  --aurora-op: 0.42;
+  --moon: #fff1cf;
+  --moon-glow: rgba(255, 214, 150, 0.45);
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+  background: linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 38%, var(--sky-3) 66%, var(--sky-4) 86%);
+  transition: background 1.2s ease;
+}
+:global(:root[data-theme="spooky"]) .root {
+  --sky-1: #04050e;
+  --sky-2: #121232;
+  --sky-3: #2a2a58;
+  --sky-4: #3d6f78;
+  --far: #2f3354;
+  --far-hi: #55608c;
+  --mid: #1f213f;
+  --mid-snow: #4c5386;
+  --vil: #15162f;
+  --vil-snow: #9099c8;
+  --near: #0a0b1c;
+  --near-snow: #bcc5ec;
+  --bank: #bac5e8;
+  --bank-shade: #6b77a8;
+  --win: #a6f7e6;
+  --win-glow: rgba(110, 230, 210, 0.5);
+  --aurora-op: 0.7;
+  --moon: #eef0ff;
+  --moon-glow: rgba(170, 160, 255, 0.5);
+}
+
+.layer {
+  position: absolute;
+  inset: -3% -3% 0 -3%;
+  width: 106%;
+  height: 103%;
+  will-change: transform;
+}
+.layer svg { width: 100%; height: 100%; display: block; }
+/* animated lights / smoke of a layer: own compositor layer, so their per-frame repaint never
+   re-rasters the big static forest paths underneath (moves with the parent's parallax) */
+.fx { position: absolute; inset: 0; pointer-events: none; will-change: transform; }
+.mullion { stroke: var(--vil); }
+.layer path, .layer rect, .layer polygon { transition: fill 1.2s ease; }
+
+.far { fill: var(--far); }
+.farHi { fill: var(--far-hi); }
+.mid { fill: var(--mid); }
+.midSnow { fill: var(--mid-snow); }
+.vil { fill: var(--vil); }
+.vilSnow { fill: var(--vil-snow); }
+.near { fill: var(--near); }
+.nearSnow { fill: var(--near-snow); }
+.bank { fill: var(--bank); }
+.bankShade { fill: var(--bank-shade); }
+
+.win { fill: var(--win); animation: flick 4.5s ease-in-out infinite; }
+.winGlow { fill: var(--win-glow); animation: flick 4.5s ease-in-out infinite; }
+@keyframes flick {
+  0%, 100% { opacity: 1 }
+  41% { opacity: 0.86 }
+  44% { opacity: 0.97 }
+  70% { opacity: 0.8 }
+  74% { opacity: 0.95 }
+}
+
+.smoke {
+  fill: rgba(230, 230, 250, 0.42);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: smoke 7s linear infinite;
+  opacity: 0;
+}
+@keyframes smoke {
+  0% { transform: translate(0, 0) scale(0.5); opacity: 0 }
+  12% { opacity: 0.5 }
+  100% { transform: translate(26px, -90px) scale(2.6); opacity: 0 }
+}
+
+/* star groups twinkle as whole layers: opacity on an HTML box runs on the compositor, while an
+   opacity animation per <circle> repainted the sky (and the moon's big glow) every frame */
+.starGroup { position: absolute; inset: 0; will-change: opacity; animation: twinkle 5s ease-in-out infinite; }
+.starGroup circle { fill: #fff; }
+@keyframes twinkle { 0%, 100% { opacity: 0.95 } 50% { opacity: 0.3 } }
+
+.moon {
+  position: absolute;
+  right: 13%;
+  top: 9%;
+  width: clamp(64px, 8vw, 120px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 35%, #fff 0%, var(--moon) 55%, color-mix(in srgb, var(--moon) 80%, #b9a 20%) 100%);
+  box-shadow: 0 0 40px 10px var(--moon-glow), 0 0 120px 40px color-mix(in srgb, var(--moon-glow) 50%, transparent);
+  transition: transform 1.2s ease, background 1.2s ease, box-shadow 1.2s ease;
+}
+.moon::after {
+  /* craters, only really visible on the spooky moon */
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 62% 40%, rgba(120, 110, 170, 0.28) 0 9%, transparent 10%),
+    radial-gradient(circle at 40% 66%, rgba(120, 110, 170, 0.22) 0 7%, transparent 8%),
+    radial-gradient(circle at 70% 70%, rgba(120, 110, 170, 0.18) 0 5%, transparent 6%);
+  opacity: 0.35;
+  transition: opacity 1.2s;
+}
+:global(:root[data-theme="spooky"]) .moon { transform: scale(1.35); }
+:global(:root[data-theme="spooky"]) .moon::after { opacity: 1; }
+
+.aurora {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: -4%;
+  height: 52%;
+  /* blur is baked into the SVG (see WinterScene), and no mix-blend-mode: both forced a full-screen
+     filter / blend pass on every frame of the drift. Over the dark sky, normal alpha ≈ screen. */
+  opacity: var(--aurora-op);
+  will-change: transform;
+  animation: aurora 22s ease-in-out infinite alternate;
+  transition: opacity 1.2s;
+}
+.aurora svg { width: 100%; height: 100%; }
+@keyframes aurora {
+  0% { transform: translateX(-3%) skewX(-6deg) scaleY(0.92) }
+  50% { transform: translateX(1%) skewX(3deg) scaleY(1.06) }
+  100% { transform: translateX(4%) skewX(7deg) scaleY(0.98) }
+}
+
+.shooting {
+  position: absolute;
+  top: 14%;
+  left: 18%;
+  width: 140px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.95));
+  transform: rotate(-18deg);
+  opacity: 0;
+  animation: shoot 17s linear infinite 4s;
+}
+@keyframes shoot {
+  0%, 91% { opacity: 0; translate: 0 0 }
+  92% { opacity: 1 }
+  96% { opacity: 0; translate: 380px 120px }
+  100% { opacity: 0; translate: 380px 120px }
+}
+
+.lamp { fill: rgba(255, 200, 110, 0.35); animation: flick 3.2s ease-in-out infinite; }
+:global(:root[data-theme="spooky"]) .lamp { fill: rgba(140, 240, 220, 0.32); }
+
+.snow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(5, 6, 20, 0.55) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora, .shooting, .smoke, .win, .winGlow, .starGroup, .lamp { animation: none !important; }
+  .shooting { display: none; }
+}

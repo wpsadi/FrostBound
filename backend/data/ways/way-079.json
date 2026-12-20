@@ -1,0 +1,827 @@
+{
+  "id": 79,
+  "title": "The Train to Nowhere",
+  "theme": "dark",
+  "tagline": "Five passengers boarded. One vanished. The train keeps arriving before it leaves.",
+  "setting": {
+    "name": "Gloamglass Station and the Midnight Loop",
+    "description": "A snow-buried station sits below the lantern-lit village of Bellwether. Its midnight train runs through pine woods and seems to have no driver; inside, velvet seats are dusted with frost, brass fittings tick like tiny clocks, and the windows reflect passengers who sometimes aren’t there."
+  },
+  "hook": "On Christmas Eve, five friends board the Midnight Loop, an old train meant to carry them home after their shared gift swap. The locomotive pulls away without a driver, and a voice from its speaking tube welcomes them by name—then calls the journey “the final departure,” though nobody remembers buying a ticket. Between one carriage and the next, passenger Orla vanishes, leaving only a flutter of ticket stubs and a warm cup of cocoa that has not spilled. The train is trapped in a time loop; the friends must find its engine, break the spell, and bring everyone home for the party.",
+  "premise": {
+    "who": "You and your friends board the Midnight Loop on Christmas Eve, carrying cocoa and a gift-swap parcel for your celebration together. The old train is meant to take you home—but its empty driver’s seat turns to watch you.",
+    "stakes": "If the journey keeps looping, your Christmas party may be delayed indefinitely, and the passengers who vanish between carriages may not find their way back. Everyone needs to reach home safe and together.",
+    "goal": "Across five days, explore the train and its strange route, gather Loop Clues, and work together to get everyone home in time for Christmas."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11172F",
+    "accent": "#5965A8",
+    "glow": "#78F3D0"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Loop Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "whisper-listener",
+      "name": "Whisper Listener",
+      "ability": "Once per day, hear a free hint about any activity, as though the train whispered it through a speaking tube.",
+      "abilityKind": "reveal",
+      "emoji": "👂",
+      "bestFor": "Players who like solving riddles and decoding odd clues.",
+      "storyRole": "You’re the friend who catches the small, strange details others miss, especially when the train seems to murmur through its speaking tube. That knack can help the group make sense of an odd station or riddle."
+    },
+    {
+      "id": "carriage-confidant",
+      "name": "Carriage Confidant",
+      "ability": "Ask three extra questions of NPCs each day; even the tight-lipped ones loosen up over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "💬",
+      "bestFor": "Players who enjoy interviews, character secrets, and catching inconsistencies.",
+      "storyRole": "You’re the group’s easy conversationalist, the one who can make even a guarded railway regular feel welcome over cocoa. Your knack matters when the friends need to hear people’s perspectives."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth Keeper",
+      "ability": "Once per day, take a cosy or brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Players who want to steady the group when the train gets unsettling.",
+      "storyRole": "You’re the friend who notices when the journey is getting under everyone’s skin and knows how to make a pause feel cosy or brave. That steadying presence helps the group keep its Christmas spirit."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board for the group to revisit.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who keep track of details and like building a case together.",
+      "storyRole": "You’re the careful note-taker who remembers which little details belong together. Your knack helps the friends keep useful discoveries where everyone can return to them."
+    },
+    {
+      "id": "rhythm-warden",
+      "name": "Rhythm Warden",
+      "ability": "Double the Hearthlight reward on sequence and rhythm activities.",
+      "abilityKind": "double",
+      "emoji": "🥁",
+      "bestFor": "Players who like patterns, timing, and musical challenges.",
+      "storyRole": "You’re the friend who taps along to wheels, chimes, and any tune with a pulse. That ear for patterns matters on a train whose sounds may be trying to tell you something."
+    },
+    {
+      "id": "lantern-scout",
+      "name": "Lantern Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔦",
+      "bestFor": "Players who like searching, exploring, and beating the clock.",
+      "storyRole": "You’re the group’s sharp-eyed explorer, happiest peering past the fog and checking the corners of a dim carriage. Your knack matters wherever the train hides something in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "orla-venn",
+      "name": "Orla Venn",
+      "title": "The Mapmaker",
+      "personality": "Cheerfully curious and impossible to keep seated; she draws maps on napkins whenever she thinks.",
+      "speechStyle": "Quick, bright questions; often says, “Let’s see what the corners know!”",
+      "knowledge": "She noticed the same ticket number stamped on two different passengers’ tickets: 79.",
+      "secret": "She boarded with a blank map because she hoped the train would take her somewhere she had never been.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Orla Venn, The Mapmaker, is a bright-eyed passenger who keeps sketching on napkins and asking what the corners know. You and your friends share the Christmas Eve ride with her.",
+      "wants": "She wants this unusual journey to lead somewhere worth remembering—and hopes the group can still make it home for Christmas.",
+      "look": {
+        "kind": "human",
+        "primary": "#344C7A",
+        "secondary": "#E7C8A3",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "The Station Cat",
+      "personality": "A plump, soot-smudged cat who treats every suitcase as a throne and every mystery as a nap opportunity.",
+      "speechStyle": "Mostly purrs and pointed meows; his brass collar bell gives a decisive little “ting.”",
+      "knowledge": "He saw no conductor enter the engine. He also knows a small brass key was hidden beneath a loose sleeper-carriage floor tile.",
+      "secret": "He stole a wool mitten to make a nest on the warm luggage rack.",
+      "knowsFromDay": 1,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Bramble, The Station Cat, is a plump, soot-smudged cat who claims suitcases as thrones and answers questions with a pointed meow. He’s already among the station’s familiar sights as you and your friends board.",
+      "wants": "He wants a warm, undisturbed place to nap, preferably one that doesn’t keep moving under him.",
+      "look": {
+        "kind": "animal",
+        "primary": "#666A79",
+        "secondary": "#D5AE79",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "mira-quill",
+      "name": "Mira Quill",
+      "title": "The Ticket Clerk",
+      "personality": "Meticulous, kind, and mildly offended by crooked stacks of paper.",
+      "speechStyle": "Precise little sentences, often beginning, “For the record…”",
+      "knowledge": "Tickets bearing number 79 keep returning to the same punch pattern. A ticket stamped at 11:13 appears unchanged each time the train loops.",
+      "secret": "She kept a duplicate ticket in her coat to compare the mysterious stamps; she did not alter anyone’s ticket.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Mira Quill, The Ticket Clerk, keeps every paper stack neat and starts her careful explanations with “For the record…” You and your friends know her from the station counter.",
+      "wants": "She wants the Christmas Eve rush to stay orderly, with every passenger properly accounted for.",
+      "look": {
+        "kind": "human",
+        "primary": "#754E8C",
+        "secondary": "#D7D6EA",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tovin-pike",
+      "name": "Tovin Pike",
+      "title": "The Apprentice Tinkerer",
+      "personality": "Inventive, nervous, and delighted by any machine with more than three levers.",
+      "speechStyle": "Fast explanations and sound effects: “Click—whirr—probably fine!”",
+      "knowledge": "A hidden panel in the sleeper carriage should open after three turns of its brass latch. Only the panel’s little brass gears turn; the round buttons beside them are decoration.",
+      "secret": "He loosened a luggage cupboard hinge to investigate a ticking noise, then forgot to mention it.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Tovin Pike, The Apprentice Tinkerer, is happiest near a machine with more than three levers; his explanations often end, “Click—whirr—probably fine!” You and your friends meet him aboard the train.",
+      "wants": "He wants to understand the train’s curious workings without making anyone’s ride more unsettling.",
+      "look": {
+        "kind": "human",
+        "primary": "#397A76",
+        "secondary": "#D9B778",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "edda-vale",
+      "name": "Edda Vale",
+      "title": "The Signal Keeper",
+      "personality": "The glowing lantern-echo of a retired railway keeper (the real Edda grows prize marrows by the sea and sends the line a postcard every Christmas), solemn in appearance but fond of terrible puns.",
+      "speechStyle": "Soft, echoing phrases and elaborate pauses; says, “I can’t… signal… my approval.”",
+      "knowledge": "The train loops because its emergency brake is out of time with the old departure chant. A signal can guide it home if relit with an ember and a bell.",
+      "secret": "She stayed behind on purpose to guard the route until the passengers learned how to break the loop themselves.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Edda Vale, The Signal Keeper, has a softly glowing, lantern-echo presence and pauses for puns like a performer waiting for applause. You and your friends encounter her in the railway’s signal loft.",
+      "wants": "She wants the old railway to serve its passengers well and hopes they’ll take care on its dark route.",
+      "look": {
+        "kind": "spirit",
+        "primary": "#A8C7E5",
+        "secondary": "#8BF0D5",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "pip-sallow",
+      "name": "Pip Sallow",
+      "title": "The Cocoa Seller",
+      "personality": "A warm-hearted market regular who has a theory about everything and a marshmallow for most emergencies.",
+      "speechStyle": "Chatty, conspiratorial, and always asks, “More cinnamon?”",
+      "knowledge": "The train’s strange chimes repeat in a three-note pattern whenever the carriages pass the same stretch of woods.",
+      "secret": "She packed a thermos for the journey and has been quietly topping up everyone’s mugs.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Pip Sallow, The Cocoa Seller, brings a chatty theory to every conversation and a marshmallow to most emergencies. You and your friends know her from the village market.",
+      "wants": "She wants everyone to have something warm in their hands and a cheerful Christmas to look forward to.",
+      "look": {
+        "kind": "human",
+        "primary": "#B65F4B",
+        "secondary": "#F0D6B4",
+        "accessory": "apron"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Friendly Prankster",
+    "pranks": [
+      "Turn one passenger’s reflection into a very dignified snowman for a few seconds.",
+      "Make the speaking tube announce, “Attention: one extremely suspicious cookie has boarded.”",
+      "Swap two luggage tags, then have them politely swap back with a tiny bell chime.",
+      "Make every lantern sway in time with the train’s clacking wheels."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "All Aboard, Somehow",
+      "zone": "hall",
+      "locationName": "Gloamglass Station’s Buried Platform",
+      "ambience": "night",
+      "event": "Snow hushes the platform until the Midnight Loop noses through the fog, its windows glowing the pale green of old sea glass. Five friends climb aboard with cocoa, scarves, and a gift-swap parcel, while the empty driver’s seat turns towards them by itself. The speaking tube crackles: “Welcome, passengers. Your destination is… not yet decided.”",
+      "goal": "Board the Midnight Loop, learn the lay of the platform, and gather the first clues to your journey.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Luggage Knows Its Owner",
+          "kind": "match",
+          "story": "The luggage rack rattles, and each passenger’s belongings slide into the wrong place. Match every traveller to the one distinctive object their introduction and luggage description identifies.",
+          "instructions": "Drag each traveller’s name and title to the object that uniquely matches it. Work together and use each object once.",
+          "winText": "Win by matching all five passengers to their correct belongings.",
+          "scale2": "With 2 players, reveal one already-correct match and allow extra time to discuss the remaining clues.",
+          "scale6": "With 6 players, split into three pairs to solve different passengers, then compare before submitting.",
+          "meterReward": 8,
+          "why": "The luggage has landed in a jumble; matching travellers to their things helps everyone get acquainted.",
+          "data": {
+            "theme": "The five passengers’ introductions and unmistakable travel objects",
+            "pairs": [
+              {
+                "a": "Orla the Mapmaker",
+                "b": "map"
+              },
+              {
+                "a": "Mira the Ticket Clerk",
+                "b": "ticket"
+              },
+              {
+                "a": "Tovin the Tinkerer",
+                "b": "gear"
+              },
+              {
+                "a": "Pip the Cocoa Seller",
+                "b": "mug"
+              },
+              {
+                "a": "Edda the Signal Keeper",
+                "b": "lantern"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Conductor’s Cold Rhyme",
+          "kind": "riddle",
+          "story": "A folded note slides out of the speaking tube, rimmed with frost. Its rhyme says the train will not move until the passengers present the one thing that proves they belong on board.",
+          "instructions": "Read the rhyme and type the answer. The answer is an object mentioned in the verse, not a person or place.",
+          "winText": "Win by naming the object the rhyme describes.",
+          "scale2": "With 2 players, show the hint after one incorrect attempt and allow extra time.",
+          "scale6": "With 6 players, have everyone suggest an answer, then submit one agreed choice.",
+          "meterReward": 7,
+          "why": "A frosted rhyme from the speaking tube sets the train’s terms, so the passengers must work out what it expects before departure.",
+          "data": {
+            "riddle": "I’m punched but I’m not hurt, I’m numbered but not a name; I let you ride the midnight rails, though every trip’s the same. What am I?",
+            "answer": "ticket",
+            "accept": [
+              "ticket",
+              "a ticket",
+              "train ticket",
+              "rail ticket"
+            ],
+            "hint": "The clerk checks one at the platform before a journey."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Three Chimes for Departure",
+          "kind": "sequence",
+          "story": "The locomotive answers the friends with a pattern of bright chimes from somewhere beyond the front carriage. Each repeat grows by one note, as if the unseen engine is teaching them a little song.",
+          "instructions": "Listen to the chime pattern, then repeat it in the same order. Each round adds one note; complete all five rounds.",
+          "winText": "Win by repeating every growing chime pattern correctly through the final round.",
+          "scale2": "With 2 players, use three rounds and replay each pattern once before responding.",
+          "scale6": "With 6 players, split into two teams that alternate rounds; use all five rounds but shorten the pause between them.",
+          "meterReward": 9,
+          "why": "The unseen locomotive answers with a growing pattern of chimes, offering the friends their first chance to listen closely to the train.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The departure ticket is stamped 79. Orla notices that Mira’s ticket also bears 79, though Mira insists the clerk’s punch machine must have misbehaved. Add the Loop Clue token: DOUBLE STAMP.",
+      "twist": "The platform vanishes behind a curtain of fog. When the friends look back through the carriage windows, they see themselves still standing on the platform, waving at the train they have already boarded.",
+      "vote": {
+        "question": "What should the friends do before the train reaches the next carriage?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Compare every ticket together",
+            "outcome": "Mira lays the tickets out in careful rows, and the group spots that two punches repeat exactly.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask the speaking tube who’s driving",
+            "outcome": "The tube coughs out a polite “No one at the moment,” then plays a tiny farewell chime.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Give the empty driver’s seat a cocoa",
+            "outcome": "The mug stays warm, but a mysterious sip appears in the foam. Everyone agrees the seat has excellent manners.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Passenger Between Cars",
+      "zone": "hall",
+      "locationName": "The Velvet Passageway",
+      "ambience": "fog",
+      "event": "A greenish fog curls between the carriage doors, and the lanterns sway although the train has stopped moving. Orla steps through the narrow passage to check the rear window; the door clicks shut behind her, and when it opens again, only her scarf and a flutter of ticket stubs remain. From the empty compartment comes her familiar voice, distant as a station bell: “Don’t let it go around again!”",
+      "recap": "At Gloamglass Station, the Midnight Loop welcomed you aboard, and the empty driver’s seat turned towards the passengers. A ticket riddle and bright chimes marked the start of the ride; the group also noticed matching ticket numbers and watched the platform disappear into fog.",
+      "goal": "Search the passage between carriages and piece together what happened when Orla went missing.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Clues in the Passage",
+          "kind": "hidden",
+          "story": "The corridor smells of wet wool and cinnamon, but Orla’s trail is tucked among luggage, brass fittings, and a cocoa spill. Search the cramped passage for the five objects she left behind.",
+          "instructions": "Find five of the eight named objects in the cluttered corridor. Each one reveals where Orla went.",
+          "winText": "Win by finding any five of Orla’s scattered traces.",
+          "scale2": "With 2 players, highlight one clue and give extra search time.",
+          "scale6": "With 6 players, divide the corridor into three search areas and use a shorter timer.",
+          "meterReward": 10,
+          "why": "With Orla gone from the passage, the scattered belongings and scraps there may help the friends understand where she went.",
+          "data": {
+            "room": "A narrow, fogged passage between velvet passenger carriages, with swaying lanterns, suitcases, and frosted windows.",
+            "items": [
+              {
+                "name": "Orla’s folded map",
+                "asset": "map"
+              },
+              {
+                "name": "Blue scarf snagged on a latch",
+                "asset": "scarf"
+              },
+              {
+                "name": "Ticket stub marked 79",
+                "asset": "tag"
+              },
+              {
+                "name": "A note saying “NOT THE PLATFORM”",
+                "asset": "note"
+              },
+              {
+                "name": "Bramble’s brass collar bell",
+                "asset": "bell"
+              },
+              {
+                "name": "A red mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "A peppermint candycane",
+                "asset": "candycane"
+              },
+              {
+                "name": "A sleepy teddy",
+                "asset": "teddy"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "What Changed Between Carriages?",
+          "kind": "quiz",
+          "story": "Mira repeats everyone’s statements from the platform, then frowns: the train seems to have edited one detail. Test the passengers’ memories against what they said before Orla disappeared.",
+          "instructions": "Answer four questions about the earlier introductions and clues. Choose one of four options for each question.",
+          "winText": "Win by answering at least three of the four questions correctly.",
+          "scale2": "With 2 players, ask three questions and pass with two correct.",
+          "scale6": "With 6 players, assign one question to each pair; the group needs three correct answers overall.",
+          "meterReward": 8,
+          "why": "Comparing what the passengers remember with what happened aboard may show how the journey has shifted since departure.",
+          "data": {
+            "questions": [
+              {
+                "q": "What number appeared on Orla’s departure ticket?",
+                "options": [
+                  "13",
+                  "79",
+                  "108",
+                  "11"
+                ],
+                "answer": 1,
+                "explain": "Orla noticed the number 79 on her ticket."
+              },
+              {
+                "q": "Which object did Orla bring aboard?",
+                "options": [
+                  "A lantern",
+                  "A brass gear",
+                  "A folded map",
+                  "A cocoa mug"
+                ],
+                "answer": 2,
+                "explain": "Orla is the mapmaker and carried a blank map."
+              },
+              {
+                "q": "What did the speaking tube say about the destination?",
+                "options": [
+                  "It was the village",
+                  "It was not yet decided",
+                  "It was the market",
+                  "It was the forest"
+                ],
+                "answer": 1,
+                "explain": "The tube said, “Your destination is… not yet decided.”"
+              },
+              {
+                "q": "Which passenger was known to carry cocoa?",
+                "options": [
+                  "Mira",
+                  "Edda",
+                  "Tovin",
+                  "Pip"
+                ],
+                "answer": 3,
+                "explain": "Pip is the cocoa seller and packed a thermos."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Ticket Stubs in the Draft",
+          "kind": "catch",
+          "story": "Orla’s ticket stubs whirl through the carriage as though a window has opened onto the night. Black cinders tumble down after them, leaving tiny smoky kisses on the carpet.",
+          "instructions": "Catch the fluttering ticket stubs and avoid the black cinders. Move together or split the screen, depending on your group’s controls.",
+          "winText": "Win by catching 12 ticket stubs before time runs out; do not collect cinders.",
+          "scale2": "With 2 players, lower the target to 8 and give the group 20% more time.",
+          "scale6": "With 6 players, raise the target to 18, add more falling objects, and shorten the timer.",
+          "meterReward": 9,
+          "why": "Orla’s stubs are blowing through the carriage in a strange draft, and catching them may preserve details the group needs.",
+          "data": {
+            "catchItem": "tag",
+            "avoidItem": "ember",
+            "target": 12,
+            "seconds": 55
+          }
+        }
+      ],
+      "clue": "The trail ends at the seam between two carriages, where Orla’s map is pinned beneath a lantern. Its pencilled route doubles back on itself; beside the loop she wrote: “The same minute, the same ticket.” Add the Loop Clue token: THE REPEATING MINUTE.",
+      "twist": "At the next window, Orla appears outside the train, walking beside it through the snow without footprints. She raises one finger to her lips, then fades as the carriage passes a pine tree with a ribbon tied around it.",
+      "vote": {
+        "question": "How should the friends search for Orla’s way back?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the map’s repeated bend",
+            "outcome": "The friends mark the looping turn and notice the same pine tree appears twice outside.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Question every passenger again",
+            "outcome": "Pip offers cocoa to everyone, including Bramble, who accepts by sitting in the cup saucer.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Pull the emergency brake now",
+            "outcome": "The brake gives a sleepy squeak; the train pauses, then continues as if nothing happened.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Compartment Under the Bunk",
+      "zone": "cottage",
+      "locationName": "Sleeper Carriage 79",
+      "ambience": "night",
+      "event": "The friends wake in a sleeper carriage that smells of cedar, cold iron, and cocoa that has been reheated one too many times. Every bunk bears a name card, including one for Orla, though her blankets are neatly folded and warm. Behind the wall, something ticks three times; beneath the floorboards, a faint voice says, “Find the little door.”",
+      "recap": "Fog swallowed the view of the platform, and Orla vanished after stepping between the carriages. The friends searched the passage, compared memories, and found her map pointing towards a route that doubled back on itself.",
+      "goal": "Explore Sleeper Carriage 79 and investigate the hidden space beneath the bunk.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Scratched Beneath the Bunk",
+          "kind": "cipher",
+          "story": "A message has been scratched into the bunk’s wooden underside, but its letters have been scrambled by the train’s strange turning. The message points to a hidden compartment.",
+          "instructions": "Unscramble the message using the clue. Enter the plaintext exactly as a short phrase; the engine’s cipher rearranges the letters.",
+          "winText": "Win by unscrambling the three-word message.",
+          "scale2": "With 2 players, reveal that the message is an anagram and allow an extra attempt.",
+          "scale6": "With 6 players, split the letters among three pairs, then combine the decoded words.",
+          "meterReward": 10,
+          "why": "The scratched message beneath the bunk may direct the friends to a concealed part of the sleeper carriage.",
+          "data": {
+            "cipherType": "anagram",
+            "plaintext": "UNDER THE BED",
+            "hint": "The letters have been shuffled, not changed; look for a place beneath a sleeper’s bunk."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Frost-Tile Key Hunt",
+          "kind": "dig",
+          "story": "A tiny brass key glints beneath a patch of frost on the floor. Tap through the sleeper-carriage tiles to find it, but avoid the brittle boards that creak loud enough to wake the whole train.",
+          "instructions": "Tap tiles on the 6-by-6 floor to find the key. Brittle boards end a search, so use the compartment clues.",
+          "winText": "Win by uncovering the brass key before triggering too many brittle boards.",
+          "scale2": "With 2 players, reduce the grid to 5-by-5 and hazards to 5.",
+          "scale6": "With 6 players, keep the 6-by-6 grid and distribute tile choices among three pairs; allow fewer safe misses.",
+          "meterReward": 11,
+          "why": "A glint beneath the frosted floor suggests the carriage is hiding something small that could open a new way forward.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "The sleeper-carriage brass key",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Screws or Rivets?",
+          "kind": "count",
+          "story": "The hidden compartment is covered with brass fittings, all polished by years of passing hands. Tovin says only the little brass gears actually turn; the round buttons are just there to look important.",
+          "instructions": "Count the brass gears among the decorative buttons on the displayed panel, then enter the number.",
+          "winText": "Win by entering the exact number of brass gears on the panel.",
+          "scale2": "With 2 players, highlight one screw and allow extra counting time.",
+          "scale6": "With 6 players, split the panel into three sections and compare totals before submitting.",
+          "meterReward": 8,
+          "why": "The friends need to tell the turning screws from the decorative rivets before they can understand the compartment’s latch.",
+          "data": {
+            "asset": "gear",
+            "decoy": "button",
+            "question": "How many brass gears are on the panel?",
+            "answer": 9
+          }
+        }
+      ],
+      "clue": "The compartment contains a ticket stamped 79 and a note in Orla’s hand: “The train repeats 11:13. One ticket is a copy of the moment, not a passenger.” The hidden panel opens only after three turns, exactly as the note predicts. Add the Loop Clue token: 11:13.",
+      "twist": "The compartment’s mirror clouds over, then clears to show Orla sitting inside it, tapping the glass from the other side. She mouths, “Engine,” and the reflection of a brass clock behind her skips backward by one minute.",
+      "vote": {
+        "question": "What should the friends do with the ticket and note?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep them together on the shared clue board",
+            "outcome": "Mira pins the ticket beside the map; their matching 79 stamps line up like two tiny moons.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tovin to take the compartment apart",
+            "outcome": "He makes a careful diagram, then discovers he has been holding the screwdriver upside down.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Read the note aloud to the mirror",
+            "outcome": "The mirror politely fogs into a speech bubble that says, “Noted.”",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Clock That Keeps Its Place",
+      "zone": "tower",
+      "locationName": "The Signal-Keeper’s Clock Loft",
+      "ambience": "aurora",
+      "event": "The clock-and-signal carriage hangs above the train like a little glass tower, its frozen hands painted by a wavering aurora. Ticket punches cover the walls, and every clock shows 11:13; Edda’s translucent lantern throws a second shadow that points towards the engine. “The route is caught in a loop,” she says, “and the timetable is telling the truth in the most irritating way possible.”",
+      "recap": "The friends woke in Sleeper Carriage 79, where a warm bunk marked for Orla and a faint voice pointed them towards a little door. Beneath it they found a hidden compartment and learned that the train’s clock keeps returning to 11:13.",
+      "goal": "Make sense of the repeated time and persuade the Signal Keeper to help the passengers continue home.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Tickets in Time Order",
+          "kind": "sort",
+          "story": "A brass dial explains the rule in careful engraved letters: “Arrange ticket numbers from smallest to greatest.” The passengers’ tickets are scattered around the signal loft, including the repeated number 79.",
+          "instructions": "Sort the tickets in ascending number order. Ties (the two 79s) go alphabetically by owner’s first name.",
+          "winText": "Win by ordering every ticket from smallest to greatest, ties broken alphabetically by owner.",
+          "scale2": "With 2 players, remove the 13 and 108 tickets and allow extra time.",
+          "scale6": "With 6 players, split the tickets among three pairs, then have the group arrange them together with a shorter timer.",
+          "meterReward": 9,
+          "why": "Putting the scattered tickets in order gives the friends a clearer view of the numbers appearing aboard the train.",
+          "data": {
+            "prompt": "Arrange the passenger tickets in ascending numerical order, from smallest to greatest. Where two tickets share a number, put them in alphabetical order of their owner’s first name.",
+            "items": [
+              "Ticket 13",
+              "Ticket 26",
+              "Ticket 52",
+              "Ticket 79 (Mira)",
+              "Ticket 79 (Orla)",
+              "Ticket 108"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "One Ticket, One Lie",
+          "kind": "fib",
+          "story": "Three passengers explain their ticket numbers, but the repeated 79 punch makes one claim impossible. Listen closely: only one person is lying, and the earlier clues give you everything you need to catch it.",
+          "instructions": "Of three statements, find the false one: it contradicts the duplicate ticket and the 11:13 loop clue.",
+          "winText": "Win by naming the one speaker whose claim contradicts the ticket evidence.",
+          "scale2": "With 2 players, show the duplicate ticket clue again before the choice.",
+          "scale6": "With 6 players, assign one statement to each pair, then vote as a group.",
+          "meterReward": 12,
+          "why": "The passengers’ claims don’t all fit together, so the group must check them against the clues already gathered.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Orla’s note, read by Mira",
+                "statement": "Mira’s ticket and mine are both stamped 79; the same minute keeps returning.",
+                "isLie": false
+              },
+              {
+                "name": "Mira Quill",
+                "statement": "My ticket is stamped 52, and it has never repeated another passenger’s number.",
+                "isLie": true
+              },
+              {
+                "name": "Tovin Pike",
+                "statement": "The clock hands have stayed at 11:13 through every loop I can remember.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Mira’s ticket was shown beside Orla’s on Day 1 and again in the hidden compartment: both are stamped 79. The lie is a frightened, mistaken attempt to deny the loop, not a plan to harm anyone."
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Plea to the Signal Keeper",
+          "kind": "pitch",
+          "story": "Edda stands beside a frozen signal lever, her outline glowing softly through the glass. She wants proof that the passengers should be allowed to reach home, though she insists a good argument must have “at least one sentence and preferably a decent verb.”",
+          "instructions": "Write an appeal to the signal keeper: friendship, the clues you found, and a promise to repair the loop without leaving anyone behind.",
+          "winText": "Win by persuading Edda with a sincere appeal that mentions the friends, getting home, and breaking the loop safely.",
+          "scale2": "With 2 players, allow a shared five-word appeal and offer a prompt: “We should go home because…”",
+          "scale6": "With 6 players, have each pair contribute one sentence to a shared speech; use a shorter writing timer.",
+          "meterReward": 10,
+          "why": "Edda is guarding the signal loft, and the friends must explain why reaching home together matters.",
+          "data": {
+            "prompt": "Persuade the glowing signal keeper to reveal the train’s route by arguing that the passengers deserve to reach home together.",
+            "criteria": "The appeal should mention friendship or the group, reaching home, and breaking the loop safely; warmth or a specific clue earns extra credit.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "Edda reveals the route: the engine is beyond the forest rail line, but the emergency brake must be synchronised to the old departure chant. The signal can be relit with an ember and a bell. The repeated 79 belongs to the loop’s echo—not to a saboteur. Add the Loop Clue token: EMBER + BELL.",
+      "twist": "The friends’ reflections appear one by one in the loft’s dark windows, all wearing slightly different scarves. The last reflection is Orla, who draws a circle in the fogged glass and then points through it towards the woods.",
+      "vote": {
+        "question": "How should the friends reach the engine?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Edda’s signal route together",
+            "outcome": "The signal lantern brightens, and a line of pale green lights appears beyond the train.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Take the shortest track through the fog",
+            "outcome": "The friends arrive at the same pine tree twice, but this time Bramble sits on the loop marker until everyone notices.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let Tovin improvise a new route",
+            "outcome": "Tovin draws a route full of optimistic arrows; the map immediately folds itself into a paper train.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Departure",
+      "zone": "forest",
+      "locationName": "The Lantern Track Through the Pine Woods",
+      "ambience": "dusk",
+      "event": "The train’s loop opens onto a snowbound rail line, where pine boughs bow over the track and the dark woods glitter with tiny frost-lights. At the far end, the engine waits beneath a veil of green aurora, its emergency brake locked and its signal lamp dark; inside the windows, the missing passengers are visible, asleep in a gentle shimmer. Orla knocks from within the engine cab, and every clock in the train gives one hopeful tick forward.",
+      "recap": "In the signal loft, the friends found the clocks fixed at 11:13 and heard that the railway’s route was caught in a loop. Edda showed them a way towards the engine and explained that its brake and an old departure chant were connected.",
+      "goal": "Reach the engine, set the brake’s rhythm, and relight the signal so everyone can travel home together.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Through the Shifting Rail Yard",
+          "kind": "maze",
+          "story": "The rail-yard paths twist whenever the aurora flickers, but the engine’s emergency brake shines like a little star at the maze’s centre. Guide the friends through the shifting tracks to reach it together.",
+          "instructions": "Walk the 9-by-9 maze to the emergency brake. Avoid blocked track; follow the glowing lanterns when paths shift.",
+          "winText": "Win by reaching the emergency brake without getting stuck in a dead end.",
+          "scale2": "With 2 players, use a 7-by-7 maze with fewer dead ends and allow extra time.",
+          "scale6": "With 6 players, use the full 9-by-9 maze, split navigation between two teams, and shorten the timer.",
+          "meterReward": 12,
+          "why": "The engine’s brake lies beyond shifting rail-yard paths, and reaching it together is the next step in the homeward journey.",
+          "data": {
+            "size": 9,
+            "goalName": "The engine’s emergency brake",
+            "goalAsset": "gear"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Old Departure Chant",
+          "kind": "rhythm",
+          "story": "Edda’s voice floats from the signal lantern, joined by Orla’s tapping from the engine cab. The brake’s gears shiver to the familiar three-chime pattern, waiting for the friends to set its rhythm right.",
+          "instructions": "Tap along to the named departure chant on the beat. Keep the rhythm steady across all beats to synchronise the brake.",
+          "winText": "Win by hitting at least 10 of the 12 beats accurately.",
+          "scale2": "With 2 players, use 8 beats at a slower tempo of 80 BPM and require 6 accurate taps.",
+          "scale6": "With 6 players, assign two beats to each pair in rotation; keep all 12 beats but raise the tempo slightly.",
+          "meterReward": 15,
+          "why": "The emergency brake is waiting for a steady beat, so the friends must find the old departure rhythm together.",
+          "data": {
+            "song": "The Last Lantern Home",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Light the Homeward Signal",
+          "kind": "mix",
+          "story": "The engine’s final clue appears in frost across the brass controls: “Give me the bright ringing thing, and the heart that once glowed in the fire.” The friends gather supplies while the sleeping passengers’ reflections begin to stir in the windows.",
+          "instructions": "Choose the two supplies named by the clue from the ingredient list. The clue points to the objects’ meanings, not just their colours.",
+          "winText": "Win by choosing exactly the two supplies the frosted clue describes.",
+          "scale2": "With 2 players, remove one tempting decoy and allow extra time to read the clue.",
+          "scale6": "With 6 players, split the ingredients among three pairs, then agree on exactly two choices.",
+          "meterReward": 15,
+          "why": "The final signal needs the right supplies, and the friends must interpret the engine’s frosted clue before they can light the way home.",
+          "data": {
+            "prompt": "Choose the two supplies named by the engine’s clue.",
+            "clue": "Give me the bright ringing thing, and the heart that once glowed in the fire.",
+            "ingredients": [
+              {
+                "name": "Brass bell",
+                "asset": "bell",
+                "correct": true
+              },
+              {
+                "name": "Warm ember",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Blue snowflake",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Silver mirror",
+                "asset": "mirror",
+                "correct": false
+              },
+              {
+                "name": "Old ticket",
+                "asset": "tag",
+                "correct": false
+              },
+              {
+                "name": "Green pinecone",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "The bell rings once; the ember glows; the signal lamp turns green. The clock advances past 11:13 for the first time, the loop breaks, and Orla steps from the engine cab with every vanished passenger safe and blinking in the lamplight. The friends arrive home together with just enough time to warm the cocoa and start the Christmas party.",
+      "twist": "There is no new twist: the train finally stops where it means to, and the windows show only the friends’ real reflections. Bramble curls up on the emergency brake as if he personally operated it.",
+      "vote": {
+        "question": "How should the friends celebrate their safe arrival?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hold the promised Christmas party together",
+            "outcome": "The friends decorate the station hall, share the gift swap, and leave a place at the table for the strange old train’s story.",
+            "meterDelta": 10
+          },
+          {
+            "id": "b",
+            "label": "Give the first toast to Edda and the railway crew",
+            "outcome": "Edda’s lantern glows brighter, and her laugh sounds exactly like a bell with a hiccup.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Let Bramble choose the music",
+            "outcome": "Bramble walks across the chime keyboard and produces a surprisingly triumphant tune.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The signal glows, the time loop breaks, and everyone who vanished is restored on Day 5—warm, safe, and only a little cross about the cold seats. The friends reach home together and throw their Christmas party beneath lanterns that no longer count the minutes. The Midnight Loop gives one cheerful whistle, then settles into an ordinary, perfectly harmless train.",
+    "softLoseText": "The friends restore everyone and reach home, but the loop takes one last slow turn before the signal catches. The party begins a little late; the cocoa is reheated, the cookies are still good, and everyone gets a story about the night a train tried to keep its passengers for one more song."
+  },
+  "rewards": [
+    "Loopbreaker Lantern: a teal lantern that sways gently when friends stand together.",
+    "Ticket 79 Keepsake: a framed pair of duplicate tickets with a tiny “not a saboteur” note.",
+    "Bramble’s Bell Pin: a brass cat bell that jingles whenever someone mentions cocoa.",
+    "Aurora Rail Trail: a frosty pine-wood trail decoration for the shared home base."
+  ]
+}

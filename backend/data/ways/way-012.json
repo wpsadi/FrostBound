@@ -1,0 +1,845 @@
+{
+  "id": 12,
+  "title": "Frostbound: The Missing Cocoa Recipe",
+  "theme": "light",
+  "tagline": "Five frosty days, one vanished recipe card, and a town that takes its cocoa very seriously.",
+  "setting": {
+    "name": "Hearthpine Village",
+    "description": "A snug mountain village where friends gather each Christmas for a cocoa festival. Frost feathers the cottage windows, market lanterns sway above snow-dusted stalls, and the library always smells faintly of paper, pine, and cinnamon."
+  },
+  "hook": "On the first morning of the Christmas gathering, the treasured cocoa recipe card is gone from its stand in Juniper Cottage’s kitchen. The recipe belonged to the friends’ late-night cocoa tradition—not to any grand institution—and everyone in Hearthpine has a theory about who borrowed it. Follow cocoa clues from the market to the library, rebuild the recipe together, and get the festival simmering before the final evening. One thing is certain: somebody has been using the card as a bookmark.",
+  "premise": {
+    "who": "You and your friends gather in Hearthpine Village each Christmas for your late-night cocoa tradition, with the cocoa festival drawing near and Juniper Cottage’s kitchen ready for another round of mugs, biscuits, and friendly debate.",
+    "stakes": "Without the treasured recipe, your shared tradition—and the festival’s promised cocoa—could end up a little less delicious. There are plenty of theories about the missing card, so trust and teamwork matter as much as a good whisk.",
+    "goal": "Over five days, follow cocoa clues from the cottage to the market and library, rebuild the recipe together, and get the festival simmering in time for its final evening."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#A9C9D8",
+    "accent": "#B84236",
+    "glow": "#F4C96B"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Cocoa Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "steam-reader",
+      "name": "Steam-Reader",
+      "ability": "Once each day, ask for a free hint on any activity; the steam curls into a helpful shape.",
+      "abilityKind": "reveal",
+      "emoji": "☕",
+      "bestFor": "Players who like solving riddles and spotting connections.",
+      "storyRole": "You’re the friend who watches cocoa steam curl above the mug and spots the shape of an answer in it. That knack helps the group find a way forward when a riddle or connection feels slippery."
+    },
+    {
+      "id": "market-mixer",
+      "name": "Market Mixer",
+      "ability": "Ask three extra NPC questions per day; you know exactly which stall has the best gossip.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who enjoy chatting with the villagers.",
+      "storyRole": "You’re the group’s cheerful question-asker, equally at home among tasting cups and village chatter. Your knack matters when the friends need to compare what different Hearthpine locals have to say."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth-Keeper",
+      "ability": "Once each day, take a cosy cocoa break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "🧣",
+      "bestFor": "Players who want to keep the group’s spirits high.",
+      "storyRole": "You’re the friend who notices when cold fingers and tired spirits need a pause. Your cosy cocoa breaks help keep the group bright through a long day of clues."
+    },
+    {
+      "id": "clue-curler",
+      "name": "Clue-Curler",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who like organising evidence for everyone.",
+      "storyRole": "You’re the group’s tidy-minded note keeper, ready to pin a thought or picture where everyone can find it. That habit helps the friends keep their discoveries straight as the trail grows."
+    },
+    {
+      "id": "chime-captain",
+      "name": "Chime-Captain",
+      "ability": "Double the Hearthwarmth reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players with a good ear and quick timing.",
+      "storyRole": "You’re the friend with a quick ear for a tune and a knack for keeping everyone in time. That matters around Hearthpine, where recipe lessons and festival fun both find a rhythm."
+    },
+    {
+      "id": "snow-sleuth",
+      "name": "Snow-Sleuth",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who like searching scenes and taking their time.",
+      "storyRole": "You’re the patient searcher who notices what others walk past in a busy, frosty scene. Your careful eye helps the friends explore kitchen clutter, library corners, and snowy paths."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Cottage host and recipe keeper",
+      "personality": "Warm, decisive, and a little theatrical about kitchen disasters; treats every mug as a treasured guest.",
+      "speechStyle": "Calls everyone “dear heart” and narrates her stirring: “Round and round, then tell me what you’ve found!”",
+      "knowledge": "The card was on its stand after breakfast prep, but gone before the friends arrived. She remembers a little cocoa dust on the cookbook shelf.",
+      "secret": "She hid a burnt-batch note in her apron because she once scorched the recipe’s first test.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Cottage host and recipe keeper Mara Bellweather welcomes you to Juniper Cottage with a mug for every guest and a stirring narration: “Round and round, then tell me what you’ve found!”",
+      "wants": "She wants the Christmas gathering to feel welcoming and the cocoa to turn out without any kitchen disasters.",
+      "look": {
+        "kind": "human",
+        "primary": "#B84236",
+        "secondary": "#F4C96B",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thimble",
+      "name": "Pip Thimble",
+      "title": "Market cocoa seller",
+      "personality": "Bouncy, competitive, and convinced every problem can be solved with a tasting flight.",
+      "speechStyle": "Speaks in quick bursts and rates everything: “Excellent nose! Suspicious finish!”",
+      "knowledge": "Several people sampled cocoa on market day; one drink had a pinch of salt that made the chocolate taste richer.",
+      "secret": "Pip secretly uses a tiny pinch of salt in every sample and worries the purists will find out.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At Lantern Lane Cocoa Market, cocoa seller Pip Thimble bounces between tasting cups, rating each with a brisk “Excellent nose! Suspicious finish!” and making sampling feel like a sport.",
+      "wants": "He wants his tasting flight to impress the Christmas market crowd and settle which cocoa deserves top marks.",
+      "look": {
+        "kind": "elf",
+        "primary": "#35694D",
+        "secondary": "#E9B95E",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "oren-page",
+      "name": "Oren Page",
+      "title": "Village librarian",
+      "personality": "Quietly funny, meticulous, and protective of books without being precious about them.",
+      "speechStyle": "Uses bookish metaphors: “Let’s not judge this clue by its cover.”",
+      "knowledge": "A well-used cookbook was returned with a fresh cocoa-ring mark. The card-sized gap in it suggests the recipe was used as a bookmark.",
+      "secret": "He keeps a pressed pine sprig inside the cookbook and has been reluctant to admit it is not a library catalogue item.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Village librarian Oren Page keeps the Hearthpine Reading Hall orderly, though his bookish quips keep things from getting too solemn: “Let’s not judge this clue by its cover.”",
+      "wants": "He wants the library and its books treated with care while the village enjoys its Christmas gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#485D7A",
+        "secondary": "#D9C8A2",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tansy-reed",
+      "name": "Tansy Reed",
+      "title": "Festival drummer and baker",
+      "personality": "Cheerful, practical, and incapable of keeping a steady rhythm while talking.",
+      "speechStyle": "Adds little drum syllables to sentences: “Tum-tum, first the milk, then the—oh!”",
+      "knowledge": "Mara taught her the recipe’s preparation order: warm the milk first, whisk in cocoa, then add honey and cinnamon.",
+      "secret": "She borrowed a cookbook for a festival toast and returned it to the wrong shelf, but never saw the recipe card.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Festival drummer and baker Tansy Reed knows Mara through the recipe lessons and keeps adding “tum-tum” to her sentences, even when the conversation has wandered away from the beat.",
+      "wants": "She wants the festival baking and drumming to come together in a cheerful, steady rhythm.",
+      "look": {
+        "kind": "human",
+        "primary": "#D69A48",
+        "secondary": "#6B3841",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "title": "Juniper Cottage’s resident cat",
+      "personality": "Regal, sleepy, and aggressively interested in any warm surface.",
+      "speechStyle": "Communicates mostly through slow blinks, a judgmental meow, and sitting on important objects.",
+      "knowledge": "Nettle knocked a book from the low shelf while chasing a ribbon. A corner of a card slid inside it; the cat then fell asleep on the evidence.",
+      "secret": "Nettle has been sleeping on the library’s sunny windowsill and leaves orange fur on anything left there.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Juniper Cottage’s resident cat, Nettle, regards a warm surface as an invitation and answers most greetings with a slow blink or a deeply judgmental meow.",
+      "wants": "Nettle wants a comfortable, warm perch and would prefer that nobody disturb it for festive fuss.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D28A54",
+        "secondary": "#F0D8B5",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "bram-alder",
+      "name": "Bram Alder",
+      "title": "Forest path caretaker",
+      "personality": "Patient, observant, and fond of giving unnecessarily detailed weather reports.",
+      "speechStyle": "Begins answers with “For the record,” followed by a useful fact and a tiny digression.",
+      "knowledge": "He saw Oren carry the old cookbook from the library to Juniper Cottage, then return to the library without it.",
+      "secret": "He has been testing a squeaky snow shovel and insists the sound is “a very small owl.”",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Forest path caretaker Bram Alder knows the friends around Hearthpine’s snowy routes; his reports begin “For the record,” then include a useful fact and a tiny weather digression.",
+      "wants": "He wants the forest paths to stay pleasant and safe for everyone making their way to the Christmas festival.",
+      "look": {
+        "kind": "human",
+        "primary": "#487451",
+        "secondary": "#C7A36A",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Foam Moustache Bandit",
+    "pranks": [
+      "Place a tiny paper moustache on a cocoa mug, then claim it has “grown a respectable foam beard.”",
+      "Turn one lantern slightly sideways so it looks as if it is leaning in to hear the gossip.",
+      "Leave a note reading “THE CAT KNOWS” beside Nettle, who will immediately sit on it."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Recipe Stand",
+      "zone": "cottage",
+      "locationName": "Juniper Cottage Kitchen",
+      "ambience": "morning",
+      "event": "Frost feathers the kitchen windows while cocoa steam fogs the glass from within. Mara reaches for the recipe card—and finds only its little wooden stand, dusted with chocolate and one suspicious orange cat hair. “Nobody panic,” she says, already panicking into a mug; tonight’s gathering needs the recipe back.",
+      "goal": "Search Juniper Cottage Kitchen for a lead on the missing cocoa recipe card.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Kitchen Counter Search",
+          "kind": "hidden",
+          "story": "Mara’s kitchen is a cheerful muddle: copper pans, cooling biscuits, cocoa tins, and a tea towel that has somehow become a hat. The recipe card is not among the ordinary clutter.",
+          "instructions": "Search the room and find the named objects, keeping an eye out for the recipe card’s empty stand. Find at least 7 listed objects to win.",
+          "winText": "Find seven or more of the hidden kitchen objects.",
+          "scale2": "Use a calmer search timer and highlight one extra object.",
+          "scale6": "Split into two search teams and add extra clutter; the timer is shorter.",
+          "meterReward": 10,
+          "why": "Mara’s busy kitchen is the first place to look for anything that could help explain the empty recipe stand.",
+          "data": {
+            "room": "Juniper Cottage Kitchen",
+            "items": [
+              {
+                "name": "red mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "brass bell",
+                "asset": "bell"
+              },
+              {
+                "name": "star ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "ginger cookie",
+                "asset": "cookie"
+              },
+              {
+                "name": "blue mug",
+                "asset": "mug"
+              },
+              {
+                "name": "little key",
+                "asset": "key"
+              },
+              {
+                "name": "cookbook",
+                "asset": "book"
+              },
+              {
+                "name": "striped scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "pinecone",
+                "asset": "pinecone"
+              },
+              {
+                "name": "snow globe",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "recipe stand",
+                "asset": "note"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Shelf-Side Riddle",
+          "kind": "riddle",
+          "story": "Mara finds a cocoa smudge on the shelf and asks the friends to think like a recipe card for a moment. The answer may point towards where it was carried.",
+          "instructions": "Read the rhyming riddle and type the place that best answers it. A short answer is enough.",
+          "winText": "Solve the riddle with a sensible hiding place.",
+          "scale2": "Allow a gentle extra hint and accept close synonyms.",
+          "scale6": "Let everyone submit a guess, then choose one as a group.",
+          "meterReward": 8,
+          "why": "The shelf-side riddle may point the friends towards a useful place to continue looking.",
+          "data": {
+            "riddle": "I hold a thousand feasts but never take a bite; / Open my wooden doors and recipes stand in sight. / What am I?",
+            "answer": "cupboard",
+            "accept": [
+              "cupboard",
+              "a cupboard",
+              "the cupboard",
+              "cupboards",
+              "cabinet",
+              "kitchen cabinet",
+              "kitchen cupboard",
+              "pantry",
+              "dresser"
+            ],
+            "hint": "Look where a cook keeps dishes, tins, or books."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Note by the Stand",
+          "kind": "cipher",
+          "story": "A folded note lies under the empty card stand, tucked there so neatly that even Nettle has not sat on it. Its words have been scrambled by a simple letter-shifting trick.",
+          "instructions": "Decode the short message using the hint, then read it aloud to the group. The message names a visitor to the kitchen.",
+          "winText": "Decode the note to learn who visited the kitchen.",
+          "scale2": "Give one example letter shift before the timer begins.",
+          "scale6": "Split the message between two teams and combine the decoded words.",
+          "meterReward": 10,
+          "why": "The folded note beneath the stand offers a first message from the cottage’s Christmas morning bustle.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "PIP CAME BY",
+            "hint": "Each letter was moved three steps forward in the alphabet (A became D); move each coded letter three steps back."
+          }
+        }
+      ],
+      "clue": "The recipe was last seen after breakfast prep. A cocoa smudge on the shelf and a note saying “PIP CAME BY” make Pip a plausible visitor, but not necessarily the borrower.",
+      "twist": "Pip arrives with a tray of samples and loudly insists, “I have never stolen a recipe in my life! I have, however, stolen three excellent mugs from my own stall.” The mugs are all in his hands.",
+      "vote": {
+        "question": "Where should the friends investigate first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the cocoa trail to the market",
+            "outcome": "The group asks Pip to host a tasting flight and promises to listen before accusing anyone.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the cottage shelves again",
+            "outcome": "Mara uncovers a useful note, though Nettle claims the warmest shelf as a victory perch.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Accuse Pip in front of everyone",
+            "outcome": "Pip performs a dramatic innocent gasp; the crowd enjoys it, but trust takes a small dip.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "A Townful of Tasting Notes",
+      "zone": "market",
+      "locationName": "Lantern Lane Cocoa Market",
+      "ambience": "afternoon",
+      "event": "The market smells of toasted sugar and orange peel, and its lanterns sway above stalls piled with knitted socks and ginger biscuits. Pip has set out tasting cups in a line and made each friend wear a paper judge’s ribbon. “Sip, sniff, report! No slurping unless it’s scientifically necessary.”",
+      "recap": "The recipe card was missing from its stand at Juniper Cottage, and a smudge on the shelf and a note saying “PIP CAME BY” made Pip a plausible visitor. The friends set out for Lantern Lane Cocoa Market to follow the tasting trail.",
+      "goal": "Follow the market’s tasting trail and compare its cocoa notes.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "The Cocoa Crawl",
+          "kind": "route",
+          "story": "Bram’s path marks four tasting stops through the market, each with a little painted mug sign. Follow the route in the order the clues point to: start at Pip’s stall, pass the orange-peel stand, then the honey cart, and finish at the fountain table.",
+          "instructions": "Rotate or slide tiles to link the stops in order, from Pip’s stall to the fountain table.",
+          "winText": "Connect the route through Orange Peel, Honey Cart, and finish at Fountain Table.",
+          "scale2": "Use a smaller, forgiving route grid and give extra time.",
+          "scale6": "Split into route-planning pairs; use a larger grid and a shorter timer.",
+          "meterReward": 12,
+          "why": "The route links the market’s tasting stops, where the friends can gather details about the cups and their makers.",
+          "data": {
+            "gridSize": 4,
+            "from": "Pip’s Cocoa Stall",
+            "to": "Fountain Tasting Table"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Match the Tasting Flight",
+          "kind": "match",
+          "story": "Pip has labelled four cups with flavour notes, then immediately mixed up his own labels while demonstrating a flourish. Match each sample to the distinct clue from the tasting notes.",
+          "instructions": "Drag each cocoa to its flavour: Pip’s is salty, the orange stall smells of peel, the honey cart is floral, Bram’s thermos is smoky.",
+          "winText": "Match all four samples to their distinctive flavour notes.",
+          "scale2": "Use three pairs and allow unlimited time to compare notes.",
+          "scale6": "Form small teams, add two pairs, and use a shorter matching timer.",
+          "meterReward": 12,
+          "why": "Matching the tasting notes helps the friends compare distinct flavours without confusing one stall’s cup for another.",
+          "data": {
+            "theme": "Market cocoa flavors",
+            "pairs": [
+              {
+                "a": "Pip’s dark cocoa",
+                "b": "Pinch of salt"
+              },
+              {
+                "a": "Orange-peel stall cup",
+                "b": "Bright citrus"
+              },
+              {
+                "a": "Honey cart cup",
+                "b": "Floral sweetness"
+              },
+              {
+                "a": "Bram’s thermos",
+                "b": "Smoky pine"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Taster’s Notebook Quiz",
+          "kind": "quiz",
+          "story": "The tasting comments are written on a slate, with a little cocoa thumbprint beside each one. Answer from the tasters’ own words, not Pip’s increasingly ambitious sales pitch.",
+          "instructions": "Answer four questions using the market tasting notes.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "Pass with two correct answers and show the notes again between questions.",
+          "scale6": "Players answer in pairs; require three correct and shorten discussion time.",
+          "meterReward": 10,
+          "why": "The tasters’ own comments may help the group separate useful flavour details from Pip’s enthusiastic sales pitch.",
+          "data": {
+            "questions": [
+              {
+                "q": "Which sample had a pinch of salt?",
+                "options": [
+                  "Pip’s dark cocoa",
+                  "The orange-peel cup",
+                  "The honey cart cup",
+                  "Bram’s thermos"
+                ],
+                "answer": 0,
+                "explain": "Pip admitted his dark cocoa gets a tiny pinch of salt."
+              },
+              {
+                "q": "Which tasting clue was bright and citrusy?",
+                "options": [
+                  "Smoky pine",
+                  "Orange peel",
+                  "Floral honey",
+                  "Toasted sugar"
+                ],
+                "answer": 1,
+                "explain": "The orange-peel stall’s sample smelled bright and citrusy."
+              },
+              {
+                "q": "What did Bram’s thermos suggest?",
+                "options": [
+                  "Mint",
+                  "Vanilla",
+                  "Smoky pine",
+                  "Cinnamon"
+                ],
+                "answer": 2,
+                "explain": "Bram’s thermos carried a smoky pine hint."
+              },
+              {
+                "q": "Which clue best fits a richer chocolate taste without adding sweetness?",
+                "options": [
+                  "Extra honey",
+                  "A pinch of salt",
+                  "Orange peel",
+                  "More milk"
+                ],
+                "answer": 1,
+                "explain": "Salt can make chocolate taste richer, and Pip uses a small pinch."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Pip’s sample confirms the recipe’s first flavour clue: a pinch of salt deepens chocolate. Bram saw Oren carry the old cookbook from the library to Juniper Cottage; Oren says he was returning a book Mara had borrowed.",
+      "twist": "At closing time Pip produces a tasting cup labelled “SECRET RECIPE.” It contains cocoa, milk, honey, and one very brave raisin. The friends agree that it is evidence of something, though probably not anything helpful.",
+      "vote": {
+        "question": "Which lead should the group follow next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Oren about the cookbook",
+            "outcome": "The librarian agrees to show the friends the returned-book ledger and the recipe shelf.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Test Pip’s cocoa again",
+            "outcome": "Pip is delighted; everyone gets another sip and a clearer note about the salt.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Make the raisin recipe the festival special",
+            "outcome": "The crowd votes no, but Pip saves the raisin as a mascot.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Rebuilding the Recipe",
+      "zone": "hall",
+      "locationName": "Hearthpine Reading Hall",
+      "ambience": "afternoon",
+      "event": "Oren opens the reading hall’s long table, where snowlight falls across book spines and a brass kettle ticks softly. The cocoa-ringed cookbook is missing from its usual place, but Tansy remembers Mara’s instructions and drums the order on the table—until she gets distracted by the kettle’s rhythm.",
+      "recap": "At the market, Pip’s cocoa offered a flavour clue, and Bram said he had seen Oren carry the old cookbook from the library to Juniper Cottage. Pip’s “SECRET RECIPE” sample, complete with a brave raisin, did not settle the question.",
+      "goal": "Use the recipe fragments and remembered steps to rebuild the cocoa method together.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Steps in the Right Order",
+          "kind": "sort",
+          "story": "Tansy recalls four recipe steps from a lesson with Mara. Put them in the order the cocoa is prepared: begin by warming the milk, and finish by stirring in the spices.",
+          "instructions": "Drag the steps into the correct preparation order, using the prompt’s start and finish as anchors. All four steps must be in order to win.",
+          "winText": "Put all four steps in Mara’s preparation order.",
+          "scale2": "Use only three steps and display the first step in place.",
+          "scale6": "Split the steps among teams, then combine the order; use a shorter timer.",
+          "meterReward": 12,
+          "why": "Putting Tansy’s remembered instructions in order gives the friends a practical outline of the cocoa method.",
+          "data": {
+            "prompt": "Mara’s method begins by warming the milk and finishes with cinnamon, and the cocoa is always whisked in before anything sweetens it. Order the four steps from first to last.",
+            "items": [
+              "Warm the milk",
+              "Whisk in cocoa",
+              "Stir in honey",
+              "Finish with cinnamon"
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Pantry Ingredient Pick",
+          "kind": "mix",
+          "story": "A torn note from the cookbook lists the flavour ingredients but not the full method. The pantry is full of tempting distractions, including Pip’s alarming raisin jar.",
+          "instructions": "Choose only the ingredients the torn note describes. Do not select the decoys; all three correct ingredients are needed.",
+          "winText": "Select the three ingredients from the torn note and leave the decoys behind.",
+          "scale2": "Show the clue beside the ingredient choices and allow a second try.",
+          "scale6": "Split into ingredient scouts and decoy spotters; use a shorter choice timer.",
+          "meterReward": 12,
+          "why": "The torn note shows what truly belongs in the recipe, whatever the pantry tempts you with.",
+          "data": {
+            "prompt": "The partial recipe says: “Whisk in the chocolate powder; sweeten with the golden comb’s gift; finish with the warm brown spice.” Choose the ingredients that fit.",
+            "clue": "Bees fill the golden comb, and the warm brown spice comes rolled up in curled bark sticks.",
+            "ingredients": [
+              {
+                "name": "Cocoa",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Honey",
+                "asset": "horn",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Raisins",
+                "asset": "berry",
+                "correct": false
+              },
+              {
+                "name": "Peppermint",
+                "asset": "candycane",
+                "correct": false
+              },
+              {
+                "name": "Cheddar",
+                "asset": "cookie",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Mara’s Kitchen Chimes",
+          "kind": "sequence",
+          "story": "Mara used to tap a little pattern on her kitchen chimes while teaching the recipe, and Tansy remembers it as a growing tune. The chimes sway gently over the table, catching tiny flecks of window light.",
+          "instructions": "Listen to each growing pattern of chimes, then repeat it in the same order. Complete four rounds, starting with two notes.",
+          "winText": "Repeat the chime pattern correctly through four growing rounds.",
+          "scale2": "Play three rounds and replay each pattern once before the response.",
+          "scale6": "Take turns repeating the pattern as a relay; keep four rounds but shorten replay time.",
+          "meterReward": 15,
+          "why": "Mara’s kitchen-chime tune is another remembered part of her recipe lessons, and Tansy can help the friends bring it back.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 2
+          }
+        }
+      ],
+      "clue": "The recovered method fragment gives the order—warm milk, cocoa, honey, cinnamon—and confirms three ingredients. Tansy remembers Mara saying the final touch was “a whisper of spice, never a blizzard of it.”",
+      "twist": "Oren discovers the cookbook is not on the hall shelf after all. A strip of red ribbon sticks out from a returned atlas, but inside is only a bookmark and a note: “Back to the library, please. —O.”",
+      "vote": {
+        "question": "How should the friends search the library tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Check the cookbook shelf and its catalogue",
+            "outcome": "Oren sets aside the catalogue and the library’s small key ring for a careful search.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search every shelf at once",
+            "outcome": "The friends start a lively book parade and promise to put everything back in order.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Ask Nettle to sniff out the cookbook",
+            "outcome": "Nettle accepts the assignment, then falls asleep on a warm atlas.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Bookmark in the Cookbook",
+      "zone": "hall",
+      "locationName": "Hearthpine Library Alcove",
+      "ambience": "dusk",
+      "event": "The library windows glow amber against the blue snow outside; dust motes drift through the lamplight like tiny, scholarly snowflakes. Oren finds a cookbook-sized gap behind a row of recipe books, while Nettle’s orange fur decorates the sunny sill. “For the record,” Bram says, “the cat has excellent shelf access.”",
+      "recap": "At Hearthpine Reading Hall, Tansy helped the friends piece together the method and its ingredients. Oren then found the cookbook missing from its usual shelf, with a returned atlas and a note pointing the search back towards the library.",
+      "goal": "Search the library alcove carefully and find the book needed to continue the recipe investigation.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Count the Cocoa Bookmarks",
+          "kind": "count",
+          "story": "A library scene shows cocoa-brown books tucked along the shelves, with several red ribbons mixed in. The clue says the shelf marker is the number of cocoa-brown books, not the ribbons.",
+          "instructions": "Count the cocoa-brown books in the scene and enter the total. Ignore the red-ribbon decoys.",
+          "winText": "Enter the correct number of cocoa-brown books.",
+          "scale2": "Show fewer books and keep the scene visible longer.",
+          "scale6": "Split the shelves between teams and combine the counts before answering.",
+          "meterReward": 10,
+          "why": "Counting the cocoa-brown books helps the friends make sense of the library scene without being distracted by lookalike ribbons.",
+          "data": {
+            "asset": "book",
+            "decoy": "ribbon",
+            "question": "How many cocoa-brown books are on the shelves?",
+            "answer": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw the Missing Cookbook",
+          "kind": "sketch",
+          "story": "Oren remembers the cookbook’s distinctive cover and asks the friends to sketch it so he can be sure they have the right volume. The book has a green cover, a golden mug, a sprig of cinnamon, and a small star in the corner.",
+          "instructions": "Draw the cookbook cover from memory.",
+          "winText": "Draw a green cover, golden mug, cinnamon sprig, and small corner star; include at least three.",
+          "scale2": "The judge accepts two clearly drawn features.",
+          "scale6": "Draw together on one shared canvas and require three visible features.",
+          "meterReward": 12,
+          "why": "Sketching the cookbook’s remembered cover features helps Oren identify the right volume among the library’s books.",
+          "data": {
+            "subject": "The missing cocoa cookbook cover",
+            "features": [
+              "green book cover",
+              "golden mug illustration",
+              "cinnamon sprig",
+              "small star in a corner"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Key Beneath the Snow",
+          "kind": "dig",
+          "story": "Oren’s spare library key slipped into a drift just outside the side entrance, and fresh snow has covered the stepping stones. Search the frosty grid before the dusk lanterns are lit.",
+          "instructions": "Tap tiles on the 6-by-6 snow grid to uncover the key. Avoid the harmless packed-snow patches and find the key before running out of taps.",
+          "winText": "Find the key hidden beneath the snowy tiles.",
+          "scale2": "Use a 5-by-5 grid with fewer hazards.",
+          "scale6": "Use a 6-by-6 grid and add a few hazards; let players call out uncovered tiles.",
+          "meterReward": 12,
+          "why": "The spare library key is needed to open the cupboard where the friends can continue their search.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "key",
+            "treasureName": "Oren’s library key",
+            "hazards": 8
+          }
+        }
+      ],
+      "clue": "The key opens the library cupboard. Inside, the friends find the missing cocoa card tucked into the green cookbook with a golden mug, cinnamon sprig, and corner star. Nettle’s orange hair clings to the card; the card is safe and the mystery is nearly solved.",
+      "twist": "The card is intact, but a fresh cocoa ring covers one corner. Oren admits he used it as a bookmark while checking the cookbook, then returned the book to the wrong shelf; Nettle knocked it down, and the card slid inside. Nobody stole it—although Nettle looks extremely pleased with the suspense.",
+      "vote": {
+        "question": "What should the group do with the recipe before the festival?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Make a careful test batch together",
+            "outcome": "The friends verify the measurements and leave the recipe card on a clean stand.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Keep it secret until the festival reveal",
+            "outcome": "The friends build anticipation and make a dramatic cloth cover for the card.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Let Nettle approve the recipe",
+            "outcome": "Nettle sniffs the card, sits on it, and is declared honorary inspector.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Hearthpine Cocoa Festival",
+      "zone": "hall",
+      "locationName": "The Lanternlit Festival Hall",
+      "ambience": "aurora",
+      "event": "By evening, the hall glows with pine garlands, swaying lanterns, and a ceiling of paper stars; cocoa steam rises in soft clouds above every table. Mara sets the recovered card beside the kettle while friends and neighbours gather with mugs, biscuits, and opinions. “Tonight,” she announces, “we celebrate the recipe—and the people who found it.”",
+      "recap": "In the library alcove, the friends found the recipe card tucked into the green cookbook, and it was intact. After the card’s return and a little discussion of how it got there, Hearthpine’s festival is ready to begin.",
+      "goal": "Celebrate the returned recipe with the friends and neighbours at the Hearthpine Cocoa Festival.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Festival Cocoa Rhythm",
+          "kind": "rhythm",
+          "story": "Tansy leads a cheerful call-and-response chant to keep the cocoa servers moving in time. The hall’s little bells answer every beat, and even Pip’s paper ribbon bobs along.",
+          "instructions": "Tap on the beat of the chant, “Warm the milk, stir it bright!” Match at least 10 of the 12 beats to keep the serving line in rhythm.",
+          "winText": "Tap at least ten beats accurately.",
+          "scale2": "Use eight beats at a gentler tempo.",
+          "scale6": "Run two tapping teams in relay and shorten the response window.",
+          "meterReward": 15,
+          "why": "Tansy’s serving-line chant gives the festival a shared beat as friends and neighbours gather for cocoa.",
+          "data": {
+            "song": "Warm the milk, stir it bright!",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Toast to the Friends",
+          "kind": "pitch",
+          "story": "Mara invites the group to offer a toast before the first festival mugs are poured. The best one celebrates the recovered recipe, teamwork, and the fact that Nettle was not allowed to drink any cocoa.",
+          "instructions": "Write a festival toast celebrating friendship, the recipe’s return and one memorable moment from the search.",
+          "winText": "Write a warm toast of at least 12 words that celebrates the friends and recovered recipe.",
+          "scale2": "Accept a toast of at least 8 words.",
+          "scale6": "Let each player contribute a line; combine them into one shared toast of at least 12 words.",
+          "meterReward": 12,
+          "why": "A toast lets the friends celebrate the recipe’s return and the memorable moments that brought them together.",
+          "data": {
+            "prompt": "Write a cheerful toast for the friends who recovered the missing cocoa recipe.",
+            "criteria": "Celebrate friendship and teamwork, mention the recipe’s return, and include a specific festive or funny detail from the mystery.",
+            "minWords": 12
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Last Recipe Claim",
+          "kind": "fib",
+          "story": "As the first batch simmers, each guest makes one claim about the recovered card. Compare their statements with the clues gathered over five days and find the one person whose story cannot be true.",
+          "instructions": "Find the one lie. Known: the card was tucked into the green cookbook, and Oren shelved the book in the wrong place.",
+          "winText": "Spot the one statement that cannot be true.",
+          "scale2": "Show the Day 4 clue beside the statements and allow two guesses.",
+          "scale6": "Let each player defend a suspect, then vote on one final answer.",
+          "meterReward": 15,
+          "why": "Comparing the guests’ claims with the clues gives the group one last chance to test its understanding of the search.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Bellweather",
+                "statement": "The card was on its stand after breakfast prep on Day 1.",
+                "isLie": false
+              },
+              {
+                "name": "Oren Page",
+                "statement": "I carried the cookbook from the library, returned it to the wrong shelf, and the card was tucked inside.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Thimble",
+                "statement": "The card was found in my market cocoa tin, not in a book.",
+                "isLie": true
+              },
+              {
+                "name": "Tansy Reed",
+                "statement": "Mara’s method warms the milk before the cocoa goes in.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip’s statement contradicts the Day 4 discovery: the recipe card was found inside the green cookbook in the library cupboard. Oren’s misplaced book and Nettle’s accidental knock explain how it got there; Pip was a red herring because he had visited the cottage and used salt in his cocoa."
+          }
+        }
+      ],
+      "clue": "The full mystery is solved: Oren accidentally returned the cookbook to the wrong shelf, Nettle knocked it down, and the recipe card slipped inside. Pip’s market visit and distinctive salted cocoa were clues to the recipe’s flavour, not proof of theft.",
+      "twist": "Mara pours the first festival batch: warm milk, cocoa, honey, a pinch of salt, and cinnamon. The friends raise their mugs beneath the paper stars, while Nettle receives a saucer of plain warm milk and behaves as if it were an award.",
+      "vote": {
+        "question": "How should the friends close the festival?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share the recipe and a final round of cocoa",
+            "outcome": "Everyone leaves with a copied recipe card and a warm mug for the snowy walk home.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Name Nettle honorary book inspector",
+            "outcome": "Nettle is given a tiny paper rosette and immediately sits on it.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Give Pip the last raisin from his test batch",
+            "outcome": "Pip accepts it as a medal and promises never to put raisins in cocoa again.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The missing recipe is restored, the friends’ clues fit together, and Hearthpine’s cocoa festival opens beneath lanterns and paper stars. Everyone shares the perfect cup—and a copy of the recipe—before heading home through the snow.",
+    "softLoseText": "The recipe is found and the festival goes ahead, though a few clues remain muddled and the cocoa is more experimental than perfect. Friends warm the hall with laughter, extra honey, and a firm decision to keep Nettle away from the bookshelves."
+  },
+  "rewards": [
+    "Lantern Lane Cocoa Mug cosmetic",
+    "Cinnamon-Star Scarf cosmetic",
+    "Recipe Sleuth portrait frame",
+    "Hearthpine Paper-Star lantern trail"
+  ]
+}

@@ -1,0 +1,823 @@
+{
+  "id": 17,
+  "title": "The Toymaker Who Napped Through Christmas",
+  "theme": "light",
+  "tagline": "A runaway lullaby, a workshop full of unfinished cheer, and one very sleepy friend.",
+  "setting": {
+    "name": "Hearthpine Village",
+    "description": "A snug mountain village where friends gather each Christmas Eve to trade handmade gifts and share supper. Its old toy workshop smells of cedar shavings, orange peel, and cocoa; lanterns sway over snowbound lanes, and every window wears a fringe of frost."
+  },
+  "hook": "Hearthpine’s toymaker has been asleep for eleven hours, and the music box on his shelf hasn’t stopped once. Every year Pip Alderwick, the village’s beloved toymaker and champion of tiny, complicated hinges, stays up late to finish one special toy for the Christmas gathering. This year you find him sound asleep at his bench, and he stays asleep through a blanket, a warm mug and a rising series of increasingly creative attempts to wake him. His last order is still unfinished. Can you and your friends find out why the tune won’t stop, and finish his gift before the candlelit party?",
+  "premise": {
+    "who": "You and your friends gather in Hearthpine Village each Christmas Eve to trade handmade gifts and share supper. This year, Pip Alderwick is asleep at his workbench, his music box looping and his final toy orders unfinished.",
+    "stakes": "If the tune keeps playing and the orders stay unfinished, Pip’s promised gift may miss the candlelit gathering. The party can still be warm, but a little lopsidedness is no substitute for the present he meant to make.",
+    "goal": "Over five days, trace the stubborn lullaby, help bring Pip’s work to a finish, and make sure your friends’ Christmas gathering has its promised little gift."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#B9D8E8",
+    "accent": "#B84437",
+    "glow": "#FFD77A"
+  },
+  "meter": {
+    "name": "Gathering Cheer",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Jingle Clue",
+  "cluesNeeded": 8,
+  "roles": [
+    {
+      "id": "lantern-keeper",
+      "name": "Lantern Keeper",
+      "ability": "Once per day, ask the lantern for a free hint on any activity; its glow picks out one useful detail.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy spotting the important detail in a busy scene.",
+      "storyRole": "You’re the friend who spots the one useful detail in a busy, cocoa-steamed room. Your knack matters when the workshop is crowded with toys, tools, and clues."
+    },
+    {
+      "id": "village-listener",
+      "name": "Village Listener",
+      "ability": "Once per day, ask three extra questions of the village characters.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who love chatting with NPCs and collecting different viewpoints.",
+      "storyRole": "You’re the group’s cheerful question-asker, good at getting a second thought out of a shy neighbour or a snowman with a long story. Your knack matters as village viewpoints add context to the workshop’s puzzle."
+    },
+    {
+      "id": "cocoa-captain",
+      "name": "Cocoa Captain",
+      "ability": "Once per day, share a cosy cocoa break to restore 10 Gathering Cheer.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who like keeping the group’s spirits up.",
+      "storyRole": "You’re the friend who notices when the group needs a warm mug and a moment to regroup. Your knack matters across five chilly days of searching, listening, and helping Pip’s Christmas plans along."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who enjoy tracking evidence and comparing details.",
+      "storyRole": "You’re the group’s keeper of scribbles and snapshots, making sure a useful detail doesn’t vanish under a pile of mittens. Your knack matters as the friends compare what they learn."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Double the Gathering Cheer reward from one sequence, rhythm, or catch activity each day.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Players who find a groove and like turning teamwork into momentum.",
+      "storyRole": "You’re the friend who can find a shared rhythm, whether it’s a chime pattern or a well-timed bit of encouragement. Your knack matters when the music box’s tune becomes part of the day’s work."
+    },
+    {
+      "id": "workshop-scout",
+      "name": "Workshop Scout",
+      "ability": "Get 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔎",
+      "bestFor": "Players who like searching carefully and taking their time.",
+      "storyRole": "You’re the careful searcher who checks the corners before declaring the workbench tidy. Your knack matters in Pip’s toy-packed workshop, where small objects have a talent for hiding in plain sight."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pip-alderwick",
+      "name": "Pip Alderwick",
+      "title": "Head Toymaker",
+      "personality": "Kind, precise, and delighted by tiny mechanisms; currently deeply, stubbornly asleep. Keeps a pencil behind each ear and is always looking for the third.",
+      "speechStyle": "Awake: brisk workshop instructions, always ending with “measure twice, giggle once.” Asleep: muttered toy measurements. Sample (asleep): “…three-eighths of a whisker… left a bit… giggle once…”",
+      "knowledge": "He prepared a special star-bodied, ribbon-tailed toy for the gathering. He remembers winding his music box to test a tune, but not finishing the test. Once awake, he tells how his very first toy, a wooden duck, could only swim backwards, and he still has it.",
+      "secret": "Pip wound the music box while testing its new lullaby mechanism, then forgot to switch off its continuous-play setting. He fell asleep at his bench; he is not ill or bewitched.",
+      "knowsFromDay": 5,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "Pip Alderwick is Hearthpine’s head toymaker. When he’s awake he gives brisk workshop instructions and finishes every explanation with “measure twice, giggle once.” He keeps a pencil behind each ear and is forever hunting for a third.",
+      "wants": "He wants to finish his special toy for the Christmas gathering, though for now his workbench is winning the staring contest.",
+      "look": {
+        "kind": "human",
+        "primary": "#B66A45",
+        "secondary": "#386650",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Workshop Clock-Mender",
+      "personality": "Exacting but tender-hearted, with a soft spot for anything that ticks. Counts sheep aloud at bedtime, which is why she has never once fallen asleep to them.",
+      "speechStyle": "Counts things aloud, even compliments. Sample: “One excellent idea, two excellent mittens, three—no, four—excellent biscuits.”",
+      "knowledge": "The music box was running continuously when she passed the workshop. Its tune has a steady beat and a little chime pattern. She gossips that Pip once spent a whole week making a mouse-sized grandfather clock and then gave it to an actual mouse.",
+      "secret": "She borrowed Pip’s smallest brass key to mend a pocket clock and put it back in the wrong drawer; she worried the misplaced key made her look responsible.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Mara Bellweather mends the workshop’s clocks and counts everything out loud, compliments included: “One excellent idea, two excellent mittens.” She counts sheep out loud at bedtime too, which may be why she has never fallen asleep to them.",
+      "wants": "She wants the workshop’s little mechanisms and unfinished Christmas plans to be in good order.",
+      "look": {
+        "kind": "human",
+        "primary": "#557A91",
+        "secondary": "#E6C874",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tavi-reed",
+      "name": "Tavi Reed",
+      "title": "Ribbon-and-Trim Seller",
+      "personality": "Cheerful, theatrical, and incapable of leaving a bow unstraightened; has been known to fix the bows on strangers’ parcels in the street.",
+      "speechStyle": "Uses grand declarations for small things. Sample: “Behold! The magnificent spool! Behold—oh, that bow’s crooked. Hold everything.”",
+      "knowledge": "Pip’s final order calls for a round wooden body, a glowing star, and a bright ribbon. She saw those materials waiting on his workbench. She will tell anyone who listens that Crumpet’s directions are wonderful but always lead to the bakery.",
+      "secret": "She borrowed a length of red ribbon for the village lanterns and replaced it with blue ribbon; she feared Pip would notice the colour mismatch.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Tavi Reed sells ribbons and trim at the village market, and she cannot pass a crooked bow without straightening it, even when it’s on a total stranger’s parcel. She announces small discoveries grandly. “Behold! The magnificent spool!”",
+      "wants": "She wants the village lanterns and Pip’s gift to look their festive best, with no bow left crooked.",
+      "look": {
+        "kind": "human",
+        "primary": "#9D403B",
+        "secondary": "#E9B94F",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "title": "Forest Path-Keeper",
+      "personality": "Quietly observant, fond of birds, and amused by village fuss. Can tell who walked past by their footprints, and does, unasked.",
+      "speechStyle": "Says little, then one startlingly helpful observation. Sample: “Fox. Dawn. Not hungry.” … “The snow remembers every boot.”",
+      "knowledge": "No one carried Pip out of the workshop. The pawprints and bootprints outside show only ordinary comings and goings.",
+      "secret": "She moved a lantern away from a low branch to protect a nest, changing the shadows outside the workshop window and making the scene look suspicious.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Juniper keeps the forest paths around Hearthpine and watches the birds. She hardly says a word, and then comes out with a sharp one, like “The snow remembers every boot.” She can tell who walked past from their footprints, and tells you whether you asked or not.",
+      "wants": "She wants the paths to stay safe for Christmas visitors and the forest’s quieter neighbours to be left in peace.",
+      "look": {
+        "kind": "human",
+        "primary": "#486A4A",
+        "secondary": "#D6C49A",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "crumpet",
+      "name": "Crumpet",
+      "title": "Market Square Snowman",
+      "personality": "A friendly snowman who loves gossip, warm hats, and being asked for directions; his carrot nose drifts while he points, so every route ends somewhere slightly unexpected.",
+      "speechStyle": "Begins every story with “I may be made of snow, but I have a warm heart…” Sample: “I may be made of snow, but I have a warm heart… which reminds me of the time the baker’s goat ate a lantern…”",
+      "knowledge": "He saw a little lantern glowing in Pip’s workshop long after the other windows went dark. He heard the same lullaby repeating. He has a lot of market gossip, including Tavi’s long feud with a particularly crooked wreath on the bakery door.",
+      "secret": "He borrowed a top hat from the market display and tried to return it before anyone noticed. His story changes because he is embarrassed, not because he caused the nap.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Crumpet is the snowman in Market Square, and he loves gossip, warm hats and being asked the way. His carrot nose drifts as he points, so his directions tend to end somewhere unexpected. Every story begins “I may be made of snow, but I have a warm heart…”",
+      "wants": "He wants a merry Christmas square, a good warm hat, and an audience for his excellent directions.",
+      "look": {
+        "kind": "snowman",
+        "primary": "#F3F5F1",
+        "secondary": "#6487A8",
+        "accessory": "top-hat"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Mug Swapper",
+    "pranks": [
+      "Swap two players’ cocoa mugs, leaving a tiny paper moustache on each handle.",
+      "Place a harmless jingle bell in a mitten so it rings whenever someone cheers.",
+      "Rename one shared-board clue with a silly nickname, then restore its true label before voting."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Workshop That Wouldn’t Wake",
+      "zone": "cottage",
+      "locationName": "Pip’s Cedar-Scented Workshop",
+      "ambience": "morning",
+      "event": "The workshop windows are lace-edged with frost, and a kettle sighs beside a mug gone lukewarm. Pip is asleep at his bench, cheek resting on a curl of cedar shaving, while a tiny lantern still glows beside an unfinished toy. His blanket has slipped to the floor; the music box on the shelf plays the same four notes again and again.",
+      "goal": "Search Pip’s cedar-scented workshop, learn what was left unfinished, and decide where to investigate next.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "A Bench Full of Clues",
+          "kind": "hidden",
+          "story": "Pip’s workbench is a merry jumble of gears, toys, warm mittens, and half-written orders. Find the named objects before a drift of fresh snow blows in through the cracked window.",
+          "instructions": "Search the cluttered workshop scene and select the listed objects. The team wins by finding at least 7 of the 10 items.",
+          "winText": "Find 7 or more listed objects to uncover the order note beneath the blanket.",
+          "scale2": "For 2 players, highlight one item after 30 seconds and allow a longer search timer.",
+          "scale6": "For 6 players, split into two search teams and find 9 of the 10 objects before the shorter timer ends.",
+          "meterReward": 10,
+          "why": "Pip’s cluttered bench may hold the order and workshop details your friends need to understand his unfinished Christmas work.",
+          "data": {
+            "room": "A cedar-paneled toy workshop with a frosted window, cocoa steam curling from a mug, a swaying lantern, and toys stacked almost to the ceiling.",
+            "items": [
+              {
+                "name": "Pip’s tiny lantern",
+                "asset": "lantern"
+              },
+              {
+                "name": "The unfinished teddy",
+                "asset": "teddy"
+              },
+              {
+                "name": "A brass key",
+                "asset": "key"
+              },
+              {
+                "name": "The red ribbon spool",
+                "asset": "ribbon"
+              },
+              {
+                "name": "A folded order note",
+                "asset": "note"
+              },
+              {
+                "name": "The little music box",
+                "asset": "snowglobe"
+              },
+              {
+                "name": "A wooden toy train",
+                "asset": "train"
+              },
+              {
+                "name": "A striped mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "A bright star piece",
+                "asset": "star"
+              },
+              {
+                "name": "Pip’s cocoa mug",
+                "asset": "mug"
+              }
+            ],
+            "required": 7
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Lantern Riddle",
+          "kind": "riddle",
+          "story": "A note tucked beneath Pip’s mug asks what is still shining while its keeper sleeps. Something casts a gold oval across the workbench, as if it is waiting to be named.",
+          "instructions": "Read the riddle together, then type the answer. Answers may use any accepted wording.",
+          "winText": "Name the light Pip left burning.",
+          "scale2": "For 2 players, show the first half of the hint after one guess.",
+          "scale6": "For 6 players, let each player propose one answer before the group locks in its choice.",
+          "meterReward": 7,
+          "why": "The glow beside Pip is a small bright landmark in a room full of toys, and its riddle offers a first shared observation.",
+          "data": {
+            "riddle": "My keeper’s asleep, but I still glow bright; I make a warm puddle in the middle of night. What am I?",
+            "answer": "lantern",
+            "accept": [
+              "lantern",
+              "the lantern",
+              "lamp",
+              "the lamp"
+            ],
+            "hint": "Look beside the sleepy toymaker: it gives light without making a sound."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Workbench Cipher",
+          "kind": "cipher",
+          "story": "A strip of paper is wedged beneath a brass gear. Its letters have been turned around by Pip’s favourite backwards-writing trick.",
+          "instructions": "Decode the reversed message and enter the words in their original order. The decoded note points to the next place to investigate.",
+          "winText": "Decode Pip’s backwards note.",
+          "scale2": "For 2 players, reveal that each word has been written backwards.",
+          "scale6": "For 6 players, split the note into two chunks and compare your decoded halves.",
+          "meterReward": 12,
+          "why": "Pip’s backwards-writing trick may point your group towards the source of the tune.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "CHECK THE MUSIC BOX",
+            "hint": "Pip wrote each word backwards; read every word from right to left, but keep the words in their places."
+          }
+        }
+      ],
+      "clue": "The lantern stayed lit, and Pip’s note says to check the music box. Nothing suggests he was carried away; he fell asleep at his own bench.",
+      "twist": "A gust rattles the frosted window. The music box gets just loud enough to hear from the corridor, and Pip murmurs, “Measure twice… giggle once…” and snores contentedly into a pile of toy buttons. Somewhere in the room, a clock that Mara wound that morning has started ticking in time with the lullaby.",
+      "vote": {
+        "question": "Where should the group investigate first tomorrow?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the tune to the workshop’s music-box nook",
+            "outcome": "The group marks the route from Pip’s bench to the shelf where the tune seems loudest.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara what she knows about the clockwork",
+            "outcome": "Mara promises to explain the music box’s little mechanism over breakfast.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Organise Pip’s toys by who looks sleepiest",
+            "outcome": "A plush bear is crowned “Most Likely to Nap”; it falls over during its acceptance speech.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Tune That Kept Going",
+      "zone": "market",
+      "locationName": "The Lantern-Lit Workshop Passage",
+      "ambience": "afternoon",
+      "event": "The music-box tune follows you from Pip’s workshop into a narrow passage lined with painted toy doors. Beyond its frosted panes, the market’s lanterns sway in the wind and the snow squeaks under every boot. Mara says she has heard the tune repeat without a pause, while Crumpet insists, “I may be made of snow, but I have a warm heart—and excellent ears!”",
+      "recap": "Pip was fast asleep at his bench with his cheek on a curl of cedar shaving, his little lantern still glowing and the music box playing the same four notes over and over. The friends searched the jumbled bench, named the light he left burning, and decoded his backwards note: check the music box.",
+      "goal": "Follow the repeating tune through the workshop passage and gather a clearer picture of the music box.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Find the Nook",
+          "kind": "route",
+          "story": "A trail of tiny brass notes and bootprints marks a route through the toy workshop’s snowy passage to the music-box nook. The path tiles have been jostled by a delivery cart.",
+          "instructions": "Rotate or slide tiles to link the workshop entrance to the music-box nook.",
+          "winText": "Connect the workshop entrance to the music-box nook.",
+          "scale2": "For 2 players, use a 4-by-4 board and show one correct path segment.",
+          "scale6": "For 6 players, use a 5-by-5 board and split into teams to solve separate sections before joining them.",
+          "meterReward": 12,
+          "why": "The narrow passage is the route from Pip’s bench towards the place where the music-box tune sounds clearest.",
+          "data": {
+            "gridSize": 5,
+            "from": "Workshop entrance",
+            "to": "Music-box nook"
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Tune to Toy",
+          "kind": "match",
+          "story": "Pip left several little cards beside the music box, each describing a toy the tune might belong to. Match each sound clue to the toy whose shape and purpose fit it best.",
+          "instructions": "Drag each sound clue to its uniquely matching toy. The group wins by matching all six pairs.",
+          "winText": "Match all six clues to their correct toys.",
+          "scale2": "For 2 players, play with four pairs and show one example match.",
+          "scale6": "For 6 players, divide the six pairs among three pairs of players and compare answers.",
+          "meterReward": 10,
+          "why": "Matching the workshop sounds to their toys helps separate the music box’s looping tune from the village’s everyday clatter.",
+          "data": {
+            "theme": "Pip’s workshop sound clues",
+            "pairs": [
+              {
+                "a": "A soft wooden clatter on rails",
+                "b": "Toy train"
+              },
+              {
+                "a": "A gentle jingle when shaken",
+                "b": "Bell"
+              },
+              {
+                "a": "A plush friend with stitched paws",
+                "b": "Teddy"
+              },
+              {
+                "a": "A bright point for the top of a tree",
+                "b": "Star"
+              },
+              {
+                "a": "A warm glow in the dark",
+                "b": "Lantern"
+              },
+              {
+                "a": "A looping tune wound with a key",
+                "b": "Music box"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Count the Brass Keys",
+          "kind": "count",
+          "story": "A drawer has spilled across the nook, scattering toy buttons everywhere. Among them are the small brass keys that fit the music box; the buttons keep trying to sneak into the count.",
+          "instructions": "Count the brass music-box keys among the decoy buttons. Select the number you see in the scene.",
+          "winText": "Enter the number of brass music-box keys in the nook.",
+          "scale2": "For 2 players, allow a second look at the nook and pan the scene slowly.",
+          "scale6": "For 6 players, assign different areas of the nook to different players, then combine counts.",
+          "meterReward": 8,
+          "why": "The little brass keys belong to the music-box nook’s story, where a winding mechanism and a persistent tune draw attention.",
+          "data": {
+            "asset": "key",
+            "decoy": "button",
+            "question": "How many brass music-box keys are scattered through the nook?",
+            "answer": 8
+          }
+        }
+      ],
+      "clue": "The music box has a brass winding key and a continuous-play setting. The repeated tune is coming from that nook, not from Pip’s lantern or the ordinary workshop clocks.",
+      "twist": "Tavi produces a red ribbon from her sleeve and announces, “Behold! A ribbon of evidence!” It is only a ribbon, but Mara notices the music box’s tiny key has been turned almost all the way around.",
+      "vote": {
+        "question": "What should the group do with the music box next?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Study the tune and its chime pattern",
+            "outcome": "Mara taps the pattern on the shelf so everyone can listen closely tomorrow.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tavi to explain her missing ribbon",
+            "outcome": "Tavi admits she borrowed some trim for the village lanterns and promises to return the spool.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Give the music box a tiny pillow",
+            "outcome": "It keeps playing, now with an unnecessarily comfortable cushion.",
+            "meterDelta": -1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "A Tune With a Trick",
+      "zone": "tower",
+      "locationName": "The Bell-Tower Listening Loft",
+      "ambience": "dusk",
+      "event": "Mara carries the music box to the listening loft above the village clock, where its chimes are easier to hear against the hush of falling snow. The little tune circles back on itself, bright as icicles and stubborn as a boot stuck in slush. On a dusty diagram, you spot two tiny settings: “one play” and “again and again.”",
+      "recap": "The friends followed the tune down a passage of painted toy doors to the music-box nook, matched each sound to its toy and counted brass keys while toy buttons kept sneaking into the count. Tavi produced a “ribbon of evidence”, and Mara saw that the box’s tiny key had been wound almost all the way round.",
+      "goal": "Listen closely to the lullaby and learn what its chimes can tell you about the music box.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Tap the Lullaby",
+          "kind": "rhythm",
+          "story": "The tune’s steady beat echoes from the tower beams while the village bells answer from far below. Tap along so the group can feel where the notes fall.",
+          "instructions": "Tap in time with the named chant for at least 10 of its 12 beats. Listen for an even pulse rather than tapping as fast as possible.",
+          "winText": "Land on 10 or more of the 12 beats.",
+          "scale2": "For 2 players, require 8 accurate beats and slow the chant to 90 BPM.",
+          "scale6": "For 6 players, split into two groups that alternate tapping the beat; keep the full 12-beat target.",
+          "meterReward": 12,
+          "why": "Feeling the lullaby’s steady beat gives your group a common way to listen to the tune rather than merely hear it repeat.",
+          "data": {
+            "song": "Pip’s Four-Note Lullaby",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Repeat the Chimes",
+          "kind": "sequence",
+          "story": "Mara suspects the music box’s stopping pattern is hidden in the tune it repeats. She plays a growing series of chimes, then gives you the turn to echo it.",
+          "instructions": "Listen to each growing chime pattern and repeat it in the same order. Complete all five rounds to learn the box’s reset sequence.",
+          "winText": "Repeat the pattern through all five rounds.",
+          "scale2": "For 2 players, use four rounds and begin with a two-note pattern.",
+          "scale6": "For 6 players, have each player repeat one round in turn; one missed note means the group retries that round.",
+          "meterReward": 16,
+          "why": "Mara’s chime exercise lets the friends study the music box’s pattern together before they approach its mechanism.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Workshop Fact Check",
+          "kind": "quiz",
+          "story": "The loft’s chalkboard holds the details gathered so far: the lit lantern, the brass key, the looping tune, and Tavi’s borrowed trim. Test the group’s deductions before touching the mechanism.",
+          "instructions": "Answer the four multiple-choice questions using the clues and NPC conversations. The group passes with at least three correct answers.",
+          "winText": "Answer at least 3 of the 4 questions correctly.",
+          "scale2": "For 2 players, use three questions and pass with two correct.",
+          "scale6": "For 6 players, divide into two teams; each team must agree on every answer before revealing it.",
+          "meterReward": 10,
+          "why": "The loft’s chalkboard gathers details from the friends’ investigation so far and helps them check that they are following the right thread.",
+          "data": {
+            "questions": [
+              {
+                "q": "Where did you first find Pip?",
+                "options": [
+                  "At his own workbench",
+                  "Beside the frozen lake",
+                  "In the market square",
+                  "At the top of the clock tower"
+                ],
+                "answer": 0,
+                "explain": "Pip was asleep at his bench in the cedar-scented workshop."
+              },
+              {
+                "q": "What was still shining beside him?",
+                "options": [
+                  "A snowglobe",
+                  "A lantern",
+                  "A pocket clock",
+                  "A candle in the window"
+                ],
+                "answer": 1,
+                "explain": "The tiny lantern stayed lit beside Pip’s unfinished toy."
+              },
+              {
+                "q": "What made the music box keep playing?",
+                "options": [
+                  "A ribbon caught in its gears",
+                  "A snowflake inside the keyhole",
+                  "Its continuous-play setting",
+                  "A bird singing at the window"
+                ],
+                "answer": 2,
+                "explain": "The diagram shows both a one-play setting and a continuous-play setting."
+              },
+              {
+                "q": "What did Tavi pull from her sleeve and announce as “evidence”?",
+                "options": [
+                  "A brass key",
+                  "A red ribbon",
+                  "A toy train",
+                  "A cocoa mug"
+                ],
+                "answer": 1,
+                "explain": "Tavi produced a red ribbon from her sleeve — borrowed trim, not evidence."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "The tune is a lullaby, and the music box was set to play it again and again. Pip wound it during a test; the steady tune likely lulled him to sleep.",
+      "twist": "The music box clicks at the end of the reset pattern but does not stop; its tiny spring is still wound tight. The lullaby falters for a moment, and Pip turns over in his sleep to face the wall.",
+      "vote": {
+        "question": "How should the group try to stop the tune?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Use the learned chime pattern to reset it carefully",
+            "outcome": "Mara prepares to guide the group through the reset sequence tomorrow.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip’s order notes what he planned next",
+            "outcome": "The team finds a tidy stack of unfinished toy orders waiting for morning.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Sing louder than the music box",
+            "outcome": "The box wins the singing contest, but Crumpet gives everyone a participation snowflake.",
+            "meterDelta": 0
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Orders on the Bench",
+      "zone": "hall",
+      "locationName": "The Village Crafting Hall",
+      "ambience": "afternoon",
+      "event": "With Mara’s help, the team plays the reset pattern and the music box finally falls silent with a polite little click. Pip still sleeps, but his snoring immediately becomes the loudest sound in the village. His order book reveals a queue of unfinished toys and one final gift: a round little companion with a shining star and a ribbon, promised for tonight’s gathering.",
+      "recap": "Up in the listening loft the friends tapped out the lullaby, echoed Mara’s chimes and checked every clue on the chalkboard. The tune is a lullaby on an “again and again” setting. The reset pattern clicked but didn’t quite stop it, and Pip rolled over to face the wall.",
+      "goal": "Use Pip’s order notes to organise the work and prepare the promised toy for the gathering.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Orders in the Right Order",
+          "kind": "sort",
+          "story": "Pip’s order book gives the exact workshop steps for the toy deliveries, but the loose cards have been shuffled by a draft. Put the steps back in the order the note describes.",
+          "instructions": "Order Pip’s steps: prepare the wooden body, add the soft covering, attach the star, tie the ribbon, place it in the present.",
+          "winText": "Put all five crafting steps in the stated order.",
+          "scale2": "For 2 players, use four steps and show the first step.",
+          "scale6": "For 6 players, each player takes a step card; the team must line up the complete sequence before the shorter timer ends.",
+          "meterReward": 12,
+          "why": "The order book’s shuffled steps need sorting so the friends can follow Pip’s own plan for the unfinished toys.",
+          "data": {
+            "prompt": "Pip’s note states the order plainly: prepare the wooden body first, add the soft covering second, attach the star third, tie on the ribbon fourth, and place the finished toy in its present last.",
+            "items": [
+              "Prepare the wooden body",
+              "Add the soft covering",
+              "Attach the star",
+              "Tie on the ribbon",
+              "Place it in its present"
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw Pip’s Promised Toy",
+          "kind": "sketch",
+          "story": "The final order has a sketchy description but no finished picture. Help Pip by drawing the toy he promised, including the details recorded in his order book.",
+          "instructions": "Draw a round-bodied toy with a glowing star and a ribbon. The group succeeds when the drawing includes all three listed features.",
+          "winText": "Include a round body, a glowing star, and a ribbon.",
+          "scale2": "For 2 players, accept any two of the three features.",
+          "scale6": "For 6 players, take turns adding one feature each; the final drawing must show all three.",
+          "meterReward": 10,
+          "why": "Pip’s final order lacks a finished picture, so a shared sketch can make its description tangible for the makers.",
+          "data": {
+            "subject": "Pip’s promised little star-bear toy",
+            "features": [
+              "Round body",
+              "Glowing star",
+              "Ribbon tied around it"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Pick the Right Materials",
+          "kind": "mix",
+          "story": "The order book’s recipe is written in Pip’s brisk workshop shorthand. Read the clue, then choose only the materials the recipe actually calls for.",
+          "instructions": "Select the three ingredients named by the clue from the six choices. The team wins by selecting exactly those three and no decoys.",
+          "winText": "Choose only the materials Pip’s order calls for.",
+          "scale2": "For 2 players, show four choices, including all three correct ingredients.",
+          "scale6": "For 6 players, split into teams and have each team justify its three choices from the clue.",
+          "meterReward": 14,
+          "why": "The order’s recipe tells the group which materials belong in Pip’s promised toy and which can stay on the shelf.",
+          "data": {
+            "prompt": "Choose the round wooden body, the shining star for its middle, and the ribbon to tie around it. Leave the other tempting workshop supplies on the shelf.",
+            "clue": "Pip’s order says: “One round wooden body, one shining star, one ribbon to tie it all together.”",
+            "ingredients": [
+              {
+                "name": "Round wooden body",
+                "asset": "button",
+                "correct": true
+              },
+              {
+                "name": "Shining star",
+                "asset": "star",
+                "correct": true
+              },
+              {
+                "name": "Ribbon",
+                "asset": "ribbon",
+                "correct": true
+              },
+              {
+                "name": "Brass key",
+                "asset": "key",
+                "correct": false
+              },
+              {
+                "name": "Cocoa mug",
+                "asset": "mug",
+                "correct": false
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        }
+      ],
+      "clue": "Pip’s orders confirm the final toy: a round body, a glowing star, and a ribbon. With the music box stopped, his sleep is ordinary and peaceful; the team can finish the order without accusing anyone of wrongdoing.",
+      "twist": "The last toy takes shape, though its ribbon bow is so enormous it tips over whenever someone says “behold.” Tavi solemnly calls this a design feature; Mara puts a small weight under its base.",
+      "vote": {
+        "question": "How should the group prepare the final toy for tonight’s gathering?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep the oversized bow; it makes the toy unmistakably Pip’s",
+            "outcome": "The toy’s bow earns its own place setting at the party.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Tuck the toy into a warm blanket beside Pip",
+            "outcome": "Pip smiles in his sleep and murmurs, “measure twice…”",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask Crumpet to wear the spare ribbon as a moustache",
+            "outcome": "Crumpet is delighted, though his new moustache keeps drooping.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Last Little Gift",
+      "zone": "cottage",
+      "locationName": "Pip’s Workshop Party Room",
+      "ambience": "aurora",
+      "event": "As green and rose-coloured aurora ripples over the frosted windows, Pip opens his eyes to find his friends gathered around a finished toy and a very large bow. He looks from the quiet music box to the completed order, then laughs: the lullaby setting had done exactly what its name promised. By evening, the workshop is warm with cocoa steam, lantern glow, and the happy clatter of friends celebrating together.",
+      "recap": "In the crafting hall the music box finally went quiet with a polite little click, and Pip’s snoring promptly became the loudest sound in the village. The friends sorted his shuffled order cards, drew the promised toy and chose its materials. It has a bow so enormous that it topples over whenever someone says “behold.”",
+      "goal": "Bring the finished gift to Pip and celebrate your friends’ work together at the workshop party.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Through the Toyroom Maze",
+          "kind": "maze",
+          "story": "Pip’s final gift is ready, but a tower of neatly stacked presents has turned the workshop floor into a maze. Guide your team to the finished star-bear toy so it can be carried to Pip.",
+          "instructions": "Walk the maze from the workshop door to the finished toy. Reach the target without getting stuck behind the stacked toy crates.",
+          "winText": "Reach the finished star-bear toy at the maze’s goal.",
+          "scale2": "For 2 players, use a 7-by-7 maze and reveal one safe turn.",
+          "scale6": "For 6 players, use an 11-by-11 maze and let different players guide each stretch of the route.",
+          "meterReward": 14,
+          "why": "A maze of stacked presents stands between the group and the finished toy, making the last workshop errand part of the celebration.",
+          "data": {
+            "size": 9,
+            "goalName": "Finished star-bear toy",
+            "goalAsset": "teddy"
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "A Toast for Pip",
+          "kind": "pitch",
+          "story": "Pip is awake, the final toy is ready, and the gathering is beginning. Write him a cheerful little thank-you that celebrates teamwork, friendship, and the gift you finished together.",
+          "instructions": "Write a short toast or poem for Pip using at least 10 words. Mention the team’s help and the finished toy.",
+          "winText": "Write at least 10 words that thank Pip or celebrate the team’s help and finished toy.",
+          "scale2": "For 2 players, allow a five-word toast and let both players contribute one line.",
+          "scale6": "For 6 players, have each player add one phrase, then read the shared toast aloud.",
+          "meterReward": 10,
+          "why": "Pip’s gift is ready, and a cheerful toast gives the friends a chance to thank him together at the gathering.",
+          "data": {
+            "prompt": "Write Pip a cheerful wake-up thank-you that celebrates your friends’ help and the finished star-bear toy.",
+            "criteria": "Warm, festive tone; mentions the group helping Pip; celebrates the completed toy or Christmas gathering.",
+            "minWords": 10
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Sleepy Story",
+          "kind": "fib",
+          "story": "At the party, the friends compare what they saw: the lantern-lit workshop, the repeating tune, the reset pattern, and Pip waking beside his finished order. One account does not fit the clues.",
+          "instructions": "Read the four accounts and identify the single false statement using the clues from earlier days. Exactly one account is a lie.",
+          "winText": "Choose the account that contradicts the earlier clues.",
+          "scale2": "For 2 players, remove one true account and give the group a reminder that Pip was found at his bench.",
+          "scale6": "For 6 players, split into teams, each citing one earlier clue before voting on the false account.",
+          "meterReward": 16,
+          "why": "The party stories put the friends’ recollections side by side, giving the day a final chance to reflect on what they learned.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pip Alderwick",
+                "statement": "I was found asleep at my own workbench, and my little lantern was still glowing.",
+                "isLie": false
+              },
+              {
+                "name": "Mara Bellweather",
+                "statement": "The music box had a setting that made its lullaby play again and again.",
+                "isLie": false
+              },
+              {
+                "name": "Tavi Reed",
+                "statement": "The final order called for a round body, a shining star, and a ribbon.",
+                "isLie": false
+              },
+              {
+                "name": "Crumpet",
+                "statement": "Pip was found beside the frozen lake, and the music box was silent all night.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Crumpet’s account is the lie: the friends found Pip asleep at his workbench on Day 1, and the music box played continuously until the group reset it on Day 4. Pip had simply wound the lullaby on its repeat setting while testing it, then dozed off. No one harmed or tricked him; his friends stopped the tune and finished his last order together."
+          }
+        }
+      ],
+      "clue": "The mystery is solved: Pip set his music box to repeat while testing its lullaby, then fell asleep to the tune. His friends stopped the box, completed his promised star-bear, and woke him to a celebration.",
+      "twist": "Pip wipes his eyes, picks up the finished star-bear and reads out the order card tied to its ribbon, which nobody had thought to turn over: “For my friends, who always help me finish things.” You have spent five days making your own present. Then Pip gives every one of you a tiny wooden bell for next year’s gift swap. Crumpet’s borrowed top hat falls off during the toast and there is a ribbon bow tied underneath it, which Tavi immediately straightens.",
+      "vote": {
+        "question": "How should the friends celebrate the finished toy and the mystery solved?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Share cocoa and take turns telling a favourite Pip story",
+            "outcome": "Warm mugs pass from hand to hand as Pip’s best workshop mishaps are retold.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Hold a tiny parade around the workshop",
+            "outcome": "The toy leads the parade, followed by six friends and one snowman with a drooping moustache.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Give the oversized bow its own toast",
+            "outcome": "The bow receives a standing ovation and falls over during the applause.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "The friends stop Pip’s looping lullaby, finish the star-bear, which turns out to be for them, and celebrate together in the lantern-lit workshop. Pip wakes rested and grateful, and adds a new line to his order book in very large letters: “NEXT YEAR, CHECK THE REPEAT SETTING.”",
+    "softLoseText": "The party still happens, and Pip wakes to find his friends round him and plenty of cocoa waiting. The last toy is a little lopsided and its ribbon is ridiculously large, but everyone agrees it looks made with love. Pip says that is the only measurement that counts."
+  },
+  "rewards": [
+    "Cedar-and-cocoa workshop room decoration",
+    "Oversized ribbon bow backpack charm",
+    "Pip’s tiny lantern shoulder companion",
+    "Four-note lullaby music-box emote",
+    "Star-bear toy display for the shared clubhouse"
+  ]
+}

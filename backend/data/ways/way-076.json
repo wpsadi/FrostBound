@@ -1,0 +1,833 @@
+{
+  "id": 76,
+  "title": "The Eclipse on Christmas Eve",
+  "theme": "dark",
+  "tagline": "A vanished host, a moon caught on a hook, and a band of friends who refuse to let a little cosmic gloom spoil Christmas.",
+  "setting": {
+    "name": "Gloamglass Village",
+    "description": "A snug mountain village where friends gather each Christmas around the observatory’s great brass telescope. Frost feathers the windowpanes, market lanterns sway in the fog, and the frozen lake reflects a sky that seems to be holding its breath."
+  },
+  "hook": "On the first night of the village’s Christmas gathering, astronomer Elian Voss spots an eclipse sliding across the Christmas star—and a silver hook glinting inside the moon’s shadow. Before anyone can ask what it means, the village host, Mara Bellweather, vanishes from the observatory, leaving only her warm mug and a ring of frost shaped like a key. The friends discover that someone has anchored the moon’s shadow to the sky; if they cannot undo the enchantment, the village will remain wrapped in eerie twilight and Mara will stay trapped in a mirror until Christmas Eve ends. The culprit is not a monster but a frightened, brilliant friend whose lonely plan has gone much too far.",
+  "premise": {
+    "who": "You and your friends are spending Christmas together in Gloamglass Village, where the annual gathering begins beneath the Frostglass Observatory’s great brass telescope. Then the Christmas star dims, the host vanishes, and the cosy celebration gets a decidedly cosmic chill.",
+    "stakes": "If the enchantment holds, Gloamglass will stay wrapped in eerie twilight and Mara will remain trapped until Christmas Eve ends. The village’s Christmas gathering—and the friends who came to share it—are counting on you.",
+    "goal": "Across five days, explore the observatory, market, pines, tower, and frozen lake to gather Starshards and understand the enchantment. Work together to restore the sky and bring everyone back to the Christmas celebration."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#10182F",
+    "accent": "#6651A3",
+    "glow": "#74F2D3"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Starshards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once per day, ask the old observatory lantern for a free hint on any activity; its flame briefly illuminates the detail you need.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Players who enjoy solving puzzles and keeping the group moving.",
+      "storyRole": "You're the one who notices what candlelight chooses to reveal, and your friends trust your patient eye when a puzzle feels foggier than the observatory windows. That knack matters when small details are easy to miss."
+    },
+    {
+      "id": "market-listener",
+      "name": "Market Listener",
+      "ability": "Once per day, your easy manner earns the group three extra questions for NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Players who love talking to characters and comparing stories.",
+      "storyRole": "You're the easy conversationalist in your friend group, good at making a stall-side chat feel like a friendly invitation rather than an interrogation. That knack matters when the village’s people have pieces of the story."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth Keeper",
+      "ability": "Once per day, call a cosy or brave break: share cocoa, steady one another, and restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Players who look after the group and enjoy a little roleplay.",
+      "storyRole": "You're the friend who remembers the cocoa and notices when everyone needs a moment to breathe. In a village growing strangely dim, your warmth helps the group keep its nerve and stay close."
+    },
+    {
+      "id": "clue-curator",
+      "name": "Clue Curator",
+      "ability": "Pin a private note or photo of any clue to the shared board so everyone can study it later.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who notice details and like keeping the investigation organised.",
+      "storyRole": "You're the detail-minded friend who saves the little things—a sketch, a note, a curious mark—before they vanish into the shuffle. That knack matters when the investigation crosses several chilly corners of the village."
+    },
+    {
+      "id": "starstepper",
+      "name": "Starstepper",
+      "ability": "Once per day, double the Hearthlight reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "✨",
+      "bestFor": "Players who enjoy timing, patterns, and lively challenges.",
+      "storyRole": "You're the rhythm-finder in your group, happy to tap a mitten on the table until everyone catches the beat. That knack matters when patterns, chimes, and shared timing bring friends into step."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Once per day, gain 20% more time on a timed activity and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🔍",
+      "bestFor": "Players who like exploring carefully and spotting tucked-away details.",
+      "storyRole": "You're the careful explorer who spots what is tucked behind a snow-dusted shelf or lost in the lantern haze. That knack matters when the village’s most useful details are easy to overlook."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "elian-voss",
+      "name": "Elian Voss",
+      "title": "Village Astronomer",
+      "personality": "Brilliant, absent-minded, and genuinely kind; apologises to furniture after bumping into it.",
+      "speechStyle": "Measured, starry metaphors, followed by a sheepish “Ah—where was I?”",
+      "knowledge": "He saw the eclipse begin early and recorded a silver hook inside the moon’s shadow. His telescope lens was cracked from the inside, as if the shadow had pressed against it.",
+      "secret": "He secretly uses the observatory’s speaking tube to send himself reminders, and one of them is still stuck in the tube.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Measured starry metaphors are Elian Voss’s specialty, though a sentence often ends with a sheepish “Ah—where was I?” You know the kind Village Astronomer from Christmas gatherings at the observatory.",
+      "wants": "This Christmas, Elian wants the friends to feel welcome beneath the village’s winter sky—and hopes his star notes will be useful.",
+      "look": {
+        "kind": "human",
+        "primary": "#273B69",
+        "secondary": "#D4C6F0",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "pella-thimblewick",
+      "name": "Pella Thimblewick",
+      "title": "Market Potion-Mixer",
+      "personality": "Cheerfully theatrical, practical beneath the flourishes, and incapable of whispering quietly.",
+      "speechStyle": "“A pinch of this, a dash of drama!” with occasional triumphant cackles.",
+      "knowledge": "A revealing potion shows that the silver hook is made of moon-iron, which is used in the old tower’s anchor fittings. She found moon-iron filings on a market scarf.",
+      "secret": "She has been testing a harmless potion that makes cocoa foam into tiny moustaches; she is embarrassed because it works on everyone.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the Lantern-Low Christmas Market, Pella Thimblewick can turn a potion recipe into a performance: “A pinch of this, a dash of drama!” The Market Potion-Mixer’s stall bubbles, fizzes, and occasionally sneezes.",
+      "wants": "Pella wants her Christmas-market mixtures to delight the village, preferably without anyone mistaking a flourish for a safety instruction.",
+      "look": {
+        "kind": "human",
+        "primary": "#A64C73",
+        "secondary": "#E7B96D",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "nim-vale",
+      "name": "Nim Vale",
+      "title": "Chartmaker and Bell-Ringer",
+      "personality": "Precise, dryly funny, and more comfortable with maps than company.",
+      "speechStyle": "Short sentences. Long pauses. “The map is less dramatic than the people.”",
+      "knowledge": "The old star-chart points to the crooked pine as the hidden approach to the tower. The chart also records that the anchor can be released by turning its crescent key counterclockwise.",
+      "secret": "Nim has been practising a solo Christmas bell performance and pretends the nightly chimes are “checking the weather.”",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Nim Vale prefers a clear chart to a long conversation, and dryly notes, “The map is less dramatic than the people.” The Chartmaker and Bell-Ringer has mapped every lane in the village, twice.",
+      "wants": "Nim wants the winter routes and village chimes in good order before the Christmas gathering gets under way.",
+      "look": {
+        "kind": "elf",
+        "primary": "#3A6A63",
+        "secondary": "#D7D9E8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "title": "The Observatory Raven",
+      "personality": "A clever, shiny-object enthusiast who is fond of people but will absolutely steal a button.",
+      "speechStyle": "“Caw. Obviously.” Mimics the last word anyone says when pleased.",
+      "knowledge": "Bramble saw a cloaked figure carrying a moon-iron key towards the tower. The figure’s scarf had a silver bell sewn to one end.",
+      "secret": "The raven has been collecting every loose button in the village and hiding them in Elian’s telescope hood.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "The Observatory Raven is fond of people, shiny things, and the occasional button theft; “Caw. Obviously,” is a complete conversation by Bramble’s standards. Elian’s telescope cap has gone missing four times this winter.",
+      "wants": "Bramble wants a bright, busy Christmas with plenty of company—and perhaps one or two interesting objects to admire.",
+      "look": {
+        "kind": "animal",
+        "primary": "#242538",
+        "secondary": "#A9E8DF",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "orrin-pike",
+      "name": "Orrin Pike",
+      "title": "Keeper of the Old Tower",
+      "personality": "Gruffly helpful, secretly sentimental, and always trying to repair something with the wrong tool.",
+      "speechStyle": "Practical advice, grumbles, then a surprising bit of poetry.",
+      "knowledge": "The moon-anchor chamber lies above the spiral stair. Its mechanism was built to guide the moon’s shadow away from the village, but someone reversed it. A cracked mirror can hold a person in a harmless, dreamlike stillness until the anchor is released.",
+      "secret": "He has been secretly knitting tiny scarves for the village’s carved wooden toys; one is currently stuck on his wrench.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "Orrin Pike grumbles over repairs, then surprises you with a scrap of poetry; he is rarely without a tool, even if it is the wrong one. You know the Keeper of the Old Tower through the village’s Christmas gathering.",
+      "wants": "Orrin wants the old tower in working order and the friends safely enjoying Christmas, preferably without another repair job.",
+      "look": {
+        "kind": "human",
+        "primary": "#5A465D",
+        "secondary": "#D68F62",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "mara-bellweather",
+      "name": "Mara Bellweather",
+      "title": "Christmas Gathering Host",
+      "personality": "Warm, inventive, and determined that nobody should spend the holiday alone.",
+      "speechStyle": "Bright questions, gentle teasing, and a habit of calling everyone “dear comet.”",
+      "knowledge": "She is trapped in the moon-anchor’s mirror enchantment. Her notes reveal the spell was made by a lonely friend who wanted the village to stay together under one long, unforgettable night.",
+      "secret": "Mara had planned a surprise midnight lantern picnic for the friends, and the picnic basket is still waiting under the frozen lake’s warming hut.",
+      "knowsFromDay": 5,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Mara Bellweather greets people with bright questions, gentle teasing, and the affectionate “dear comet.” As Christmas Gathering Host, she has brought you all together in Gloamglass Village.",
+      "wants": "Mara wants nobody to spend Christmas alone and hopes the village gathering gives every friend a place at the table.",
+      "look": {
+        "kind": "human",
+        "primary": "#C15C6A",
+        "secondary": "#F2D993",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jinglefox",
+    "pranks": [
+      "Moves one cocoa mug a handspan to the left, then leaves a tiny paper sign reading “Mug migration.”",
+      "Adds a felt moustache to a wooden nutcracker and insists it has “always had excellent grooming.”",
+      "Ties a bright ribbon around a lantern so it sways like it is dancing to the bell practice.",
+      "Leaves a trail of harmless paper snowflakes that ends at the prankster’s own boots."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Shadow in the Telescope",
+      "zone": "tower",
+      "locationName": "The Frostglass Observatory",
+      "ambience": "night",
+      "event": "The observatory dome groans open beneath a sky the colour of ink, and the Christmas star dims as a black crescent creeps across it. Elian’s brass telescope gives a tiny, offended squeak; inside its cracked lens, a silver hook glimmers. Then Mara’s cocoa steams once, twice—and she vanishes, leaving a circle of frost on the floor and one mittened handprint on the glass.",
+      "goal": "Explore the Frostglass Observatory and gather what you need to understand the strange eclipse.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Astronomers’ Emergency Quiz",
+          "kind": "quiz",
+          "story": "Elian unrolls his star notes across the telescope table, where cocoa rings and frost crystals compete for space. He needs the friends to check what the village already knows before the eclipse deepens.",
+          "instructions": "Answer the four questions using Elian’s report and familiar Christmas-sky knowledge. Work together; each question has one best answer.",
+          "winText": "Pass at least three of the four questions to stabilise the observatory’s star map.",
+          "scale2": "With 2 players, Elian gives one gentle reminder before each question and allows unlimited discussion.",
+          "scale6": "With 6 players, split into two teams; each team answers two questions, then compare answers before locking them in.",
+          "meterReward": 8,
+          "why": "Elian’s star notes are the group’s first grounded account of what the observatory witnessed beneath the dimming sky.",
+          "data": {
+            "questions": [
+              {
+                "q": "What did Elian see inside the moon’s shadow?",
+                "options": [
+                  "A silver hook",
+                  "A green lantern",
+                  "A flock of geese",
+                  "A cracked bell"
+                ],
+                "answer": 0,
+                "explain": "Elian’s report describes a silver hook glinting inside the shadow."
+              },
+              {
+                "q": "What happened to Mara when the eclipse began?",
+                "options": [
+                  "She ran to the market",
+                  "She vanished beside her cocoa",
+                  "She climbed onto the roof",
+                  "She fell asleep in a chair"
+                ],
+                "answer": 1,
+                "explain": "Her steaming cocoa and the frost-ring handprint were left behind."
+              },
+              {
+                "q": "What is an eclipse, in simple terms?",
+                "options": [
+                  "A cloud of snow",
+                  "One celestial body passing into another’s shadow",
+                  "A star turning off for winter",
+                  "The moon changing its name"
+                ],
+                "answer": 1,
+                "explain": "An eclipse happens when one body moves into another body’s shadow."
+              },
+              {
+                "q": "Which clue suggests the eclipse is being held in place rather than simply passing by?",
+                "options": [
+                  "The telescope squeaks",
+                  "The hook glints inside the shadow",
+                  "The cocoa is warm",
+                  "The dome is round"
+                ],
+                "answer": 1,
+                "explain": "A hook inside the shadow suggests something is anchoring it."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Shadow’s Name",
+          "kind": "riddle",
+          "story": "Elian points to the black crescent on his chart and recites an old observatory riddle. The answer should name the thing crossing the Christmas star, not the contraption holding it.",
+          "instructions": "Read the riddle, then type the answer. The group may discuss it aloud; spelling variants are accepted.",
+          "winText": "Name the thing crossing the Christmas star to reveal the next mark on Elian’s chart.",
+          "scale2": "With 2 players, Elian gives the hint immediately and allows an extra guess.",
+          "scale6": "With 6 players, each player offers one guess in turn; the group gets two full rounds of guesses.",
+          "meterReward": 6,
+          "why": "The observatory’s old riddle gives the friends a way to name the celestial event troubling Christmas night.",
+          "data": {
+            "riddle": "I borrow the moon, but I am not its face; I swallow a star, yet leave it in place. I cross without feet and make noon seem late. What am I, slipping through the sky’s gate?",
+            "answer": "eclipse",
+            "accept": [
+              "eclipse",
+              "the eclipse",
+              "an eclipse",
+              "lunar eclipse",
+              "solar eclipse",
+              "moon shadow",
+              "moon's shadow",
+              "shadow"
+            ],
+            "hint": "It is the name for a celestial body passing into another’s shadow."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Clutter of the Cosmos",
+          "kind": "hidden",
+          "story": "The observatory is a charming disaster: star atlases lean against a telescope, lantern light trembles in a brass kettle, and Bramble has apparently hidden a button collection in a boot. Search carefully for the objects that can explain the eclipse.",
+          "instructions": "Find the named objects in the clutter. No object is behind a locked door.",
+          "winText": "Find at least five of the six listed clues to earn the observatory’s first Starshard.",
+          "scale2": "With 2 players, the search timer is longer and the first two objects receive a soft glow after a short search.",
+          "scale6": "With 6 players, divide the room into three search pairs; there are extra decorative decoys and a slightly shorter timer.",
+          "meterReward": 10,
+          "why": "The telescope room’s clutter may hold the practical details needed to make sense of the observatory’s uneasy scene.",
+          "data": {
+            "room": "A domed observatory with a frost-laced window, brass telescope, scattered star charts, steaming cocoa, a curious raven, and shelves crowded with old instruments.",
+            "items": [
+              {
+                "name": "Cracked telescope lens",
+                "asset": "crystal"
+              },
+              {
+                "name": "Old moon map",
+                "asset": "map"
+              },
+              {
+                "name": "Silver hook charm",
+                "asset": "key"
+              },
+              {
+                "name": "Elian’s note",
+                "asset": "note"
+              },
+              {
+                "name": "Bramble’s shiny button",
+                "asset": "button"
+              },
+              {
+                "name": "Mara’s warm mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        }
+      ],
+      "clue": "A Starshard appears in the cracked lens. Its edge matches the silver hook on Elian’s chart, and the moon map marks a small iron fitting at the old tower.",
+      "twist": "A nearby mirror fogs from the inside. For a blink, Mara’s face appears on its other side; she taps twice, then the glass clouds over again. The friends are not alone in this mystery—and the eclipse is already moving faster than the astronomer predicted.",
+      "vote": {
+        "question": "How should the friends spend the rest of the night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Elian to keep watch over the telescope",
+            "outcome": "Elian makes a nest of blankets beside the brass instrument and promises to report every odd glimmer.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Search the observatory shelves together",
+            "outcome": "A cooperative rummage uncovers a useful moon-iron filing beneath an atlas.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Let Bramble run the investigation",
+            "outcome": "Bramble steals three buttons, returns one, and looks extremely pleased with the paperwork.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Market’s Little Lie",
+      "zone": "market",
+      "locationName": "The Lantern-Low Christmas Market",
+      "ambience": "fog",
+      "event": "At dawn, the market stalls are shut tight against the fog, but their painted gingerbread signs still smile through the frost. Pella’s potion kettle burbles purple while Bramble hops from awning to awning, dropping one moon-iron filing into a basket of cranberries. In the fogged glass of a closed bakery, the friends see Mara again—standing perfectly still, as if waiting behind a window that isn’t there.",
+      "recap": "At the observatory, the friends examined Elian’s star notes and searched the frost-laced room for clues. A Starshard appeared, and Mara’s face briefly showed in a fogged mirror.",
+      "goal": "Visit the Lantern-Low Christmas Market and compare its mixtures, finds, and witness accounts.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Potion of Revealing",
+          "kind": "mix",
+          "story": "Pella has copied a recipe from a market notebook, but the page is smudged with cranberry juice and theatrical flourishes. The potion must reveal moon-iron traces without making the whole market grow moustaches.",
+          "instructions": "Choose the ingredients that match Pella’s clue; the remaining items are tempting but wrong. Select the complete recipe together.",
+          "winText": "Choose the three ingredients named by the clue: frostberry, clear water, and moon-iron filings.",
+          "scale2": "With 2 players, the clue is read aloud twice and the ingredient tray has six options instead of eight.",
+          "scale6": "With 6 players, split into two teams to debate the recipe; the tray includes two extra decoys and a shorter selection timer.",
+          "meterReward": 12,
+          "why": "Pella’s market recipe offers a careful way to examine unusual traces without turning the whole stall into a potion mishap.",
+          "data": {
+            "prompt": "Pella’s note says: “Use one berry that grows pale in frost, plain water clear enough to see the kettle’s bottom, and a pinch of the metal that clings to the eclipse-hook. Never add sugar, candlewax, or anything that jingles.”",
+            "clue": "The correct ingredients are the frostberry, clear water, and moon-iron filings.",
+            "ingredients": [
+              {
+                "name": "Frostberry",
+                "asset": "berry",
+                "correct": true
+              },
+              {
+                "name": "Clear water",
+                "asset": "potion",
+                "correct": true
+              },
+              {
+                "name": "Moon-iron filings",
+                "asset": "shard",
+                "correct": true
+              },
+              {
+                "name": "Cinnamon sugar",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Candlewax",
+                "asset": "candle",
+                "correct": false
+              },
+              {
+                "name": "Jingle bell dust",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Glow-ember",
+                "asset": "ember",
+                "correct": false
+              },
+              {
+                "name": "Snowmelt syrup",
+                "asset": "snowflake",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Whose Tracks, Whose Trinkets?",
+          "kind": "match",
+          "story": "The potion glows over a jumble of market finds: tracks in flour, a silver bell, and a scarf with a familiar repair stitch. Pella recognises each one and names their likely owners—Bramble the raven, Mara, herself, Nim Vale the village’s chartmaker and bell-ringer, and Orrin Pike, keeper of the old tower, who is never without a tool—though she insists the bell is “not technically evidence until it has a dramatic entrance.”",
+          "instructions": "Drag each clue to the person or creature it uniquely matches using the NPC details you have learned. Every clue has one best match.",
+          "winText": "Correctly match at least four of the five clues to identify who carried the moon-iron towards the tower.",
+          "scale2": "With 2 players, show one matching pair as an example and allow unlimited time.",
+          "scale6": "With 6 players, split into three pairs; each pair solves a portion, then the group checks all matches together.",
+          "meterReward": 10,
+          "why": "Matching the market finds to familiar people helps the friends sort ordinary village belongings from meaningful details.",
+          "data": {
+            "theme": "Market clues and the people who left them",
+            "pairs": [
+              {
+                "a": "Raven-shaped flour tracks",
+                "b": "Bramble"
+              },
+              {
+                "a": "Moon-iron filings beside the potion stall",
+                "b": "Pella"
+              },
+              {
+                "a": "Bell stitched to the end of a wool scarf",
+                "b": "Nim"
+              },
+              {
+                "a": "Wrench with a tiny knitted scarf snagged on it",
+                "b": "Orrin"
+              },
+              {
+                "a": "Warm cocoa ring on a folded host’s note",
+                "b": "Mara"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "Three Witnesses and One Fib",
+          "kind": "fib",
+          "story": "The revealing potion makes three market witnesses’ shadows stretch across the stall wall. Their statements sound plausible—until the friends compare them with the clues already gathered.",
+          "instructions": "Read the three statements and identify the single lie. Exactly one statement contradicts the established evidence.",
+          "winText": "Expose the one statement that contradicts the market evidence.",
+          "scale2": "With 2 players, Pella points out that one detail must contradict the chart or a known character clue.",
+          "scale6": "With 6 players, each player votes privately first, then the group discusses the evidence before choosing.",
+          "meterReward": 12,
+          "why": "Comparing the witnesses’ words with what the group has already learned can keep a plausible story from leading them astray.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Pella Thimblewick",
+                "statement": "The potion revealed moon-iron filings in the market, and I found them beside my kettle.",
+                "isLie": false
+              },
+              {
+                "name": "Orrin Pike",
+                "statement": "I carried a wrench with a tiny knitted scarf snagged on it; that scarf is mine, unfortunately.",
+                "isLie": false
+              },
+              {
+                "name": "Nim Vale",
+                "statement": "The bell was sewn to a mitten, and my star-chart says the hidden approach begins at the frozen lake.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Nim’s statement is the lie. The bell was sewn to the end of a wool scarf, and the star-chart has not yet been read—but the evidence does not support Nim’s claimed lake route. The bell and scarf are a deliberate attempt to point suspicion towards Nim; the real clue is that someone used moon-iron to reach the old tower."
+          }
+        }
+      ],
+      "clue": "The potion reveals a thin trail of moon-iron filings leading from the market towards the woods. A silver bell is stitched to the end of a scarf, and the scarf bears a repair mark from the old tower workshop.",
+      "twist": "The mirror in the bakery window clears for three heartbeats. Mara presses her palm against the glass; behind her, an enormous moon-shaped gear turns slowly. Then she mouths one word—“Hurry”—and the fog closes like a curtain.",
+      "vote": {
+        "question": "Who should the friends trust with the market evidence?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Pella keep the recipe and filings",
+            "outcome": "Pella bottles the evidence safely and adds a label reading “Definitely Not Moustache Potion.”",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Bramble to carry the scarf to the woods",
+            "outcome": "Bramble delivers it, but returns wearing the bell as a hat.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Accuse Nim on the spot",
+            "outcome": "Nim calmly denies it; the awkward argument chills everyone’s spirits a little.",
+            "meterDelta": -4
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Chart in the Pines",
+      "zone": "forest",
+      "locationName": "The Star-Carved Clearing",
+      "ambience": "aurora",
+      "event": "The forest’s pines stand like a quiet audience, their branches stitched with blue-green aurora. Nim lays an old chart against the standing stones, where carved stars begin to glow in the same order as the night sky. Between the trees, a crooked pine leans over a narrow path—and from somewhere beyond it comes the unmistakable sound of a tower clock ticking backward.",
+      "recap": "At the market, the friends tested Pella’s recipe, compared clues, and weighed three witness statements. Mara appeared behind a bakery window and urged them to hurry before the fog closed in.",
+      "goal": "Follow the night’s chart through the pines and identify the route towards the old tower.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Redirect the Starlight",
+          "kind": "route",
+          "story": "The standing stones hold a network of frozen path-tiles that can carry starlight from the clearing to the hidden route. Nim says the chart is “not complicated,” which is how everyone knows it is complicated.",
+          "instructions": "Rotate or slide tiles to link the Star Cairn to the Crooked Pine. Follow the glowing line as it appears.",
+          "winText": "Connect the starlight from the Star Cairn to the Crooked Pine to reveal the tower’s direction.",
+          "scale2": "With 2 players, begin with two path tiles correctly aligned and allow extra time for rotations.",
+          "scale6": "With 6 players, split into three pairs to inspect separate sections; the grid has extra turns and a shorter timer.",
+          "meterReward": 14,
+          "why": "The standing stones’ frozen paths offer a way to follow the chart’s direction through the forest.",
+          "data": {
+            "gridSize": 5,
+            "from": "Star Cairn",
+            "to": "Crooked Pine"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Read the Night in Order",
+          "kind": "sort",
+          "story": "Nim’s chart has four star readings jumbled by a gust of enchanted wind. The notes say exactly how the stars appeared; putting them back in that order will reveal the bearing to the tower.",
+          "instructions": "Drag the readings into time order, earliest to latest, using the clock times printed on each.",
+          "winText": "Place all four readings in time order, from 8:00 PM through 11:00 PM.",
+          "scale2": "With 2 players, the first reading is already placed and there is no timer.",
+          "scale6": "With 6 players, each pair orders two readings, then the group combines them under a shorter timer.",
+          "meterReward": 9,
+          "why": "Putting the sky readings in order lets the friends see how the night unfolded over the clearing.",
+          "data": {
+            "prompt": "The chart records what the friends saw through the night. Put the readings in chronological order, from earliest to latest; the time is printed on each reading.",
+            "items": [
+              "8:00 PM — The Christmas star shines alone",
+              "9:00 PM — A silver hook appears beside the moon",
+              "10:00 PM — The shadow touches the Christmas star",
+              "11:00 PM — The crooked pine casts a path-shaped shadow"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "The Chart’s Short Message",
+          "kind": "cipher",
+          "story": "A strip of bark has been tucked into the standing stone’s smallest crack. Its letters look jumbled by frost, but Nim recognises the old atbash cipher: A trades places with Z, B with Y, and so on.",
+          "instructions": "Decode the message using atbash: replace each letter with its opposite in the alphabet (A↔Z, B↔Y, C↔X), then enter the decoded words.",
+          "winText": "Decode the two-word landmark name to find the hidden approach.",
+          "scale2": "With 2 players, Nim demonstrates A↔Z and gives an extra hint after the first attempt.",
+          "scale6": "With 6 players, split the alphabet between two teams; each decodes half the message before combining it.",
+          "meterReward": 12,
+          "why": "The bark message is an old-fashioned bit of chartmaker’s shorthand that can point the group towards its next landmark.",
+          "data": {
+            "cipherType": "atbash",
+            "plaintext": "CROOKED PINE",
+            "hint": "Use the opposite end of the alphabet: A becomes Z, B becomes Y, and so forth."
+          }
+        }
+      ],
+      "clue": "The chart confirms the hidden approach is the crooked pine. A second mark points beyond it to a wind-lashed tower; a small crescent beside the route means the anchor key turns counterclockwise.",
+      "twist": "At the crooked pine, the friends find a wooden toy-soldier standing in the snow. Its painted eyes blink once, and it says in a tiny squeak, “Not the one you’re looking for,” before tipping over into a perfectly harmless snowbank.",
+      "vote": {
+        "question": "How should the friends prepare for the tower climb?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow Nim’s chart exactly",
+            "outcome": "The route stays clear, and the group reaches the tower’s lower stair before the fog thickens.",
+            "meterDelta": 7
+          },
+          {
+            "id": "b",
+            "label": "Take Bramble’s shortcut",
+            "outcome": "It is a shortcut, technically; it loops past the same tree three times and produces a useful laugh.",
+            "meterDelta": -2
+          },
+          {
+            "id": "c",
+            "label": "Wait until the aurora brightens",
+            "outcome": "The friends share cocoa beneath the pines and recover their nerve, though the eclipse advances.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Moon-Anchor Chamber",
+      "zone": "tower",
+      "locationName": "The Windlash Tower",
+      "ambience": "blizzard",
+      "event": "The tower’s door opens onto a stairwell of blue stone, each step rimed with frost that glitters like sugar. High above, the moon-anchor turns with a slow, heavy clank, pulling the eclipse into place; in its mirror-bright heart, Mara floats safely in a silent, dreamlike room. Somewhere overhead, a voice calls, “I only wanted one night where everyone stayed,” then the wind swallows the words.",
+      "recap": "In the pines, the friends read Nim’s chart, traced the starlight route, and found a tiny toy-soldier with a very brief message. Their path led to the wind-lashed tower.",
+      "goal": "Search the Windlash Tower and find a safe way to reach the chamber at its heart.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Find the Crescent Key",
+          "kind": "dig",
+          "story": "Snow has blown through the tower’s broken windows and packed the lower landing with drifts. Orrin says the crescent key is buried here, along with harmless old tower clutter; mind the glassy ice patches.",
+          "instructions": "Tap snow tiles to find the crescent key and dodge buried hazards. Nearby tiles give clues.",
+          "winText": "Find the crescent key hidden in the snow to unlock the anchor chamber.",
+          "scale2": "With 2 players, use a 5×5 grid and fewer hazards, with a longer search timer.",
+          "scale6": "With 6 players, use the full grid and split into search pairs; hazards are more numerous but remain clearly marked by neighbouring clues.",
+          "meterReward": 12,
+          "why": "The tower landing’s deep drifts may conceal a key the friends need to move beyond its lower stair.",
+          "data": {
+            "gridSize": 5,
+            "treasure": "key",
+            "treasureName": "Crescent key",
+            "hazards": 5
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Draw the Moon Sigil",
+          "kind": "sketch",
+          "story": "A tower notebook shows a simple sigil used to keep the anchor stable: a crescent cradling three stars above a short horizontal line. The page is smudged with frost, cocoa, and what Orrin insists is “not a jam stain.”",
+          "instructions": "Sketch the moon sigil: a crescent curving around three stars, with a short line beneath.",
+          "winText": "Draw a crescent around three stars, with a short line beneath, to make the anchor’s markings glow.",
+          "scale2": "With 2 players, the reference sketch remains visible and the judge accepts a simple, clear outline.",
+          "scale6": "With 6 players, take turns adding one feature each; the timer is shorter, but the reference stays visible.",
+          "meterReward": 10,
+          "why": "The notebook’s moon sigil gives the group a chance to read and respond to the tower’s strange mechanism.",
+          "data": {
+            "subject": "The tower’s moon-anchor sigil",
+            "features": [
+              "A crescent moon shape",
+              "Three distinct stars",
+              "A short horizontal line beneath the stars",
+              "The crescent curves around or cradles the stars"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "The Shifting Tower Maze",
+          "kind": "maze",
+          "story": "The anchor chamber rearranges its corridors whenever the moon turns, making the stairwell feel like a very tall puzzle box. The crescent key warms in the friends’ hands, pointing towards the chamber where the moon-anchor’s mirror waits.",
+          "instructions": "Walk the shifting maze to the Moon-Anchor Chamber. Follow the glowing floor marks.",
+          "winText": "Reach the Moon-Anchor Chamber and turn the crescent key counterclockwise to begin releasing the shadow.",
+          "scale2": "With 2 players, use a smaller maze and show a faint trail for the first few turns.",
+          "scale6": "With 6 players, use the full maze; split into two navigation teams and switch the caller halfway through.",
+          "meterReward": 16,
+          "why": "The tower’s shifting corridors stand between the friends and the chamber they must reach.",
+          "data": {
+            "size": 9,
+            "goalName": "Moon-Anchor Chamber",
+            "goalAsset": "gear"
+          }
+        }
+      ],
+      "clue": "The chamber’s notes name the culprit: Nim Vale. Nim used the moon-iron fittings to reverse the anchor, hoping to keep the friends together under an endless Christmas night. The notes also say the mirror enchantment ends when the anchor is released and the eclipse is allowed to pass.",
+      "twist": "Nim steps from behind the anchor, bell-scarf in hand, looking less like a villain than someone who has just realised a very bad idea has become an enormous moon-shaped problem. “I wanted the evening to last,” Nim admits. “I didn’t mean to trap Mara. I’ll help undo it.”",
+      "vote": {
+        "question": "How should the friends handle Nim and the anchor?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Let Nim help turn the key",
+            "outcome": "Nim takes responsibility and joins the group, their steady hands helping align the crescent sigil.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ask Orrin to operate the anchor alone",
+            "outcome": "Orrin tries, but the mechanism is too large; he appreciates the backup and the apology.",
+            "meterDelta": 1
+          },
+          {
+            "id": "c",
+            "label": "Make Nim give a dramatic confession to Bramble",
+            "outcome": "Bramble listens solemnly, then mimics Nim’s apology in a tiny squeak; everyone laughs, and Nim stays to help.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Night the Stars Came Back",
+      "zone": "lake",
+      "locationName": "Stillwater Frozen Lake",
+      "ambience": "aurora",
+      "event": "Together, the friends turn the crescent key counterclockwise, and the moon-anchor gives a deep, relieved sigh. The eclipse slips away from the Christmas star; the mirror clears, and Mara tumbles gently into a pile of blankets with a startled “Did I miss the cocoa?” Across the lake, lanterns flare in celebration as Nim helps string the first lights for the party they nearly postponed.",
+      "recap": "At the tower, the friends made their way through the snow and shifting corridors, then reached the moon-anchor chamber. Nim came forward and offered to help put things right.",
+      "goal": "Gather beside Stillwater Frozen Lake and celebrate the returning stars with the whole village.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Village Christmas Chant",
+          "kind": "rhythm",
+          "story": "The friends gather on the lake beneath a sky newly stitched with stars. Pella’s chant is catchy, slightly off-key, and accompanied by a great deal of mitten flapping; its steady beat will guide the village’s lanterns into their welcome pattern.",
+          "instructions": "Tap along to the chant’s beat. Hit 10 of the 12 beats.",
+          "winText": "Hit at least 10 beats to send a clear lantern signal across the lake and confirm the sky is safe.",
+          "scale2": "With 2 players, use a slower practice count before the chant begins and allow one restart.",
+          "scale6": "With 6 players, split into two groups of three, alternating beats; the timer is shorter and the group must keep one shared rhythm.",
+          "meterReward": 14,
+          "why": "Pella’s Christmas chant gives the village a shared beat for welcoming friends back beneath the night sky.",
+          "data": {
+            "song": "Stars Around Our Table",
+            "beats": 12,
+            "required": 10,
+            "bpm": 92
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "Chimes of the Returning Stars",
+          "kind": "sequence",
+          "story": "Nim has arranged five chimes along the lake’s warming hut and says each note marks one star returning to the winter sky. Bramble insists on conducting from a lantern hook, which is not a recognised conducting platform.",
+          "instructions": "Listen to the growing pattern played on the chimes, then repeat it in the same order. Complete the rounds without losing the sequence.",
+          "winText": "Repeat all five growing patterns to confirm the eclipse has fully passed.",
+          "scale2": "With 2 players, begin with a two-note pattern and allow one replay per round.",
+          "scale6": "With 6 players, each player takes a turn repeating the next part of the pattern; the group gets one shared retry.",
+          "meterReward": 12,
+          "why": "The warming hut’s chimes let everyone listen together for the stars returning to their familiar places.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 5,
+            "startLength": 2
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Friends Who Stayed",
+          "kind": "pitch",
+          "story": "Mara opens the lantern picnic basket from beneath the warming hut: cocoa, gingerbread stars, and six napkins with everyone’s names on them. The friends have one last task before the celebration begins—a toast that makes room for the people who were frightened, the people who helped, and the person who needs a second chance.",
+          "instructions": "Write a toast of 10+ words: friendship, the restored stars, the village Christmas gathering, teamwork, and a hopeful welcome for Nim.",
+          "winText": "Share a toast that celebrates the friends’ teamwork and welcomes everyone back to the gathering.",
+          "scale2": "With 2 players, write the toast together and use a shorter minimum of 5 words.",
+          "scale6": "With 6 players, each player contributes one phrase; combine them into one toast before the shorter timer ends.",
+          "meterReward": 10,
+          "why": "Mara’s gathering deserves a toast that makes room for teamwork, a hopeful sky, and a friend returning to the celebration.",
+          "data": {
+            "prompt": "Write a warm Christmas toast for the friends who brought the stars back and saved the gathering.",
+            "criteria": "Reward a cheerful, inclusive toast that mentions friendship or teamwork, the returning stars or restored sky, and welcoming everyone—including Nim—back to celebrate. It should feel kind, festive, and specific.",
+            "minWords": 10
+          }
+        }
+      ],
+      "clue": "The final Starshard settles into the village star-chart. The complete record shows the eclipse was held by the moon-anchor, Nim’s frightened wish made the enchantment, and the friends’ teamwork released Mara and restored the night sky.",
+      "twist": "Mara lifts a gingerbread star in a toast, and Bramble steals the tiny paper napkin hat from Nim’s cocoa mug. Nim laughs—properly, loudly, and with both shoulders—and promises to help repair the anchor. The village bells ring; every lantern on the lake answers.",
+      "vote": {
+        "question": "What should the friends make the first toast to?",
+        "options": [
+          {
+            "id": "a",
+            "label": "To the friends who stayed together",
+            "outcome": "Mara raises her cocoa, and everyone’s lantern glows a little brighter.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "To Nim’s very long night of repairs",
+            "outcome": "Nim bows; Orrin hands over a wrench already wearing a tiny knitted scarf.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "To Bramble’s excellent hat collection",
+            "outcome": "Bramble caws, wearing a napkin as a crown, and the whole lake erupts in laughter.",
+            "meterDelta": 3
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight, the moon-anchor is safely reset, Mara is restored, Nim makes amends, and the friends celebrate Christmas together beneath a clear, star-bright sky. The gathering lasts until the cocoa is gone and Bramble has stolen exactly one more button.",
+    "softLoseText": "With less than 70 Hearthlight, the anchor still releases and everyone is restored, but the celebration starts late beneath a lingering ribbon of harmless fog. The friends warm up together, promise to repair the tower in daylight, and discover that even a delayed Christmas party can be a lovely one."
+  },
+  "rewards": [
+    "Frostglass Star Compass: a small keepsake that points towards the brightest friend in the group.",
+    "Moon-Anchor Lantern: a teal-glowing shoulder lantern with a tiny crescent charm.",
+    "Bramble’s Button Crown: a comically lopsided cosmetic hat made from harmless, shiny buttons.",
+    "Nim’s Bell-Scarf: a cosy scarf with one silver bell that jingles only when its wearer laughs."
+  ]
+}

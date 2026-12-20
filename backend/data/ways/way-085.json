@@ -1,0 +1,752 @@
+{
+  "id": 85,
+  "title": "The Stolen Shadows",
+  "theme": "dark",
+  "tagline": "Five candlelit days, one very peculiar collector, and a Christmas party that refuses to be dimmed.",
+  "setting": {
+    "name": "Gloamglass Village",
+    "description": "A snug mountain village where friends gather for Christmas in the old Bellwether Inn. On the longest, foggiest nights, lanternlight paints the snow blue and the clocktower chimes seem to come from just behind you."
+  },
+  "hook": "On the first morning of the village’s Christmas gathering, everyone wakes to find their shadows gone—and the colder they feel, the more the frost creeps across the inn’s windows. A visitor carrying a hooked lantern has been glimpsed at dusk, while shadowy figures shuffle between the pines without their owners. The friends trace the strange theft to the old clocktower, where a gallery holds every stolen silhouette. The collector is frightened and lonely, not cruel; before the fifth night’s party, the friends must discover what the shadows need in order to go home.",
+  "premise": {
+    "who": "You and your friends gather in Gloamglass Village for a Christmas celebration at the old Bellwether Inn, where lanternlight paints the snow blue and the clocktower seems to chime just behind you.",
+    "stakes": "With the shadows gone, the village feels colder and the frost is creeping across the inn windows. If you can’t help before the Christmas party, the gathering may be a very chilly affair—without even the usual shadows to sit beside.",
+    "goal": "Over five candlelit days, follow the strange shadowless trail through the village, learn what the missing silhouettes need, and bring everyone together for Christmas."
+  },
+  "cast": [
+    {
+      "name": "Neris",
+      "who": "The name embroidered on an old Christmas stocking that Mara hangs over the inn’s hearth every year, though nobody has claimed it for a very long time."
+    }
+  ],
+  "palette": {
+    "sky": "#11172F",
+    "accent": "#496B8A",
+    "glow": "#9BF4E8"
+  },
+  "meter": {
+    "name": "Hearthwarmth",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Glimmer Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, ask your lantern for a free hint on any activity; its glow settles into a useful shape.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a nudge before a puzzle gets foggy.",
+      "storyRole": "You’re the friend who trusts a lantern’s quiet glow when the fog makes every path look like a question mark. Your knack for noticing its hints helps the group keep moving."
+    },
+    {
+      "id": "market-moth",
+      "name": "Market Moth",
+      "ability": "Once per day, ask three extra questions of NPCs; gossip finds you like moths find a bright window.",
+      "abilityKind": "chatter",
+      "emoji": "🦋",
+      "bestFor": "Curious players who want to compare everyone’s stories.",
+      "storyRole": "You’re the curious friend who collects questions as readily as the market collects bells. When everyone has a different version of events, your extra curiosity helps the group compare notes."
+    },
+    {
+      "id": "hearth-tender",
+      "name": "Hearth Tender",
+      "ability": "Once per day, take a cosy cocoa break to restore 10 Hearthwarmth.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who like to keep the group’s spirits up.",
+      "storyRole": "You’re the friend who remembers that a warm mug and a steady heart can rescue a gloomy afternoon. Your cosy breaks help keep the group’s Christmas spirit bright."
+    },
+    {
+      "id": "keepsake-keeper",
+      "name": "Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board, so the group can revisit it.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who spot small details and want everyone to remember them.",
+      "storyRole": "You’re the friend who spots the detail others might miss, then makes sure nobody forgets it. Your careful notes give the group a place to return to its discoveries."
+    },
+    {
+      "id": "chime-caller",
+      "name": "Chime Caller",
+      "ability": "Once per day, double the Hearthwarmth reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with quick ears and quicker tapping fingers.",
+      "storyRole": "You’re the friend with a sharp ear for patterns and a knack for getting everyone in rhythm. That comes in handy wherever bells, beats, or quick hands matter."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy searching, exploring, and beating the clock.",
+      "storyRole": "You’re the friend who enjoys searching every nook and finding the way through a misty place. Your patient eyes and sense of direction are welcome on the village’s winding trails."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-venn",
+      "name": "Mara Venn",
+      "title": "Innkeeper and keeper of the cocoa kettle",
+      "personality": "Practical, warm, and impossible to surprise before breakfast.",
+      "speechStyle": "Calls everyone “duckling” and punctuates advice with “Kettle’s on.”",
+      "knowledge": "She saw a thin figure with a hooked lantern outside the inn shortly before the shadows vanished. The lantern was carried in the right hand, and its light was a strange sea-green. She hangs a stocking for Neris every year “in case she ever comes back down the hill,” but changes the subject if pressed.",
+      "secret": "She has been sleeping in the laundry cupboard because she thinks the inn’s big mirror whispers her name. It is only a drafty hinge.",
+      "knowsFromDay": 1,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At the Bellwether Inn, Mara Venn keeps the cocoa kettle ready and calls everyone “duckling”; her practical warmth makes breakfast feel almost invincible to fog.",
+      "wants": "Mara wants the Christmas gathering to stay cosy, well-fed, and as free of surprises as a morning can possibly be.",
+      "look": {
+        "kind": "human",
+        "primary": "#6B3448",
+        "secondary": "#E7C7A0",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-bramble",
+      "name": "Pip Bramble",
+      "title": "Market bell-mender",
+      "personality": "Bouncy, fidgety, and deeply proud of having once repaired a spoon.",
+      "speechStyle": "Makes tiny bell noises when excited: “Ting! Excellent question!”",
+      "knowledge": "The market’s warning chant was tapped out at dusk, and a visitor answered with a three-beat knock. Pip remembers that the visitor never crossed the square before the first dusk bell.",
+      "secret": "Pip accidentally swapped two stall signs and has been trying to fix them without admitting it.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "Pip Bramble tends the Christmas Market’s bells and makes tiny “ting!” noises when excited, and is always eager to share a thought between the stalls.",
+      "wants": "Pip wants the market bells to ring beautifully for Christmas and worries the celebration might lose its sparkle.",
+      "look": {
+        "kind": "human",
+        "primary": "#B66546",
+        "secondary": "#EBCB82",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "juniper-moss",
+      "name": "Juniper Moss",
+      "title": "Pine-trail guide",
+      "personality": "Calm, observant, and delighted by mud in every season.",
+      "speechStyle": "Speaks in precise little observations: “Two steps, one pinecone, one suspicious sneeze.”",
+      "knowledge": "The silhouettes in the forest match their owners’ habits: one leans on a walking stick, one wears a crescent-shaped hat, and one reaches up as if tuning a high bell. The tracks lead towards the old clocktower.",
+      "secret": "She has been leaving pinecones in her pockets to see how many she can forget about. The current record is eleven.",
+      "knowsFromDay": 2,
+      "zone": "forest",
+      "isSuspect": true,
+      "bio": "Juniper Moss guides the pine trails with calm, precise observations—often counting steps and pinecones aloud—and knows the forest paths you’re exploring.",
+      "wants": "Juniper wants everyone to enjoy the winter trails safely, with enough time to notice the small wonders along the way.",
+      "look": {
+        "kind": "elf",
+        "primary": "#315C4A",
+        "secondary": "#C9B67D",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "tallow",
+      "name": "Tallow",
+      "title": "The clocktower caretaker",
+      "personality": "Shy, gentle, and more comfortable talking to clocks than people.",
+      "speechStyle": "Begins sentences with “If you don’t mind the ticking…” and apologises to doors.",
+      "knowledge": "The upper tower contains a gallery door, but it opens only when the old clock’s chime mechanism is set correctly. The collector visited after dusk, not before.",
+      "secret": "Tallow has been winding a broken clock by hand because its ticking helps them sleep.",
+      "knowsFromDay": 2,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "The Old Clocktower’s shy caretaker, Tallow, is more at ease with ticking clocks than conversation and politely apologises to doors as you pass.",
+      "wants": "Tallow wants the tower’s clocks to behave themselves for Christmas and hopes the gathering will be a gentle one.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#4E7381",
+        "secondary": "#B8C7B8",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "mrs-thistle",
+      "name": "Mrs. Thistle",
+      "title": "Retired silhouette painter",
+      "personality": "Grand, theatrical, and surprisingly good at carrying heavy boxes.",
+      "speechStyle": "Uses dramatic pauses and calls every useful clue “a stroke of destiny.”",
+      "knowledge": "A shadow can be returned safely if it is shown the way home by lanternlight. She once painted the gallery’s original silhouettes, knows their shapes are arranged by owner, not by size, and remembers that Neris—a shy lantern-mender who helped her hang them—went up to the clocktower gallery years ago and gradually stopped coming down.",
+      "secret": "She has been practising a dramatic entrance for the Christmas party and keeps appearing behind curtains at the wrong moment.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": false,
+      "bio": "Mrs. Thistle is a retired silhouette painter with a flair for dramatic pauses; around the festival hall, she is ready to call any useful discovery “a stroke of destiny.”",
+      "wants": "Mrs. Thistle wants the Christmas party to be memorable, splendidly arranged, and worthy of a proper entrance.",
+      "look": {
+        "kind": "human",
+        "primary": "#63517B",
+        "secondary": "#D8D1E5",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "title": "Juniper’s very opinionated goat",
+      "personality": "Nosy, bold, and convinced all paper is a snack.",
+      "speechStyle": "Communicates with bleats, bell jingles, and the occasional stolen mitten.",
+      "knowledge": "Moss once followed the lantern-carrier’s smell from the market to the pine trail: lamp oil, wet wool, and cinnamon. Moss also recognises the caretaker’s clock-oil scent and the market’s brass polish as different.",
+      "secret": "Moss has been stealing single mittens to build what Juniper calls a “terrible wool nest.”",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Juniper’s very opinionated goat, Moss, greets you with bell jingles, bold bleats, and a keen interest in anything made of paper.",
+      "wants": "Moss wants a Christmas snack, a little attention, and—if possible—to inspect every mitten in the village.",
+      "look": {
+        "kind": "animal",
+        "primary": "#D8D0B7",
+        "secondary": "#4C493F",
+        "accessory": "scarf",
+        "species": "hoofed"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Jingle Imp",
+    "pranks": [
+      "Rearranges the group’s mittens into a tiny audience facing the cocoa pot.",
+      "Hides a bell in an empty teapot so it gives one polite “ting” whenever someone pours.",
+      "Leaves little bootprints that circle a snowman and end at its carrot nose.",
+      "Switches two harmless labels on the snack table, then leaves a note saying “The biscuits have changed careers.”"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Morning With No Shadows",
+      "zone": "cottage",
+      "locationName": "The Bellwether Inn, where the windows frost from the edges inward",
+      "ambience": "fog",
+      "event": "The friends wake to a hush so complete they can hear cocoa steam ticking against the kettle lid. At the breakfast table, every person’s shadow is missing; even the inn’s old rocking chair casts only a pale blur. Above the hearth hangs one stocking nobody claims, embroidered NERIS, which Mara straightens without a word before pressing a warm mug into each hand and warning that the frost spreads whenever anyone shivers.",
+      "goal": "Search the shadowless inn, puzzle over what has vanished, and gather the first clues before the frost creeps farther.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Keepsakes in the Frosted Rooms",
+          "kind": "hidden",
+          "story": "Mara has scattered keepsakes from the shadowless guests around the inn, hoping something familiar will help the shadows find their way back. The pantry smells of clove biscuits, and a row of tiny boots has been arranged as if waiting for a bus.",
+          "instructions": "Search for a bell, scarf, candle, book, mitten and key. Find five before the kettle stops steaming.",
+          "winText": "The group finds at least five of the six keepsakes and notices the key has a smear of sea-green lantern soot.",
+          "scale2": "With 2 players, reveal one object at the start and give the search 20% more time.",
+          "scale6": "With 6 players, split into pairs across the rooms and add two extra harmless clutter objects; shorten the timer slightly.",
+          "meterReward": 8,
+          "why": "Mara has scattered familiar keepsakes through the inn, hoping they’ll give the missing shadows a comforting way to find their bearings.",
+          "data": {
+            "room": "The Bellwether Inn breakfast room and pantry",
+            "items": [
+              {
+                "name": "brass breakfast bell",
+                "asset": "bell"
+              },
+              {
+                "name": "Juniper's green scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "stubby window candle",
+                "asset": "candle"
+              },
+              {
+                "name": "Mara's recipe book",
+                "asset": "book"
+              },
+              {
+                "name": "wool mitten",
+                "asset": "mitten"
+              },
+              {
+                "name": "cupboard key",
+                "asset": "key"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Thing That Follows",
+          "kind": "riddle",
+          "story": "Mara offers a riddle while she wipes frost from the inside of a window. “It kept following me in summer,” she says, “and now it has the manners to disappear without saying goodbye.”",
+          "instructions": "Read Mara’s riddle and type the answer. Close variants are accepted.",
+          "winText": "Name the thing that has vanished from the walls.",
+          "scale2": "With 2 players, Mara gives the gentle hint after one wrong guess.",
+          "scale6": "With 6 players, each player gets one guess; the group may discuss between guesses.",
+          "meterReward": 7,
+          "why": "Mara’s riddle gives the group a simple word for the strange absence troubling everyone at breakfast.",
+          "data": {
+            "riddle": "I follow you in daylight, long or small; when lamps go out, I vanish from the wall. What am I?",
+            "answer": "shadow",
+            "accept": [
+              "shadow",
+              "a shadow",
+              "shadows",
+              "silhouette"
+            ],
+            "hint": "It has the same outline as you, but it is not your reflection."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "Gathering Without Outlines",
+          "kind": "count",
+          "story": "The inn’s guests crowd by the hearth for a headcount, each clutching the little snowglobe keepsake the innkeeper hands to every guest. In the flickering candlelight, scarves draped on chair backs look uncannily like people standing very still.",
+          "instructions": "Count the guests’ snowglobe keepsakes in the candlelit gathering, ignoring the draped scarves. One keepsake means one real villager.",
+          "winText": "Your headcount matches the real villagers exactly.",
+          "scale2": "With 2 players, the scene pauses on each section so both can count without rushing.",
+          "scale6": "With 6 players, divide the scene into three sections and compare counts before submitting.",
+          "meterReward": 6,
+          "why": "A careful headcount by the hearth helps everyone tell the inn’s real guests from coat-shaped candlelit decoys.",
+          "data": {
+            "asset": "snowglobe",
+            "decoy": "scarf",
+            "question": "How many villagers (one snowglobe keepsake each) are gathered by the hearth?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "The green-black soot on the cupboard key smells of lamp oil and cinnamon. Mara saw a hooked lantern outside shortly before the shadows disappeared.",
+      "twist": "As the friends leave the breakfast room, their shadows briefly appear on the frosted glass—facing the wrong way. Then the glass clears, leaving six tiny finger-shaped smudges on the outside.",
+      "vote": {
+        "question": "How should the group prepare for the first night?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keep a lantern-lit watch together",
+            "outcome": "The friends take turns by the inn windows, sharing cocoa and a suspiciously lopsided blanket.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to hang every coat in the pantry",
+            "outcome": "It makes the inn feel less eerie, but the coats keep looking like a very polite audience.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Chase every flickering shape outside",
+            "outcome": "The friends collect several pinecones and one startled hat, but no culprit.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Dusk Visitor",
+      "zone": "market",
+      "locationName": "The Bellglass Christmas Market, where every empty stall has a listening bell",
+      "ambience": "dusk",
+      "event": "The market’s bright ribbons hang limp in the fog, and the stall lanterns sway although the air is still. Pip taps a warning rhythm on a brass tray, then points to a message tucked beneath the mulled-cider sign. “Someone comes at dusk,” Pip whispers. “Ting! And, annoyingly, they have excellent timing.”",
+      "recap": "At the inn, you found keepsakes among the frost and began to understand what was missing. Strange shadows briefly appeared on the glass before it cleared again.",
+      "goal": "Follow the market’s dusk-time clues and discover where the visitor’s trail leads next.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Message Beneath the Cider Sign",
+          "kind": "cipher",
+          "story": "Pip found a coded note curled inside a paper star. Its letters seem to have been turned around by a gust of wind—or by someone with a flair for drama.",
+          "instructions": "Decode the scrambled message using the reverse cipher: each word’s letters run from right to left, but the words stay in their places.",
+          "winText": "Decode the full meeting message.",
+          "scale2": "With 2 players, reveal that the cipher is a simple reversal and allow an extra minute.",
+          "scale6": "With 6 players, split into two teams to decode independently, then compare answers; use a shorter timer.",
+          "meterReward": 10,
+          "why": "Pip’s coded note beneath the cider sign may point the group towards the next place to look.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "MEET AT PINE CLEARING",
+            "hint": "Each word has been turned around on its own. Read every word backward, keeping the words in the same order."
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "Dusk-Bell Sightings",
+          "kind": "sort",
+          "story": "Pip lays out four sighting cards, each marked with a bell time. The cards are damp at the corners, and one has a cocoa ring right over the word “later.”",
+          "instructions": "Order the sightings by dusk bell, earliest to latest, as the cards state: first bell to fourth.",
+          "winText": "Put the four sightings in dusk-bell order, earliest to latest.",
+          "scale2": "With 2 players, show the bell numbers on the cards and allow extra time.",
+          "scale6": "With 6 players, give each pair one card to place in a shared timeline; shorten the timer.",
+          "meterReward": 8,
+          "why": "Putting the market sightings in order helps the friends make sense of the visitor’s route through the dusk.",
+          "data": {
+            "prompt": "Arrange the sightings from earliest to latest, using the printed dusk-bell number as the rule.",
+            "items": [
+              "First bell: a visitor waits at the market arch",
+              "Second bell: a hooked lantern passes the fountain",
+              "Third bell: the figure turns towards the pine trail",
+              "Fourth bell: the lantern disappears among the trees"
+            ]
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Market Warning Chant",
+          "kind": "rhythm",
+          "story": "The stallkeepers have a chant that warns everyone when the fog gets thick. Pip insists it is a warning, not a song, despite humming it while polishing spoons.",
+          "instructions": "Tap along to the 12-beat chant to ring the warning through the empty market.",
+          "winText": "Hit at least 9 of the 12 beats.",
+          "scale2": "With 2 players, slow the chant to 85 BPM and allow 20% more time.",
+          "scale6": "With 6 players, split into two tapping teams; the chant plays at 110 BPM, and the group needs 10 hits.",
+          "meterReward": 9,
+          "why": "The market warning chant is how stallkeepers call attention through the fog, so learning its rhythm helps the group listen together.",
+          "data": {
+            "song": "Pip's Three-Bell Warning Chant",
+            "beats": 12,
+            "required": 9,
+            "bpm": 100
+          }
+        }
+      ],
+      "clue": "The coded message points to the pine clearing. The sighting order places the visitor on the forest trail only after the third dusk bell, and the visitor answers the warning chant with three knocks.",
+      "twist": "At closing time, a shadow slips beneath the cider stall and leaves a cinnamon stick arranged like an arrow towards the woods. Pip pockets it, then admits they were hoping it was a biscuit.",
+      "vote": {
+        "question": "How should the friends approach the pine clearing?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Go together after the third dusk bell",
+            "outcome": "The group matches the sightings and reaches the trail with lanterns trimmed low.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Pip to lead with the warning chant",
+            "outcome": "Pip leads confidently, though the final note sounds suspiciously like a kettle.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Scatter through the forest to save time",
+            "outcome": "Everyone finds a different pinecone and nobody finds the clearing quickly.",
+            "meterDelta": -3
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Silhouettes Between the Pines",
+      "zone": "forest",
+      "locationName": "The Whisperpine Trail and Lantern Clearing, where fog clings to the branches",
+      "ambience": "fog",
+      "event": "The trail is stitched with frost, and the pine branches whisper whenever a lantern passes beneath them. In the clearing, several silhouettes move across the snow without any feet to make tracks. Juniper raises a hand; one silhouette reaches towards the treetops, while another leans as if resting on a walking stick.",
+      "recap": "At the market, a coded note and a sequence of dusk sightings pointed towards the pines; the warning chant rang out among the empty stalls.",
+      "goal": "Compare the wandering silhouettes with familiar villagers and follow the trail through the clearing.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "Whose Shape Is It?",
+          "kind": "match",
+          "story": "Juniper describes four villagers by their distinctive hats, tools, and poses. The silhouettes wait in the snow like a set of portraits that forgot to bring their sitters.",
+          "instructions": "Match each silhouette description to its owner using the unique clue in each pair. Each description has exactly one matching name.",
+          "winText": "Match every silhouette to the villager it belongs to.",
+          "scale2": "With 2 players, reveal two matches and give extra time for the final pair.",
+          "scale6": "With 6 players, split into two teams; add two extra practice pairs, but require all four correct.",
+          "meterReward": 10,
+          "why": "Matching each silhouette to a familiar person helps the group make sense of the shapes moving between the trees.",
+          "data": {
+            "theme": "Villagers and their unmistakable silhouettes",
+            "pairs": [
+              {
+                "a": "Crescent-shaped cooking hat",
+                "b": "Mara Venn"
+              },
+              {
+                "a": "Walking stick and pinecone-studded coat",
+                "b": "Juniper Moss"
+              },
+              {
+                "a": "Raised tuning fork and jingling cuffs",
+                "b": "Pip Bramble"
+              },
+              {
+                "a": "Round glasses and a long clock key",
+                "b": "Tallow"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Sketch the Lantern Carrier",
+          "kind": "sketch",
+          "story": "Moss sniffs the air and bleats at a patch of fog where the visitor stood. Juniper asks the friends to draw what the witnesses saw, before the mist rubs away the last outline.",
+          "instructions": "Draw the collector from the clues: hooked lantern, trailing cloak, narrow figure, lantern in one hand.",
+          "winText": "The drawing includes at least three of the four features: hooked lantern, trailing cloak, narrow figure, lantern held in one hand.",
+          "scale2": "With 2 players, count any two clear features as a win and allow extra drawing time.",
+          "scale6": "With 6 players, each player adds one detail in turn; the group must include at least three features before the shorter timer ends.",
+          "meterReward": 8,
+          "why": "Witnesses need a clear sketch of the lantern carrier before the fog rubs away the last outlines.",
+          "data": {
+            "subject": "The dusk visitor, known as the shadow collector",
+            "features": [
+              "long hooked lantern",
+              "trailing cloak",
+              "narrow figure",
+              "lantern held in one hand"
+            ]
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Tracks Through the Clearing",
+          "kind": "route",
+          "story": "The snow holds a thin trail of greenish light that bends around roots and dips beneath low branches. Juniper marks the trail’s entrance and exit on a set of movable path tiles.",
+          "instructions": "Rotate or slide the snowy tiles to link the Pine Clearing entrance to the Clocktower Track exit.",
+          "winText": "Connect the Pine Clearing to the Clocktower Track without a broken path.",
+          "scale2": "With 2 players, begin with two tiles already facing the correct way and allow extra time.",
+          "scale6": "With 6 players, divide the grid into three sections for teams to solve; use a shorter timer.",
+          "meterReward": 10,
+          "why": "The thin trail through the clearing offers a way onward, if the group can follow it through the roots and branches.",
+          "data": {
+            "gridSize": 4,
+            "from": "Pine Clearing entrance",
+            "to": "Clocktower Track exit"
+          }
+        }
+      ],
+      "clue": "The silhouettes belong to Mara, Juniper, Pip, and Tallow; their shapes move in a deliberate order, not gathered at random. Moss confirms the visitor’s smell is lamp oil, wet wool, and cinnamon—not Tallow’s clock oil or Pip’s brass polish. Juniper passes on Mrs. Thistle’s old saying that lanternlight can guide a willing shadow home.",
+      "twist": "A silhouette briefly appears on the trunk of a pine: small, hunched, and holding a lantern far too large for it. It taps three times, then points up the clocktower trail.",
+      "vote": {
+        "question": "What should the group do with the silhouette clues?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Record each owner’s pose and keepsake",
+            "outcome": "The friends make a tidy list that may help return each shadow to its owner.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Moss to sniff out the clocktower trail",
+            "outcome": "Moss finds the trail, three pinecones, and a mitten that was definitely not theirs.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Call into the fog and demand answers",
+            "outcome": "The fog answers with the group’s own echo, which is not very informative.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Gallery Above the Clock",
+      "zone": "tower",
+      "locationName": "The Old Clocktower, whose high windows blink green through the fog",
+      "ambience": "night",
+      "event": "The clocktower door opens with a sigh, releasing a smell of dust, cinnamon, and cold brass. Tallow waits below the stairs, twisting a key between their fingers; upstairs, the clock ticks backward whenever the hooked lantern swings. Behind a wall of clock faces, a narrow doorway leads to the collector’s gallery.",
+      "recap": "In the pine clearing, you matched silhouettes to familiar villagers and followed a faint trail towards the clocktower. A small figure’s outline pointed up the path.",
+      "goal": "Explore the clocktower, reach the gallery door, and make a kind approach to whoever is inside.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "The Twisting Clocktower",
+          "kind": "maze",
+          "story": "The gallery entrance lies beyond a maze of narrow corridors, winding stairs, and clocks that all disagree about the hour. A brass key hangs above the gallery door.",
+          "instructions": "Walk the tower maze from the entrance to the locked gallery door and collect the key.",
+          "winText": "Reach the gallery door and collect the key.",
+          "scale2": "With 2 players, reveal the first correct turn and give 20% more time.",
+          "scale6": "With 6 players, split into pairs to explore different corridors; add one extra dead end and shorten the timer.",
+          "meterReward": 10,
+          "why": "The gallery lies beyond the tower’s winding corridors, and reaching its door brings the group closer to the missing silhouettes.",
+          "data": {
+            "size": 9,
+            "goalName": "Gallery Door Key",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Keys and Drifting Traps",
+          "kind": "catch",
+          "story": "A drawer of gallery keys has slipped from the tower’s highest landing. Keys tumble through the air with little chiming spins, while harmless shadow-trap scraps drift down like black paper snow.",
+          "instructions": "Catch the falling keys and avoid the shadow traps. Catch 12 keys before the 45-second clock runs out.",
+          "winText": "Catch at least 12 keys without collecting the drifting shadow traps.",
+          "scale2": "With 2 players, use a 55-second timer and require 10 keys.",
+          "scale6": "With 6 players, split into two catchers and two spotters, use a 35-second timer, and require 15 keys.",
+          "meterReward": 10,
+          "why": "The drifting keys are needed to approach the gallery door, while the harmless scraps make the fall through the tower harder to read.",
+          "data": {
+            "catchItem": "key",
+            "avoidItem": "mask",
+            "target": 12,
+            "seconds": 45
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "A Plea at the Gallery Door",
+          "kind": "pitch",
+          "story": "Behind the door, the collector’s hooked lantern shines through a crack. The friends can hear someone carefully arranging glass panels and whispering, “Not quite, not quite,” to every shadow.",
+          "instructions": "Kindly ask the collector to return the shadows. Say the friends will guide them home; nobody need be alone at Christmas.",
+          "winText": "Write at least 15 words, including a kind invitation and a promise to help the shadows return.",
+          "scale2": "With 2 players, write at least 10 words and allow one revision.",
+          "scale6": "With 6 players, each friend contributes one phrase; the combined plea must meet the criteria before the shorter timer ends.",
+          "meterReward": 9,
+          "why": "A gentle plea gives the person behind the gallery door a reason to speak with the friends rather than fear them.",
+          "data": {
+            "prompt": "Write a warm, reassuring plea to the shadow collector.",
+            "criteria": "At least 15 words; kindly invites the collector to join the gathering; offers help guiding the shadows home; avoids threats or blame.",
+            "minWords": 15
+          }
+        }
+      ],
+      "clue": "The gallery is a careful collection, not a prison: each silhouette sits behind glass beside its owner’s name and familiar keepsake. A note reads, “They are cold in the dark; I am keeping them safe until someone remembers how to guide them home.” The hooked lantern has a wick made from cinnamon-scented wool.",
+      "twist": "The gallery door opens a finger’s width. The collector slides out a small card reading, “I will talk tomorrow. Please bring the lantern. Also, the stairs squeak on the third step.”",
+      "vote": {
+        "question": "How should the friends answer the collector’s invitation?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring the lantern and offer help together",
+            "outcome": "The group leaves a friendly reply and promises to return in the morning with a guiding light.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Leave cocoa and a cinnamon biscuit",
+            "outcome": "The cocoa is accepted; the biscuit comes back with a tiny bite taken from one corner.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Try to sneak in while the collector is away",
+            "outcome": "The third stair squeaks loudly enough to startle three clocks into chiming at once.",
+            "meterDelta": -4
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Shadows Come Home",
+      "zone": "hall",
+      "locationName": "Gloamglass Winter Festival Hall, where every candle has a little paper star",
+      "ambience": "aurora",
+      "event": "The collector steps into the festival hall: a small, bundled figure with a hooked lantern—Neris, the name on the unclaimed stocking. She was the village’s lantern-mender until she went up to the clocktower’s forgotten gallery to mend its lamps, and the years slipped by until coming back down felt impossible. She gathered the shadows to keep them warm behind glass, but never knew how to send them home; the friends promise that the Christmas celebration has room for one more chair, and Mara is already fetching the stocking. As the aurora paints the windows teal, the shadows begin to stir.",
+      "recap": "At the clocktower, you found a gallery holding careful portraits behind glass and received a card asking you to return with the lantern. The tower’s third step squeaks.",
+      "goal": "Bring the group together at the winter festival hall and help every shadow find its way home.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "Chimes to Open the Gallery",
+          "kind": "sequence",
+          "story": "Neris brings the gallery’s release mechanism to the hall, where five chimes hang above a nest of ribbon and frost. The chimes remember a pattern that once guided every silhouette home.",
+          "instructions": "Listen to the growing chime pattern and repeat it. Complete four rounds, beginning with a pattern of three chimes.",
+          "winText": "Repeat all four growing patterns correctly to unlock the shadow-release mechanism.",
+          "scale2": "With 2 players, begin with two chimes and allow one replay per round.",
+          "scale6": "With 6 players, each pair repeats one round together; add one extra round but shorten the replay pause.",
+          "meterReward": 12,
+          "why": "The gallery’s chimes hold a pattern that can help the gathered silhouettes find a safe way home.",
+          "data": {
+            "instrument": "chimes",
+            "rounds": 4,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Buried Guiding Lantern",
+          "kind": "dig",
+          "story": "A soft snow has drifted in through the festival hall’s open doors, covering the floorboards and the lantern needed to guide the shadows. The hall smells of pine needles and warm gingerbread, though the snow has buried the gingerbread too.",
+          "instructions": "Tap snow tiles to find the guiding lantern before your turns run out. Avoid the harmless icy rattles.",
+          "winText": "Find the lantern in the snow-covered hall floor.",
+          "scale2": "With 2 players, remove two hazards and give two extra taps.",
+          "scale6": "With 6 players, take turns in pairs and add two hazards; keep the number of taps the same.",
+          "meterReward": 10,
+          "why": "The friends need the guiding lantern to lead the shadows back through the festival hall’s snowy floor.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "lantern",
+            "treasureName": "Neris’s Guiding Lantern",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "One Story That Doesn’t Fit",
+          "kind": "fib",
+          "story": "Before the shadows return, Neris asks everyone to check the final accounts. Four people describe what they saw of the dusk visitor; one claim contradicts the clues the friends have collected.",
+          "instructions": "Find the one lie. Use the sightings, scent clues, and that the visitor reached the pine trail only after the third dusk bell.",
+          "winText": "Identify the one statement the sightings and scent clues disprove.",
+          "scale2": "With 2 players, show the day-two sighting clue beside the statements.",
+          "scale6": "With 6 players, split into teams and ask each to cite the clue that proves its choice; require a shared final answer.",
+          "meterReward": 12,
+          "why": "Checking the different accounts together helps the group decide which details belong in the final picture.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Venn",
+                "statement": "I stayed at the inn, and the lantern visitor had a hooked lamp.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Bramble",
+                "statement": "I was at the market, and the visitor never crossed the square before the first dusk bell.",
+                "isLie": false
+              },
+              {
+                "name": "Juniper Moss",
+                "statement": "The visitor’s trail turned towards the pine clearing, and Moss smelled cinnamon on the air.",
+                "isLie": false
+              },
+              {
+                "name": "Tallow",
+                "statement": "I saw the visitor before the first dusk bell, and the lamp smelled only of clock oil.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Tallow’s account is the only false one. The ordered market sightings show the visitor reached the pine trail after the third dusk bell, not before the first. Moss distinguished the visitor’s lamp-oil, wet-wool, and cinnamon smell from Tallow’s clock oil. Tallow was nervous because the backward-running clock made them fear they would be blamed."
+          }
+        }
+      ],
+      "clue": "The friends solve the last contradiction: Tallow was never the collector. Neris, the lonely lantern-mender, gathered the shadows to protect them from the cold but needed the owners’ memories, familiar silhouettes, and guiding lanternlight to send them home.",
+      "twist": "There is no final frightening twist—only a very startled goat. Moss sneezes as the shadows swoop back to their owners, then discovers the wool mitten nest has turned into a perfectly respectable festive cushion.",
+      "vote": {
+        "question": "How should the group welcome Neris into the Christmas celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Save Neris a chair beside the cocoa kettle",
+            "outcome": "Neris sits down, the shadows settle at their owners’ feet, and the party begins with one extra mug.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Ask Neris to lead the first winter dance",
+            "outcome": "Neris leads with the lantern; everyone follows, including Moss, who dances mostly sideways.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "Make a toast to the shadows’ safe return",
+            "outcome": "The friends raise their mugs as every shadow lifts an arm in a perfect toast.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "At 70 or more Hearthwarmth, the chimes ring out, the guiding lantern paints a warm path across the hall, and every shadow returns to its owner. Neris joins the friends for cocoa and the Christmas party glows until dawn.",
+    "softLoseText": "If Hearthwarmth is below 70, the shadows still return on Day 5, but a few need extra coaxing from the lantern and the party starts late. Nobody is left behind: Neris is welcomed, the cocoa is reheated, and the friends promise to make next year’s gathering even brighter."
+  },
+  "rewards": [
+    "Teal Lantern Trail",
+    "Frosted Silhouette Cloak",
+    "Gloamglass Chime Emote",
+    "Moss’s Very Respectable Mitten Cushion"
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "id": 74,
+  "title": "The Puppet Master's Show",
+  "theme": "dark",
+  "tagline": "A circle of friends, one empty seat, and a puppet that knows how you smile.",
+  "setting": {
+    "name": "Gloamwick",
+    "description": "A lakeside village where Christmas means lanterns in every window, a shared supper, and friends bringing whatever they can bake. This week, the travelling Lantern-and-String Theatre has pitched its striped canvas in the square. Frost feathers the panes, candle smoke curls through the alleys, and the old clock tower keeps chiming one note too many."
+  },
+  "hook": "On the first night of the village's Christmas gathering, the travelling puppet show begins with a joke about the audience—and ends with an empty seat. Rowan Vale, one of your friends, has vanished without a sound; only their red scarf remains on the snow. The next evening, a new puppet steps onto the stage wearing Rowan's crooked grin, while the puppeteer insists it is merely an uncanny likeness. Follow the clues through five candlelit days, untangle the spell's strings, and bring every enchanted friend back before the final song.",
+  "premise": {
+    "who": "You and your friends gather in Gloamwick for Christmas supper, bringing whatever you can bake and sharing lanternlight with the lakeside village. When the travelling Lantern-and-String Theatre’s show ends with Rowan Vale missing, your celebration becomes a five-day search.",
+    "stakes": "If you fail, Rowan and other enchanted friends may stay trapped in the theatre’s strange spell, and Gloamwick’s Christmas gathering will be short a few familiar faces. The candles can wait; the empty seats cannot.",
+    "goal": "Over five days, follow the theatre’s trail through Gloamwick, untangle the enchantment, and bring your friends back in time for a Christmas celebration together."
+  },
+  "cast": [
+    {
+      "name": "Rowan Vale",
+      "who": "Your friend Rowan is known for a crooked, cheerful grin and a two-flick wave; their empty seat turns the Christmas show into a search."
+    }
+  ],
+  "palette": {
+    "sky": "#11172F",
+    "accent": "#67558F",
+    "glow": "#72F0D2"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "String Clues",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-reader",
+      "name": "Lantern Reader",
+      "ability": "Once each day, lift a lantern over any activity for one free hint.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like spotting the important detail in a busy scene.",
+      "storyRole": "You’re the friend who spots the small detail everyone else misses, raising a lantern when fog and clutter make the trail hard to read. Your sharp eye is welcome in Gloamwick’s shadowy corners."
+    },
+    {
+      "id": "parlour-sleuth",
+      "name": "Parlour Sleuth",
+      "ability": "Ask three extra questions of NPCs each day; nobody can resist a good mystery over cocoa.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Groups who want to interview everyone and compare stories.",
+      "storyRole": "You’re the friend who can turn cocoa into an interview and an answer into three better questions. With a village full of people around the theatre, your knack for conversation keeps the search lively."
+    },
+    {
+      "id": "hearth-keeper",
+      "name": "Hearth Keeper",
+      "ability": "Once each day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "🕯️",
+      "bestFor": "Friends who keep the group steady when the fog gets theatrical.",
+      "storyRole": "You’re the friend who remembers that bravery works better after a breather and something warm. When the fog gets theatrical, your steady presence helps everyone keep heart."
+    },
+    {
+      "id": "keepsake-keeper",
+      "name": "Keepsake Keeper",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Players who want to save details for the final deduction.",
+      "storyRole": "You’re the friend who saves the detail everyone else is sure they’ll remember later. Your private notes and snapshots help the group keep its clues straight through five busy days."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell-Ringer",
+      "ability": "Double the Hearthlight reward on sequence, rhythm, or catch activities.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear and quick hands.",
+      "storyRole": "You’re the friend with an ear for a pattern and hands ready to answer it. From a chiming tower to a lakeside song, your sense of rhythm helps the group find its way."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Players who enjoy searching every corner and taking the scenic route.",
+      "storyRole": "You’re the friend who searches the edges of a scene instead of walking past the interesting bit. Your patience for hidden corners and winding routes suits Gloamwick’s misty trail."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "morrow-quill",
+      "name": "Morrow Quill",
+      "title": "Travelling Puppeteer",
+      "personality": "Charming, exacting, and secretly frightened of his own show.",
+      "speechStyle": "Calls everyone 'dear audience' and punctuates statements with a tiny bow.",
+      "knowledge": "He knows the puppet strings answer to a bell note and a spoken name; he claims the old method was retired.",
+      "secret": "He is the puppeteer, but began the enchantment to preserve a performance his old mentor left unfinished. He intended a harmless illusion and lost control of the strings.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "With a tiny bow and a flourish of his top hat, Morrow Quill welcomes you as “dear audience.” The travelling puppeteer is already in the square when the Christmas show takes its unsettling turn.",
+      "wants": "He wants the show to go well and the audience to leave smiling, though this Christmas seems to be testing his patter.",
+      "look": {
+        "kind": "human",
+        "primary": "#332B48",
+        "secondary": "#B94F65",
+        "accessory": "top-hat"
+      }
+    },
+    {
+      "id": "tilda-tallow",
+      "name": "Tilda Tallow",
+      "title": "Festival Hall Caretaker",
+      "personality": "Blunt, generous, and fiercely protective of the hall's old stage.",
+      "speechStyle": "Speaks in practical lists; says, 'First the kettle, then the catastrophe.'",
+      "knowledge": "She saw a figure carrying a spool leave the hall for the clock tower before dawn.",
+      "secret": "She has been secretly mending the theatre's torn curtain with Morrow's permission.",
+      "knowsFromDay": 2,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Tilda Tallow keeps the old Festival Hall in order, with a practical list for every job and cinnamon buns tucked in a tea tin. You meet her when the friends follow the show’s trail to the hall.",
+      "wants": "She wants the hall cared for and its Christmas visitors warm, even if the stage brings more fuss than she ordered.",
+      "look": {
+        "kind": "human",
+        "primary": "#456A75",
+        "secondary": "#D3A56F",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "pip-thimble",
+      "name": "Pip Thimble",
+      "title": "Apprentice Toy-Mender",
+      "personality": "Nervous, clever, and unable to leave a broken mechanism alone.",
+      "speechStyle": "Whispers to objects and says, 'That is probably normal,' when it is not.",
+      "knowledge": "He found a ledger note: the first transformation string is kept beneath the clock tower's bell chamber.",
+      "secret": "He borrowed a silver bell from the theatre to study its pitch, then returned it in the wrong case.",
+      "knowsFromDay": 3,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At the cottage workshop, apprentice toy-mender Pip Thimble whispers to objects and answers their creaks with, “That is probably normal.” Nothing in the village’s repair-and-making corners has ever contradicted him.",
+      "wants": "He wants the things around him to work properly and worries when a mechanism behaves in a way he cannot explain.",
+      "look": {
+        "kind": "automaton",
+        "primary": "#8A6657",
+        "secondary": "#D4C3A4",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "mittens",
+      "name": "Mittens",
+      "title": "Market Cat and Unofficial Stage Critic",
+      "personality": "A plump grey cat who naps on warm prop trunks and judges everyone.",
+      "speechStyle": "Answers questions with a chirp, a stare, or an extremely pointed tail flick.",
+      "knowledge": "Mittens watched Rowan follow a trail of blue thread behind the puppet stage; the cat also knows where the spare spool was hidden.",
+      "secret": "She has been stealing warm mittens from the prop basket to make a nest beneath the stage.",
+      "knowsFromDay": 1,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Mittens, the plump grey market cat, naps on warm prop trunks and delivers reviews with a stare or a very pointed tail flick. This unofficial critic is never far from the square’s theatre bustle.",
+      "wants": "Mittens wants warm places to nap and performances worthy of a proper cat-sized audience.",
+      "look": {
+        "kind": "animal",
+        "primary": "#777B8A",
+        "secondary": "#E7C98F",
+        "accessory": "scarf",
+        "species": "cat"
+      }
+    },
+    {
+      "id": "oona-bellweather",
+      "name": "Oona Bellweather",
+      "title": "Clock Tower Keeper",
+      "personality": "Eccentric, observant, and delighted by a mystery as long as it does not involve her gears.",
+      "speechStyle": "Measures everything in chimes: 'Give me three chimes to think.'",
+      "knowledge": "The bell chamber's old rescue mechanism can reverse a puppet spell if its strings are reconnected to the correct nameplate.",
+      "secret": "She has been keeping the tower clock seven minutes slow so the village's Christmas supper never starts before the last guest arrives.",
+      "knowsFromDay": 4,
+      "zone": "tower",
+      "isSuspect": false,
+      "bio": "Oona Bellweather keeps the clock tower and measures her thoughts in chimes: “Give me three chimes to think.” The tower’s wintry machinery runs on her oil can and her patience.",
+      "wants": "She wants the tower’s gears left in peace and the village’s Christmas timing to run smoothly.",
+      "look": {
+        "kind": "human",
+        "primary": "#536386",
+        "secondary": "#D9D5C4",
+        "accessory": "hood"
+      }
+    },
+    {
+      "id": "fen-lark",
+      "name": "Fen Lark",
+      "title": "Lake-Side Carol Leader",
+      "personality": "Warm, theatrical, and prone to inventing harmonies for everyday chores.",
+      "speechStyle": "Sings the last word of a sentence, even when discussing soup.",
+      "knowledge": "The rescue chant must keep a steady four-beat pulse; the spell loosens when friends speak the enchanted person's name together.",
+      "secret": "Fen has been practising a surprise song for the Christmas gathering and is embarrassed that everyone has heard it through the cottage walls.",
+      "knowsFromDay": 5,
+      "zone": "lake",
+      "isSuspect": false,
+      "bio": "Fen Lark leads lakeside carols and sings the last word of a sentence, even when the subject is soup. You find Fen by the water as the friends prepare for a Christmas gathering there.",
+      "wants": "Fen wants the village to have a memorable Christmas song and worries the group may need a steadier tune than the weather provides.",
+      "look": {
+        "kind": "human",
+        "primary": "#367D7A",
+        "secondary": "#E5B761",
+        "accessory": "beanie"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Googly-Eyed Stagehand",
+    "pranks": [
+      "Swap two harmless prop labels, then leave a tiny note: 'The labels wanted to meet.'",
+      "Add a paper moustache to a wooden puppet between scenes.",
+      "Place a squeaky toy beneath the most serious chair in the room.",
+      "Leave cocoa mugs with googly eyes facing the clue board."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Empty Seat",
+      "zone": "market",
+      "locationName": "The Frostbitten Market Square",
+      "ambience": "fog",
+      "event": "The travelling theatre's striped canvas sags under frost, and its lanterns sway though the air is still. Halfway through the Christmas show, the marionettes all turn towards Rowan Vale's seat; when the lights blink, Rowan is gone, leaving a red scarf folded neatly on the snow. Morrow Quill bows to the stunned crowd and says, far too brightly, 'A short intermission, dear audience.'",
+      "goal": "Search the Frostbitten Market Square and find where Rowan’s disappearance points next.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "The Scattered Seat",
+          "kind": "hidden",
+          "story": "The snow around Rowan's empty seat is cluttered with dropped belongings, theatre props, and one suspiciously tidy trail of blue thread.",
+          "instructions": "Find the named objects hidden in the market and stage clutter: 8 of the 10.",
+          "winText": "Find eight or more listed objects, including the red scarf and the ticket stub.",
+          "scale2": "For 2 players, show a gentle highlight after 20 seconds and allow 90 seconds.",
+          "scale6": "For 6 players, divide the search area into three sections, add two extra decoy props, and use a 60-second timer.",
+          "meterReward": 10,
+          "why": "Rowan’s empty seat is surrounded by market and theatre clutter, and the friends need to notice what the snow has left in plain sight.",
+          "data": {
+            "room": "Frosty market square and puppet-stage apron",
+            "items": [
+              {
+                "name": "Rowan's red scarf",
+                "asset": "scarf"
+              },
+              {
+                "name": "crumpled show ticket",
+                "asset": "letter"
+              },
+              {
+                "name": "blue thread spool",
+                "asset": "ribbon"
+              },
+              {
+                "name": "silver handbell",
+                "asset": "bell"
+              },
+              {
+                "name": "painted wooden mask",
+                "asset": "mask"
+              },
+              {
+                "name": "cocoa mug",
+                "asset": "mug"
+              },
+              {
+                "name": "brass key",
+                "asset": "key"
+              },
+              {
+                "name": "paper star",
+                "asset": "star"
+              },
+              {
+                "name": "tiny toy train",
+                "asset": "train"
+              },
+              {
+                "name": "striped mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 8
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Puppeteer's Rhyme",
+          "kind": "riddle",
+          "story": "Morrow's cue card has a verse written in curling ink, the paper faintly warm despite the snow.",
+          "instructions": "Read the rhyme and type the place it points to. The group wins by entering the correct answer or an accepted variant.",
+          "winText": "Name the place the rhyme points to.",
+          "scale2": "For 2 players, reveal that the answer is an exit after one incorrect guess.",
+          "scale6": "For 6 players, give each pair one guess before the whole group agrees on a final answer.",
+          "meterReward": 8,
+          "why": "Morrow’s curling-ink rhyme offers a way to think about the performers’ path through the square.",
+          "data": {
+            "riddle": "I am not the curtain and not the light; I let the actors slip from the audience's sight. Behind the wings I open onto the street—what am I?",
+            "answer": "stage door",
+            "accept": [
+              "stage door",
+              "the stage door",
+              "a stage door",
+              "stagedoor",
+              "backstage door",
+              "stage exit",
+              "back door",
+              "exit"
+            ],
+            "hint": "Think of the hidden way performers leave the stage."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "One Seat Too Many",
+          "kind": "count",
+          "story": "Snow-covered display dummies stand around the square, but their shadows look like a puppet troupe waiting for a cue.",
+          "instructions": "Count the wooden nutcracker marionettes; ignore the toy-soldier display dummies. The group wins by entering the exact number.",
+          "winText": "Enter the exact number of marionettes.",
+          "scale2": "For 2 players, briefly outline each marionette when the scene is inspected.",
+          "scale6": "For 6 players, split the display into two halves and allow 30 seconds for a shared count.",
+          "meterReward": 6,
+          "why": "The marionettes among the display figures make the square feel like the show has spilled offstage.",
+          "data": {
+            "asset": "nutcracker",
+            "decoy": "toy-soldier",
+            "question": "How many wooden marionettes are on display?",
+            "answer": 7
+          }
+        }
+      ],
+      "clue": "The blue thread trail leads behind the stage, but ends at a locked prop trunk. Rowan's ticket is stamped with the mark of the abandoned festival hall.",
+      "twist": "A puppet with Rowan's red scarf appears in the theatre's upper window. It raises one wooden hand and waves exactly the way Rowan always does—two quick flicks, then a pause.",
+      "vote": {
+        "question": "Where should the friends investigate first?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the ticket's stamp to the festival hall",
+            "outcome": "The group finds a fresh trail of wax flakes on the hall steps.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Confront Morrow at the stage",
+            "outcome": "Morrow offers cocoa and gives careful answers, but the crowd grows uneasy.",
+            "meterDelta": 0
+          },
+          {
+            "id": "c",
+            "label": "Search the square for more thread",
+            "outcome": "Mittens leads the search straight into a basket of props and sits on the evidence.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "The Puppet in Rowan's Coat",
+      "zone": "hall",
+      "locationName": "The Abandoned Festival Hall",
+      "ambience": "night",
+      "event": "The festival hall smells of cold dust, beeswax, and the cinnamon buns Tilda has hidden in a tea tin. On the stage, a new puppet wears Rowan's scarf and copies their lopsided smile so perfectly that the front row forgets to breathe. When the puppet bows, a dark mark flashes beneath its collar: a little bell threaded with blue.",
+      "recap": "At the Christmas show, Rowan vanished and left a red scarf behind; the ticket pointed the friends towards the abandoned Festival Hall. A puppet in Rowan’s likeness appeared at the theatre window, waving in a way the friends knew well.",
+      "goal": "Explore the Festival Hall and compare the puppet’s familiar details with what the friends know.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "A Likeness in Pieces",
+          "kind": "match",
+          "story": "Tilda lays out Rowan's recovered belongings beside the puppet's costume details; the uncanny resemblance is made from small, familiar things.",
+          "instructions": "Drag each clue to its uniquely matching puppet feature. The group wins by matching all six pairs.",
+          "winText": "Match each belonging or habit to the puppet feature it explains.",
+          "scale2": "For 2 players, begin with two pairs already matched and allow 90 seconds.",
+          "scale6": "For 6 players, split into three pairs; each pair solves two connections before a 60-second group check.",
+          "meterReward": 10,
+          "why": "Putting Rowan’s belongings beside the puppet’s costume lets the group examine how familiar details shape its likeness.",
+          "data": {
+            "theme": "Rowan's belongings and the puppet's copied details",
+            "pairs": [
+              {
+                "a": "red scarf",
+                "b": "crooked red collar"
+              },
+              {
+                "a": "ticket stub",
+                "b": "festival hall stamp"
+              },
+              {
+                "a": "blue thread",
+                "b": "blue bell-knot beneath the collar"
+              },
+              {
+                "a": "cocoa mug with a chip",
+                "b": "painted chip on the puppet's mug prop"
+              },
+              {
+                "a": "Rowan's two-flick wave",
+                "b": "two quick finger jerks, then a pause"
+              },
+              {
+                "a": "snow on Rowan's boot",
+                "b": "white powder on the puppet's left shoe"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "The Bell's Bow",
+          "kind": "sequence",
+          "story": "A small bell is stitched inside the puppet's sleeve. Each note makes its wooden shoulders twitch as if it is trying to tell you something.",
+          "instructions": "Listen to the growing bell pattern and repeat it in order. Complete 4 rounds, beginning with a 3-note pattern.",
+          "winText": "Repeat each of the four growing patterns correctly.",
+          "scale2": "For 2 players, use 3 rounds and replay each pattern once before answering.",
+          "scale6": "For 6 players, let one teammate call each note and shorten the response timer to 8 seconds per round.",
+          "meterReward": 10,
+          "why": "A bell stitched into the puppet’s sleeve moves its wooden shoulders, making its pattern worth listening to closely.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 4,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Show's Strange Rules",
+          "kind": "quiz",
+          "story": "Tilda's notes, Rowan's ticket, and the puppet's odd movements make a short quiz more reliable than another argument with Morrow.",
+          "instructions": "Answer the multiple-choice questions using the clues found so far. The group wins with at least 3 correct answers out of 4.",
+          "winText": "Get at least three of the four questions right.",
+          "scale2": "For 2 players, allow one retry on a missed question.",
+          "scale6": "For 6 players, split into two teams; teams answer alternating questions, then compare notes.",
+          "meterReward": 8,
+          "why": "The friends can use what they have seen at the square and hall to sort solid observations from guesswork.",
+          "data": {
+            "questions": [
+              {
+                "q": "What was left at Rowan's empty seat?",
+                "options": [
+                  "A red scarf",
+                  "A silver crown",
+                  "A wooden shoe",
+                  "A green candle"
+                ],
+                "answer": 0,
+                "explain": "The red scarf was folded neatly on the snow."
+              },
+              {
+                "q": "Where was Rowan's ticket stamped?",
+                "options": [
+                  "The clock tower",
+                  "The abandoned festival hall",
+                  "The frozen lake",
+                  "The cottage kitchen"
+                ],
+                "answer": 1,
+                "explain": "The ticket's stamp pointed the friends to the festival hall."
+              },
+              {
+                "q": "What was threaded beneath the puppet's collar?",
+                "options": [
+                  "A pine needle",
+                  "A blue feather",
+                  "A little bell with blue thread",
+                  "A silver key"
+                ],
+                "answer": 2,
+                "explain": "The mark was a small bell threaded with blue."
+              },
+              {
+                "q": "How did Rowan's puppet copy their wave?",
+                "options": [
+                  "One slow circle",
+                  "Two quick flicks, then a pause",
+                  "A clap and a bow",
+                  "Three taps on its hat"
+                ],
+                "answer": 1,
+                "explain": "The puppet repeated Rowan's familiar two-flick wave."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        }
+      ],
+      "clue": "Under the puppet's collar is a maker's mark matching the silver bell in the stage clutter. The blue thread is waxed, and a fleck of tower-bell soot clings to its knot.",
+      "twist": "At midnight the puppet sits up by itself and taps the bell three times. From inside the empty hall, Rowan's voice whispers, 'Don't cut the strings—find where they begin.'",
+      "vote": {
+        "question": "How should the group pursue the bell-and-thread clue?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Tilda to open the theatre's workroom",
+            "outcome": "Tilda agrees, but insists everyone wipe their boots on the same mat.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Follow the soot trail towards the cottage workshop",
+            "outcome": "The trail ends at a door with a very suspiciously fresh lock.",
+            "meterDelta": 3
+          },
+          {
+            "id": "c",
+            "label": "Stage a harmless puppet performance to draw Morrow out",
+            "outcome": "The puppet steals the spotlight and bows to a coat rack.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "Notes Behind the Curtain",
+      "zone": "cottage",
+      "locationName": "Morrow's Backstage Dressing Room",
+      "ambience": "fog",
+      "event": "The dressing room is barely wider than a wardrobe: wig boxes lean like sleepy guests, cocoa steam fogs the mirror, and paper notes cover every surface. A narrow passage winds behind the wardrobe towards a locked cabinet. On the wall, a charcoal sketch shows a puppet wrist joined by strings to a nameplate beneath the clock tower.",
+      "recap": "At the Festival Hall, the friends found a small bell threaded with blue beneath the puppet’s collar and noticed a fleck of tower-bell soot. At midnight, Rowan’s voice asked them not to cut the strings, but to find where they begin.",
+      "goal": "Search Morrow’s backstage dressing room for a clearer path through the theatre’s tangled clues.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "The Ledger's Plain Message",
+          "kind": "cipher",
+          "story": "A loose ledger page has been encoded in Morrow's neat, fussy hand; a doodle of a backwards puppet points to the cipher.",
+          "instructions": "Decode the scrambled message using the indicated cipher type. The group wins by entering the exact plaintext, ignoring letter case.",
+          "winText": "Decode the full note.",
+          "scale2": "For 2 players, reveal that the cipher reverses the letters in each word after one minute.",
+          "scale6": "For 6 players, assign one word to each pair and let the full group assemble the message.",
+          "meterReward": 10,
+          "why": "A page in Morrow’s neat ledger may put an otherwise puzzling backstage message into plain words.",
+          "data": {
+            "cipherType": "reverse",
+            "plaintext": "SPOOL UNDER BELL",
+            "hint": "The letters are not shifted; read each word from its far end."
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "The Wardrobe Maze",
+          "kind": "maze",
+          "story": "The passage behind the wardrobe is stuffed with costume trunks, dangling sleeves, and a squeaky toy that seems to squeak a beat too late.",
+          "instructions": "Navigate to the locked cabinet holding Morrow’s notes. Avoid blocked passages.",
+          "winText": "Reach the cabinet at the end of the cluttered passage.",
+          "scale2": "For 2 players, remove one dead end and allow 90 seconds.",
+          "scale6": "For 6 players, split into two route teams with a 60-second timer; both teams can call out directions.",
+          "meterReward": 12,
+          "why": "The wardrobe passage is the way to Morrow’s locked notes cabinet, though its costumes and trunks make a fine maze.",
+          "data": {
+            "size": 9,
+            "goalName": "Morrow's locked notes cabinet",
+            "goalAsset": "key"
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "A Plea Through the Door",
+          "kind": "pitch",
+          "story": "Morrow stands on the other side of the dressing-room door, listening. His hands are ink-stained, and he keeps polishing a bell that is already spotless.",
+          "instructions": "Ask Morrow to undo the spell on Rowan.",
+          "winText": "Write at least 20 words that cite two clues and ask Morrow to free Rowan.",
+          "scale2": "For 2 players, the appeal may be 10 words and needs one clue.",
+          "scale6": "For 6 players, each pair contributes one sentence; assemble a 30-word group appeal in 90 seconds.",
+          "meterReward": 8,
+          "why": "Morrow is close enough to hear the group, and a compassionate appeal could bring him into the conversation.",
+          "data": {
+            "prompt": "Persuade Morrow to help reverse the spell and bring Rowan back.",
+            "criteria": "The appeal asks Morrow to help, refers to at least two established clues such as the blue thread, bell mark, ledger, or nameplate, and remains compassionate rather than threatening.",
+            "minWords": 20
+          }
+        }
+      ],
+      "clue": "The cabinet notes say the spell began when Morrow tried to preserve his mentor's unfinished Christmas puppet play. The strings carry a person's name and can be reversed by reconnecting the wrist thread to that person's nameplate at the bell chamber.",
+      "twist": "The cabinet door swings shut by itself. A paper note slides beneath it in Morrow's handwriting: 'I can still stop it. I don't know if I can do it alone.' Somewhere overhead, the tower bell answers with one low, sleepy chime.",
+      "vote": {
+        "question": "What should the friends do with Morrow's confession?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Offer Morrow a place on the rescue team",
+            "outcome": "He opens the door, trembling, and hands over the ledger without a speech.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask him to guide them while Tilda keeps watch",
+            "outcome": "Morrow agrees, and Tilda packs emergency buns for the climb.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Keep him outside while the group plans alone",
+            "outcome": "The plan is tidy, but Morrow's knowledge stays behind the door.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Bell Chamber's Knot",
+      "zone": "tower",
+      "locationName": "The Frost-Caked Clock Tower",
+      "ambience": "blizzard",
+      "event": "The clock tower groans as the wind presses snow against its windows; inside, lantern light swings across gears big as wagon wheels. Beneath the bell chamber, a drift has swallowed the base of the control spool, and dozens of labelled strings tremble towards the stage below. Morrow points to a small nameplate marked ROWAN and says, 'This time, we do it with permission—and together.'",
+      "recap": "Behind the dressing room wardrobe, the friends found notes connecting the strings, a nameplate, and the clock tower. Morrow asked for help stopping the enchantment, and the friends chose whether to bring him into their rescue plan.",
+      "goal": "Work together in the clock tower to trace the strings and prepare for the lakeside stage.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "Dig for the First Spool",
+          "kind": "dig",
+          "story": "Snow has blown through the tower's cracked lower door and buried the spool beneath the bell chamber.",
+          "instructions": "Tap snow tiles to search the grid for the control spool; avoid the hidden bell-clapper hazards. The group wins by uncovering the spool.",
+          "winText": "Find the blue-thread spool hidden under the snow.",
+          "scale2": "For 2 players, use a 5-by-5 grid with three hazards and one free tile reveal.",
+          "scale6": "For 6 players, use a 7-by-7 grid with ten hazards; divide the grid into zones and search simultaneously.",
+          "meterReward": 12,
+          "why": "The tower’s bell chamber holds the next part of the string trail, but snow has covered the floor where the friends need to look.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "ribbon",
+            "treasureName": "blue-thread control spool",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "The Order of the Strings",
+          "kind": "sort",
+          "story": "The recovered spool has tags from every transformation. Morrow's notes describe them as a chain: each link happened in the same order the friends stumbled upon it, from the market square to the dressing room.",
+          "instructions": "Drag the tags into the order the friends discovered each event, from earliest to latest. The group wins by arranging all four correctly.",
+          "winText": "Put all four events in the order the notes describe.",
+          "scale2": "For 2 players, pre-place the earliest tag and allow 60 seconds.",
+          "scale6": "For 6 players, split into two teams to order the first and last halves, then join them under a 45-second timer.",
+          "meterReward": 8,
+          "why": "Morrow’s notes describe events in a chain, and setting them in order helps the group follow the story carefully.",
+          "data": {
+            "prompt": "Put these events in the order Morrow's notes give—the order in which the friends came upon them, from earliest to latest.",
+            "items": [
+              "Rowan vanished",
+              "The Rowan puppet appeared",
+              "The bell was marked",
+              "The ledger was hidden"
+            ]
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "Reconnect the Name",
+          "kind": "route",
+          "story": "The string-path tiles tremble in the bell's draft. The control spool must reach Rowan's wrist thread, then the nameplate, without crossing the tangled dark strands.",
+          "instructions": "Rotate or slide the tiles to link Rowan’s puppet wrist to the ROWAN nameplate.",
+          "winText": "Connect the puppet wrist to Rowan's nameplate with an unbroken string path.",
+          "scale2": "For 2 players, use a 4-by-4 grid and allow one free tile rotation.",
+          "scale6": "For 6 players, use a 6-by-6 grid; split into route teams and shorten the timer to 75 seconds.",
+          "meterReward": 15,
+          "why": "At the tower, the friends must work out how a string path could join a puppet wrist to its nameplate.",
+          "data": {
+            "gridSize": 5,
+            "from": "Rowan puppet wrist",
+            "to": "ROWAN nameplate"
+          }
+        }
+      ],
+      "clue": "When the spool is restored, Rowan's nameplate warms. The thread pulls towards the frozen lake, where the theatre has built its final moonlit stage. Morrow admits the spell caught two more stagehands when he tried to hide the first mistake.",
+      "twist": "A row of puppets appears in the tower window, each holding a paper lantern. Their shadows point down towards the lake, and one puppet has written 'SING OUR NAMES' in frost on the glass.",
+      "vote": {
+        "question": "How should the group prepare for the final rescue?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bring every nameplate and the recovered spool",
+            "outcome": "Oona packs the nameplates in a clockwork case that refuses to tick until praised.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Practise Fen's four-beat rescue chant",
+            "outcome": "Fen teaches the rhythm; Mittens steals the sheet and sits on it.",
+            "meterDelta": 5
+          },
+          {
+            "id": "c",
+            "label": "Challenge the puppets to a staring contest",
+            "outcome": "The puppets win by not blinking, which is technically easy for puppets.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Final Performance",
+      "zone": "lake",
+      "locationName": "The Moonlit Stage on Gloamwick Lake",
+      "ambience": "aurora",
+      "event": "Under the aurora, the frozen lake glows teal beneath a stage built from sled boards and old velvet curtains. The puppets stand in a circle, strings reaching up into the fog, while Morrow sets the recovered spool beside Rowan's nameplate and asks the friends to lead the rescue. As the first rescue note rings out, the puppets' painted eyes shine like candle flames—and every enchanted friend answers from inside the wood.",
+      "recap": "In the clock tower, the friends uncovered the blue-thread control spool and followed Morrow’s notes about the order of events. The thread drew towards the frozen lake, where lantern-bearing puppets pointed the way to the final stage.",
+      "goal": "Gather your friends at the moonlit lake stage and carry the rescue through together.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The One False Command",
+          "kind": "fib",
+          "story": "The puppet troupe repeats Morrow's final command, but one voice has twisted the words. The ledger and the bell clue reveal which account cannot be true.",
+          "instructions": "Spot the one lie using Rowan’s whispered warning, Morrow’s cabinet notes and the nameplate you reconnected.",
+          "winText": "Find the one false statement: exactly one suspect lies about the command.",
+          "scale2": "For 2 players, highlight the command rule from Morrow's ledger before the choices appear.",
+          "scale6": "For 6 players, have three pairs each inspect one or two statements, then vote on the false one within 45 seconds.",
+          "meterReward": 10,
+          "why": "The troupe’s conflicting accounts make the group’s earlier discoveries important as they consider what to do with the strings.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Morrow Quill",
+                "statement": "The command was to reconnect each puppet wrist to its matching nameplate.",
+                "isLie": false
+              },
+              {
+                "name": "Tilda Tallow",
+                "statement": "The spool's blue thread belongs to the bell-chamber control line.",
+                "isLie": false
+              },
+              {
+                "name": "Pip Thimble",
+                "statement": "The final command was to cut every string at once.",
+                "isLie": true
+              },
+              {
+                "name": "Oona Bellweather",
+                "statement": "Speaking each person's name together helps the bell pattern release the spell.",
+                "isLie": false
+              }
+            ],
+            "reveal": "Pip's statement contradicts the ledger and the Day 4 nameplate puzzle: cutting the strings would leave the enchantment tangled. The correct command is to reconnect each puppet wrist to its matching nameplate while the group speaks the person's name."
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Rescue Chant",
+          "kind": "rhythm",
+          "story": "Fen's chant gives the friends a steady pulse while the bell chamber's strings loosen across the lake. The puppets sway in time, and somewhere beneath the boards Rowan starts tapping along.",
+          "instructions": "Tap with the beat of Fen's named rescue chant. The group wins by hitting at least 10 of the 12 beats.",
+          "winText": "Tap accurately on at least 10 beats to loosen the control strings.",
+          "scale2": "For 2 players, play 10 beats and require 7 accurate taps.",
+          "scale6": "For 6 players, split into three pairs with alternating beats; keep the full 12-beat sequence but use a 100 BPM tempo.",
+          "meterReward": 15,
+          "why": "Fen’s steady carol rhythm gives the friends a shared pulse amid the puppets’ swaying on the lake.",
+          "data": {
+            "song": "Name by Name, Home by Home",
+            "beats": 12,
+            "required": 10,
+            "bpm": 112
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "Rowan, Unstrung",
+          "kind": "sketch",
+          "story": "The last strings fall slack, and Rowan steps from the puppet's painted smile into the aurora-lit snow. Their face is almost familiar beneath the frost, except for the bright, crooked grin the puppet got exactly right.",
+          "instructions": "Draw Rowan’s restored human face using clues from the puppet and their belongings.",
+          "winText": "Draw Rowan with at least three of the described features; the final string vanishes as their friends call their name.",
+          "scale2": "For 2 players, require two features and allow one extra minute.",
+          "scale6": "For 6 players, each pair draws one feature in turn; include at least four features within 90 seconds.",
+          "meterReward": 10,
+          "why": "Rowan’s familiar features give the friends a way to picture the person they are trying to bring back.",
+          "data": {
+            "subject": "Rowan Vale, newly restored from the enchanted puppet",
+            "features": [
+              "crooked, cheerful grin",
+              "short dark curls dusted with frost",
+              "one raised eyebrow",
+              "red scarf wrapped loosely around the neck",
+              "small dimple on the left cheek"
+            ]
+          }
+        }
+      ],
+      "clue": "The friends reconnect every wrist string to its nameplate and speak each enchanted person's name together. The bell gives a clear, warm chime; Rowan and the two missing stagehands step out of their puppet forms, blinking and laughing as the carved wooden faces soften back into painted masks.",
+      "twist": "There is no final twist to fear: Morrow apologises, the puppets bow by themselves one last time, and Mittens claims the best seat before anyone else can. The Christmas gathering begins on the lake with lanterns, cinnamon buns, a slightly off-key rescue chant, and a gift swap where every present is labelled in the giver's handwriting.",
+      "vote": {
+        "question": "How should the friends begin their rescued Christmas celebration?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Invite Morrow to perform the unfinished play with living actors",
+            "outcome": "Morrow takes a bow; Rowan insists on playing the puppet who gets the last word.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "Start with Fen's rescue chant and a lantern dance",
+            "outcome": "Everyone joins in, including the puppets, whose dancing is still wonderfully wooden.",
+            "meterDelta": 7
+          },
+          {
+            "id": "c",
+            "label": "Hold the gift swap before the buns go cold",
+            "outcome": "The parcels are delightfully lumpy, and one contains Mittens' stolen mitten nest.",
+            "meterDelta": 5
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight and at least 9 String Clues, the friends undo the enchantment, restore Rowan and the other captives, and turn the lake stage into a warm Christmas gathering. Morrow's unfinished puppet play becomes a comedy performed by the people it once copied.",
+    "softLoseText": "If the group finishes below 70 Hearthlight or misses a clue, the spell still loosens enough to restore everyone safely on Day 5—but the final performance is a little muddled, the puppets keep one harmless wooden eyebrow each, and the friends celebrate with a promise to solve the missing details together next winter."
+  },
+  "rewards": [
+    "Aurora Thread Cape: a dark-blue cape traced with soft teal puppet-string lights.",
+    "Mittens' Audience Seat: a tiny cat-shaped shoulder companion that gives a judgmental blink.",
+    "The Last Bow Emote: players bow in unison, then one puppet hand pops up to wave.",
+    "Gloamwick Lantern Trail: a cosmetic trail of drifting paper stars and warm candle motes."
+  ]
+}

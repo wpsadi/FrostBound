@@ -1,0 +1,843 @@
+{
+  "id": 55,
+  "title": "The Frozen Clock Tower",
+  "theme": "dark",
+  "tagline": "Five Christmas Eves, one stopped clock, and a town that keeps forgetting its own punchlines.",
+  "setting": {
+    "name": "Bellweather",
+    "description": "A snug mountain town where friends gather for Christmas in a hall beneath an old clock tower. Frost feathers the windows, lanterns sway over the market, and the air smells of pine, candle wax, and cocoa. The clock has stopped at 11:59; its enchantment repeats Christmas Eve, and each repetition steals a little more of the residents’ memories. Everyone can be restored—if the friends restart the clock by midnight on Day 5."
+  },
+  "hook": "The tower’s final tick never comes. Every window in Bellweather holds the same blue-black midnight, every kettle sings the same almost-finished tune, and the clock face insists it is 11:59. At breakfast, the baker introduces herself to her own rolling pin; by dusk, the town’s oldest friends can no longer remember one another’s names. The trail of scattered memories leads from the tower’s frozen gears to an abandoned workshop—and to a clockmaker who meant to preserve one perfect Christmas Eve forever.",
+  "premise": {
+    "who": "You and your friends have gathered in Bellweather for a Christmas celebration beneath its old clock tower, where cocoa steams and lanterns sway over the market. Then the clock stops at 11:59, and Christmas Eve begins repeating.",
+    "stakes": "With every repeated evening, Bellweather’s residents lose more memories and names. If the clock stays frozen, the town may forget the friendships and traditions that make Christmas theirs.",
+    "goal": "Over five days, follow the scattered trail of memories through the tower, market, forest, and workshop. Gather what you need to restart the clock by midnight on the fifth day and give Bellweather its Christmas back."
+  },
+  "cast": [],
+  "palette": {
+    "sky": "#11182F",
+    "accent": "#55C9C2",
+    "glow": "#B8F4FF"
+  },
+  "meter": {
+    "name": "Hearthlight",
+    "start": 50,
+    "winAt": 70
+  },
+  "tokenName": "Memory Shards",
+  "cluesNeeded": 9,
+  "roles": [
+    {
+      "id": "lantern-listener",
+      "name": "Lantern Listener",
+      "ability": "Once per day, your lantern reveals a free hint on any activity.",
+      "abilityKind": "reveal",
+      "emoji": "🏮",
+      "bestFor": "Friends who like a gentle nudge when a puzzle gets foggy.",
+      "storyRole": "You’re the friend who carries a steady lantern and listens for what the shadows are trying to say. When a puzzle turns foggy, your calm attention helps the group find its bearings."
+    },
+    {
+      "id": "market-mingle",
+      "name": "Market Mingle",
+      "ability": "Once per day, ask three extra questions of the town’s NPCs.",
+      "abilityKind": "chatter",
+      "emoji": "🗣️",
+      "bestFor": "Curious friends who want to hear every version of the story.",
+      "storyRole": "You’re the group’s curious conversationalist, always ready to ask one more question over the market chatter. In a town where memories wobble, your knack for listening closely matters."
+    },
+    {
+      "id": "cocoa-keeper",
+      "name": "Cocoa Keeper",
+      "ability": "Once per day, take a cosy, brave break to restore 10 Hearthlight.",
+      "abilityKind": "restore",
+      "emoji": "☕",
+      "bestFor": "Friends who keep the group warm and steady.",
+      "storyRole": "You’re the friend who notices when everyone needs a warm mug and a moment to breathe. Your steady kindness helps the group stay brave through Bellweather’s chilly, uncanny nights."
+    },
+    {
+      "id": "shard-archivist",
+      "name": "Shard Archivist",
+      "ability": "Pin a private note or photo of any clue to the shared board.",
+      "abilityKind": "snapshot",
+      "emoji": "📌",
+      "bestFor": "Friends who spot details and want everyone to remember them.",
+      "storyRole": "You’re the group’s careful note-taker, saving the tiny details others might miss. With memories slipping around Bellweather, keeping the friends’ discoveries together is a welcome talent."
+    },
+    {
+      "id": "bell-ringer",
+      "name": "Bell Ringer",
+      "ability": "Once per day, double the Hearthlight reward from a sequence, rhythm, or catch activity.",
+      "abilityKind": "double",
+      "emoji": "🔔",
+      "bestFor": "Friends with a good ear and a quick tap.",
+      "storyRole": "You’re the friend with a good ear for patterns and a quick sense of rhythm. When the tower’s bells and chimes come into play, your musical focus can help the group find its beat."
+    },
+    {
+      "id": "fog-scout",
+      "name": "Fog Scout",
+      "ability": "Gain 20% more time on timed activities and one extra hidden-item highlight.",
+      "abilityKind": "scout",
+      "emoji": "🧭",
+      "bestFor": "Friends who enjoy searching, exploring, and checking every corner.",
+      "storyRole": "You’re the group’s eager pathfinder, happiest peering around the next frosted corner. Your patience for searching and exploring is especially handy when Bellweather’s fog hides the way."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara-venn",
+      "name": "Mara Venn",
+      "title": "Clockmaker",
+      "personality": "Precise, tender-hearted, and quietly ashamed of how much she misses her late-night workshop routine.",
+      "speechStyle": "Measures feelings in minutes; says “just one more tick” when nervous.",
+      "knowledge": "By Day 4, knows the clock was deliberately set to repeat Christmas Eve and that its chime pattern is in her notes.",
+      "secret": "She froze the clock to preserve the last Christmas Eve she spent with her closest friends before they moved away. She never intended the spell to steal anyone’s memories.",
+      "knowsFromDay": 4,
+      "zone": "cottage",
+      "isSuspect": true,
+      "bio": "At her stopped-clock cottage, Mara Venn greets you with the careful warmth of someone who measures feelings in minutes; when nervous, she murmurs, “just one more tick.”",
+      "wants": "Mara wants Christmas to feel gentle and lasting, and worries that the town’s growing forgetfulness is spoiling the gathering.",
+      "look": {
+        "kind": "human",
+        "primary": "#38496F",
+        "secondary": "#D8C89D",
+        "accessory": "glasses"
+      }
+    },
+    {
+      "id": "tovin-bell",
+      "name": "Tovin Bell",
+      "title": "Tower Keeper",
+      "personality": "Dramatic, superstitious, and easily distracted by a good snack.",
+      "speechStyle": "Whispers “the gears have ears,” then loudly asks who brought biscuits.",
+      "knowledge": "Knows the tower stopped at 11:59 and the clock face displayed a message before the first repeat.",
+      "secret": "He secretly replaced the tower’s squeaky stair with a soft rug and is terrified the town will discover his terrible stitching.",
+      "knowsFromDay": 1,
+      "zone": "tower",
+      "isSuspect": true,
+      "bio": "The tower’s dramatic keeper, Tovin Bell, welcomes you with a whisper—“the gears have ears”—then immediately asks whether anyone brought biscuits.",
+      "wants": "Tovin wants the tower and its Christmas bells to feel safe again, though he worries about what the strange repeating night might bring.",
+      "look": {
+        "kind": "human",
+        "primary": "#5C6B8B",
+        "secondary": "#C7D6E8",
+        "accessory": "scarf"
+      }
+    },
+    {
+      "id": "pip-porridge",
+      "name": "Pip Porridge",
+      "title": "Market Baker",
+      "personality": "Cheerful, stubborn, and convinced every problem improves with a bun.",
+      "speechStyle": "Ends advice with “and a pinch of cardamom!”",
+      "knowledge": "By Day 2, remembers that the first lost memory belonged to the person who set the clock’s winter chime.",
+      "secret": "She has been hiding the last tray of cinnamon stars to keep the repeating market-day crowd from eating them all.",
+      "knowsFromDay": 2,
+      "zone": "market",
+      "isSuspect": true,
+      "bio": "At the market bakery, Pip Porridge offers cheerful advice with a cardamom bun in hand and invariably finishes, “and a pinch of cardamom!”",
+      "wants": "Pip wants everyone in Bellweather to enjoy a warm, well-fed Christmas, and worries the repeating market day is making the town forgetful.",
+      "look": {
+        "kind": "human",
+        "primary": "#9A554B",
+        "secondary": "#F0C88E",
+        "accessory": "apron"
+      }
+    },
+    {
+      "id": "orla-fenn",
+      "name": "Orla Fenn",
+      "title": "Festival Organiser",
+      "personality": "Efficient, warm, and incapable of leaving a ribbon untied.",
+      "speechStyle": "Makes lists aloud and says “lovely, that’s nearly tidy” when stressed.",
+      "knowledge": "By Day 3, recalls Mara carrying a gear-shaped parcel towards the workshop before the clock stopped.",
+      "secret": "She has been rehearsing a surprise toast for the friends’ Christmas gathering and keeps forgetting the last line.",
+      "knowsFromDay": 3,
+      "zone": "hall",
+      "isSuspect": true,
+      "bio": "Festival organiser Orla Fenn is easy to find where the ribbons are; she makes lists aloud and tells herself, “lovely, that’s nearly tidy,” when flustered.",
+      "wants": "Orla wants the Christmas gathering to run smoothly and worries that the town’s looping evening will throw its plans into a muddle.",
+      "look": {
+        "kind": "human",
+        "primary": "#6B4779",
+        "secondary": "#E9C9D9",
+        "accessory": "beanie"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "title": "The Market Magpie",
+      "personality": "Nosy, shiny-object-loving, and more helpful than he admits.",
+      "speechStyle": "Repeats the most interesting word twice: “tick-tick,” “secret-secret.”",
+      "knowledge": "By Day 3, knows that one memory shard shows Mara beside a silver gear and a blue ribbon.",
+      "secret": "He has been collecting dropped buttons for a nest and will return every one if asked politely.",
+      "knowsFromDay": 3,
+      "zone": "market",
+      "isSuspect": false,
+      "bio": "Nim, the market magpie, keeps a bright eye on every stall and repeats the juiciest word twice; a little shiny-object curiosity makes him hard to miss.",
+      "wants": "Nim wants the market to stay lively and full of interesting things, and hopes Christmas brings something worth admiring.",
+      "look": {
+        "kind": "animal",
+        "primary": "#292B38",
+        "secondary": "#7A879D",
+        "accessory": "none",
+        "species": "bird"
+      }
+    },
+    {
+      "id": "edda-pine",
+      "name": "Edda Pine",
+      "title": "Trail Warden",
+      "personality": "Practical, observant, and fond of giving the weather a nickname.",
+      "speechStyle": "Calls every fog bank “the nosy one” and never wastes a word.",
+      "knowledge": "By Day 3, knows the buried gear field lies along the old trail beneath the tower.",
+      "secret": "She has been leaving pinecones in silly hats along the path to cheer up travellers.",
+      "knowsFromDay": 3,
+      "zone": "forest",
+      "isSuspect": false,
+      "bio": "Trail Warden Edda Pine knows the paths outside Bellweather well; she calls each fog bank “the nosy one” and wastes no words on the weather.",
+      "wants": "Edda wants Christmas travellers to find their way safely and worries the thickening fog will make the trails less friendly.",
+      "look": {
+        "kind": "human",
+        "primary": "#3D6255",
+        "secondary": "#D0B887",
+        "accessory": "hood"
+      }
+    }
+  ],
+  "trickster": {
+    "name": "The Pocket Prankster",
+    "pranks": [
+      "Tucks a tiny paper crown onto the grumpiest-looking clockwork gear.",
+      "Swaps two harmless labels on the cocoa tins, then leaves a note: “The cinnamon is feeling mysterious.”",
+      "Puts a knitted mitten on the tower’s smallest bell and claims it looked chilly.",
+      "Leaves a trail of pinecones wearing paper moustaches."
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "The Last Minute",
+      "zone": "tower",
+      "locationName": "The Blueglass Mechanism Room",
+      "ambience": "night",
+      "event": "At 11:59, the tower gives a shudder that rattles frost from the rafters, then falls silent. Below, the town repeats the same Christmas Eve greeting word for word; a mug of cocoa even sets down its own tiny steam curl in exactly the same shape. Tovin whispers, “The gears have ears,” and Nim the magpie steals his biscuit.",
+      "goal": "Explore the silent tower and follow its first signs towards a way forward.",
+      "activities": [
+        {
+          "id": "d1a1",
+          "title": "Search the Still-Ticking Room",
+          "kind": "hidden",
+          "story": "The mechanism room is a forest of frozen brass teeth, blue glass, and shadows that wobble as if they are trying to remember how to move. Find the five things showing a trace of motion.",
+          "instructions": "Search the clutter for the listed objects: things still moving or recently disturbed.",
+          "winText": "Find all five named objects hidden among the clockwork clutter.",
+          "scale2": "Use a longer timer and highlight one object after the first few moments.",
+          "scale6": "Split into three search pairs, add two extra decorative decoys, and use a shorter timer.",
+          "meterReward": 8,
+          "why": "Brass, blue glass and lively shadows: what has the tower been up to?",
+          "data": {
+            "room": "Blueglass Mechanism Room",
+            "items": [
+              {
+                "name": "A lantern whose flame leans sideways",
+                "asset": "lantern"
+              },
+              {
+                "name": "A clock hand trembling at eleven",
+                "asset": "clock"
+              },
+              {
+                "name": "A loose silver gear",
+                "asset": "gear"
+              },
+              {
+                "name": "A note fluttering without wind",
+                "asset": "note"
+              },
+              {
+                "name": "A bell with a quivering clapper",
+                "asset": "bell"
+              },
+              {
+                "name": "A frozen ornament",
+                "asset": "ornament"
+              },
+              {
+                "name": "A dropped mitten",
+                "asset": "mitten"
+              }
+            ],
+            "required": 5
+          }
+        },
+        {
+          "id": "d1a2",
+          "title": "The Clock Face’s Message",
+          "kind": "cipher",
+          "story": "A line of letters glimmers beneath the frost on the clock face. Its blue light points down through the tower floor, towards the place where Christmas Eve keeps repeating.",
+          "instructions": "Decode the scrambled message with the cipher hint. The answer is a short location clue.",
+          "winText": "Decode the clock face’s location clue.",
+          "scale2": "Give the pair extra time and let the hint appear sooner.",
+          "scale6": "Split into two decoding teams; shorten the timer slightly and require a shared answer.",
+          "meterReward": 10,
+          "why": "A frost-glimmering message on the clock face may point the friends towards their next Christmas Eve clue.",
+          "data": {
+            "cipherType": "caesar",
+            "plaintext": "FOREST TRAIL",
+            "hint": "Each letter has been moved three places forward in the alphabet (A became D); step each one back three to read it."
+          }
+        },
+        {
+          "id": "d1a3",
+          "title": "The Keeper’s Riddle",
+          "kind": "riddle",
+          "story": "Tovin finds a riddle scratched into a brass plate, though he insists it was not there yesterday. Its answer, he says, is what the tower needs before it can strike midnight.",
+          "instructions": "Type the object the riddle describes. Spelling variants and listed synonyms count.",
+          "winText": "Name what the tower needs before it can strike midnight.",
+          "scale2": "Offer the hint sooner and allow a longer answer timer.",
+          "scale6": "Take one suggestion from each player, then submit a single team answer.",
+          "meterReward": 8,
+          "why": "Tovin’s brass-plate riddle offers the group a chance to learn what the tower needs before it can strike midnight.",
+          "data": {
+            "riddle": "I am a splinter of crystal, small enough to hold; inside me one moment is kept from growing old. Each looping Eve, the town lets more of me fall—what am I, the broken piece of what people recall?",
+            "answer": "memory shard",
+            "accept": [
+              "memory shard",
+              "shard",
+              "memory piece",
+              "piece of memory",
+              "memory fragment",
+              "fragment of memory",
+              "crystal shard",
+              "memory shards"
+            ],
+            "hint": "Think of what Bellweather is losing with every loop, broken into a small, sharp piece of crystal."
+          }
+        }
+      ],
+      "clue": "The clock face message points to the forest trail. The tower’s trembling bell and fluttering note suggest that the mechanism is not simply broken: something has disturbed the clock’s memory.",
+      "twist": "At the next repeated midnight, Tovin remembers his own name—but forgets what a bell is called. He calls it “the round loud thing” and apologises to it.",
+      "vote": {
+        "question": "How should the friends spend their first night investigating?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Follow the message to the forest trail at first light",
+            "outcome": "The group marks the route together, ready to search where the clock’s scattered gears fell.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Tovin to guard the tower with cocoa and a notebook",
+            "outcome": "Tovin writes down everyone’s names and accidentally includes the cocoa mug as a resident.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Hold a midnight staring contest with the clock",
+            "outcome": "The clock does not blink. The friends do, eventually, and wake with tiny frost moustaches.",
+            "meterDelta": -2
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "title": "Names in the Snow",
+      "zone": "market",
+      "locationName": "The Hushbell Christmas Market",
+      "ambience": "fog",
+      "event": "The market stalls glow through the fog, their lanterns swaying though the air is still. Pip greets the friends by their names, pauses, then introduces herself to the same rolling pin for the third time. A ribbon of silver frost curls around the empty cocoa stand like a question mark.",
+      "recap": "The clock stopped at 11:59, and Bellweather repeated the same Christmas Eve greeting. A message on the clock face pointed towards the forest trail, while Tovin began forgetting what a bell is called.",
+      "goal": "Compare the market’s keepsakes and repeated conversations to learn what Bellweather is forgetting.",
+      "activities": [
+        {
+          "id": "d2a1",
+          "title": "Keepsakes Without Owners",
+          "kind": "match",
+          "story": "Residents repeat their market-day conversations, but their keepsakes still remember who they belong to. Match each item to the person whose words and habits fit it.",
+          "instructions": "Drag each keepsake to its owner, using the market chatter.",
+          "winText": "Match all six keepsakes to the correct resident.",
+          "scale2": "Present four pairs at once and give extra time to inspect the clues.",
+          "scale6": "Split the six pairs among three teams and shorten the timer.",
+          "meterReward": 10,
+          "why": "The market’s familiar keepsakes may help the friends reconnect residents with the habits and people behind them.",
+          "data": {
+            "theme": "Bellweather residents and their unmistakable Christmas-market keepsakes",
+            "pairs": [
+              {
+                "a": "Cardamom bun",
+                "b": "Pip Porridge, who adds cardamom to every suggestion"
+              },
+              {
+                "a": "Brass stair key",
+                "b": "Tovin Bell, the tower keeper"
+              },
+              {
+                "a": "Blue gear parcel tag",
+                "b": "Mara Venn, the clockmaker"
+              },
+              {
+                "a": "Neatly tied ribbon",
+                "b": "Orla Fenn, the festival organiser"
+              },
+              {
+                "a": "Shiny button",
+                "b": "Nim, the magpie"
+              },
+              {
+                "a": "Pinecone with a paper hat",
+                "b": "Edda Pine, the trail warden"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2a2",
+          "title": "What Has Changed?",
+          "kind": "quiz",
+          "story": "The same conversations loop between the stalls, but small differences slip through: a forgotten name, a fresh mark of frost, and one remembered errand—Orla is certain she saw clockmaker Mara carrying a gear-shaped parcel towards her workshop before the clock stopped. The friends compare what they have seen with what the residents can still recall.",
+          "instructions": "Answer four questions using the tower message, market keepsakes and resident accounts.",
+          "winText": "Answer at least three of the four questions correctly.",
+          "scale2": "Use a 0.5 pass ratio and offer a little more time to discuss.",
+          "scale6": "Keep the 0.75 pass ratio and let the group divide question discussion.",
+          "meterReward": 9,
+          "why": "Small differences between repeated conversations could show how the town’s memories are changing.",
+          "data": {
+            "questions": [
+              {
+                "q": "What time is frozen on the tower clock?",
+                "options": [
+                  "10:59",
+                  "11:59",
+                  "12:15",
+                  "11:05"
+                ],
+                "answer": 1,
+                "explain": "The clock stopped one minute before midnight."
+              },
+              {
+                "q": "Which place did the glowing clock-face message point towards?",
+                "options": [
+                  "The forest trail",
+                  "The frozen lake",
+                  "The market bakery",
+                  "The festival hall"
+                ],
+                "answer": 0,
+                "explain": "The decoded message read FOREST TRAIL."
+              },
+              {
+                "q": "What do residents begin to lose during each repeated Christmas Eve?",
+                "options": [
+                  "Their mittens",
+                  "Their sense of direction",
+                  "Their memories and names",
+                  "Their ability to bake"
+                ],
+                "answer": 2,
+                "explain": "Pip and other residents are forgetting names and personal memories."
+              },
+              {
+                "q": "Who carried a gear-shaped parcel towards the workshop?",
+                "options": [
+                  "Edda",
+                  "Nim",
+                  "Orla",
+                  "Mara"
+                ],
+                "answer": 3,
+                "explain": "Orla remembers seeing clockmaker Mara carrying the parcel."
+              }
+            ],
+            "passRatio": 0.75
+          }
+        },
+        {
+          "id": "d2a3",
+          "title": "The Order of the Eve",
+          "kind": "sort",
+          "story": "Orla’s list has been scrambled by the repeating day, but several residents remember fragments of the same evening. Put the moments in the order they happened, from earliest to latest.",
+          "instructions": "Drag the events into order using the residents’ accounts.",
+          "winText": "Place all five remembered events in the correct order.",
+          "scale2": "Show four events at a time and allow a longer timer.",
+          "scale6": "Split the timeline between teams, then combine the halves before submitting.",
+          "meterReward": 8,
+          "why": "Orla’s scrambled evening list holds fragments of the first Christmas Eve that the friends need to put in context.",
+          "data": {
+            "prompt": "Put these events in the order they happened on the first Christmas Eve: first the market lights were lit; then Mara carried a gear parcel to the workshop; then the town gathered in the festival hall; then the tower reached 11:59; finally, the clock stopped.",
+            "items": [
+              "The market lights were lit",
+              "Mara carried a gear parcel to the workshop",
+              "The town gathered in the festival hall",
+              "The tower reached 11:59",
+              "The clock stopped"
+            ]
+          }
+        }
+      ],
+      "clue": "Pip recalls the clockmaker setting the winter chime. Orla remembers Mara carrying a gear-shaped parcel to her workshop before the clock stopped. Each loop takes another piece of the town’s memories.",
+      "twist": "The market fog parts long enough for everyone to see their own names written in frost on the clock tower. One by one, the letters fade—except the friends’ names, which glow faintly.",
+      "vote": {
+        "question": "Who should the friends ask for help before searching the trail?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ask Pip to record residents’ last clear memories",
+            "outcome": "Pip writes the accounts on flour sacks and labels one “possibly haunted, still edible.”",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Orla to organise the clues into a timeline",
+            "outcome": "Orla makes a tidy chart, then adds a cocoa break in a very official box.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Ask Nim to interrogate the shiny gear",
+            "outcome": "Nim pecks it twice and declares, “Suspicious-suspicious!” The gear remains unhelpfully shiny.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Trail of Remembering",
+      "zone": "forest",
+      "locationName": "The Pinehush Trail and Buried Gear Field",
+      "ambience": "blizzard",
+      "event": "Snow whispers across the trail behind town, covering every footprint except a line of brass gears that glints through the drifts. The friends’ lanterns cast long, wobbly shadows between the pines, and a scrap of blue ribbon snags on a branch. From beneath the snow comes a sound like someone humming a tune they almost remember.",
+      "recap": "In the market, residents’ keepsakes and changing conversations showed that memories were slipping with each loop. The friends learned that the clock had frozen at 11:59 and that its message led towards the forest trail.",
+      "goal": "Follow the snow-covered trail and gather what the town’s scattered memories can still show.",
+      "activities": [
+        {
+          "id": "d3a1",
+          "title": "A Path Beneath the Pines",
+          "kind": "route",
+          "story": "The hidden entrance beneath the tower lies beyond a clearing, but the snow has shifted the path tiles into a tangled route. Turn and slide the tiles to connect the clearing to the old stone stair.",
+          "instructions": "Rotate or slide the tiles to link Forest Clearing to Tower Undercroft.",
+          "winText": "Connect the forest clearing to the hidden entrance beneath the tower.",
+          "scale2": "Allow more time and a smaller 4-by-4 layout.",
+          "scale6": "Use the full 5-by-5 layout, divide sections among pairs, and shorten the timer.",
+          "meterReward": 12,
+          "why": "Snow has tangled the route beneath the pines, and the friends need a way through the forest towards the old tower stair.",
+          "data": {
+            "gridSize": 5,
+            "from": "Forest Clearing",
+            "to": "Tower Undercroft"
+          }
+        },
+        {
+          "id": "d3a2",
+          "title": "Dig for a Memory",
+          "kind": "dig",
+          "story": "The gear field is buried under soft snow that gives a little sigh with every step. Somewhere below lies a crystal shard; avoid the buried clock teeth and frozen puddles.",
+          "instructions": "Tap snow tiles on the 6-by-6 field to find the memory shard. Avoid hazards.",
+          "winText": "Uncover the memory shard without exhausting the group’s searches.",
+          "scale2": "Use a 5-by-5 field with fewer hazards and extra searches.",
+          "scale6": "Keep the full field, split it into search zones, and use a shorter timer.",
+          "meterReward": 12,
+          "why": "The buried gear field may hold a memory the town can no longer keep in its own telling.",
+          "data": {
+            "gridSize": 6,
+            "treasure": "shard",
+            "treasureName": "A blue memory shard",
+            "hazards": 8
+          }
+        },
+        {
+          "id": "d3a3",
+          "title": "Draw the Missing Figure",
+          "kind": "sketch",
+          "story": "The shard glows warm in mittened hands and projects a half-remembered scene into the snowy air. Draw the figure it shows so the friends can identify who stood beside the silver gear.",
+          "instructions": "Draw the subject. The AI judge looks for the listed features.",
+          "winText": "Draw a clockmaker beside a silver gear, with a blue ribbon and a warm workshop lamp.",
+          "scale2": "Allow a longer drawing window and let both players add to the same sketch.",
+          "scale6": "Use one shared canvas, have each player add one feature, and shorten the drawing timer.",
+          "meterReward": 10,
+          "why": "A half-remembered scene from the recovered shard needs a clear sketch before the friends can make sense of it.",
+          "data": {
+            "subject": "Mara Venn in her workshop beside a silver gear",
+            "features": [
+              "A person wearing round glasses",
+              "A large gear beside the person",
+              "A blue ribbon tied to the gear",
+              "A small glowing workshop lamp",
+              "A clock face showing 11:59"
+            ]
+          }
+        }
+      ],
+      "clue": "The recovered shard shows Mara in her workshop beside a silver gear tied with blue ribbon. The image confirms Orla’s account: Mara carried a gear parcel before the clock stopped, and the scattered gears form a trail back to her cottage.",
+      "twist": "For one bright moment, the shard restores a resident’s memory of a shared Christmas song. The friends hear the town hum along through the fog—then the tune slips away, leaving everyone smiling at the same time.",
+      "vote": {
+        "question": "What should the friends do with the shard before heading to the cottage?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pin its image to the shared clue board",
+            "outcome": "The sketch glows beside the other clues, clear enough for everyone to study.",
+            "meterDelta": 5
+          },
+          {
+            "id": "b",
+            "label": "Ask Nim to guard it in his button nest",
+            "outcome": "Nim agrees, provided it is “shiny-shiny.” He guards it from a pinecone with a paper moustache.",
+            "meterDelta": 2
+          },
+          {
+            "id": "c",
+            "label": "Let the shard choose the next path",
+            "outcome": "It points towards the cottage, then wobbles as if it would rather point towards cocoa.",
+            "meterDelta": 1
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "title": "The Workshop That Waited",
+      "zone": "cottage",
+      "locationName": "Mara’s Stopped-Clock Cottage",
+      "ambience": "dusk",
+      "event": "Mara’s cottage is still and warm, with frost feathering the inside of the windows and a kettle frozen just before its whistle. Watches cover the walls, all stopped at 11:59; a blue ribbon hangs from a gear cabinet like a bookmark left in a sad story. Beneath the workbench, someone has arranged six mugs in a circle, each with a different friend’s name.",
+      "recap": "The friends followed the forest trail, uncovered a memory shard, and saw a workshop scene beside a silver gear. The image echoed fragments remembered in the market, while a shared Christmas tune briefly returned to the town.",
+      "goal": "Study the cottage’s notes and chimes to prepare a gentle way forward for the frozen clock.",
+      "activities": [
+        {
+          "id": "d4a1",
+          "title": "A Gentle Counterspell",
+          "kind": "mix",
+          "story": "Mara’s notes describe a counterspell that can loosen the frozen clock without breaking it. The recipe is plain clockmaking craft, but the workshop is full of tempting, entirely unhelpful ingredients.",
+          "instructions": "Pick the three ingredients from Mara’s note: one that holds a moment, one that carries motion, one that gives warmth.",
+          "winText": "Select exactly the three ingredients the note describes—no others.",
+          "scale2": "Show six ingredients at a time and allow more selection time.",
+          "scale6": "Keep all eight choices visible, split discussion among teams, and use a shorter timer.",
+          "meterReward": 12,
+          "why": "Mara’s workshop notes describe a careful counterspell, and the friends must understand what belongs in a safe repair.",
+          "data": {
+            "prompt": "Mara’s note reads: “For a spell that remembers, take one thing that holds a moment, one that carries motion, and one that gives a little warmth. Leave the rest for ordinary repairs.”",
+            "clue": "The memory shard holds a moment; the gear carries motion; the ember gives warmth.",
+            "ingredients": [
+              {
+                "name": "Memory shard",
+                "asset": "shard",
+                "correct": true
+              },
+              {
+                "name": "Brass gear",
+                "asset": "gear",
+                "correct": true
+              },
+              {
+                "name": "Candle ember",
+                "asset": "ember",
+                "correct": true
+              },
+              {
+                "name": "Blue ribbon",
+                "asset": "ribbon",
+                "correct": false
+              },
+              {
+                "name": "Snowflake",
+                "asset": "snowflake",
+                "correct": false
+              },
+              {
+                "name": "Cinnamon cookie",
+                "asset": "cookie",
+                "correct": false
+              },
+              {
+                "name": "Silver bell",
+                "asset": "bell",
+                "correct": false
+              },
+              {
+                "name": "Pinecone",
+                "asset": "pinecone",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "d4a2",
+          "title": "Mara’s Chime Pattern",
+          "kind": "sequence",
+          "story": "A note tucked under the cabinet describes a chime pattern that unlocks the gear case. The little bells are dusty, but when tapped, they ring like the first sip of a very cold morning.",
+          "instructions": "Listen to the growing bell pattern, then repeat it in order.",
+          "winText": "Repeat the complete pattern through all five rounds.",
+          "scale2": "Use three rounds and offer a replay before each attempt.",
+          "scale6": "Keep five rounds, rotate who taps each turn, and shorten the between-round pause.",
+          "meterReward": 12,
+          "why": "The dusty bells hold a pattern that may open a cabinet of useful workshop notes.",
+          "data": {
+            "instrument": "bells",
+            "rounds": 5,
+            "startLength": 3
+          }
+        },
+        {
+          "id": "d4a3",
+          "title": "One Claim Cannot Be True",
+          "kind": "fib",
+          "story": "The friends compare three accounts with the recovered shard and the market timeline. Someone is mistaken—or hiding the one detail that would explain the frozen clock.",
+          "instructions": "Spot the one lie of three. Clues: Mara carried the gear parcel before the clock stopped; the shard shows her by the silver gear.",
+          "winText": "Identify the one statement that contradicts the earlier clues.",
+          "scale2": "Give the pair extra time to review the earlier clues.",
+          "scale6": "Have three pairs vote separately, then submit the majority answer.",
+          "meterReward": 14,
+          "why": "Comparing the residents’ accounts with what the friends have already found can help sort uncertainty from fact.",
+          "data": {
+            "suspects": [
+              {
+                "name": "Mara Venn",
+                "statement": "I carried a silver gear to my workshop before the clock stopped.",
+                "isLie": false
+              },
+              {
+                "name": "Orla Fenn",
+                "statement": "I saw Mara carrying the gear parcel before the town gathered in the hall.",
+                "isLie": false
+              },
+              {
+                "name": "Tovin Bell",
+                "statement": "I never saw Mara near the workshop before the clock stopped.",
+                "isLie": true
+              }
+            ],
+            "reveal": "Tovin’s statement is false: Orla remembers seeing Mara carry the parcel, and the recovered shard shows Mara with the silver gear in her workshop. Mara admits she froze the clock to preserve one perfect Christmas Eve with her friends. The spell has been stealing everyone’s memories, the very thing she hoped to keep."
+          }
+        }
+      ],
+      "clue": "The counterspell needs the shard, a gear, and an ember. The chime pattern opens Mara’s cabinet, where her notes confirm that the clock can be restarted without harm. Mara admits she cast the spell to keep a precious Christmas Eve from ending; she is sorry it began erasing the town’s memories.",
+      "twist": "Mara offers to undo the spell at once, but the clock needs the friends’ help at midnight. As she apologises, every mug in the cottage gives a tiny, friendly clink—one bears the name of each player.",
+      "vote": {
+        "question": "How should the friends prepare for the final midnight?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Forgive Mara and ask her to help restart the clock",
+            "outcome": "Mara joins the group with a wrench, a trembling smile, and a promise to stay for the whole party.",
+            "meterDelta": 6
+          },
+          {
+            "id": "b",
+            "label": "Ask Mara to explain the spell to the town first",
+            "outcome": "Mara practices her apology until it sounds like a heartfelt toast instead of a gear manual.",
+            "meterDelta": 4
+          },
+          {
+            "id": "c",
+            "label": "Have everyone rehearse the bell chant in mittens",
+            "outcome": "The chant is muffled but enthusiastic; Tovin insists the mittens improve the acoustics.",
+            "meterDelta": 2
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "title": "The Minute That Belonged to Everyone",
+      "zone": "hall",
+      "locationName": "The Everbright Festival Hall",
+      "ambience": "aurora",
+      "event": "The whole town gathers beneath the clock face, while teal aurora light slips through the high windows and lays shining ribbons across the floor. Mara sets the repaired gear in place; Pip passes around cinnamon stars, and even the forgetful residents hum the chime tune. At 11:59, the friends take their places, ready to give the final minute back to everyone.",
+      "recap": "At Mara’s cottage, the friends studied her counterspell notes and learned a chime pattern from the workshop bells. Mara explained that the enchantment was meant to preserve a precious Christmas Eve, but the spell had begun stealing memories.",
+      "goal": "Bring Bellweather together and help the tower welcome the next midnight.",
+      "activities": [
+        {
+          "id": "d5a1",
+          "title": "The Christmas Eve Bell Chant",
+          "kind": "rhythm",
+          "story": "The town has always rung the bells together before midnight, and the chant is written in chalk around the hall’s frosted floor. Keep the beat steady so the clock’s pendulum remembers how to swing.",
+          "instructions": "Tap along to the chant on the beat.",
+          "winText": "Tap accurately on at least 10 of the 12 beats.",
+          "scale2": "Use a slower tempo and allow more time between taps.",
+          "scale6": "Divide the beats between two groups and use a slightly faster tempo.",
+          "meterReward": 15,
+          "why": "The town’s shared Christmas Eve bell chant can help everyone find the rhythm the clock has been missing.",
+          "data": {
+            "song": "Bellweather’s Christmas Eve Chant",
+            "beats": 12,
+            "required": 10,
+            "bpm": 96
+          }
+        },
+        {
+          "id": "d5a2",
+          "title": "The Midnight Gear Run",
+          "kind": "maze",
+          "story": "The last gear must travel through the clockwork maze to reach the midnight bell. Its little brass teeth click eagerly, as if it has been waiting all week for a turn.",
+          "instructions": "Guide the gear through the maze to the midnight bell.",
+          "winText": "Reach the midnight bell with the final gear.",
+          "scale2": "Use an 8-by-8 maze and a longer timer.",
+          "scale6": "Use a 12-by-12 maze, rotate steering turns between players, and shorten the timer.",
+          "meterReward": 15,
+          "why": "The final gear must travel through the clockwork maze if the midnight bell is to have its turn.",
+          "data": {
+            "size": 10,
+            "goalName": "Midnight Bell",
+            "goalAsset": "bell"
+          }
+        },
+        {
+          "id": "d5a3",
+          "title": "A Toast for the Returning Hour",
+          "kind": "pitch",
+          "story": "The clock is ready, but the spell needs a promise from the people it was meant to protect. Offer a short toast welcoming the town’s memories back—and leave room for one good joke.",
+          "instructions": "Toast memories, friendship and Christmas. The judge scores warmth, hope, friendship and a festive detail.",
+          "winText": "Deliver a toast of at least 12 words that welcomes the town’s memories back.",
+          "scale2": "Give the pair extra writing time and let them compose one shared toast.",
+          "scale6": "Have every player contribute a phrase to one toast, with a shorter writing timer.",
+          "meterReward": 15,
+          "why": "A heartfelt toast can give the gathered friends and residents a hopeful promise to share at midnight.",
+          "data": {
+            "prompt": "Write a toast to Bellweather as the clock strikes midnight, welcoming everyone’s memories back and celebrating friendship.",
+            "criteria": "Reward a clear welcome for the returning memories, friendship among the group, a hopeful tone, and one specific festive image or detail.",
+            "minWords": 12
+          }
+        }
+      ],
+      "clue": "The friends’ collected memory shards, Mara’s counterspell, and the town’s bell chant restore the clock’s complete chime. The clockmaker’s confession explains the enchantment, and the shared toast gives the spell a new purpose: memories may be treasured without trapping the people who made them.",
+      "twist": "At the final stroke, the tower rings twelve times. Memories return in a warm rush: names, jokes, old songs, and the reason Pip’s rolling pin has a tiny scarf. Mara’s spell unravels into harmless blue sparks that drift through the hall like sleepy fireflies.",
+      "vote": {
+        "question": "What should the first restored midnight belong to?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A shared Christmas feast with Mara and the whole town",
+            "outcome": "The friends open the doors, fill the hall with food and lanternlight, and make room for every returning memory.",
+            "meterDelta": 8
+          },
+          {
+            "id": "b",
+            "label": "A group toast, then dancing until the cocoa runs out",
+            "outcome": "Orla’s forgotten final toast line returns mid-sentence, and the town applauds the cocoa mug too.",
+            "meterDelta": 6
+          },
+          {
+            "id": "c",
+            "label": "A quiet bell-ringing thank-you to the tower",
+            "outcome": "The clock gives one contented tick. Tovin thanks it, then asks whether it would like a biscuit.",
+            "meterDelta": 4
+          }
+        ]
+      }
+    }
+  ],
+  "finale": {
+    "winText": "With 70 or more Hearthlight, the tower rings twelve clear strokes and every memory returns. Friends fill the festival hall with a joyful Christmas feast, Mara is welcomed back into the circle, and the clock finally moves forward into a new day.",
+    "softLoseText": "If Hearthlight is below 70, the clock still restarts, but its first chime comes out as a comic little squeak. Everyone’s memories return with a few harmless gaps, which the friends fill in over cocoa and a very enthusiastic retelling of the adventure. The party begins a little late—and lasts a little longer."
+  },
+  "rewards": [
+    "Blueglass Lantern: a teal-glowing lantern with frost patterns that drift like tiny clock hands.",
+    "Memory-Shard Pin: a crystalline lapel pin that glimmers when friends stand together.",
+    "Mara’s Clockwork Scarf: a soft winter scarf with a small, harmless gear that ticks when you laugh.",
+    "Bellweather Midnight Emote: raise a mug, ring a little bell, and toast your friends."
+  ]
+}

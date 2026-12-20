@@ -1,0 +1,1215 @@
+{
+ "id": 97,
+ "lang": "hinglish",
+ "at": 1797762315872,
+ "fields": {
+  "title": {
+   "h": "078719f163b1",
+   "t": "The Last Train of Winter"
+  },
+  "tagline": {
+   "h": "604eed352153",
+   "t": "Ek gaayab train crew, sabotage hui railway line, aur ek ziddi season—last bell bajne se pehle clues jod lo."
+  },
+  "setting.description": {
+   "h": "6df15cf3b1d9",
+   "t": "Ek chhoti si pahadi railway, candle ki roshni se jagmagate Brindlewick gaon ko Spring Station se jodti hai, jo ek frozen lake ke paar chhupa glass-roof wala stop hai. Christmas ke liye The Frostline ki aakhri train mein jama hue dost ab railway ko neele kohre mein lipta paate hain, uske passengers par rahasyamayi jaadu chhaya hai, aur winter apni pakad dheeli karne se inkaar kar raha hai."
+  },
+  "hook": {
+   "h": "0e761c29d569",
+   "t": "Brindlewick ki Christmas gathering mein, purani The Frostline train ek khokhli si seeti deti hai—and waiting room se har passenger gaayab ho jaata hai, peeche unke bhaap chhodte cocoa cups reh jaate hain. Train ruki hui ghadi ke neeche khadi hai, uski rails barf mein dhaki hui; conductor ke ledger mein ek note kehta hai ki use winter ki aakhri bell se pehle Spring Station pahunchna hoga. Kisi ne route ke saath chhedchhad ki hai, aur jaadu gaayab passengers ko train mein be-zarar, kaanch jaise snow-statues bana raha hai. Saboteur ko dhoondo, line theek karo, aur party ke liye sabko ghar le aao."
+  },
+  "premise.who": {
+   "h": "d92ccd92415d",
+   "t": "Tum aur tumhare dost Christmas ke liye candle ki roshni wale Brindlewick mein jama hue ho, The Frostline par ek aakhri ride ke liye taiyaar. Ek khokhli si seeti ke baad waiting room khaali milta hai aur cocoa bhaap chhod raha hota hai, toh tum sab jaadu ke asar mein aaye passengers ko ghar laane nikal padte ho."
+  },
+  "premise.stakes": {
+   "h": "01578cd3ebd0",
+   "t": "Agar The Frostline winter ki aakhri bell se pehle Spring Station nahi pahunchi, toh passengers be-zarar snow-statues bane reh sakte hain aur winter valley par apni pakad banaye rakh sakta hai. Kohre ke us paar tumhare doston ke saath Christmas tumhara intezaar kar raha hai."
+  },
+  "premise.goal": {
+   "h": "7046cb8052b0",
+   "t": "Paanch dinon mein, railway ke clues follow karo, uska toota route phir se theek karo, aur signal tower tak pahucho. Train ko Spring Station pahunchne mein madad karo, taaki passengers pehle jaise ho sakein aur tum sab saath mein Christmas mana sako."
+  },
+  "meter.name": {
+   "h": "e9a6fc7066c3",
+   "t": "Hearthlight"
+  },
+  "tokenName": {
+   "h": "adc3497fe494",
+   "t": "The Frostline ke Clues"
+  },
+  "roles.0.name": {
+   "h": "fa329d2ac11e",
+   "t": "Lamplighter"
+  },
+  "roles.0.ability": {
+   "h": "653ac35bdfa0",
+   "t": "Har din ek baar, tumhara lantern kisi bhi puzzle par ek free hint dikhata hai."
+  },
+  "roles.0.bestFor": {
+   "h": "6a8cc5847352",
+   "t": "Aise players jinhe puzzle mein thoda kohra chhaane par ek chhota sa hint pasand ho."
+  },
+  "roles.0.storyRole": {
+   "h": "e2da09daad88",
+   "t": "Tum Lamplighter ho, woh dost jo puzzle mein kohra chhaane par lantern utha leta hai. Tumhari sthir roshni group ko The Frostline ki badalti parchhaiyon ke beech ek kaam ki detail dhoondhne mein madad karti hai."
+  },
+  "roles.1.name": {
+   "h": "08fde179c66a",
+   "t": "Platform Friend"
+  },
+  "roles.1.ability": {
+   "h": "621ccdf97c44",
+   "t": "Har din railway ke townsfolk se teen extra sawaal poochho."
+  },
+  "roles.1.bestFor": {
+   "h": "fcd8d9d86a46",
+   "t": "Aise curious players jo NPC se har kaam ki detail nikalna chahte hain."
+  },
+  "roles.1.storyRole": {
+   "h": "13ecc1cd3b97",
+   "t": "Tum Platform Friend ho, woh dost jiske paas railway ke logon se poochhne ke liye hamesha ek aur sawaal hota hai. Tumhari dosti-bhari jigyaasa woh chhoti, kaam ki details nikal sakti hai jo tumhare group ko safar ke liye chahiye."
+  },
+  "roles.2.name": {
+   "h": "d0b7f808d5b3",
+   "t": "Cocoa Keeper"
+  },
+  "roles.2.ability": {
+   "h": "ad15fa176bb2",
+   "t": "Har din ek baar, cozy aur himmat dene wala break lekar 10 Hearthlight restore karo."
+  },
+  "roles.2.bestFor": {
+   "h": "bbd06225657c",
+   "t": "Aise players jinhe poore group ka hausla banaye rakhna pasand hai."
+  },
+  "roles.2.storyRole": {
+   "h": "98cc6021b17b",
+   "t": "Tum Cocoa Keeper ho, woh dost jo jaanta hai ki garam mug aur pyaar se kahe gaye kuch lafz thande platform par sabko sambhaal sakte hain. Jab railway ajeeb lagne lage, tum group ka hausla thanda nahi padne dete."
+  },
+  "roles.3.name": {
+   "h": "f17f5e11e05c",
+   "t": "Clue Curator"
+  },
+  "roles.3.ability": {
+   "h": "d92b240eb6b6",
+   "t": "Kisi bhi clue ka private note ya photo shared board par pin karo."
+  },
+  "roles.3.bestFor": {
+   "h": "010f7b1f6109",
+   "t": "Aise players jinhe saboot jama karna aur unki tulna karna pasand hai."
+  },
+  "roles.3.storyRole": {
+   "h": "3549ef47c0ef",
+   "t": "Tum Clue Curator ho, woh dost jo kaagaz ka woh tukda sambhaal leta hai jiske paas se baaki sab lagbhag guzarte chale jaate. Tumhare saaf-suthre notes group ko railway se mili jaankari ki tulna karne mein madad karte hain."
+  },
+  "roles.4.name": {
+   "h": "900a70a53b73",
+   "t": "Signal Drummer"
+  },
+  "roles.4.ability": {
+   "h": "c10ea1f66a06",
+   "t": "Sequence, rhythm, ya catch puzzles par milne wala Hearthlight reward double karo."
+  },
+  "roles.4.bestFor": {
+   "h": "d1c77e68d8b5",
+   "t": "Aise players jinhe timing aur pattern wale games bahut pasand hain."
+  },
+  "roles.4.storyRole": {
+   "h": "efd273f0d22d",
+   "t": "Tum Signal Drummer ho, woh dost jo bells, beats aur khadkhadate wheels mein patterns sun leta hai. Jab The Frostline ko ek sthir signal ki zaroorat ho, tumhari rhythm ki samajh kaam aati hai."
+  },
+  "roles.5.name": {
+   "h": "1056177933af",
+   "t": "Snowpath Scout"
+  },
+  "roles.5.ability": {
+   "h": "2321985acf3d",
+   "t": "Timed puzzles mein 20% zyada waqt aur hidden items ko highlight karne ka ek extra mauka pao."
+  },
+  "roles.5.bestFor": {
+   "h": "5abf542c7ef3",
+   "t": "Aise players jinhe dhyaan se dhoondhna aur aaraam se waqt lena pasand hai."
+  },
+  "roles.5.storyRole": {
+   "h": "8ed888e41d0e",
+   "t": "Tum Snowpath Scout ho, woh sabr wala dost jo har barfili jagah ko dekh leta hai, phir hi use khaali maanta hai. Tumhari baareek nazar group ko railway mein bina jaldi kiye dhoondhne mein madad karti hai, taaki koi detail chhoot na jaaye."
+  },
+  "npcs.0.title": {
+   "h": "00e948e9549e",
+   "t": "The Frostline Conductor"
+  },
+  "npcs.0.personality": {
+   "h": "2db0df3a0a56",
+   "t": "Sthir, dayalu, aur dil hi dil mein dramatic entry se khush; sochte waqt usi peetal ke button ko polish karne ki aadat hai."
+  },
+  "npcs.0.speechStyle": {
+   "h": "45b69241a24c",
+   "t": "Naap-tol kar bole gaye jumle, phir achanak ek chhoti si seeti: “Achha. Yeh toh naya mod hai.”"
+  },
+  "npcs.0.bio": {
+   "h": "eb3e3d4734f2",
+   "t": "Mara Vale The Frostline ko naap-tol kar bole gaye lafzon aur sochte waqt polish kiye jaane wale peetal ke button ke saath chalaati hai; tum use apne Christmas safar ki raah dikhati sthir awaaz ke roop mein jaante ho."
+  },
+  "npcs.0.wants": {
+   "h": "1c750a370575",
+   "t": "Woh chahti hai ki train Spring Station pahunche aur jaadu ke asar mein aaye passengers surakshit pehle jaise ho jaayein."
+  },
+  "npcs.1.title": {
+   "h": "02ebe058a598",
+   "t": "Railway Engineer"
+  },
+  "npcs.1.personality": {
+   "h": "b9c778fad899",
+   "t": "Naye tareeke sochne wala aur seedhi lines ko lekar thoda fuss; jeb mein dher saare bolts rakhta hai aur har wrench ko naam deta hai."
+  },
+  "npcs.1.speechStyle": {
+   "h": "d510ec9f9c37",
+   "t": "Bilkul precise, fast, aur chhoti-chhoti corrections se bhara: “Technically, yeh bahut achha guess hai.”"
+  },
+  "npcs.1.bio": {
+   "h": "ad9623922e97",
+   "t": "Railway Engineer Ivo Pell apni jeb mein bolts rakhta hai aur har wrench ko ek naam deta hai; woh The Frostline crew ka hissa hai, jinki repair ki jaankari safar mein tumhare doston ke kaam aayegi."
+  },
+  "npcs.1.wants": {
+   "h": "406a7d5a8b85",
+   "t": "Woh chahta hai ki railway phir se smoothly chale, aur har tool apni sahi jagah par ho toh aur bhi achha."
+  },
+  "npcs.2.title": {
+   "h": "61f06fb6f0b6",
+   "t": "Carriage Pianist"
+  },
+  "npcs.2.personality": {
+   "h": "4a789f9d401c",
+   "t": "Romantic, dhyaan se sab dekhne wali, aur achhi rhyme se aasani se distract ho jaati hai; har jagah chhoti-chhoti dhunein chhod jaati hai."
+  },
+  "npcs.2.speechStyle": {
+   "h": "19bd448cd82f",
+   "t": "Nervous hone par sentence ka aakhri word gaati hai. “Tracks khamosh ho gaye… khamosh…”"
+  },
+  "npcs.2.bio": {
+   "h": "5116dadc2ef9",
+   "t": "Nessa Quill The Frostline ki carriage pianist hai, aur aksar apne peeche chhoti-chhoti dhunein chhod jaati hai; uska music safar mein sabka mood khushnuma kar deta hai."
+  },
+  "npcs.2.wants": {
+   "h": "f144b513a5a2",
+   "t": "Use umeed hai ki train ke jaane-pehchaane gaane aur Christmas ki mehfil sabko sukoon de sakte hain."
+  },
+  "npcs.3.title": {
+   "h": "90c251ef9e6c",
+   "t": "Black-Pine Signal Keeper"
+  },
+  "npcs.3.personality": {
+   "h": "8d0bfb474265",
+   "t": "Dil ka saaf, zara ghabraya hua, aur andhere se maafi maange bina spooky kahaani suna hi nahi sakta."
+  },
+  "npcs.3.speechStyle": {
+   "h": "02ca38e4777a",
+   "t": "Zor se phusphusata hai: “Main tumhe ghabrana nahi chahta, par—oh, sorry, maine ghabra diya.”"
+  },
+  "npcs.3.bio": {
+   "h": "503e36b42372",
+   "t": "Black-Pine Signal Keeper Tobin Wisp zor se phusphusata hai, phir andhere se maafi maangta hai; use railway woods ki jaankaari hai, aur raaste mein tum jin doston se madad loge, unmein se ek hai."
+  },
+  "npcs.3.wants": {
+   "h": "6522079e7d8c",
+   "t": "Woh chahta hai ki woods ke beech railway safe aur clear rahe—aur umeed karta hai ki ped trains jaise sunai dena thoda kam kar dein."
+  },
+  "npcs.4.title": {
+   "h": "bbff03daaccf",
+   "t": "Lake-Railway Magpie"
+  },
+  "npcs.4.personality": {
+   "h": "075bf7216ecf",
+   "t": "Ek clever magpie jo chamakdaar cheezein jama karti hai, jise crow kehna pasand nahi, aur jo zyaadatar insaanon se tracks ko behtar jaanti hai."
+  },
+  "npcs.4.speechStyle": {
+   "h": "0cd11b70763d",
+   "t": "Chhote elaan, kabhi-kabhi nakal: “Key! Key! Meri nahi!”"
+  },
+  "npcs.4.bio": {
+   "h": "8c8d059df6fb",
+   "t": "Pip ek clever Lake-Railway Magpie hai jo chamakdaar cheezein jama karti hai aur use crow kehne par aitraaz karti hai; yeh tez nazar waali chidiya tracks par nazar rakhti hai."
+  },
+  "npcs.4.wants": {
+   "h": "4cd4698d7ade",
+   "t": "Pip chamakdaar khazaane jama karti rehna chahti hai aur sabko yakeen dilana chahti hai ki woh crow nahi hai."
+  },
+  "npcs.5.title": {
+   "h": "7c6afd626f98",
+   "t": "Spring Station Keeper"
+  },
+  "npcs.5.personality": {
+   "h": "9fc80b8a88ec",
+   "t": "Pyaari aur practical, jise purani spooky railway kahaaniyon aur pastry ke zaroorat se zyaada bhare dabbon se khaas lagaav hai."
+  },
+  "npcs.5.speechStyle": {
+   "h": "6ea7a615fe17",
+   "t": "Dostana sawaal aur pakki salah: “Achha toh, kise bhook lagi hai, aur kaun jhooth bol raha hai?”"
+  },
+  "npcs.5.bio": {
+   "h": "bb756f3c1da9",
+   "t": "Spring Station Keeper Ona Bellweather practical salah deti hai aur use spooky railway kahaaniyon se khaas lagaav hai; station par milegi, shaayad pastry ke zaroorat se zyaada bhare dabbe ke paas."
+  },
+  "npcs.5.wants": {
+   "h": "c02499fc695e",
+   "t": "Woh chahti hai ki station train aur Christmas ke mehmaanon ke liye taiyaar ho, aur sabke liye kaafi treats bhi hon."
+  },
+  "trickster.name": {
+   "h": "b66b042b4938",
+   "t": "Pocket Jester"
+  },
+  "trickster.pranks.0": {
+   "h": "4ac47e237b5e",
+   "t": "Kisi player ka cocoa mug kuch inches khiska deta hai aur ek chhota sa kaagaz ka sign chhod jaata hai, jis par likha hai “Yeh dakshin ki taraf chala gaya hai.”"
+  },
+  "trickster.pranks.1": {
+   "h": "a2c32bdcb0c1",
+   "t": "Kisi ke hood mein felt ka snowflake chhupa deta hai, jo clue ke dramatic khulaase ke waqt phadphada kar bahar nikalta hai."
+  },
+  "trickster.pranks.2": {
+   "h": "7b0eeb4135cc",
+   "t": "Group ke mittens ko clue board ki taraf muh kiye ek chhote se audience ki tarah saja deta hai."
+  },
+  "days.0.title": {
+   "h": "f57c01166ed7",
+   "t": "Woh Whistle Jismein Koi Passenger Nahi"
+  },
+  "days.0.locationName": {
+   "h": "3371d0ee2708",
+   "t": "Brindlewick’s Snowbound Station"
+  },
+  "days.0.event": {
+   "h": "a6043712ca08",
+   "t": "Station ki ghadi 11:59 par ruki hai, uski sui par paale ki parat jami hai, aur aakhri train khaali platform se seeti bajaati hai. Laawaris mugs mein cocoa se bhaap uth rahi hai, aur carriage ki khidkiyon ke peeche, paanch feeke silhouettes bilkul chupchaap baithe hain—muffler aur chintit chhote chehron waali barf ki moortein. Conductor Mara ki awaaz peetal ki bolne waali tube se khadkhadaati hui aati hai: “Un par jaadu hai, unhe chot nahi lagi. Hamare paas sardiyon ki aakhri ghanti bajne tak ka waqt hai.”"
+  },
+  "days.0.goal": {
+   "h": "2e51bad21491",
+   "t": "Pata lagao ki The Frostline ko kahan jaana hai aur station ne tumhare liye kya dhoondhne ko chhoda hai."
+  },
+  "days.0.clue": {
+   "h": "75e012052b5e",
+   "t": "Ledger se pakka hota hai ki train ko Spring Station pahunchna hoga. Passenger list mein paanch logon ke naam hain, par unke gaayab hone se pehle hi station ki ghadi ruk gayi thi; jaadu railway se juda hai, mehfil se nahi."
+  },
+  "days.0.twist": {
+   "h": "7d0795b945f2",
+   "t": "Carriage ke sheeshe ke peeche ke silhouettes bina kisi shaq ke gaayab dost hi hain. Paala ek moorti ke sheeshe mein dikhte aks par chhoti si moochh bana deta hai, aur uska jama hua grin maano aankh maar kar jawaab deta hai."
+  },
+  "days.0.vote.question": {
+   "h": "85c2c9d9d8d1",
+   "t": "Black-pine woods mein safar ke liye group ko kaise taiyaari karni chahiye?"
+  },
+  "days.0.vote.options.0.label": {
+   "h": "09ac134aea45",
+   "t": "Repair tools aur garam lantern pack karo"
+  },
+  "days.0.vote.options.0.outcome": {
+   "h": "3680aa5d8e09",
+   "t": "Ivo samajhdaari se chuna hua tool roll pakda deta hai aur yeh dekhkar khush hone ka naatak nahi karta ki tumne uske labels notice kiye."
+  },
+  "days.0.vote.options.1.label": {
+   "h": "ebc08964466f",
+   "t": "Mara se train garam rakhne ko kaho"
+  },
+  "days.0.vote.options.1.outcome": {
+   "h": "19a9a3e4794c",
+   "t": "Mara engine cab mein cocoa banaati hai; mugs ek cozy, tasalli dene waali lay mein khadkhadaate hain."
+  },
+  "days.0.vote.options.2.label": {
+   "h": "590ab38380cc",
+   "t": "Moortiyon ke liye dramatic vidaai rakho"
+  },
+  "days.0.vote.options.2.outcome": {
+   "h": "60d233bad0ef",
+   "t": "Sab sheeshe jaise passengers ko shaandaar sa bow dete hain. Pip bhi bow karti hai, phir ek button chura leti hai."
+  },
+  "days.0.activities.0.title": {
+   "h": "ad8318683053",
+   "t": "Stationmaster ki Paheli"
+  },
+  "days.0.activities.0.story": {
+   "h": "d092e2f2bed0",
+   "t": "Stationmaster ki jami hui desk par ek paheli khurachi hui hai, bilkul ek chhoti si doodle ke neeche jisme muffler pehni train bani hai. Iska jawab us jagah ka naam hai jahan train ko mausam phir se badalne ke liye pahunchna hoga."
+  },
+  "days.0.activities.0.instructions": {
+   "h": "381e9401fcef",
+   "t": "Paheli padho aur jawab type karo. Jawab kisi jagah ka naam hai, kisi insaan ka nahi."
+  },
+  "days.0.activities.0.winText": {
+   "h": "5f44cd085e62",
+   "t": "Train ki manzil ka naam bata kar paheli suljhao."
+  },
+  "days.0.activities.0.scale2": {
+   "h": "fdddb9debe64",
+   "t": "Do players ke saath, aakhri tukbandi waali line ke aas-paas ki frost halki ho jaati hai aur jawab ki aam spelling variations bhi chalengi."
+  },
+  "days.0.activities.0.scale6": {
+   "h": "e17378e77ff3",
+   "t": "Chhe players ke saath, do paheli-padhne waali teams banao; dono apna guess submit kar sakti hain, aur group ko ek shared hint milega."
+  },
+  "days.0.activities.0.why": {
+   "h": "50500957dc98",
+   "t": "Jami hui desk ki paheli tumhare doston ko us manzil ki taraf ishara karti hai jahan train ko pahunchna hai."
+  },
+  "days.0.activities.0.data.riddle": {
+   "h": "a6f5ac2241c7",
+   "t": "Main wahan intezaar karta hoon jahan sardiyon ki aakhri patriyan khatam hoti hain,\\nJahan kaanch ki chhat subah ki roshni ko sone jaisa thaam leti hai.\\nMujh tak pahuncho, aur mausam phir se sanwar jaayenge—\\nKaunsa station soyi hui thand ko jagata hai?"
+  },
+  "days.0.activities.0.data.hint": {
+   "h": "306c3a9b3bc5",
+   "t": "Manzil ka naam us mausam par rakha gaya hai jo sardi ke baad aata hai."
+  },
+  "days.0.activities.1.title": {
+   "h": "4bd9c9bd74aa",
+   "t": "Waiting-Room ki Yaadgaar Cheezein"
+  },
+  "days.0.activities.1.story": {
+   "h": "58f20d202a7c",
+   "t": "Chhoda hua waiting room cedar, thandi dhaatu aur thode se jild-jaisi parat chadha cocoa ki khushboo se bhara hai. Dhundh ke unhe nigalne se pehle aakhri passengers ne jo paanch cheezein chhodi thin, unhe dhoondo."
+  },
+  "days.0.activities.1.instructions": {
+   "h": "c403c86f8921",
+   "t": "Bikhre hue room mein dhoondo aur naam di hui cheezein ikatthi karo. Khaali ticket punch ki jhankar ko nazarandaaz karo; woh yaadgaar cheezon mein se nahi hai."
+  },
+  "days.0.activities.1.winText": {
+   "h": "b4f7151a9bd2",
+   "t": "Chhupi hui paanchon cheezein dhoondo: ek chaabi, ek khat, ek muffler, ek ghadi aur ek ghanti."
+  },
+  "days.0.activities.1.scale2": {
+   "h": "00a59b0d2193",
+   "t": "Do players ke saath, ek extra cheez highlight karo aur dhoondhne ke liye thoda aur waqt do."
+  },
+  "days.0.activities.1.scale6": {
+   "h": "680c62286c32",
+   "t": "Chhe players ke saath, search pairs mein baanto; teen harmless decoy cheezein jodo aur timer thoda kam kar do."
+  },
+  "days.0.activities.1.why": {
+   "h": "78937c8dc1ff",
+   "t": "Chhodi hui yaadgaar cheezein waiting room mein passengers ke aakhri lamhon ki ek jhalak dikhati hain."
+  },
+  "days.0.activities.1.data.room": {
+   "h": "a66e1e867b94",
+   "t": "Ek dhundhla railway waiting room: frost-lagi khidkiyan, pattion wala luggage rack, gira hua umbrella stand, ek bench jiska ek spring cheekhta hai, aur neeli lantern ke neeche ticket counter. Cocoa ki bhaap khidki ki dehleez ke upar ghumav leti hai; kaagaz ka snowflake ghoomta rehta hai, haalaanki room mein hawa nahi hai."
+  },
+  "days.0.activities.2.title": {
+   "h": "bc5bc643a5c7",
+   "t": "Ledger ki Chetavni"
+  },
+  "days.0.activities.2.story": {
+   "h": "91d71843cf1b",
+   "t": "Mara conductor ka ledger kholti hai; uske panne aapas mein sarsarate hain, haalaanki unhe koi hawa nahi chhoo rahi. Kinare par ek message uljhe hue secret code mein likha hai, engineer ke saaf block letters mein."
+  },
+  "days.0.activities.2.instructions": {
+   "h": "6b1b3fd2047a",
+   "t": "Secret code hint ka istemaal karke message decode karo, phir words enter karo. Words ke beech spaces hain."
+  },
+  "days.0.activities.2.winText": {
+   "h": "9d8c13e9f8c3",
+   "t": "Puri chetavni decode karke enter karo."
+  },
+  "days.0.activities.2.scale2": {
+   "h": "2c994b723409",
+   "t": "Do players ke saath, cipher alphabet ke pehle aur aakhri letters ek extra, halka sa hint ke taur par dikhao."
+  },
+  "days.0.activities.2.scale6": {
+   "h": "92bc1a05f96f",
+   "t": "Chhe players ke saath, message ko do hisson mein baanto aur submit karne se pehle solutions compare karo."
+  },
+  "days.0.activities.2.why": {
+   "h": "b7386c6badb8",
+   "t": "Ledger ki uljhi hui chetavni railway ki zaroori manzil ko lafzon mein batati hai."
+  },
+  "days.0.activities.2.data.hint": {
+   "h": "bc88f10baa01",
+   "t": "Ledger ke words har letter ke hisaab se ulte likhe gaye hain."
+  },
+  "days.1.title": {
+   "h": "20348dd65aa8",
+   "t": "Barf Mein Koyla"
+  },
+  "days.1.locationName": {
+   "h": "25ab6d50db9f",
+   "t": "The Black-Pine Railway Woods"
+  },
+  "days.1.event": {
+   "h": "c24c4dbb8c97",
+   "t": "Kaale pine ke pedon ke beech barfili hawa ke jhonke chalte hain, railway ko chhupa dete hain, jab tak lohe ki patriyan muskaan jaisi chamakti hui nazar nahi aati. Track ke paas ek supply sled ek taraf gira pada hai; uske bolts dhalan se neeche ludhak rahe hain aur kaale koyle ke shakki tukde unke peeche uchhalte aa rahe hain. Tobin fusfusata hai, “Yeh jungle bilkul asli train jaisi awaaz nikaal raha hai,” aur ped turant bilkul usi ki nakal mein charmarate hain."
+  },
+  "days.1.recap": {
+   "h": "30a2b0a8df2d",
+   "t": "Barf se dhake station par, paheli aur ledger ne Spring Station ki taraf ishara kiya, jabki waiting room ki yaadgaar cheezon ne dikhaya ki passengers kitni achanak gaayab hue. Carriage ke sheeshe ke peeche ke saaye bina kisi shak ke tumhare laapata dost the."
+  },
+  "days.1.goal": {
+   "h": "01321c627c1a",
+   "t": "Sahi repair supplies ikatthi karo aur pata lagao ki barfila jungle damaged railway ke baare mein kya bata sakta hai."
+  },
+  "days.1.clue": {
+   "h": "cab85cf8dbb6",
+   "t": "Koyla taaza hai aur jaanbujhkar bikhera gaya hai; bootprints sabotaged supply sled se lake crossing ki taraf jaate hain. Sahi repair kit mein bolts, ek lantern aur rail wrench hain—kisi ne kaam ki supplies ko ek dikhavati gadbad ke neeche dafnana chaha. Barf ke bootprints bharne se pehle Tobin unki photo kheench leta hai."
+  },
+  "days.1.twist": {
+   "h": "0ca50e3ab3a4",
+   "t": "Koyle ka ek tukda Mara ke boot tak ludhakta hai aur uske neeche muhar lagi peetal ki chaabi dikhata hai. Pip neeche jhapatta hai, chaabi utha leta hai, phir turant use ek mitten mein gira deta hai, jaise kuch hua hi na ho."
+  },
+  "days.1.vote.question": {
+   "h": "6b14fffaade5",
+   "t": "Doston ko mili hui station ki chaabi ka kya karna chahiye?"
+  },
+  "days.1.vote.options.0.label": {
+   "h": "47339e752e23",
+   "t": "Ise shared clue board par rakho"
+  },
+  "days.1.vote.options.0.outcome": {
+   "h": "1f95d6510576",
+   "t": "Chaabi ko ledger ki copy ke paas pin kar diya jaata hai, jahan sab uske anokhe crescent-shape waale daant ko dekh sakte hain."
+  },
+  "days.1.vote.options.1.label": {
+   "h": "f33042626495",
+   "t": "Mara ko dekh-rekh mein ise le jaane do"
+  },
+  "days.1.vote.options.1.outcome": {
+   "h": "7a24557749e3",
+   "t": "Mara gambhirta se sir hila kar chaabi le leti hai, phir poochhti hai ki kya kisi ne uska doosra glove dekha hai."
+  },
+  "days.1.vote.options.2.label": {
+   "h": "5b2d3a23c49f",
+   "t": "Sambhaal kar rakhne ke liye ise Pip ko do"
+  },
+  "days.1.vote.options.2.outcome": {
+   "h": "ba1e5e040def",
+   "t": "Pip ise pinecones ke ghosle mein chhupa deta hai. Group ko woh turant mil jaata hai; Pip bahut impress nazar aata hai."
+  },
+  "days.1.activities.0.title": {
+   "h": "909d97703e28",
+   "t": "Ivo ki Repair Kit"
+  },
+  "days.1.activities.0.story": {
+   "h": "096edb2fa551",
+   "t": "Engineer ka note pine ke tane par jam gaya hai, us par ek saaf-suthra chhota diagram hai aur “supplies” shabd par cocoa ka ek chhalla laga hua hai. Note mein diye gaye items hi chuno; lalchane wale extra items rail theek nahi karenge."
+  },
+  "days.1.activities.0.instructions": {
+   "h": "22107fffd558",
+   "t": "Options mein se repair ke sahi ingredients chuno. Tools aur dhokhe wale options mein farq samajhne ke liye clue text dekho."
+  },
+  "days.1.activities.0.winText": {
+   "h": "9a7d0bbdc3ca",
+   "t": "Engineer ke note mein jitni supplies maangi hain, bas utni hi pack karo—koi dhokhe wala item nahi."
+  },
+  "days.1.activities.0.scale2": {
+   "h": "02a7d5d2b0c2",
+   "t": "Do players hon, toh ek lalchane wala dhokhe ka item hatao aur har sahi item ka pehla letter dikhao."
+  },
+  "days.1.activities.0.scale6": {
+   "h": "bdb6a9e58c45",
+   "t": "Chhe players hon, toh do supply teams banao; do extra dhokhe wale items jodo aur lock in karne se pehle sabki razamandi lo."
+  },
+  "days.1.activities.0.why": {
+   "h": "72d5e7e45ec4",
+   "t": "Ivo ke jame hue note mein likha hai ki railway par kaam karne ke liye repair crew ko kya chahiye."
+  },
+  "days.1.activities.0.data.prompt": {
+   "h": "d6c1d6652d3e",
+   "t": "Engineer ka note: “Joint ko kasne ke liye iron bolts, nishaan dekhne ke liye ek lantern, aur switch ghumane ke liye rail wrench lana. Coal koi tool nahi hai, chahe woh kitne hi dramatic tareeke se ludhke.”"
+  },
+  "days.1.activities.0.data.clue": {
+   "h": "d846585264c7",
+   "t": "Note mein teen kaam ki supplies likhi hain: ek fastener, ek roshni ke liye, aur switch ghumane ka ek tool."
+  },
+  "days.1.activities.1.title": {
+   "h": "911273ba7ddb",
+   "t": "Bolts aur Black Coal"
+  },
+  "days.1.activities.1.story": {
+   "h": "bf036e9bdf26",
+   "t": "Chhedchhad ki gayi sled apna saara samaan dhalan par gira rahi hai, aur har uchhalta bolt ek chhoti, naraaz ghanti jaisi awaaz kar raha hai. Kaam ke iron bolts pakdo, isse pehle ki coal ke tukde snowbank mein dhadam se gir jaayen."
+  },
+  "days.1.activities.1.instructions": {
+   "h": "bb1f027a8e30",
+   "t": "Gir rahe iron bolts pakdo aur black coal ke tukdon se bacho. Timer khatam hone se pehle target tak pahuncho."
+  },
+  "days.1.activities.1.winText": {
+   "h": "ff22636e566e",
+   "t": "Coal uthaye bina 45 seconds mein 12 bolts pakdo."
+  },
+  "days.1.activities.1.scale2": {
+   "h": "5b818f86ee38",
+   "t": "Do players hon, toh girne ki raftaar kam karo aur timer 15 seconds badhao."
+  },
+  "days.1.activities.1.scale6": {
+   "h": "2d279fa7c11e",
+   "t": "Chhe players hon, toh pakadne ke liye do lanes mein baanto; target 18 bolts karo aur timer 5 seconds kam karo."
+  },
+  "days.1.activities.1.why": {
+   "h": "bd9ca40d1028",
+   "t": "Ludhakta hua sled ka samaan kaam ki supplies ko barf ke neeche daba dene ka khatra paida karta hai."
+  },
+  "days.1.activities.2.title": {
+   "h": "b18b0fb305e2",
+   "t": "Jungle ko kya yaad hai"
+  },
+  "days.1.activities.2.story": {
+   "h": "fd6e74233ffa",
+   "t": "Tobin ki lantern ledger ki copy aur palti hui sled ke paas use dikhe taaze bootprints par lambi parchhaiyaan daalti hai. Jab group sach aur dhundhli baaton ko alag karta hai, toh lagta hai jaise jungle ne saans rok rakhi ho."
+  },
+  "days.1.activities.2.instructions": {
+   "h": "af2106c47783",
+   "t": "Ledger, Ivo ke note aur Tobin ne jo dekha, unke aadhar par multiple-choice sawaalon ke jawab do. Har sawaal ke liye ek jawab chuno."
+  },
+  "days.1.activities.2.winText": {
+   "h": "0372b37c9115",
+   "t": "Chaar mein se kam se kam teen sawaalon ke sahi jawab do."
+  },
+  "days.1.activities.2.scale2": {
+   "h": "20eaf7eebc86",
+   "t": "Do players hon, toh har sawaal ke liye 10 extra seconds do aur pehli choice ke baad ek galat option dikhao."
+  },
+  "days.1.activities.2.scale6": {
+   "h": "ea19fc1f3cf4",
+   "t": "Chhe players hon, toh do teams mein jawab do; har team baat-cheet kar sakti hai, par har sawaal ke liye ek hi shared jawab de sakti hai."
+  },
+  "days.1.activities.2.why": {
+   "h": "a17a5c69cf7e",
+   "t": "Ledger, repair note aur tracks tumhare group ko jungle ki bechain kar dene wali goonj se sach alag karne ka tareeka dete hain."
+  },
+  "days.1.activities.2.data.questions.0.q": {
+   "h": "acb35e10fa8e",
+   "t": "Ledger mein kaunsi manzil ka naam diya gaya hai?"
+  },
+  "days.1.activities.2.data.questions.0.options.0": {
+   "h": "6851b16dc897",
+   "t": "Winter Market"
+  },
+  "days.1.activities.2.data.questions.0.options.1": {
+   "h": "01d84c86dc3f",
+   "t": "Spring Station"
+  },
+  "days.1.activities.2.data.questions.0.options.2": {
+   "h": "f3ee08108255",
+   "t": "Black-Pine Depot"
+  },
+  "days.1.activities.2.data.questions.0.options.3": {
+   "h": "64ceedf514be",
+   "t": "The Lake Platform"
+  },
+  "days.1.activities.2.data.questions.0.explain": {
+   "h": "75a4843138f2",
+   "t": "Ledger kehta hai ki train ko Spring Station pahunchna hai."
+  },
+  "days.1.activities.2.data.questions.1.q": {
+   "h": "237eef2d46dc",
+   "t": "Ivo ke note mein kaunsi cheez repair supply ke taur par nahi di gayi hai?"
+  },
+  "days.1.activities.2.data.questions.1.options.0": {
+   "h": "ef09b4612b8b",
+   "t": "Iron bolts"
+  },
+  "days.1.activities.2.data.questions.1.options.1": {
+   "h": "57f7ad125274",
+   "t": "Ek lantern"
+  },
+  "days.1.activities.2.data.questions.1.options.2": {
+   "h": "11b17019d961",
+   "t": "Ek rail wrench"
+  },
+  "days.1.activities.2.data.questions.1.options.3": {
+   "h": "adca986f9d4d",
+   "t": "Black coal"
+  },
+  "days.1.activities.2.data.questions.1.explain": {
+   "h": "e00bac75e6cd",
+   "t": "Note mein saaf likha hai ki coal koi tool nahi hai."
+  },
+  "days.1.activities.2.data.questions.2.q": {
+   "h": "05405a36f482",
+   "t": "Supply sled ke paas kya bikhra hua tha?"
+  },
+  "days.1.activities.2.data.questions.2.options.0": {
+   "h": "adca986f9d4d",
+   "t": "Black coal"
+  },
+  "days.1.activities.2.data.questions.2.options.1": {
+   "h": "f54f69e8bb0e",
+   "t": "Neeli berries"
+  },
+  "days.1.activities.2.data.questions.2.options.2": {
+   "h": "0b2d549981a8",
+   "t": "Glass beads"
+  },
+  "days.1.activities.2.data.questions.2.options.3": {
+   "h": "4b97237665c6",
+   "t": "Ginger biscuits"
+  },
+  "days.1.activities.2.data.questions.2.explain": {
+   "h": "7a6db325d1b5",
+   "t": "Sled ne track ke paas black coal ke tukde gira diye the."
+  },
+  "days.1.activities.2.data.questions.3.q": {
+   "h": "057c1905ca1f",
+   "t": "Tobin ne track ke paas kya dekha tha?"
+  },
+  "days.1.activities.2.data.questions.3.options.0": {
+   "h": "59b922217a5e",
+   "t": "Taaze bootprints"
+  },
+  "days.1.activities.2.data.questions.3.options.1": {
+   "h": "a86bcd69e935",
+   "t": "Hanson ka jhund"
+  },
+  "days.1.activities.2.data.questions.3.options.2": {
+   "h": "611bbc98be43",
+   "t": "Ghadi ki tooti hui sui"
+  },
+  "days.1.activities.2.data.questions.3.options.3": {
+   "h": "a24a6f1dff4d",
+   "t": "Pankhon ka nishaan"
+  },
+  "days.1.activities.2.data.questions.3.explain": {
+   "h": "22e335f20c15",
+   "t": "Tobin ne barf mein taaze bootprints dekhe the."
+  },
+  "days.2.title": {
+   "h": "469551db55d5",
+   "t": "Sheeshe ke Neeche Wala Crossing"
+  },
+  "days.2.locationName": {
+   "h": "8f32ac17204e",
+   "t": "The Frozen Lake Crossing"
+  },
+  "days.2.event": {
+   "h": "5effe8e3f3dc",
+   "t": "Jheel aurora ke neeche chamak rahi hai, hari aur baingani roshni saaf barf ke neeche dikh rahi tooti rails par phisal rahi hai. Ivo switch housing ke paas ghutnon ke bal baitha hai, chaand ke aakar ke nishaan se paala ponch raha hai, jabki train pashchimi kinaare par apne lamps ko sabr se blink karte hue intezaar kar rahi hai. Carriage ki khidkiyon ke neeche se ek dabi-dabi dastak ka jawaab aata hai: passengers abhi bhi wahin hain, abhi bhi safe hain, aur statue jaisa kam dikhne ke liye kaafi betaab hain."
+  },
+  "days.2.recap": {
+   "h": "3178e260a995",
+   "t": "The Black-Pine Railway Woods mein, tumhari toli ne repair supplies ko decoys se alag kiya aur koyle aur bootprints ke barfile nishaan ka peecha karte hue jheel ki taraf badhi. Koyle ke neeche se ek peetal ki chaabi mili, aur Pip ne use thodi der ke liye apna bataya, phir use mitten mein gira diya."
+  },
+  "days.2.goal": {
+   "h": "aa1cbbf90888",
+   "t": "Barfili jheel par safe crossing banao aur damaged switch ko repair ke liye tayyar karo."
+  },
+  "days.2.clue": {
+   "h": "b77fcc03d7fa",
+   "t": "Chaand ka emblem switch housing se match karta hai, aur repair ke steps saaf hain. Mili hui chaabi stationmaster ke taale mein fit hoti hai; uska chaand ke aakar ka daant switch cabinet ke nishaan se match karta hai. Station ki spare key tak pahunch rakhne waala koi ise khol sakta tha."
+  },
+  "days.2.twist": {
+   "h": "93419533a111",
+   "t": "Repair hui rail ek pyari si chamakdar ghanti bajati hai. Intezaar karti train mein, barf ka statue bana ek passenger haath uthata hai aur khidki ke andar ki taraf ek bilkul sahi hatheli ka nishaan chhodta hai. Woh turant pighal kar ek nanha sa dil ban jaata hai."
+  },
+  "days.2.vote.question": {
+   "h": "eee24b31851b",
+   "t": "Passengers ke alibis ki jaanch karte waqt chaabi kis ke paas honi chahiye?"
+  },
+  "days.2.vote.options.0.label": {
+   "h": "b7853b9adf43",
+   "t": "Ise toli ke clue keeper ke paas rakho"
+  },
+  "days.2.vote.options.0.outcome": {
+   "h": "8b27054568a9",
+   "t": "Chaabi shared board par sabko dikhne ke liye rakhi rehti hai, crescent switch mark ke paas."
+  },
+  "days.2.vote.options.1.label": {
+   "h": "7bd2b7a0e89e",
+   "t": "Mara se uski spare key ke baare mein poochho"
+  },
+  "days.2.vote.options.1.outcome": {
+   "h": "b18e83f7ab99",
+   "t": "Mara maanti hai ki usne taale mein tel daalne ke liye chaabi udhaar li thi aur wapas karna bhool gayi—phir rawana hone se pehle woh uske coat ki jeb se gaayab ho gayi."
+  },
+  "days.2.vote.options.2.label": {
+   "h": "b1823fdd4312",
+   "t": "Pip se iski rakhwali karne ko kaho"
+  },
+  "days.2.vote.options.2.outcome": {
+   "h": "0309aa278aab",
+   "t": "Pip bade gaurav se aur ek aankh band karke chaabi ki rakhwali karta hai. Chaabi wahin rehti hai jahan thi."
+  },
+  "days.2.activities.0.title": {
+   "h": "27716c2c3428",
+   "t": "Tooti Rails Par Raasta Banao"
+  },
+  "days.2.activities.0.story": {
+   "h": "0b0943b2b5cc",
+   "t": "Crossing ke raaste ke tiles barf par idhar-udhar bikhar gaye hain, aur train ko pashchimi raaste se doosri taraf ke junction tak ek bina-rukawat route chahiye. Aurora se rail ke har kinaare par roshni chamak rahi hai, halanki ek tile barf ke dher ki taraf hi ishara karne par tuli hui lagti hai."
+  },
+  "days.2.activities.0.instructions": {
+   "h": "156847a85044",
+   "t": "Tiles ko ghumao ya sarkaao, taaki pashchimi kinaare ke entrance se doosri taraf ke rail junction tak raasta jud jaaye."
+  },
+  "days.2.activities.0.winText": {
+   "h": "72ed1d6f8a6b",
+   "t": "Pashchimi raaste ko doosri taraf ke rail junction se jodo."
+  },
+  "days.2.activities.0.scale2": {
+   "h": "94efa62addcf",
+   "t": "Do players ke saath, ek row ko pehle se sahi line mein rakho aur solve karne ke liye zyada waqt do."
+  },
+  "days.2.activities.0.scale6": {
+   "h": "a569f43ea7a0",
+   "t": "Chhe players ke saath, grid ko do hisson mein baanto; har half-team apne tiles ko sahi line mein lagaye, phir chhote timer ke andar dono raaston ko jodo."
+  },
+  "days.2.activities.0.why": {
+   "h": "577524f291e9",
+   "t": "Doosri taraf ke junction tak pahunchne ke liye train ko tooti rails ke paar ek bina-rukawat raasta chahiye."
+  },
+  "days.2.activities.0.data.from": {
+   "h": "00a7af39df2e",
+   "t": "pashchimi kinaare ka raasta"
+  },
+  "days.2.activities.0.data.to": {
+   "h": "7f32808cccd8",
+   "t": "doosri taraf ka rail junction"
+  },
+  "days.2.activities.1.title": {
+   "h": "4ea56299b2b9",
+   "t": "Crescent Switch Banao"
+  },
+  "days.2.activities.1.story": {
+   "h": "88ff206ce70e",
+   "t": "Ivo hawa mein wrench se switch ka gum hua emblem banate hue uska varnan karta hai. Sahi drawing se repair crew safe lever ko pehchaan paayegi, bina us doosre, bahut hi lubhaavne lever ko chhuye jis par “shayad theek hai” likha hai."
+  },
+  "days.2.activities.1.instructions": {
+   "h": "9dc8d5222f87",
+   "t": "AI judge ke liye rail-switch emblem banao. Ismein chaand ka aakar, neeche do chhoti rail lines aur beech mein ek chhota bolt shamil karo."
+  },
+  "days.2.activities.1.winText": {
+   "h": "2078c6febc55",
+   "t": "Do parallel rail lines ke upar ek saaf crescent banao, beech mein bolt ka nishaan ho."
+  },
+  "days.2.activities.1.scale2": {
+   "h": "9f2ae3ceb12a",
+   "t": "Do players ke saath, trace karne ke liye halki outline dikhao aur doosri drawing ki koshish karne do."
+  },
+  "days.2.activities.1.scale6": {
+   "h": "9ff5703c8ca5",
+   "t": "Chhe players ke saath, do sketch teams banao; unki drawings compare karo aur zyada saaf wali submit karo."
+  },
+  "days.2.activities.1.why": {
+   "h": "3f6af387fa83",
+   "t": "Switch ka crescent emblem repair crew ko crossing ka sahi hissa pehchanne mein madad kar sakta hai."
+  },
+  "days.2.activities.1.data.subject": {
+   "h": "7a2eb00f4831",
+   "t": "Railway switch ka emblem"
+  },
+  "days.2.activities.1.data.features.0": {
+   "h": "078f2cbfaf78",
+   "t": "Chaand ka crescent aakar"
+  },
+  "days.2.activities.1.data.features.1": {
+   "h": "f66e89f23ee4",
+   "t": "Crescent ke neeche do chhoti parallel rail lines"
+  },
+  "days.2.activities.1.data.features.2": {
+   "h": "e7067ebb8799",
+   "t": "Beech mein ek chhota bolt ya dot"
+  },
+  "days.2.activities.1.data.features.3": {
+   "h": "1fb35d97c473",
+   "t": "Ek saaf, simple emblem jo rail switch jaisa dikhe"
+  },
+  "days.2.activities.2.title": {
+   "h": "ea9bf17140de",
+   "t": "Sound Track ke Chaar Steps"
+  },
+  "days.2.activities.2.story": {
+   "h": "fb8db13cdc05",
+   "t": "Ivo slate par repair ka tareeka likhta hai, har step chalk se likha hai jo muffler pehne chuhe jaisi cheekhti hai. Sequence zaroori hai: rail ko jagah par lagane se pehle fasten nahi kar sakte."
+  },
+  "days.2.activities.2.instructions": {
+   "h": "b017d0941d64",
+   "t": "Repairs ka order lagao: barf ke neeche kuch align nahi hota, rail ko fasten karne se pehle lagaya jaata hai, aur track theek hone ke baad switches test hote hain."
+  },
+  "days.2.activities.2.winText": {
+   "h": "1a40f1d7c537",
+   "t": "Repair ke chaar steps ko Ivo ke kaam ke order mein rakho."
+  },
+  "days.2.activities.2.scale2": {
+   "h": "0fb7cc003477",
+   "t": "Do players ke saath, pehla step pehle se sahi jagah par hai aur baaki teen ko idhar-udhar kar sakte ho."
+  },
+  "days.2.activities.2.scale6": {
+   "h": "6d410e72977a",
+   "t": "Chhe players ke saath, steps ka order lagane ke liye do teams banao; final group decision ke liye chhota timer rakho."
+  },
+  "days.2.activities.2.why": {
+   "h": "a2bed7fa8e93",
+   "t": "Ivo ka repair order zaroori hai, kyunki agla step karne se pehle har step taiyaar hona chahiye."
+  },
+  "days.2.activities.2.data.prompt": {
+   "h": "53e45706e2d1",
+   "t": "Steps ko Ivo ke repair order mein rakho: agla step karne se pehle har step taiyaar hona chahiye."
+  },
+  "days.3.title": {
+   "h": "3db3cacef3dc",
+   "t": "Bechain Kahaaniyon Wali Carriage"
+  },
+  "days.3.locationName": {
+   "h": "967af88c607d",
+   "t": "The Last Train’s Dim Passenger Carriage"
+  },
+  "days.3.event": {
+   "h": "e1cec76939eb",
+   "t": "Carriage ke andar, candlelight khaali seats par kaanpti hai aur khidkiyon par barf ke phool jame hain. Nessa ki music sheet bench ke neeche padi hai, Ivo ki chhoti model train luggage rack mein cheekhti hai, aur kichad bhare bootprints ki ek saaf line stationmaster ke key cabinet ke paas aakar rukti hai. Passengers ki awaazein sheeshe se halki, neend bhari sargoshiyon mein tairti hain: “Woh ek kahaani dhoondo jo fit nahi ho sakti.”"
+  },
+  "days.3.recap": {
+   "h": "65e314572685",
+   "t": "Jami hui jheel par, tumhare doston ne crossing ko joda, crescent switch emblem pehchana, aur repair steps taiyaar kiye. Ek passenger ne barf jami khidki ke andar ki taraf chhota sa dil banaya, aur station key ka crescent-shape daant switch cabinet ke nishaan se match hua."
+  },
+  "days.3.goal": {
+   "h": "85f1ce4df132",
+   "t": "Railway doston ke bayaan ko jama kiye hue clues ke saath compare karo aur faisla karo ki aage kaise badhna hai."
+  },
+  "days.3.clue": {
+   "h": "184163d76be5",
+   "t": "Ivo maanta hai ki usne station key udhaar li thi aur usse switch cabinet khola tha. Uska iraada doston ko hamesha ke liye phansaane ka nahi tha: usne socha, agar train nahi pahunchi, toh winter itni der tak rahega ki Christmas ki gathering, jiske jaldi khatam hone ka use darr tha, chalti rahegi. Jaadu ne uski ghabrahat mein ki gayi tod-phod ko uske iraade se kahin aage pahuncha diya."
+  },
+  "days.3.twist": {
+   "h": "92b03423db4f",
+   "t": "Ivo coal pouch chhod deta hai aur passengers ki jami hui khidkiyon mein parchhaiyan chamak uthti hain. “Main ek perfect raat ko bachaye rakhna chahta tha,” woh kehta hai. “Maine railway jaisi shape wala bahut bura faisla kiya.” Mara tasalli se uske kandhe par haath rakhti hai; train ki seeti narmi se jawaab deti hai."
+  },
+  "days.3.vote.question": {
+   "h": "65a1b3541b28",
+   "t": "Ivo ke confession par doston ko kya karna chahiye?"
+  },
+  "days.3.vote.options.0.label": {
+   "h": "ac5c31db1d19",
+   "t": "Ivo ko line repair karne mein madad karne do aur galti sudhaarne do"
+  },
+  "days.3.vote.options.0.outcome": {
+   "h": "8b87f5c64e4d",
+   "t": "Ivo repair crew mein shaamil hota hai, har tool par label lagata hai, aur toolbox ke dhakkan par “SABOTAGE MAT KARNA” likhta hai."
+  },
+  "days.3.vote.options.1.label": {
+   "h": "2f6fbf1a91cd",
+   "t": "Mara se repair kaam par nazar rakhne ko kaho"
+  },
+  "days.3.vote.options.1.outcome": {
+   "h": "bc9ff6b64570",
+   "t": "Mara maan jaati hai aur Ivo ko sabse narm nazar se dekhti hai, jo phir bhi kehti hai “Main tum par nazar rakh rahi hoon.”"
+  },
+  "days.3.vote.options.2.label": {
+   "h": "21e784034dbb",
+   "t": "Usse ek minute ki maafi wali poem sunane ko kaho"
+  },
+  "days.3.vote.options.2.outcome": {
+   "h": "7cc54369b355",
+   "t": "Ivo “switch” ko “sandwich” ke saath rhyme karta hai aur kehta hai ki yeh count hota hai. Group hasta hai, aur woh phir bhi repair crew mein shaamil ho jaata hai."
+  },
+  "days.3.activities.0.title": {
+   "h": "29e0d31b037f",
+   "t": "Ek Kahaani Jhoothi Lagti Hai"
+  },
+  "days.3.activities.0.story": {
+   "h": "9e0b177cfdb4",
+   "t": "Chaar railway dost us raat ke baare mein bayaan dete hain jab track ke saath chhedchhaad hui thi. Pehle ke clues ke hisaab se ek daawa namumkin hai: unki baaton ko station key, coal aur track ke nishaanon se compare karo."
+  },
+  "days.3.activities.0.instructions": {
+   "h": "038c6f13305d",
+   "t": "Chaaron bayaan padho aur ek jhooth pehchaano. Sirf ek bayaan galat hai; baaki clues se match ho sakte hain."
+  },
+  "days.3.activities.0.winText": {
+   "h": "3427f1972cd1",
+   "t": "Woh ek bayaan chuno jise station-key ke saboot galat saabit karte hain."
+  },
+  "days.3.activities.0.scale2": {
+   "h": "27151ec07d13",
+   "t": "Do players ke saath, station key ka zikr karne wale bayaan ko highlight karo aur clues se compare karne ke liye extra time do."
+  },
+  "days.3.activities.0.scale6": {
+   "h": "776d772e2b69",
+   "t": "Chhe players ke saath, do evidence teams banao aur submit karne se pehle dono teams ka sehmat hona zaroori rakho."
+  },
+  "days.3.activities.0.why": {
+   "h": "8298dac78679",
+   "t": "Alag-alag bayaan ko is baat ke saath tolna hoga ki tumhare group ne railway ke baare mein kya jaana hai."
+  },
+  "days.3.activities.0.data.suspects.0.statement": {
+   "h": "cf9a86d4e65a",
+   "t": "Maine extra station key udhaar li thi aur lautana bhool gaya. Station par woh meri coat ki jeb se gaayab ho gayi—aur meri coat ko chhoone wala akela insaan Ivo tha, jab woh mere liye use taang raha tha."
+  },
+  "days.3.activities.0.data.suspects.1.statement": {
+   "h": "ceae0a4a482f",
+   "t": "Maine us raat station key kabhi udhaar nahi li ya istemaal nahi ki."
+  },
+  "days.3.activities.0.data.suspects.2.statement": {
+   "h": "adbde747af1a",
+   "t": "Main apni music sheet lene bahar gayi thi, par carriage se sirf ek minute ke liye door thi."
+  },
+  "days.3.activities.0.data.suspects.3.statement": {
+   "h": "d040ced71177",
+   "t": "Maine track ke paas coal aur train ki taraf lautte hue taza bootprints dekhe."
+  },
+  "days.3.activities.0.data.reveal": {
+   "h": "6181c6d1d2a2",
+   "t": "Ivo ka daawa ki usne key kabhi udhaar nahi li, Mara ke bayaan aur crescent-nishaan wale switch cabinet se takraata hai, jismein yeh key fit hoti hai. Key ne cabinet khola; coal aur bootprints saboteur ko track par rakhte hain. Ivo maanta hai ki usne Mara ki coat se key nikaali aur istemaal ki, train ko der se laane ke iraade se."
+  },
+  "days.3.activities.1.title": {
+   "h": "c8933eba1845",
+   "t": "Track ke Paas Mila"
+  },
+  "days.3.activities.1.story": {
+   "h": "d8eb81da53c4",
+   "t": "Carriage ka floor kharab rail ke paas mili chhoti personal cheezon se bikhra pada hai. Clues aur unki jaani-pehchaani aadaton ke sahaare har passenger ko us cheez se match karo jo sirf uski hai."
+  },
+  "days.3.activities.1.instructions": {
+   "h": "f2cdc8e5232f",
+   "t": "Har insaan ko uski matching cheez par drag karo. Har cheez ka sirf ek owner hai; matches banane ke liye story ke clues use karo."
+  },
+  "days.3.activities.1.winText": {
+   "h": "27cc1cff0be9",
+   "t": "Har railway dost ko uski bilkul pehchaani jaane wali cheez se match karo."
+  },
+  "days.3.activities.1.scale2": {
+   "h": "638873cbd95e",
+   "t": "Do players ke saath, ek sahi pair dikhao aur baaki teen solve karne ke liye chhod do."
+  },
+  "days.3.activities.1.scale6": {
+   "h": "534106c7a453",
+   "t": "Chhe players ke saath, har player pair ko solve karne ke liye ek owner do, phir matches ko mila do."
+  },
+  "days.3.activities.1.why": {
+   "h": "abe91dca3ae9",
+   "t": "Carriage mein bikhri cheezein railway ke doston ko unki pehchaani personal items se jodti hain."
+  },
+  "days.3.activities.1.data.theme": {
+   "h": "ed918f2d400f",
+   "t": "Passengers aur unki railway ke paas ki personal belongings"
+  },
+  "days.3.activities.1.data.pairs.0.a": {
+   "h": "05495cad2c49",
+   "t": "Mara Vale, jo apni uniform polish karti hai"
+  },
+  "days.3.activities.1.data.pairs.0.b": {
+   "h": "f2e8162a4937",
+   "t": "Brass ka coat button"
+  },
+  "days.3.activities.1.data.pairs.1.a": {
+   "h": "5772688ee609",
+   "t": "Ivo Pell, engineer jo apne tools ke naam rakhta hai"
+  },
+  "days.3.activities.1.data.pairs.1.b": {
+   "h": "662f5fc79438",
+   "t": "Model train ka ek chhota gear"
+  },
+  "days.3.activities.1.data.pairs.2.a": {
+   "h": "ef4438d95be1",
+   "t": "Nessa Quill, carriage ki pianist"
+  },
+  "days.3.activities.1.data.pairs.2.b": {
+   "h": "efc8d68be653",
+   "t": "Music ka ek muda hua panna"
+  },
+  "days.3.activities.1.data.pairs.3.a": {
+   "h": "ca943094a26c",
+   "t": "Tobin Wisp, signal keeper jo pinecones jama karta hai"
+  },
+  "days.3.activities.1.data.pairs.3.b": {
+   "h": "ff67813a7ae3",
+   "t": "Taare ke shape ka pinecone"
+  },
+  "days.3.activities.2.title": {
+   "h": "1b36e4ca3853",
+   "t": "Carriage ke Floor par Bootprints"
+  },
+  "days.3.activities.2.story": {
+   "h": "b260a0c03af9",
+   "t": "Tobin sabotaged track par bootprints ki apni photo pin karta hai, phir uske paas carriage carpet ki ek strip rakhta hai, jis par kichad bhare prints aur ek chhota, shak ki had tak artistic zigzag bana hai. Saboteur ke boot tread se match karne wale prints gino; zigzag toh bas Pip ka decor ka idea hai."
+  },
+  "days.3.activities.2.instructions": {
+   "h": "05c1c395821b",
+   "t": "Scene mein kichad bhare bootprints gino. Paint kiye hue pawprint decoys ko nazarandaaz karo."
+  },
+  "days.3.activities.2.winText": {
+   "h": "72eca58a2373",
+   "t": "Kichad bhare bootprints ki bilkul sahi ginti batao."
+  },
+  "days.3.activities.2.scale2": {
+   "h": "6544e2add6d0",
+   "t": "Do players ke saath, boot tread pattern ko thodi der ke liye highlight karo aur dekhne ka time badhao."
+  },
+  "days.3.activities.2.scale6": {
+   "h": "67b149d2b7d7",
+   "t": "Chhe players ke saath, scene ko do hisson mein baanto; har team apna hissa gine aur totals jode, timer thoda chhota rakho."
+  },
+  "days.3.activities.2.why": {
+   "h": "239b8474f183",
+   "t": "Carriage ke floor par kichad bhare tread marks tumhari toli ko railway ke tracks samajhne mein madad kar sakte hain."
+  },
+  "days.3.activities.2.data.question": {
+   "h": "f7147061dda9",
+   "t": "Kitne kichad bhare bootprints railway ke boot tread se match karte hain?"
+  },
+  "days.4.title": {
+   "h": "549d3897ca11",
+   "t": "Woh Signal Jo Mausam Badalta Hai"
+  },
+  "days.4.locationName": {
+   "h": "f886cfd7e9b0",
+   "t": "Spring Station ke Upar High Signal Tower"
+  },
+  "days.4.event": {
+   "h": "30925bf6a73c",
+   "t": "Tower ki khidkiyon ke paar subah ka ujala phail raha hai, aakhri neeli parchhaiyon par halka sunahra rang chhaya hai, aur neeche repaired train Spring Station ki taraf glide kar rahi hai. Paanch enchanted passengers sheeshe ke peeche chamak rahe hain, unke muffler ke sire aise hil rahe hain jaise garam hawa ka jhonka un tak aa gaya ho. Ivo signal lantern ke paas toolbox aur gehri saans liye khada hai: “Main jo toda tha use theek karna chahta hoon—aur phir celebrate bhi, agar theek rahe.”"
+  },
+  "days.4.recap": {
+   "h": "8ef6e7c41abf",
+   "t": "Dim passenger carriage ke andar, tumhare doston ne railway crew ki kahaaniyon ko route ke clues se milaya aur carriage ke floor se pehchaani belongings alag ki. Ivo ne maana ki usne station ki chaabi udhaar li thi aur switch cabinet par use ki thi, phir apni galti sudhaarne ki koshish mein shaamil ho gaya."
+  },
+  "days.4.goal": {
+   "h": "eca0e31dfde6",
+   "t": "Signal lantern tak pahuncho aur Frostline ko Spring Station tak ke aakhri safar mein raasta dikhao."
+  },
+  "days.4.clue": {
+   "h": "6c4b24faeb9c",
+   "t": "Arrival bell pattern, winter-train chant aur signal lantern milkar route ka purana safety sequence poora karte hain. Lantern jalte hi train Spring Station pahunch jaati hai; spell passengers ko azaad kar dega aur mausam phir se normal tareeke se badalne lagenge."
+  },
+  "days.4.twist": {
+   "h": "c563714b66a9",
+   "t": "Bell ek baar bajti hai, saaf aur chamakdaar. Snow-statues pighal kar paanch gumshuda doston mein badal jaate hain, jo mufflers aur maafi ke uljhe hue guchchhe mein carriage se bahar aa girte hain. Ivo train ki whistle phir se chala deta hai—iss baar jaan-boojhkar—and spring ki pehli garam hawa uski hat chura le jaati hai."
+  },
+  "days.4.vote.question": {
+   "h": "fca36833438c",
+   "t": "Bachaye gaye passengers aur badalte mausamon ka dost kaise jashn manayen?"
+  },
+  "days.4.vote.options.0.label": {
+   "h": "a52da93fcb6a",
+   "t": "Spring Station par Christmas feast rakho"
+  },
+  "days.4.vote.options.0.outcome": {
+   "h": "960005d1e0d2",
+   "t": "Glass roof ke neeche sab cocoa, ginger biscuits aur kahaaniyaan baantte hain, jabki bahar pehli barf pighalne ki chamak dikhti hai."
+  },
+  "days.4.vote.options.1.label": {
+   "h": "c0960d1dac6e",
+   "t": "Nayi khuli valley mein ek aaram se ride lo"
+  },
+  "days.4.vote.options.1.outcome": {
+   "h": "c4ec1ef303c4",
+   "t": "Frostline snowdrops aur pine trees ke paas se guzarti hai; Pip luggage rack par ride karta hai aur kehta hai ki yeh railway inspection thi."
+  },
+  "days.4.vote.options.2.label": {
+   "h": "4471b36683b2",
+   "t": "Ek bahut hi serious group portrait lo"
+  },
+  "days.4.vote.options.2.outcome": {
+   "h": "07afee0185c6",
+   "t": "Photographer sabko sanjeeda chehra rakhne ko kehta hai; mil chuke passengers turant muskura dete hain, aur photo party invitation ban jaati hai."
+  },
+  "days.4.activities.0.title": {
+   "h": "524d6bdcaf86",
+   "t": "Arrival Bell Pattern"
+  },
+  "days.4.activities.0.story": {
+   "h": "89d94472b59a",
+   "t": "Mara tower ki latakti bells par purana arrival signal bajati hai. Yeh pattern train ko aakhri dhundh se raasta dikhayega aur passengers ko sthir rakhe hue harmless spell ko pyaar se tod dega."
+  },
+  "days.4.activities.0.instructions": {
+   "h": "4a29f2148230",
+   "t": "Bell pattern ko dhyaan se suno, phir usi order mein dohrao. Har round mein ek note judta hai."
+  },
+  "days.4.activities.0.winText": {
+   "h": "cf8c9fed463c",
+   "t": "Chaaron rounds mein poora pattern dohrao."
+  },
+  "days.4.activities.0.scale2": {
+   "h": "63720dba1d16",
+   "t": "Do players ke saath, teen rounds use karo aur har pattern thoda dheere bajao."
+  },
+  "days.4.activities.0.scale6": {
+   "h": "dae039209ff3",
+   "t": "Chhe players ke saath, do bell teams banao; har team baari-baari ke rounds dohraye, aur aakhri tempo zara tez rakho."
+  },
+  "days.4.activities.0.why": {
+   "h": "62a0bc909d83",
+   "t": "Arrival bells aakhri dhundh ke paar pehchaana hua signal pahunchati hain."
+  },
+  "days.4.activities.1.title": {
+   "h": "8642bd1d56c7",
+   "t": "Train ki dhadkan chalu rakho"
+  },
+  "days.4.activities.1.story": {
+   "h": "e94569e2ea3f",
+   "t": "Purani winter-train ki dhun tower ki deewar par paint ki hui hai, uske letters wahan dagmaga rahe hain jahan pattharon ke beech frost ghus aayi hai. Saath mein tap karo, taaki engine aakhri stretch mein ek steady pace bana ke rakh sake."
+  },
+  "days.4.activities.1.instructions": {
+   "h": "84301af1d05f",
+   "t": "Dhun ki beat ke saath tap karo. Bajte waqt rhythm banaye rakho aur jitni accurate beats zaroori hain, utni poori karo."
+  },
+  "days.4.activities.1.winText": {
+   "h": "b12dba427ba1",
+   "t": "12 mein se kam se kam 10 beats sahi hit karo."
+  },
+  "days.4.activities.1.scale2": {
+   "h": "6dbbb22171f1",
+   "t": "Do players ke saath, tempo dheema karo aur timing tolerance ke liye do extra beats do."
+  },
+  "days.4.activities.1.scale6": {
+   "h": "72d55234ca78",
+   "t": "Chhe players ke saath, do rhythm teams mein baanto; 12 mein se 9 accurate beats zaroori rakho aur countdown thoda chhota karo."
+  },
+  "days.4.activities.1.why": {
+   "h": "ae8d566eb5e2",
+   "t": "Train ki steady rhythm Frostline ko station ki taraf apni raftaar banaye rakhne mein madad kar sakti hai."
+  },
+  "days.4.activities.1.data.song": {
+   "h": "a8c0b3343ab5",
+   "t": "Frostline ki aakhri seeti"
+  },
+  "days.4.activities.2.title": {
+   "h": "1d54ddf5e8fb",
+   "t": "Signal-Tower Maze se guzro"
+  },
+  "days.4.activities.2.story": {
+   "h": "17b97d41f968",
+   "t": "Signal lantern tower ke top par hai, tang seedhiyon, frost jami landings aur aise darwaazon ke maze ke paar jo seedha bekaar broom closets mein khulte hain. Mara ko lantern tak guide karo aur aakhri signal set karo."
+  },
+  "days.4.activities.2.instructions": {
+   "h": "d3feb6695b53",
+   "t": "Signal lantern tak pahunchne ke liye tower maze se guzro. Khule raaston par chalo aur band seedhiyon ki taraf wapas mudne se bacho."
+  },
+  "days.4.activities.2.winText": {
+   "h": "84050d876db8",
+   "t": "Tower ke top par signal lantern tak pahunch jao."
+  },
+  "days.4.activities.2.scale2": {
+   "h": "7daa51924f4d",
+   "t": "Do players ke saath, ek dead-end raasta hatao aur team ko route dhoondhne ke liye zyada waqt do."
+  },
+  "days.4.activities.2.scale6": {
+   "h": "c2bd4c4ff0cd",
+   "t": "Chhe players ke saath, do navigation teams mein baanto; kuch extra turns jodo aur chhota timer rakho."
+  },
+  "days.4.activities.2.why": {
+   "h": "878b3caf462e",
+   "t": "Signal lantern tower ke top par intezaar kar rahi hai, jahan aakhri signal set kiya ja sakta hai."
+  },
+  "days.4.activities.2.data.goalName": {
+   "h": "bf3127dc8a9b",
+   "t": "signal lantern"
+  },
+  "finale.winText": {
+   "h": "05f9ddd5f738",
+   "t": "70 ya usse zyada Hearthlight par, Frostline bachaye gaye doston ko lekar Spring Station pahunchti hai. Signal lantern chamakti hai, snow-statues phir se apne asli roop mein aa jaate hain, aur winter apne sahi waqt par vida hoti hai. Sab station ki glass roof ke neeche saath milkar Christmas manate hain, cocoa, ginger biscuits aur Ivo ki ab bina kisi sabotage wali model train ke ek shaan se, squeak karti lap ke saath."
+  },
+  "finale.softLoseText": {
+   "h": "d960283513b2",
+   "t": "Agar Hearthlight 70 se kam hai, toh train thodi late pahunchti hai aur barf pighalne mein apna waqt leti hai. Passengers phir bhi apne asli roop mein, safe aur ek saath hain; Christmas ki gathering bas andar stove ke paas shift ho jaati hai, jahan dost baari-baari se duniya ki sabse confusing railway delay ki kahaani sunate hain."
+  },
+  "rewards.0": {
+   "h": "075a60819eae",
+   "t": "Frostline Friend muffler cosmetic"
+  },
+  "rewards.1": {
+   "h": "5642c0c96511",
+   "t": "Aurora Signal lantern trail"
+  },
+  "rewards.2": {
+   "h": "f182b1c5d357",
+   "t": "Chhoti squeak karti Model Train shoulder companion"
+  },
+  "rewards.3": {
+   "h": "b66cd39d6a99",
+   "t": "Spring Station group portrait frame"
+  }
+ }
+}
