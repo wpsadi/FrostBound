@@ -1,6 +1,45 @@
+<div align="center">
+
 # ❄️ Frostbound
 
-A collaborative, Gather-Town-style **3D Christmas adventure**. Two to six friends share a snowy village, walk around as avatars, talk to AI villagers, and solve co-op mini-games across a five-day story. Each room picks one of **100 storylines** (50 cosy, 50 gently spooky), or has the AI write a brand-new one.
+**A five-day Christmas adventure for friends: 100 storylines, 17 co-op mini-games, AI villagers.**
+
+[**▶ Play it live: frostbound.wpsadi.dev**](https://frostbound.wpsadi.dev)
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232a?logo=react)
+![Bun](https://img.shields.io/badge/Bun-000?logo=bun)
+![Hono](https://img.shields.io/badge/Hono-E36002?logo=hono&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_v4-06B6D4?logo=tailwindcss&logoColor=white)
+
+<img src="docs/readme/landing.jpg" alt="Frostbound landing page: a snowy village under the northern lights" width="100%" />
+
+</div>
+
+A collaborative, Gather-Town-style **Christmas adventure**. Two to six friends share a snowy village, walk around as avatars, talk to AI villagers, and solve co-op mini-games across a five-day story. Each room picks one of **100 storylines** (50 cosy, 50 gently spooky), or has the AI write a brand-new one.
+
+## Contents
+
+- [Screenshots](#screenshots)
+- [Run it](#run-it--two-independent-services)
+- [Docker](#docker)
+- [What's inside](#whats-inside)
+- [Layout](#layout)
+
+## Screenshots
+
+All screenshots are from the live deployment.
+
+| Lobby: start or join an adventure | The snow globe picks a tale |
+|---|---|
+| ![Lobby](docs/readme/lobby.jpg) | ![Tale reveal](docs/readme/tale-reveal.jpg) |
+
+| Room: invite friends by the hearth | Your look: dress your avatar |
+|---|---|
+| ![Room](docs/readme/room.jpg) | ![Wardrobe](docs/readme/wardrobe.jpg) |
+
+The architecture diagram lives in [`docs/architecture.excalidraw`](docs/architecture.excalidraw) (open it at [excalidraw.com](https://excalidraw.com)).
 
 ## Run it — two independent services
 
