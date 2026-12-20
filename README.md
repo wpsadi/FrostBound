@@ -4,7 +4,7 @@
 
 **A five-day Christmas adventure you play together with friends.**
 
-100 hand-planned storylines · 17 co-op mini-games · AI villagers who keep secrets
+100 hand-planned storylines · 18 co-op mini-games · AI villagers who keep secrets
 
 [**▶ Play it live at frostbound.wpsadi.dev**](https://frostbound.wpsadi.dev)
 
@@ -97,9 +97,9 @@ The group wins if its shared meter reaches the target and it has gathered enough
 
 ## Features
 
-### 17 mini-game engines
+### 18 mini-game engines
 
-cipher · riddle · quiz · find-the-fib · count · sort · potion mix · sketch (AI vision judge) · pitch/debate (AI judge) · bell sequence · rhythm finale · hidden objects · memory match · catch relay · snow dig · ice route · maze
+cipher · riddle · quiz · find-the-fib · count · sort · potion mix · sketch (AI vision judge) · pitch/debate (AI judge) · bell sequence · rhythm finale · hidden objects · memory match · catch relay · snow dig · ice route · maze · rune spell
 
 Each one also has a lightweight **paper mode** for slower devices.
 
