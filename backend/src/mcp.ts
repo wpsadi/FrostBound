@@ -9,6 +9,7 @@ import { z } from 'zod'
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js'
 import * as C from './game/companion'
+import { consumePolicy, limitedBody, policies, rateLimitKeyForPair } from './middlewares/rateLimit'
 import { COMPANION_EMOTES, type CompanionEvent } from './game/protocol'
 
 export const MAX_BODY = 32 * 1024
@@ -162,6 +163,13 @@ export function codeOf(c: Context): string | null {
 }
 export const ipOf = (c: Context) => c.req.header('x-forwarded-for')?.split(',')[0]?.trim() || 'local'
 
+/** Postgres-backed per-pairing-code limit (policies.mcp), on top of the in-memory takeRequest burst gate. Returns the 429/503 response, or null. */
+async function pairLimited(c: Context, code: string | null): Promise<Response | null> {
+  const v = await consumePolicy(policies.mcp, rateLimitKeyForPair(code ?? ''))
+  if (v.ok) return null
+  return c.json(limitedBody(v), v.unavailable ? 503 : 429, { 'Retry-After': String(v.retryAfterSeconds) })
+}
+
 const UNAUTH = { error: 'Invalid or expired pairing code. Ask your player to pair you again from the game (Companion → Pair).' }
 
 /** read a JSON body with a hard size cap; undefined = no/empty body, null = too large, Error = bad JSON */
@@ -181,6 +189,8 @@ export function registerMcp(app: Hono<any>) {
     const auth = await C.authenticate(codeOf(c), ip)
     if (!auth) return c.json(UNAUTH, 401, { 'WWW-Authenticate': 'Bearer realm="frostbound-companion"' })
     if (!C.takeRequest(auth.pairId)) return c.json({ error: 'Too many requests — slow down a little.' }, 429, { 'Retry-After': '2' })
+    const limited = await pairLimited(c, codeOf(c))
+    if (limited) return limited
     let parsedBody: unknown
     if (c.req.method === 'POST') {
       const b = await readJson(c)
@@ -210,6 +220,8 @@ export function registerCompanionAct(app: Hono<any>) {
     const auth = await C.authenticate(codeOf(c), ip)
     if (!auth) return c.json(UNAUTH, 401)
     if (!C.takeRequest(auth.pairId)) return c.json({ error: 'Too many requests — slow down a little.' }, 429, { 'Retry-After': '2' })
+    const limited = await pairLimited(c, codeOf(c))
+    if (limited) return limited
     const b = await readJson(c)
     if (b === null) return c.json({ error: 'Request too large' }, 413)
     const parsed = z.object({ tool: z.string().max(40), args: z.record(z.string(), z.unknown()).optional() }).safeParse(b instanceof Error ? null : b)
@@ -231,6 +243,8 @@ export function registerCompanionAct(app: Hono<any>) {
     const auth = await C.authenticate(codeOf(c), ip)
     if (!auth) return c.json(UNAUTH, 401, { 'WWW-Authenticate': 'Bearer realm="frostbound-companion"' })
     if (!C.takeRequest(auth.pairId)) return c.json({ error: 'Too many requests — slow down a little.' }, 429, { 'Retry-After': '2' })
+    const limited = await pairLimited(c, codeOf(c))
+    if (limited) return limited
     const lastRaw = c.req.header('last-event-id') ?? c.req.query('lastEventId') ?? c.req.query('since')
     const last = lastRaw !== undefined && /^\d{1,12}$/.test(lastRaw) ? Number(lastRaw) : null
     const enc = new TextEncoder()

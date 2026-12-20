@@ -7,7 +7,7 @@ Proximity ("village whisper") is an optional client-side setting and isn't part 
 
 Implementation: `backend/src/voice.ts` (relay), `backend/src/index.ts` (upgrade), `backend/src/ws.ts`
 (dispatch: one Bun websocket handler serves both sockets). The browser connects to `/voice` on the backend directly (wss derived from `NEXT_PUBLIC_API_URL`; the Origin must be in `FRONTEND_ORIGIN`).
-Speech-to-text: `backend/src/transcribe.ts` (+ `game/companionInbox.ts`). Wire types: `VoiceRosterSlot` in `game/protocol.ts`.
+Speech-to-text: `backend/src/utils/transcribe.ts` + `controllers/voice.controllers/transcribeAudio.ts` (+ `game/companionInbox.ts`). Wire types: `VoiceRosterSlot` in `game/protocol.ts`.
 Tests: `backend/scripts/voice-test.ts` (relay), `voice-pet-e2e.ts` (pet in the call), `transcribe-e2e.ts` (mocked upstream),
 `transcribe-real.ts` (real upstream).
 

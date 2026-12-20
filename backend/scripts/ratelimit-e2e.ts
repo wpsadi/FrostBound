@@ -1,6 +1,5 @@
 // Rate-limit + CSRF/origin middleware test (in-process minimal Hono app, LOCAL test Postgres only via TEST_DATABASE_URL).
-// NOTE: the rate_limits migration does not exist yet, so this test creates the table itself with `CREATE TABLE IF NOT EXISTS`
-// DDL that mirrors src/schema/rateLimits.ts. Run: cd backend && bun scripts/ratelimit-e2e.ts
+// The rate_limits table comes from migration 0002_rate_limits (applied below). Run: cd backend && bun scripts/ratelimit-e2e.ts
 import { createTestDb } from './lib/testdb'
 import { SQL } from 'bun'
 
@@ -15,15 +14,12 @@ process.env.BETTER_AUTH_SECRET = 'x'.repeat(48)
 process.env.FRONTEND_ORIGIN = 'https://play.example.com, http://localhost:3000/'
 process.env.DATA_BASE_URL ||= '/tmp'
 const raw = new SQL({ url: tdb.url, max: 2 })
-await raw.unsafe(`CREATE TABLE IF NOT EXISTS rate_limits (
-  key text NOT NULL, window_start bigint NOT NULL, count integer NOT NULL DEFAULT 0, expires_at timestamptz NOT NULL,
-  CONSTRAINT rate_limits_key_window_start_pk PRIMARY KEY (key, window_start));
-  CREATE INDEX IF NOT EXISTS rate_limits_expires_idx ON rate_limits (expires_at);`)
 
 const { Hono } = await import('hono')
 const rl = await import('../src/middlewares/rateLimit')
 const cs = await import('../src/middlewares/csrf')
-const { closeDb } = await import('../src/db')
+const { closeDb, runMigrations } = await import('../src/db')
+await runMigrations()
 const { rateLimit, consume, consumeAll, rateLimitKeyForPair, policies } = rl
 
 /** wait until the start of a fresh fixed window so a short test never straddles a boundary */

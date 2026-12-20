@@ -20,10 +20,6 @@ try {
   const { runMigrations, sql, db } = await import('../src/db')
   await runMigrations()
   const raw = new SQL({ url: tdb.url, max: 1 })
-  await raw.unsafe(`CREATE TABLE IF NOT EXISTS rate_limits (
-    key text NOT NULL, window_start bigint NOT NULL, count integer NOT NULL DEFAULT 0, expires_at timestamptz NOT NULL,
-    CONSTRAINT rate_limits_key_window_start_pk PRIMARY KEY (key, window_start));
-    CREATE INDEX IF NOT EXISTS rate_limits_expires_idx ON rate_limits (expires_at);`)
 
   const { OpenAPIHono } = await import('@hono/zod-openapi')
   const { inviteByEmailRoute, inviteByEmailHandler } = await import('../src/controllers/rooms.controllers/inviteByEmail')

@@ -10,6 +10,7 @@ import { leaveRoomHandler, leaveRoomRoute } from '@/controllers/rooms.controller
 import { listOpenRoomsHandler, listOpenRoomsRoute } from '@/controllers/rooms.controllers/listOpenRooms'
 import { npcChatHandler, npcChatRoute } from '@/controllers/rooms.controllers/npcChat'
 import { playAgainHandler, playAgainRoute } from '@/controllers/rooms.controllers/playAgain'
+import { policies, rateLimit } from '@/middlewares/rateLimit'
 import { requireUser } from '@/middlewares/userAuth'
 import type { AppEnv } from '@/utils/app-context'
 import { defaultHook } from '@/utils/default-hook'
@@ -18,7 +19,13 @@ import { defaultHook } from '@/utils/default-hook'
 // /open and /leave are registered before the /{code} routes.
 const roomsRouter = new OpenAPIHono<AppEnv>({ defaultHook })
 
-roomsRouter.use('*', requireUser)
+roomsRouter.use('*', requireUser, rateLimit(policies.default))
+// per-route abuse limits (after requireUser: keyed by the signed-in user). invite-email consumes its own emailInvite policy in the controller.
+roomsRouter.post('/', rateLimit(policies.roomCreate))
+roomsRouter.post('/:code/join', rateLimit(policies.roomJoin))
+roomsRouter.post('/:code/again', rateLimit(policies.roomJoin))
+roomsRouter.post('/:code/hint/:activityId', rateLimit(policies.activity))
+roomsRouter.post('/:code/npc/:npcId/chat', rateLimit(policies.chat))
 
 roomsRouter.openapi(listOpenRoomsRoute, listOpenRoomsHandler)
 roomsRouter.openapi(createRoomRoute, createRoomHandler)

@@ -16,7 +16,7 @@ const PORT = pickPort()
 const B = `http://127.0.0.1:${PORT}`
 let server: ReturnType<typeof Bun.spawn> | null = null
 async function boot() {
-  server = Bun.spawn(['bun', '--no-env-file', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env: aiOffEnv({ PORT: String(PORT), DATABASE_URL: dbUrl }), stdout: 'ignore', stderr: 'inherit' })
+  server = Bun.spawn(['bun', '--no-env-file', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env: aiOffEnv({ PORT: String(PORT), DATABASE_URL: dbUrl, AUTH_LOGIN_RATE_MAX: '15' }), stdout: 'ignore', stderr: 'inherit' })
   for (let i = 0; i < 100; i++) { if (await fetch(`${B}/api/health`).then((r) => r.ok, () => false)) return; await Bun.sleep(200) }
   throw new Error('backend did not come up')
 }

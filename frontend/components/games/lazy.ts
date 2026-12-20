@@ -33,4 +33,5 @@ export const LAZY_ENGINES: Record<ActivityKind, C> = {
   dig: L(() => import('./action/DigGame').then((m) => m.DigGame as unknown as C), 'action', ["Fetching the shovels…", "Smoothing the fresh snow…"], ["Fetching the old lanterns…", "The snow hides something…"]),
   route: L(() => import('./action/RouteGame').then((m) => m.RouteGame as unknown as C), 'action', ["Laying the garland paths…", "Untangling the fairy lights…"], ["Following the will-o’-wisps…", "Tracing the ghost trail…"]),
   maze: L(() => import('./action/MazeGame').then((m) => m.MazeGame as unknown as C), 'action', ["Shaping the hedge maze…", "Stamping the snowy paths…"], ["The maze rearranges itself…", "Lighting the corridor candles…"]),
+  spell: L(() => import('./action/SpellGame').then((m) => m.SpellGame as unknown as C), 'action', ["Dusting the marble statue…", "Lighting the plinth runes…"], ["The statue stirs in its sleep…", "The runes glow, very faintly…"]),
 }

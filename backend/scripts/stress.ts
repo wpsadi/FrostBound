@@ -21,7 +21,7 @@ const dbFile = await testDb('stress')
 // ---------------- server ----------------
 const env: Record<string, string> = {}
 for (const [k, v] of Object.entries(process.env)) if (v !== undefined && !/^OPENAI_/.test(k)) env[k] = v
-Object.assign(env, { FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02', PORT: String(PORT), DATABASE_URL: dbFile, HOST_GRACE_MS: String(HOST_GRACE_MS), VOTE_GRACE_MS: String(VOTE_GRACE_MS), BELL_PATIENCE_MS: String(BELL_PATIENCE_MS), DAY_MS: String(DAY_MS), DAWN_EVENING_MS: String(DAWN_EVENING_MS) })
+Object.assign(env, { FB_TEST_JUDGE: '1', RATE_LIMIT_SCALE: '1000', FB_PLAY_SCALE: '0.02', PORT: String(PORT), DATABASE_URL: dbFile, HOST_GRACE_MS: String(HOST_GRACE_MS), VOTE_GRACE_MS: String(VOTE_GRACE_MS), BELL_PATIENCE_MS: String(BELL_PATIENCE_MS), DAY_MS: String(DAY_MS), DAWN_EVENING_MS: String(DAWN_EVENING_MS) })
 if (await fetch(`${B}/api/health`).then(() => true, () => false)) { console.error(`port ${PORT} is busy — set STRESS_PORT`); process.exit(2) }
 const server = Bun.spawn(['bun', '--no-env-file', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env, stdout: 'pipe', stderr: 'pipe' })
 function cleanup() {

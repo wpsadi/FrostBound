@@ -115,6 +115,7 @@ const KIND_TIP: Record<Activity['kind'], string> = {
   count: 'count in pairs and keep an eye out for the decoys',
   mix: 'think about what this story would want in the pot, not what tastes nice',
   maze: 'keep one paw on the same wall and never let go',
+  spell: 'draw each rune slowly and truly, one at a time, and let the statue answer before the next',
 }
 const HINTY = /\b(hint|help|stuck|tip|tips|clue|how do|how to|what should|where should|station|puzzle|solve|advice|nudge)\b/i
 

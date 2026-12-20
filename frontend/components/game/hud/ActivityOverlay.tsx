@@ -87,7 +87,7 @@ export function ActivityOverlay({ id, onClose }: { id: string; onClose: () => vo
   // an engine stuck on "waiting for the verdict" (a friend was meant to report the win): ask the server to re-check what the board shows
   useEffect(() => {
     const kind = room.way.days.flatMap((d) => d.activities).find((x) => x.id === id)?.kind
-    if (!kind || !['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze'].includes(kind)) return
+    if (!kind || !['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze', 'spell'].includes(kind)) return
     const on = () => { const p = lastPayload.current?.success === true ? lastPayload.current : { success: true, score: 100 }; lastPayload.current = p; timedOut.current = false; setRetryable(false); setBusy(true); send({ t: 'act:submit', activityId: id, ...p }) }
     window.addEventListener('fb:recheck-win', on)
     return () => window.removeEventListener('fb:recheck-win', on)

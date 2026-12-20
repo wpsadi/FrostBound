@@ -3,7 +3,7 @@
 User bug: *"games and tasks are getting marked solved even though the player did not solve them."*
 The backend is the only authority. Everything below is enforced in `backend/src/game/rooms.ts` (`submitActivity`,
 `patchShared`, `hint`), `backend/src/game/play/*` (hands-on verification) and `backend/src/ai/judges.ts`
-(AI judges fail closed). Proof: `backend/scripts/solve-integrity-e2e.ts` (throwaway backends, 254 checks).
+(AI judges fail closed). Proof: `backend/scripts/solve-integrity-e2e.ts` (throwaway backends).
 
 ## The one place a station becomes `done`
 
@@ -64,6 +64,7 @@ generated from the activity id on both sides). `verify.ts verifyWin()` accepts a
   * **catch** — team sum of `catch:<member>` ≥ target (counters are rate-limited at write time);
   * **rhythm** — the submitter's `rhythm:<me>.hits` ≥ `required` (≤ beats);
   * **sequence** — every note of the current attempt present, in order, equal to the melody regenerated from the seed (pad count derived from room size), and by its turn-holder in collaborative mode;
+  * **spell** (museum statue, see below) — the incantation regenerated from `<id>:spell:<attempt>:<opened-at>`, every rune cast present in order, by a real member, drawn true when a stroke is attached, and fewer than 3 fizzles;
   * **maze** — the submitter's last position is at the regenerated maze's goal and the server-measured walked distance (hops capped at walking pace) is ≥ half the shortest path.
 
 Residual risk (documented, accepted): rhythm hit counts and catch counts cannot be replayed (the beatmap/fall timing
@@ -133,3 +134,19 @@ just check again in a moment." The client never swallows it (next section).
 * An engine that sits on "waiting for the verdict" for 4 s (a friend should have reported the win) shows a
   **Check again** button too (`fb:recheck-win` -> the overlay sends `act:submit success:true`, the server re-verifies).
 * Other refusal causes (wrong answer, junk) keep the old "Fresh attempt" button.
+
+## The museum statue spell (`spell`, hands-on)
+
+Skin, not data: `game/play/museum.ts applyMuseumSpells()` runs when a stock tale is loaded (`ways.ts`). For every
+museum-themed day (place/title names a museum, gallery, statue, sculpture, plinth, exhibit, wax figure; or a museum
+tale's `hall`-zone days) exactly one hands-on station (preference hidden, match, sequence, route, dig, catch, maze,
+rhythm) becomes `kind:'spell'` with a hashed statue (lion/owl/queen/deer) and 3-5 runes. Id, story, reward and slot
+are unchanged, so **no re-upload of the way JSON to S3 is needed**. Idempotent and deterministic. Custom tales are untouched.
+
+Server rules (`play/runes.ts`, `play/verify.ts`):
+* the incantation (distinct runes of 6) is seeded from station id + attempt + the room's own `_srv.opened` stamp;
+* `spell:c:<attempt>:<i> = {n, by, g?}`: append-only, in order, `n` must equal the target, `by` the writer, ≥ 450 ms after the previous cast (server clock), a drawn stroke `g` (<= 64 integer points) must match rune `n` (resampled, unit-box, mean distance <= 0.23 and closer than to every other rune), stored canonically; nulls never delete;
+* `spell:fz:<attempt>:<me>`: own fizzle counter, +1 at a time; 3 fizzles in the attempt collapse it (casts dropped, claim refused) and a fresh attempt (+1, new runes) is needed;
+* win = all casts valid + server min time max(4 s, 1.2 s x runes) from opening + attempt not collapsed; solver = the submitter, credit once.
+Residual risk (accepted, like rhythm): fizzle reports are client-reported and the paper/keyboard fallback casts without a stroke.
+Tests: `solve-integrity-e2e` (spell skin applied to the loaded ways: full negative set in `spellExtras`, plus all generic hands-on checks) and `handson-human-e2e` (3D strokes, paper taps, near-min / refusal / coop paces).

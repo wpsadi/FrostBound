@@ -1550,7 +1550,7 @@ export function patchShared(room: Room, user: UserRow, activityId: string, patch
         srv.walk[user.username] = (srv.walk[user.username] ?? 0) + Math.min(Math.hypot(p.x - o.x, p.z - o.z), 1.05 + 6 * dt)
       }
     }
-    if (k.startsWith('catch:') || k.startsWith('pos:')) srv.at[k] = { v: typeof v === 'number' ? v : 0, t: now }
+    if (k.startsWith('catch:') || k.startsWith('pos:') || k.startsWith('spell:c:')) srv.at[k] = { v: typeof v === 'number' ? v : 0, t: now }
     next[k] = v
   }
   next._srv = srv

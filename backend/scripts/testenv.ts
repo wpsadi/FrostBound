@@ -44,5 +44,5 @@ export async function testDb(_tag = ''): Promise<string> {
 export function aiOffEnv(extra: Record<string, string> = {}): Record<string, string> {
   const env: Record<string, string> = {}
   for (const [k, v] of Object.entries(process.env)) if (v !== undefined && !/^OPENAI_/.test(k)) env[k] = v
-  return Object.assign(env, { FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02', AUTH_LOGIN_RATE_MAX: '100000', BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET || randomBytes(24).toString('hex') }, extra)
+  return Object.assign(env, { FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02', AUTH_LOGIN_RATE_MAX: '100000', RATE_LIMIT_SCALE: '1000', BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET || randomBytes(24).toString('hex') }, extra)
 }

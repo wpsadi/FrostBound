@@ -7,9 +7,20 @@ import { secureHeaders } from 'hono/secure-headers'
 import { trimTrailingSlash } from 'hono/trailing-slash'
 import { env } from '@/env'
 import { errorHandler, notFoundHandler } from '@/middlewares/errors'
+import { csrfGuard, requireJson } from '@/middlewares/csrf'
+import { globalRateLimit } from '@/middlewares/rateLimit'
+import { authRouter } from '@/routes/auth.routes'
+import { companionRouter } from '@/routes/companion.routes'
 import { healthRouter } from '@/routes/health.routes'
+import { jobsRouter } from '@/routes/jobs.routes'
+import { meRouter } from '@/routes/me.routes'
+import { publicRoomsRouter } from '@/routes/publicRooms.routes'
+import { roomsRouter } from '@/routes/rooms.routes'
 import { storybookRouter } from '@/routes/storybook.routes'
+import { translateRouter } from '@/routes/translate.routes'
 import { voiceRouter } from '@/routes/voice.routes'
+import { waysRouter } from '@/routes/ways.routes'
+import { registerCompanionAct, registerMcp } from '@/mcp'
 import { ScalarDocs } from '@/utils/scalar-docs'
 import type { AppEnv } from '@/utils/app-context'
 
@@ -42,15 +53,33 @@ app.use('*', requestId())
 // the pairing code (?pair=…) is a secret: never let it reach the access log
 if (process.env.LOG_HTTP) app.use('*', logger((str, ...rest) => console.log(str.replace(/([?&]pair=)[^\s&]+/gi, '$1***'), ...rest)))
 
+// Origin allowlist for state-changing requests (MCP exempt; companion act/stream exempt only without an Origin), then JSON-only bodies
+// (the voice clip is the one audio body), then the global limiter (policies.default per IP for anonymous traffic; signed-in traffic is
+// counted per user inside each authed router; health/docs/MCP entry points are exempt, see middlewares/rateLimit.ts).
+app.use('*', csrfGuard)
+const jsonOnly = requireJson({ allowPaths: { '/api/voice/transcribe': ['audio/', 'application/octet-stream'] } })
+app.use('*', (c, next) => (c.req.path === '/mcp' || c.req.path.startsWith('/mcp/') ? next() : jsonOnly(c, next)))
+app.use('*', globalRateLimit)
+
 // ---- errors ----
 app.notFound(notFoundHandler)
 app.onError(errorHandler)
 
 // ---- routes ----
-app.route('', healthRouter) // GET /health and the legacy alias GET /api/health
-// TODO(assemble): auth mounts (better-auth handler /api/auth/*, /login, /logout, /me ...)
-app.route('/api/rooms', storybookRouter) // public, must stay BEFORE the authed rooms router
-// TODO(assemble): app.route('/api/rooms', roomsRouter), ways, me, translate, companion, mcp
+app.route('/', healthRouter) // GET /health and the legacy alias GET /api/health
+app.route('/api/auth', authRouter) // login / logout / me / avatar, then better-auth's allow-listed handler
+// public routes under /api/rooms come BEFORE the authed rooms router (whose use('*', requireUser) would shadow them)
+app.route('/api/rooms', publicRoomsRouter) // GET /{code}/invite
+app.route('/api/rooms', storybookRouter) // GET /{code}/storybook
+// AI companions (docs/COMPANION.md): remote MCP at /mcp + /api/companion/act|stream|tools (pairing-code auth), BEFORE companionRouter
+registerMcp(app)
+registerCompanionAct(app)
+app.route('/api/rooms', roomsRouter) // /open and /leave are registered before /{code} inside
+app.route('/api/jobs', jobsRouter)
+app.route('/api/ways', waysRouter)
+app.route('/api/me', meRouter)
+app.route('/api/translate', translateRouter)
+app.route('/api/companion', companionRouter)
 app.route('/api/voice', voiceRouter)
 
 // ---- OpenAPI documentation ----

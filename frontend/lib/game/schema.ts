@@ -37,7 +37,7 @@ export const AbilityKind = z.enum(ABILITY_KINDS)
 
 export const ACTIVITY_KINDS = [
   'cipher', 'riddle', 'sequence', 'rhythm', 'hidden', 'match', 'sort', 'catch',
-  'dig', 'route', 'quiz', 'fib', 'sketch', 'pitch', 'count', 'mix', 'maze',
+  'dig', 'route', 'quiz', 'fib', 'sketch', 'pitch', 'count', 'mix', 'maze', 'spell',
 ] as const
 export const ActivityKind = z.enum(ACTIVITY_KINDS)
 export type ActivityKind = z.infer<typeof ActivityKind>
@@ -46,7 +46,7 @@ export type ActivityKind = z.infer<typeof ActivityKind>
 export const VALIDATION: Record<ActivityKind, 'server' | 'ai' | 'client'> = {
   cipher: 'server', riddle: 'server', quiz: 'server', fib: 'server', count: 'server', sort: 'server', mix: 'server',
   sketch: 'ai', pitch: 'ai',
-  sequence: 'client', rhythm: 'client', hidden: 'client', match: 'client', catch: 'client', dig: 'client', route: 'client', maze: 'client',
+  sequence: 'client', rhythm: 'client', hidden: 'client', match: 'client', catch: 'client', dig: 'client', route: 'client', maze: 'client', spell: 'client',
 }
 
 // ---------- per-kind data ----------
@@ -89,12 +89,14 @@ export const MixData = z.object({
   clue: z.string(),
   ingredients: z.array(z.object({ name: z.string(), asset: AssetKey, correct: z.boolean() })).min(5).max(9),
 })
+export const STATUES = ['lion', 'owl', 'queen', 'deer'] as const
+export const SpellData = z.object({ statue: z.enum(STATUES), statueName: z.string(), length: z.number().int().min(3).max(5) })
 export const MazeData = z.object({ size: z.number().int().min(7).max(15), goalName: z.string(), goalAsset: AssetKey })
 
 export const ACTIVITY_DATA = {
   cipher: CipherData, riddle: RiddleData, sequence: SequenceData, rhythm: RhythmData, hidden: HiddenData,
   match: MatchData, sort: SortData, catch: CatchData, dig: DigData, route: RouteData, quiz: QuizData,
-  fib: FibData, sketch: SketchData, pitch: PitchData, count: CountData, mix: MixData, maze: MazeData,
+  fib: FibData, sketch: SketchData, pitch: PitchData, count: CountData, mix: MixData, maze: MazeData, spell: SpellData,
 } as const
 
 export const ActivityBase = z.object({
@@ -130,6 +132,7 @@ export const Activity = z.discriminatedUnion('kind', [
   ActivityBase.extend({ kind: z.literal('count'), data: CountData }),
   ActivityBase.extend({ kind: z.literal('mix'), data: MixData }),
   ActivityBase.extend({ kind: z.literal('maze'), data: MazeData }),
+  ActivityBase.extend({ kind: z.literal('spell'), data: SpellData }),
 ])
 export type Activity = z.infer<typeof Activity>
 

@@ -100,6 +100,7 @@ const STATION: Record<string, string[]> = {
   dig: ['Dig carefully — mind the frosty bits.', 'Treasure? Gently does it.'],
   route: ['Which way? I always get lost past the bakery.', 'A route! Plan it before you step, I say.'],
   maze: ['A maze. Left hand on the wall, my gran said.', 'Twisty! I’ll wait at the exit with cocoa.'],
+  spell: ['A statue that wants waking! Draw slow and true, dear.', 'Runes, eh? Steady hand now. I’ll hum.'],
 }
 const STATION_ANY = ['Ooh, look at this one. You first.', 'Right then. I’ll be just here, cheering.']
 

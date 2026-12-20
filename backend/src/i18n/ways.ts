@@ -87,6 +87,7 @@ function dataFields(a: Activity, p: string, add: (path: string, v: unknown) => v
     case 'count': add(p + 'question', a.data.question); break
     case 'mix': add(p + 'prompt', a.data.prompt); add(p + 'clue', a.data.clue); break // ingredient names = answer keys
     case 'maze': add(p + 'goalName', a.data.goalName); break
+    case 'spell': add(p + 'statueName', a.data.statueName); break
     default: break
   }
 }

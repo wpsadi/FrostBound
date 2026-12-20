@@ -23,7 +23,7 @@
 */
 
 @theme {
-  --font-display: var(--font-fell), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), "Iowan Old Style", Georgia, serif;
+  --font-display: var(--font-fell), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), ui-rounded, "Trebuchet MS", system-ui, sans-serif;
   --font-sans: var(--font-nunito), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), ui-rounded, system-ui, sans-serif;
   --color-frost: #e9f4f7;
   --color-ember: #ffc96b;
@@ -59,35 +59,35 @@
 :root {
   color-scheme: dark;
   /* material: frame */
-  --frame-top: #74462b;
-  --frame-bot: #4a2a18;
-  --frame-edge: #2c170c;
-  --frame-text: #fbefd9;
-  --frame-hi: rgba(255, 221, 170, 0.28);
-  --nail: #d9a75a;
+  --frame-top: #9a5a58;
+  --frame-bot: #6c3b45;
+  --frame-edge: #432431;
+  --frame-text: #fff6ea;
+  --frame-hi: rgba(255, 224, 205, 0.34);
+  --nail: #f6cf85;
   /* material: paper */
-  --paper: #f2e3c2;
-  --paper-2: #e6d0a1;
-  --paper-ink: #3a2415;
-  --paper-edge: #b98f55;
+  --paper: #fff0d8;
+  --paper-2: #fadcc0;
+  --paper-ink: #432733;
+  --paper-edge: #d09a78;
   /* actions */
-  --act: #c2343f;
-  --act-2: #8f1f2c;
+  --act: #c93a52;
+  --act-2: #9a2a46;
   --act-text: #fff7ec;
-  --rim: #e5b454;
-  --glow: #ffd68a;
+  --rim: #f7c869;
+  --glow: #ffe0a0;
   /* cap on frames: snow (cosy) / mist (spooky) */
   --cap: #fbfdff;
   --cap-shadow: rgba(120, 150, 180, 0.45);
   /* accents */
-  --ribbon: #c0303d;
-  --ribbon-2: #7e1b26;
-  --wax: #b5222f;
-  --wax-2: #6c0f19;
+  --ribbon: #cf4560;
+  --ribbon-2: #8e2a48;
+  --wax: #c23550;
+  --wax-2: #7c1f3a;
   --wax-text: #ffe2d6;
-  --leaf: #3f8a52;
-  --berry: #d23a46;
-  --well: rgba(28, 12, 4, 0.46);
+  --leaf: #4a9a62;
+  --berry: #dc4a68;
+  --well: rgba(56, 22, 38, 0.42);
   --well-edge: rgba(0, 0, 0, 0.45);
   --bell-1: #ffe7a3;
   --bell-2: #d49a2c;
@@ -96,22 +96,22 @@
   --note-bad: #c0303d;
   --note-magic: #8a5cd6;
   --note-info: #b98f55;
-  --cork: #a8774a;
+  --cork: #c08a62;
   --cork-2: #8a5d36;
   /* theme tokens that used to be hard-coded cosy hex in components (walnut rods, brass caps, twine, cream sheets…) */
   --candle: #ffd68a;
   --gold-leaf: #e5b454;
-  --on-glow: #3a2208;            /* ink on candle/gold-lit surfaces (ready pill, today's door, keycap) */
+  --on-glow: #3f2210;            /* ink on candle/gold-lit surfaces (ready pill, today's door, keycap) */
   --focus: var(--rim);           /* focus ring on frames */
   --focus-ink: var(--act-2);     /* focus ring on paper (rim gold on parchment was only 1.5:1) */
-  --chip-top: #c98a4e;
-  --chip-bot: #9c6232;
-  --chip-edge: #5e3516;
+  --chip-top: #c47a5e;
+  --chip-bot: #9c4f48;
+  --chip-edge: #5c2b33;
   --chip-text: #fff6ea;
   --chip-hi: rgba(255, 230, 200, 0.45);
   --chip-stitch: rgba(255, 255, 255, 0.55);
-  --sheet: #fffaf0;              /* bright writing paper: inputs, your own letter */
-  --sheet-2: #f6ead2;
+  --sheet: #fffaf2;              /* bright writing paper: inputs, your own letter */
+  --sheet-2: #fbe8d6;
   --paper-hi: #fff6dd;           /* your own gift tag */
   --paper-stain: rgba(120, 80, 30, 0.18);
   --cap-letter: #fff3cf;         /* illuminated drop-cap letter */
@@ -127,7 +127,7 @@
   --velvet-2: #07040a;
   --gold-ribbon: #e9bf5c;
   --gold-ribbon-2: #a8761f;
-  --rope-1: #2f6b3e;             /* the friends' garland */
+  --rope-1: #2f7448;             /* the friends' garland */
   --rope-2: #4f9a5e;
   --bulb-3: #bfe9ff;
   --slip-1: #fff8e3;             /* clue-board slips */
@@ -149,12 +149,12 @@
   --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
 }
 :root[data-theme="spooky"] {
-  --frame-top: #322e3f;
-  --frame-bot: #1c1a25;
-  --frame-edge: #0d0c12;
-  --frame-text: #ece6ff;
+  --frame-top: #4a3a63;
+  --frame-bot: #2c2142;
+  --frame-edge: #170f26;
+  --frame-text: #f6eeff;
   --frame-hi: rgba(200, 185, 255, 0.22);
-  --nail: #8c86a6;
+  --nail: #f2c36b;
   --paper: #e7e3ec;              /* moonlit, not sunlit: cool silvered paper (was #e2dac6 / #cfc4aa) */
   --paper-2: #d2ccdb;
   --paper-ink: #261d2e;
@@ -162,15 +162,15 @@
   --act: #1f8070;                /* was #2f9f8d: #f1fffc on it was 3.2:1, now 4.7:1 */
   --act-2: #1b6458;
   --act-text: #f1fffc;
-  --rim: #b9a7ff;
-  --glow: #9df5e2;
+  --rim: #f4c76f;
+  --glow: #ffdc92;
   --cap: rgba(214, 206, 255, 0.85);
   --cap-shadow: rgba(140, 120, 220, 0.5);
-  --ribbon: #5d3f94;
-  --ribbon-2: #2f1f52;
-  --wax: #3d2b5c;
-  --wax-2: #170f26;
-  --wax-text: #c9fff3;
+  --ribbon: #6a45a6;
+  --ribbon-2: #3a2466;
+  --wax: #5b3f8c;
+  --wax-2: #2a1a47;
+  --wax-text: #ffeec9;
   --leaf: #4fb7a2;
   --berry: #a98cff;
   --well: rgba(4, 3, 12, 0.55);
@@ -185,13 +185,13 @@
   --cork: #4d4536;
   --cork-2: #332d24;
   /* ghost-candle + moon silver; ghost-teal focus */
-  --candle: #b4f7e8;
-  --gold-leaf: #cfc6ff;
-  --on-glow: #1a1230;
+  --candle: #ffe3a3;
+  --gold-leaf: #f4c76f;
+  --on-glow: #2a1a10;
   --focus: var(--glow);
-  --chip-top: #4a4560;
-  --chip-bot: #2c2939;
-  --chip-edge: #15131c;
+  --chip-top: #5d4a82;
+  --chip-bot: #3a2d58;
+  --chip-edge: #1b1230;
   --chip-text: #fff6ea;
   --chip-hi: rgba(210, 195, 255, 0.35);
   --chip-stitch: rgba(200, 185, 255, 0.4);
@@ -245,6 +245,7 @@
 @keyframes bell-idle { 0%, 100% { rotate: -6deg } 50% { rotate: 6deg } }
 @keyframes clapper { 0%, 100% { translate: -1.2px 0 } 50% { translate: 1.2px 0 } }
 @keyframes glow-pulse { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--glow) 0%, transparent) } 50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--glow) 35%, transparent), 0 0 22px 2px color-mix(in srgb, var(--glow) 45%, transparent) } }
+@keyframes fb-twinkle { 0%, 55%, 100% { opacity: 0; scale: 0.3; rotate: 0deg } 70% { opacity: 1; scale: 1; rotate: 45deg } 85% { opacity: 0.9; scale: 0.7; rotate: 90deg } }
 @keyframes burst-fly {
   0% { transform: translate(-50%, -50%) scale(0.4) rotate(0deg); opacity: 0 }
   15% { opacity: 1 }
@@ -261,22 +262,23 @@
      Hinglish is lang="hi-Latn" and keeps the Latin stacks untouched. */
   html[lang="hi"] {
     --font-sans: var(--font-deva), var(--font-nunito), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), ui-rounded, system-ui, sans-serif;
-    --font-display: var(--font-deva-display), var(--font-fell), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), "Iowan Old Style", Georgia, serif;
+    --font-display: var(--font-deva-display), var(--font-fell), "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", var(--font-emoji), var(--font-symbols), ui-rounded, "Trebuchet MS", system-ui, sans-serif;
     line-height: 1.6; /* matras above/below need air */
   }
   /* Devanagari anywhere else (the picker's "हिन्दी" while the page is English) */
   .font-deva { font-family: var(--font-deva), var(--font-sans); }
   ::selection { background: color-mix(in srgb, var(--glow) 40%, transparent); }
-  /* IM Fell has a single weight — never let the browser smear a fake bold */
-  .font-display { font-synthesis: none; letter-spacing: 0.005em; }
+  /* Fredoka ships 500–700 only: never let the browser smear a fake bold/italic */
+  .font-display { font-synthesis: none; letter-spacing: 0.01em; font-weight: 600; }
   /* tactile press everywhere (individual `translate`/`scale`/`rotate` compose with this transform) */
   button, [role="button"], a { transition: transform 0.12s cubic-bezier(0.3, 1.6, 0.5, 1), translate 0.2s cubic-bezier(0.3, 1.6, 0.5, 1), scale 0.2s cubic-bezier(0.3, 1.6, 0.5, 1), rotate 0.25s cubic-bezier(0.3, 1.6, 0.5, 1), filter 0.15s, background-color 0.15s, box-shadow 0.15s, color 0.15s; }
   button:active:not(:disabled), [role="button"]:active { transform: translateY(1.5px) scale(0.975); }
   /* candle-glow keyboard focus */
-  :focus-visible { outline: 2.5px solid var(--focus); outline-offset: 2px; border-radius: 10px; box-shadow: 0 0 0 6px color-mix(in srgb, var(--glow) 28%, transparent); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 12px; box-shadow: 0 0 0 7px color-mix(in srgb, var(--glow) 28%, transparent); }
   input, textarea { caret-color: var(--rim); }
   kbd { font-family: var(--font-sans); }
   @media (prefers-reduced-motion: reduce) {
+    .btn-ember::after, .btn-primary::after { display: none; }
     *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
   }
 }
@@ -293,19 +295,23 @@
       radial-gradient(circle at 11px calc(100% - 11px), var(--nail) 0 1.6px, color-mix(in srgb, var(--nail) 30%, black) 2.2px, transparent 2.8px),
       radial-gradient(circle at calc(100% - 11px) calc(100% - 11px), var(--nail) 0 1.6px, color-mix(in srgb, var(--nail) 30%, black) 2.2px, transparent 2.8px),
       var(--grain),
-      repeating-linear-gradient(177deg, rgba(255, 255, 255, 0.035) 0 2px, transparent 2px 9px),
+      radial-gradient(circle, rgba(255, 255, 255, 0.075) 1.3px, transparent 1.8px) 0 0 / 14px 14px,
       radial-gradient(140% 90% at 50% -10%, var(--frame-warmth), transparent 60%),
       linear-gradient(180deg, var(--frame-top), var(--frame-bot));
     border: 2px solid var(--frame-edge);
-    border-radius: 20px 22px 19px 23px / 22px 19px 23px 20px;
+    border-radius: 24px 26px 23px 27px / 26px 23px 27px 24px;
+    /* hand-stitched seam just inside the edge (outline follows the radius; focus ring restored below) */
+    outline: 1.5px dashed color-mix(in srgb, var(--frame-text) 38%, transparent);
+    outline-offset: -7px;
     box-shadow:
       inset 0 1.5px 0 var(--frame-hi),
-      inset 0 -3px 0 rgba(0, 0, 0, 0.3),
+      inset 0 -3px 0 rgba(0, 0, 0, 0.22),
       inset 0 0 0 1px rgba(255, 230, 190, 0.06),
       inset 0 0 0 4px rgba(0, 0, 0, 0.08),
-      0 14px 30px -10px rgba(0, 0, 0, 0.65),
-      0 3px 0 rgba(0, 0, 0, 0.25);
+      0 12px 24px -10px rgba(60, 20, 40, 0.5),
+      0 3px 0 rgba(60, 20, 40, 0.25);
   }
+  .glass-dark:focus-visible, .frame:focus-visible { outline: 2.5px solid var(--focus); outline-offset: 2px; }
   :root[data-theme="spooky"] .glass-dark, :root[data-theme="spooky"] .frame {
     box-shadow:
       inset 0 1.5px 0 var(--frame-hi),
@@ -338,7 +344,7 @@
   /* WELL — a recessed area inside a frame (message lists, the mini-game stage) */
   .well {
     background: var(--grain), var(--well);
-    border-radius: 14px 16px 13px 17px / 15px 13px 17px 14px;
+    border-radius: 18px 20px 17px 21px / 19px 17px 21px 18px;
     box-shadow: inset 0 2px 6px var(--well-edge), inset 0 -1px 0 rgba(255, 230, 190, 0.08);
   }
 
@@ -347,19 +353,18 @@
     position: relative;
     color: var(--paper-ink);
     background: var(--grain), radial-gradient(120% 90% at 30% 0%, var(--paper), var(--paper-2));
-    border-radius: 6px 9px 7px 10px / 9px 6px 10px 7px;
+    border-radius: 16px 18px 15px 19px / 18px 15px 19px 16px;
     box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.35),
-      inset 0 0 30px var(--paper-stain),
-      0 1px 0 var(--paper-edge),
-      0 18px 36px -14px rgba(0, 0, 0, 0.6);
+      inset 0 0 0 1px rgba(255, 255, 255, 0.5),
+      inset 0 0 26px var(--paper-stain),
+      0 2px 0 var(--paper-edge),
+      0 14px 26px -14px rgba(90, 30, 50, 0.45);
   }
   :root[data-theme="spooky"] .paper { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3), inset 0 0 40px rgba(60, 40, 90, 0.25), 0 1px 0 var(--paper-edge), 0 18px 36px -14px rgba(0, 0, 0, 0.75); }
   .paper-bordered::after {
     content: ""; position: absolute; inset: 7px; pointer-events: none;
-    border: 1px solid color-mix(in srgb, var(--paper-edge) 55%, transparent);
-    outline: 1px solid color-mix(in srgb, var(--paper-edge) 30%, transparent); outline-offset: 2px;
-    border-radius: 4px 7px 5px 8px;
+    border: 1.5px dashed color-mix(in srgb, var(--paper-edge) 75%, transparent);
+    border-radius: 11px 13px 10px 14px;
   }
   /* ruled letter paper for NPC replies */
   .letter {
@@ -390,6 +395,15 @@
     box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.2), 0 3px 8px rgba(0, 0, 0, 0.35);
     text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35), 0 0 12px color-mix(in srgb, var(--glow) 60%, transparent);
   }
+  /* BUNTING — a row of little pennants on a string (decorative divider: <div class="bunting" aria-hidden>) */
+  .bunting {
+    height: 16px; opacity: 0.95;
+    background:
+      linear-gradient(var(--twine), var(--twine)) 0 1px / 100% 1.5px no-repeat,
+      conic-gradient(from 160deg at 50% 0, var(--berry) 40deg, transparent 0) 0 2px / 26px 14px repeat-x,
+      conic-gradient(from 160deg at 50% 0, var(--rim) 40deg, transparent 0) 13px 2px / 52px 14px repeat-x;
+    mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
   .flourish { display: flex; align-items: center; gap: 0.6rem; color: color-mix(in srgb, var(--paper-edge) 90%, black); }
   .flourish::before, .flourish::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, currentColor, transparent); }
 
@@ -398,8 +412,8 @@
     color: var(--chip-text);
     background: var(--grain), linear-gradient(180deg, var(--chip-top), var(--chip-bot));
     border: 1.5px solid var(--chip-edge);
-    border-radius: 14px 16px 14px 17px / 16px 14px 17px 14px;
-    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0), inset 0 1px 0 var(--chip-hi), 0 3px 0 var(--chip-edge), 0 8px 16px -8px rgba(0, 0, 0, 0.6);
+    border-radius: 17px 19px 17px 20px / 19px 17px 20px 17px;
+    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0), inset 0 1px 0 var(--chip-hi), 0 3px 0 var(--chip-edge), 0 8px 14px -8px rgba(60, 20, 40, 0.5);
     outline: 1.5px dashed var(--chip-stitch);
     outline-offset: -5px;
     text-shadow: 0 1px 0 rgba(60, 25, 5, 0.45);
@@ -434,6 +448,17 @@
     box-shadow: 0 0 0 2px var(--rim), inset 0 2px 0 rgba(255, 255, 255, 0.4), inset 0 -4px 0 rgba(0, 0, 0, 0.22), 0 5.5px 0 color-mix(in srgb, var(--act-2) 70%, black), 0 0 28px -2px var(--glow);
   }
   .btn-ember:disabled, .btn-primary:disabled { filter: grayscale(0.6) brightness(0.8); cursor: not-allowed; }
+  /* a tiny four-point sparkle that twinkles on the corner of every primary button (no layout impact) */
+  .btn-ember, .btn-primary { position: relative; }
+  .btn-ember::after, .btn-primary::after {
+    content: ""; position: absolute; top: -5px; right: 12%; width: 12px; height: 12px; pointer-events: none;
+    background: #fffdf2; filter: drop-shadow(0 0 3px var(--glow));
+    clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+    animation: fb-twinkle 3.4s ease-in-out infinite;
+  }
+  .btn-ember:disabled::after, .btn-primary:disabled::after { display: none; }
+  /* soft squish on press (primary buttons are chunky: they sink into their own shadow) */
+  .btn-ember:active:not(:disabled), .btn-primary:active:not(:disabled) { transform: translateY(3px) scale(0.96, 0.93); }
   .btn-primary:focus-visible, .btn-ember:focus-visible { outline-offset: 4px; border-radius: 999px; }
   /* a holly-green variant of the ornament (e.g. "Gather for the vote") */
   .btn-pine { --act: #3d8a55; --act-2: #22573a; }
@@ -528,7 +553,8 @@
     display: grid; place-items: center; font-size: 10px; font-weight: 800; line-height: 1;
     color: #fff; border-radius: 999px;
     background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.45), transparent 45%), var(--berry);
-    box-shadow: 0 0 0 1.5px var(--frame-edge), 0 2px 4px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 0 2px #fff6ea, 0 0 0 3px var(--frame-edge), 0 2px 4px rgba(60, 20, 40, 0.4);
+    rotate: 6deg;
   }
 
   /* RIBBON TAB — satin ribbon with notched tails and stitching; ribbon shape lives on ::before
@@ -580,8 +606,8 @@
     color: var(--paper-ink);
     background: var(--grain), linear-gradient(180deg, var(--sheet), var(--sheet-2));
     border: 2px solid color-mix(in srgb, var(--paper-edge) 80%, black);
-    border-radius: 14px 16px 14px 16px;
-    box-shadow: inset 0 2px 5px rgba(80, 50, 20, 0.25), 0 1px 0 rgba(255, 235, 200, 0.15);
+    border-radius: 17px 19px 17px 19px;
+    box-shadow: inset 0 2px 5px rgba(110, 50, 60, 0.22), 0 1px 0 rgba(255, 235, 200, 0.15);
     transition: box-shadow 0.15s, border-color 0.15s;
   }
   :root[data-theme="spooky"] .field { box-shadow: inset 0 2px 6px rgba(40, 20, 70, 0.3), 0 1px 0 rgba(200, 185, 255, 0.15); }
@@ -603,7 +629,7 @@
 
   /* the title treatment: candlelit gold leaf (cosy) / moonlit silver (spooky) — static, no shimmer loop */
   .text-shimmer, .gilded {
-    background: linear-gradient(180deg, #fff3cf 0%, #ffd27a 45%, #e59a3c 100%);
+    background: linear-gradient(180deg, #fff6d8 0%, #ffd985 45%, #f5a84a 100%);
     -webkit-background-clip: text; background-clip: text; color: transparent;
     filter: drop-shadow(0 2px 0 rgba(60, 25, 5, 0.55)) drop-shadow(0 0 18px rgba(255, 190, 90, 0.35));
   }
@@ -753,8 +779,8 @@
   .note {
     position: relative; color: var(--paper-ink);
     background: var(--grain), linear-gradient(180deg, var(--paper), var(--paper-2));
-    border-radius: 4px 8px 5px 9px / 8px 4px 9px 5px;
-    box-shadow: inset 4px 0 0 var(--tone, var(--note-info)), inset 0 0 18px var(--paper-stain), 0 10px 22px -10px rgba(0, 0, 0, 0.7);
+    border-radius: 14px 16px 13px 17px / 16px 13px 17px 14px;
+    box-shadow: inset 5px 0 0 var(--tone, var(--note-info)), inset 0 0 18px var(--paper-stain), 0 8px 18px -8px rgba(90, 30, 50, 0.5);
     rotate: var(--tilt, 0deg);
   }
   .note::before { /* washi tape */
@@ -976,6 +1002,7 @@
   :root[data-theme="spooky"] .frame::after, :root[data-theme="spooky"] .glass-dark::after,
   :root[data-theme="spooky"] .gilded, :root[data-theme="spooky"] .text-shimmer { animation: none; }
 }
+:root[data-motion="reduce"] .btn-ember::after, :root[data-motion="reduce"] .btn-primary::after { display: none; }
 :root[data-motion="reduce"][data-theme="spooky"] .frame::after, :root[data-motion="reduce"][data-theme="spooky"] .glass-dark::after,
 :root[data-motion="reduce"][data-theme="spooky"] .gilded, :root[data-motion="reduce"][data-theme="spooky"] .text-shimmer { animation: none; }
 /* ===== /spooky material ===== */

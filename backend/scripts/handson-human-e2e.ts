@@ -14,14 +14,17 @@ import { pickPort, testDb, aiOffEnv } from './testenv'
 import { generateDig, generateMaze, generateRoute } from '../src/game/play/boards'
 import { makeRng } from '../src/game/play/rng'
 import { minSeconds, playScale } from '../src/game/play/verify'
+import { spellFor } from '../src/game/play/runes'
+import { applyMuseumSpells } from '../src/game/play/museum'
+import { strokeFor } from './lib/handson'
 
 delete process.env.FB_PLAY_SCALE; delete process.env.FB_TEST_JUDGE
 const cwd = join(import.meta.dir, '..')
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
 let failures = 0, passes = 0
 const rows: { kind: string; scenario: string; detail: string; result: string }[] = []
-const KINDS = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze'] as const
-const COLLAB = ['sequence', 'hidden', 'match', 'catch', 'dig', 'route']
+const KINDS = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze', 'spell'] as const
+const COLLAB = ['sequence', 'hidden', 'match', 'catch', 'dig', 'route', 'spell']
 const HANDS = [...KINDS] as string[]
 
 // ---------------- backend (production-strict) ----------------
@@ -41,7 +44,7 @@ const suffix = Math.random().toString(36).slice(2, 6)
 
 // ---------------- ways ----------------
 const waysDir = join(cwd, 'data', 'ways')
-const ways: any[] = readdirSync(waysDir).filter((f) => /^way-\d+\.json$/.test(f)).sort().map((f) => JSON.parse(readFileSync(f.startsWith('/') ? f : join(waysDir, f), 'utf8')))
+const ways: any[] = readdirSync(waysDir).filter((f) => /^way-\d+\.json$/.test(f)).sort().map((f) => applyMuseumSpells(JSON.parse(readFileSync(f.startsWith('/') ? f : join(waysDir, f), 'utf8'))))
 function slotFor(kind: string): { way: any; day: number; act: any } {
   let best: { way: any; day: number; act: any } | null = null
   for (const w of ways) w.days.forEach((d: any, di: number) => { const a = d.activities.find((x: any) => x.kind === kind); if (a && (!best || di + 1 < best.day)) best = { way: w, day: di + 1, act: a } })
@@ -103,13 +106,20 @@ function spread(rng: ReturnType<typeof makeRng>, n: number, lo: number, hi: numb
   return out.sort((x, y) => x - y)
 }
 
-function build(a: any, T: number, names: { A: string; B: string }, o: { mode: '3d' | 'paper'; split: number }): Ev[] {
+function build(a: any, T: number, names: { A: string; B: string }, o: { mode: '3d' | 'paper'; split: number; salt?: number }): Ev[] {
   const rng = makeRng(`human:${a.id}:${T}`)
   const ev: Ev[] = []
   const nm = (w: 'A' | 'B') => names[w]
   const lo = Math.min(0.3, T * 0.1), hi = Math.max(lo + 0.05, T - (a.kind === 'route' || a.kind === 'maze' ? 0.75 : 0.7))
   const whoOf = (i: number, n: number): 'A' | 'B' => (i < Math.floor(n * o.split) ? 'B' : 'A')
   switch (a.kind) {
+    case 'spell': {
+      // the client lights the incantation (Start), then each rune is drawn (3D: a stroke; paper: a tap) ~0.6 s apart
+      const spell = spellFor(a.id, 1, o.salt ?? 0, a.data.length)
+      ev.push({ at: 0.15, who: 'A', msg: { 'spell:attempt': 1 } })
+      spell.forEach((n, i) => { const w = whoOf(i, spell.length); ev.push({ at: 0.7 + 0.62 * i + rng.next() * 0.08, who: w, msg: { [`spell:c:1:${i}`]: o.mode === 'paper' ? { n, by: nm(w) } : { n, by: nm(w), g: strokeFor(n) } } }) })
+      break
+    }
     case 'hidden': {
       const items = rng.shuffle(a.data.items.slice(0, a.data.items.length)).slice(0, a.data.required) as any[]
       const ts = spread(rng, items.length, lo, hi)
@@ -278,12 +288,13 @@ async function runScenario(sc: Sc, idx: number) {
     if (!ck(A.state.phase === 'activities' && A.state.day === slot.day, 'reached the stations phase of the day', [A.state.phase, A.state.day])) throw new Error('could not reach day')
     const id = a.id as string
     const tokens0 = A.state.tokens
-    const events = build(a, T, names, { mode: sc.mode ?? '3d', split: sc.coop ? 0.6 : 0 })
     const playerOf = (w: 'A' | 'B') => (w === 'A' ? A : Bo)
     // ---- the player walks into the station (both, so presence is real); the server stamps "opened" here
     const t0 = performance.now()
     const at = (s: number) => wait(Math.max(0, t0 + s * 1000 - performance.now()))
     send(A, { t: 'act:enter', activityId: id }); send(Bo, { t: 'act:enter', activityId: id })
+    if (a.kind === 'spell') await wait(350) // the statue's runes are salted with the server's own opened-at stamp, which arrives with the station state
+    const events = build(a, T, names, { mode: sc.mode ?? '3d', split: sc.coop ? 0.6 : 0, salt: Number(A.shared[id]?._srv?.opened ?? 0) })
     const resultsBefore = A.results.length
     // optional first lost round (the "Try again" flow): a failed rhythm/match run, reported as success:false
     if (sc.retryFail) {
@@ -357,7 +368,7 @@ for (const kind of KINDS) {
 { const m = mazeFor(slotFor('maze').act), L = pathOf(m).length - 1
   scenarios.push({ kind: 'maze', scenario: `real walking speed 3.3 blocks/s (${L} blocks)`, absT: L / 3.3 + 1 }, { kind: 'maze', scenario: 'paper-mode, real step pace (120 ms/step)', absT: L * 0.12 + 1, mode: 'paper' }) }
 scenarios.push({ kind: 'maze', scenario: 'paper-mode steps (near-min)', pace: 1.1, mode: 'paper' }, { kind: 'maze', scenario: 'paper-mode steps (slow 1.5x)', pace: 1.5, mode: 'paper' })
-scenarios.push({ kind: 'hidden', scenario: 'reconnect mid-game', pace: 1.5, reconnect: true }, { kind: 'maze', scenario: 'reconnect mid-game', pace: 1.5, reconnect: true }, { kind: 'match', scenario: 'reconnect mid-game', pace: 1.5, reconnect: true }, { kind: 'rhythm', scenario: 'lost round first, then a win', pace: 1.5, retryFail: true })
+scenarios.push({ kind: 'spell', scenario: 'paper-mode taps (accessible fallback)', pace: 1.3, mode: 'paper' }, { kind: 'hidden', scenario: 'reconnect mid-game', pace: 1.5, reconnect: true }, { kind: 'maze', scenario: 'reconnect mid-game', pace: 1.5, reconnect: true }, { kind: 'match', scenario: 'reconnect mid-game', pace: 1.5, reconnect: true }, { kind: 'rhythm', scenario: 'lost round first, then a win', pace: 1.5, retryFail: true })
 
 const BATCH = 8
 for (let i = 0; i < scenarios.length; i += BATCH) await Promise.all(scenarios.slice(i, i + BATCH).map((s, j) => runScenario(s, i + j)))

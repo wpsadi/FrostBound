@@ -22,6 +22,7 @@ export type PublicData = {
   dig: { gridSize: number; treasure: AssetKey; treasureName: string; hazards: number }
   route: { gridSize: number; from: string; to: string }
   maze: { size: number; goalName: string; goalAsset: AssetKey }
+  spell: { statue: 'lion' | 'owl' | 'queen' | 'deer'; statueName: string; length: number }
 }
 
 /** What each kind submits as `answer` (server/ai kinds) */

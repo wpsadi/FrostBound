@@ -85,6 +85,7 @@ export type SfxName =
   | 'splat'
   | 'coin'
   | 'magic'
+  | 'spell'
   | 'step'
   | 'drum'
   | 'tick'
@@ -105,17 +106,17 @@ const pick = <T,>(arr: readonly T[]): T => arr[Math.floor(Math.random() * arr.le
 /** Minimum spacing between repeats of the same sound (ms) — keeps spammy events cheap. */
 const MIN_GAP: Partial<Record<SfxName, number>> = {
   hover: 60, step: 70, type: 35, tick: 45, click: 35, coin: 45, pop: 40, open: 120, close: 120, paper: 110, whoosh: 70, splat: 50,
-  vote: 60, drum: 50, chime: 90, bell: 120, magic: 160, unlock: 200, success: 250, fail: 250, cheer: 350,
+  vote: 60, drum: 50, chime: 90, bell: 120, magic: 160, spell: 700, unlock: 200, success: 250, fail: 250, cheer: 350,
 }
 /** House level per sound: UI chrome quiet, celebrations prominent. Multiplied by the call-site volume. */
 const LEVEL: Record<SfxName, number> = {
   hover: 0.5, tick: 0.55, type: 0.5, click: 0.6, step: 1, pop: 0.7, open: 0.75, close: 0.7, paper: 0.8, whoosh: 0.6,
-  vote: 0.75, coin: 0.7, splat: 0.8, drum: 0.8, chime: 0.85, bell: 0.8, fail: 0.75, magic: 0.9, unlock: 0.9, success: 1, cheer: 1,
+  vote: 0.75, coin: 0.7, splat: 0.8, drum: 0.8, chime: 0.85, bell: 0.8, fail: 0.75, magic: 0.9, spell: 1, unlock: 0.9, success: 1, cheer: 1,
 }
 /** Max simultaneous instances per sound; a new one steals (fades) the oldest. */
 const POLY: Partial<Record<SfxName, number>> = {
   hover: 2, tick: 3, type: 3, click: 3, pop: 4, open: 2, close: 2, paper: 2, whoosh: 3, splat: 3, vote: 3, coin: 4, drum: 3,
-  chime: 3, bell: 3, fail: 2, magic: 2, unlock: 2, success: 2,
+  chime: 3, bell: 3, fail: 2, magic: 2, spell: 1, unlock: 2, success: 2,
 }
 const lastPlayed: Partial<Record<SfxName, number>> = {}
 let active = 0
@@ -277,6 +278,20 @@ const recipes: Record<SfxName, Recipe> = {
     }
     noise(o, t, 0.8, 0.06, { type: 'bandpass', freq: 5000, freqTo: 11000, q: 4, attack: 0.3, reverb: 0.6 })
     return 1.3
+  },
+  /** the statue awakens: a deep stone groan, then a rising pentatonic sweep with glassy sparkle on top */
+  spell(o, t, p) {
+    tom(o, t, 52 * p, 0.9, 0.55)
+    tone(o, t, 98 * p, 1.1, 0.12, { glideTo: 131 * p, attack: 0.25, reverb: 0.5 })
+    noise(o, t, 1.0, 0.05, { type: 'lowpass', freq: 260, freqTo: 900, q: 1.2, attack: 0.4 })
+    const lead = spooky() ? [0, 3, 7, 10, 12, 15, 19] : [0, 2, 4, 7, 9, 12, 16]
+    lead.forEach((n, i) => {
+      const f = mtof(64 + n) * p
+      if (spooky()) musicBox(o, t + 0.55 + i * 0.1, f, 1.1, 0.14)
+      else chimePartials(o, t + 0.55 + i * 0.1, f, 1.1, 0.09, 0.7)
+    })
+    for (let i = 0; i < 8; i++) tone(o, t + 1.15 + i * 0.07, rnd(3800, 8200), 0.18, 0.035, { attack: 0.001, reverb: 0.6 })
+    return 2.4
   },
   step(o, t, p) {
     // crunchy snow: a few tiny grains of filtered noise

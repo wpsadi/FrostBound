@@ -4,6 +4,7 @@ export * from './rooms'
 export * from './chat'
 export * from './taleSeen'
 export * from './companions'
+export * from './rateLimits'
 
 import type { users } from './users'
 import type { rooms, roomActivities, roomMembers } from './rooms'

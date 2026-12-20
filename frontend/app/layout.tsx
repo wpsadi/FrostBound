@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import { headers } from "next/headers"
-import { IM_Fell_English, Noto_Color_Emoji, Noto_Sans_Devanagari, Noto_Sans_Symbols_2, Nunito, Tiro_Devanagari_Hindi } from "next/font/google"
+import { Baloo_2, Fredoka, Noto_Color_Emoji, Noto_Sans_Devanagari, Noto_Sans_Symbols_2, Nunito } from "next/font/google"
 import "./globals.css"
 import { LazyAudioToggle } from "@/components/app/LazyAudioToggle"
 import { fetchInvite } from "@/app/_invite/invite"
@@ -9,10 +9,10 @@ import { dictFor, getLang } from "@/lib/i18n/server"
 import { htmlLang } from "@/lib/i18n/lang"
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site"
 
-// Letterpress storybook display face (one weight; never faux-bolded — see globals.css).
+// Storybook display face: Fredoka, a friendly rounded hand-cut face (CSS variable keeps its historical name --font-fell, which world2d/map.ts reads).
 // Text faces use size-adjusted local fallbacks (adjustFontFallback) + "optional": if the webfont isn't there
 // within the first ~100 ms the fallback stays for this page view, so text never re-flows mid-screen.
-const display = IM_Fell_English({ subsets: ["latin"], variable: "--font-fell", weight: "400", style: ["normal", "italic"], display: "optional", adjustFontFallback: true })
+const display = Fredoka({ subsets: ["latin"], variable: "--font-fell", weight: ["500", "600", "700"], display: "optional", adjustFontFallback: true })
 const sans = Nunito({ subsets: ["latin"], variable: "--font-nunito", weight: ["400", "600", "700", "800"], display: "optional", adjustFontFallback: true })
 // Self-hosted colour emoji so icons never render as tofu boxes on machines without an emoji font.
 // Google splits it by unicode-range, so browsers only fetch the slices actually on screen.
@@ -24,7 +24,7 @@ const symbols = Noto_Sans_Symbols_2({ weight: "400", subsets: ["symbols", "math"
 // Hindi (Devanagari), i18n: only joined into the font stacks for html[lang="hi"] (globals.css) and `.font-deva`, and split by
 // unicode-range, so English/Hinglish visitors never download them. display:block = a brief blank, never tofu boxes.
 const deva = Noto_Sans_Devanagari({ subsets: ["devanagari"], variable: "--font-deva", weight: ["400", "600", "700", "800"], preload: false, display: "block" })
-const devaDisplay = Tiro_Devanagari_Hindi({ subsets: ["devanagari"], variable: "--font-deva-display", weight: "400", preload: false, display: "block" })
+const devaDisplay = Baloo_2({ subsets: ["devanagari"], variable: "--font-deva-display", weight: ["500", "700"], preload: false, display: "block" })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
 }
 
 // viewport-fit=cover lets the game draw under the notch in landscape; the HUD pads itself with env(safe-area-inset-*)
-export const viewport: Viewport = { themeColor: "#0b1530", width: "device-width", initialScale: 1, viewportFit: "cover" }
+export const viewport: Viewport = { themeColor: "#2b1d3a", width: "device-width", initialScale: 1, viewportFit: "cover" }
 
 // Comfort prefs (set in the music-box card) applied before first paint; the card itself loads lazily.
 const COMFORT_BOOT = `try{var d=document.documentElement,s=localStorage;if(s.getItem("fb.comfort.motion")==="1")d.dataset.motion="reduce";if(s.getItem("fb.comfort.text")==="1")d.dataset.text="lg";if(s.getItem("fb.comfort.contrast")==="1")d.dataset.contrast="high"}catch(e){}`
@@ -78,7 +78,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
       <head>
         <script dangerouslySetInnerHTML={{ __html: COMFORT_BOOT + AUTH_BOOT }} />
       </head>
-      <body className="min-h-svh bg-[#070d1f] font-sans text-white">
+      <body className="min-h-svh bg-[#241833] font-sans text-white">
         <I18nProvider lang={lang} dict={dictFor(lang)}>
           {children}
           <LazyAudioToggle />

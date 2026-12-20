@@ -4,6 +4,7 @@
 import { generateDig, generateMaze, generateRoute } from '../../src/game/play/boards'
 import { makeRng } from '../../src/game/play/rng'
 import { minSeconds, playScale } from '../../src/game/play/verify'
+import { RUNES, spellFor } from '../../src/game/play/runes'
 
 export type PlayCtx = {
   send: (msg: Record<string, unknown>) => void
@@ -15,7 +16,22 @@ export type PlayCtx = {
   /** called when the player walks into the station (so a harness can keep its own presence bookkeeping) */
   onEnter?: (activityId: string) => void
 }
-export const HANDS_ON = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze'] as const
+export const HANDS_ON = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze', 'spell'] as const
+
+/** A hand-drawn-looking stroke for rune `n`: the template resampled to ≤ 28 integer points in 0..100 with a little wobble (what the client records). */
+export function strokeFor(n: number, rng = makeRng(`stroke:${n}`), wobble = 2): [number, number][] {
+  const P = RUNES[n]!.pts, pts: [number, number][] = []
+  const per = P.length > 12 ? 1 : 8
+  for (let i = 0; i < P.length - 1; i++) for (let k = 0; k < per; k++) pts.push([P[i]![0] + ((P[i + 1]![0] - P[i]![0]) * k) / per, P[i]![1] + ((P[i + 1]![1] - P[i]![1]) * k) / per])
+  pts.push(P.at(-1)!)
+  const out: [number, number][] = []
+  const step = Math.max(1, Math.ceil(pts.length / 28))
+  for (let i = 0; i < pts.length; i += step) out.push([Math.round(Math.max(0, Math.min(100, pts[i]![0] * 100 + (rng.next() - 0.5) * wobble))), Math.round(Math.max(0, Math.min(100, pts[i]![1] * 100 + (rng.next() - 0.5) * wobble)))])
+  const last = pts.at(-1)!; out.push([Math.round(last[0] * 100), Math.round(last[1] * 100)])
+  return out
+}
+/** pause (ms) a human-paced player leaves between two writes of this station (a drawn rune needs ≥ 450 ms server-side) */
+export const stepGap = (a: { kind: string }) => (a.kind === 'spell' ? 520 : 70)
 
 /** Sequence of patch objects (each is one act:shared message) that constitutes a genuine win. `cur` = state so far (for attempt counters). */
 export function winPatches(a: any, me: string, members: string[], cur: Record<string, any> = {}): Record<string, unknown>[] {
@@ -72,6 +88,13 @@ export function winPatches(a: any, me: string, members: string[], cur: Record<st
       for (let r = 0; r < rounds; r++) for (let i = 0; i < startLength + r; i++) out.push({ [`seq:p:${attempt}:${r}:${i}`]: { n: melody[i], by: me } })
       return out
     }
+    case 'spell': {
+      const attempt = Number(cur['spell:attempt'] ?? 0) + 1
+      out.push({ 'spell:attempt': attempt })
+      const spell = spellFor(a.id, attempt, Number(cur._srv?.opened ?? 0), a.data.length)
+      spell.forEach((n, i) => out.push({ [`spell:c:${attempt}:${i}`]: { n, by: me, g: strokeFor(n) } }))
+      return out
+    }
     case 'maze': {
       const size = Math.max(5, Math.min(16, a.data.size + (pc <= 2 ? -1 : pc >= 5 ? 1 : 0)))
       const m = generateMaze(size, a.id)
@@ -95,7 +118,7 @@ export async function playToWin(a: any, ctx: PlayCtx, cur: Record<string, any> =
   ctx.send({ t: 'act:enter', activityId: a.id })
   ctx.onEnter?.(a.id)
   await ctx.wait(120)
-  const gap = a.kind === 'maze' ? 85 : a.kind === 'sequence' ? 75 : 70
+  const gap = a.kind === 'spell' ? stepGap(a) : a.kind === 'maze' ? 85 : a.kind === 'sequence' ? 75 : 70
   for (const patch of winPatches(a, ctx.me, ctx.members, cur)) { ctx.send({ t: 'act:shared', activityId: a.id, patch }); await ctx.wait(gap) }
   const need = minSeconds(a) * playScale() * 1000 + (a.kind === 'maze' ? 0 : 0)
   const left = need - (Date.now() - t0)

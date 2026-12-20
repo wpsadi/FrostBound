@@ -12,9 +12,10 @@
  */
 import type { Activity } from '../schema'
 import { makeRng } from './rng'
+import { cleanStroke, glyphMatches, spellFor } from './runes'
 import { generateDig, generateMaze, generateRoute, routeConnected } from './boards'
 
-export const HANDS_ON_KINDS = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze'] as const
+export const HANDS_ON_KINDS = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze', 'spell'] as const
 export type HandsOnKind = (typeof HANDS_ON_KINDS)[number]
 export const isHandsOn = (k: string): k is HandsOnKind => (HANDS_ON_KINDS as readonly string[]).includes(k)
 
@@ -28,6 +29,9 @@ export const srvOf = (shared: Shared): Srv => (shared._srv && typeof shared._srv
 const num = (v: unknown, d = 0) => (typeof v === 'number' && Number.isFinite(v) ? v : d)
 const isUser = (v: unknown, members: string[]): v is string => typeof v === 'string' && members.includes(v)
 
+/** A spell station tolerates this many fizzled casts per incantation; the third collapses it and a fresh one (new runes) must be lit. */
+export const SPELL_FIZZLES = 3
+
 export type Verdict = { ok: true; score: number } | { ok: false; why: string }
 const no = (why: string): Verdict => ({ ok: false, why })
 
@@ -40,6 +44,7 @@ export function minSeconds(a: Activity): number {
     case 'match': return Math.max(2.5, a.data.pairs.length * 0.5)
     case 'catch': return Math.max(3, a.data.target * 0.1)
     case 'maze': return 3 // + distance, see verify
+    case 'spell': return Math.max(4, a.data.length * 1.2) // a drawn rune + the statue's answering glow takes a person ≥ ~0.8 s
     case 'rhythm': { const beat = 60 / a.data.bpm; return (4 + (a.data.beats - 1) * 0.5) * beat * 0.9 }
     case 'sequence': { const presses = a.data.rounds * a.data.startLength + (a.data.rounds * (a.data.rounds - 1)) / 2; return Math.max(5, presses * 0.35) }
     default: return 0
@@ -150,6 +155,20 @@ export function verifyWin(a: Activity, shared: Shared, user: string, members: st
       }
       return no('The goal has not been reached yet.')
     }
+    case 'spell': {
+      const attempt = num(shared['spell:attempt'])
+      if (attempt <= 0) return no('Light the first rune and cast the spell first.')
+      const spell = spellFor(a.id, attempt, num(srv.opened), a.data.length)
+      let fizz = 0
+      for (const [k, v] of Object.entries(shared)) if (k.startsWith(`spell:fz:${attempt}:`)) fizz += Math.max(0, num(v))
+      if (fizz >= SPELL_FIZZLES) return no('The spell collapsed. Light a fresh incantation and begin again.')
+      for (let i = 0; i < spell.length; i++) {
+        const e = shared[`spell:c:${attempt}:${i}`] as { n?: unknown; by?: unknown; g?: unknown } | undefined
+        if (!e || e.n !== spell[i] || !isUser(e.by, members)) return no('The incantation is not complete yet.')
+        if (e.g !== undefined) { const st = cleanStroke(e.g); if (!st || !glyphMatches(st, spell[i]!)) return no('A rune was not drawn true.') }
+      }
+      return finish(Math.max(50, spell.length * 100 + 50 - fizz * 40))
+    }
     default: return no('Not a hands-on station.')
   }
 }
@@ -166,6 +185,7 @@ const OWN_KEY = /^(pos|catch|rhythm|rmoves|peek|vote|moves):/
 export function sanitizePatch(a: Activity, patch: Record<string, unknown>, user: string, members: string[], cur: Shared, now = Date.now()): { patch: Record<string, unknown>; dropped: string[] } {
   const out: Record<string, unknown> = {}
   const dropped: string[] = []
+  const canon = new Map<string, unknown>() // values rewritten to their canonical shape (no smuggled extra fields)
   const others = members.filter((m) => m !== user)
   const attemptOf = (key: string) => num(patch[key] ?? cur[key])
   for (const [k, v] of Object.entries(patch)) {
@@ -173,6 +193,7 @@ export function sanitizePatch(a: Activity, patch: Record<string, unknown>, user:
     if (!bad && OWN_KEY.test(k) && others.includes(k.slice(k.lastIndexOf(':') + 1))) bad = true // only that player writes pos:<u>, catch:<u>, rhythm:<u> …
     if (!bad && /^(found:|flag:|pair:|rotby:)/.test(k) && v !== null && v !== user) bad = true // credit names the writer
     if (!bad && v && typeof v === 'object' && !Array.isArray(v) && 'by' in v && (v as { by: unknown }).by !== user) bad = true
+    if (!bad && v === null && a.kind === 'spell' && k.startsWith('spell:')) bad = true // casts, fizzles and the attempt are never erased
     if (!bad && v !== null) {
       const isInt = (x: unknown): x is number => typeof x === 'number' && Number.isInteger(x)
       const stepOk = (key: string) => isInt(v) && v >= 0 && v <= num(cur[key]) + 1 // attempt counters: one fresh attempt at a time
@@ -220,12 +241,36 @@ export function sanitizePatch(a: Activity, patch: Record<string, unknown>, user:
             if (!bad) { const old = typeof cur[k] === 'number' ? (cur[k] as number) : b.initialRot[i]!; bad = v !== old && v !== (old + 1) % 4 } // a tile turns one quarter at a time
           } else if (k.startsWith('rmoves:')) bad = !isInt(v) || v < 0 || v > num(cur[k]) + 1
           break
+        case 'spell':
+          if (k === 'spell:attempt') bad = !stepOk(k)
+          else if (k.startsWith('spell:fz:')) {
+            const m = /^spell:fz:(\d+):(.+)$/.exec(k)
+            bad = !m || Number(m[1]) !== attemptOf('spell:attempt') || m[2] !== user || !isInt(v) || v < 0 || v > num(cur[k]) + 1 || v > SPELL_FIZZLES
+          } else if (k.startsWith('spell:c:')) {
+            const m = /^spell:c:(\d+):(\d+)$/.exec(k)
+            const e = v as { n?: unknown; g?: unknown }
+            const at = attemptOf('spell:attempt')
+            if (!m || !v || typeof v !== 'object' || Array.isArray(v)) bad = true
+            else {
+              const [ka, i] = [Number(m[1]), Number(m[2])]
+              const spell = spellFor(a.id, at, num(srvOf(cur).opened), a.data.length)
+              const prevKey = `spell:c:${ka}:${i - 1}`
+              let fizz = 0
+              for (const [ck, cv] of Object.entries(cur)) if (ck.startsWith(`spell:fz:${at}:`)) fizz += Math.max(0, num(cv))
+              bad = at <= 0 || ka !== at || i >= spell.length || e.n !== spell[i] || k in cur /* append-only */ || fizz >= SPELL_FIZZLES
+                || (i > 0 && !(prevKey in cur))
+                || (i > 0 && now - (srvOf(cur).at?.[prevKey]?.t ?? 0) < 450 * playScale()) // a person needs ~half a second per rune
+              if (!bad && e.g !== undefined) { const st = cleanStroke(e.g); bad = !st || !glyphMatches(st, spell[i]!) } // a drawn rune must read as the right rune
+              if (!bad) canon.set(k, e.g === undefined ? { n: e.n, by: user } : { n: e.n, by: user, g: e.g })
+            }
+          }
+          break
         case 'maze':
           if (k.startsWith('pos:')) { const p = v as { x?: unknown; z?: unknown }; bad = !p || typeof p.x !== 'number' || typeof p.z !== 'number' || !Number.isFinite(p.x) || !Number.isFinite(p.z) || p.x < 0 || p.z < 0 || p.x > 60 || p.z > 60 }
           break
       }
     }
-    if (bad) dropped.push(k); else out[k] = v
+    if (bad) dropped.push(k); else out[k] = canon.has(k) ? canon.get(k) : v
   }
   return { patch: out, dropped }
 }

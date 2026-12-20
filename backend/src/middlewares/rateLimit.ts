@@ -58,7 +58,11 @@ function maybePrune() {
 }
 
 /* ---------- core ---------- */
-export async function consume(policyName: string, subject: string, o: { limit: number; windowSec: number; failClosed?: boolean }): Promise<Verdict> {
+/** RATE_LIMIT_SCALE (default 1) multiplies every limit: test backends set it high so many users on one IP never trip it. Read on each call. */
+const scale = () => { const n = Number(process.env.RATE_LIMIT_SCALE); return Number.isFinite(n) && n > 0 ? n : 1 }
+
+export async function consume(policyName: string, subject: string, o0: { limit: number; windowSec: number; failClosed?: boolean }): Promise<Verdict> {
+  const o = { ...o0, limit: Math.round(o0.limit * scale()) }
   const base = { policy: policyName, limit: o.limit }
   try {
     const h = await RateLimitsRepo.hit(`${policyName}:${o.windowSec}:${subject}`, o.windowSec)
@@ -112,4 +116,18 @@ export function rateLimit(policy: Policy | keyof typeof policies = policies.defa
     c.header('Retry-After', String(v.retryAfterSeconds))
     return c.json(limitedBody(v), v.unavailable ? 503 : 429)
   }
+}
+
+/** Paths the global default limiter skips: health/docs, and the pairing-code entry points that consume policies.mcp themselves. */
+const GLOBAL_SKIP = /^\/(health|api\/health|docs|reference|mcp(\/|$)|api\/companion\/(act|stream|tools)$)/
+
+/**
+ * Global backstop: policies.default per client IP for everything that is NOT signed-in traffic. Requests carrying a Bearer token are counted
+ * per USER by the `rateLimit(policies.default)` each authed router runs after requireUser (players behind one NAT must not share a quota);
+ * a bad/expired token is counted per IP in requireUser instead.
+ */
+export const globalRateLimit: MiddlewareHandler<AppEnv> = (c, next) => {
+  if (GLOBAL_SKIP.test(c.req.path) || c.req.method === 'OPTIONS') return next()
+  if (c.req.header('authorization')?.startsWith('Bearer ')) return next()
+  return rateLimit(policies.default)(c, next)
 }

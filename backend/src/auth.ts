@@ -2,7 +2,7 @@ import { betterAuth } from 'better-auth'
 import { drizzleAdapter } from 'better-auth/adapters/drizzle'
 import { bearer } from 'better-auth/plugins/bearer'
 import { username as usernamePlugin } from 'better-auth/plugins/username'
-import type { Context, Next } from 'hono'
+import type { Context } from 'hono'
 import { env } from './env'
 import type { UserRow } from './schema'
 import { UsersRepo } from './repo'
@@ -124,16 +124,7 @@ export async function userFromToken(token: string | undefined | null): Promise<U
   }
 }
 
-export type AuthEnv = { Variables: { user: UserRow } }
-
 export const bearerOf = (c: Context) => {
   const h = c.req.header('authorization')
   return h?.startsWith('Bearer ') ? h.slice(7) : null
-}
-
-export async function requireAuth(c: Context<AuthEnv>, next: Next) {
-  const user = await userFromToken(bearerOf(c))
-  if (!user) return c.json({ error: 'Not signed in' }, 401)
-  c.set('user', user)
-  await next()
 }

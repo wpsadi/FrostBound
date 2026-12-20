@@ -22,7 +22,7 @@ const PORT = 4101
 server = Bun.spawn(['bun', 'src/index.ts'], {
   cwd: join(import.meta.dir, '..'),
   // AI off: an empty key and an unreachable base URL (belt and braces), voice cache in the temp dir
-  env: { ...process.env, PORT: String(PORT), DATABASE_URL: dbUrl, FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02', OPENAI_API_KEY: '', OPENAI_BASE_URL: 'http://127.0.0.1:9', VOICE_CACHE_DIR: voiceDir },
+  env: { ...process.env, PORT: String(PORT), DATABASE_URL: dbUrl, FB_TEST_JUDGE: '1', RATE_LIMIT_SCALE: '1000', FB_PLAY_SCALE: '0.02', OPENAI_API_KEY: '', OPENAI_BASE_URL: 'http://127.0.0.1:9', VOICE_CACHE_DIR: voiceDir },
   stdout: 'ignore', stderr: 'inherit',
 })
 const B = `http://127.0.0.1:${PORT}`

@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import { Way } from './game/schema'
+import { applyMuseumSpells } from './game/play/museum'
 import { dataBase, dataLocation, fetchData, pool } from './dataSource'
 
 /** Stock storylines: static content fetched once at boot from `<base>/data/ways/` (see dataSource.ts), then served from memory. */
@@ -12,6 +13,7 @@ async function fetchWay(id: number): Promise<Way> {
   const p = Way.safeParse(raw)
   if (!p.success) throw new Error(`static data: ${dataLocation(wayKey(id))} is not a valid Way: ${JSON.stringify(p.error.issues.slice(0, 2))}`)
   if (p.data.id !== id) throw new Error(`static data: ${dataLocation(wayKey(id))} has id ${p.data.id}, expected ${id}`)
+  applyMuseumSpells(p.data) // museum stations become statue-waking spells (code-level skin; the stored JSON is untouched)
   cache.set(id, p.data)
   return p.data
 }

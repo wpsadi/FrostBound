@@ -13,12 +13,14 @@ import { join } from 'node:path'
 import { Client } from '@modelcontextprotocol/sdk/client/index.js'
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js'
 import { pickPort, testDb, aiOffEnv } from './testenv'
-import { winPatches } from './lib/handson'
+import { winPatches, stepGap, strokeFor } from './lib/handson'
+import { applyMuseumSpells } from '../src/game/play/museum'
+import { spellFor } from '../src/game/play/runes'
 import { minSeconds, verifyWin } from '../src/game/play/verify'
 
 const cwd = join(import.meta.dir, '..')
 const TEXT = ['cipher', 'riddle', 'quiz', 'fib', 'count', 'sort', 'mix']
-const HANDS = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze']
+const HANDS = ['sequence', 'rhythm', 'hidden', 'match', 'catch', 'dig', 'route', 'maze', 'spell']
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
 let failures = 0, passes = 0
 function check(cond: unknown, label: string, extra?: unknown) {
@@ -41,10 +43,10 @@ const suffix = Math.random().toString(36).slice(2, 6)
 
 // ---------------- ways ----------------
 const waysDir = join(cwd, 'data', 'ways')
-const ways: any[] = readdirSync(waysDir).filter((f) => /^way-\d+\.json$/.test(f)).sort().map((f) => JSON.parse(readFileSync(join(waysDir, f), 'utf8')))
+const ways: any[] = readdirSync(waysDir).filter((f) => /^way-\d+\.json$/.test(f)).sort().map((f) => applyMuseumSpells(JSON.parse(readFileSync(join(waysDir, f), 'utf8')))) // the backend re-skins museum stations at load; the tests mirror it
 const kindsPresent = new Set<string>(ways.flatMap((w) => w.days.flatMap((d: any) => d.activities.map((a: any) => a.kind))))
-console.log('kinds in the 100 ways:', [...kindsPresent].sort().join(' '), `(${kindsPresent.size})`)
-check(kindsPresent.size === 17, 'all 17 kinds present in the ways')
+console.log('kinds in the 100 ways (museum skin applied):', [...kindsPresent].sort().join(' '), `(${kindsPresent.size})`)
+check(kindsPresent.size === 18 && kindsPresent.has('spell'), 'all 17 stock kinds + the museum spell kind are present')
 // one (tale, day) per group: greedy cover of every kind (earliest days first; the rarer kinds only appear on later days)
 type Slot = { way: any; day: number }
 const need = new Set(kindsPresent)
@@ -114,6 +116,80 @@ const wrongOf = (a: any, n = 0): any => {
 // payloads that are not an answer at all, or try to claim a win
 const GARBAGE_TEXT = (a: any): any[] => [{}, { answer: '' }, { answer: null }, { answer: [] }, { answer: {} }, { answer: true }, { answer: [0] }, { success: true }, { success: true, score: 1000, won: true }, { won: true }, ...(a.kind === 'cipher' || a.kind === 'riddle' || a.kind === 'pitch' ? [{ answer: '    ' }, { answer: 'x'.repeat(5000) }] : [{ answer: 'nope' }])]
 const GARBAGE_HANDS: any[] = [{}, { answer: 'win' }, { success: 'true' }, { success: 1 }, { success: null }, { won: true }, { success: true, won: true, score: 99999 }, { success: true }, { success: true, score: 1000 }]
+
+
+// ---------------- the museum statue spell: the full negative set (forged / fast / wrong / replayed casts) ----------------
+async function spellExtras(a: any, A: Player, Bo: Player, names: string[], ck: (c: unknown, l: string, x?: unknown) => void) {
+  const [ann, bob] = names as [string, string]
+  const sh = () => A.shared[a.id] ?? {}
+  const L = a.data.length as number
+  const opened = () => Number(sh()._srv?.opened ?? 0)
+  const put = async (p: Player, patch: Record<string, unknown>) => { await paced(p, { t: 'act:shared', activityId: a.id, patch }); await wait(260) }
+  const cast = (at: number, i: number, by: string, n?: number, g?: unknown) => { const t = spellFor(a.id, at, opened(), L); const nn = n ?? t[i]!; return { [`spell:c:${at}:${i}`]: { n: nn, by, g: g === undefined ? strokeFor(nn) : g } } }
+  const state = () => stat(A, a.id)
+  const base = Number(sh()['spell:attempt'] ?? 0)
+  ck(opened() > 0, 'spell: the server stamped when the station was opened (the incantation is salted with it)', sh()._srv)
+  // no incantation lit yet: a cast, a jumped attempt counter, and a claim all do nothing
+  await put(A, cast(base + 1, 0, ann))
+  ck(!(`spell:c:${base + 1}:0` in sh()), 'spell: a rune cast before any incantation was lit is dropped')
+  await put(A, { 'spell:attempt': base + 5 }); await put(A, { 'spell:attempt': -1 }); await put(A, { 'spell:attempt': 1.5 })
+  ck(Number(sh()['spell:attempt'] ?? 0) === base, 'spell: the attempt counter cannot jump / go negative / be fractional', sh()['spell:attempt'])
+  await paced(A, { t: 'act:submit', activityId: a.id, success: true, score: 100 }); await wait(400)
+  ck(state().status === 'open', 'spell: an unplayed station reported as won is refused', A.results.at(-1)?.message)
+  await put(A, { 'spell:attempt': base + 1 })
+  const at = base + 1
+  ck(Number(sh()['spell:attempt']) === at, 'spell: lighting a fresh incantation (+1) is accepted')
+  const t = spellFor(a.id, at, opened(), L)
+  ck(new Set(t).size === t.length && t.length === L, 'spell: the seeded incantation has distinct runes', t)
+  // wrong rune, right rune drawn as another rune, scribbles, dots, junk coordinates, impersonation, skipping ahead
+  const other = (t[0]! + 1) % 6, other2 = (t[0]! + 2) % 6
+  await put(A, cast(at, 0, ann, other)); await put(A, cast(at, 0, ann, other2))
+  await put(A, cast(at, 0, ann, t[0], strokeFor(other))); await put(A, cast(at, 0, ann, t[0], strokeFor(other2)))
+  await put(A, cast(at, 0, ann, t[0], [[10, 10], [11, 10], [12, 10], [13, 10]])) // a dot
+  await put(A, cast(at, 0, ann, t[0], Array.from({ length: 12 }, (_, i) => [(i * 37) % 101, (i * 53) % 101]))) // a scribble
+  await put(A, cast(at, 0, ann, t[0], Array.from({ length: 200 }, (_, i) => [i % 100, (i * 7) % 100]))) // oversized
+  await put(A, cast(at, 0, ann, t[0], [[0.5, 1.5], [3, 4], [5, 6], [7, 8]])) // non-integer
+  await put(A, cast(at, 0, ann, t[0], 'draw')); await put(A, cast(at, 0, ann, t[0], [[500, 500], [1, 1], [2, 2], [3, 3]]))
+  await put(Bo, cast(at, 0, ann)) // bob tries to cast "as ann"
+  await put(A, cast(at, 1, ann)) // skipping ahead of rune 0
+  await put(A, { [`spell:c:${at}:0`]: 'win' }); await put(A, { [`spell:c:${at}:0`]: [t[0]] }); await put(A, { [`spell:c:${at}:0`]: null })
+  const bad = Object.keys(sh()).filter((k) => k.startsWith(`spell:c:${at}:`))
+  ck(bad.length === 0, 'spell: wrong rune / wrong drawing / dot / scribble / oversize / junk coordinates / impersonation / skipped runes are all dropped', bad)
+  // a true first rune is accepted (and stored without any smuggled extra fields); a second one within ~half a second is not (nobody draws that fast)
+  await put(A, { [`spell:c:${at}:0`]: { ...cast(at, 0, ann)[`spell:c:${at}:0`], extra: 'x'.repeat(30) } })
+  ck(sh()[`spell:c:${at}:0`] && !('extra' in sh()[`spell:c:${at}:0`]), 'spell: a stored cast is canonical (n, by, g only)', sh()[`spell:c:${at}:0`])
+  ck(sh()[`spell:c:${at}:0`]?.by === ann && sh()[`spell:c:${at}:0`]?.n === t[0], 'spell: a rune drawn true is accepted, credited to its caster', sh()[`spell:c:${at}:0`])
+  send(Bo, { t: 'act:shared', activityId: a.id, patch: cast(at, 1, bob) }); await wait(150)
+  ck(!(`spell:c:${at}:1` in sh()), 'spell: the next rune a fraction of a second later is dropped (faster than a person can draw)')
+  await wait(600)
+  await put(Bo, cast(at, 1, bob))
+  ck(sh()[`spell:c:${at}:1`]?.by === bob, 'spell: a friend may cast the next rune once a person could have drawn it')
+  await put(Bo, cast(at, 0, bob)) // replay / overwrite a rune that is already cast
+  ck(sh()[`spell:c:${at}:0`]?.by === ann, 'spell: a cast rune is final (append-only; an overwrite by a friend is dropped)')
+  // fizzles: your own counter only, one at a time; the claim of an unfinished incantation is refused
+  await put(Bo, { [`spell:fz:${at}:${ann}`]: 1 }); await put(Bo, { [`spell:fz:${at}:${bob}`]: 2 }); await put(Bo, { [`spell:fz:${at + 3}:${bob}`]: 1 })
+  ck(sh()[`spell:fz:${at}:${ann}`] === undefined && sh()[`spell:fz:${at}:${bob}`] === undefined && sh()[`spell:fz:${at + 3}:${bob}`] === undefined, 'spell: fizzle counters of another player / jumping by 2 / for another attempt are dropped')
+  await paced(A, { t: 'act:submit', activityId: a.id, success: true, score: 100 }); await wait(400)
+  ck(state().status === 'open', 'spell: a half-cast incantation reported as won is refused', A.results.at(-1)?.message)
+  // three fizzles collapse the incantation: casting stops and a claim is refused, even with every rune in place later
+  await put(Bo, { [`spell:fz:${at}:${bob}`]: 1 }); await put(A, { [`spell:fz:${at}:${ann}`]: 1 }); await put(A, { [`spell:fz:${at}:${ann}`]: 2 })
+  await wait(600)
+  if (L > 2) await put(A, cast(at, 2, ann))
+  ck(L <= 2 || !(`spell:c:${at}:2` in sh()), 'spell: after three fizzles the incantation has collapsed — further runes are dropped (bounded attempts, no brute force)')
+  await paced(A, { t: 'act:submit', activityId: a.id, success: true, score: 100 }); await wait(400)
+  ck(state().status === 'open', 'spell: a collapsed incantation cannot be claimed', A.results.at(-1)?.message)
+  // a fresh incantation has new runes; replaying the old casts into it, or old keys under the old attempt, does nothing
+  await put(A, { 'spell:attempt': at + 1 })
+  const t2 = spellFor(a.id, at + 1, opened(), L)
+  const i2 = t2.findIndex((n, i) => n !== t[i])
+  if (i2 >= 0) {
+    await put(A, { [`spell:c:${at + 1}:${i2}`]: { n: t[i2], by: ann, g: strokeFor(t[i2]!) } })
+    ck(!(`spell:c:${at + 1}:${i2}` in sh()), 'spell: runes replayed from the collapsed incantation do not fit the fresh one')
+  }
+  await put(A, cast(at, 2, ann))
+  ck(!(`spell:c:${at}:2` in sh()), 'spell: late casts for the old incantation are dropped')
+  ck(state().status === 'open', 'spell: nothing above solved the station')
+}
 
 // ---------------- one room ----------------
 const stat = (p: Player, id: string) => p.state.activities[id]
@@ -265,13 +341,14 @@ async function playRoom(S: Srv, slot: Slot, idx: number, opts: { solveJudged?: b
     for (const p of part) Object.assign(simulated, p)
     const isWinAlready = verifyWin(a, simulated, names[0]!, names, 1e12).ok
     if (!isWinAlready) {
-      for (const p of part) { send(A, { t: 'act:shared', activityId: a.id, patch: p }); await wait(70) }
+      for (const p of part) { send(A, { t: 'act:shared', activityId: a.id, patch: p }); await wait(stepGap(a)) }
       await paced(A, { t: 'act:submit', activityId: a.id, success: true, score: 100 }); await wait(500)
       ck(stat(A, a.id).status === 'open', `${a.kind}: a half-played station reported as a win is refused`, A.results.at(-1)?.message)
     }
     // success:false reports are a try (not a solve): counted once the player is inside
     await paced(A, { t: 'act:submit', activityId: a.id, success: false, score: 0 }); await wait(400)
     ck(stat(A, a.id).status === 'open', `${a.kind}: a lost round ("Try again") is not a solve`)
+    if (a.kind === 'spell') await spellExtras(a, A, Bo, names, ck)
   }
   // a stranger-to-the-station cannot report a lost round for someone else's game: bob never entered → refused, uncounted
   if (hands[0]) {
@@ -305,12 +382,12 @@ async function playRoom(S: Srv, slot: Slot, idx: number, opts: { solveJudged?: b
     const pl = winPatches(a, names[0]!, names, A.shared[a.id] ?? {})
     // rhythm / maze verify the SUBMITTER's own game: a friend cannot cash in someone else's run
     if (a.kind === 'rhythm' || a.kind === 'maze') {
-      for (const p of pl) { send(A, { t: 'act:shared', activityId: a.id, patch: p }); await wait(70) }
+      for (const p of pl) { send(A, { t: 'act:shared', activityId: a.id, patch: p }); await wait(stepGap(a)) }
       await paced(Bo, { t: 'act:submit', activityId: a.id, success: true, score: 100 }); await wait(500)
       ck(stat(A, a.id).status === 'open', `${a.kind}: a friend's win report cannot cash in another player's run`, A.results.at(-1)?.message)
       if (a.kind === 'rhythm') { /* state already complete */ }
     } else {
-      for (const p of pl) { send(A, { t: 'act:shared', activityId: a.id, patch: p }); await wait(70) }
+      for (const p of pl) { send(A, { t: 'act:shared', activityId: a.id, patch: p }); await wait(stepGap(a)) }
     }
     // the game state now shows a real win — reporting it before the server's own clock allows is "too quick"
     const sinceOpen = Date.now() - t0

@@ -9,7 +9,7 @@ process.on('exit', () => { server?.kill() })
 process.on('SIGINT', () => process.exit(130))
 const PORT = process.env.COLLAB_PORT ?? '4170'
 if (!process.env.API) {
-  server = Bun.spawn(['bun', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env: { ...process.env, PORT, DATABASE_URL: dbUrl, OPENAI_API_KEY: '', FB_TEST_JUDGE: '1', FB_PLAY_SCALE: '0.02' }, stdout: 'ignore', stderr: 'inherit' })
+  server = Bun.spawn(['bun', 'src/index.ts'], { cwd: join(import.meta.dir, '..'), env: { ...process.env, PORT, DATABASE_URL: dbUrl, OPENAI_API_KEY: '', FB_TEST_JUDGE: '1', RATE_LIMIT_SCALE: '1000', FB_PLAY_SCALE: '0.02' }, stdout: 'ignore', stderr: 'inherit' })
   for (let i = 0; i < 60; i++) { if (await fetch(`http://127.0.0.1:${PORT}/api/health`).then((r) => r.ok, () => false)) break; await Bun.sleep(200) }
 }
 const B = process.env.API ?? `http://127.0.0.1:${PORT}`

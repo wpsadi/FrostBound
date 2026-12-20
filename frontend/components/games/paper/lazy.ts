@@ -32,4 +32,5 @@ export const PAPER_ENGINES: Partial<Record<ActivityKind, C>> = {
   maze: L(() => import('./MazePaper').then((m) => m.MazePaper as unknown as C), ['Cutting out the hedges…'], ['Inking the moonlit maze…']),
   catch: L(() => import('./CatchPaper').then((m) => m.CatchPaper as unknown as C), ['Hitching the paper sleigh…'], ['Shaking the paper stars loose…']),
   route: L(() => import('./RoutePaper').then((m) => m.RoutePaper as unknown as C), ['Unfolding the old map…'], ['Inking the ghost trail…']),
+  spell: L(() => import('./SpellPaper').then((m) => m.SpellPaper as unknown as C), ['Cutting out the little statue…'], ['Inking the glowing runes…']),
 }
