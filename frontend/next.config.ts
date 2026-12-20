@@ -3,7 +3,7 @@ import type { NextConfig } from "next"
 // The frontend is a standalone app: it talks to the backend ONLY through NEXT_PUBLIC_API_URL (inlined at build time).
 // A production build without it would ship a client that can reach nothing, so fail the build loudly instead.
 if (process.argv.includes("build") && !process.env.NEXT_PUBLIC_API_URL) {
-  throw new Error("NEXT_PUBLIC_API_URL is required to build the frontend (the backend's public URL, e.g. https://api.example.com). See front-end/.env.example")
+  throw new Error("NEXT_PUBLIC_API_URL is required to build the frontend (the backend's public URL, e.g. https://api.example.com). See frontend/.env.example")
 }
 
 const nextConfig: NextConfig = {

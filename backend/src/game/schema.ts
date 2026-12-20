@@ -1,6 +1,6 @@
 /**
  * SHARED CONTRACT — source of truth for storyline ("Way") content.
- * Mirrored as plain TS types in front-end/lib/game/types.ts. Keep in sync.
+ * Mirrored as plain TS types in frontend/lib/game/types.ts. Keep in sync.
  */
 import { z } from 'zod'
 

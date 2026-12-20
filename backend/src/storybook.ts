@@ -1,7 +1,7 @@
 /**
  * Public storybook: GET /api/rooms/:code/storybook (no auth).
  * The shareable keepsake of a FINISHED tale — shape mirrors `PublicStorybook` in
- * front-end/components/game/chronicle/model.ts. Only the tale's own text, the narrator's chapters,
+ * frontend/components/game/chronicle/model.ts. Only the tale's own text, the narrator's chapters,
  * usernames/avatars/roles and numeric tallies leave the server. Never: the chat log, NPC chats, hints,
  * fake clues, user ids, ready flags, the decor map, AI memory, pass hashes or anything from env.
  */

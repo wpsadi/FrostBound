@@ -1,6 +1,6 @@
 /**
  * Server-side copy of the few village coordinates a companion needs (stations, NPC spots, plaza gates).
- * MUST mirror front-end/components/three/world/layout.ts (zoneLocal / stationPositions / npcPositions):
+ * MUST mirror frontend/components/three/world/layout.ts (zoneLocal / stationPositions / npcPositions):
  * the front end places stations with exactly these formulas.
  */
 import type { Zone } from './schema'
@@ -52,7 +52,7 @@ function distToOrigin(a: XZ, b: XZ) {
 /**
  * A coarse, collision-aware route: leave the current zone through its plaza gate, cross the plaza around the
  * big tree (never through it), enter the target zone through its gate. Clients may refine each leg with their
- * own A* (front-end/components/world2d/pathfind.ts); the server only promises the waypoints and the ETA.
+ * own A* (frontend/components/world2d/pathfind.ts); the server only promises the waypoints and the ETA.
  */
 export function route(from: XZ, to: XZ): XZ[] {
   const za = zoneOf(from[0], from[1]), zb = zoneOf(to[0], to[1])

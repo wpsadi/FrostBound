@@ -1,7 +1,7 @@
-// AUTO-COPIED from backend/src/game/schema.ts by tools/sync-shared.sh — do not edit here
+// AUTO-COPIED from backend/src/game/schema.ts — do not edit here
 /**
  * SHARED CONTRACT — source of truth for storyline ("Way") content.
- * Mirrored as plain TS types in front-end/lib/game/types.ts. Keep in sync.
+ * Mirrored as plain TS types in frontend/lib/game/types.ts. Keep in sync.
  */
 import { z } from 'zod'
 

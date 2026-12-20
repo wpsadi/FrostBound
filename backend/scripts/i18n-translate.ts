@@ -1,5 +1,5 @@
 /**
- * One-off: translate the front-end UI dictionary (front-end/lib/i18n/en.ts) into Hindi (Devanagari) and Hinglish (Roman script)
+ * One-off: translate the front-end UI dictionary (frontend/lib/i18n/en.ts) into Hindi (Devanagari) and Hinglish (Roman script)
  * with the game's own AI core (src/ai/core.ts → gpt-6-luna via the Responses API).
  *
  * Run from backend/:  bun scripts/i18n-translate.ts [--out DIR] [--only hi|hinglish] [--force] [--batch 50]
@@ -22,8 +22,8 @@ const ONLY = argVal('--only') as Lang | undefined
 
 if (!aiEnabled()) { console.error('OPENAI_API_KEY is not set (expected in backend/.env)'); process.exit(1) }
 
-const { en } = (await import('../../front-end/lib/i18n/en.ts')) as { en: Record<string, string> }
-const glossary = readFileSync(join(import.meta.dir, '..', '..', 'front-end', 'lib', 'i18n', 'GLOSSARY.md'), 'utf8')
+const { en } = (await import('../../frontend/lib/i18n/en.ts')) as { en: Record<string, string> }
+const glossary = readFileSync(join(import.meta.dir, '..', '..', 'frontend', 'lib', 'i18n', 'GLOSSARY.md'), 'utf8')
 
 const STYLE: Record<'hi' | 'hinglish', string> = {
   hi: `Target: HINDI in DEVANAGARI script. Natural, warm, playful spoken Hindi as friends talk — not stiff textbook or government Hindi.

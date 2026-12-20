@@ -23,8 +23,7 @@ run() { # run <name> <timeout-seconds> <cmd...>
   [ "$r" != PASS ] && { echo "  ── last lines of $log:"; tail -n 15 "$log" | sed 's/^/  │ /'; }
   names+=("$name"); results+=("$r"); times+=("$dt")
 }
-run typecheck 1500 ../front-end/node_modules/.bin/tsc --noEmit -p .
-run ways      120 bun ../tools/validate-ways.ts
+run typecheck 1500 ../frontend/node_modules/.bin/tsc --noEmit -p .
 run e2e-solo  300 env SOLO=1 bun scripts/e2e.ts
 run e2e-duo   300 bun scripts/e2e.ts
 run stress    600 bun scripts/stress.ts

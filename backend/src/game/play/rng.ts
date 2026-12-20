@@ -1,4 +1,4 @@
-// Server copy of front-end/components/games/lib/rng.ts (boards are generated from the activity id on both sides,
+// Server copy of frontend/components/games/lib/rng.ts (boards are generated from the activity id on both sides,
 // so the server can replay a board and check the real win condition). Keep byte-for-byte compatible.
 import { hashStr, mulberry32 } from '../rng'
 

@@ -1,5 +1,5 @@
 /**
- * SHARED CONTRACT — UI language. Mirrored in front-end/lib/i18n/lang.ts.
+ * SHARED CONTRACT — UI language. Mirrored in frontend/lib/i18n/lang.ts.
  *  en       English
  *  hi       Hindi, Devanagari script
  *  hinglish Hindi in Roman script, casual ("Chalo, pehle clue board check karte hain!")

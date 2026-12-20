@@ -1,6 +1,6 @@
 /**
  * Game-term glossary for story / AI translation (keeps every translated tale using the same words).
- * If front-end/lib/i18n/GLOSSARY.md exists, its table rows are merged in (front-end UI strings win), so the
+ * If frontend/lib/i18n/GLOSSARY.md exists, its table rows are merged in (front-end UI strings win), so the
  * UI chrome and the story text say "Clue Card" the same way. See also LANG_STYLE below (tone guide per language).
  */
 import { existsSync, readFileSync, statSync } from 'node:fs'
@@ -51,7 +51,7 @@ export const NAME_RULE = 'Keep every personal name, character name, player name,
 
 let fileTerms: Term[] | null = null
 let fileMtime = 0
-const GLOSSARY_MD = join(import.meta.dir, '..', '..', '..', 'front-end', 'lib', 'i18n', 'GLOSSARY.md')
+const GLOSSARY_MD = join(import.meta.dir, '..', '..', '..', 'frontend', 'lib', 'i18n', 'GLOSSARY.md')
 /** Parses markdown table rows `| en | hi | hinglish | note? |` from the shared glossary, if present. */
 function loadFileTerms(): Term[] {
   try {

@@ -1,4 +1,4 @@
-// Server copy of front-end/components/games/lib/boards.ts + maze.ts (dig, route, maze generators and the route
+// Server copy of frontend/components/games/lib/boards.ts + maze.ts (dig, route, maze generators and the route
 // flood-fill). Pure + deterministic: the same activity id gives the same board here and in every browser.
 import { makeRng } from './rng'
 

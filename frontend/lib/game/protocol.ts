@@ -1,6 +1,6 @@
-// AUTO-COPIED from backend/src/game/protocol.ts by tools/sync-shared.sh — do not edit here
+// AUTO-COPIED from backend/src/game/protocol.ts — do not edit here
 /**
- * SHARED CONTRACT — REST + WebSocket protocol. Mirrored in front-end/lib/game/types.ts.
+ * SHARED CONTRACT — REST + WebSocket protocol. Mirrored in frontend/lib/game/types.ts.
  *
  * REST (all JSON, prefix /api, auth = `Authorization: Bearer <jwt>` or cookie `ff_token`):
  *  POST /api/auth/login        {username,password} -> {token, user}   (auto-registers unknown usernames)

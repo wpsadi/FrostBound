@@ -1,4 +1,4 @@
-/** Produces the client-visible Way (answers removed) — shapes must match front-end/lib/game/public.ts */
+/** Produces the client-visible Way (answers removed) — shapes must match frontend/lib/game/public.ts */
 import type { Way, Activity } from './schema'
 import { hashStr, mulberry32, shuffled } from './rng'
 

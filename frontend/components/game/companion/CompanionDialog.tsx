@@ -7,7 +7,7 @@
  * Brand note: the official logos are NOT used. Anthropic's trademark guidelines require prior written
  * approval for any use of its marks, and OpenAI's ask for separate permission for its logos (and prefer
  * words over logos for "available in ChatGPT"-style statements). So each choice uses a plain text
- * wordmark in a neutral chip, and the footnote states there is no affiliation. See CREDITS.md.
+ * wordmark in a neutral chip, and the footnote states there is no affiliation.
  *
  * The pairing code is a secret: kept in memory only, masked in the UI behind a reveal toggle, never logged.
  */

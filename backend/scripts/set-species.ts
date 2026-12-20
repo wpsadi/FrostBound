@@ -1,7 +1,7 @@
 /**
  * Sets npc.look.species on every animal NPC of backend/data/ways/way-XXX.json (portrait + 2D sprite art).
  * Also promotes human/elf NPCs whose TITLE is plainly an animal ("the bakery cat") to kind 'animal'.
- * Run: cd backend && bun scripts/set-species.ts   (then: bun ../tools/validate-ways.ts)
+ * Run: cd backend && bun scripts/set-species.ts
  */
 import { readdirSync, readFileSync, writeFileSync, renameSync } from 'node:fs'
 import { join } from 'node:path'

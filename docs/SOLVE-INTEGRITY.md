@@ -49,7 +49,7 @@ advance, reroll, storybook — writes or reads a solved flag. Day-advance only w
 
 ## Hands-on verification (`backend/src/game/play/`)
 
-`boards.ts` / `rng.ts` are byte-compatible server copies of `front-end/components/games/lib/*` (the boards are
+`boards.ts` / `rng.ts` are byte-compatible server copies of `frontend/components/games/lib/*` (the boards are
 generated from the activity id on both sides). `verify.ts verifyWin()` accepts a win only if **all** hold:
 
 * the station was opened (server stamp `shared[id]._srv.opened`; rhythm/maze use the submitter's own entry time);

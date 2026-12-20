@@ -13,12 +13,11 @@ Before you write a single line, stop and ask: *"What would make a player gasp?"*
 - If something is "fine", it is not done. Push one more step.
 
 ## Layout
-Two independent services — no gateway, no same-origin proxy. The frontend knows the backend ONLY via `NEXT_PUBLIC_API_URL` (build time, `front-end/lib/endpoint.ts`); the backend allows browsers only from `FRONTEND_ORIGIN`. Auth = Bearer JWT in the browser (no cookies from the backend).
+Two independent services — no gateway, no same-origin proxy. The frontend knows the backend ONLY via `NEXT_PUBLIC_API_URL` (build time, `frontend/lib/endpoint.ts`); the backend allows browsers only from `FRONTEND_ORIGIN`. Auth = Bearer JWT in the browser (no cookies from the backend).
 - `backend/` — Bun + Hono + PostgreSQL (Drizzle: `src/schema/`, `src/repo/` holds ALL SQL, migrations in `drizzle/`) + JWT + Bun native WebSocket (port 4000, `/ws`, `/voice`, SSE, `/mcp`). AI via Vercel AI SDK (`ai` + `@ai-sdk/openai`, model `gpt-6-luna` through the Responses API — `openai('gpt-6-luna')`; the chat endpoint ignores JSON schema).
 - `backend/data/ways/way-XXX.json` — 100 pre-generated 5-day storylines (from `input.json` "100 Ways Planner").
-- `front-end/` — Next.js 16 (App Router, Turbopack, async params, `proxy.ts` not middleware), PixiJS 2D village; three.js only in lazy mini-games.
-- `shared contract`: `backend/src/game/schema.ts` (zod) is the source of truth; `front-end/lib/game/types.ts` mirrors it as TS types. Keep in sync (`bash tools/sync-shared.sh`).
-- `tools/` — one-off scripts (way validation, icons, local Postgres in `tools/pg`).
+- `frontend/` — Next.js 16 (App Router, Turbopack, async params, `proxy.ts` not middleware), PixiJS 2D village; three.js only in lazy mini-games.
+- `shared contract`: `backend/src/game/schema.ts` (zod) is the source of truth; `frontend/lib/game/types.ts` mirrors it as TS types. Keep both in sync manually.
 
 ## Rules
 - Limited RAM (3.7 GB) & disk: never run `next build` repeatedly; never run several `tsc`/builds in parallel.

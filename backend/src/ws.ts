@@ -14,7 +14,7 @@ import { onWayReady } from './i18n/ways'
 export type WsData = { userId: number; username: string; code: string; voice?: VoiceData } // voice set → a /voice socket (voice.ts)
 type WS = ServerWebSocket<WsData>
 
-// keep in sync with front-end/components/game/keepsakes/moments.ts (the 'Kind Word' keepsake); chat itself lives in the chat table, not room.log
+// keep in sync with frontend/components/game/keepsakes/moments.ts (the 'Kind Word' keepsake); chat itself lives in the chat table, not room.log
 const KIND_RE = /\b(thank(s|you| you)?|thx|well done|nice one|great (job|work)|good (job|work)|love (it|you|this)|you rock|awesome|amazing|cheers|proud of|no worries|take your time|sorry|together|dhanyavaad|shukriya|shabash|badhiya)\b|धन्यवाद|शुक्रिया|शाबाश|<3|[❤💖💛🙏🎉👏🤗]/i
 const sockets = new Map<string, Map<string, WS>>() // code -> username -> socket
 const positions = new Map<string, Map<string, PlayerPos>>()

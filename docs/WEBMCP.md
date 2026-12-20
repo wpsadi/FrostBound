@@ -33,7 +33,7 @@ player's session, through the same code the UI uses.
 
 ## Which API shape we speak (and why there are three)
 
-The API has moved during incubation. `front-end/lib/webmcp.ts` detects the surface at runtime and
+The API has moved during incubation. `frontend/lib/webmcp.ts` detects the surface at runtime and
 registers each tool on **exactly one** of them, in this order:
 
 | # | Surface | Where it comes from | Tool shape | Unregister |
@@ -65,11 +65,11 @@ not use it.
 
 | File | Mount | Registers while |
 |---|---|---|
-| `front-end/lib/webmcp.ts` | – | registry, `useWebMcpTools(tools, enabled)`, `defineTool`, zod → JSON Schema (`z.toJSONSchema`, draft 2020-12, input side) |
-| `front-end/components/webmcp/LoginTools.tsx` | `<LoginTools />` on `/` | mounted |
-| `front-end/components/webmcp/LobbyTools.tsx` | `<LobbyTools />` on `/lobby` | mounted |
-| `front-end/components/webmcp/RoomLobbyTools.tsx` | `<RoomLobbyTools />` under `/room/[code]` | `room.status === 'lobby'` |
-| `front-end/components/webmcp/GameTools.tsx` | `<GameTools />` under `/room/[code]` | the room snapshot has arrived |
+| `frontend/lib/webmcp.ts` | – | registry, `useWebMcpTools(tools, enabled)`, `defineTool`, zod → JSON Schema (`z.toJSONSchema`, draft 2020-12, input side) |
+| `frontend/components/webmcp/LoginTools.tsx` | `<LoginTools />` on `/` | mounted |
+| `frontend/components/webmcp/LobbyTools.tsx` | `<LobbyTools />` on `/lobby` | mounted |
+| `frontend/components/webmcp/RoomLobbyTools.tsx` | `<RoomLobbyTools />` under `/room/[code]` | `room.status === 'lobby'` |
+| `frontend/components/webmcp/GameTools.tsx` | `<GameTools />` under `/room/[code]` | the room snapshot has arrived |
 
 Each component renders `null`. Tools are registered on mount and unregistered on unmount.
 `execute` always runs the latest closure.
@@ -153,7 +153,7 @@ We never send `success: true` on the player's behalf.
 
 ## Tests
 
-- **Unit**, no browser: `cd front-end && bun test qa/webmcp.unit.test.ts`. It mocks the
+- **Unit**, no browser: `cd frontend && bun test qa/webmcp.unit.test.ts`. It mocks the
   three surfaces and checks:
   - per-screen registration;
   - JSON Schemas;

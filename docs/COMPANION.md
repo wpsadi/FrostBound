@@ -84,7 +84,7 @@ The full text is still queued for the agent, flagged `[already done for you serv
   `heard {ids: string[], count}` and sets `doing: {kind: 'hearing'}` plus mood `thinking` for 8 s. The chat line shows `📨✓ Biscuit heard you`, the pet
   card says `Biscuit is reading your message...` (and `has not read your message yet...` while queued). Reading the SSE stream alone does not count as reading.
 
-New protocol bits (all additive, `backend/src/game/protocol.ts`, copied by `tools/sync-shared.sh`): `CompanionAction` `inbox | heard`,
+New protocol bits (all additive, `backend/src/game/protocol.ts`): `CompanionAction` `inbox | heard`,
 `CompanionDoing.kind` `hearing`, `CompanionPublic.talk?/listenFriends?`, `{t:'chat'}.toPet?`, `companion:control` actions `talk | listenFriends`,
 `COMPANION_EVENT_TYPES`, `CompanionEvent`.
 
@@ -195,7 +195,7 @@ The interactive kinds (sequence, rhythm, hidden, match, catch, dig, route, maze)
 - `backend/src/game/companionView.ts` holds the stored shape (`RoomState.companions[ownerUsername]`), the public
   view and the credit helpers. It has no runtime imports, so rooms.ts can use it.
 - `backend/src/game/geo.ts` is a server copy of the station, NPC and plaza-gate formulas from
-  `front-end/components/three/world/layout.ts`. **Keep the two in sync.** The front end's A*
+  `frontend/components/three/world/layout.ts`. **Keep the two in sync.** The front end's A*
   (`world2d/pathfind.ts`) depends on the client-only collider set (layout `COLLIDERS` plus engine extras), so it was
   not ported. The server routes zone, then plaza gate, then around the tree, then the target zone's gate, then the
   target. It sends `path` and `eta` in `walk`, and clients can refine each leg with their own A* and interpolate.

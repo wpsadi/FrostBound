@@ -9,7 +9,7 @@ Frostbound is **two separate apps** that only talk over the network. There is no
 | Service | Folder | Default port | Config |
 |---|---|---|---|
 | **Backend** (Bun + Hono, REST + WebSockets + SSE + MCP, PostgreSQL) | `backend/` | `4000` | `backend/.env` (see `backend/.env.example`) |
-| **Frontend** (Next.js) | `front-end/` | `3000` | `front-end/.env.local` (see `front-end/.env.example`) |
+| **Frontend** (Next.js) | `frontend/` | `3000` | `frontend/.env.local` (see `frontend/.env.example`) |
 
 The frontend finds the backend through **one** variable, `NEXT_PUBLIC_API_URL` (set at *build* time; the build fails without it). Every HTTP call, the game WebSocket (`/ws`), the voice WebSocket (`/voice`), the pet's SSE stream, speech transcription and the MCP URL for AI companions are derived from it (`http→ws`, `https→wss`). The backend accepts browsers only from the origins in `FRONTEND_ORIGIN`. Auth is a Bearer token kept in the browser, so there are no cross-site cookies.
 
@@ -38,7 +38,7 @@ bun run dev                   # or: bun run start
 
 ### 3. Frontend
 ```bash
-cd front-end
+cd frontend
 cp .env.example .env.local    # NEXT_PUBLIC_API_URL=http://localhost:4000
 bun install
 bun run dev                   # or: bun run build && bun run start
@@ -59,7 +59,7 @@ Example production layout: frontend `https://play.example.com` → `FRONTEND_ORI
 | Front-end | Next.js 16 App Router (route groups, layouts, loading/error boundaries, async params, `proxy.ts` route gate), React 19, three.js via @react-three/fiber + drei + postprocessing, Tailwind v4, zustand |
 | Back-end | Bun + Hono, PostgreSQL via Drizzle ORM (`backend/src/schema`, `backend/src/repo`), JWT (hono/jwt), Bun native WebSockets (pub/sub per room) |
 | AI | Vercel AI SDK (`ai` + `@ai-sdk/openai`), model `gpt-6-luna` via the Responses API |
-| Audio | Pixabay-licensed music loops (see `front-end/public/audio/CREDITS.md`) and procedural WebAudio SFX, with a procedural carol music-box fallback |
+| Audio | Pixabay-licensed music loops and procedural WebAudio SFX, with a procedural carol music-box fallback |
 
 ### The game loop (per day, ×5)
 Dawn cutscene → three co-op stations light up in today's zone → solve them together (shared live state) → evening vote at the bonfire → clue, twist, and an AI-written storybook chapter → the next day. Day 5 adds a finale: unmask the secret **Trickster**, then reveal the ending (win if the group meter ≥ target and enough clue tokens).
@@ -82,7 +82,6 @@ cipher · riddle · quiz · find-the-fib · count · sort · potion mix · sketc
 ## Layout
 ```
 backend/   standalone API service: src/{index,ws,voice,mcp,auth,db}.ts, src/schema/ (Drizzle tables), src/repo/ (all SQL), src/game/*, drizzle/ (migrations), data/ways/*.json
-front-end/ standalone Next.js app: app/ (login, (game)/lobby, (game)/room/[code], companion, chronicle), components/{world2d,games,game,app,audio}, lib/ (lib/endpoint.ts = the only place that knows the API URL)
-tools/     way validator, contract sync, icon generator, local Postgres runner (tools/pg)
+frontend/ standalone Next.js app: app/ (login, (game)/lobby, (game)/room/[code], companion, chronicle), components/{world2d,games,game,app,audio}, lib/ (lib/endpoint.ts = the only place that knows the API URL)
 docs/      design notes (companion, voice, solve integrity, perf)
 ```

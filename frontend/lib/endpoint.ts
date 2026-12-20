@@ -11,7 +11,7 @@ const RAW = process.env.NEXT_PUBLIC_API_URL
 
 export function apiBase(): string {
   const v = (RAW ?? '').trim().replace(/\/+$/, '')
-  if (!v) throw new Error('NEXT_PUBLIC_API_URL is not set. Set it (at build time) to the backend public URL, e.g. https://api.example.com — see front-end/.env.example')
+  if (!v) throw new Error('NEXT_PUBLIC_API_URL is not set. Set it (at build time) to the backend public URL, e.g. https://api.example.com — see frontend/.env.example')
   if (!/^https?:\/\//i.test(v)) throw new Error(`NEXT_PUBLIC_API_URL must start with http:// or https:// (got "${v}")`)
   return v
 }

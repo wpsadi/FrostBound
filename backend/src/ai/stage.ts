@@ -1,7 +1,7 @@
 /**
  * Stage-direction stripper. The models love to decorate speech with "*leans in, voice low*", "(muffled voice)" or
  * "[whispering]". The game shows only the words people say, so every AI text channel (NPC chat, hints, judges,
- * narrator, villager voices) goes through `stripStage`. Mirrored by front-end/lib/stage.ts — keep both in sync.
+ * narrator, villager voices) goes through `stripStage`. Mirrored by frontend/lib/stage.ts — keep both in sync.
  *
  * Conservative on purpose: `*...*` and `[...]` (short, with letters) are always directions; `(...)` only when it
  * reads like an action or tone ("(softly)", "(in a muffled voice)", "(धीमी आवाज़ में)"). Parentheses carrying digits or
