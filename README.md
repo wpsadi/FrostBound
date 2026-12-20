@@ -35,9 +35,9 @@ All screenshots are from the live deployment.
 |---|---|
 | ![Lobby](docs/readme/lobby.jpg) | ![Tale reveal](docs/readme/tale-reveal.jpg) |
 
-| Room: invite friends by the hearth | Your look: dress your avatar |
+| The story so far: every tale opens with its own storybook | Your look: dress your avatar |
 |---|---|
-| ![Room](docs/readme/room.jpg) | ![Wardrobe](docs/readme/wardrobe.jpg) |
+| ![Story intro](docs/readme/story-intro.jpg) | ![Wardrobe](docs/readme/wardrobe.jpg) |
 
 The architecture diagram lives in [`docs/architecture.excalidraw`](docs/architecture.excalidraw) (open it at [excalidraw.com](https://excalidraw.com)).
 
